@@ -5,14 +5,31 @@
   "dateDisplay": "December 2, 2026",
   "dateShort": "Wed., Dec. 2, 2026",
   "location": "Temecula, CA",
-  "description": "SNN: a daily online cannabis magazine for adults 21+. Top stories, SoCal deals, munchies and picks.",
   "ticker": [
-    "Hemp farmers ask Congress to delay Dec. 11 THC cutoff",
-    "Appeals court pauses DEA's Nov. 29 medical-marijuana supply deadline",
-    "North Carolina's governor warms to ABC-style cannabis stores",
-    "Glass House Brands names new CEO",
-    "UCLA maps the enzyme behind a cannabinoid building block",
-    "Snoop tells Kimmel his biopic includes his first time smoking"
+    {
+      "text": "Hemp farmers ask Congress to delay Dec. 11 THC cutoff",
+      "link": "#hemp-deadline"
+    },
+    {
+      "text": "Appeals court pauses DEA's Nov. 29 medical-marijuana supply deadline",
+      "link": "#dea-pause"
+    },
+    {
+      "text": "North Carolina's governor warms to ABC-style cannabis stores",
+      "link": "#nc-governor"
+    },
+    {
+      "text": "Glass House Brands names new CEO",
+      "link": "#glass-house"
+    },
+    {
+      "text": "UCLA maps the enzyme behind a cannabinoid building block",
+      "link": "#ucla-enzyme"
+    },
+    {
+      "text": "Snoop tells Kimmel his biopic includes his first time smoking",
+      "link": "#snoop-kimmel"
+    }
   ],
   "topStories": {
     "intro": "US cannabis news: policy, law, business, science and culture. Our summaries are original; every story links to its source.",
@@ -33,9 +50,30 @@
         "prefix": "also:"
       },
       "clock": {
-        "n": "9",
-        "text": "days until the Dec. 11 effective date, as of Dec. 2. Congress hasn't acted yet, per the sources above."
-      }
+        "until": "2026-12-11T05:00:00Z",
+        "fallback": "The rest of the federal hemp redefinition takes effect December 11, 2026. A browser with JavaScript shows a live countdown here.",
+        "after": "The Dec. 11 change is now in effect.",
+        "explain": "On December 11, 2026, most of the hemp redefinition in Public Law 119-37 starts to apply. Public Law 119-103, section 2019, held the rest of that change back until that date. Until then, the new language applies only to products with cannabinoids the cannabis plant cannot make naturally. Starting December 11, hemp is measured by total THC, including THCA, at not more than 0.3% on a dry-weight basis, rather than delta-9 THC alone. A finished product with more than 0.4 mg per container of total THC, counting other cannabinoids with similar effects, no longer counts as hemp. Viable seeds from a plant over that 0.3% total-THC line are out of the hemp definition too. Seeds from a plant at or under the line still count as hemp, because the definition still includes the seeds of a hemp plant. The statute does not add a separate mail or delivery rule. What changes is the classification: a seed or product that no longer counts as hemp is treated as marijuana under the Controlled Substances Act. The law names December 11 and not an hour. This countdown uses 12:00 a.m. Eastern.",
+        "sources": [
+          {
+            "href": "https://www.congress.gov/119/plaws/publ103/PLAW-119publ103.htm",
+            "label": "Public Law 119-103"
+          },
+          {
+            "href": "https://uscode.house.gov/us/usc/119-149/t7/chapter38-subchapterVII.html",
+            "label": "7 U.S.C. 1639o"
+          },
+          {
+            "href": "https://www.congress.gov/crs-product/LSB11496",
+            "label": "CRS LSB11496"
+          }
+        ],
+        "action": {
+          "href": "https://hempsupporter.com/bill/stop-the-hemp-ban-before-december-11th/",
+          "label": "Contact Congress via the U.S. Hemp Roundtable →"
+        }
+      },
+      "id": "hemp-deadline"
     },
     "secondary": [
       {
@@ -53,7 +91,8 @@
           "href": "https://cannxperts.com/answers/marijuana-rescheduling-status-october-2026",
           "label": "CannXperts, Dec. 2",
           "prefix": "background:"
-        }
+        },
+        "id": "dea-pause"
       },
       {
         "category": "State legalization · NC",
@@ -65,7 +104,8 @@
         "link": {
           "href": "https://ncnewsline.com/2026/12/01/north-carolina-governor-favors-abc-model-for-cannabis-legalization/",
           "label": "Read at NC Newsline →"
-        }
+        },
+        "id": "nc-governor"
       }
     ],
     "more": [
@@ -79,7 +119,8 @@
         "link": {
           "href": "https://glasshousebrands.com/press-release/glass-house-brands-promotes-graham-farrar-to-chief-executive-officer/",
           "label": "Read the release →"
-        }
+        },
+        "id": "glass-house"
       },
       {
         "category": "Science · UCLA",
@@ -91,7 +132,8 @@
         "link": {
           "href": "https://www.nature.com/articles/s41467-026-79495-5",
           "label": "Read the paper →"
-        }
+        },
+        "id": "ucla-enzyme"
       },
       {
         "category": "Culture",
@@ -103,7 +145,8 @@
         "link": {
           "href": "https://www.broadwayworld.com/bwwtv/article/Snoop-Dogg-Previews-His-Biopic-and-Christmas-Special-on-Kimmel-20261201",
           "label": "Read at BroadwayWorld →"
-        }
+        },
+        "id": "snoop-kimmel"
       }
     ],
     "calendar": [
@@ -155,7 +198,7 @@
     ]
   },
   "deals": {
-    "intro": "Only deals we could read on the retailer's own page, from a retailer with an active license in the state's DCC license search (data updated 12/02/2026). Checked Dec. 2, 2026. Deals change. Confirm with the retailer.",
+    "intro": "Licensed California retailers only. Temecula does not allow storefront dispensaries, so the closest shops are in Vista and Wildomar, under the other SoCal deals. A deal is shown only when the shop's own page listed one. Checked Dec. 2, 2026. Confirm with the retailer.",
     "items": [
       {
         "region": "Los Angeles · Westwood",
@@ -226,16 +269,120 @@
           "href": "https://gelatoretail.com/deals/",
           "label": "Retailer's deal page →"
         }
-      },
-      {
-        "type": "gap",
-        "region": "Temecula check-in",
-        "name": "Nothing verifiable today",
-        "where": "Temecula · Murrieta · Wildomar",
-        "body": "We didn't find a Temecula-area retailer whose own page listed a current, specific deal today, so none are shown. Gelato (Lake Elsinore) is the closest verified Riverside County listing.",
-        "note": "Not an endorsement of any retailer. SNN doesn't sell cannabis. Licensed retailers only, 21+."
       }
-    ]
+    ],
+    "closest": {
+      "title": "Closest to Temecula",
+      "intro": "Temecula bans storefront dispensaries, so there is no licensed shop in the city. These are active DCC retail licenses in Vista (San Diego County) and Wildomar (Riverside County) whose own websites loaded on Dec. 2, 2026. Not an endorsement. SNN doesn't sell cannabis. 21+.",
+      "shops": [
+        {
+          "name": "The Cake House",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "1275 S Santa Fe Ave #103, Vista 92083",
+          "license": "C10-0000769-LIC (Adult-Use and Medicinal), exp. 12/29/2026",
+          "checked": "license checked Dec. 2, 2026",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/vista/",
+            "label": "The Cake House →"
+          },
+          "deal": {
+            "what": "50% off a first visit",
+            "details": "Listed on the Vista store page under today's deals.",
+            "expires": "No end date listed.",
+            "checked": "checked Dec. 2, 2026",
+            "link": {
+              "href": "https://cakehousecannabis.com/location/vista/",
+              "label": "See it on their page →"
+            }
+          }
+        },
+        {
+          "name": "March and Ash",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "2465 Dogwood Way, Suite 100, Vista 92081",
+          "license": "C10-0000636-LIC (Adult-Use and Medicinal), exp. 10/14/2027",
+          "checked": "license checked Dec. 2, 2026",
+          "link": {
+            "href": "https://marchandash.com/",
+            "label": "March and Ash →"
+          }
+        },
+        {
+          "name": "STIIIZY Vista",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "415 La Tortuga Dr, Vista 92081",
+          "license": "C10-0000780-LIC (Adult-Use and Medicinal), exp. 2/2/2027",
+          "checked": "license checked Dec. 2, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/vista-dispensary",
+            "label": "STIIIZY Vista →"
+          }
+        },
+        {
+          "name": "Urbn Leaf",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "909 Vista Way W, Vista 92083",
+          "license": "C10-0000776-LIC (Adult-Use and Medicinal), exp. 1/15/2027",
+          "checked": "license checked Dec. 2, 2026",
+          "link": {
+            "href": "https://www.urbnleaf.com/vista",
+            "label": "Urbn Leaf Vista →"
+          }
+        },
+        {
+          "name": "BUZZ Cannabis",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "22812 Palomar St, Ste 100, Wildomar 92595",
+          "license": "C10-0001371-LIC (Adult-Use and Medicinal), exp. 7/30/2027",
+          "checked": "license checked Dec. 2, 2026",
+          "link": {
+            "href": "https://buzzcannabis.com/about/wildomar-palomar",
+            "label": "BUZZ Cannabis →"
+          }
+        },
+        {
+          "name": "The Cake House",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "32475 Clinton Keith Rd, Wildomar 92595",
+          "license": "C10-0000859-LIC (Adult-Use and Medicinal), exp. 8/11/2027",
+          "checked": "license checked Dec. 2, 2026",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/wildomar/",
+            "label": "The Cake House →"
+          }
+        },
+        {
+          "name": "STIIIZY Wildomar",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "36330 Hidden Springs Rd, Suite B–C, Wildomar 92595",
+          "license": "C10-0001252-LIC (Adult-Use), exp. 4/6/2027",
+          "checked": "license checked Dec. 2, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/wildomar-dispensary",
+            "label": "STIIIZY Wildomar →"
+          }
+        },
+        {
+          "name": "STIIIZY Mission Trail",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "33980 Mission Trail, Unit A & B, Wildomar 92592",
+          "license": "C10-0001667-LIC (Adult-Use and Medicinal), exp. 1/28/2027",
+          "checked": "license checked Dec. 2, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/lake-elsinore-dispensary",
+            "label": "STIIIZY Mission Trail →"
+          }
+        }
+      ]
+    }
   },
   "foodDay": {
     "intro": "The unofficial food holiday on today's calendar, plus a verified SoCal spot when we can find one.",

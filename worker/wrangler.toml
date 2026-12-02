@@ -1,0 +1,10 @@
+name = "snn-submit"
+main = "src/index.js"
+compatibility_date = "2026-12-02"
+workers_dev = true
+
+# Free-plan Email Routing. The binding may only deliver to this verified address.
+# No R2, KV, or other paid storage.
+[[send_email]]
+name = "EMAIL"
+destination_address = "burnschronik@gmail.com"

@@ -1,0 +1,34 @@
+<script>
+(function(){
+  var DAY = 86400000, HOUR = 3600000;
+  function paint(node){
+    var until = Date.parse(node.getAttribute("data-until") || "");
+    var live = node.querySelector(".cd-live");
+    var fallback = node.querySelector(".cd-fallback");
+    var after = node.querySelector(".cd-after");
+    if (!live || isNaN(until)) return;
+    if (Date.now() >= until) {
+      live.hidden = true;
+      if (fallback) fallback.hidden = true;
+      if (after) after.hidden = false;
+      return;
+    }
+    var left = until - Date.now();
+    var days = Math.floor(left / DAY);
+    var hours = Math.floor((left % DAY) / HOUR);
+    var d = live.querySelector("[data-cd=days]");
+    var h = live.querySelector("[data-cd=hours]");
+    if (d) d.textContent = String(days);
+    if (h) h.textContent = String(hours);
+    live.hidden = false;
+    if (fallback) fallback.hidden = true;
+    if (after) after.hidden = true;
+  }
+  function tick(){
+    var nodes = document.querySelectorAll(".clock[data-until]");
+    for (var i = 0; i < nodes.length; i++) paint(nodes[i]);
+  }
+  tick();
+  setInterval(tick, 60000);
+})();
+</script>

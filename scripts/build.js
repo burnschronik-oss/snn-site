@@ -15,6 +15,21 @@ const path = require("path");
 
 const ROOT = path.resolve(__dirname, "..");
 const ORIGIN = "https://snn.burnschronikstudios.com";
+const SCHEDULES = {
+  daily: {
+    taglineHtml: "Daily cannabis news. <em>Mellow delivery.</em>",
+    meta: "SNN: a daily online cannabis magazine for adults 21+. Top stories, SoCal deals, munchies and picks.",
+    aboutHtml: "SNN is a daily online cannabis magazine for adults 21+, published by <strong>BurnsChronik Studios</strong>, Temecula, CA. The name is a playful nod to cable news. We're not affiliated with any news network.",
+    archive: "Past editions of SNN, a daily cannabis magazine for adults 21+ from BurnsChronik Studios.",
+  },
+  mwf: {
+    taglineHtml: "New editions every Monday, Wednesday &amp; Friday. <em>Mellow delivery.</em>",
+    meta: "SNN: a cannabis magazine for adults 21+. New editions every Monday, Wednesday, and Friday. Top stories, SoCal deals, munchies and picks.",
+    aboutHtml: "SNN is an online cannabis magazine for adults 21+, with new editions every Monday, Wednesday, and Friday, published by <strong>BurnsChronik Studios</strong>, Temecula, CA. The name is a playful nod to cable news. We're not affiliated with any news network.",
+    archive: "Past editions of SNN, a cannabis magazine for adults 21+ from BurnsChronik Studios. New editions every Monday, Wednesday, and Friday.",
+  },
+};
+let SITE = null;
 const WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const CATEGORIES = ["fed", "state", "biz", "sci", "cult"];
@@ -24,6 +39,34 @@ function fail(message) {
   const err = new Error(message);
   err.snn = true;
   throw err;
+}
+
+function loadSite() {
+  const file = path.join(ROOT, "content", "site.json");
+  const site = readJson(file);
+  only(site, ["schedule", "submitEndpoint"], "content/site.json");
+  const schedule = str(site, "schedule", "content/site.json");
+  if (!SCHEDULES[schedule]) fail('content/site.json schedule must be "daily" or "mwf"');
+  const submitEndpoint = site.submitEndpoint === undefined ? "" : site.submitEndpoint;
+  if (typeof submitEndpoint !== "string") fail("content/site.json submitEndpoint must be a string");
+  if (submitEndpoint && !/^https:\/\//.test(submitEndpoint)) {
+    fail("content/site.json submitEndpoint must be an https URL, or empty for the email fallback");
+  }
+  SITE = { schedule, submitEndpoint, ...SCHEDULES[schedule] };
+  return SITE;
+}
+
+function shotMailto() {
+  const body = [
+    "Name / credit: ",
+    "City: ",
+    "Caption: ",
+    "",
+    "I'm 21+, I took this photo, and SNN can publish it with credit.",
+    "",
+    "Please attach the photo in your email app.",
+  ].join("\n");
+  return "mailto:snn@burnschronikstudios.com?subject=" + encodeURIComponent("SNN Picture of the Week") + "&body=" + encodeURIComponent(body);
 }
 
 function readJson(file) {
@@ -94,10 +137,32 @@ function alsoLink(obj, where) {
   optionalStr(obj, "prefix", where);
 }
 
-function story(obj, where, { clock = false } = {}) {
-  const keys = ["category", "categoryClass", "source", "published", "headline", "body", "link", "also"];
+function storyId(obj, where, ids) {
+  if (obj.id === undefined) return;
+  if (typeof obj.id !== "string" || !/^[a-z][a-z0-9-]{0,48}$/.test(obj.id)) {
+    fail(`${where}.id must be a short lowercase slug, such as hemp-deadline`);
+  }
+  if (ids.has(obj.id)) fail(`${where}.id "${obj.id}" is already used`);
+  ids.add(obj.id);
+}
+
+function validateClock(clock, where) {
+  only(clock, ["until", "fallback", "after", "explain", "sources", "action"], where);
+  const until = str(clock, "until", where);
+  if (Number.isNaN(Date.parse(until))) fail(`${where}.until must be an ISO datetime, such as 2026-12-11T05:00:00Z`);
+  str(clock, "fallback", where);
+  str(clock, "after", where);
+  str(clock, "explain", where);
+  if (!Array.isArray(clock.sources) || clock.sources.length < 1) fail(`${where}.sources must list at least one source`);
+  clock.sources.forEach((source, index) => link(source, `${where}.sources[${index}]`));
+  if (clock.action) link(clock.action, `${where}.action`);
+}
+
+function story(obj, where, { clock = false, ids } = {}) {
+  const keys = ["id", "category", "categoryClass", "source", "published", "headline", "body", "link", "also"];
   if (clock) keys.push("clock");
   only(obj, keys, where);
+  storyId(obj, where, ids);
   str(obj, "category", where);
   const categoryClass = str(obj, "categoryClass", where);
   if (!CATEGORIES.includes(categoryClass)) {
@@ -109,17 +174,12 @@ function story(obj, where, { clock = false } = {}) {
   str(obj, "body", where);
   link(obj.link, `${where}.link`);
   alsoLink(obj.also, `${where}.also`);
-  if (clock && obj.clock) {
-    only(obj.clock, ["n", "text"], `${where}.clock`);
-    if (typeof obj.clock.n !== "string" && typeof obj.clock.n !== "number") fail(`${where}.clock.n is required`);
-    if (!String(obj.clock.n).trim()) fail(`${where}.clock.n is required`);
-    str(obj.clock, "text", `${where}.clock`);
-  }
+  if (clock && obj.clock) validateClock(obj.clock, `${where}.clock`);
 }
 
 function validateEdition(edition, fileName) {
   const where = `content/editions/${fileName}`;
-  only(edition, ["date", "issue", "weekday", "dateDisplay", "dateShort", "location", "description", "ticker", "topStories", "deals", "foodDay", "munchies", "picks"], where);
+  only(edition, ["date", "issue", "weekday", "dateDisplay", "dateShort", "location", "ticker", "topStories", "deals", "foodDay", "munchies", "picks"], where);
   const date = parseIso(edition.date, `${where}.date`);
   if (fileName !== `${edition.date}.json`) fail(`${where} must be named ${edition.date}.json`);
   if (!Number.isInteger(edition.issue) || edition.issue < 1) fail(`${where}.issue must be an integer starting at 1`);
@@ -130,20 +190,28 @@ function validateEdition(edition, fileName) {
   }
   str(edition, "dateShort", where);
   str(edition, "location", where);
-  str(edition, "description", where);
   if (!Array.isArray(edition.ticker) || edition.ticker.length < 1) fail(`${where}.ticker must list at least one headline`);
-  edition.ticker.forEach((item, index) => {
-    if (typeof item !== "string" || !item.trim()) fail(`${where}.ticker[${index}] must be a non-empty string`);
-  });
 
   const top = edition.topStories;
   only(top, ["intro", "lead", "secondary", "more", "calendar"], `${where}.topStories`);
   str(top, "intro", `${where}.topStories`);
-  story(top.lead, `${where}.topStories.lead`, { clock: true });
+  const ids = new Set();
+  story(top.lead, `${where}.topStories.lead`, { clock: true, ids });
   if (!Array.isArray(top.secondary)) fail(`${where}.topStories.secondary must be an array`);
-  top.secondary.forEach((item, index) => story(item, `${where}.topStories.secondary[${index}]`));
+  top.secondary.forEach((item, index) => story(item, `${where}.topStories.secondary[${index}]`, { ids }));
   if (!Array.isArray(top.more)) fail(`${where}.topStories.more must be an array`);
-  top.more.forEach((item, index) => story(item, `${where}.topStories.more[${index}]`));
+  top.more.forEach((item, index) => story(item, `${where}.topStories.more[${index}]`, { ids }));
+  edition.ticker.forEach((item, index) => {
+    const at = `${where}.ticker[${index}]`;
+    only(item, ["text", "link"], at);
+    str(item, "text", at);
+    const href = str(item, "link", at);
+    if (href.startsWith("#")) {
+      if (!ids.has(href.slice(1))) fail(`${at}.link ${href} does not match a story id on this edition`);
+    } else {
+      httpsUrl(href, `${at}.link`);
+    }
+  });
   if (!Array.isArray(top.calendar)) fail(`${where}.topStories.calendar must be an array`);
   top.calendar.forEach((item, index) => {
     const at = `${where}.topStories.calendar[${index}]`;
@@ -155,10 +223,11 @@ function validateEdition(edition, fileName) {
   });
 
   const deals = edition.deals;
-  only(deals, ["intro", "items"], `${where}.deals`);
+  only(deals, ["intro", "items", "closest"], `${where}.deals`);
   str(deals, "intro", `${where}.deals`);
   if (!Array.isArray(deals.items) || deals.items.length < 1) fail(`${where}.deals.items must list at least one deal`);
   deals.items.forEach((item, index) => validateDeal(item, `${where}.deals.items[${index}]`));
+  validateClosest(deals.closest, `${where}.deals.closest`);
 
   validateFood(edition.foodDay, `${where}.foodDay`);
   validateMunchies(edition.munchies, `${where}.munchies`);
@@ -176,6 +245,29 @@ function validateDeal(item, where) {
   ["region", "name", "where", "what", "license", "checked"].forEach((key) => str(item, key, where));
   ["details", "caveat", "expires", "licenseStatus"].forEach((key) => optionalStr(item, key, where));
   link(item.link, `${where}.link`);
+}
+
+function validateShopDeal(deal, where) {
+  only(deal, ["what", "details", "expires", "caveat", "checked", "link"], where);
+  str(deal, "what", where);
+  str(deal, "checked", where);
+  ["details", "expires", "caveat"].forEach((key) => optionalStr(deal, key, where));
+  link(deal.link, `${where}.link`);
+}
+
+function validateClosest(closest, where) {
+  only(closest, ["title", "intro", "shops"], where);
+  str(closest, "title", where);
+  str(closest, "intro", where);
+  if (!Array.isArray(closest.shops) || closest.shops.length < 1) fail(`${where}.shops must list at least one shop`);
+  closest.shops.forEach((shop, index) => {
+    const at = `${where}.shops[${index}]`;
+    only(shop, ["name", "city", "county", "address", "license", "checked", "link", "deal"], at);
+    ["name", "city", "address", "license", "checked"].forEach((key) => str(shop, key, at));
+    optionalStr(shop, "county", at);
+    link(shop.link, `${at}.link`);
+    if (shop.deal) validateShopDeal(shop.deal, `${at}.deal`);
+  });
 }
 
 function validateFood(food, where) {
@@ -322,12 +414,31 @@ function partial(name) {
   return fs.readFileSync(path.join(__dirname, "partials", name), "utf8").trim();
 }
 
-function renderStory(storyItem, isLead) {
-  const clock = isLead && storyItem.clock
-    ? `\n        <div class="clock" aria-label="Countdown"><span class="n">${esc(storyItem.clock.n)}</span><span class="t">${esc(storyItem.clock.text)}</span></div>`
+function renderClock(clock) {
+  if (!clock) return "";
+  const sources = clock.sources.map((source) => extLink(source.href, source.label)).join(" · ");
+  const action = clock.action
+    ? `\n        <p class="cd-action">${extLink(clock.action.href, clock.action.label, "src")}</p>`
     : "";
+  return `<div class="clock" data-until="${esc(clock.until)}" aria-live="polite">
+        <div class="cd-live" hidden>
+          <span class="unit"><span class="n" data-cd="days">0</span><span class="u">days</span></span>
+          <span class="unit"><span class="n" data-cd="hours">0</span><span class="u">hours</span></span>
+        </div>
+        <p class="cd-fallback">${esc(clock.fallback)}</p>
+        <p class="cd-after" hidden>${esc(clock.after)}</p>
+      </div>
+      <div class="cd-note">
+        <p>${inline(clock.explain)}</p>
+        <p class="cd-sources">${sources}</p>${action}
+      </div>`;
+}
+
+function renderStory(storyItem, isLead) {
+  const clock = isLead ? renderClock(storyItem.clock) : "";
   const extra = alsoHtml(storyItem.also, { lead: isLead });
-  return `<article class="${isLead ? "story big" : "card story"}">
+  const idAttr = storyItem.id ? ` id="${esc(storyItem.id)}"` : "";
+  return `<article class="${isLead ? "story big" : "card story"}"${idAttr}>
         <span class="cat ${esc(storyItem.categoryClass)}">${esc(storyItem.category)}</span>
         <p class="meta"><b>${esc(storyItem.source)}</b> · ${esc(storyItem.published)}</p>
         <h3>${inline(storyItem.headline)}</h3>
@@ -393,11 +504,42 @@ function renderDeal(item) {
       </article>`;
 }
 
+function renderShop(shop) {
+  const county = shop.county ? ` · ${esc(shop.county)}` : "";
+  const deal = shop.deal
+    ? `<p class="what">${inline(shop.deal.what)}${shop.deal.details ? `\n          <small>${inline(shop.deal.details)}</small>` : ""}</p>${shop.deal.caveat ? `\n        <p class="caveat">${inline(shop.deal.caveat)}</p>` : ""}
+        <dl>${shop.deal.expires ? `\n          <dt>Expires</dt><dd>${inline(shop.deal.expires)}</dd>` : ""}
+          <dt>License</dt><dd><span class="ok">DCC: Active</span> ${inline(shop.license)}</dd>
+        </dl>
+        <div class="foot"><span class="chk">${esc(shop.deal.checked)}</span>${extLink(shop.deal.link.href, shop.deal.link.label, "src")}</div>`
+    : `<p class="nodeal">No deal listed on the shop's own site today.</p>
+        <dl>
+          <dt>License</dt><dd><span class="ok">DCC: Active</span> ${inline(shop.license)}</dd>
+        </dl>
+        <div class="foot"><span class="chk">${esc(shop.checked)}</span>${extLink(shop.link.href, shop.link.label, "src")}</div>`;
+  const siteLink = shop.deal ? `<p class="sitelink">${extLink(shop.link.href, shop.link.label, "src")}</p>` : "";
+  return `<article class="card deal local">
+        <span class="rg">${esc(shop.city)}${county}</span>
+        <h3>${esc(shop.name)}</h3>
+        <p class="where">${esc(shop.address)}</p>
+        ${deal}
+        ${siteLink}
+      </article>`;
+}
+
 function renderDeals(edition) {
+  const closest = edition.deals.closest;
   return `<section class="sec" id="deals" aria-labelledby="h-deals">
     <div class="sec-h"><h2 id="h-deals">SoCal Deals</h2><p>${esc(edition.deals.intro)}</p></div>
     <div class="grid3">
       ${edition.deals.items.map(renderDeal).join("\n      ")}
+    </div>
+    <div class="closest">
+      <h3 id="closest-h">${esc(closest.title)}</h3>
+      <p>${esc(closest.intro)}</p>
+      <div class="grid3">
+        ${closest.shops.map(renderShop).join("\n        ")}
+      </div>
     </div>
   </section>`;
 }
@@ -483,28 +625,57 @@ function renderPicture(potw, prefix) {
         <h3>${inline(potw.title)}</h3>
         <p>${inline(potw.caption)}</p>
       </div>
-      <aside class="submit-shot" aria-labelledby="submit-h">
-        <h3 id="submit-h">Submit your shot</h3>
-        <p>Email a photo for a future Picture of the Week. No upload form.</p>
-        <ul>
-          <li>You must be 21 or older.</li>
-          <li>The photo must be your own.</li>
-          <li>Submitting gives SNN permission to publish it with credit.</li>
-          <li>No identifiable people without their consent.</li>
-          <li>Nothing illegal under California law.</li>
-        </ul>
-        <a class="src" href="mailto:snn@burnschronikstudios.com?subject=SNN%20Picture%20of%20the%20Week">Email your shot →</a>
+      <aside class="submit-shot">
+        <div class="submit-copy">
+          <h3 id="submit-h">Submit your shot</h3>
+          <p>Send a photo for a future Picture of the Week. A person reads it. No account, no tracker.</p>
+          <ul>
+            <li>You must be 21 or older.</li>
+            <li>The photo must be your own.</li>
+            <li>Submitting gives SNN permission to publish it with credit.</li>
+            <li>No identifiable people without their consent.</li>
+            <li>Nothing illegal under California law.</li>
+          </ul>
+        </div>
+        <a class="shot-btn" id="shot-open" href="${esc(shotMailto())}">
+          <span class="shot-kicker">Submit your shot</span>
+          <span class="shot-label">Get your pic on SNN</span>
+        </a>
       </aside>
     </div>
+    <dialog id="shot-dialog" aria-labelledby="shot-dialog-h">
+      <form id="shot-form" data-endpoint="${esc(SITE.submitEndpoint)}" method="post" action="#shot-form">
+        <h3 id="shot-dialog-h">Get your pic on SNN</h3>
+        <p class="shot-lead">Choose a photo. On a phone, that opens the camera roll or the camera.</p>
+        <div class="shot-fields">
+          <label class="file-btn">Choose photo
+            <input type="file" name="photo" accept="image/*" required>
+          </label>
+          <img id="shot-preview" alt="" hidden>
+          <label>Name / credit <input name="credit" autocomplete="name"></label>
+          <label>City <input name="city" autocomplete="address-level2"></label>
+          <label>Caption <textarea name="caption" rows="3"></textarea></label>
+          <label class="hp">Company <input name="company" tabindex="-1" autocomplete="off"></label>
+          <label class="check"><input type="checkbox" name="age21" value="yes" required> I'm 21+</label>
+          <label class="check"><input type="checkbox" name="permission" value="yes" required> I took this photo and SNN may publish it with credit</label>
+        </div>
+        <p id="shot-status" role="status"></p>
+        <div class="shot-actions">
+          <button type="submit" class="shot-send">Send</button>
+          <button type="button" class="shot-cancel" id="shot-close">Close</button>
+        </div>
+        <p class="shot-fallback" id="shot-fallback" hidden><a class="shot-mail" id="shot-mail" href="${esc(shotMailto())}">Email it instead</a></p>
+      </form>
+    </dialog>
   </section>`;
 }
 
 function renderNav(prefix, { showArchive, archivePage }) {
   const sections = [
     ["top-stories", "Top Stories"],
-    ["deals", "SoCal Deals"],
     ["munchies", "Munchies"],
     ["picks", "Picks"],
+    ["deals", "SoCal Deals"],
   ];
   const links = sections.map(([id, label]) => {
     const href = archivePage ? `${prefix}#${id}` : `#${id}`;
@@ -518,11 +689,18 @@ function renderNav(prefix, { showArchive, archivePage }) {
 }
 
 function renderTicker(items) {
-  const spans = items.concat(items).map((item) => `<span>${esc(item)}</span>`).join("\n    ");
+  const link = (item, hidden) => {
+    const extra = hidden ? ` aria-hidden="true" tabindex="-1"` : "";
+    const external = /^https:\/\//.test(item.link) ? ` rel="noopener" target="_blank"` : "";
+    return `<a href="${esc(item.link)}"${external}${extra}>${esc(item.text)}</a>`;
+  };
+  const first = items.map((item) => link(item, false)).join("\n    ");
+  const copy = items.map((item) => link(item, true)).join("\n    ");
   return `<div class="ticker" aria-label="Headlines ticker">
   <div class="lbl">Today</div>
-  <div class="track" aria-hidden="true">
-    ${spans}
+  <div class="track">
+    ${first}
+    ${copy}
   </div>
 </div>`;
 }
@@ -565,17 +743,19 @@ ${partial("sprite.html")}
 
 <header class="mast"><div class="wrap">
   <a href="${esc(homeHref)}" aria-label="SNN home">${logo}</a>
-  <div class="tag">Daily cannabis news. <em>Mellow delivery.</em></div>
+  <div class="tag">${SITE.taglineHtml}</div>
   ${renderNav(prefix, { showArchive, archivePage })}
 </div></header>
 ${main}
 <footer>
   <div class="wrap">
-    ${partial("footer-cols.html")}
+    ${partial("footer-cols.html").replace("{{ABOUT}}", SITE.aboutHtml)}
     <p class="fine">${esc(fine)}</p>
   </div>
 </footer>
 ${partial("gate.js.html")}
+${partial("countdown.js.html")}
+${partial("submit.js.html")}
 </body>
 </html>
 `;
@@ -590,15 +770,15 @@ function renderEditionPage(edition, { prefix, canonicalPath, showArchive, potw }
   ${partial("notice.html")}
   ${renderTopStories(edition)}
   ${renderPicture(potw, prefix)}
-  ${renderDeals(edition)}
   ${renderFood(edition.foodDay)}
   ${renderMunchies(edition.munchies)}
   ${renderPicks(edition)}
+  ${renderDeals(edition)}
 </main>`;
   const fine = `Issue No. ${number} · ${edition.dateDisplay}. No trackers, no analytics, no external requests. Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. Wordmark is an original SNN design.`;
   return renderDocument({
     title,
-    description: edition.description,
+    description: SITE.meta,
     canonicalPath,
     prefix,
     topLeft,
@@ -629,7 +809,7 @@ function renderArchivePage(editions, { prefix, potwIgnored }) {
 </main>`;
   return renderDocument({
     title: "SNN — Stoner News Network · Archive",
-    description: "Past editions of SNN, a daily cannabis magazine for adults 21+ from BurnsChronik Studios.",
+    description: SITE.archive,
     canonicalPath: "/archive/",
     prefix,
     topLeft: `<span><strong>Archive</strong> · ${editions.length} editions</span>`,
@@ -813,6 +993,7 @@ function selfTest(editions, potw) {
 }
 
 function main() {
+  loadSite();
   const editions = loadEditions();
   const potw = loadPotw();
   if (process.argv.includes("--self-test")) {
