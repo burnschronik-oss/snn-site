@@ -1,0 +1,158 @@
+<script>
+(function(){
+  var openBtn = document.getElementById("shot-open");
+  var dialog = document.getElementById("shot-dialog");
+  var form = document.getElementById("shot-form");
+  if (!openBtn || !dialog || !form || !dialog.showModal) return;
+  var status = document.getElementById("shot-status");
+  var fallback = document.getElementById("shot-fallback");
+  var mail = document.getElementById("shot-mail");
+  var preview = document.getElementById("shot-preview");
+  var fileInput = form.querySelector("input[name=photo]");
+  var previewUrl = "";
+
+  openBtn.addEventListener("click", function(event){
+    event.preventDefault();
+    if (typeof dialog.showModal === "function") dialog.showModal();
+  });
+  document.getElementById("shot-close").addEventListener("click", function(){
+    dialog.close();
+  });
+
+  fileInput.addEventListener("change", function(){
+    if (previewUrl) URL.revokeObjectURL(previewUrl);
+    previewUrl = "";
+    var file = fileInput.files && fileInput.files[0];
+    if (!file) {
+      preview.hidden = true;
+      preview.removeAttribute("src");
+      return;
+    }
+    previewUrl = URL.createObjectURL(file);
+    preview.src = previewUrl;
+    preview.alt = "Preview of the photo you chose";
+    preview.hidden = false;
+  });
+
+  function mailtoHref(){
+    var body = [
+      "Name / credit: " + (form.credit.value || ""),
+      "City: " + (form.city.value || ""),
+      "Caption: " + (form.caption.value || ""),
+      "",
+      "I'm 21+, I took this photo, and SNN can publish it with credit.",
+      "",
+      "Please attach the photo in your email app."
+    ].join("\n");
+    return "mailto:snn@burnschronikstudios.com?subject=" + encodeURIComponent("SNN Picture of the Week") + "&body=" + encodeURIComponent(body);
+  }
+
+  function showFallback(message){
+    status.textContent = message;
+    status.className = "is-error";
+    mail.href = mailtoHref();
+    fallback.hidden = false;
+  }
+
+  function loadImage(file){
+    return new Promise(function(resolve, reject){
+      var url = URL.createObjectURL(file);
+      var img = new Image();
+      img.onload = function(){ URL.revokeObjectURL(url); resolve(img); };
+      img.onerror = function(){ URL.revokeObjectURL(url); reject(new Error("unreadable")); };
+      img.src = url;
+    });
+  }
+
+  function blobFromCanvas(canvas, quality){
+    return new Promise(function(resolve){
+      canvas.toBlob(function(blob){ resolve(blob); }, "image/jpeg", quality);
+    });
+  }
+
+  async function compress(file){
+    var maxEdge = 2000;
+    var quality = 0.85;
+    var img;
+    try {
+      img = await loadImage(file);
+    } catch (err) {
+      if (file.size <= 5 * 1024 * 1024) return file;
+      throw err;
+    }
+    var scale = Math.min(1, maxEdge / Math.max(img.width, img.height));
+    var canvas = document.createElement("canvas");
+    canvas.width = Math.max(1, Math.round(img.width * scale));
+    canvas.height = Math.max(1, Math.round(img.height * scale));
+    canvas.getContext("2d").drawImage(img, 0, 0, canvas.width, canvas.height);
+    var blob = await blobFromCanvas(canvas, quality);
+    if (blob && blob.size > 5 * 1024 * 1024) blob = await blobFromCanvas(canvas, 0.7);
+    if (blob && blob.size > 5 * 1024 * 1024) {
+      var smaller = Math.min(1600, maxEdge);
+      var scale2 = Math.min(1, smaller / Math.max(canvas.width, canvas.height));
+      var canvas2 = document.createElement("canvas");
+      canvas2.width = Math.max(1, Math.round(canvas.width * scale2));
+      canvas2.height = Math.max(1, Math.round(canvas.height * scale2));
+      canvas2.getContext("2d").drawImage(canvas, 0, 0, canvas2.width, canvas2.height);
+      blob = await blobFromCanvas(canvas2, 0.7);
+    }
+    if (!blob) throw new Error("compress");
+    if (blob.size > 5 * 1024 * 1024) throw new Error("large");
+    var name = (file.name || "shot").replace(/\.[^.]+$/, "") + ".jpg";
+    return new File([blob], name, { type: "image/jpeg" });
+  }
+
+  form.addEventListener("submit", async function(event){
+    event.preventDefault();
+    fallback.hidden = true;
+    status.className = "";
+    if (form.company && form.company.value) {
+      status.textContent = "Sent. Thanks for the shot.";
+      status.className = "is-ok";
+      return;
+    }
+    if (!form.age21.checked || !form.permission.checked) {
+      status.textContent = "Check both boxes before you send.";
+      status.className = "is-error";
+      return;
+    }
+    var file = fileInput.files && fileInput.files[0];
+    if (!file) {
+      status.textContent = "Choose a photo first.";
+      status.className = "is-error";
+      return;
+    }
+    var endpoint = (form.getAttribute("data-endpoint") || "").trim();
+    if (!endpoint) {
+      showFallback("Photo upload isn't switched on yet. Email the photo instead, and attach it in your mail app.");
+      return;
+    }
+    status.textContent = "Sending…";
+    var upload;
+    try {
+      upload = await compress(file);
+    } catch (err) {
+      showFallback("This browser couldn't shrink that photo. Email it instead and attach the picture in your mail app.");
+      return;
+    }
+    var data = new FormData();
+    data.append("photo", upload, upload.name || "shot.jpg");
+    data.append("credit", form.credit.value || "");
+    data.append("city", form.city.value || "");
+    data.append("caption", form.caption.value || "");
+    data.append("age21", "yes");
+    data.append("permission", "yes");
+    data.append("company", form.company.value || "");
+    try {
+      var response = await fetch(endpoint, { method: "POST", body: data, mode: "cors" });
+      if (!response.ok) throw new Error("status");
+      status.textContent = "Sent. Thanks — a person reads these.";
+      status.className = "is-ok";
+      form.querySelector(".shot-fields").hidden = true;
+      form.querySelector(".shot-actions").hidden = true;
+    } catch (err) {
+      showFallback("The send didn't go through. Email the photo instead, and attach it in your mail app.");
+    }
+  });
+})();
+</script>
