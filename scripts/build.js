@@ -362,6 +362,51 @@ function loadPotw() {
   return potw;
 }
 
+function formatMonth(value, where) {
+  if (typeof value !== "string" || !/^\d{4}-\d{2}$/.test(value)) fail(`${where} must be YYYY-MM`);
+  const month = Number(value.slice(5));
+  const year = Number(value.slice(0, 4));
+  if (month < 1 || month > 12) fail(`${where} is not a real month`);
+  return `${MONTHS[month - 1]} ${year}`;
+}
+
+function rejectPrices(value, where) {
+  if (typeof value === "string" && /\$\s*\d/.test(value)) fail(`${where} must not include a price`);
+  if (Array.isArray(value)) value.forEach((item, index) => rejectPrices(item, `${where}[${index}]`));
+  else if (value && typeof value === "object") {
+    for (const [key, item] of Object.entries(value)) rejectPrices(item, `${where}.${key}`);
+  }
+}
+
+function loadStrain() {
+  const where = "content/strain-of-the-month.json";
+  const strain = readJson(path.join(ROOT, where));
+  only(strain, ["month", "strain", "breeder", "lineage", "type", "flowering", "yield", "terpenes", "effect", "blurb", "ownerNote", "buy", "source", "image", "alt", "width", "height"], where);
+  formatMonth(strain.month, `${where}.month`);
+  ["strain", "breeder", "lineage", "type", "flowering", "yield", "terpenes", "effect", "blurb"].forEach((key) => str(strain, key, where));
+  only(strain.ownerNote, ["attribution", "text"], `${where}.ownerNote`);
+  str(strain.ownerNote, "attribution", `${where}.ownerNote`);
+  str(strain.ownerNote, "text", `${where}.ownerNote`);
+  link(strain.buy, `${where}.buy`);
+  link(strain.source, `${where}.source`);
+  if (strain.image) {
+    if (!/^images\/[A-Za-z0-9][A-Za-z0-9._-]*\.(webp|jpe?g)$/.test(strain.image)) {
+      fail(`${where}.image must be a local images/ file, not a remote URL`);
+    }
+    const src = path.join(ROOT, "assets", strain.image);
+    if (!fs.existsSync(src)) fail(`${where}.image does not match a file at assets/${strain.image}`);
+    const bytes = fs.statSync(src).size;
+    if (bytes > 300 * 1024) fail(`${where} image is ${bytes} bytes. Keep it under 300KB.`);
+    str(strain, "alt", where);
+    if (!Number.isInteger(strain.width) || strain.width < 1) fail(`${where}.width must be a positive integer`);
+    if (!Number.isInteger(strain.height) || strain.height < 1) fail(`${where}.height must be a positive integer`);
+    strain.src = src;
+    strain.bytes = bytes;
+  }
+  rejectPrices(strain, where);
+  return strain;
+}
+
 function esc(value) {
   return String(value)
     .replace(/&/g, "&amp;")
@@ -670,6 +715,42 @@ function renderPicture(potw, prefix) {
   </section>`;
 }
 
+function renderStrain(strain, prefix) {
+  const image = strain.image
+    ? `<figure class="strain-photo"><img src="${esc(prefix + strain.image)}" alt="${esc(strain.alt)}" width="${strain.width}" height="${strain.height}"></figure>`
+    : "";
+  const rows = [
+    ["Lineage", strain.lineage],
+    ["Type", strain.type],
+    ["Flowering", strain.flowering],
+    ["Yield", strain.yield],
+    ["Terpenes", strain.terpenes],
+    ["Effect", strain.effect],
+  ].map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${inline(value)}</dd></div>`).join("\n          ");
+  return `<section class="sec" id="strain" aria-labelledby="h-strain">
+    <div class="sec-h"><h2 id="h-strain">Strain of the Month</h2><p>Buyable genetics, one pick for the month, kept on every edition until the next one. Not a paid placement.</p></div>
+    <article class="strain">
+      <div class="strain-copy">
+        <p class="week">${esc(formatMonth(strain.month, "strain.month"))}</p>
+        <h3>${esc(strain.strain)}</h3>
+        <p class="strain-by">${esc(strain.breeder)}</p>
+        ${image}
+        <p>${inline(strain.blurb)}</p>
+        <aside class="owner-note">
+          <p class="who">${esc(strain.ownerNote.attribution)}</p>
+          <p>${inline(strain.ownerNote.text)}</p>
+        </aside>
+        <a class="strain-buy" href="${esc(strain.buy.href)}" rel="noopener" target="_blank">${esc(strain.buy.label)}</a>
+        <p class="strain-source">Source: ${extLink(strain.source.href, strain.source.label)}</p>
+        <p class="strain-law">For adults 21+. Check your state and local laws before buying seeds. California allows adults 21+ to grow up to six plants at home.</p>
+      </div>
+      <dl class="strain-specs">
+          ${rows}
+      </dl>
+    </article>
+  </section>`;
+}
+
 function renderNav(prefix, { showArchive, archivePage }) {
   const sections = [
     ["top-stories", "Top Stories"],
@@ -761,7 +842,7 @@ ${partial("submit.js.html")}
 `;
 }
 
-function renderEditionPage(edition, { prefix, canonicalPath, showArchive, potw }) {
+function renderEditionPage(edition, { prefix, canonicalPath, showArchive, potw, strain }) {
   const number = pad(edition.issue);
   const title = `SNN — Stoner News Network · Issue No. ${number} · ${edition.dateShort}`;
   const topLeft = `<span><strong>${esc(edition.weekday)}, ${esc(edition.dateDisplay)}</strong> · Issue No. ${number} · Reporting from ${esc(edition.location)}</span>`;
@@ -770,6 +851,7 @@ function renderEditionPage(edition, { prefix, canonicalPath, showArchive, potw }
   ${partial("notice.html")}
   ${renderTopStories(edition)}
   ${renderPicture(potw, prefix)}
+  ${renderStrain(strain, prefix)}
   ${renderFood(edition.foodDay)}
   ${renderMunchies(edition.munchies)}
   ${renderPicks(edition)}
@@ -834,7 +916,7 @@ function walk(dir) {
   return out;
 }
 
-function buildSite({ editions, potw, outDir }) {
+function buildSite({ editions, potw, strain, outDir }) {
   fs.rmSync(outDir, { recursive: true, force: true });
   fs.mkdirSync(outDir, { recursive: true });
   const showArchive = editions.length > 1;
@@ -845,6 +927,7 @@ function buildSite({ editions, potw, outDir }) {
     canonicalPath: `/editions/${latest.date}/`,
     showArchive,
     potw,
+    strain,
   }));
 
   for (const edition of editions) {
@@ -855,6 +938,7 @@ function buildSite({ editions, potw, outDir }) {
       canonicalPath: `/editions/${edition.date}/`,
       showArchive,
       potw,
+      strain,
     }));
   }
 
@@ -869,6 +953,11 @@ function buildSite({ editions, potw, outDir }) {
   const imageDest = path.join(outDir, potw.image);
   fs.mkdirSync(path.dirname(imageDest), { recursive: true });
   fs.copyFileSync(potw.src, imageDest);
+  if (strain.src) {
+    const strainDest = path.join(outDir, strain.image);
+    fs.mkdirSync(path.dirname(strainDest), { recursive: true });
+    fs.copyFileSync(strain.src, strainDest);
+  }
 
   fs.writeFileSync(path.join(outDir, "CNAME"), "snn.burnschronikstudios.com\n");
   fs.writeFileSync(path.join(outDir, ".nojekyll"), "");
@@ -965,7 +1054,7 @@ function assertLocalRefs(outDir, file, text) {
   }
 }
 
-function selfTest(editions, potw) {
+function selfTest(editions, potw, strain) {
   const copy = JSON.parse(JSON.stringify(editions[0]));
   copy.date = "2026-12-03";
   copy.issue = 2;
@@ -976,7 +1065,7 @@ function selfTest(editions, potw) {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), "snn-self-"));
   const outOne = fs.mkdtempSync(path.join(os.tmpdir(), "snn-one-"));
   try {
-    buildSite({ editions: [copy, editions[0]], potw, outDir: out });
+    buildSite({ editions: [copy, editions[0]], potw, strain, outDir: out });
     const home = fs.readFileSync(path.join(out, "index.html"), "utf8");
     if (!home.includes("Self-test headline for December 3")) fail("self-test: homepage was not the newer edition");
     const archive = fs.readFileSync(path.join(out, "archive", "index.html"), "utf8");
@@ -984,7 +1073,7 @@ function selfTest(editions, potw) {
     const older = fs.readFileSync(path.join(out, "editions", "2026-12-02", "index.html"), "utf8");
     if (!older.includes(">Archive<")) fail("self-test: older edition is missing Archive");
     if (!older.includes("Hemp Farmers to Congress")) fail("self-test: older edition lost its story");
-    buildSite({ editions: [editions[0]], potw, outDir: outOne });
+    buildSite({ editions: [editions[0]], potw, strain, outDir: outOne });
     console.log("self-test ok");
   } finally {
     fs.rmSync(out, { recursive: true, force: true });
@@ -996,12 +1085,13 @@ function main() {
   loadSite();
   const editions = loadEditions();
   const potw = loadPotw();
+  const strain = loadStrain();
   if (process.argv.includes("--self-test")) {
-    selfTest(editions, potw);
+    selfTest(editions, potw, strain);
     return;
   }
   const outDir = path.join(ROOT, "dist");
-  buildSite({ editions, potw, outDir });
+  buildSite({ editions, potw, strain, outDir });
   const archive = editions.length > 1 ? "archive page on" : "no archive link";
   console.log(`Built ${editions.length} edition(s) → dist/ (${archive})`);
   console.log(`Latest: ${editions[0].date} · picture week of ${potw.weekOf} · ${potw.bytes} bytes`);

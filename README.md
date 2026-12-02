@@ -102,6 +102,31 @@ A gap card, for a region you checked and could not verify, sets `"type": "gap"` 
 
 In prose fields (`headline`, `body`, `what`, `details`, `caveat`, `expires`, `license`, food and place notes, munchies and picks prose, and the picture caption), wrap a phrase in single asterisks for italics: `*Jimmy Kimmel Live*`. Do not put HTML in any field. Write an ampersand as `&`. The build escapes it.
 
+## Update Strain of the Month
+
+The pick is not part of the edition file. `content/strain-of-the-month.json` is rendered on the homepage and every edition page, just after Picture of the Week, until you replace it. Change it once a month, in its own commit.
+
+Leave `image` out unless the file is already in this repo under `assets/images/`. The build rejects a remote image address. Do not hotlink a shop photo. Do not put a price in any field. The page always adds this line, so you do not copy it into the file: adults 21+ should check state and local seed laws, and California allows adults 21+ to grow up to six plants at home.
+
+Fields:
+
+- `month`: `YYYY-MM`, such as `2026-12`
+- `strain`: the name readers see, such as `Dirty Unicorn (F)`
+- `breeder`
+- `lineage`: the cross, in your own words or the breeder's formula, not a pasted product description
+- `type`: photoperiod or auto, and indica, sativa, or hybrid
+- `flowering`: indoor days and outdoor finish when the source gives them
+- `yield`: a short phrase such as `Medium-high`. No numbers that are prices
+- `terpenes`
+- `effect`: what the breeder says the smoke is like. Attribute it to the breeder. No medical claims
+- `blurb`: a short original summary of how the plant grows. Do not paste the shop's paragraph
+- `ownerNote.attribution` and `ownerNote.text`
+- `buy.href`: `https` page where an adult can buy the seeds. `buy.label`: the button text, such as `See packs at North Atlantic Seed`
+- `source.href` and `source.label`: the page the facts came from. It can be the same URL as `buy`
+- `image`, `alt`, `width`, `height`: optional. `image` is a path like `images/dirty-unicorn.webp`, and the file lives at `assets/images/dirty-unicorn.webp`, under 300KB
+
+December 2026 is Dirty Unicorn (F) by Dirty Bird Genetics, from the North Atlantic Seed Co. product page.
+
 ## Update Picture of the Week
 
 The photo is not part of the edition file. `content/picture-of-the-week.json` is rendered onto the homepage and every edition page until you change it. Update it once a week, in its own commit, not inside an edition commit.
