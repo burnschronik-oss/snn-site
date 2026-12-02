@@ -1,4 +1,4 @@
 {
   "schedule": "mwf",
-  "submitEndpoint": ""
+  "submitEndpoint": "https://snn-submit.burnschronik.workers.dev"
 }
