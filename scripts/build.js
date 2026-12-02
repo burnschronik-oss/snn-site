@@ -1,0 +1,834 @@
+#!/usr/bin/env node
+"use strict";
+
+/*
+ * SNN static-site generator. Node built-ins only, so the GitHub Action
+ * does not install packages or call a paid service.
+ *
+ *   node scripts/build.js            write ./dist
+ *   node scripts/build.js --self-test
+ */
+
+const fs = require("fs");
+const os = require("os");
+const path = require("path");
+
+const ROOT = path.resolve(__dirname, "..");
+const ORIGIN = "https://snn.burnschronikstudios.com";
+const WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const CATEGORIES = ["fed", "state", "biz", "sci", "cult"];
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+
+function fail(message) {
+  const err = new Error(message);
+  err.snn = true;
+  throw err;
+}
+
+function readJson(file) {
+  let data;
+  try {
+    data = JSON.parse(fs.readFileSync(file, "utf8"));
+  } catch (err) {
+    fail(`Could not parse ${path.relative(ROOT, file)}: ${err.message}`);
+  }
+  return data;
+}
+
+function only(obj, keys, where) {
+  if (!obj || typeof obj !== "object" || Array.isArray(obj)) fail(`${where} must be an object`);
+  for (const key of Object.keys(obj)) {
+    if (!keys.includes(key)) fail(`${where}.${key} is not a field this build understands`);
+  }
+}
+
+function str(obj, key, where) {
+  const value = obj[key];
+  if (typeof value !== "string" || !value.trim()) fail(`${where}.${key} must be a non-empty string`);
+  return value;
+}
+
+function optionalStr(obj, key, where) {
+  if (obj[key] === undefined) return;
+  str(obj, key, where);
+}
+
+function parseIso(value, where) {
+  if (typeof value !== "string" || !ISO_DATE.test(value)) fail(`${where} must be YYYY-MM-DD`);
+  const [year, month, day] = value.split("-").map(Number);
+  const date = new Date(Date.UTC(year, month - 1, day));
+  if (date.getUTCFullYear() !== year || date.getUTCMonth() !== month - 1 || date.getUTCDate() !== day) {
+    fail(`${where} is not a real calendar date`);
+  }
+  return date;
+}
+
+function formatLong(iso) {
+  const [year, month, day] = iso.split("-").map(Number);
+  return `${MONTHS[month - 1]} ${day}, ${year}`;
+}
+
+function httpsUrl(value, where) {
+  let url;
+  try {
+    url = new URL(value);
+  } catch {
+    fail(`${where} must be an https URL`);
+  }
+  if (url.protocol !== "https:") fail(`${where} must be an https URL`);
+  return value;
+}
+
+function link(obj, where) {
+  only(obj, ["href", "label"], where);
+  httpsUrl(str(obj, "href", where), `${where}.href`);
+  str(obj, "label", where);
+}
+
+function alsoLink(obj, where) {
+  if (!obj) return;
+  only(obj, ["prefix", "href", "label"], where);
+  httpsUrl(str(obj, "href", where), `${where}.href`);
+  str(obj, "label", where);
+  optionalStr(obj, "prefix", where);
+}
+
+function story(obj, where, { clock = false } = {}) {
+  const keys = ["category", "categoryClass", "source", "published", "headline", "body", "link", "also"];
+  if (clock) keys.push("clock");
+  only(obj, keys, where);
+  str(obj, "category", where);
+  const categoryClass = str(obj, "categoryClass", where);
+  if (!CATEGORIES.includes(categoryClass)) {
+    fail(`${where}.categoryClass must be one of: ${CATEGORIES.join(", ")}`);
+  }
+  str(obj, "source", where);
+  str(obj, "published", where);
+  str(obj, "headline", where);
+  str(obj, "body", where);
+  link(obj.link, `${where}.link`);
+  alsoLink(obj.also, `${where}.also`);
+  if (clock && obj.clock) {
+    only(obj.clock, ["n", "text"], `${where}.clock`);
+    if (typeof obj.clock.n !== "string" && typeof obj.clock.n !== "number") fail(`${where}.clock.n is required`);
+    if (!String(obj.clock.n).trim()) fail(`${where}.clock.n is required`);
+    str(obj.clock, "text", `${where}.clock`);
+  }
+}
+
+function validateEdition(edition, fileName) {
+  const where = `content/editions/${fileName}`;
+  only(edition, ["date", "issue", "weekday", "dateDisplay", "dateShort", "location", "description", "ticker", "topStories", "deals", "foodDay", "munchies", "picks"], where);
+  const date = parseIso(edition.date, `${where}.date`);
+  if (fileName !== `${edition.date}.json`) fail(`${where} must be named ${edition.date}.json`);
+  if (!Number.isInteger(edition.issue) || edition.issue < 1) fail(`${where}.issue must be an integer starting at 1`);
+  const weekday = WEEKDAYS[date.getUTCDay()];
+  if (edition.weekday !== weekday) fail(`${where}.weekday must be ${weekday} to match ${edition.date}`);
+  if (edition.dateDisplay !== formatLong(edition.date)) {
+    fail(`${where}.dateDisplay must be "${formatLong(edition.date)}"`);
+  }
+  str(edition, "dateShort", where);
+  str(edition, "location", where);
+  str(edition, "description", where);
+  if (!Array.isArray(edition.ticker) || edition.ticker.length < 1) fail(`${where}.ticker must list at least one headline`);
+  edition.ticker.forEach((item, index) => {
+    if (typeof item !== "string" || !item.trim()) fail(`${where}.ticker[${index}] must be a non-empty string`);
+  });
+
+  const top = edition.topStories;
+  only(top, ["intro", "lead", "secondary", "more", "calendar"], `${where}.topStories`);
+  str(top, "intro", `${where}.topStories`);
+  story(top.lead, `${where}.topStories.lead`, { clock: true });
+  if (!Array.isArray(top.secondary)) fail(`${where}.topStories.secondary must be an array`);
+  top.secondary.forEach((item, index) => story(item, `${where}.topStories.secondary[${index}]`));
+  if (!Array.isArray(top.more)) fail(`${where}.topStories.more must be an array`);
+  top.more.forEach((item, index) => story(item, `${where}.topStories.more[${index}]`));
+  if (!Array.isArray(top.calendar)) fail(`${where}.topStories.calendar must be an array`);
+  top.calendar.forEach((item, index) => {
+    const at = `${where}.topStories.calendar[${index}]`;
+    only(item, ["datetime", "label", "text", "link"], at);
+    parseIso(item.datetime, `${at}.datetime`);
+    str(item, "label", at);
+    str(item, "text", at);
+    link(item.link, `${at}.link`);
+  });
+
+  const deals = edition.deals;
+  only(deals, ["intro", "items"], `${where}.deals`);
+  str(deals, "intro", `${where}.deals`);
+  if (!Array.isArray(deals.items) || deals.items.length < 1) fail(`${where}.deals.items must list at least one deal`);
+  deals.items.forEach((item, index) => validateDeal(item, `${where}.deals.items[${index}]`));
+
+  validateFood(edition.foodDay, `${where}.foodDay`);
+  validateMunchies(edition.munchies, `${where}.munchies`);
+  validatePicks(edition.picks, `${where}.picks`);
+}
+
+function validateDeal(item, where) {
+  if (item.type === "gap") {
+    only(item, ["type", "region", "name", "where", "body", "note"], where);
+    ["region", "name", "where", "body", "note"].forEach((key) => str(item, key, where));
+    return;
+  }
+  if (item.type !== undefined && item.type !== "deal") fail(`${where}.type must be "deal" or "gap"`);
+  only(item, ["type", "region", "name", "where", "what", "details", "caveat", "expires", "license", "licenseStatus", "checked", "link"], where);
+  ["region", "name", "where", "what", "license", "checked"].forEach((key) => str(item, key, where));
+  ["details", "caveat", "expires", "licenseStatus"].forEach((key) => optionalStr(item, key, where));
+  link(item.link, `${where}.link`);
+}
+
+function validateFood(food, where) {
+  only(food, ["intro", "datetime", "dateLabel", "weekday", "category", "categoryClass", "title", "body", "source", "also", "place"], where);
+  str(food, "intro", where);
+  const date = parseIso(food.datetime, `${where}.datetime`);
+  str(food, "dateLabel", where);
+  const weekday = WEEKDAYS[date.getUTCDay()];
+  if (food.weekday !== weekday) fail(`${where}.weekday must be ${weekday} to match ${food.datetime}`);
+  str(food, "category", where);
+  if (!CATEGORIES.includes(food.categoryClass)) fail(`${where}.categoryClass must be one of: ${CATEGORIES.join(", ")}`);
+  str(food, "title", where);
+  str(food, "body", where);
+  link(food.source, `${where}.source`);
+  alsoLink(food.also, `${where}.also`);
+  const place = food.place;
+  only(place, ["area", "name", "address", "hours", "note", "link"], `${where}.place`);
+  ["area", "name", "address", "hours", "note"].forEach((key) => str(place, key, `${where}.place`));
+  link(place.link, `${where}.place.link`);
+}
+
+function validateMunchies(mun, where) {
+  only(mun, ["intro", "places", "driveLead", "driveRest"], where);
+  str(mun, "intro", where);
+  str(mun, "driveLead", where);
+  str(mun, "driveRest", where);
+  if (!Array.isArray(mun.places) || mun.places.length < 1) fail(`${where}.places must list at least one place`);
+  mun.places.forEach((place, index) => {
+    const at = `${where}.places[${index}]`;
+    only(place, ["area", "name", "address", "hours", "body", "link"], at);
+    ["area", "name", "address", "hours", "body"].forEach((key) => str(place, key, at));
+    link(place.link, `${at}.link`);
+  });
+}
+
+function validatePicks(picks, where) {
+  only(picks, ["intro", "items"], where);
+  str(picks, "intro", where);
+  if (!Array.isArray(picks.items) || picks.items.length < 1) fail(`${where}.items must list at least one pick`);
+  picks.items.forEach((item, index) => {
+    const at = `${where}.items[${index}]`;
+    only(item, ["kind", "title", "body", "link", "also"], at);
+    ["kind", "title", "body"].forEach((key) => str(item, key, at));
+    link(item.link, `${at}.link`);
+    alsoLink(item.also, `${at}.also`);
+  });
+}
+
+function loadEditions() {
+  const dir = path.join(ROOT, "content", "editions");
+  if (!fs.existsSync(dir)) fail("Missing content/editions/");
+  const files = fs.readdirSync(dir).filter((name) => name.endsWith(".json")).sort();
+  if (!files.length) fail("content/editions/ has no edition JSON files");
+  const editions = files.map((name) => {
+    const edition = readJson(path.join(dir, name));
+    validateEdition(edition, name);
+    return edition;
+  });
+  const dates = new Set();
+  const issues = new Set();
+  for (const edition of editions) {
+    if (dates.has(edition.date)) fail(`Two editions share the date ${edition.date}`);
+    if (issues.has(edition.issue)) fail(`Two editions share issue number ${edition.issue}`);
+    dates.add(edition.date);
+    issues.add(edition.issue);
+  }
+  editions.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  return editions;
+}
+
+function loadPotw() {
+  const where = "content/picture-of-the-week.json";
+  const potw = readJson(path.join(ROOT, where));
+  only(potw, ["image", "alt", "title", "caption", "photographer", "photographerUrl", "sourceName", "sourceUrl", "license", "licenseUrl", "weekOf", "width", "height"], where);
+  const image = str(potw, "image", where);
+  if (!/^images\/[A-Za-z0-9][A-Za-z0-9._-]*\.(webp|jpe?g)$/.test(image)) {
+    fail(`${where}.image must look like images/photo.webp or images/photo.jpg`);
+  }
+  const src = path.join(ROOT, "assets", image);
+  if (!fs.existsSync(src)) fail(`${where}.image does not match a file at assets/${image}`);
+  const bytes = fs.statSync(src).size;
+  if (bytes > 300 * 1024) fail(`${where} image is ${bytes} bytes. Keep it under 300KB.`);
+  ["alt", "title", "caption", "photographer", "sourceName", "license"].forEach((key) => str(potw, key, where));
+  httpsUrl(str(potw, "sourceUrl", where), `${where}.sourceUrl`);
+  httpsUrl(str(potw, "licenseUrl", where), `${where}.licenseUrl`);
+  if (potw.photographerUrl) httpsUrl(potw.photographerUrl, `${where}.photographerUrl`);
+  parseIso(potw.weekOf, `${where}.weekOf`);
+  if (!Number.isInteger(potw.width) || potw.width < 1) fail(`${where}.width must be a positive integer`);
+  if (!Number.isInteger(potw.height) || potw.height < 1) fail(`${where}.height must be a positive integer`);
+  potw.bytes = bytes;
+  potw.src = src;
+  return potw;
+}
+
+function esc(value) {
+  return String(value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function inline(value) {
+  const text = String(value);
+  const re = /\*([^*]+)\*/g;
+  let out = "";
+  let last = 0;
+  let match;
+  while ((match = re.exec(text))) {
+    out += esc(text.slice(last, match.index));
+    out += `<em>${esc(match[1])}</em>`;
+    last = match.index + match[0].length;
+  }
+  out += esc(text.slice(last));
+  return out;
+}
+
+function paragraphs(value) {
+  return String(value)
+    .split(/\n\n+/)
+    .map((part) => part.trim())
+    .filter(Boolean)
+    .map((part) => `<p>${inline(part)}</p>`)
+    .join("\n        ");
+}
+
+function extLink(href, label, className) {
+  const cls = className ? ` class="${className}"` : "";
+  return `<a${cls} href="${esc(href)}" rel="noopener" target="_blank">${esc(label)}</a>`;
+}
+
+function alsoHtml(also, { lead = false } = {}) {
+  if (!also) return "";
+  const prefix = also.prefix ? ` ${also.prefix}` : "";
+  const style = lead ? ` style="color:#d6d2c3"` : "";
+  return `<span class="src2"> ·${prefix} <a href="${esc(also.href)}" rel="noopener" target="_blank"${style}>${esc(also.label)}</a></span>`;
+}
+
+function pad(issue) {
+  return String(issue).padStart(3, "0");
+}
+
+function partial(name) {
+  return fs.readFileSync(path.join(__dirname, "partials", name), "utf8").trim();
+}
+
+function renderStory(storyItem, isLead) {
+  const clock = isLead && storyItem.clock
+    ? `\n        <div class="clock" aria-label="Countdown"><span class="n">${esc(storyItem.clock.n)}</span><span class="t">${esc(storyItem.clock.text)}</span></div>`
+    : "";
+  const extra = alsoHtml(storyItem.also, { lead: isLead });
+  return `<article class="${isLead ? "story big" : "card story"}">
+        <span class="cat ${esc(storyItem.categoryClass)}">${esc(storyItem.category)}</span>
+        <p class="meta"><b>${esc(storyItem.source)}</b> · ${esc(storyItem.published)}</p>
+        <h3>${inline(storyItem.headline)}</h3>
+        ${paragraphs(storyItem.body)}
+        ${extLink(storyItem.link.href, storyItem.link.label, "src")}
+        ${extra}${clock}
+      </article>`;
+}
+
+function renderCalendar(items) {
+  if (!items.length) return "";
+  const lis = items.map((item) => `<li><time datetime="${esc(item.datetime)}">${esc(item.label)}</time><span>${inline(item.text)} ${extLink(item.link.href, item.link.label)}</span></li>`).join("\n        ");
+  return `<aside class="cal" aria-labelledby="cal-h">
+      <h3 id="cal-h">Mark Your Calendar</h3>
+      <ul>
+        ${lis}
+      </ul>
+    </aside>`;
+}
+
+function renderTopStories(edition) {
+  const top = edition.topStories;
+  const stack = top.secondary.length
+    ? `<div class="stack">\n        ${top.secondary.map((item) => renderStory(item, false)).join("\n        ")}\n      </div>`
+    : "";
+  const more = top.more.length
+    ? `<div class="grid3">\n      ${top.more.map((item) => renderStory(item, false)).join("\n      ")}\n    </div>`
+    : "";
+  return `<section class="sec" id="top-stories" aria-labelledby="h-top">
+    <div class="sec-h"><h2 id="h-top">Top Stories</h2><p>${esc(top.intro)}</p></div>
+    <div class="lead">
+      ${renderStory(top.lead, true)}
+      ${stack}
+    </div>
+    ${more}
+    ${renderCalendar(top.calendar)}
+  </section>`;
+}
+
+function renderDeal(item) {
+  if (item.type === "gap") {
+    return `<article class="card deal gapcard">
+        <span class="rg">${esc(item.region)}</span>
+        <h3>${esc(item.name)}</h3>
+        <p class="where">${esc(item.where)}</p>
+        <p>${inline(item.body)}</p>
+        <p class="where">${esc(item.note)}</p>
+      </article>`;
+  }
+  const details = item.details ? `\n          <small>${inline(item.details)}</small>` : "";
+  const caveat = item.caveat ? `\n        <p class="caveat">${inline(item.caveat)}</p>` : "";
+  const expires = item.expires ? `\n          <dt>Expires</dt><dd>${inline(item.expires)}</dd>` : "";
+  const status = item.licenseStatus || "DCC: Active";
+  return `<article class="card deal">
+        <span class="rg">${esc(item.region)}</span>
+        <h3>${esc(item.name)}</h3>
+        <p class="where">${esc(item.where)}</p>
+        <p class="what">${inline(item.what)}${details}</p>${caveat}
+        <dl>${expires}
+          <dt>License</dt><dd><span class="ok">${esc(status)}</span> ${inline(item.license)}</dd>
+        </dl>
+        <div class="foot"><span class="chk">${esc(item.checked)}</span>${extLink(item.link.href, item.link.label, "src")}</div>
+      </article>`;
+}
+
+function renderDeals(edition) {
+  return `<section class="sec" id="deals" aria-labelledby="h-deals">
+    <div class="sec-h"><h2 id="h-deals">SoCal Deals</h2><p>${esc(edition.deals.intro)}</p></div>
+    <div class="grid3">
+      ${edition.deals.items.map(renderDeal).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderFood(food) {
+  const extra = food.also ? ` ${alsoHtml(food.also)}` : "";
+  return `<section class="sec" id="food-day" aria-labelledby="h-food">
+    <div class="sec-h"><h2 id="h-food">National Food Day</h2><p>${esc(food.intro)}</p></div>
+    <article class="foodday">
+      <div class="foodday-when">
+        <time datetime="${esc(food.datetime)}">${esc(food.dateLabel)}</time>
+        <span>${esc(food.weekday)}</span>
+      </div>
+      <div class="foodday-main">
+        <span class="cat ${esc(food.categoryClass)}">${esc(food.category)}</span>
+        <h3>${esc(food.title)}</h3>
+        ${paragraphs(food.body)}
+        <p class="meta"><b>Source:</b> ${extLink(food.source.href, food.source.label, "src")}${extra}</p>
+      </div>
+      <div class="foodday-place">
+        <span class="area">${esc(food.place.area)}</span>
+        <h3>${esc(food.place.name)}</h3>
+        <p class="addr">${esc(food.place.address)}</p>
+        <p class="hrs">${esc(food.place.hours)}</p>
+        <p>${inline(food.place.note)}</p>
+        ${extLink(food.place.link.href, food.place.link.label, "src")}
+      </div>
+    </article>
+  </section>`;
+}
+
+function renderMunchies(mun) {
+  const cards = mun.places.map((place) => `<article class="card">
+        <span class="area">${esc(place.area)}</span>
+        <h3>${esc(place.name)}</h3>
+        <p class="addr">${esc(place.address)}</p>
+        <p class="hrs">${esc(place.hours)}</p>
+        <p>${inline(place.body)}</p>
+        ${extLink(place.link.href, place.link.label, "src")}
+      </article>`).join("\n      ");
+  return `<section class="sec" id="munchies" aria-labelledby="h-mun">
+    <div class="sec-h"><h2 id="h-mun">Munchies</h2><p>${esc(mun.intro)}</p></div>
+    <div class="mun">
+      ${cards}
+    </div>
+    <p class="dd"><b>${esc(mun.driveLead)}</b> ${esc(mun.driveRest)}</p>
+  </section>`;
+}
+
+function renderPick(item) {
+  const extra = item.also ? `\n        ${alsoHtml(item.also)}` : "";
+  return `<article class="card pick">
+        <span class="kind">${esc(item.kind)}</span>
+        <h3>${inline(item.title)}</h3>
+        ${paragraphs(item.body)}
+        ${extLink(item.link.href, item.link.label, "src")}${extra}
+      </article>`;
+}
+
+function renderPicks(edition) {
+  return `<section class="sec" id="picks" aria-labelledby="h-picks">
+    <div class="sec-h"><h2 id="h-picks">Picks</h2><p>${esc(edition.picks.intro)}</p></div>
+    <div class="grid3">
+      ${edition.picks.items.map(renderPick).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderPicture(potw, prefix) {
+  const who = potw.photographerUrl
+    ? extLink(potw.photographerUrl, potw.photographer)
+    : esc(potw.photographer);
+  const credit = `Photo by ${who} · ${extLink(potw.sourceUrl, potw.sourceName)} · ${extLink(potw.licenseUrl, potw.license)}`;
+  return `<section class="sec" id="picture" aria-labelledby="h-pic">
+    <div class="sec-h"><h2 id="h-pic">Picture of the Week</h2><p>A photograph for the week, shown on every edition until the next one. Not a paid placement.</p></div>
+    <div class="potw">
+      <figure class="potw-photo">
+        <img src="${esc(prefix + potw.image)}" alt="${esc(potw.alt)}" width="${potw.width}" height="${potw.height}">
+        <figcaption>${credit}</figcaption>
+      </figure>
+      <div class="potw-copy">
+        <p class="week">Week of ${esc(formatLong(potw.weekOf))}</p>
+        <h3>${inline(potw.title)}</h3>
+        <p>${inline(potw.caption)}</p>
+      </div>
+      <aside class="submit-shot" aria-labelledby="submit-h">
+        <h3 id="submit-h">Submit your shot</h3>
+        <p>Email a photo for a future Picture of the Week. No upload form.</p>
+        <ul>
+          <li>You must be 21 or older.</li>
+          <li>The photo must be your own.</li>
+          <li>Submitting gives SNN permission to publish it with credit.</li>
+          <li>No identifiable people without their consent.</li>
+          <li>Nothing illegal under California law.</li>
+        </ul>
+        <a class="src" href="mailto:snn@burnschronikstudios.com?subject=SNN%20Picture%20of%20the%20Week">Email your shot →</a>
+      </aside>
+    </div>
+  </section>`;
+}
+
+function renderNav(prefix, { showArchive, archivePage }) {
+  const sections = [
+    ["top-stories", "Top Stories"],
+    ["deals", "SoCal Deals"],
+    ["munchies", "Munchies"],
+    ["picks", "Picks"],
+  ];
+  const links = sections.map(([id, label]) => {
+    const href = archivePage ? `${prefix}#${id}` : `#${id}`;
+    return `<a href="${href}">${label}</a>`;
+  });
+  if (showArchive) {
+    const href = archivePage ? "#top" : `${prefix}archive/`;
+    links.push(`<a href="${href}">Archive</a>`);
+  }
+  return `<nav class="main" aria-label="Sections">\n    ${links.join("\n    ")}\n  </nav>`;
+}
+
+function renderTicker(items) {
+  const spans = items.concat(items).map((item) => `<span>${esc(item)}</span>`).join("\n    ");
+  return `<div class="ticker" aria-label="Headlines ticker">
+  <div class="lbl">Today</div>
+  <div class="track" aria-hidden="true">
+    ${spans}
+  </div>
+</div>`;
+}
+
+function renderDocument({ title, description, canonicalPath, prefix, topLeft, main, showArchive, archivePage, fine }) {
+  const homeHref = archivePage ? prefix : "#top";
+  const logo = `<svg class="logo" viewBox="0 0 296 76" role="img" aria-label="SNN – Stoner News Network"><use href="#snn-logo"/></svg>`;
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}">
+<link rel="canonical" href="${esc(ORIGIN + canonicalPath)}">
+<link rel="stylesheet" href="${esc(prefix)}css/style.css">
+<noscript><style>#gate{display:none}</style></noscript>
+</head>
+<body>
+${partial("sprite.html")}
+
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-h">
+  <div class="box">
+    ${logo}
+    <h2 id="gate-h">Adults 21+ only</h2>
+    <p class="ask">SNN covers cannabis news, culture and legal California retail. You must be 21 or older to enter.</p>
+    <p class="no">Come back when you're 21. Stay safe out there.</p>
+    <div class="btns">
+      <button class="btn" id="yes" type="button">I'm 21 or older</button>
+      <button class="btn alt" id="no" type="button">I'm under 21</button>
+    </div>
+    <small>Information only. Not medical advice. We don't sell cannabis.</small>
+  </div>
+</div>
+
+<div class="topstrip"><div class="wrap">
+  ${topLeft}
+  <span><span class="pill21">21+</span> Adults only · Please consume responsibly</span>
+</div></div>
+
+<header class="mast"><div class="wrap">
+  <a href="${esc(homeHref)}" aria-label="SNN home">${logo}</a>
+  <div class="tag">Daily cannabis news. <em>Mellow delivery.</em></div>
+  ${renderNav(prefix, { showArchive, archivePage })}
+</div></header>
+${main}
+<footer>
+  <div class="wrap">
+    ${partial("footer-cols.html")}
+    <p class="fine">${esc(fine)}</p>
+  </div>
+</footer>
+${partial("gate.js.html")}
+</body>
+</html>
+`;
+}
+
+function renderEditionPage(edition, { prefix, canonicalPath, showArchive, potw }) {
+  const number = pad(edition.issue);
+  const title = `SNN — Stoner News Network · Issue No. ${number} · ${edition.dateShort}`;
+  const topLeft = `<span><strong>${esc(edition.weekday)}, ${esc(edition.dateDisplay)}</strong> · Issue No. ${number} · Reporting from ${esc(edition.location)}</span>`;
+  const main = `${renderTicker(edition.ticker)}
+<main id="top" class="wrap">
+  ${partial("notice.html")}
+  ${renderTopStories(edition)}
+  ${renderPicture(potw, prefix)}
+  ${renderDeals(edition)}
+  ${renderFood(edition.foodDay)}
+  ${renderMunchies(edition.munchies)}
+  ${renderPicks(edition)}
+</main>`;
+  const fine = `Issue No. ${number} · ${edition.dateDisplay}. No trackers, no analytics, no external requests. Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. Wordmark is an original SNN design.`;
+  return renderDocument({
+    title,
+    description: edition.description,
+    canonicalPath,
+    prefix,
+    topLeft,
+    main,
+    showArchive,
+    archivePage: false,
+    fine,
+  });
+}
+
+function renderArchivePage(editions, { prefix, potwIgnored }) {
+  void potwIgnored;
+  const latest = editions[0];
+  const items = editions.map((edition) => `<li><a href="${prefix}editions/${edition.date}/">
+        <time datetime="${esc(edition.date)}">${esc(edition.weekday)}, ${esc(edition.dateDisplay)}</time>
+        <span class="issue">Issue No. ${pad(edition.issue)}</span>
+        <span class="hed">${esc(edition.topStories.lead.headline)}</span>
+      </a></li>`).join("\n      ");
+  const main = `${renderTicker(latest.ticker)}
+<main id="top" class="wrap">
+  ${partial("notice.html")}
+  <section class="sec" aria-labelledby="h-arch">
+    <div class="sec-h"><h2 id="h-arch">Archive</h2><p>Every edition of SNN, newest first.</p></div>
+    <ul class="archive-list">
+      ${items}
+    </ul>
+  </section>
+</main>`;
+  return renderDocument({
+    title: "SNN — Stoner News Network · Archive",
+    description: "Past editions of SNN, a daily cannabis magazine for adults 21+ from BurnsChronik Studios.",
+    canonicalPath: "/archive/",
+    prefix,
+    topLeft: `<span><strong>Archive</strong> · ${editions.length} editions</span>`,
+    main,
+    showArchive: true,
+    archivePage: true,
+    fine: "No trackers, no analytics, no external requests. Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. Wordmark is an original SNN design.",
+  });
+}
+
+function copyDir(src, dest) {
+  fs.cpSync(src, dest, { recursive: true });
+}
+
+function walk(dir) {
+  const out = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) out.push(...walk(full));
+    else out.push(full);
+  }
+  return out;
+}
+
+function buildSite({ editions, potw, outDir }) {
+  fs.rmSync(outDir, { recursive: true, force: true });
+  fs.mkdirSync(outDir, { recursive: true });
+  const showArchive = editions.length > 1;
+  const latest = editions[0];
+
+  fs.writeFileSync(path.join(outDir, "index.html"), renderEditionPage(latest, {
+    prefix: "",
+    canonicalPath: `/editions/${latest.date}/`,
+    showArchive,
+    potw,
+  }));
+
+  for (const edition of editions) {
+    const dir = path.join(outDir, "editions", edition.date);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, "index.html"), renderEditionPage(edition, {
+      prefix: "../../",
+      canonicalPath: `/editions/${edition.date}/`,
+      showArchive,
+      potw,
+    }));
+  }
+
+  if (showArchive) {
+    const dir = path.join(outDir, "archive");
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, "index.html"), renderArchivePage(editions, { prefix: "../" }));
+  }
+
+  copyDir(path.join(ROOT, "assets", "css"), path.join(outDir, "css"));
+  copyDir(path.join(ROOT, "assets", "fonts"), path.join(outDir, "fonts"));
+  const imageDest = path.join(outDir, potw.image);
+  fs.mkdirSync(path.dirname(imageDest), { recursive: true });
+  fs.copyFileSync(potw.src, imageDest);
+
+  fs.writeFileSync(path.join(outDir, "CNAME"), "snn.burnschronikstudios.com\n");
+  fs.writeFileSync(path.join(outDir, ".nojekyll"), "");
+  fs.writeFileSync(path.join(outDir, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);
+  const urls = ["/", ...editions.map((edition) => `/editions/${edition.date}/`)];
+  if (showArchive) urls.push("/archive/");
+  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((url) => `  <url><loc>${ORIGIN}${url}</loc></url>`).join("\n")}\n</urlset>\n`;
+  fs.writeFileSync(path.join(outDir, "sitemap.xml"), sitemap);
+
+  assertOutput(outDir, editions, potw);
+  return outDir;
+}
+
+function assertOutput(outDir, editions, potw) {
+  const files = walk(outDir);
+  const rel = (file) => path.relative(outDir, file);
+  if (files.some((file) => rel(file).startsWith("notes"))) fail("notes/ was copied into the published site");
+  const cname = fs.readFileSync(path.join(outDir, "CNAME"), "utf8").trim();
+  if (cname !== "snn.burnschronikstudios.com") fail("CNAME is missing or wrong");
+  if (!fs.existsSync(path.join(outDir, ".nojekyll"))) fail(".nojekyll is missing");
+  const robots = fs.readFileSync(path.join(outDir, "robots.txt"), "utf8");
+  if (!/User-agent:\s*\*/.test(robots) || !/Allow:\s*\//.test(robots)) fail("robots.txt must allow crawlers");
+
+  const htmlFiles = files.filter((file) => file.endsWith(".html"));
+  for (const file of htmlFiles) {
+    const text = fs.readFileSync(file, "utf8");
+    const name = rel(file);
+    if (/noindex/i.test(text)) fail(`${name} still contains noindex`);
+    if (/preview-bar|>PREVIEW</.test(text)) fail(`${name} still contains the preview banner`);
+    if (/<script[^>]+src=/i.test(text)) fail(`${name} loads an external script`);
+    if (/<link[^>]*rel=["']stylesheet["'][^>]*href=["']https?:/i.test(text)) fail(`${name} loads an external stylesheet`);
+    if (/<img[^>]+src=["']https?:/i.test(text)) fail(`${name} loads an external image`);
+    if (/<iframe/i.test(text)) fail(`${name} contains an iframe`);
+    if (/url\(\s*['"]?https?:/i.test(text)) fail(`${name} has a remote url()`);
+    if (!text.includes('id="gate"')) fail(`${name} is missing the 21+ gate`);
+    if (!text.includes("mailto:snn@burnschronikstudios.com")) fail(`${name} is missing the studio email`);
+    assertLocalRefs(outDir, file, text);
+  }
+
+  const css = fs.readFileSync(path.join(outDir, "css", "style.css"), "utf8");
+  if (/url\(\s*['"]?https?:/i.test(css) || /@import/i.test(css)) fail("css/style.css requests a remote asset");
+  for (const match of css.matchAll(/url\(([^)]+)\)/g)) {
+    const raw = match[1].trim().replace(/^['"]|['"]$/g, "");
+    if (raw.startsWith("data:")) continue;
+    const target = path.resolve(path.join(outDir, "css"), raw);
+    if (!target.startsWith(outDir + path.sep) || !fs.existsSync(target)) fail(`css references a missing file: ${raw}`);
+  }
+
+  const home = fs.readFileSync(path.join(outDir, "index.html"), "utf8");
+  if (!home.includes(esc(editions[0].topStories.lead.headline))) fail("Homepage is not the latest edition");
+  if (!home.includes("Picture of the Week")) fail("Homepage is missing Picture of the Week");
+  if (!home.includes("SNN%20Picture%20of%20the%20Week")) fail("Submit box mailto subject is wrong");
+  if (!home.includes(esc(potw.photographer)) || !home.includes(esc(potw.license))) fail("Photo credit is missing");
+  if (!fs.existsSync(path.join(outDir, potw.image))) fail("Picture of the Week image was not published");
+
+  const showArchive = editions.length > 1;
+  const archivePath = path.join(outDir, "archive", "index.html");
+  if (showArchive) {
+    if (!fs.existsSync(archivePath)) fail("Archive page was not generated");
+    if (!home.includes(">Archive<")) fail("Latest edition is missing the Archive nav link");
+  } else if (fs.existsSync(archivePath) || home.includes(">Archive<")) {
+    fail("Archive must stay unpublished until there is more than one edition");
+  }
+
+  for (const edition of editions) {
+    const file = path.join(outDir, "editions", edition.date, "index.html");
+    if (!fs.existsSync(file)) fail(`Missing /editions/${edition.date}/`);
+    const text = fs.readFileSync(file, "utf8");
+    if (!text.includes(esc(edition.topStories.lead.headline))) fail(`Edition ${edition.date} lost its lead headline`);
+    if (!text.includes(`href="${prefixCss(2)}css/style.css"`) && !text.includes('href="../../css/style.css"')) {
+      fail(`Edition ${edition.date} stylesheet path is wrong`);
+    }
+  }
+}
+
+function prefixCss() {
+  return "../../";
+}
+
+function assertLocalRefs(outDir, file, text) {
+  const refs = [];
+  for (const match of text.matchAll(/(?:src|href)="([^"]+)"/g)) refs.push(match[1]);
+  for (const ref of refs) {
+    if (/^(https?:|mailto:|#)/.test(ref)) continue;
+    const clean = ref.split("#")[0].split("?")[0];
+    if (!clean) continue;
+    const resolved = path.resolve(path.dirname(file), clean);
+    const rooted = resolved.endsWith(path.sep) ? resolved : resolved;
+    if (!rooted.startsWith(outDir + path.sep) && rooted !== outDir) {
+      fail(`${path.relative(outDir, file)} links outside the site: ${ref}`);
+    }
+    const candidate = clean.endsWith("/") ? path.join(resolved, "index.html") : resolved;
+    if (!fs.existsSync(candidate)) fail(`${path.relative(outDir, file)} links to a missing file: ${ref}`);
+  }
+}
+
+function selfTest(editions, potw) {
+  const copy = JSON.parse(JSON.stringify(editions[0]));
+  copy.date = "2026-12-03";
+  copy.issue = 2;
+  copy.weekday = "Thursday";
+  copy.dateDisplay = "December 3, 2026";
+  copy.dateShort = "Thu., Dec. 3, 2026";
+  copy.topStories.lead.headline = "Self-test headline for December 3";
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), "snn-self-"));
+  const outOne = fs.mkdtempSync(path.join(os.tmpdir(), "snn-one-"));
+  try {
+    buildSite({ editions: [copy, editions[0]], potw, outDir: out });
+    const home = fs.readFileSync(path.join(out, "index.html"), "utf8");
+    if (!home.includes("Self-test headline for December 3")) fail("self-test: homepage was not the newer edition");
+    const archive = fs.readFileSync(path.join(out, "archive", "index.html"), "utf8");
+    if (!archive.includes("2026-12-03") || !archive.includes("2026-12-02")) fail("self-test: archive list is incomplete");
+    const older = fs.readFileSync(path.join(out, "editions", "2026-12-02", "index.html"), "utf8");
+    if (!older.includes(">Archive<")) fail("self-test: older edition is missing Archive");
+    if (!older.includes("Hemp Farmers to Congress")) fail("self-test: older edition lost its story");
+    buildSite({ editions: [editions[0]], potw, outDir: outOne });
+    console.log("self-test ok");
+  } finally {
+    fs.rmSync(out, { recursive: true, force: true });
+    fs.rmSync(outOne, { recursive: true, force: true });
+  }
+}
+
+function main() {
+  const editions = loadEditions();
+  const potw = loadPotw();
+  if (process.argv.includes("--self-test")) {
+    selfTest(editions, potw);
+    return;
+  }
+  const outDir = path.join(ROOT, "dist");
+  buildSite({ editions, potw, outDir });
+  const archive = editions.length > 1 ? "archive page on" : "no archive link";
+  console.log(`Built ${editions.length} edition(s) → dist/ (${archive})`);
+  console.log(`Latest: ${editions[0].date} · picture week of ${potw.weekOf} · ${potw.bytes} bytes`);
+}
+
+try {
+  main();
+} catch (err) {
+  console.error(err.snn ? err.message : err.stack);
+  process.exit(1);
+}

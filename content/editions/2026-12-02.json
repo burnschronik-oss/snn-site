@@ -1,0 +1,357 @@
+{
+  "date": "2026-12-02",
+  "issue": 1,
+  "weekday": "Wednesday",
+  "dateDisplay": "December 2, 2026",
+  "dateShort": "Wed., Dec. 2, 2026",
+  "location": "Temecula, CA",
+  "description": "SNN: a daily online cannabis magazine for adults 21+. Top stories, SoCal deals, munchies and picks.",
+  "ticker": [
+    "Hemp farmers ask Congress to delay Dec. 11 THC cutoff",
+    "Appeals court pauses DEA's Nov. 29 medical-marijuana supply deadline",
+    "North Carolina's governor warms to ABC-style cannabis stores",
+    "Glass House Brands names new CEO",
+    "UCLA maps the enzyme behind a cannabinoid building block",
+    "Snoop tells Kimmel his biopic includes his first time smoking"
+  ],
+  "topStories": {
+    "intro": "US cannabis news: policy, law, business, science and culture. Our summaries are original; every story links to its source.",
+    "lead": {
+      "category": "Federal law · Hemp",
+      "categoryClass": "fed",
+      "source": "Marijuana Moment",
+      "published": "Published Dec. 1, 2026",
+      "headline": "Hemp Farmers to Congress: Please Hit Snooze on the Dec. 11 THC Cutoff",
+      "body": "Growers from 13 states, California among them, are urging lawmakers to delay or replace the federal hemp redefinition that takes effect Dec. 11, when most hemp products above 0.4 mg of total THC per container stop counting as hemp. They're backing the bipartisan Sheehy–Klobuchar Hemp Guardrails Act, or failing that a one- to two-year extension. The likeliest vehicle is the year-end funding bill, but at least two GOP senators say they won't support a spending bill that reverses the ban, while the White House is pushing for language protecting non-intoxicating CBD products.",
+      "link": {
+        "href": "https://www.marijuanamoment.net/hemp-farmers-plead-with-congress-to-delay-thc-product-ban-scheduled-for-next-week-and-enact-regulations-instead/",
+        "label": "Read at Marijuana Moment →"
+      },
+      "also": {
+        "href": "https://www.whas11.com/article/news/politics/federal-hemp-ban-congress-december-11/417-78b86b6e-e38e-412c-b9ae-9546d7041d47",
+        "label": "WHAS11/AP, Dec. 1",
+        "prefix": "also:"
+      },
+      "clock": {
+        "n": "9",
+        "text": "days until the Dec. 11 effective date, as of Dec. 2. Congress hasn't acted yet, per the sources above."
+      }
+    },
+    "secondary": [
+      {
+        "category": "Federal law · DEA",
+        "categoryClass": "fed",
+        "source": "Virginia Cannabis Hub",
+        "published": "Published Nov. 25, 2026 (updated Dec. 2)",
+        "headline": "Appeals Court Pauses DEA's Nov. 29 Supply-Chain Deadline for Medical Marijuana Businesses",
+        "body": "On Nov. 25 the D.C. Circuit temporarily stayed part of DEA's Oct. 30 guidance, which would have barred medical-marijuana \"timely applicants\" from dealing with companies that were neither registered nor applicants after Nov. 29. It's an administrative pause, not a ruling on the merits, and a fourth petition against the guidance has since been folded into the case. Zoom out: state-licensed medical marijuana is in Schedule III, while adult-use is still Schedule I.",
+        "link": {
+          "href": "https://virginiacannabishub.com/news/2026-11-25-dc-circuit-pauses-dea-november-29-medical-marijuana-deadline/",
+          "label": "Read at Virginia Cannabis Hub →"
+        },
+        "also": {
+          "href": "https://cannxperts.com/answers/marijuana-rescheduling-status-october-2026",
+          "label": "CannXperts, Dec. 2",
+          "prefix": "background:"
+        }
+      },
+      {
+        "category": "State legalization · NC",
+        "categoryClass": "state",
+        "source": "NC Newsline",
+        "published": "Published Dec. 1, 2026",
+        "headline": "North Carolina's Governor Is Warming to an ABC-Store Model for Legal Cannabis",
+        "body": "Gov. Josh Stein told NC Newsline he likes the idea of alcohol-control-style retail because the state wouldn't be aggressively marketing to drive sales, and he called the current unregulated THC scene a free-for-all. The state's Advisory Council on Cannabis votes Dec. 15 on draft recommendations that include 21+ only. Lawmakers decide in 2027.",
+        "link": {
+          "href": "https://ncnewsline.com/2026/12/01/north-carolina-governor-favors-abc-model-for-cannabis-legalization/",
+          "label": "Read at NC Newsline →"
+        }
+      }
+    ],
+    "more": [
+      {
+        "category": "Business · California",
+        "categoryClass": "biz",
+        "source": "Glass House Brands (company press release)",
+        "published": "Dec. 1, 2026",
+        "headline": "Glass House Brands Swaps CEOs and Moves HQ From Long Beach to the Camarillo Farm",
+        "body": "The California cultivator says co-founder Graham Farrar becomes President and CEO on Jan. 1, 2027, with Kyle Kazan moving to executive chairman and two new independent directors joining the board. The company is also targeting at least a 10% year-over-year yield increase in 2027 and pursuing certifications aimed at selling medical product outside California. It's the company's own announcement, so the \"improving\" talk is theirs.",
+        "link": {
+          "href": "https://glasshousebrands.com/press-release/glass-house-brands-promotes-graham-farrar-to-chief-executive-officer/",
+          "label": "Read the release →"
+        }
+      },
+      {
+        "category": "Science · UCLA",
+        "categoryClass": "sci",
+        "source": "Nature Communications",
+        "published": "Published Nov. 27, 2026",
+        "headline": "UCLA Team Maps How a Cannabis Enzyme Picks Between Cannabinoid Precursor and Side Products",
+        "body": "Researchers captured crystal structures of tetraketide synthase, a plant enzyme involved in making olivetolic acid, a key building block for cannabinoids. They found one amino acid, Met187, acts like a gate on how the chain grows, while another, Ser332, steers the enzyme toward unwanted side-product lactones. Translation: a blueprint for engineering better lab production of cannabinoids, not a new strain announcement.",
+        "link": {
+          "href": "https://www.nature.com/articles/s41467-026-79495-5",
+          "label": "Read the paper →"
+        }
+      },
+      {
+        "category": "Culture",
+        "categoryClass": "cult",
+        "source": "BroadwayWorld",
+        "published": "Published Dec. 1, 2026",
+        "headline": "Snoop Dogg Tells Kimmel His Biopic Includes the First Time He Smoked Weed",
+        "body": "On *Jimmy Kimmel Live*, Snoop said the film, which Kimmel says is due next year, includes the moment he first smoked marijuana as a kid, handed to him by an uncle who is also a character. He also plugged *Christmas with Snoop*, his NBC holiday special airing tonight, and gave Kimmel a \"Snoop on a Stoop.\"",
+        "link": {
+          "href": "https://www.broadwayworld.com/bwwtv/article/Snoop-Dogg-Previews-His-Biopic-and-Christmas-Special-on-Kimmel-20261201",
+          "label": "Read at BroadwayWorld →"
+        }
+      }
+    ],
+    "calendar": [
+      {
+        "datetime": "2026-12-08",
+        "label": "Dec. 8",
+        "text": "California DCC Cannabis Advisory Committee subcommittee on supply-chain payment issues, 10 a.m.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/posts/cannabis-advisory-committee-12-08-2026/",
+          "label": "DCC"
+        }
+      },
+      {
+        "datetime": "2026-12-09",
+        "label": "Dec. 9",
+        "text": "DCC advisory subcommittee on youth access, 10 a.m.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/posts/cannabis-advisory-committee-12-09-2026/",
+          "label": "DCC"
+        }
+      },
+      {
+        "datetime": "2026-12-11",
+        "label": "Dec. 11",
+        "text": "Federal hemp redefinition takes effect for most products unless Congress acts.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/hemp-farmers-plead-with-congress-to-delay-thc-product-ban-scheduled-for-next-week-and-enact-regulations-instead/",
+          "label": "Marijuana Moment"
+        }
+      },
+      {
+        "datetime": "2026-12-14",
+        "label": "Dec. 14–15",
+        "text": "DCC public comment closes Dec. 14; virtual hearing Dec. 15 on a rule letting dual-designation retailers hold separate A and M licenses.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-04-r/notice/",
+          "label": "DCC notice"
+        }
+      },
+      {
+        "datetime": "2026-12-15",
+        "label": "Dec. 15",
+        "text": "North Carolina Advisory Council on Cannabis final vote on recommendations.",
+        "link": {
+          "href": "https://ncnewsline.com/2026/12/01/north-carolina-governor-favors-abc-model-for-cannabis-legalization/",
+          "label": "NC Newsline"
+        }
+      }
+    ]
+  },
+  "deals": {
+    "intro": "Only deals we could read on the retailer's own page, from a retailer with an active license in the state's DCC license search (data updated 12/02/2026). Checked Dec. 2, 2026. Deals change. Confirm with the retailer.",
+    "items": [
+      {
+        "region": "Los Angeles · Westwood",
+        "name": "Jade Leaf",
+        "where": "10461 Santa Monica Blvd, Los Angeles 90025",
+        "what": "\"Wacky Wednesday\" brand discounts",
+        "details": "Wyld 40% off · Good Tide 50% off · Stiiizy (AIO & carts) 30% · Cake 30% · Blem 30% · Buddies 30% · Geekthcx 25% · Autumn 25%",
+        "expires": "Wednesday only (Dec. 2). Westwood store only.",
+        "license": "C10-0001024-LIC (Adult-Use & Medicinal)",
+        "checked": "checked Dec. 2, 2026",
+        "link": {
+          "href": "https://www.jadeleafww.com/deals",
+          "label": "Retailer's deal page →"
+        }
+      },
+      {
+        "region": "Orange County · Santa Ana",
+        "name": "Jaderoom Santa Ana",
+        "where": "2700 S Shannon St, Santa Ana 92704",
+        "what": "\"Weigh-In Wednesday\": flower (7g or more)",
+        "details": "Spend $100 = 20% off · $150 = 25% off · $200 = 30% off",
+        "expires": "Recurs on Wednesdays; no end date listed. The page covers Jaderoom's SoCal stores.",
+        "license": "C10-0000400-LIC (Adult-Use), matched by name and address",
+        "checked": "checked Dec. 2, 2026",
+        "link": {
+          "href": "https://www.jaderoom.com/southern-california-weed-deals/",
+          "label": "Retailer's deal page →"
+        }
+      },
+      {
+        "region": "San Diego · Old Town",
+        "name": "KLOVER",
+        "where": "3500 Estudillo St, San Diego 92110",
+        "what": "30% off everything, every day",
+        "details": "Plus 5% back for loyalty members and a posted price-match promise vs. licensed San Diego shops. Deals apply while supplies last.",
+        "expires": "No end date listed (everyday pricing).",
+        "license": "C10-0000174-LIC (Adult-Use & Medicinal), exp. 6/11/2027",
+        "checked": "checked Dec. 2, 2026",
+        "link": {
+          "href": "https://kloverup.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      },
+      {
+        "region": "LA County / OC border · Long Beach",
+        "name": "Haven (Los Alamitos store)",
+        "where": "3401 Norwalk Blvd N, Long Beach 90808 (licensed address)",
+        "what": "Today: Smackers Buy 2 Get 2; Dunzo disposable $15 or Dunzo distillate 510 cart $9 with a $10 spend",
+        "details": "Also listed: $10 / $20 / $40 \"Haven Haul\" bundles through Dec. 31 (contents not shown on the page).",
+        "expires": "Smackers and Dunzo offers dated 12/02/26 only. Haven Haul through 12/31/26.",
+        "license": "C10-0000633-LIC (Adult-Use & Medicinal)",
+        "checked": "checked Dec. 2, 2026",
+        "link": {
+          "href": "https://myhavenstores.com/los-alamitos/",
+          "label": "Retailer's deal page →"
+        }
+      },
+      {
+        "region": "Riverside County · Lake Elsinore",
+        "name": "Gelato",
+        "where": "31875 Corydon Rd, Ste 140, Lake Elsinore 92530",
+        "what": "\"Happy hour\" 30% off the entire store",
+        "details": "6:00–8:30 a.m., 4:20–5:20 p.m. and 8:30–9:30 p.m. Also listed: Gelato 1/8ths $12; Gelato rosin AIO $12. Prices shown as out-the-door, taxes included.",
+        "caveat": "The page says \"all month long\" but doesn't name the month. Confirm it's still running.",
+        "license": "C10-0000920-LIC (Adult-Use & Medicinal); renewal due 12/21/2026",
+        "checked": "checked Dec. 2, 2026",
+        "link": {
+          "href": "https://gelatoretail.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      },
+      {
+        "type": "gap",
+        "region": "Temecula check-in",
+        "name": "Nothing verifiable today",
+        "where": "Temecula · Murrieta · Wildomar",
+        "body": "We didn't find a Temecula-area retailer whose own page listed a current, specific deal today, so none are shown. Gelato (Lake Elsinore) is the closest verified Riverside County listing.",
+        "note": "Not an endorsement of any retailer. SNN doesn't sell cannabis. Licensed retailers only, 21+."
+      }
+    ]
+  },
+  "foodDay": {
+    "intro": "The unofficial food holiday on today's calendar, plus a verified SoCal spot when we can find one.",
+    "datetime": "2026-12-02",
+    "dateLabel": "Dec 2",
+    "weekday": "Wednesday",
+    "category": "Today's food holiday",
+    "categoryClass": "cult",
+    "title": "National Fritters Day",
+    "body": "December 2 is National Fritters Day: the unofficial holiday for anything battered and fried until golden, sweet or savory, from apple fritters to pakoras to tempura. Don't fritter it away. If you want the classic American move, Randy's Donuts in Inglewood lists an apple fritter on its official menu, and the original shop is open around the clock. (It's the same 24-hour landmark in our Munchies list.)",
+    "source": {
+      "href": "https://nationaldaycalendar.com/national-fritters-day-december-2/",
+      "label": "National Day Calendar →"
+    },
+    "also": {
+      "href": "https://nationaltoday.com/national-fritters-day/",
+      "label": "National Today",
+      "prefix": "also"
+    },
+    "place": {
+      "area": "Inglewood · SoCal pick",
+      "name": "Randy's Donuts",
+      "address": "805 W Manchester Blvd, Inglewood · the original shop",
+      "hours": "Open 24 hours, 7 days",
+      "note": "Apple Fritter is listed under Fancy Selections on the official menu. Confirm it's in the case before you go; donut shops rotate what's out.",
+      "link": {
+        "href": "https://randysdonuts.com/menu/",
+        "label": "See the menu →"
+      }
+    }
+  },
+  "munchies": {
+    "intro": "Where to refuel in SoCal when the snack voice gets loud. Hours from Google Maps as of Dec. 2, 2026. Confirm before you go.",
+    "places": [
+      {
+        "area": "Temecula",
+        "name": "Old Town Pub & Grub",
+        "address": "28677 Old Town Front St, Temecula",
+        "hours": "Wed. 11 a.m.–12 a.m. · open daily",
+        "body": "The menu is basically a love letter to fried things: beer-battered fries and onion rings, pickle chips, cheese curds and a big Bavarian pretzel with jalapeño cheese sauce. Porch seating over Old Town Front Street.",
+        "link": {
+          "href": "https://www.oldtownpubtemecula.com/menu.html",
+          "label": "See the menu →"
+        }
+      },
+      {
+        "area": "Los Angeles",
+        "name": "Pink's Hot Dogs",
+        "address": "709 N La Brea Ave, Los Angeles",
+        "hours": "Wed. 9:30 a.m.–12 a.m. · Fri.–Sat. until 2 a.m.",
+        "body": "A family-owned La Brea hot dog stand with a menu built for the munchies: 9-inch stretch dogs, chili cheese dogs, a Polish dog with guacamole and a bacon chili cheeseburger. Open past midnight on Fridays and Saturdays.",
+        "link": {
+          "href": "https://www.pinkshollywood.com/",
+          "label": "pinkshollywood.com →"
+        }
+      },
+      {
+        "area": "Inglewood",
+        "name": "Randy's Donuts",
+        "address": "805 W Manchester Blvd, Inglewood",
+        "hours": "Open 24 hours, 7 days",
+        "body": "A self-described iconic LA landmark, \"world famous since 1952,\" and the original Inglewood shop never closes, which makes it the 3 a.m. answer. The shop's site is currently showing an apple fritter love post and its holiday donuts.",
+        "link": {
+          "href": "https://randysdonuts.com/",
+          "label": "randysdonuts.com →"
+        }
+      },
+      {
+        "area": "San Diego County",
+        "name": "Tacos El Gordo (Chula Vista)",
+        "address": "556 Broadway, Chula Vista",
+        "hours": "Wed. 10 a.m.–2 a.m. · Fri.–Sat. until 4 a.m.",
+        "body": "A taco stop on Broadway in Chula Vista that stays open until 2 a.m. most nights and 4 a.m. on weekends, so the late-night craving has somewhere to go. Check the site for the current menu.",
+        "link": {
+          "href": "https://tacoselgordobc.com/",
+          "label": "tacoselgordobc.com →"
+        }
+      }
+    ],
+    "driveLead": "Don't drive high.",
+    "driveRest": "Get the snacks delivered, take a rideshare, or hand the keys to a sober friend."
+  },
+  "picks": {
+    "intro": "Shows, events and tools worth your attention this week. Not paid placements.",
+    "items": [
+      {
+        "kind": "Show · Tonight",
+        "title": "Christmas with Snoop",
+        "body": "Snoop hosts a hotel-suite holiday party with guests including Martha Stewart, Gwen Stefani, Jamie Foxx and Kristin Chenoweth. It airs Wednesday, Dec. 2 at 10 p.m. ET on NBC (check your local listings) and streams on Peacock starting Dec. 3, per NBC.",
+        "link": {
+          "href": "https://www.nbc.com/nbc-insider/how-to-watch-christmas-with-snoop",
+          "label": "How to watch (NBC) →"
+        }
+      },
+      {
+        "kind": "Game · Jan. 2",
+        "title": "Snoop Dogg Arizona Bowl",
+        "body": "The college bowl game carrying Snoop's name kicks off Saturday, Jan. 2, 2027 in Tucson and airs on The CW, per the bowl's site. It's a non-profit bowl that says 100% of net proceeds go to charity. Teams weren't confirmed on the bowl's page when we checked.",
+        "link": {
+          "href": "https://thearizonabowl.com/about-us/",
+          "label": "The Arizona Bowl →"
+        }
+      },
+      {
+        "kind": "Tool · Free",
+        "title": "Real CA Cannabis: Find Legal Retailers",
+        "body": "The California Department of Cannabis Control runs a free retailer finder, and the DCC license search lists license status and expiration. It's the quickest way to check that a shop or delivery service is licensed before you buy. We used the DCC license search for every deal above.",
+        "link": {
+          "href": "https://real.cannabis.ca.gov/licensed-retailers/",
+          "label": "Find legal retailers →"
+        },
+        "also": {
+          "href": "https://search.cannabis.ca.gov/",
+          "label": "License search"
+        }
+      }
+    ]
+  }
+}

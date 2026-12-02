@@ -1,0 +1,9 @@
+<script>
+(function(){
+  var KEY='snn-21-ok', root=document.documentElement, gate=document.getElementById('gate');
+  function open(){ root.classList.add('is-open'); }
+  try{ if(localStorage.getItem(KEY)==='1'){ open(); } }catch(e){}
+  document.getElementById('yes').addEventListener('click',function(){ try{localStorage.setItem(KEY,'1');}catch(e){} open(); });
+  document.getElementById('no').addEventListener('click',function(){ gate.classList.add('denied'); });
+})();
+</script>
