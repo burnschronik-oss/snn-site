@@ -17,6 +17,11 @@ const ROOT = path.resolve(__dirname, "..");
 const ORIGIN = "https://snn.burnschronikstudios.com";
 const VISIT_NOTE = "We count visits with Cloudflare Web Analytics, which uses no cookies and doesn't track you across sites.";
 const BEACON = "<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"74684c2eb9364857877c68a96a18c7e2\"}'></script><!-- End Cloudflare Web Analytics -->";
+const KIT_SIGNUP = `<script async data-uid="c23446c882" src="https://stoner-news-network.kit.com/c23446c882/index.js"></script>`;
+const ALLOWED_SCRIPTS = new Set([
+  "https://static.cloudflareinsights.com/beacon.min.js",
+  "https://stoner-news-network.kit.com/c23446c882/index.js",
+]);
 const SCHEDULES = {
   daily: {
     taglineHtml: "A new edition every day by 8 AM Pacific. <em>Mellow delivery.</em>",
@@ -1180,6 +1185,7 @@ function renderRollingFront(stories, edition, ctx) {
       ${riverHtml}
   </section>
   ${moreLink}
+  ${renderSignup(prefix, "home")}
   <section class="tease-grid" aria-label="Sections">
       ${moduleCards(edition, ctx)}
   </section>`;
@@ -1218,6 +1224,17 @@ function renderRoundup(edition, stories, ctx) {
   <section class="tease-grid" aria-label="Sections">
       ${moduleCards(edition, ctx)}
   </section>`;
+}
+
+function renderSignup(prefix, size) {
+  const privacy = esc((prefix || "") + "privacy/");
+  const title = size === "home" ? "Get SNN in your inbox" : "Newsletter";
+  return `<aside class="signup signup-${size}" aria-label="Newsletter signup">
+    <h2>${title}</h2>
+    <p>${size === "home" ? "The day's stories, when there's something worth opening." : "One email. No account."}</p>
+    ${KIT_SIGNUP}
+    <p class="signup-note">21+ only. Unsubscribe anytime. <a href="${privacy}">See our Privacy page.</a></p>
+  </aside>`;
 }
 
 function renderStoryTicker(stories, prefix) {
@@ -1301,6 +1318,7 @@ ${main}
 <footer>
   <div class="wrap">
     ${partial("footer-cols.html").replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/"))}
+    ${renderSignup(prefix, "footer")}
     <p class="fine">${esc(fine)}</p>
   </div>
 </footer>
@@ -1574,8 +1592,8 @@ function renderPrivacy(prefix) {
     <p>${VISIT_NOTE} That beacon is the only analytics script on these pages.</p>
     <h3>Photos and grows you send</h3>
     <p>Picture of the Week and Submit your grow are forms on this site. What you type, and the photo you attach, is emailed to SNN. A person reads it. We do not put that photo or those details into an account, because there are no accounts.</p>
-    <h3>A newsletter, later</h3>
-    <p>We may offer an email newsletter. If we do, your email will go through Kit (ConvertKit), and only if you choose to sign up. There is no signup form on the site today. If you subscribe, every email will include an unsubscribe link.</p>
+    <h3>Newsletter</h3>
+    <p>Signups are handled by Kit (kit.com), which stores your email to send the newsletter. Read <a href="https://kit.com/privacy" rel="noopener" target="_blank">Kit's privacy policy</a>. You can unsubscribe from any email.</p>
     <h3>Ads, later</h3>
     <p>Ads may show later through the Mantis Ad Network. They are not on the site now. This section will be updated before any ads go live.</p>
     <h3>Contact</h3>
@@ -1785,10 +1803,9 @@ function assertOutput(outDir, editions, potw) {
     if (/preview-bar|>PREVIEW</.test(text)) fail(`${name} still contains the preview banner`);
     if (!text.includes(BEACON)) fail(`${name} is missing the Cloudflare Web Analytics beacon`);
     if (!text.includes(VISIT_NOTE)) fail(`${name} is missing the analytics disclosure`);
+    if (!text.includes(KIT_SIGNUP)) fail(`${name} is missing the Kit signup`);
     for (const match of text.matchAll(/<script\b[^>]*\bsrc=['"]([^'"]+)['"]/gi)) {
-      if (match[1] !== "https://static.cloudflareinsights.com/beacon.min.js") {
-        fail(`${name} loads an external script: ${match[1]}`);
-      }
+      if (!ALLOWED_SCRIPTS.has(match[1])) fail(`${name} loads an external script: ${match[1]}`);
     }
     if (/<link[^>]*rel=["']stylesheet["'][^>]*href=["']https?:/i.test(text)) fail(`${name} loads an external stylesheet`);
     if (/<img[^>]+src=["']https?:/i.test(text)) fail(`${name} loads an external image`);
@@ -1824,10 +1841,12 @@ function assertOutput(outDir, editions, potw) {
   const about = fs.readFileSync(path.join(outDir, "about", "index.html"), "utf8");
   if (!about.includes("No medical claims")) fail("About page is missing the medical-claims rule");
   const privacy = fs.readFileSync(path.join(outDir, "privacy", "index.html"), "utf8");
-  if (!privacy.includes("Kit (ConvertKit)")) fail("Privacy page is missing the newsletter note");
+  if (!privacy.includes("https://kit.com/privacy")) fail("Privacy page is missing Kit's privacy policy");
+  if (!privacy.includes("unsubscribe from any email")) fail("Privacy page is missing the unsubscribe line");
   if (!privacy.includes("Mantis Ad Network")) fail("Privacy page is missing the ads note");
-  if (!privacy.includes("no signup form")) fail("Privacy page does not say the newsletter form is absent");
-  if (/<form/i.test(privacy)) fail("Privacy page must not include a form");
+  if ((home.match(/stoner-news-network\.kit\.com\/c23446c882\/index\.js/g) || []).length < 2) {
+    fail("Homepage is missing the larger signup and the footer signup");
+  }
   if (!home.includes('href="privacy/"')) fail("Homepage footer is missing the privacy link");
   if (!about.includes("mailto:snn@burnschronikstudios.com")) fail("About page is missing the desk email");
   const editionHtml = fs.readFileSync(path.join(outDir, "editions", editions[0].date, "index.html"), "utf8");
