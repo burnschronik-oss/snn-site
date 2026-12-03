@@ -151,6 +151,8 @@ Fields:
 
 The first recipe is classic cannabis brownies: a cannabutter (decarb, gentle butter infuse, strain) and an 8-inch pan of brownies baked at 325°F.
 
+A **Print recipe** button on the card calls `window.print` after adding `is-printing-recipe` to the body. Print CSS then shows only that card: the title, each part's ingredients and steps, pan, bake time, and yield, the 21+ safety note, and the line "Stoner News Network, snn.burnschronikstudios.com". The masthead, ticker, other sections, and the button itself stay off the paper. The class comes off after printing. The button is in the template, so it stays when the weekly JSON changes.
+
 ## Update Picture of the Week
 
 The photo is not part of the edition file. `content/picture-of-the-week.json` is rendered onto the homepage and every edition page until you change it. Update it once a week, in its own commit, not inside an edition commit.
