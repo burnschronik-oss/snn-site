@@ -1380,6 +1380,9 @@ function renderDocument({ title, description, canonicalPath, prefix, topLeft, ma
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0f1115">
+${partial("theme-head.html")}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${esc(ORIGIN + canonicalPath)}">
@@ -1422,6 +1425,10 @@ ${partial("sprite.html")}
 <header class="mast"><div class="wrap">
   <a href="${esc(homeHref)}" aria-label="SNN home">${logo}</a>
   <div class="tag">${SITE.taglineHtml}</div>
+  <div class="theme-toggle" role="group" aria-label="Color theme">
+    <button type="button" data-theme-choice="light" aria-pressed="false">Light</button>
+    <button type="button" data-theme-choice="dark" aria-pressed="true">Dark</button>
+  </div>
   ${renderNav(prefix, { showArchive, archivePage })}
 </div></header>
 ${main}
@@ -1437,6 +1444,7 @@ ${partial("countdown.js.html")}
 ${partial("submit.js.html")}
 ${partial("print-recipe.js.html")}
 ${partial("nav.js.html")}
+${partial("theme.js.html")}
 ${partial("analytics.html")}
 </body>
 </html>
@@ -2133,6 +2141,16 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   const entries = sitemapEntries({ editions, culture, grow, stories, reviews, strain, recipe, potw, showArchive });
   fs.writeFileSync(path.join(outDir, "sitemap.xml"), renderSitemap(entries));
   fs.writeFileSync(path.join(outDir, "feed.xml"), renderFeed(feedItems(stories.length ? stories : catalog, culture, grow, reviews)));
+  fs.writeFileSync(path.join(outDir, "404.html"), renderDocument({
+    title: "Page not found — SNN",
+    description: "That page is not on Stoner News Network.",
+    canonicalPath: "/404.html",
+    prefix: "/",
+    topLeft: `<span><strong>404</strong> · Page not found</span>`,
+    main: `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>Page not found</h2><p>That link does not match a page on SNN.</p></div><p><a class="src" href="/">Back to the front page</a></p></section></main>`,
+    showArchive,
+    fine: `${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. Wordmark is an original SNN design.`,
+  }));
 
   assertOutput(outDir, editions, potw);
   return outDir;
@@ -2165,12 +2183,17 @@ function assertOutput(outDir, editions, potw) {
     if (/<iframe/i.test(text)) fail(`${name} contains an iframe`);
     if (/url\(\s*['"]?https?:/i.test(text)) fail(`${name} has a remote url()`);
     if (!text.includes('id="gate"')) fail(`${name} is missing the 21+ gate`);
+    if (!text.includes('name="color-scheme"') || !text.includes('name="theme-color"')) fail(`${name} is missing the theme color tags`);
+    if (!text.includes("snn-theme") || !text.includes("data-theme-choice")) fail(`${name} is missing the theme toggle`);
     if (!text.includes("mailto:snn@burnschronikstudios.com")) fail(`${name} is missing the studio email`);
     assertLocalRefs(outDir, file, text);
   }
 
   const css = fs.readFileSync(path.join(outDir, "css", "style.css"), "utf8");
   if (/url\(\s*['"]?https?:/i.test(css) || /@import/i.test(css)) fail("css/style.css requests a remote asset");
+  if (!css.includes("#0f1115") || !css.includes('html[data-theme="light"]')) fail("css/style.css is missing the dark theme");
+  const notFound = fs.readFileSync(path.join(outDir, "404.html"), "utf8");
+  if (!notFound.includes("Page not found") || !notFound.includes('href="/css/style.css"')) fail("404.html is missing or points at the wrong stylesheet");
   for (const match of css.matchAll(/url\(([^)]+)\)/g)) {
     const raw = match[1].trim().replace(/^['"]|['"]$/g, "");
     if (raw.startsWith("data:")) continue;
@@ -2279,6 +2302,13 @@ function assertLocalRefs(outDir, file, text) {
     if (/^(https?:|mailto:|#)/.test(ref)) continue;
     const clean = ref.split("#")[0].split("?")[0];
     if (!clean) continue;
+    if (clean.startsWith("/")) {
+      const rel = clean.slice(1);
+      const candidate = clean.endsWith("/") || clean === "/" ? path.join(outDir, rel, "index.html") : path.join(outDir, rel);
+      if (!candidate.startsWith(outDir + path.sep) && candidate !== outDir) fail(`${path.relative(outDir, file)} links outside the site: ${ref}`);
+      if (!fs.existsSync(candidate)) fail(`${path.relative(outDir, file)} links to a missing file: ${ref}`);
+      continue;
+    }
     const resolved = path.resolve(path.dirname(file), clean);
     const rooted = resolved.endsWith(path.sep) ? resolved : resolved;
     if (!rooted.startsWith(outDir + path.sep) && rooted !== outDir) {

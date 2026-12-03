@@ -24,6 +24,8 @@ Have the day's new stories and module refresh on `main` by 8:00 AM Pacific. The 
 
 The front page is the tabloid: one lead story, a secondary row, a Latest river, then the section modules. The sticky nav links to the section pages. On a narrow screen the nav collapses to a Menu button.
 
+The site opens in dark mode. A Light / Dark control in the header stores the choice in localStorage on that device. It does not set a cookie. If the reader has never used the control and their system is set to light, the page follows that. After they pick a theme, the page keeps that choice.
+
 | Page | What it shows | File that feeds it |
 | --- | --- | --- |
 | `/` | Lead story, secondary row, Latest river, then Deals, Munchies, Food Day, Picks, Picture of the Week, Recipe, Strain, Grow, and Culture | `content/stories/` plus the latest edition's daily modules |
