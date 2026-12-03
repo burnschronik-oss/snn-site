@@ -1,6 +1,6 @@
 <script>
 (function(){
-  var key = "snn-theme";
+  var key = "stoner-post-theme";
   var root = document.documentElement;
   function current(){
     return root.getAttribute("data-theme") === "light" ? "light" : "dark";
@@ -31,7 +31,7 @@
     var media = window.matchMedia("(prefers-color-scheme: light)");
     var onChange = function(){
       var stored = null;
-      try { stored = localStorage.getItem(key); } catch (e) {}
+      try { stored = localStorage.getItem(key); if (stored !== "light" && stored !== "dark") stored = localStorage.getItem("snn-theme"); } catch (e) {}
       if (stored === "light" || stored === "dark") return;
       paint(media.matches ? "light" : "dark");
     };

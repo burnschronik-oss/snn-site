@@ -52,7 +52,7 @@ const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 function fail(message) {
   const err = new Error(message);
-  err.snn = true;
+  err.site = true;
   throw err;
 }
 
@@ -1429,7 +1429,9 @@ function renderTicker(items, prefix) {
 
 function renderDocument({ title, description, canonicalPath, prefix, topLeft, main, showArchive, archivePage, fine, jsonLd, ogType, ogImage }) {
   const homeHref = prefix || "./";
-  const logo = `<span class="wordmark">The Stoner Post</span>`;
+  const logoDark = esc((prefix || "") + "images/wordmark-compact-on-dark.svg");
+  const logoLight = esc((prefix || "") + "images/wordmark-compact-on-light.svg");
+  const logo = `<span class="wordmark-wrap"><img class="sp-logo sp-logo-dark" src="${logoDark}" width="232" height="58" alt="The Stoner Post"><img class="sp-logo sp-logo-light" src="${logoLight}" width="232" height="58" alt="The Stoner Post"></span>`;
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -1441,6 +1443,11 @@ ${partial("theme-head.html")}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${esc(ORIGIN + canonicalPath)}">
+<link rel="icon" href="${esc(ORIGIN + "/favicon.svg")}" type="image/svg+xml">
+<link rel="icon" href="${esc(ORIGIN + "/favicon.ico")}" sizes="48x48">
+<link rel="icon" href="${esc(ORIGIN + "/favicon-32.png")}" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="${esc(ORIGIN + "/apple-touch-icon.png")}">
+<link rel="manifest" href="${esc(ORIGIN + "/site.webmanifest")}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${esc(ORIGIN + canonicalPath)}">
@@ -1491,7 +1498,7 @@ ${jsonLd || ""}
 ${main}
 <footer>
   <div class="wrap">
-    ${partial("footer-cols.html").replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/")).replaceAll("{{LIFESTYLE_LINK}}", esc((prefix || "") + "lifestyle/")).replaceAll("{{REVIEWS_LINK}}", esc((prefix || "") + "reviews/")).replaceAll("{{REVIEWS_SUBMIT_LINK}}", esc((prefix || "") + "reviews/#submit"))}
+    ${partial("footer-cols.html").replace("{{LOGO_DARK}}", logoDark).replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/")).replaceAll("{{LIFESTYLE_LINK}}", esc((prefix || "") + "lifestyle/")).replaceAll("{{REVIEWS_LINK}}", esc((prefix || "") + "reviews/")).replaceAll("{{REVIEWS_SUBMIT_LINK}}", esc((prefix || "") + "reviews/#submit"))}
     ${renderSignup(prefix, "footer")}
     <p class="fine">${esc(fine)}</p>
   </div>
@@ -2191,6 +2198,17 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   fs.copyFileSync(path.join(ROOT, "assets", "images", "og.png"), path.join(outDir, "images", "og.png"));
   const articleImages = path.join(ROOT, "assets", "images", "articles");
   if (fs.existsSync(articleImages)) copyDir(articleImages, path.join(outDir, "images", "articles"));
+  for (const name of ["og.svg", "wordmark-compact-on-dark.svg", "wordmark-compact-on-light.svg"]) {
+    fs.copyFileSync(path.join(ROOT, "assets", "images", name), path.join(outDir, "images", name));
+  }
+  for (const [src, dest] of [
+    ["favicon.svg", "favicon.svg"], ["favicon.ico", "favicon.ico"], ["favicon-16.png", "favicon-16.png"],
+    ["favicon-32.png", "favicon-32.png"], ["favicon-48.png", "favicon-48.png"],
+    ["apple-touch-icon-180.png", "apple-touch-icon.png"], ["icon-192.png", "icon-192.png"],
+    ["icon-512.png", "icon-512.png"], ["site.webmanifest", "site.webmanifest"],
+  ]) {
+    fs.copyFileSync(path.join(ROOT, "assets", "icons", src), path.join(outDir, dest));
+  }
   if (strain.src) {
     const strainDest = path.join(outDir, strain.image);
     fs.mkdirSync(path.dirname(strainDest), { recursive: true });
@@ -2254,7 +2272,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     if (/url\(\s*['"]?https?:/i.test(text)) fail(`${name} has a remote url()`);
     if (!text.includes('id="gate"')) fail(`${name} is missing the 21+ gate`);
     if (!text.includes('name="color-scheme"') || !text.includes('name="theme-color"')) fail(`${name} is missing the theme color tags`);
-    if (!text.includes("snn-theme") || !text.includes("data-theme-choice")) fail(`${name} is missing the theme toggle`);
+    if (!text.includes("stoner-post-theme") || !text.includes("data-theme-choice")) fail(`${name} is missing the theme toggle`);
     if (!text.includes("mailto:tips@thestonerpost.com")) fail(`${name} is missing the studio email`);
     assertLocalRefs(outDir, file, text);
   }
@@ -2289,7 +2307,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!about.includes("On the ground")) fail("About page is missing the live-events section");
   const mediaKit = fs.readFileSync(path.join(outDir, "media-kit", "index.html"), "utf8");
   if (!mediaKit.includes("taste tests and firsthand reviews")) fail("Media kit is missing live event coverage");
-  if (!mediaKit.includes("in person")) fail("Media kit does not say SNN attends events in person");
+  if (!mediaKit.includes("in person")) fail("Media kit does not say The Stoner Post attends events in person");
   const privacy = fs.readFileSync(path.join(outDir, "privacy", "index.html"), "utf8");
   if (!privacy.includes("https://kit.com/privacy")) fail("Privacy page is missing Kit's privacy policy");
   if (!privacy.includes("unsubscribe from any email")) fail("Privacy page is missing the unsubscribe line");
@@ -2303,7 +2321,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   const titleOf = (html) => (html.match(/<title>([^<]*)<\/title>/) || [])[1];
   if (!titleOf(home) || titleOf(home) === titleOf(editionHtml)) fail("Homepage and edition titles are not unique");
   const newsHtml = fs.readFileSync(path.join(outDir, "news", "index.html"), "utf8");
-  if (!newsHtml.includes("By The Stoner Post")) fail("News stories are missing the SNN byline");
+  if (!newsHtml.includes("By The Stoner Post")) fail("News stories are missing the Stoner Post byline");
   const popPage = fs.readFileSync(path.join(outDir, "pop-culture", "index.html"), "utf8");
   for (const name of ["Seth Rogen", "The Gentlemen", "Harold", "Halima"]) {
     if (!popPage.includes(name)) fail(`Pop Culture page is missing ${name}`);
@@ -2338,6 +2356,12 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   const photosPage = fs.readFileSync(path.join(outDir, "photos", "index.html"), "utf8");
   if (!photosPage.includes("The%20Stoner%20Post%20Picture%20of%20the%20Week")) fail("Photo page mailto subject is wrong");
   if (!fs.existsSync(path.join(outDir, "images", "og.png"))) fail("OG image was not published");
+  for (const name of ["favicon.svg", "favicon.ico", "apple-touch-icon.png", "site.webmanifest", "images/wordmark-compact-on-dark.svg", "images/wordmark-compact-on-light.svg"]) {
+    if (!fs.existsSync(path.join(outDir, name))) fail(`${name} was not published`);
+  }
+  if (!home.includes('rel="icon"') || !home.includes("apple-touch-icon") || !home.includes("site.webmanifest")) fail("Homepage is missing favicon, apple-touch-icon or manifest links");
+  if (!home.includes("wordmark-compact-on-dark.svg") || !home.includes('alt="The Stoner Post"')) fail("Homepage is missing the compact wordmark");
+  if (!home.includes("stoner-post-theme") || !home.includes("stoner-post-21-ok")) fail("Homepage is missing the renamed theme or age-gate keys");
   if (!photosPage.includes(esc(potw.photographer)) || !photosPage.includes(esc(potw.license))) fail("Photo credit is missing");
   if (!fs.existsSync(path.join(outDir, potw.image))) fail("Picture of the Week image was not published");
 
@@ -2434,8 +2458,8 @@ function selfTest(editions, potw, strain, recipe, culture, grow, stories, review
     link: copy.topStories.lead.link,
     path: "/news/2026/12/03/self-test/",
   };
-  const out = fs.mkdtempSync(path.join(os.tmpdir(), "snn-self-"));
-  const outOne = fs.mkdtempSync(path.join(os.tmpdir(), "snn-one-"));
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), "sp-self-"));
+  const outOne = fs.mkdtempSync(path.join(os.tmpdir(), "sp-one-"));
   try {
     buildSite({ editions: [copy, base], potw, strain, recipe, culture, grow, stories: [fake, ...stories], reviews, outDir: out });
     const deals = fs.readFileSync(path.join(out, "deals", "index.html"), "utf8");
@@ -2480,6 +2504,6 @@ function main() {
 try {
   main();
 } catch (err) {
-  console.error(err.snn ? err.message : err.stack);
+  console.error(err.site ? err.message : err.stack);
   process.exit(1);
 }

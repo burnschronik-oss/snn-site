@@ -9,6 +9,6 @@ Facts used on the site come from that page's About block, rewritten. The shop's 
 
 No shop photo is hosted. The product image on that page was not downloaded.
 
-Owner's note is from SNN publisher Sean Burns: he is growing it now and calls it a nice, strong, vigorous plant.
+Owner's note is from The Stoner Post publisher Sean Burns: he is growing it now and calls it a nice, strong, vigorous plant.
 
 Prices on the shop page were not copied.

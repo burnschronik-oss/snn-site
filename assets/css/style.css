@@ -53,7 +53,6 @@ img,svg{max-width:100%}
 /* ---------- age gate ---------- */
 #gate{position:fixed;inset:0;z-index:100;background:radial-gradient(circle at 20% 20%,#2a0f5e 0,#0d0d12 55%);display:flex;align-items:center;justify-content:center;padding:20px}
 #gate .box{background:var(--paper);max-width:480px;width:100%;border-radius:14px;border:4px solid var(--border);box-shadow:10px 10px 0 var(--red);padding:28px 26px;text-align:center}
-#gate .logo{margin:0 auto 14px;width:210px}
 #gate h2{font:800 34px/1 var(--disp);text-transform:uppercase;letter-spacing:.5px;margin:6px 0 10px}
 #gate p{margin:0 0 18px;color:var(--text)}
 #gate .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
@@ -82,11 +81,14 @@ img,svg{max-width:100%}
 .theme-toggle button[aria-pressed="true"]{background:var(--lime);color:var(--ink)}
 .theme-toggle button:focus-visible{outline:3px solid var(--focus);outline-offset:-3px}
 .mast .wrap{display:flex;align-items:center;gap:22px;padding-top:16px;padding-bottom:14px;flex-wrap:wrap}
-.logo{display:block;width:260px;height:auto}
-.wordmark{display:block;margin:0;font:800 34px/0.9 var(--disp);letter-spacing:.01em;color:var(--text);text-decoration:none}
-a:has(.wordmark){text-decoration:none}
-#gate .wordmark{margin:0 auto 14px;font-size:32px}
-footer .wordmark{font-size:28px;margin-bottom:10px;color:var(--footer-text)}
+.wordmark-wrap{display:block;line-height:0}
+.sp-logo{display:block;height:58px;width:auto}
+.sp-logo-light{display:none}
+html[data-theme="light"] header .sp-logo-dark,html[data-theme="light"] #gate .sp-logo-dark{display:none}
+html[data-theme="light"] header .sp-logo-light,html[data-theme="light"] #gate .sp-logo-light{display:block}
+a:has(.wordmark-wrap){text-decoration:none}
+#gate .sp-logo{height:auto;width:230px;margin:0 auto 14px}
+footer .sp-logo{height:44px;width:auto;margin-bottom:10px}
 .tag{font:700 20px/1.1 var(--disp);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);flex:1;min-width:200px}
 .tag em{font-style:normal;color:var(--green)}
 nav.main{display:flex;gap:6px;flex-wrap:wrap;flex:1 0 100%;border-top:3px solid var(--border);padding-top:8px}
@@ -193,7 +195,6 @@ article[id]{scroll-margin-top:16px}
 /* footer */
 footer{margin-top:54px;background:var(--footer);color:var(--footer-text);padding:34px 0 40px;border-top:8px solid var(--red)}
 footer .cols{display:grid;grid-template-columns:1.1fr 1.6fr;gap:30px}
-footer .logo{width:200px;margin-bottom:10px}
 footer h4{font:800 20px/1 var(--disp);text-transform:uppercase;letter-spacing:.1em;color:var(--lime);margin:0 0 8px}
 footer p,footer li{font-size:13.5px;margin:0 0 8px}
 footer ul{margin:0;padding-left:18px}
@@ -209,8 +210,8 @@ footer a{color:#fff}
 @media (max-width:640px){
   body{font-size:15.5px}
   .wrap{padding:0 16px}
-  .logo{width:210px}
-  .wordmark{font-size:28px}
+  .sp-logo{height:52px}
+  #gate .sp-logo{height:auto;width:210px}
   .mast .wrap{gap:10px}
   .tag{font-size:17px}
   nav.main{width:100%}
@@ -461,7 +462,6 @@ dialog#shot-dialog::backdrop{background:rgba(13,13,18,.72)}
   body.is-printing-recipe .recipe-print-foot{display:block;margin:16px 0 0;font-size:12px;color:#000}
 }
 
-html[data-theme="dark"] .logo{background:#f4f1e6;border-radius:10px;padding:4px 6px}
 html[data-theme="dark"] nav.main a,html[data-theme="dark"] .nav-toggle{box-shadow:inset 0 0 0 2px var(--border)}
 html[data-theme="dark"] .lead .big,html[data-theme="dark"] .story.big,html[data-theme="dark"] .dd{border:2px solid var(--border)}
 html[data-theme="dark"] .potw-photo img,html[data-theme="dark"] .strain-photo img,html[data-theme="dark"] .column img{background:#f4f1e6;box-shadow:0 0 0 1px var(--border)}
