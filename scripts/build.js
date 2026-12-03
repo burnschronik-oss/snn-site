@@ -1584,6 +1584,8 @@ function renderAbout(prefix) {
     <p>SNN covers US cannabis news: policy, legalization, business, science, and culture. It also covers licensed dispensary deals in Southern California, munchies, grow tips, culture, and pop culture.</p>
     <h3>Masthead</h3>
     <p>Sean Burns, Editor-in-Chief.</p>
+    <h3>On the ground</h3>
+    <p>SNN shows up. We go to Southern California cannabis events and write about them firsthand: live coverage, interviews with growers, brands, and personalities, taste tests, and hands-on reviews by Editor-in-Chief Sean Burns. If it is worth the drive, we are there with a notebook, not a press release.</p>
     <h3>Editorial standards</h3>
     <ul>
       <li>Every story links its real source. We summarize and link. We never copy articles.</li>
@@ -1611,13 +1613,13 @@ function renderMediaKit(prefix) {
       <div><dt>Founded</dt><dd>December 2026</dd></div>
       <div><dt>Location</dt><dd>Temecula, CA. Covers Southern California and national cannabis news.</dd></div>
       <div><dt>Beats</dt><dd>Policy, legalization, business, science, culture, pop culture, Southern California licensed dispensary deals, munchies, and grow tips.</dd></div>
-      <div><dt>Formats</dt><dd>Daily news, deals roundup, munchies guides, grow column, event coverage, and a newsletter.</dd></div>
+      <div><dt>Formats</dt><dd>Daily news, deals roundup, munchies guides, grow column, live event coverage, interviews, taste tests and firsthand reviews, and a newsletter.</dd></div>
       <div><dt>Social</dt><dd>X <a href="https://x.com/burnschronik" rel="noopener" target="_blank">@burnschronik</a></dd></div>
       <div><dt>Newsletter</dt><dd><a href="${home}">Sign up on the homepage</a></dd></div>
       <div><dt>Audience</dt><dd>Audience stats available on request.</dd></div>
     </dl>
     <h3>Press credentials and event coverage</h3>
-    <p>SNN covers cannabis events and welcomes media invites at <a href="mailto:snn@burnschronikstudios.com">snn@burnschronikstudios.com</a>.</p>
+    <p>SNN attends and covers cannabis events in person, Southern California first, plus select national shows. Media invites and interview requests are welcome at <a href="mailto:snn@burnschronikstudios.com">snn@burnschronikstudios.com</a>.</p>
     ${shareLink(prefix, "/media-kit/", "SNN Media Kit")}
   </article></main>`;
 }
@@ -1884,6 +1886,10 @@ function assertOutput(outDir, editions, potw) {
   if (!home.includes("application/rss+xml")) fail("Homepage is missing the feed link");
   const about = fs.readFileSync(path.join(outDir, "about", "index.html"), "utf8");
   if (!about.includes("No medical claims")) fail("About page is missing the medical-claims rule");
+  if (!about.includes("On the ground")) fail("About page is missing the live-events section");
+  const mediaKit = fs.readFileSync(path.join(outDir, "media-kit", "index.html"), "utf8");
+  if (!mediaKit.includes("taste tests and firsthand reviews")) fail("Media kit is missing live event coverage");
+  if (!mediaKit.includes("in person")) fail("Media kit does not say SNN attends events in person");
   const privacy = fs.readFileSync(path.join(outDir, "privacy", "index.html"), "utf8");
   if (!privacy.includes("https://kit.com/privacy")) fail("Privacy page is missing Kit's privacy policy");
   if (!privacy.includes("unsubscribe from any email")) fail("Privacy page is missing the unsubscribe line");
