@@ -1,4 +1,7 @@
-const ALLOWED_ORIGIN = "https://snn.burnschronikstudios.com";
+const ALLOWED_ORIGINS = new Set([
+  "https://thestonerpost.com",
+  "https://snn.burnschronikstudios.com",
+]);
 const FROM = "snn@burnschronikstudios.com";
 const TO = "burnschronik@gmail.com";
 const MAX_BYTES = 8 * 1024 * 1024;
@@ -12,24 +15,24 @@ const TYPES = {
   "image/heif": "heic",
 };
 
-function corsHeaders() {
+function corsHeaders(origin) {
   return {
-    "Access-Control-Allow-Origin": ALLOWED_ORIGIN,
+    "Access-Control-Allow-Origin": ALLOWED_ORIGINS.has(origin) ? origin : "https://thestonerpost.com",
     "Access-Control-Allow-Methods": "POST, OPTIONS",
     "Access-Control-Allow-Headers": "Content-Type",
     "Vary": "Origin",
   };
 }
 
-function json(status, body) {
+function json(status, body, origin) {
   return new Response(JSON.stringify(body), {
     status,
-    headers: { "Content-Type": "application/json; charset=utf-8", ...corsHeaders() },
+    headers: { "Content-Type": "application/json; charset=utf-8", ...corsHeaders(origin) },
   });
 }
 
 function allowedOrigin(request) {
-  return request.headers.get("Origin") === ALLOWED_ORIGIN;
+  return ALLOWED_ORIGINS.has(request.headers.get("Origin"));
 }
 
 function extension(filename, type) {
@@ -66,9 +69,9 @@ function submissionKind(value) {
 
 function buildRawMessage({ kind, credit, email, city, caption, strain, setting, medium, week, details, reviewType, product, brand, license, retailer, price, notes, filename, contentType, bytes }) {
   const boundary = "snn-" + crypto.randomUUID();
-  const subject = kind === "grow" ? "SNN Submit Your Grow" : kind === "review" ? "SNN Review Submission" : "SNN Picture of the Week";
+  const subject = kind === "grow" ? "The Stoner Post Submit Your Grow" : kind === "review" ? "The Stoner Post Review Submission" : "The Stoner Post Picture of the Week";
   const text = [
-    "A submission arrived from snn.burnschronikstudios.com.",
+    "A submission arrived from thestonerpost.com.",
     "Kind: " + kind,
     "",
     "Name / credit: " + (credit || "(none)"),
@@ -88,12 +91,12 @@ function buildRawMessage({ kind, credit, email, city, caption, strain, setting, 
     "Grow details: " + (details || "(none)"),
     "Caption: " + (caption || "(none)"),
     "",
-    "The sender checked both boxes: they are 21 or older, and SNN may publish this with credit.",
+    "The sender checked both boxes: they are 21 or older, and The Stoner Post may publish this with credit.",
     "",
   ].join("\r\n");
   const headers = [
     "MIME-Version: 1.0",
-    "From: Stoner News Network <" + FROM + ">",
+    "From: The Stoner Post <" + FROM + ">",
     "To: " + TO,
     "Subject: " + subject,
   ];
@@ -127,44 +130,45 @@ function buildRawMessage({ kind, credit, email, city, caption, strain, setting, 
 
 export default {
   async fetch(request, env) {
+    const origin = request.headers.get("Origin");
     if (!allowedOrigin(request)) {
-      return json(403, { ok: false, error: "origin" });
+      return json(403, { ok: false, error: "origin" }, origin);
     }
     if (request.method === "OPTIONS") {
-      return new Response(null, { status: 204, headers: corsHeaders() });
+      return new Response(null, { status: 204, headers: corsHeaders(origin) });
     }
     if (request.method !== "POST") {
-      return json(405, { ok: false, error: "method" });
+      return json(405, { ok: false, error: "method" }, origin);
     }
 
     let form;
     try {
       form = await request.formData();
     } catch {
-      return json(400, { ok: false, error: "form" });
+      return json(400, { ok: false, error: "form" }, origin);
     }
 
     if ((form.get("company") || "").toString().trim()) {
-      return json(200, { ok: true });
+      return json(200, { ok: true }, origin);
     }
     if (form.get("age21") !== "yes" || form.get("permission") !== "yes") {
-      return json(400, { ok: false, error: "checks" });
+      return json(400, { ok: false, error: "checks" }, origin);
     }
 
     const kind = submissionKind(form.get("kind"));
     const photo = form.get("photo");
     const hasPhoto = photo && typeof photo.arrayBuffer === "function" && photo.size > 0;
     if (!hasPhoto && kind !== "review") {
-      return json(400, { ok: false, error: "photo" });
+      return json(400, { ok: false, error: "photo" }, origin);
     }
     let filename = "";
     let contentType = "";
     let bytes = null;
     if (hasPhoto) {
-      if (photo.size > MAX_BYTES) return json(400, { ok: false, error: "size" });
+      if (photo.size > MAX_BYTES) return json(400, { ok: false, error: "size" }, origin);
       const type = (photo.type || "").toLowerCase();
       const ext = extension(photo.name, type);
-      if (!ext) return json(400, { ok: false, error: "type" });
+      if (!ext) return json(400, { ok: false, error: "type" }, origin);
       contentType = TYPES[type] ? type : "image/" + (ext === "jpg" ? "jpeg" : ext);
       bytes = new Uint8Array(await photo.arrayBuffer());
       filename = (headerSafe(photo.name) || "shot") + (/\.[a-z0-9]+$/i.test(photo.name || "") ? "" : "." + ext);
@@ -194,6 +198,6 @@ export default {
 
     const { EmailMessage } = await import("cloudflare:email");
     await env.EMAIL.send(new EmailMessage(FROM, TO, raw));
-    return json(200, { ok: true });
+    return json(200, { ok: true }, origin);
   },
 };

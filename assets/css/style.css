@@ -1,4 +1,4 @@
-/* SNN – Stoner News Network · preview stylesheet. Self-contained: no external requests. */
+/* The Stoner Post. Self-contained: no external requests. */
 @font-face{font-family:"Barlow Condensed";src:url("../fonts/BarlowCondensed-Bold.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
 @font-face{font-family:"Barlow Condensed";src:url("../fonts/BarlowCondensed-ExtraBold.ttf") format("truetype");font-weight:800;font-style:normal;font-display:swap}
 @font-face{font-family:"Barlow Condensed";src:url("../fonts/BarlowCondensed-ExtraBoldItalic.ttf") format("truetype");font-weight:800;font-style:italic;font-display:swap}
@@ -83,6 +83,10 @@ img,svg{max-width:100%}
 .theme-toggle button:focus-visible{outline:3px solid var(--focus);outline-offset:-3px}
 .mast .wrap{display:flex;align-items:center;gap:22px;padding-top:16px;padding-bottom:14px;flex-wrap:wrap}
 .logo{display:block;width:260px;height:auto}
+.wordmark{display:block;margin:0;font:800 34px/0.9 var(--disp);letter-spacing:.01em;color:var(--text);text-decoration:none}
+a:has(.wordmark){text-decoration:none}
+#gate .wordmark{margin:0 auto 14px;font-size:32px}
+footer .wordmark{font-size:28px;margin-bottom:10px;color:var(--footer-text)}
 .tag{font:700 20px/1.1 var(--disp);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);flex:1;min-width:200px}
 .tag em{font-style:normal;color:var(--green)}
 nav.main{display:flex;gap:6px;flex-wrap:wrap;flex:1 0 100%;border-top:3px solid var(--border);padding-top:8px}
@@ -206,6 +210,7 @@ footer a{color:#fff}
   body{font-size:15.5px}
   .wrap{padding:0 16px}
   .logo{width:210px}
+  .wordmark{font-size:28px}
   .mast .wrap{gap:10px}
   .tag{font-size:17px}
   nav.main{width:100%}

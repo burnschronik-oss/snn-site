@@ -1,10 +1,10 @@
-# Stoner News Network
+# The Stoner Post
 
-SNN is a cannabis magazine for adults 21+, published by BurnsChronik Studios in Temecula, CA. A new edition comes out every day by 8:00 AM Pacific.
+The Stoner Post is a cannabis magazine for adults 21+, published by BurnsChronik Studios in Temecula, CA. A new edition comes out every day by 8:00 AM Pacific.
 
-- Custom domain: https://snn.burnschronikstudios.com
+- Custom domain: https://thestonerpost.com
 - Project URL: https://burnschronik-oss.github.io/snn-site/
-- Corrections: snn@burnschronikstudios.com
+- Corrections: tips@thestonerpost.com
 
 The live site is static HTML. A push to `main` runs `node scripts/build.js` in GitHub Actions and deploys the `dist/` folder to GitHub Pages. The action uses the free GitHub-hosted runner. It does not install packages or call an API.
 
@@ -18,7 +18,7 @@ The live site is static HTML. A push to `main` runs `node scripts/build.js` in G
 - `"mwf"`: those same lines say Monday, Wednesday, and Friday.
 - `"weekly"`: those same lines say a new edition comes out every Monday.
 
-Have the day's new stories and module refresh on `main` by 8:00 AM Pacific. The homepage is a rolling front page: older stories stay up, and new ones are added on top. `/editions/YYYY-MM-DD/` stays as that day's roundup. Weekly features stay on their own cadence: Picture of the Week and Infused Recipe of the Week refresh on Mondays, Grow Tips runs each Wednesday from the SNN Grow Desk, and Strain of the Month changes once a month.
+Have the day's new stories and module refresh on `main` by 8:00 AM Pacific. The homepage is a rolling front page: older stories stay up, and new ones are added on top. `/editions/YYYY-MM-DD/` stays as that day's roundup. Weekly features stay on their own cadence: Picture of the Week and Infused Recipe of the Week refresh on Mondays, Grow Tips runs each Wednesday from the The Stoner Post Grow Desk, and Strain of the Month changes once a month.
 
 ## How the pages fit together
 
@@ -48,10 +48,10 @@ The site opens in dark mode. A Light / Dark control in the header stores the cho
 
 Add stories. Do not delete old story files. The front page puts the newest ones on top and leaves the rest in the Latest river and on `/news/`.
 
-1. Add `content/stories/YYYY-MM-DD-slug.json`. The date is the day SNN publishes it. `slug` is lowercase words separated by hyphens, and it has to match the filename. Required fields: `date`, `slug`, `category` (the section tag), `categoryClass` (`fed`, `state`, `biz`, `sci`, `cult`, `pop`, or `life`), `source`, `published` (the source's own date line), `headline`, `dek`, `body` (the original summary), and `link` (`href` and `label`, both `https`). Optional: `lead` (`true` on the one story that should be the big lead; if none is flagged, the newest story is the lead), `position` (order within the same day, low numbers first), `updated` (`YYYY-MM-DD`, shown as Updated), `also`, and `clock` (the countdown block, same shape as the Dec. 11 hemp story).
+1. Add `content/stories/YYYY-MM-DD-slug.json`. The date is the day The Stoner Post publishes it. `slug` is lowercase words separated by hyphens, and it has to match the filename. Required fields: `date`, `slug`, `category` (the section tag), `categoryClass` (`fed`, `state`, `biz`, `sci`, `cult`, `pop`, or `life`), `source`, `published` (the source's own date line), `headline`, `dek`, `body` (the original summary), and `link` (`href` and `label`, both `https`). Optional: `lead` (`true` on the one story that should be the big lead; if none is flagged, the newest story is the lead), `position` (order within the same day, low numbers first), `updated` (`YYYY-MM-DD`, shown as Updated), `also`, and `clock` (the countdown block, same shape as the Dec. 11 hemp story).
 2. To make that story the lead, set `"lead": true` on it. Take `"lead": true` off the previous lead when you want a different one on top. Leaving it set keeps that story as the lead until a newer flagged story exists.
 3. Refresh the daily modules in the latest `content/editions/YYYY-MM-DD.json`: `deals`, `foodDay`, `munchies`, and `picks`. Keep each deal's `checked` line. When an offer has a known end date, set `expiresOn` to `YYYY-MM-DD`. The current deals page drops a deal once that date is in the past. Prose in `expires` can stay for the reader. If you do not know an end date, leave `expiresOn` off and the deal stays up.
-4. On Mondays, replace `content/recipe-of-the-week.json` and `content/picture-of-the-week.json` when those change. On Wednesdays, add that week's Grow Tips file under `content/grow/`. The byline is `SNN Grow Desk`. The Weekly Burn, the reviews column, is filed under `content/reviews/` when Sean signs off a piece. Leave a weekly file alone and the current one stays on the site. Culture columns land whenever the desk files one. Strain of the Month changes in its own monthly commit.
+4. On Mondays, replace `content/recipe-of-the-week.json` and `content/picture-of-the-week.json` when those change. On Wednesdays, add that week's Grow Tips file under `content/grow/`. The byline is `The Stoner Post Grow Desk`. The Weekly Burn, the reviews column, is filed under `content/reviews/` when Sean signs off a piece. Leave a weekly file alone and the current one stays on the site. Culture columns land whenever the desk files one. Strain of the Month changes in its own monthly commit.
 5. Commit. A pull request runs the same build and does not publish. Merging into `main` publishes. The new story is at `/news/YYYY/MM/DD/slug/`, in the sitemap, and in the RSS feed. Old story files stay. `/editions/YYYY-MM-DD/` keeps that day's roundup.
 
 A new edition file is only needed when the daily modules change on a new date. Copy `content/editions/2026-12-02.json`, set the next `issue` number, and replace `deals`, `foodDay`, `munchies`, and `picks`. Stories for that day still live in `content/stories/`, not inside the edition file.
@@ -131,13 +131,13 @@ In prose fields (`headline`, `body`, `what`, `details`, `caveat`, `expires`, `li
 
 ## Culture column
 
-Long pieces live in `content/culture/YYYY-MM-DD-slug.json` and publish at `/culture/slug/`. The index is `/culture/`. Fields: `title`, `dek`, `byline`, `date`, `slug`, `tags`, `body` (paragraphs; a phrase in `[label](https://...)` becomes a link, and `*italics*` stay italics), and `sources` (`href` and `label`). `byline` must be exactly `SNN Culture Desk`. Do not invent a person's name.
+Long pieces live in `content/culture/YYYY-MM-DD-slug.json` and publish at `/culture/slug/`. The index is `/culture/`. Fields: `title`, `dek`, `byline`, `date`, `slug`, `tags`, `body` (paragraphs; a phrase in `[label](https://...)` becomes a link, and `*italics*` stay italics), and `sources` (`href` and `label`). `byline` must be exactly `The Stoner Post Culture Desk`. Do not invent a person's name.
 
 A file whose name starts with `_`, or that sets `"publish": false`, is a draft. The default build skips it. `node scripts/build.js --drafts` includes drafts for a local look and is not what GitHub Actions runs. `content/culture/_2026-12-02-placeholder.json` is that draft. Copy it when you write the first real column, drop the underscore, and remove `publish` or set it to true.
 
 ## Grow Tips
 
-`content/grow/YYYY-MM-DD-slug.json` uses the same fields as a culture column. `byline` must be exactly `SNN Grow Desk`. Publish one each Wednesday. The first column is dated 2026-12-03. Frame it for adults 21 and older, tell readers to check state and local law, and remember California allows adults 21+ to grow up to six plants at home. No medical claims. The same draft rule applies. `content/grow/_2026-12-02-placeholder.json` is the unpublished template. The first real column is not in the repo yet.
+`content/grow/YYYY-MM-DD-slug.json` uses the same fields as a culture column. `byline` must be exactly `The Stoner Post Grow Desk`. Publish one each Wednesday. The first column is dated 2026-12-03. Frame it for adults 21 and older, tell readers to check state and local law, and remember California allows adults 21+ to grow up to six plants at home. No medical claims. The same draft rule applies. `content/grow/_2026-12-02-placeholder.json` is the unpublished template. The first real column is not in the repo yet.
 
 `/grow/` also has Submit your grow: a photo, strain name, indoor or outdoor, medium, week, grow details, credit name, city, a 21+ checkbox, a permission checkbox, and a honeypot. The form posts to `submitEndpoint` with a hidden `kind` of `grow`. The photo form posts `kind` of `photo`.
 
@@ -170,7 +170,7 @@ December 2026 is Dirty Unicorn (F) by Dirty Bird Genetics, from the North Atlant
 
 `content/recipe-of-the-week.json` is the recipe on `/recipes/`. The front page links to it. Replace the file on Mondays. If you skip it, last week's recipe stays up. The print button stays in the template.
 
-The safety box is part of the template, not the file. Every recipe page says: adults 21+ only, where legal; potency varies and SNN can't tell you the dose; start with a small piece and wait at least 2 hours; label them and keep them from kids and pets; don't drive. Do not add a milligram dose or a medical claim. The build rejects a field that contains a dollar price or a milligram amount.
+The safety box is part of the template, not the file. Every recipe page says: adults 21+ only, where legal; potency varies and The Stoner Post can't tell you the dose; start with a small piece and wait at least 2 hours; label them and keep them from kids and pets; don't drive. Do not add a milligram dose or a medical claim. The build rejects a field that contains a dollar price or a milligram amount.
 
 Write the method in your own words. If you follow one published recipe closely, set `adaptedFrom` to `{ "href", "label" }` with a real `https` page. Leave `adaptedFrom` out when the recipe is not tied to one source. No image field. Do not hotlink a photo.
 
@@ -189,7 +189,7 @@ Fields:
 
 The first recipe is classic cannabis brownies: a cannabutter (decarb, gentle butter infuse, strain) and an 8-inch pan of brownies baked at 325°F.
 
-A **Print recipe** button on the card calls `window.print` after adding `is-printing-recipe` to the body. Print CSS then shows only that card: the title, each part's ingredients and steps, pan, bake time, and yield, the 21+ safety note, and the line "Stoner News Network, snn.burnschronikstudios.com". The masthead, ticker, other sections, and the button itself stay off the paper. The class comes off after printing. The button is in the template, so it stays when the weekly JSON changes.
+A **Print recipe** button on the card calls `window.print` after adding `is-printing-recipe` to the body. Print CSS then shows only that card: the title, each part's ingredients and steps, pan, bake time, and yield, the 21+ safety note, and the line "The Stoner Post, thestonerpost.com". The masthead, ticker, other sections, and the button itself stay off the paper. The class comes off after printing. The button is in the template, so it stays when the weekly JSON changes.
 
 ## Update Picture of the Week
 
@@ -209,17 +209,17 @@ The photo is not part of the edition file. `content/picture-of-the-week.json` is
 3. Record the source URL and license in `notes/`. That folder is not published.
 4. Use a photo whose license allows free commercial use without asking: Unsplash, Pexels, or Wikimedia Commons CC0 or public domain. Do not use a share-alike license. No people, no brands, no logos.
 
-The "Submit your shot" box is part of the page template, not the weekly file. The rules on the page are: you must be 21 or older, the photo must be your own, submitting gives SNN permission to publish it with credit, no identifiable people without their consent, and nothing illegal under California law. The form posts to the Worker. If that send fails, the fallback email uses the subject `SNN Picture of the Week`.
+The "Submit your shot" box is part of the page template, not the weekly file. The rules on the page are: you must be 21 or older, the photo must be your own, submitting gives The Stoner Post permission to publish it with credit, no identifiable people without their consent, and nothing illegal under California law. The form posts to the Worker. If that send fails, the fallback email uses the subject `The Stoner Post Picture of the Week`.
 
 ## What stays on every page
 
-The 21+ gate, the disclaimer at the top, and the footer are in `scripts/build.js` and `scripts/partials/`. They are not fields in the edition file, so an edition edit cannot drop them. The footer mail link is snn@burnschronikstudios.com. Pages do not load remote fonts or remote images. Source links are ordinary links a reader chooses to open. Every page, including future editions, loads one script just before `</body>`: Cloudflare Web Analytics, the free cookieless beacon. The footer and the About page say so. There is no content-security-policy meta tag. This repo does not change burnschronikstudios.com or `app-ads.txt`.
+The 21+ gate, the disclaimer at the top, and the footer are in `scripts/build.js` and `scripts/partials/`. They are not fields in the edition file, so an edition edit cannot drop them. The footer mail link is tips@thestonerpost.com. Pages do not load remote fonts or remote images. Source links are ordinary links a reader chooses to open. Every page, including future editions, loads one script just before `</body>`: Cloudflare Web Analytics, the free cookieless beacon. The footer and the About page say so. There is no content-security-policy meta tag. This repo does not change burnschronikstudios.com or `app-ads.txt`.
 
 ## Photo submissions
 
-The Picture of the Week button opens an on-page form: choose a photo, preview it, optional name, city, and caption, and two required checkboxes. Submit your grow, on `/grow/`, uses the same upload path and adds strain, indoor or outdoor, medium, week, and grow details. The browser shrinks large images before upload. `submitEndpoint` in `content/site.json` is the POST URL (`https://snn-submit.burnschronik.workers.dev`). A failed upload falls back to a prefilled email to snn@burnschronikstudios.com. The form does not add its own script. Visit counts use the sitewide Cloudflare beacon.
+The Picture of the Week button opens an on-page form: choose a photo, preview it, optional name, city, and caption, and two required checkboxes. Submit your grow, on `/grow/`, uses the same upload path and adds strain, indoor or outdoor, medium, week, and grow details. The browser shrinks large images before upload. `submitEndpoint` in `content/site.json` is the POST URL (`https://snn-submit.burnschronik.workers.dev`). A failed upload falls back to a prefilled email to tips@thestonerpost.com. The form does not add its own script. Visit counts use the sitewide Cloudflare beacon.
 
-The Worker lives in `worker/` and is not deployed from this repo's GitHub Action. The copy in this repo now sets the email subject from the form's `kind` field: `SNN Picture of the Week` or `SNN Submit Your Grow`. A missing or unknown `kind` stays `SNN Picture of the Week`, so the Worker that is already live keeps accepting photo posts. **That live Worker still needs a redeploy before grow emails use the new subject and the extra fields.** Do not assume a push to `main` redeploys it.
+The Worker lives in `worker/` and is not deployed from this repo's GitHub Action. The copy in this repo now sets the email subject from the form's `kind` field: `The Stoner Post Picture of the Week` or `The Stoner Post Submit Your Grow`. A missing or unknown `kind` stays `The Stoner Post Picture of the Week`, so the Worker that is already live keeps accepting photo posts. **That live Worker still needs a redeploy before grow emails use the new subject and the extra fields.** Do not assume a push to `main` redeploys it.
 
 1. `cd worker`
 2. `npx wrangler login` (or set `CLOUDFLARE_API_TOKEN`)
@@ -227,20 +227,20 @@ The Worker lives in `worker/` and is not deployed from this repo's GitHub Action
 4. Copy the `*.workers.dev` URL the command prints.
 5. Set `submitEndpoint` in `content/site.json` to that URL and push to `main`.
 
-Worker name: `snn-submit`. Binding: `EMAIL`, a send_email binding whose `destination_address` is `burnschronik@gmail.com`. The message is sent from `snn@burnschronikstudios.com`. The Worker accepts posts only from `https://snn.burnschronikstudios.com`. It does not use R2, KV, or any paid feature. Deploy steps are repeated in `worker/README.md`.
+Worker name: `snn-submit`. Binding: `EMAIL`, a send_email binding whose `destination_address` is `burnschronik@gmail.com`. The message is still sent from `snn@burnschronikstudios.com`, the address Email Routing already allows. On the site, tips go to `tips@thestonerpost.com` and business mail goes to `sean@thestonerpost.com`. The Worker accepts posts from `https://thestonerpost.com` and, during the move, `https://snn.burnschronikstudios.com`. The public form still posts to `https://snn-submit.burnschronik.workers.dev`. It does not use R2, KV, or any paid feature. Deploy steps are repeated in `worker/README.md`.
 
-Fonts are Barlow Condensed and Inter, SIL Open Font License 1.1, in `assets/fonts/` with their license texts. The wordmark is inline SVG. Share cards use `assets/images/og.png`, an original SNN graphic in the repo. Share-on-X links are ordinary `https://twitter.com/intent/tweet` anchors. They are not scripts and they do not load a tracker.
+Fonts are Barlow Condensed and Inter, SIL Open Font License 1.1, in `assets/fonts/` with their license texts. The masthead is the words The Stoner Post, set in Barlow Condensed. Share cards still use `assets/images/og.png` until a new logo is approved. Share-on-X links are ordinary `https://twitter.com/intent/tweet` anchors. They are not scripts and they do not load a tracker.
 
-The published site also gets `CNAME` (`snn.burnschronikstudios.com`), `robots.txt`, `sitemap.xml`, `feed.xml`, and `.nojekyll`. Those files belong to snn.burnschronikstudios.com only. This repo does not publish anything at the root of burnschronikstudios.com, and it does not add or change `app-ads.txt`.
+The published site also gets `CNAME` (`thestonerpost.com`), `robots.txt`, `sitemap.xml`, `feed.xml`, and `.nojekyll`. Those files belong to thestonerpost.com only. This repo does not publish anything at the root of burnschronikstudios.com, and it does not add or change `app-ads.txt`.
 
 ## Search, the sitemap, and the feed
 
 Every build rewrites `sitemap.xml`, `robots.txt`, and `feed.xml` from the files in `content/`. Pushing the day's edition to `main` is what keeps them current. There is no separate sitemap edit.
 
-`robots.txt` allows all crawlers and points at `https://snn.burnschronikstudios.com/sitemap.xml`. The sitemap lists the homepage, every section page (`/news/`, `/deals/`, `/munchies/`, `/culture/`, `/grow/`, `/strains/`, `/recipes/`, `/photos/`, `/about/`, `/privacy/`), every story at `/news/YYYY/MM/DD/slug/`, every `/editions/YYYY-MM-DD/`, every published culture and grow article, and `/archive/` once a second edition exists. The RSS feed includes every story URL. Each URL has a `lastmod`: the edition date for the front page, news, deals, munchies, about, privacy, and that edition; the column date for a culture or grow piece; `weekOf` for the recipe and the photo; the later of the strain month and the latest edition for `/strains/`.
+`robots.txt` allows all crawlers and points at `https://thestonerpost.com/sitemap.xml`. The sitemap lists the homepage, every section page (`/news/`, `/deals/`, `/munchies/`, `/culture/`, `/grow/`, `/strains/`, `/recipes/`, `/photos/`, `/about/`, `/privacy/`), every story at `/news/YYYY/MM/DD/slug/`, every `/editions/YYYY-MM-DD/`, every published culture and grow article, and `/archive/` once a second edition exists. The RSS feed includes every story URL. Each URL has a `lastmod`: the edition date for the front page, news, deals, munchies, about, privacy, and that edition; the column date for a culture or grow piece; `weekOf` for the recipe and the photo; the later of the strain month and the latest edition for `/strains/`.
 
 `feed.xml` is the RSS feed. It lists the latest 30 news stories and published culture or grow columns, newest first. Each item uses 8:00 AM Pacific on its date. Every HTML page links that feed from the head. Draft files (a leading underscore or `"publish": false`) stay out of the feed and the sitemap.
 
-Page titles, descriptions, and canonical URLs are per page. The homepage canonical is `/`. An edition's canonical is `/editions/YYYY-MM-DD/`. Open Graph and Twitter card tags stay on every page, using `images/og.png`. The homepage also carries Organization and WebSite structured data. News stories and culture or grow columns carry NewsArticle structured data. The author is the organization named on the byline: `SNN`, `SNN Culture Desk`, or `SNN Grow Desk`. The publisher is BurnsChronik Studios.
+Page titles, descriptions, and canonical URLs are per page. The homepage canonical is `/`. An edition's canonical is `/editions/YYYY-MM-DD/`. Open Graph and Twitter card tags stay on every page, using `images/og.png`. The homepage also carries Organization and WebSite structured data. News stories and culture or grow columns carry NewsArticle structured data. The author is the organization named on the byline: `The Stoner Post`, `The Stoner Post Culture Desk`, or `The Stoner Post Grow Desk`. The publisher is BurnsChronik Studios.
 
-`/about/` states who publishes SNN, the corrections address snn@burnschronikstudios.com, and the editorial rules: sources linked, deals dated, adults 21+, no medical claims. News stories show a By SNN line and the edition date. Columns show the desk byline and the column date. The 21+ notice stays on every page. Visit counts use Cloudflare Web Analytics, which sets no cookie and does not follow a reader from site to site.
+`/about/` states who publishes The Stoner Post, the corrections address tips@thestonerpost.com, and the editorial rules: sources linked, deals dated, adults 21+, no medical claims. News stories show a By The Stoner Post line and the edition date. Columns show the desk byline and the column date. The 21+ notice stays on every page. Visit counts use Cloudflare Web Analytics, which sets no cookie and does not follow a reader from site to site.

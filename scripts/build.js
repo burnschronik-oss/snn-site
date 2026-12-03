@@ -2,7 +2,7 @@
 "use strict";
 
 /*
- * SNN static-site generator. Node built-ins only, so the GitHub Action
+ * The Stoner Post static-site generator. Node built-ins only, so the GitHub Action
  * does not install packages or call a paid service.
  *
  *   node scripts/build.js            write ./dist
@@ -14,7 +14,9 @@ const os = require("os");
 const path = require("path");
 
 const ROOT = path.resolve(__dirname, "..");
-const ORIGIN = "https://snn.burnschronikstudios.com";
+const ORIGIN = "https://thestonerpost.com";
+const TIPS_EMAIL = "tips@thestonerpost.com";
+const BUSINESS_EMAIL = "sean@thestonerpost.com";
 const VISIT_NOTE = "We count visits with Cloudflare Web Analytics, which uses no cookies and doesn't track you across sites.";
 const BEACON = "<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"74684c2eb9364857877c68a96a18c7e2\"}'></script><!-- End Cloudflare Web Analytics -->";
 const KIT_SIGNUP = `<script async data-uid="c23446c882" src="https://stoner-news-network.kit.com/c23446c882/index.js"></script>`;
@@ -25,21 +27,21 @@ const ALLOWED_SCRIPTS = new Set([
 const SCHEDULES = {
   daily: {
     taglineHtml: "A new edition every day by 8 AM Pacific. <em>Mellow delivery.</em>",
-    meta: "SNN: a cannabis magazine for adults 21+. A new edition every day by 8 AM Pacific. Top stories, SoCal deals, munchies and picks.",
-    aboutHtml: "SNN is an online cannabis magazine for adults 21+, with a new edition every day by 8 AM Pacific, published by <strong>BurnsChronik Studios</strong>, Temecula, CA. The name is a playful nod to cable news. We're not affiliated with any news network.",
-    archive: "Past editions of SNN, a cannabis magazine for adults 21+ from BurnsChronik Studios. A new edition every day by 8 AM Pacific.",
+    meta: "The Stoner Post: a cannabis magazine for adults 21+. A new edition every day by 8 AM Pacific. Top stories, SoCal deals, munchies and picks.",
+    aboutHtml: "The Stoner Post is an online cannabis magazine for adults 21+, with a new edition every day by 8 AM Pacific, published by <strong>BurnsChronik Studios</strong>, Temecula, CA.",
+    archive: "Past editions of The Stoner Post, a cannabis magazine for adults 21+ from BurnsChronik Studios. A new edition every day by 8 AM Pacific.",
   },
   mwf: {
     taglineHtml: "New editions every Monday, Wednesday &amp; Friday. <em>Mellow delivery.</em>",
-    meta: "SNN: a cannabis magazine for adults 21+. New editions every Monday, Wednesday, and Friday. Top stories, SoCal deals, munchies and picks.",
-    aboutHtml: "SNN is an online cannabis magazine for adults 21+, with new editions every Monday, Wednesday, and Friday, published by <strong>BurnsChronik Studios</strong>, Temecula, CA. The name is a playful nod to cable news. We're not affiliated with any news network.",
-    archive: "Past editions of SNN, a cannabis magazine for adults 21+ from BurnsChronik Studios. New editions every Monday, Wednesday, and Friday.",
+    meta: "The Stoner Post: a cannabis magazine for adults 21+. New editions every Monday, Wednesday, and Friday. Top stories, SoCal deals, munchies and picks.",
+    aboutHtml: "The Stoner Post is an online cannabis magazine for adults 21+, with new editions every Monday, Wednesday, and Friday, published by <strong>BurnsChronik Studios</strong>, Temecula, CA.",
+    archive: "Past editions of The Stoner Post, a cannabis magazine for adults 21+ from BurnsChronik Studios. New editions every Monday, Wednesday, and Friday.",
   },
   weekly: {
     taglineHtml: "New editions every Monday. <em>Mellow delivery.</em>",
-    meta: "SNN: a cannabis magazine for adults 21+. New editions every Monday. Top stories, SoCal deals, munchies and picks.",
-    aboutHtml: "SNN is an online cannabis magazine for adults 21+, with a new edition every Monday, published by <strong>BurnsChronik Studios</strong>, Temecula, CA. The name is a playful nod to cable news. We're not affiliated with any news network.",
-    archive: "Past editions of SNN, a cannabis magazine for adults 21+ from BurnsChronik Studios. New editions every Monday.",
+    meta: "The Stoner Post: a cannabis magazine for adults 21+. New editions every Monday. Top stories, SoCal deals, munchies and picks.",
+    aboutHtml: "The Stoner Post is an online cannabis magazine for adults 21+, with a new edition every Monday, published by <strong>BurnsChronik Studios</strong>, Temecula, CA.",
+    archive: "Past editions of The Stoner Post, a cannabis magazine for adults 21+ from BurnsChronik Studios. New editions every Monday.",
   },
 };
 let SITE = null;
@@ -75,11 +77,11 @@ function shotMailto(subject) {
     "City: ",
     "Caption: ",
     "",
-    "I'm 21+, I took this photo, and SNN can publish it with credit.",
+    "I'm 21+, I took this photo, and The Stoner Post can publish it with credit.",
     "",
     "Please attach the photo in your email app.",
   ].join("\n");
-  return "mailto:snn@burnschronikstudios.com?subject=" + encodeURIComponent(subject || "SNN Picture of the Week") + "&body=" + encodeURIComponent(body);
+  return "mailto:tips@thestonerpost.com?subject=" + encodeURIComponent(subject || "The Stoner Post Picture of the Week") + "&body=" + encodeURIComponent(body);
 }
 
 function readJson(file) {
@@ -1089,21 +1091,21 @@ function renderPicture(potw, prefix) {
           <ul>
             <li>You must be 21 or older.</li>
             <li>The photo must be your own.</li>
-            <li>Submitting gives SNN permission to publish it with credit.</li>
+            <li>Submitting gives The Stoner Post permission to publish it with credit.</li>
             <li>No identifiable people without their consent.</li>
             <li>Nothing illegal under California law.</li>
           </ul>
         </div>
         <a class="shot-btn" id="shot-open" href="${esc(shotMailto())}">
           <span class="shot-kicker">Submit your shot</span>
-          <span class="shot-label">Get your pic on SNN</span>
+          <span class="shot-label">Get your pic on The Stoner Post</span>
         </a>
       </aside>
     </div>
     <dialog id="shot-dialog" aria-labelledby="shot-dialog-h">
       <form id="shot-form" class="upload-form" data-endpoint="${esc(SITE.submitEndpoint)}" method="post" action="#shot-form">
         <input type="hidden" name="kind" value="photo">
-        <h3 id="shot-dialog-h">Get your pic on SNN</h3>
+        <h3 id="shot-dialog-h">Get your pic on The Stoner Post</h3>
         <p class="shot-lead">Choose a photo. On a phone, that opens the camera roll or the camera.</p>
         <div class="shot-fields">
           <label class="file-btn">Choose photo
@@ -1115,7 +1117,7 @@ function renderPicture(potw, prefix) {
           <label>Caption <textarea name="caption" rows="3"></textarea></label>
           <label class="hp">Company <input name="company" tabindex="-1" autocomplete="off"></label>
           <label class="check"><input type="checkbox" name="age21" value="yes" required> I'm 21+</label>
-          <label class="check"><input type="checkbox" name="permission" value="yes" required> I took this photo and SNN may publish it with credit</label>
+          <label class="check"><input type="checkbox" name="permission" value="yes" required> I took this photo and The Stoner Post may publish it with credit</label>
         </div>
         <p id="shot-status" data-status role="status"></p>
         <div class="shot-actions">
@@ -1195,9 +1197,9 @@ function renderRecipe(recipe) {
       </div>
       ${credit}
       <aside class="recipe-safe">
-        <p><strong>Adults 21+ only, where legal.</strong> Potency varies a lot with flower and method, and SNN can't tell you the dose of your batch. Start low (a small piece), wait at least 2 hours before eating more, since edibles kick in slowly. Label them clearly and keep them away from kids and pets. Don't drive.</p>
+        <p><strong>Adults 21+ only, where legal.</strong> Potency varies a lot with flower and method, and The Stoner Post can't tell you the dose of your batch. Start low (a small piece), wait at least 2 hours before eating more, since edibles kick in slowly. Label them clearly and keep them away from kids and pets. Don't drive.</p>
       </aside>
-      <p class="recipe-print-foot">Stoner News Network, snn.burnschronikstudios.com</p>
+      <p class="recipe-print-foot">The Stoner Post, thestonerpost.com</p>
     </article>
   </section>`;
 }
@@ -1238,14 +1240,14 @@ function moduleCards(edition, { prefix, potw, strain, recipe, culture, grow, sto
   const latestLife = stories.find((story) => story.categoryClass === "life");
   const latestReview = reviews[0];
   const cards = [
-    ["Culture", latestCulture ? latestCulture.title : "The column starts when the desk files", latestCulture ? latestCulture.dek : "Long pieces from the SNN Culture Desk. No column is up yet.", `${prefix}culture/`],
+    ["Culture", latestCulture ? latestCulture.title : "The column starts when the desk files", latestCulture ? latestCulture.dek : "Long pieces from The Stoner Post Culture Desk. No column is up yet.", `${prefix}culture/`],
     ["Pop Culture", latestPop ? latestPop.headline : "Shows, movies, music", latestPop ? latestPop.dek : "Cannabis in the mainstream, with the source attached.", `${prefix}pop-culture/`],
     ["Lifestyle", latestLife ? latestLife.headline : "Apparel, gear, and the rest of the day", latestLife ? latestLife.dek : "Streetwear, gear, munchies, energy drinks, games, and events.", `${prefix}lifestyle/`],
     ["The Weekly Burn", latestReview ? latestReview.title : "Reviews by Sean Burns", latestReview ? latestReview.dek : "First-hand notes on brands, strains, seeds, and home-grow plants. Nothing filed yet.", `${prefix}reviews/`],
     ["Deals", "SoCal deals, closest to Temecula", edition.deals.intro, `${prefix}deals/`],
     ["Strain", strain.strain, strain.blurb, `${prefix}strains/`],
     ["Recipe", recipe.title, recipe.intro, `${prefix}recipes/`],
-    ["Grow", latestGrow ? latestGrow.title : "Grow Tips", latestGrow ? latestGrow.dek : "Home-grow notes from the SNN Grow Desk. Nothing filed yet.", `${prefix}grow/`],
+    ["Grow", latestGrow ? latestGrow.title : "Grow Tips", latestGrow ? latestGrow.dek : "Home-grow notes from The Stoner Post Grow Desk. Nothing filed yet.", `${prefix}grow/`],
     ["Picture of the Week", potw.title, potw.caption, `${prefix}photos/`],
     ["Picks", "From the latest edition", edition.picks.intro, `${prefix}strains/#picks`],
     ["Munchies", edition.munchies.places[0] ? edition.munchies.places[0].name : "Snack stops", edition.munchies.intro, `${prefix}munchies/`],
@@ -1266,7 +1268,7 @@ function storyStamp(story) {
 }
 
 function renderRiverItem(story, prefix) {
-  return `<a class="river-item" href="${esc(storyHref(story, prefix))}"><span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span><strong>${inline(story.headline)}</strong><em>${inline(story.dek)}</em><span class="when">By SNN · ${storyStamp(story)}</span></a>`;
+  return `<a class="river-item" href="${esc(storyHref(story, prefix))}"><span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span><strong>${inline(story.headline)}</strong><em>${inline(story.dek)}</em><span class="when">By The Stoner Post · ${storyStamp(story)}</span></a>`;
 }
 
 function renderRollingFront(stories, edition, ctx) {
@@ -1278,14 +1280,14 @@ function renderRollingFront(stories, edition, ctx) {
   const room = Math.max(0, 30 - shown);
   const river = rest.slice(4, 4 + room);
   const more = rest.length > 4 + river.length;
-  const heds = secondary.map((story) => `<a href="${esc(storyHref(story, prefix))}"><span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span><strong>${inline(story.headline)}</strong><span class="when">By SNN · ${storyStamp(story)}</span></a>`).join("\n      ");
+  const heds = secondary.map((story) => `<a href="${esc(storyHref(story, prefix))}"><span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span><strong>${inline(story.headline)}</strong><span class="when">By The Stoner Post · ${storyStamp(story)}</span></a>`).join("\n      ");
   const riverHtml = river.map((story) => renderRiverItem(story, prefix)).join("\n      ");
   const moreLink = more ? `<p class="more-news"><a href="${esc(prefix)}news/">More news</a></p>` : "";
   const leadStory = withHref(lead, prefix);
   return `${partial("notice.html")}
   ${shareLink(prefix || "./", lead.path, lead.headline)}
   <section class="front-lead" aria-label="Lead story">
-    ${renderStory(leadStory, true, { name: "SNN", date: lead.date, dateDisplay: formatLong(lead.date) })}
+    ${renderStory(leadStory, true, { name: "The Stoner Post", date: lead.date, dateDisplay: formatLong(lead.date) })}
   </section>
   <section class="hed-grid" aria-label="Secondary stories">
       ${heds}
@@ -1319,9 +1321,9 @@ function renderRoundup(edition, stories, ctx) {
   const lead = day[0];
   const rest = day.slice(1);
   const leadHtml = lead
-    ? renderStory(withHref(lead, prefix), true, { name: "SNN", date: lead.date || edition.date, dateDisplay: formatLong(lead.date || edition.date) })
+    ? renderStory(withHref(lead, prefix), true, { name: "The Stoner Post", date: lead.date || edition.date, dateDisplay: formatLong(lead.date || edition.date) })
     : "";
-  const cards = rest.map((story) => renderStory(withHref(story, prefix), false, { name: "SNN", date: story.date || edition.date, dateDisplay: formatLong(story.date || edition.date) })).join("\n");
+  const cards = rest.map((story) => renderStory(withHref(story, prefix), false, { name: "The Stoner Post", date: story.date || edition.date, dateDisplay: formatLong(story.date || edition.date) })).join("\n");
   return `${partial("notice.html")}
   <p class="dek">Issue No. ${pad(edition.issue)} · ${esc(edition.dateDisplay)}. The stories from this day stay here. The front page keeps adding newer ones on top.</p>
   <section class="front-lead" aria-label="Lead story">
@@ -1337,7 +1339,7 @@ function renderRoundup(edition, stories, ctx) {
 
 function renderSignup(prefix, size) {
   const privacy = esc((prefix || "") + "privacy/");
-  const title = size === "home" ? "Get SNN in your inbox" : "Newsletter";
+  const title = size === "home" ? "Get The Stoner Post in your inbox" : "Newsletter";
   const id = size === "home" ? ` id="newsletter"` : "";
   return `<aside class="signup signup-${size}"${id} aria-label="Newsletter signup">
     <h2>${title}</h2>
@@ -1374,7 +1376,7 @@ function renderTicker(items, prefix) {
 
 function renderDocument({ title, description, canonicalPath, prefix, topLeft, main, showArchive, archivePage, fine, jsonLd, ogType }) {
   const homeHref = prefix || "./";
-  const logo = `<svg class="logo" viewBox="0 0 296 76" role="img" aria-label="SNN – Stoner News Network"><use href="#snn-logo"/></svg>`;
+  const logo = `<span class="wordmark">The Stoner Post</span>`;
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -1395,19 +1397,17 @@ ${partial("theme-head.html")}
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(description)}">
 <meta name="twitter:image" content="${esc(ORIGIN + "/images/og.png")}">
-<link rel="alternate" type="application/rss+xml" title="SNN" href="${esc((prefix || "") + "feed.xml")}">
+<link rel="alternate" type="application/rss+xml" title="The Stoner Post" href="${esc((prefix || "") + "feed.xml")}">
 ${jsonLd || ""}
 <link rel="stylesheet" href="${esc(prefix)}css/style.css">
 <noscript><style>#gate{display:none}</style></noscript>
 </head>
 <body>
-${partial("sprite.html")}
-
 <div id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-h">
   <div class="box">
     ${logo}
     <h2 id="gate-h">Adults 21+ only</h2>
-    <p class="ask">SNN covers cannabis news, culture and legal California retail. You must be 21 or older to enter.</p>
+    <p class="ask">The Stoner Post covers cannabis news, culture and legal California retail. You must be 21 or older to enter.</p>
     <p class="no">Come back when you're 21. Stay safe out there.</p>
     <div class="btns">
       <button class="btn" id="yes" type="button">I'm 21 or older</button>
@@ -1423,7 +1423,7 @@ ${partial("sprite.html")}
 </div></div>
 
 <header class="mast"><div class="wrap">
-  <a href="${esc(homeHref)}" aria-label="SNN home">${logo}</a>
+  <a href="${esc(homeHref)}" aria-label="The Stoner Post home">${logo}</a>
   <div class="tag">${SITE.taglineHtml}</div>
   <div class="theme-toggle" role="group" aria-label="Color theme">
     <button type="button" data-theme-choice="light" aria-pressed="false">Light</button>
@@ -1456,8 +1456,8 @@ function renderEditionPage(edition, ctx) {
   const number = pad(edition.issue);
   const isHome = canonicalPath === "/";
   const title = isHome
-    ? "SNN — Stoner News Network"
-    : `SNN — Stoner News Network · Issue No. ${number} · ${edition.dateShort}`;
+    ? "The Stoner Post"
+    : `The Stoner Post · Issue No. ${number} · ${edition.dateShort}`;
   const description = isHome
     ? SITE.meta
     : clip(`${edition.topStories.lead.headline}. ${edition.topStories.lead.body.split("\n")[0]}`);
@@ -1470,14 +1470,14 @@ function renderEditionPage(edition, ctx) {
           "@id": `${ORIGIN}/#publisher`,
           name: "BurnsChronik Studios",
           url: `${ORIGIN}/`,
-          email: "snn@burnschronikstudios.com",
+          email: TIPS_EMAIL,
           logo: { "@type": "ImageObject", url: `${ORIGIN}/images/og.png` },
         },
         {
           "@type": "WebSite",
           "@id": `${ORIGIN}/#website`,
-          name: "Stoner News Network",
-          alternateName: "SNN",
+          name: "The Stoner Post",
+          alternateName: "The Stoner Post",
           url: `${ORIGIN}/`,
           publisher: { "@id": `${ORIGIN}/#publisher` },
         },
@@ -1493,7 +1493,7 @@ function renderEditionPage(edition, ctx) {
 <main id="top" class="wrap">
   ${body}
 </main>`;
-  const fine = `Issue No. ${number} · ${edition.dateDisplay}. ${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. Wordmark is an original SNN design.`;
+  const fine = `Issue No. ${number} · ${edition.dateDisplay}. ${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. The name is set in Barlow Condensed.`;
   return renderDocument({
     title,
     description,
@@ -1520,14 +1520,14 @@ function renderArchivePage(editions, { prefix, potwIgnored }) {
 <main id="top" class="wrap">
   ${partial("notice.html")}
   <section class="sec" aria-labelledby="h-arch">
-    <div class="sec-h"><h2 id="h-arch">Archive</h2><p>Every edition of SNN, newest first.</p></div>
+    <div class="sec-h"><h2 id="h-arch">Archive</h2><p>Every edition of The Stoner Post, newest first.</p></div>
     <ul class="archive-list">
       ${items}
     </ul>
   </section>
 </main>`;
   return renderDocument({
-    title: "SNN — Stoner News Network · Archive",
+    title: "The Stoner Post · Archive",
     description: SITE.archive,
     canonicalPath: "/archive/",
     prefix,
@@ -1535,7 +1535,7 @@ function renderArchivePage(editions, { prefix, potwIgnored }) {
     main,
     showArchive: true,
     archivePage: true,
-    fine: `${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. Wordmark is an original SNN design.`,
+    fine: `${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. The name is set in Barlow Condensed.`,
   });
 }
 
@@ -1563,7 +1563,7 @@ function pageShell(title, description, canonicalPath, prefix, body, showArchive,
     main: `${body}`,
     showArchive,
     archivePage: false,
-    fine: `${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. Wordmark is an original SNN design.`,
+    fine: `${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. The name is set in Barlow Condensed.`,
     jsonLd,
     ogType,
   });
@@ -1574,7 +1574,7 @@ function renderLifestylePage(stories, prefix) {
   const list = items.length
     ? items.map((story) => renderRiverItem(story, prefix)).join("\n")
     : `<p class="empty-col">Nothing filed in Lifestyle yet. Apparel, streetwear, gear, munchies, energy drinks, games, and events will land here.</p>`;
-  return `<main id="top" class="wrap"><section class="sec" id="lifestyle"><div class="sec-h"><h2>Lifestyle</h2><p>Apparel, streetwear, gear, munchies, energy drinks, games, and events. Newest first.</p></div></section>${shareLink(prefix, "/lifestyle/", "SNN Lifestyle")}<section class="river" aria-label="Lifestyle stories">${list}</section></main>`;
+  return `<main id="top" class="wrap"><section class="sec" id="lifestyle"><div class="sec-h"><h2>Lifestyle</h2><p>Apparel, streetwear, gear, munchies, energy drinks, games, and events. Newest first.</p></div></section>${shareLink(prefix, "/lifestyle/", "The Stoner Post Lifestyle")}<section class="river" aria-label="Lifestyle stories">${list}</section></main>`;
 }
 
 function presentFacts(product) {
@@ -1622,7 +1622,7 @@ function renderRating(rating) {
 }
 
 function renderReviewForm() {
-  const mail = "mailto:snn@burnschronikstudios.com?subject=" + encodeURIComponent("SNN Review Submission");
+  const mail = "mailto:tips@thestonerpost.com?subject=" + encodeURIComponent("The Stoner Post Review Submission");
   return `<section class="sec" id="submit">
     <div class="sec-h"><h2>Send a submission</h2><p>Readers and brands can write in. We do not promise a review or a score. A person reads it. No account.</p></div>
     <form id="review-form" class="upload-form review-form" data-endpoint="${esc(SITE.submitEndpoint)}" method="post" action="#submit">
@@ -1652,7 +1652,7 @@ function renderReviewForm() {
         <img data-preview alt="" hidden>
         <label class="hp">Company <input name="company" tabindex="-1" autocomplete="off"></label>
         <label class="check"><input type="checkbox" name="age21" value="yes" required> I'm 21+</label>
-        <label class="check"><input type="checkbox" name="permission" value="yes" required> SNN may publish this with credit. A submission is not a promise of a review or a score.</label>
+        <label class="check"><input type="checkbox" name="permission" value="yes" required> The Stoner Post may publish this with credit. A submission is not a promise of a review or a score.</label>
         <p class="strain-law">${esc(REVIEW_NOTICE)}</p>
       </div>
       <p data-status role="status"></p>
@@ -1677,7 +1677,7 @@ function renderReviewsIndex(reviews, prefix) {
       <p class="week">The Weekly Burn · 21+</p>
       <div class="sec-h"><h2>The Weekly Burn</h2><p>Weekly first-hand reviews by Editor-in-Chief Sean Burns.</p></div>
       <p>Brands, strains, seeds, and home-grow plants. Readers and brands can send something in. We do not promise a review or a score. We don't sell cannabis. This is not medical advice.</p>
-      <p class="strain-law">Purchased by SNN or legally grown. Disclosure every time. Licensed California retail only when a shop is involved. Sean has the final say. ${esc(REVIEW_NOTICE)}</p>
+      <p class="strain-law">Purchased by The Stoner Post or legally grown. Disclosure every time. Licensed California retail only when a shop is involved. Sean has the final say. ${esc(REVIEW_NOTICE)}</p>
       ${shareLink(prefix, "/reviews/", "The Weekly Burn")}
       <section class="river" aria-label="Reviews">${list}</section>
     </section>
@@ -1702,7 +1702,7 @@ function renderReviewPhotos(photos, prefix) {
 
 function renderReviewArticle(review, prefix) {
   const who = review.reader_review
-    ? `Reader review, edited by SNN${review.byline ? `. ${review.byline}` : ""}`
+    ? `Reader review, edited by The Stoner Post${review.byline ? `. ${review.byline}` : ""}`
     : review.byline;
   const body = review.body.map((block) => renderColumnBlock(block)).join("\n");
   const sources = review.sources && review.sources.length
@@ -1730,31 +1730,31 @@ function renderPopCulturePage(stories, prefix) {
   const list = pops.length
     ? pops.map((story) => renderRiverItem(story, prefix)).join("\n")
     : `<p class="empty-col">Nothing filed in Pop Culture yet.</p>`;
-  return `<main id="top" class="wrap"><section class="sec" id="pop-culture"><div class="sec-h"><h2>Pop Culture</h2><p>Cannabis in mainstream shows, movies, music, and celebrity news. Newest first. Sources linked. No stills.</p></div></section>${shareLink(prefix, "/pop-culture/", "SNN Pop Culture")}<section class="river" aria-label="Pop Culture stories">${list}</section></main>`;
+  return `<main id="top" class="wrap"><section class="sec" id="pop-culture"><div class="sec-h"><h2>Pop Culture</h2><p>Cannabis in mainstream shows, movies, music, and celebrity news. Newest first. Sources linked. No stills.</p></div></section>${shareLink(prefix, "/pop-culture/", "The Stoner Post Pop Culture")}<section class="river" aria-label="Pop Culture stories">${list}</section></main>`;
 }
 
 function renderNewsPage(stories, prefix) {
   const list = stories.map((story) => renderRiverItem(story, prefix)).join("\n");
-  return `<main id="top" class="wrap"><section class="sec" id="news"><div class="sec-h"><h2>News</h2><p>Every story, newest first. Older pieces stay on this page.</p></div></section>${shareLink(prefix, "/news/", "SNN News")}<section class="river" aria-label="All stories">${list}</section></main>`;
+  return `<main id="top" class="wrap"><section class="sec" id="news"><div class="sec-h"><h2>News</h2><p>Every story, newest first. Older pieces stay on this page.</p></div></section>${shareLink(prefix, "/news/", "The Stoner Post News")}<section class="river" aria-label="All stories">${list}</section></main>`;
 }
 
 function renderDealsPage(editions, prefix) {
   const blocks = editions.map((edition, index) => index === 0
     ? renderDeals(liveDeals(edition))
     : `<section class="sec"><div class="sec-h"><h2>${esc(edition.dateDisplay)}</h2></div><div class="grid3">${edition.deals.items.map(renderDeal).join("")}</div></section>`).join("\n");
-  return `<main id="top" class="wrap">${shareLink(prefix, "/deals/", "SNN SoCal Deals")}${blocks}</main>`;
+  return `<main id="top" class="wrap">${shareLink(prefix, "/deals/", "The Stoner Post SoCal Deals")}${blocks}</main>`;
 }
 
 function renderMunchiesPage(editions, prefix) {
   const blocks = editions.map((edition, index) => `<section class="sec"><div class="sec-h"><h2>${esc(edition.dateDisplay)}</h2></div>${renderFood(edition.foodDay, index === 0 ? "food-day" : `food-day-${edition.date}`)}${renderMunchies(edition.munchies, index === 0 ? "munchies" : `munchies-${edition.date}`)}</section>`).join("\n");
-  return `<main id="top" class="wrap"><section class="sec" id="munchies-index"><div class="sec-h"><h2>Munchies</h2><p>National Food Day and where to eat, newest edition first.</p></div></section>${shareLink(prefix, "/munchies/", "SNN Munchies")}${blocks}</main>`;
+  return `<main id="top" class="wrap"><section class="sec" id="munchies-index"><div class="sec-h"><h2>Munchies</h2><p>National Food Day and where to eat, newest edition first.</p></div></section>${shareLink(prefix, "/munchies/", "The Stoner Post Munchies")}${blocks}</main>`;
 }
 
 function renderColumnIndex(articles, folder, title, intro, prefix) {
   const list = articles.length
     ? `<ul class="archive-list">${articles.map((article) => `<li><a href="${prefix}${folder}/${article.slug}/"><time datetime="${esc(article.date)}">${esc(formatLong(article.date))}</time><span class="hed">${esc(article.title)}</span><span class="issue">${esc(article.dek)}</span></a></li>`).join("")}</ul>`
     : `<p class="empty-col">Nothing filed yet. The ${esc(title)} writes under the house name, not a made-up person.</p>`;
-  return `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>${esc(title)}</h2><p>${esc(intro)}</p></div>${shareLink(prefix, `/${folder}/`, `SNN ${title}`)}${list}</section></main>`;
+  return `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>${esc(title)}</h2><p>${esc(intro)}</p></div>${shareLink(prefix, `/${folder}/`, `The Stoner Post ${title}`)}${list}</section></main>`;
 }
 
 function renderArticle(article, prefix) {
@@ -1797,12 +1797,12 @@ function renderGrowForm() {
         <label>City <input name="city" autocomplete="address-level2"></label>
         <label class="hp">Company <input name="company" tabindex="-1" autocomplete="off"></label>
         <label class="check"><input type="checkbox" name="age21" value="yes" required> I'm 21+</label>
-        <label class="check"><input type="checkbox" name="permission" value="yes" required> I took this photo and SNN may publish it with credit</label>
+        <label class="check"><input type="checkbox" name="permission" value="yes" required> I took this photo and The Stoner Post may publish it with credit</label>
         <p class="strain-law">Adults 21+ only. Check your state and local law before you grow. California allows adults 21+ to grow up to six plants at home. This is not medical advice.</p>
       </div>
       <p data-status role="status"></p>
       <div class="shot-actions"><button type="submit" class="shot-send">Send</button></div>
-      <p data-fallback hidden><a data-mail href="${esc(shotMailto("SNN Submit Your Grow"))}">Email it instead</a></p>
+      <p data-fallback hidden><a data-mail href="${esc(shotMailto("The Stoner Post Submit Your Grow"))}">Email it instead</a></p>
     </form>
   </section>`;
 }
@@ -1821,7 +1821,7 @@ function storyJsonLd(story) {
       url: `${ORIGIN}${story.path || storyPath(story)}`,
       date: story.date,
       modified: story.updated || story.date,
-      author: "SNN",
+      author: "The Stoner Post",
     }),
   });
 }
@@ -1829,7 +1829,7 @@ function storyJsonLd(story) {
 function renderStoryArticle(story, prefix) {
   return `<main id="top" class="wrap"><article class="column">
     <p class="dek">${inline(story.dek)}</p>
-    ${renderStory(withHref(story, prefix), true, { name: "SNN", date: story.date, dateDisplay: formatLong(story.date) })}
+    ${renderStory(withHref(story, prefix), true, { name: "The Stoner Post", date: story.date, dateDisplay: formatLong(story.date) })}
     ${shareLink(prefix, story.path || storyPath(story), story.headline)}
   </article></main>`;
 }
@@ -1849,24 +1849,25 @@ function columnArticleLd(article) {
 
 function renderAbout(prefix) {
   return `<main id="top" class="wrap"><article class="column">
-    <h2>About SNN</h2>
-    <p class="dek">Stoner News Network (SNN) is a daily cannabis magazine for adults 21 and older, from BurnsChronik Studios in Temecula, California. It launched in December 2026.</p>
-    <p>SNN covers US cannabis news: policy, legalization, business, science, and culture. It also covers licensed dispensary deals in Southern California, munchies, grow tips, culture, and pop culture.</p>
+    <h2>About The Stoner Post</h2>
+    <p class="dek">The Stoner Post is a daily cannabis magazine for adults 21 and older, from BurnsChronik Studios in Temecula, California. It launched in December 2026.</p>
+    <p>The Stoner Post covers US cannabis news: policy, legalization, business, science, and culture. It also covers licensed dispensary deals in Southern California, munchies, grow tips, culture, and pop culture.</p>
     <h3>Masthead</h3>
     <p>Sean Burns, Editor-in-Chief.</p>
     <h3>On the ground</h3>
-    <p>SNN shows up. We go to Southern California cannabis events and write about them firsthand: live coverage, interviews with growers, brands, and personalities, taste tests, and hands-on reviews by Editor-in-Chief Sean Burns. If it is worth the drive, we are there with a notebook, not a press release.</p>
+    <p>The Stoner Post shows up. We go to Southern California cannabis events and write about them firsthand: live coverage, interviews with growers, brands, and personalities, taste tests, and hands-on reviews by Editor-in-Chief Sean Burns. If it is worth the drive, we are there with a notebook, not a press release.</p>
     <p>The weekly column is <a href="${esc((prefix || "") + "reviews/")}">The Weekly Burn</a>.</p>
     <h3>Editorial standards</h3>
     <ul>
       <li>Every story links its real source. We summarize and link. We never copy articles.</li>
       <li>Deals come only from licensed California retailers. Each one shows the date we checked it and the expiry.</li>
       <li>No sales. No medical claims. Adults 21 and older only.</li>
-      <li>Corrections are made openly. Email <a href="mailto:snn@burnschronikstudios.com">snn@burnschronikstudios.com</a>.</li>
+      <li>Corrections are made openly. Email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a>.</li>
     </ul>
     <h3>Contact</h3>
-    <p><a href="mailto:snn@burnschronikstudios.com">snn@burnschronikstudios.com</a></p>
-    ${shareLink(prefix, "/about/", "About SNN")}
+    <p>News tips and corrections: <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a></p>
+    <p>Business and brands: <a href="mailto:sean@thestonerpost.com">sean@thestonerpost.com</a></p>
+    ${shareLink(prefix, "/about/", "About The Stoner Post")}
   </article></main>`;
 }
 
@@ -1876,44 +1877,44 @@ function renderMediaKit(prefix) {
     <h2>Media Kit</h2>
     <p class="dek">For event organizers, PR teams, and brands. Adults 21 and older.</p>
     <dl class="kit-facts">
-      <div><dt>Outlet</dt><dd>Stoner News Network (SNN)</dd></div>
-      <div><dt>URL</dt><dd><a href="https://snn.burnschronikstudios.com">snn.burnschronikstudios.com</a></dd></div>
+      <div><dt>Outlet</dt><dd>The Stoner Post</dd></div>
+      <div><dt>URL</dt><dd><a href="https://thestonerpost.com">thestonerpost.com</a></dd></div>
       <div><dt>Publisher</dt><dd>BurnsChronik Studios</dd></div>
       <div><dt>Editor</dt><dd>Sean Burns, Editor-in-Chief</dd></div>
-      <div><dt>Contact</dt><dd><a href="mailto:snn@burnschronikstudios.com">snn@burnschronikstudios.com</a></dd></div>
+      <div><dt>Contact</dt><dd><a href="mailto:sean@thestonerpost.com">sean@thestonerpost.com</a></dd></div>
       <div><dt>Founded</dt><dd>December 2026</dd></div>
       <div><dt>Location</dt><dd>Temecula, CA. Covers Southern California and national cannabis news.</dd></div>
       <div><dt>Beats</dt><dd>Policy, legalization, business, science, culture, pop culture, Southern California licensed dispensary deals, munchies, and grow tips.</dd></div>
       <div><dt>Formats</dt><dd>Daily news, deals roundup, munchies guides, grow column, live event coverage, interviews, taste tests and firsthand reviews, The Weekly Burn, and a newsletter.</dd></div>
       <div><dt>Reviews</dt><dd><a href="${esc((prefix || "") + "reviews/")}">The Weekly Burn</a>. <a href="${esc((prefix || "") + "reviews/#submit")}">Send a submission</a>.</dd></div>
-      <div><dt>Social</dt><dd>X <a href="https://x.com/burnschronik" rel="noopener" target="_blank">@burnschronik</a></dd></div>
+      <div><dt>Social</dt><dd>X <a href="https://x.com/TheStonerPost" rel="noopener" target="_blank">@TheStonerPost</a></dd></div>
       <div><dt>Newsletter</dt><dd><a href="${home}">Sign up on the homepage</a></dd></div>
       <div><dt>Audience</dt><dd>Audience stats available on request.</dd></div>
     </dl>
     <h3>Press credentials and event coverage</h3>
-    <p>SNN attends and covers cannabis events in person, Southern California first, plus select national shows. Media invites and interview requests are welcome at <a href="mailto:snn@burnschronikstudios.com">snn@burnschronikstudios.com</a>.</p>
-    ${shareLink(prefix, "/media-kit/", "SNN Media Kit")}
+    <p>The Stoner Post attends and covers cannabis events in person, Southern California first, plus select national shows. Media invites and interview requests are welcome at <a href="mailto:sean@thestonerpost.com">sean@thestonerpost.com</a>.</p>
+    ${shareLink(prefix, "/media-kit/", "The Stoner Post Media Kit")}
   </article></main>`;
 }
 
 function renderPrivacy(prefix) {
   return `<main id="top" class="wrap"><article class="column">
     <h2>Privacy</h2>
-    <p class="dek">What this site collects, and what it does not. SNN is for adults 21 and older.</p>
-    <p>Stoner News Network is published by BurnsChronik Studios. You do not need an account to read it. We do not sell cannabis, and we do not sell anything else here.</p>
+    <p class="dek">What this site collects, and what it does not. The Stoner Post is for adults 21 and older.</p>
+    <p>The Stoner Post is published by BurnsChronik Studios. You do not need an account to read it. We do not sell cannabis, and we do not sell anything else here.</p>
     <h3>Visits</h3>
     <p>${VISIT_NOTE} That beacon is the only analytics script on these pages.</p>
     <h3>Photos and grows you send</h3>
-    <p>Picture of the Week and Submit your grow are forms on this site. What you type, and the photo you attach, is emailed to SNN. A person reads it. We do not put that photo or those details into an account, because there are no accounts.</p>
+    <p>Picture of the Week and Submit your grow are forms on this site. What you type, and the photo you attach, is emailed to The Stoner Post. A person reads it. We do not put that photo or those details into an account, because there are no accounts.</p>
     <h3>Review submissions</h3>
-    <p>If you send a pitch from the Reviews page, that form is emailed to SNN. A person reads it. A photo is optional. There are no accounts, and sending one is not a promise of a review or a score.</p>
+    <p>If you send a pitch from the Reviews page, that form is emailed to The Stoner Post. A person reads it. A photo is optional. There are no accounts, and sending one is not a promise of a review or a score.</p>
     <h3>Newsletter</h3>
     <p>Signups are handled by Kit (kit.com), which stores your email to send the newsletter. Read <a href="https://kit.com/privacy" rel="noopener" target="_blank">Kit's privacy policy</a>. You can unsubscribe from any email.</p>
     <h3>Ads, later</h3>
     <p>Ads may show later through the Mantis Ad Network. They are not on the site now. This section will be updated before any ads go live.</p>
     <h3>Contact</h3>
-    <p>Questions about this page, a correction, or something you sent us: email <a href="mailto:snn@burnschronikstudios.com">snn@burnschronikstudios.com</a>.</p>
-    ${shareLink(prefix, "/privacy/", "SNN Privacy")}
+    <p>Questions about this page, a correction, or something you sent us: email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a>.</p>
+    ${shareLink(prefix, "/privacy/", "The Stoner Post Privacy")}
   </article></main>`;
 }
 
@@ -1925,7 +1926,7 @@ function feedItems(stories, culture, grow, reviews = []) {
       link: `${ORIGIN}${story.path || storyPath(story)}`,
       date: story.updated || story.date,
       description: story.dek || story.body.split("\n")[0],
-      author: "SNN",
+      author: "The Stoner Post",
     });
   });
   for (const review of reviews) {
@@ -1934,7 +1935,7 @@ function feedItems(stories, culture, grow, reviews = []) {
       link: `${ORIGIN}${review.path}`,
       date: review.date,
       description: review.dek,
-      author: review.reader_review ? "Reader review, edited by SNN" : "Sean Burns, Editor-in-Chief",
+      author: review.reader_review ? "Reader review, edited by The Stoner Post" : "Sean Burns, Editor-in-Chief",
     });
   }
   for (const article of [...culture, ...grow]) {
@@ -1962,7 +1963,7 @@ function renderFeed(items) {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
-    <title>Stoner News Network</title>
+    <title>The Stoner Post</title>
     <link>${ORIGIN}/</link>
     <description>${xmlEscape(SITE.meta)}</description>
     <language>en-us</language>
@@ -2052,11 +2053,11 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   };
   const catalog = stories.length ? stories : editionStories(latest, []);
   const leadLine = (catalog[0] && catalog[0].headline) || latest.topStories.lead.headline;
-  writeSection("news", "SNN News", clip(`SNN news, newest first. Latest: ${leadLine}`), renderNewsPage(catalog, sectionPrefix));
+  writeSection("news", "The Stoner Post News", clip(`The Stoner Post news, newest first. Latest: ${leadLine}`), renderNewsPage(catalog, sectionPrefix));
   const popStories = catalog.filter((story) => story.categoryClass === "pop");
-  writeSection("pop-culture", "SNN Pop Culture", popStories[0] ? clip(popStories[0].dek) : "Cannabis in mainstream shows, movies, music, and celebrity news.", renderPopCulturePage(catalog, sectionPrefix));
+  writeSection("pop-culture", "The Stoner Post Pop Culture", popStories[0] ? clip(popStories[0].dek) : "Cannabis in mainstream shows, movies, music, and celebrity news.", renderPopCulturePage(catalog, sectionPrefix));
   const lifeStories = catalog.filter((story) => story.categoryClass === "life");
-  writeSection("lifestyle", "SNN Lifestyle", lifeStories[0] ? clip(lifeStories[0].dek) : "Apparel, streetwear, gear, munchies, energy drinks, games, and events.", renderLifestylePage(catalog, sectionPrefix));
+  writeSection("lifestyle", "The Stoner Post Lifestyle", lifeStories[0] ? clip(lifeStories[0].dek) : "Apparel, streetwear, gear, munchies, energy drinks, games, and events.", renderLifestylePage(catalog, sectionPrefix));
   writeSection("reviews", "The Weekly Burn", reviews[0] ? clip(reviews[0].dek) : "Weekly first-hand reviews by Editor-in-Chief Sean Burns. Nothing filed yet.", renderReviewsIndex(reviews, sectionPrefix));
   for (const review of reviews) {
     const rel = review.path.replace(/^\//, "").replace(/\/$/, "");
@@ -2080,7 +2081,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
     fs.mkdirSync(dir, { recursive: true });
     const prefix = "../".repeat(rel.split("/").length);
     fs.writeFileSync(path.join(dir, "index.html"), pageShell(
-      `${story.headline} · SNN`,
+      `${story.headline} · The Stoner Post`,
       story.dek || story.body,
       story.path || storyPath(story),
       prefix,
@@ -2090,20 +2091,20 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
       "article",
     ));
   }
-  writeSection("deals", "SNN SoCal Deals", clip(`Licensed California retail deals checked ${latest.dateDisplay}. The closest shops to Temecula are in Vista and Wildomar.`), renderDealsPage(editions, sectionPrefix));
-  writeSection("munchies", "SNN Munchies", clip(`National Food Day and snack stops for ${latest.dateDisplay}. Adults 21+.`), renderMunchiesPage(editions, sectionPrefix));
-  writeSection("culture", "SNN Culture", culture[0] ? clip(culture[0].dek) : "Culture columns from the SNN Culture Desk. No column is filed yet.", renderColumnIndex(culture, "culture", "Culture", "Long reads from the SNN Culture Desk.", sectionPrefix));
-  writeSection("strains", `SNN Strains · ${strain.strain}`, clip(`${strain.strain} is Strain of the Month. ${strain.blurb}`), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/strains/", "SNN Strains")}${renderStrain(strain, sectionPrefix)}${editions.map((edition, index) => `<section class="sec"><div class="sec-h"><h2>Picks · ${esc(edition.dateDisplay)}</h2></div>${renderPicks(edition, index === 0 ? "picks" : `picks-${edition.date}`)}</section>`).join("")}</main>`);
-  writeSection("recipes", `SNN Recipes · ${recipe.title}`, clip(recipe.intro), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/recipes/", recipe.title)}${renderRecipe(recipe)}</main>`);
-  writeSection("photos", `SNN Photos · ${potw.title}`, clip(potw.caption), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/photos/", "SNN Picture of the Week")}${renderPicture(potw, sectionPrefix)}</main>`);
-  const growIndex = renderColumnIndex(grow, "grow", "Grow", "Weekly home-grow notes from the SNN Grow Desk. Adults 21+ only. Check your state and local law. California allows adults 21+ to grow up to six plants.", sectionPrefix);
-  writeSection("grow", "SNN Grow", grow[0] ? clip(grow[0].dek) : "Weekly Grow Tips from the SNN Grow Desk for adults 21+. Nothing is filed yet.", growIndex.replace("</main>", `${renderGrowForm()}</main>`));
-  writeSection("about", "About SNN", "Stoner News Network is a daily 21+ cannabis magazine from BurnsChronik Studios in Temecula, California. Sean Burns is editor-in-chief.", renderAbout(sectionPrefix));
-  writeSection("media-kit", "SNN Media Kit", "For event organizers, PR teams, and brands. Audience stats available on request.", renderMediaKit(sectionPrefix));
-  writeSection("privacy", "SNN Privacy", "How SNN handles visits, photo and grow submissions, a future newsletter, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
+  writeSection("deals", "The Stoner Post SoCal Deals", clip(`Licensed California retail deals checked ${latest.dateDisplay}. The closest shops to Temecula are in Vista and Wildomar.`), renderDealsPage(editions, sectionPrefix));
+  writeSection("munchies", "The Stoner Post Munchies", clip(`National Food Day and snack stops for ${latest.dateDisplay}. Adults 21+.`), renderMunchiesPage(editions, sectionPrefix));
+  writeSection("culture", "The Stoner Post Culture", culture[0] ? clip(culture[0].dek) : "Culture columns from The Stoner Post Culture Desk. No column is filed yet.", renderColumnIndex(culture, "culture", "Culture", "Long reads from The Stoner Post Culture Desk.", sectionPrefix));
+  writeSection("strains", `The Stoner Post Strains · ${strain.strain}`, clip(`${strain.strain} is Strain of the Month. ${strain.blurb}`), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/strains/", "The Stoner Post Strains")}${renderStrain(strain, sectionPrefix)}${editions.map((edition, index) => `<section class="sec"><div class="sec-h"><h2>Picks · ${esc(edition.dateDisplay)}</h2></div>${renderPicks(edition, index === 0 ? "picks" : `picks-${edition.date}`)}</section>`).join("")}</main>`);
+  writeSection("recipes", `The Stoner Post Recipes · ${recipe.title}`, clip(recipe.intro), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/recipes/", recipe.title)}${renderRecipe(recipe)}</main>`);
+  writeSection("photos", `The Stoner Post Photos · ${potw.title}`, clip(potw.caption), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/photos/", "The Stoner Post Picture of the Week")}${renderPicture(potw, sectionPrefix)}</main>`);
+  const growIndex = renderColumnIndex(grow, "grow", "Grow", "Weekly home-grow notes from The Stoner Post Grow Desk. Adults 21+ only. Check your state and local law. California allows adults 21+ to grow up to six plants.", sectionPrefix);
+  writeSection("grow", "The Stoner Post Grow", grow[0] ? clip(grow[0].dek) : "Weekly Grow Tips from The Stoner Post Grow Desk for adults 21+. Nothing is filed yet.", growIndex.replace("</main>", `${renderGrowForm()}</main>`));
+  writeSection("about", "About The Stoner Post", "The Stoner Post is a daily 21+ cannabis magazine from BurnsChronik Studios in Temecula, California. Sean Burns is editor-in-chief.", renderAbout(sectionPrefix));
+  writeSection("media-kit", "The Stoner Post Media Kit", "For event organizers, PR teams, and brands. Audience stats available on request.", renderMediaKit(sectionPrefix));
+  writeSection("privacy", "The Stoner Post Privacy", "How The Stoner Post handles visits, photo and grow submissions, a future newsletter, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
   for (const article of [...culture, ...grow]) {
     const folder = article.path.startsWith("/grow/") ? "grow" : "culture";
-    const sectionName = folder === "grow" ? "SNN Grow" : "SNN Culture";
+    const sectionName = folder === "grow" ? "The Stoner Post Grow" : "The Stoner Post Culture";
     const dir = path.join(outDir, folder, article.slug);
     fs.mkdirSync(dir, { recursive: true });
     fs.writeFileSync(path.join(dir, "index.html"), pageShell(`${sectionName} · ${article.title}`, article.dek, article.path, "../../", renderArticle(article, "../../"), showArchive, columnArticleLd(article), "article"));
@@ -2135,21 +2136,21 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
     }
   }
 
-  fs.writeFileSync(path.join(outDir, "CNAME"), "snn.burnschronikstudios.com\n");
+  fs.writeFileSync(path.join(outDir, "CNAME"), "thestonerpost.com\n");
   fs.writeFileSync(path.join(outDir, ".nojekyll"), "");
   fs.writeFileSync(path.join(outDir, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);
   const entries = sitemapEntries({ editions, culture, grow, stories, reviews, strain, recipe, potw, showArchive });
   fs.writeFileSync(path.join(outDir, "sitemap.xml"), renderSitemap(entries));
   fs.writeFileSync(path.join(outDir, "feed.xml"), renderFeed(feedItems(stories.length ? stories : catalog, culture, grow, reviews)));
   fs.writeFileSync(path.join(outDir, "404.html"), renderDocument({
-    title: "Page not found — SNN",
-    description: "That page is not on Stoner News Network.",
+    title: "Page not found — The Stoner Post",
+    description: "That page is not on The Stoner Post.",
     canonicalPath: "/404.html",
     prefix: "/",
     topLeft: `<span><strong>404</strong> · Page not found</span>`,
-    main: `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>Page not found</h2><p>That link does not match a page on SNN.</p></div><p><a class="src" href="/">Back to the front page</a></p></section></main>`,
+    main: `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>Page not found</h2><p>That link does not match a page on The Stoner Post.</p></div><p><a class="src" href="/">Back to the front page</a></p></section></main>`,
     showArchive,
-    fine: `${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. Wordmark is an original SNN design.`,
+    fine: `${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. The name is set in Barlow Condensed.`,
   }));
 
   assertOutput(outDir, editions, potw);
@@ -2161,7 +2162,7 @@ function assertOutput(outDir, editions, potw) {
   const rel = (file) => path.relative(outDir, file);
   if (files.some((file) => rel(file).startsWith("notes"))) fail("notes/ was copied into the published site");
   const cname = fs.readFileSync(path.join(outDir, "CNAME"), "utf8").trim();
-  if (cname !== "snn.burnschronikstudios.com") fail("CNAME is missing or wrong");
+  if (cname !== "thestonerpost.com") fail("CNAME is missing or wrong");
   if (!fs.existsSync(path.join(outDir, ".nojekyll"))) fail(".nojekyll is missing");
   const robots = fs.readFileSync(path.join(outDir, "robots.txt"), "utf8");
   if (!/User-agent:\s*\*/.test(robots) || !/Allow:\s*\//.test(robots)) fail("robots.txt must allow crawlers");
@@ -2185,7 +2186,7 @@ function assertOutput(outDir, editions, potw) {
     if (!text.includes('id="gate"')) fail(`${name} is missing the 21+ gate`);
     if (!text.includes('name="color-scheme"') || !text.includes('name="theme-color"')) fail(`${name} is missing the theme color tags`);
     if (!text.includes("snn-theme") || !text.includes("data-theme-choice")) fail(`${name} is missing the theme toggle`);
-    if (!text.includes("mailto:snn@burnschronikstudios.com")) fail(`${name} is missing the studio email`);
+    if (!text.includes("mailto:tips@thestonerpost.com")) fail(`${name} is missing the studio email`);
     assertLocalRefs(outDir, file, text);
   }
 
@@ -2228,12 +2229,12 @@ function assertOutput(outDir, editions, potw) {
     fail("Homepage is missing the larger signup and the footer signup");
   }
   if (!home.includes('href="privacy/"')) fail("Homepage footer is missing the privacy link");
-  if (!about.includes("mailto:snn@burnschronikstudios.com")) fail("About page is missing the desk email");
+  if (!about.includes("mailto:tips@thestonerpost.com")) fail("About page is missing the desk email");
   const editionHtml = fs.readFileSync(path.join(outDir, "editions", editions[0].date, "index.html"), "utf8");
   const titleOf = (html) => (html.match(/<title>([^<]*)<\/title>/) || [])[1];
   if (!titleOf(home) || titleOf(home) === titleOf(editionHtml)) fail("Homepage and edition titles are not unique");
   const newsHtml = fs.readFileSync(path.join(outDir, "news", "index.html"), "utf8");
-  if (!newsHtml.includes("By SNN")) fail("News stories are missing the SNN byline");
+  if (!newsHtml.includes("By The Stoner Post")) fail("News stories are missing the SNN byline");
   const popPage = fs.readFileSync(path.join(outDir, "pop-culture", "index.html"), "utf8");
   for (const name of ["Seth Rogen", "The Gentlemen", "Harold", "Halima"]) {
     if (!popPage.includes(name)) fail(`Pop Culture page is missing ${name}`);
@@ -2246,7 +2247,7 @@ function assertOutput(outDir, editions, potw) {
   const reviewsPage = fs.readFileSync(path.join(outDir, "reviews", "index.html"), "utf8");
   if (!reviewsPage.includes("The Weekly Burn")) fail("Reviews page is missing the column name");
   if (!reviewsPage.includes('name="kind" value="review"')) fail("Reviews form is missing kind=review");
-  if (!reviewsPage.includes("SNN%20Review%20Submission")) fail("Reviews mailto subject is wrong");
+  if (!reviewsPage.includes("The%20Stoner%20Post%20Review%20Submission")) fail("Reviews mailto subject is wrong");
   if (!reviewsPage.includes('name="company"')) fail("Reviews form is missing the honeypot");
   if (!reviewsPage.includes("SomaRosa Mimosa: Great Citrus Flavor, an Even Burn, and a Decent High")) {
     fail("Reviews index is missing the SomaRosa Mimosa review");
@@ -2266,7 +2267,7 @@ function assertOutput(outDir, editions, potw) {
   if (!home.includes("Picture of the Week")) fail("Homepage is missing Picture of the Week");
   if (!home.includes("every day by 8 AM Pacific")) fail("Homepage is not on the daily schedule");
   const photosPage = fs.readFileSync(path.join(outDir, "photos", "index.html"), "utf8");
-  if (!photosPage.includes("SNN%20Picture%20of%20the%20Week")) fail("Photo page mailto subject is wrong");
+  if (!photosPage.includes("The%20Stoner%20Post%20Picture%20of%20the%20Week")) fail("Photo page mailto subject is wrong");
   if (!fs.existsSync(path.join(outDir, "images", "og.png"))) fail("OG image was not published");
   if (!photosPage.includes(esc(potw.photographer)) || !photosPage.includes(esc(potw.license))) fail("Photo credit is missing");
   if (!fs.existsSync(path.join(outDir, potw.image))) fail("Picture of the Week image was not published");
@@ -2336,7 +2337,7 @@ function selfTest(editions, potw, strain, recipe, culture, grow, stories, review
     position: 1,
     category: "Federal law · Hemp",
     categoryClass: "fed",
-    source: "SNN",
+    source: "The Stoner Post",
     published: "Published Dec. 3, 2026",
     headline: "Self-test headline for December 3",
     dek: "A self-test dek.",
@@ -2372,8 +2373,8 @@ function main() {
   const strain = loadStrain();
   const recipe = loadRecipe();
   const includeDrafts = process.argv.includes("--drafts");
-  const culture = loadColumns("culture", "SNN Culture Desk", includeDrafts);
-  const grow = loadColumns("grow", "SNN Grow Desk", includeDrafts);
+  const culture = loadColumns("culture", "The Stoner Post Culture Desk", includeDrafts);
+  const grow = loadColumns("grow", "The Stoner Post Grow Desk", includeDrafts);
   const stories = loadStories();
   const reviews = loadReviews(includeDrafts);
   if (process.argv.includes("--self-test")) {

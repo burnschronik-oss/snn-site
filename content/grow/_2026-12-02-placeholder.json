@@ -2,15 +2,15 @@
   "publish": false,
   "title": "PLACEHOLDER — Grow Tips template",
   "dek": "This file is a template. The build skips it. Sean will supply the first Grow Tips column.",
-  "byline": "SNN Grow Desk",
+  "byline": "The Stoner Post Grow Desk",
   "date": "2026-12-02",
   "slug": "placeholder",
   "tags": ["template", "home grow"],
   "body": [
-    "PLACEHOLDER. Do not publish this file. Copy it to content/grow/YYYY-MM-DD-your-slug.json and write the weekly Grow Tips column under the byline SNN Grow Desk.",
+    "PLACEHOLDER. Do not publish this file. Copy it to content/grow/YYYY-MM-DD-your-slug.json and write the weekly Grow Tips column under the byline The Stoner Post Grow Desk.",
     "Frame every piece for adults 21 and older. Tell readers to check state and local law. California allows adults 21+ to grow up to six plants at home. Do not make medical claims."
   ],
   "sources": [
-    { "href": "https://snn.burnschronikstudios.com/", "label": "Stoner News Network" }
+    { "href": "https://thestonerpost.com/", "label": "The Stoner Post" }
   ]
 }
