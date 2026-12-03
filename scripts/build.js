@@ -1232,7 +1232,8 @@ function renderRoundup(edition, stories, ctx) {
 function renderSignup(prefix, size) {
   const privacy = esc((prefix || "") + "privacy/");
   const title = size === "home" ? "Get SNN in your inbox" : "Newsletter";
-  return `<aside class="signup signup-${size}" aria-label="Newsletter signup">
+  const id = size === "home" ? ` id="newsletter"` : "";
+  return `<aside class="signup signup-${size}"${id} aria-label="Newsletter signup">
     <h2>${title}</h2>
     <p>${size === "home" ? "The day's stories, when there's something worth opening." : "One email. No account."}</p>
     ${KIT_SIGNUP}
@@ -1320,7 +1321,7 @@ ${partial("sprite.html")}
 ${main}
 <footer>
   <div class="wrap">
-    ${partial("footer-cols.html").replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/"))}
+    ${partial("footer-cols.html").replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/"))}
     ${renderSignup(prefix, "footer")}
     <p class="fine">${esc(fine)}</p>
   </div>
@@ -1579,18 +1580,47 @@ function columnArticleLd(article) {
 function renderAbout(prefix) {
   return `<main id="top" class="wrap"><article class="column">
     <h2>About SNN</h2>
-    <p class="dek">Stoner News Network is published by BurnsChronik Studios in Temecula, California, for adults 21 and older.</p>
-    <p>Email <a href="mailto:snn@burnschronikstudios.com">snn@burnschronikstudios.com</a> for a correction, a tip, or a question. A person reads it.</p>
-    <p>${VISIT_NOTE}</p>
+    <p class="dek">Stoner News Network (SNN) is a daily cannabis magazine for adults 21 and older, from BurnsChronik Studios in Temecula, California. It launched in December 2026.</p>
+    <p>SNN covers US cannabis news: policy, legalization, business, science, and culture. It also covers licensed dispensary deals in Southern California, munchies, grow tips, culture, and pop culture.</p>
+    <h3>Masthead</h3>
+    <p>Sean Burns, Editor-in-Chief.</p>
+    <h3>On the ground</h3>
+    <p>SNN shows up. We go to Southern California cannabis events and write about them firsthand: live coverage, interviews with growers, brands, and personalities, taste tests, and hands-on reviews by Editor-in-Chief Sean Burns. If it is worth the drive, we are there with a notebook, not a press release.</p>
     <h3>Editorial standards</h3>
     <ul>
-      <li>News summaries are original and link to the source they came from. The source line keeps that publication's date. The SNN byline date is the edition date.</li>
-      <li>Deals are checked and dated. Prices and availability change, so verify them with the retailer. SNN does not sell cannabis and does not take payment for a deal listing.</li>
-      <li>Adults 21 and older only. The age notice stays on every page.</li>
-      <li>No medical claims. Nothing on SNN is medical advice or a recommendation to use cannabis.</li>
-      <li>Culture columns run under the byline SNN Culture Desk. Grow Tips run under SNN Grow Desk. SNN does not invent a person's name for a byline.</li>
+      <li>Every story links its real source. We summarize and link. We never copy articles.</li>
+      <li>Deals come only from licensed California retailers. Each one shows the date we checked it and the expiry.</li>
+      <li>No sales. No medical claims. Adults 21 and older only.</li>
+      <li>Corrections are made openly. Email <a href="mailto:snn@burnschronikstudios.com">snn@burnschronikstudios.com</a>.</li>
     </ul>
+    <h3>Contact</h3>
+    <p><a href="mailto:snn@burnschronikstudios.com">snn@burnschronikstudios.com</a></p>
     ${shareLink(prefix, "/about/", "About SNN")}
+  </article></main>`;
+}
+
+function renderMediaKit(prefix) {
+  const home = esc((prefix || "") + "#newsletter");
+  return `<main id="top" class="wrap"><article class="column">
+    <h2>Media Kit</h2>
+    <p class="dek">For event organizers, PR teams, and brands. Adults 21 and older.</p>
+    <dl class="kit-facts">
+      <div><dt>Outlet</dt><dd>Stoner News Network (SNN)</dd></div>
+      <div><dt>URL</dt><dd><a href="https://snn.burnschronikstudios.com">snn.burnschronikstudios.com</a></dd></div>
+      <div><dt>Publisher</dt><dd>BurnsChronik Studios</dd></div>
+      <div><dt>Editor</dt><dd>Sean Burns, Editor-in-Chief</dd></div>
+      <div><dt>Contact</dt><dd><a href="mailto:snn@burnschronikstudios.com">snn@burnschronikstudios.com</a></dd></div>
+      <div><dt>Founded</dt><dd>December 2026</dd></div>
+      <div><dt>Location</dt><dd>Temecula, CA. Covers Southern California and national cannabis news.</dd></div>
+      <div><dt>Beats</dt><dd>Policy, legalization, business, science, culture, pop culture, Southern California licensed dispensary deals, munchies, and grow tips.</dd></div>
+      <div><dt>Formats</dt><dd>Daily news, deals roundup, munchies guides, grow column, live event coverage, interviews, taste tests and firsthand reviews, and a newsletter.</dd></div>
+      <div><dt>Social</dt><dd>X <a href="https://x.com/burnschronik" rel="noopener" target="_blank">@burnschronik</a></dd></div>
+      <div><dt>Newsletter</dt><dd><a href="${home}">Sign up on the homepage</a></dd></div>
+      <div><dt>Audience</dt><dd>Audience stats available on request.</dd></div>
+    </dl>
+    <h3>Press credentials and event coverage</h3>
+    <p>SNN attends and covers cannabis events in person, Southern California first, plus select national shows. Media invites and interview requests are welcome at <a href="mailto:snn@burnschronikstudios.com">snn@burnschronikstudios.com</a>.</p>
+    ${shareLink(prefix, "/media-kit/", "SNN Media Kit")}
   </article></main>`;
 }
 
@@ -1676,6 +1706,7 @@ function sitemapEntries({ editions, culture, grow, stories = [], strain, recipe,
     ["/recipes/", recipe.weekOf],
     ["/photos/", potw.weekOf],
     ["/about/", latest],
+    ["/media-kit/", latest],
     ["/privacy/", latest],
   ];
   for (const edition of editions) entries.push([`/editions/${edition.date}/`, edition.date]);
@@ -1760,7 +1791,8 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   writeSection("photos", `SNN Photos · ${potw.title}`, clip(potw.caption), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/photos/", "SNN Picture of the Week")}${renderPicture(potw, sectionPrefix)}</main>`);
   const growIndex = renderColumnIndex(grow, "grow", "Grow", "Weekly home-grow notes from the SNN Grow Desk. Adults 21+ only. Check your state and local law. California allows adults 21+ to grow up to six plants.", sectionPrefix);
   writeSection("grow", "SNN Grow", grow[0] ? clip(grow[0].dek) : "Weekly Grow Tips from the SNN Grow Desk for adults 21+. Nothing is filed yet.", growIndex.replace("</main>", `${renderGrowForm()}</main>`));
-  writeSection("about", "About SNN", "Who publishes Stoner News Network, how to reach the desk, and the rules: sources linked, deals dated, adults 21+, no medical claims.", renderAbout(sectionPrefix));
+  writeSection("about", "About SNN", "Stoner News Network is a daily 21+ cannabis magazine from BurnsChronik Studios in Temecula, California. Sean Burns is editor-in-chief.", renderAbout(sectionPrefix));
+  writeSection("media-kit", "SNN Media Kit", "For event organizers, PR teams, and brands. Audience stats available on request.", renderMediaKit(sectionPrefix));
   writeSection("privacy", "SNN Privacy", "How SNN handles visits, photo and grow submissions, a future newsletter, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
   for (const article of [...culture, ...grow]) {
     const folder = article.path.startsWith("/grow/") ? "grow" : "culture";
@@ -1854,6 +1886,10 @@ function assertOutput(outDir, editions, potw) {
   if (!home.includes("application/rss+xml")) fail("Homepage is missing the feed link");
   const about = fs.readFileSync(path.join(outDir, "about", "index.html"), "utf8");
   if (!about.includes("No medical claims")) fail("About page is missing the medical-claims rule");
+  if (!about.includes("On the ground")) fail("About page is missing the live-events section");
+  const mediaKit = fs.readFileSync(path.join(outDir, "media-kit", "index.html"), "utf8");
+  if (!mediaKit.includes("taste tests and firsthand reviews")) fail("Media kit is missing live event coverage");
+  if (!mediaKit.includes("in person")) fail("Media kit does not say SNN attends events in person");
   const privacy = fs.readFileSync(path.join(outDir, "privacy", "index.html"), "utf8");
   if (!privacy.includes("https://kit.com/privacy")) fail("Privacy page is missing Kit's privacy policy");
   if (!privacy.includes("unsubscribe from any email")) fail("Privacy page is missing the unsubscribe line");
