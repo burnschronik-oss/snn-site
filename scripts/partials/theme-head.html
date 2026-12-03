@@ -1,0 +1,22 @@
+<script>
+(function(){
+  var key = "snn-theme";
+  var theme = "dark";
+  try {
+    var stored = localStorage.getItem(key);
+    if (stored === "light" || stored === "dark") theme = stored;
+    else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) theme = "light";
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", theme);
+  root.style.colorScheme = theme;
+  var color = theme === "light" ? "#fbf9f3" : "#0f1115";
+  var early = document.createElement("style");
+  early.textContent = "html{background:" + color + "}";
+  document.head.appendChild(early);
+  var meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute("content", color);
+  var scheme = document.querySelector('meta[name="color-scheme"]');
+  if (scheme) scheme.setAttribute("content", theme);
+})();
+</script>
