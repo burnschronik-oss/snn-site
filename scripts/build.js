@@ -2321,7 +2321,9 @@ function assertLocalRefs(outDir, file, text) {
 }
 
 function selfTest(editions, potw, strain, recipe, culture, grow, stories, reviews = []) {
-  const copy = JSON.parse(JSON.stringify(editions[0]));
+  // The fixture is issue 1 (2026-12-02); later editions must not replace it.
+  const base = editions.find((e) => e.date === "2026-12-02") || editions[editions.length - 1];
+  const copy = JSON.parse(JSON.stringify(base));
   copy.date = "2026-12-03";
   copy.issue = 2;
   copy.weekday = "Thursday";
@@ -2348,7 +2350,7 @@ function selfTest(editions, potw, strain, recipe, culture, grow, stories, review
   const out = fs.mkdtempSync(path.join(os.tmpdir(), "snn-self-"));
   const outOne = fs.mkdtempSync(path.join(os.tmpdir(), "snn-one-"));
   try {
-    buildSite({ editions: [copy, editions[0]], potw, strain, recipe, culture, grow, stories: [fake, ...stories], reviews, outDir: out });
+    buildSite({ editions: [copy, base], potw, strain, recipe, culture, grow, stories: [fake, ...stories], reviews, outDir: out });
     const deals = fs.readFileSync(path.join(out, "deals", "index.html"), "utf8");
     if (deals.includes("Expired Test Shop")) fail("self-test: an expired deal stayed on the current deals page");
     const home = fs.readFileSync(path.join(out, "index.html"), "utf8");
@@ -2358,7 +2360,7 @@ function selfTest(editions, potw, strain, recipe, culture, grow, stories, review
     const older = fs.readFileSync(path.join(out, "editions", "2026-12-02", "index.html"), "utf8");
     if (!older.includes(">Archive<")) fail("self-test: older edition is missing Archive");
     if (!older.includes("Hemp Farmers to Congress")) fail("self-test: older edition lost its story");
-    buildSite({ editions: [editions[0]], potw, strain, recipe, culture, grow, stories, reviews, outDir: outOne });
+    buildSite({ editions: [base], potw, strain, recipe, culture, grow, stories, reviews, outDir: outOne });
     console.log("self-test ok");
   } finally {
     fs.rmSync(out, { recursive: true, force: true });
