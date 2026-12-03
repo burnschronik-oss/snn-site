@@ -1133,7 +1133,7 @@ ${partial("sprite.html")}
 ${main}
 <footer>
   <div class="wrap">
-    ${partial("footer-cols.html").replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/"))}
+    ${partial("footer-cols.html").replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/"))}
     <p class="fine">${esc(fine)}</p>
   </div>
 </footer>
@@ -1398,6 +1398,25 @@ function renderAbout(prefix) {
   </article></main>`;
 }
 
+function renderPrivacy(prefix) {
+  return `<main id="top" class="wrap"><article class="column">
+    <h2>Privacy</h2>
+    <p class="dek">What this site collects, and what it does not. SNN is for adults 21 and older.</p>
+    <p>Stoner News Network is published by BurnsChronik Studios. You do not need an account to read it. We do not sell cannabis, and we do not sell anything else here.</p>
+    <h3>Visits</h3>
+    <p>${VISIT_NOTE} That beacon is the only analytics script on these pages.</p>
+    <h3>Photos and grows you send</h3>
+    <p>Picture of the Week and Submit your grow are forms on this site. What you type, and the photo you attach, is emailed to SNN. A person reads it. We do not put that photo or those details into an account, because there are no accounts.</p>
+    <h3>A newsletter, later</h3>
+    <p>We may offer an email newsletter. If we do, your email will go through Kit (ConvertKit), and only if you choose to sign up. There is no signup form on the site today. If you subscribe, every email will include an unsubscribe link.</p>
+    <h3>Ads, later</h3>
+    <p>Ads may show later through the Mantis Ad Network. They are not on the site now. This section will be updated before any ads go live.</p>
+    <h3>Contact</h3>
+    <p>Questions about this page, a correction, or something you sent us: email <a href="mailto:snn@burnschronikstudios.com">snn@burnschronikstudios.com</a>.</p>
+    ${shareLink(prefix, "/privacy/", "SNN Privacy")}
+  </article></main>`;
+}
+
 function feedItems(editions, culture, grow) {
   const items = [];
   editions.forEach((edition, index) => {
@@ -1464,6 +1483,7 @@ function sitemapEntries({ editions, culture, grow, strain, recipe, potw, showArc
     ["/recipes/", recipe.weekOf],
     ["/photos/", potw.weekOf],
     ["/about/", latest],
+    ["/privacy/", latest],
   ];
   for (const edition of editions) entries.push([`/editions/${edition.date}/`, edition.date]);
   for (const article of culture) entries.push([article.path, article.date]);
@@ -1526,6 +1546,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], ou
   const growIndex = renderColumnIndex(grow, "grow", "Grow", "Weekly home-grow notes from the SNN Grow Desk. Adults 21+ only. Check your state and local law. California allows adults 21+ to grow up to six plants.", sectionPrefix);
   writeSection("grow", "SNN Grow", grow[0] ? clip(grow[0].dek) : "Weekly Grow Tips from the SNN Grow Desk for adults 21+. Nothing is filed yet.", growIndex.replace("</main>", `${renderGrowForm()}</main>`));
   writeSection("about", "About SNN", "Who publishes Stoner News Network, how to reach the desk, and the rules: sources linked, deals dated, adults 21+, no medical claims.", renderAbout(sectionPrefix));
+  writeSection("privacy", "SNN Privacy", "How SNN handles visits, photo and grow submissions, a future newsletter, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
   for (const article of [...culture, ...grow]) {
     const folder = article.path.startsWith("/grow/") ? "grow" : "culture";
     const sectionName = folder === "grow" ? "SNN Grow" : "SNN Culture";
@@ -1606,7 +1627,7 @@ function assertOutput(outDir, editions, potw) {
 
   const sitemap = fs.readFileSync(path.join(outDir, "sitemap.xml"), "utf8");
   if (!sitemap.includes("<lastmod>")) fail("sitemap.xml is missing lastmod");
-  for (const loc of ["/about/", "/recipes/", "/strains/", "/news/", `/editions/${editions[0].date}/`]) {
+  for (const loc of ["/about/", "/privacy/", "/recipes/", "/strains/", "/news/", `/editions/${editions[0].date}/`]) {
     if (!sitemap.includes(`${ORIGIN}${loc}`)) fail(`sitemap.xml is missing ${loc}`);
   }
   const feed = fs.readFileSync(path.join(outDir, "feed.xml"), "utf8");
@@ -1619,6 +1640,12 @@ function assertOutput(outDir, editions, potw) {
   if (!home.includes("application/rss+xml")) fail("Homepage is missing the feed link");
   const about = fs.readFileSync(path.join(outDir, "about", "index.html"), "utf8");
   if (!about.includes("No medical claims")) fail("About page is missing the medical-claims rule");
+  const privacy = fs.readFileSync(path.join(outDir, "privacy", "index.html"), "utf8");
+  if (!privacy.includes("Kit (ConvertKit)")) fail("Privacy page is missing the newsletter note");
+  if (!privacy.includes("Mantis Ad Network")) fail("Privacy page is missing the ads note");
+  if (!privacy.includes("no signup form")) fail("Privacy page does not say the newsletter form is absent");
+  if (/<form/i.test(privacy)) fail("Privacy page must not include a form");
+  if (!home.includes('href="privacy/"')) fail("Homepage footer is missing the privacy link");
   if (!about.includes("mailto:snn@burnschronikstudios.com")) fail("About page is missing the desk email");
   const editionHtml = fs.readFileSync(path.join(outDir, "editions", editions[0].date, "index.html"), "utf8");
   const titleOf = (html) => (html.match(/<title>([^<]*)<\/title>/) || [])[1];
