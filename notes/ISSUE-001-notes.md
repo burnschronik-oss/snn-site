@@ -1,4 +1,4 @@
-# SNN Issue No. 001 (Wed Dec 2, 2026) — preview notes (NOT PUBLISHED)
+# The Stoner Post Issue No. 001 (Wed Dec 2, 2026) — preview notes (NOT PUBLISHED)
 
 ## Stories (date = source publication date)
 1. Hemp farmers ask Congress to delay Dec 11 THC cutoff — Marijuana Moment, Dec 1 (+ WHAS11/AP Dec 1)

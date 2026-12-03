@@ -1,8 +1,13 @@
 <script>
 (function(){
-  var KEY='snn-21-ok', root=document.documentElement, gate=document.getElementById('gate');
+  var KEY='stoner-post-21-ok', OLD='snn-21-ok', root=document.documentElement, gate=document.getElementById('gate');
   function open(){ root.classList.add('is-open'); }
-  try{ if(localStorage.getItem(KEY)==='1'){ open(); } }catch(e){}
+  try{
+    if(localStorage.getItem(KEY)==='1' || localStorage.getItem(OLD)==='1'){
+      try{ localStorage.setItem(KEY,'1'); }catch(e){}
+      open();
+    }
+  }catch(e){}
   document.getElementById('yes').addEventListener('click',function(){ try{localStorage.setItem(KEY,'1');}catch(e){} open(); });
   document.getElementById('no').addEventListener('click',function(){ gate.classList.add('denied'); });
 })();
