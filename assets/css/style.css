@@ -290,6 +290,15 @@ dialog#shot-dialog::backdrop{background:rgba(13,13,18,.72)}
 .river-item strong{display:block;margin-top:8px;font:800 28px/1.05 var(--disp)}
 .river-item em{display:block;margin-top:6px;font-style:normal;font-size:15px;color:var(--muted)}
 .more-news{margin:0 0 26px}
+.signup{background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:12px;box-shadow:5px 5px 0 var(--red);padding:16px 16px 14px;margin:22px 0 8px}
+.signup h2{font:800 32px/0.95 var(--disp);letter-spacing:.03em;text-transform:uppercase;margin:0 0 6px}
+.signup p{margin:0 0 10px;color:var(--ink)}
+.signup-note{font-size:13.5px;margin:12px 0 0}
+.signup-note a{font-weight:800;text-decoration:underline}
+.signup-home{padding:26px 24px 20px;margin:4px 0 28px;box-shadow:8px 8px 0 var(--ink)}
+.signup-home h2{font-size:clamp(40px,5vw,64px)}
+.signup-footer{margin-top:28px}
+.signup .formkit-header{display:none}
 .more-news a{font:800 26px/1 var(--disp);letter-spacing:.04em;text-transform:uppercase;text-decoration:none;background:var(--red);color:#fff;border:3px solid var(--ink);border-radius:8px;box-shadow:4px 4px 0 var(--ink);padding:10px 14px;display:inline-block}
 .tease-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 28px}
 .tease{display:flex;flex-direction:column;gap:6px;background:#fff;border:2px solid var(--ink);border-radius:8px;box-shadow:4px 4px 0 var(--ink);padding:12px;text-decoration:none;min-height:140px}
