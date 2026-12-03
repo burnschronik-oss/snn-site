@@ -1,0 +1,16 @@
+<script>
+(function(){
+  var button = document.getElementById("print-recipe");
+  if (!button) return;
+  button.addEventListener("click", function(){
+    var root = document.body;
+    function done(){
+      root.classList.remove("is-printing-recipe");
+      window.removeEventListener("afterprint", done);
+    }
+    root.classList.add("is-printing-recipe");
+    window.addEventListener("afterprint", done);
+    window.print();
+  });
+})();
+</script>

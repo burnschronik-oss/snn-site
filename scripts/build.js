@@ -811,6 +811,7 @@ function renderRecipe(recipe) {
       <p class="week">Week of ${esc(formatLong(recipe.weekOf))}</p>
       <h3 class="recipe-title">${esc(recipe.title)}</h3>
       <p>${inline(recipe.intro)}</p>
+      <p class="recipe-actions"><button type="button" class="print-recipe" id="print-recipe">Print recipe</button></p>
       <div class="recipe-parts">
       ${parts}
       </div>
@@ -818,6 +819,7 @@ function renderRecipe(recipe) {
       <aside class="recipe-safe">
         <p><strong>Adults 21+ only, where legal.</strong> Potency varies a lot with flower and method, and SNN can't tell you the dose of your batch. Start low (a small piece), wait at least 2 hours before eating more, since edibles kick in slowly. Label them clearly and keep them away from kids and pets. Don't drive.</p>
       </aside>
+      <p class="recipe-print-foot">Stoner News Network, snn.burnschronikstudios.com</p>
     </article>
   </section>`;
 }
@@ -908,6 +910,7 @@ ${main}
 ${partial("gate.js.html")}
 ${partial("countdown.js.html")}
 ${partial("submit.js.html")}
+${partial("print-recipe.js.html")}
 </body>
 </html>
 `;

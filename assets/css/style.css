@@ -307,6 +307,11 @@ dialog#shot-dialog::backdrop{background:rgba(13,13,18,.72)}
 .recipe .week{font:800 14px/1 var(--disp);letter-spacing:.14em;text-transform:uppercase;color:var(--haze);margin:0 0 8px}
 .recipe-title{font:800 clamp(34px,4vw,52px)/0.95 var(--disp);margin:0 0 8px}
 .recipe > p{margin:0 0 16px}
+.print-recipe{font:800 22px/1 var(--disp);letter-spacing:.03em;text-transform:uppercase;background:var(--lime);color:var(--ink);border:3px solid var(--ink);border-radius:10px;box-shadow:4px 4px 0 var(--ink);padding:12px 16px;cursor:pointer}
+.print-recipe:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 var(--ink)}
+.print-recipe:focus-visible{outline:3px solid var(--haze);outline-offset:3px}
+.recipe-actions{margin:0 0 16px}
+.recipe-print-foot{display:none}
 .recipe-parts{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .recipe-part{background:#fffdf4;border:2px solid var(--ink);border-radius:10px;padding:14px 14px 8px;box-shadow:4px 4px 0 var(--ink)}
 .recipe-part h3{font:800 28px/1 var(--disp);margin:0 0 8px}
@@ -322,4 +327,35 @@ dialog#shot-dialog::backdrop{background:rgba(13,13,18,.72)}
 @media (max-width:800px){
   .recipe{padding:16px}
   .recipe-parts{grid-template-columns:1fr}
+  .print-recipe{display:block;width:100%}
+}
+@media print {
+  body.is-printing-recipe{background:#fff;color:#000}
+  body.is-printing-recipe header,
+  body.is-printing-recipe footer,
+  body.is-printing-recipe .topstrip,
+  body.is-printing-recipe .ticker,
+  body.is-printing-recipe #gate,
+  body.is-printing-recipe .notice,
+  body.is-printing-recipe .sec-h,
+  body.is-printing-recipe .sec:not(#recipe),
+  body.is-printing-recipe .print-recipe,
+  body.is-printing-recipe .recipe-actions{display:none !important}
+  body.is-printing-recipe #recipe{padding:0}
+  body.is-printing-recipe .recipe,
+  body.is-printing-recipe .recipe-part,
+  body.is-printing-recipe .recipe-safe{
+    background:#fff;color:#000;box-shadow:none;border-color:#000
+  }
+  body.is-printing-recipe .recipe{border:none;padding:0}
+  body.is-printing-recipe .recipe-title,
+  body.is-printing-recipe .recipe-part h3,
+  body.is-printing-recipe .recipe-part h4,
+  body.is-printing-recipe .week{color:#000}
+  body.is-printing-recipe .recipe-facts b{color:#000}
+  body.is-printing-recipe a{color:#000}
+  body.is-printing-recipe .recipe-part,
+  body.is-printing-recipe .recipe-part li,
+  body.is-printing-recipe .recipe-safe{break-inside:avoid;page-break-inside:avoid}
+  body.is-printing-recipe .recipe-print-foot{display:block;margin:16px 0 0;font-size:12px;color:#000}
 }
