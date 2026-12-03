@@ -1,0 +1,495 @@
+{
+  "date": "2026-12-03",
+  "issue": 2,
+  "weekday": "Thursday",
+  "dateDisplay": "December 3, 2026",
+  "dateShort": "Thu., Dec. 3, 2026",
+  "location": "Temecula, CA",
+  "ticker": [
+    {
+      "text": "Appeals court vacates DEA's HHC ban",
+      "link": "#hhc-court"
+    },
+    {
+      "text": "Ohio cannabis group tells members to pull DEA applications",
+      "link": "#ohio-dea-withdraw"
+    },
+    {
+      "text": "Colorado: Dec. 11 federal hemp change doesn't rewrite state law",
+      "link": "#colorado-hemp-guidance"
+    },
+    {
+      "text": "Pennsylvania lawmakers line up 2027 cannabis bills",
+      "link": "#pennsylvania-2027-bills"
+    },
+    {
+      "text": "Arkansas drops 'added substances' label rule",
+      "link": "#arkansas-labels"
+    },
+    {
+      "text": "BCB Bancorp sells its cannabis loan book",
+      "link": "#bcb-bank-exit"
+    },
+    {
+      "text": "Dec. 11: federal hemp redefinition takes effect for most products",
+      "link": "https://www.congress.gov/119/plaws/publ103/PLAW-119publ103.htm"
+    }
+  ],
+  "topStories": {
+    "intro": "US cannabis news: policy, law, business, science and culture. Our summaries are original; every story links to its source.",
+    "lead": {
+      "category": "Federal law · Hemp",
+      "categoryClass": "fed",
+      "source": "Marijuana Moment",
+      "published": "Published Dec. 2, 2026",
+      "headline": "Appeals Court Tosses DEA's HHC Ban: Hemp-Derived Means Hemp, Lab Step or Not",
+      "body": "A divided Fourth Circuit panel ruled Wednesday that DEA's May 2026 rule putting hexahydrocannabinol (HHC) in Schedule I \"contravenes the text of the Farm Bill,\" and vacated it. The case was brought by North Carolina hemp company Bluestar Operations, which said the rule left it holding more than $2.5 million in inventory it couldn't sell. The majority said HHC starts as THC or CBD pulled from the cannabis plant, so it counts as a hemp derivative even when the conversion happens in a lab, and that products with no more than 0.3% delta-9 THC were lawful hemp under the 2018 law. A similar challenge is pending in the Ninth Circuit.\n\nWhy it matters: it's a clean courtroom loss for DEA's argument that converted cannabinoids were never legal hemp, and it lands days before Congress's new hemp definition starts applying on Dec. 11. The court itself noted that the new law could still reach HHC products, and the record didn't settle how. So this is a win on the old rules, not a free pass under the new ones.",
+      "link": {
+        "href": "https://www.marijuanamoment.net/the-synthetic-cannabis-compound-hhc-is-federally-legal-hemp-federal-court-rules-overturning-dea-stance/",
+        "label": "Read at Marijuana Moment →"
+      },
+      "also": {
+        "href": "https://themarijuanaherald.com/2026/12/federal-appeals-court-strikes-down-dea-rule-classifying-hemp-derived-hhc-as-schedule-i/",
+        "label": "The Marijuana Herald, Dec. 2",
+        "prefix": "also:"
+      },
+      "id": "hhc-court",
+      "clock": {
+        "until": "2026-12-11T05:00:00Z",
+        "fallback": "The rest of the federal hemp redefinition takes effect December 11, 2026. A browser with JavaScript shows a live countdown here.",
+        "after": "The Dec. 11 change is now in effect.",
+        "explain": "On December 11, 2026, most of the hemp redefinition in Public Law 119-37 starts to apply. Public Law 119-103, section 2019, held the rest of that change back until that date. Until then, the new language applies only to products with cannabinoids the cannabis plant cannot make naturally. Starting December 11, hemp is measured by total THC, including THCA, at not more than 0.3% on a dry-weight basis, rather than delta-9 THC alone. A finished product with more than 0.4 mg per container of total THC, counting other cannabinoids with similar effects, no longer counts as hemp. Viable seeds from a plant over that 0.3% total-THC line are out of the hemp definition too. Seeds from a plant at or under the line still count as hemp, because the definition still includes the seeds of a hemp plant. The statute does not add a separate mail or delivery rule. What changes is the classification: a seed or product that no longer counts as hemp is treated as marijuana under the Controlled Substances Act. The law names December 11 and not an hour. This countdown uses 12:00 a.m. Eastern.",
+        "sources": [
+          {
+            "href": "https://www.congress.gov/119/plaws/publ103/PLAW-119publ103.htm",
+            "label": "Public Law 119-103"
+          },
+          {
+            "href": "https://uscode.house.gov/us/usc/119-149/t7/chapter38-subchapterVII.html",
+            "label": "7 U.S.C. 1639o"
+          },
+          {
+            "href": "https://www.congress.gov/crs-product/LSB11496",
+            "label": "CRS LSB11496"
+          }
+        ],
+        "action": {
+          "href": "https://hempsupporter.com/bill/stop-the-hemp-ban-before-december-11th/",
+          "label": "Contact Congress via the U.S. Hemp Roundtable →"
+        }
+      }
+    },
+    "secondary": [
+      {
+        "category": "Federal law · DEA",
+        "categoryClass": "fed",
+        "source": "Marijuana Moment",
+        "published": "Published Dec. 3, 2026",
+        "headline": "Ohio's Cannabis Trade Group Tells Its Members: Pull Your DEA Applications",
+        "body": "The Ohio Cannabis Coalition (OHCANN) is recommending that licensees withdraw pending applications for federal DEA registration, the process that came with the Trump administration's rescheduling move. Executive director David Bowling told members the group is worried about \"continued uncertainty,\" a lack of clarity on dual-use markets, and possible conflicts with Ohio's own rules, and stressed it isn't legal advice. It's the latest pushback on DEA's supply-chain policy, which the D.C. Circuit paused last week after cannabis businesses sued.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/marijuana-businesses-should-withdraw-applications-for-federal-registration-due-to-dea-rules-ohio-industry-group-says/",
+          "label": "Read at Marijuana Moment →"
+        },
+        "also": {
+          "href": "https://thestonerpost.com/news/2026/12/02/dea-pause/",
+          "label": "Our Dec. 2 story on the court pause",
+          "prefix": "background:"
+        },
+        "id": "ohio-dea-withdraw"
+      },
+      {
+        "category": "State law · Hemp",
+        "categoryClass": "state",
+        "source": "Marijuana Moment",
+        "published": "Published Dec. 2, 2026",
+        "headline": "Colorado to Hemp Businesses: Dec. 11 Changes Washington's Rules, Not Ours",
+        "body": "Colorado's Department of Revenue and its public health department issued a joint memo Tuesday saying the federal hemp redefinition taking effect Dec. 11 doesn't change the state's own hemp definitions, registration requirements or regulations. The agencies also said plainly that some products legal under Colorado law may fall outside the new federal definition, and told businesses to talk to a lawyer and plan for compliance. Translation: the state map didn't move, but the federal one did.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/federal-hemp-thc-product-ban-wont-change-whats-legal-in-colorado-state-officials-says/",
+          "label": "Read at Marijuana Moment →"
+        },
+        "also": {
+          "href": "https://thestonerpost.com/news/2026/12/02/hemp-deadline/",
+          "label": "Our Dec. 2 story on the Dec. 11 cutoff",
+          "prefix": "background:"
+        },
+        "id": "colorado-hemp-guidance"
+      }
+    ],
+    "more": [
+      {
+        "category": "State law · Legalization",
+        "categoryClass": "state",
+        "source": "Marijuana Moment",
+        "published": "Published Dec. 2, 2026",
+        "headline": "Pennsylvania Lawmakers Line Up 2027 Cannabis Bills, From State Stores to Decriminalization",
+        "body": "Pennsylvania House and Senate members are circulating cosponsorship memos for 2027 cannabis bills. Rep. David Delloso (D) wants legalization with sales in state-run stores, similar to a plan the House passed last year; Rep. Danilo Burgos (D) would decriminalize small-amount possession; Sen. Dan Laughlin (R) would create a Cannabis Control Board over medical marijuana and intoxicating hemp; and Rep. Dan Frankel (D) would let seriously ill patients use medical marijuana in hospitals. Marijuana Moment notes the bills arrive as Democrats take a governing trifecta after last month's midterms. Memos aren't votes, but the lineup is set.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/bipartisan-pennsylvania-lawmakers-announce-new-marijuana-bills-for-2027/",
+          "label": "Read at Marijuana Moment →"
+        },
+        "id": "pennsylvania-2027-bills"
+      },
+      {
+        "category": "State law · Medical",
+        "categoryClass": "state",
+        "source": "CannabisNews.org",
+        "published": "Published Dec. 2, 2026",
+        "headline": "Arkansas Drops Its \"List Every Added Substance\" Label Rule, Keeps the Rest",
+        "body": "The Arkansas Department of Health withdrew a proposed requirement that medical marijuana labels list every \"added substance,\" after the state's cannabis trade group and two operators argued it would expose proprietary recipes. The rest of the label rewrite stays: the Arkansas Poison Control number, a food allergen disclosure and a switch to an international cannabis warning symbol. The rule went before a joint legislative committee Nov. 30, and the department suggested a 180-day runway before labels must comply.",
+        "link": {
+          "href": "https://www.cannabisnews.org/united-states-cannabis-news/arkansas-medical-marijuana-labeling-rules-added-substances-poison-control-allergens/",
+          "label": "Read at CannabisNews.org →"
+        },
+        "id": "arkansas-labels"
+      },
+      {
+        "category": "Business · Banking",
+        "categoryClass": "biz",
+        "source": "BCB Bancorp (SEC filing)",
+        "published": "Dec. 1, 2026",
+        "headline": "A New Jersey Bank Is Selling Off Its Cannabis Book: About $70 Million in Loans",
+        "body": "BCB Bancorp, parent of Bayonne-based BCB Community Bank, says it signed a deal to sell its cannabis-business commercial loans, about $70 million in unpaid principal as of Sept. 30, and transfer roughly $77 million in related deposits to an unnamed federally chartered institution. CEO Thomas O'Brien said the bank \"never\" reached the scale to make cannabis banking core. The deal needs regulatory approval and is expected to close in the first half of 2027. The loans and deposits go to the buyer, which O'Brien said has the scale to serve those clients.",
+        "link": {
+          "href": "https://www.sec.gov/Archives/edgar/data/0001228454/000119312526483009/d79585dex991.htm",
+          "label": "Read the release (SEC) →"
+        },
+        "id": "bcb-bank-exit"
+      }
+    ],
+    "calendar": [
+      {
+        "datetime": "2026-12-08",
+        "label": "Dec. 8",
+        "text": "California DCC Cannabis Advisory Committee subcommittee on supply-chain payment issues, 10 a.m.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/posts/cannabis-advisory-committee-12-08-2026/",
+          "label": "DCC"
+        }
+      },
+      {
+        "datetime": "2026-12-09",
+        "label": "Dec. 9",
+        "text": "DCC advisory subcommittee on youth access, 10 a.m.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/posts/cannabis-advisory-committee-12-09-2026/",
+          "label": "DCC"
+        }
+      },
+      {
+        "datetime": "2026-12-11",
+        "label": "Dec. 11",
+        "text": "Federal hemp redefinition takes effect for most products unless Congress acts.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/hemp-farmers-plead-with-congress-to-delay-thc-product-ban-scheduled-for-next-week-and-enact-regulations-instead/",
+          "label": "Marijuana Moment"
+        }
+      },
+      {
+        "datetime": "2026-12-14",
+        "label": "Dec. 14–15",
+        "text": "DCC public comment closes Dec. 14; virtual hearing Dec. 15 on a rule letting dual-designation retailers hold separate A and M licenses.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-04-r/notice/",
+          "label": "DCC notice"
+        }
+      },
+      {
+        "datetime": "2026-12-15",
+        "label": "Dec. 15",
+        "text": "North Carolina Advisory Council on Cannabis final vote on recommendations.",
+        "link": {
+          "href": "https://ncnewsline.com/2026/12/01/north-carolina-governor-favors-abc-model-for-cannabis-legalization/",
+          "label": "NC Newsline"
+        }
+      }
+    ]
+  },
+  "deals": {
+    "intro": "Licensed California retailers only. Temecula does not allow storefront dispensaries, so the closest shops are in Vista and Wildomar, under the other SoCal deals. A deal is shown only when the shop's own page listed one. Checked Dec. 3, 2026. Confirm with the retailer.",
+    "items": [
+      {
+        "region": "Orange County · Santa Ana",
+        "name": "Jaderoom Santa Ana",
+        "where": "2700 S Shannon St, Santa Ana 92704",
+        "what": "\"Thirst Trap Thursday\": drinks and tinctures",
+        "details": "Spend $100 = 20% off · $150 = 25% off · $200 = 30% off",
+        "expires": "Recurs on Thursdays; no end date listed. The page covers Jaderoom's SoCal stores.",
+        "license": "C10-0000400-LIC (Adult-Use), exp. 7/9/2027, matched by name and address",
+        "checked": "checked Dec. 3, 2026",
+        "link": {
+          "href": "https://www.jaderoom.com/southern-california-weed-deals/",
+          "label": "Retailer's deal page →"
+        }
+      },
+      {
+        "region": "San Diego · Old Town",
+        "name": "KLOVER",
+        "where": "3500 Estudillo St, San Diego 92110",
+        "what": "30% off everything, every day",
+        "details": "Plus 50% off select items that rotate weekly, 5% back for loyalty members, and a posted price-match promise vs. licensed San Diego shops. Deals apply while supplies last.",
+        "expires": "No end date listed (everyday pricing).",
+        "license": "C10-0000174-LIC (Adult-Use & Medicinal), exp. 6/11/2027",
+        "checked": "checked Dec. 3, 2026",
+        "link": {
+          "href": "https://kloverup.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      },
+      {
+        "region": "LA County / OC border · Long Beach",
+        "name": "Haven (Los Alamitos store)",
+        "where": "3401 Norwalk Blvd N, Long Beach 90808 (licensed address)",
+        "what": "Today: Happy Fruit singles, Muha Meds vapes and Presidential, each Buy 2 Get 2",
+        "details": "Also listed: $10 / $20 / $40 \"Haven Haul\" bundles through Dec. 31 (contents not shown on the page).",
+        "expires": "Buy 2 Get 2 offers dated 12/03/26 only. Haven Haul through 12/31/26.",
+        "license": "C10-0000633-LIC (Adult-Use & Medicinal), exp. 10/9/2027",
+        "checked": "checked Dec. 3, 2026",
+        "link": {
+          "href": "https://myhavenstores.com/los-alamitos/",
+          "label": "Retailer's deal page →"
+        },
+        "expiresOn": "2026-12-03"
+      },
+      {
+        "region": "Riverside County · Lake Elsinore",
+        "name": "Gelato",
+        "where": "31875 Corydon Rd, Ste 140, Lake Elsinore 92530",
+        "what": "\"Happy hour\" 30% off the entire store",
+        "details": "6:00–8:30 a.m., 4:20–5:20 p.m. and 8:30–9:30 p.m. Also listed: Gelato 1/8ths $12; Gelato rosin AIO $12. Prices shown as out-the-door, taxes included.",
+        "caveat": "The page says \"all month long\" but doesn't name the month. Confirm it's still running.",
+        "license": "C10-0000920-LIC (Adult-Use & Medicinal), exp. 12/21/2026",
+        "checked": "checked Dec. 3, 2026",
+        "link": {
+          "href": "https://gelatoretail.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      }
+    ],
+    "closest": {
+      "title": "Closest to Temecula",
+      "intro": "Temecula bans storefront dispensaries, so there is no licensed shop in the city. These are active DCC retail licenses in Vista (San Diego County) and Wildomar (Riverside County) whose own websites loaded on Dec. 3, 2026. Not an endorsement. The Stoner Post doesn't sell cannabis. 21+.",
+      "shops": [
+        {
+          "name": "The Cake House",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "1275 S Santa Fe Ave #103, Vista 92083",
+          "license": "C10-0000769-LIC (Adult-Use and Medicinal), exp. 12/29/2026",
+          "checked": "license checked Dec. 3, 2026",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/vista/",
+            "label": "The Cake House →"
+          },
+          "deal": {
+            "what": "50% off a first visit",
+            "details": "Listed on the Vista store page (\"50% Off First Visit\").",
+            "expires": "No end date listed.",
+            "checked": "checked Dec. 3, 2026",
+            "link": {
+              "href": "https://cakehousecannabis.com/location/vista/",
+              "label": "See it on their page →"
+            }
+          }
+        },
+        {
+          "name": "March and Ash",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "2465 Dogwood Way, Suite 100, Vista 92081",
+          "license": "C10-0000636-LIC (Adult-Use and Medicinal), exp. 10/14/2027",
+          "checked": "license checked Dec. 3, 2026",
+          "link": {
+            "href": "https://marchandash.com/",
+            "label": "March and Ash →"
+          }
+        },
+        {
+          "name": "STIIIZY Vista",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "415 La Tortuga Dr, Vista 92081",
+          "license": "C10-0000780-LIC (Adult-Use and Medicinal), exp. 2/2/2027",
+          "checked": "license checked Dec. 3, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/vista-dispensary",
+            "label": "STIIIZY Vista →"
+          }
+        },
+        {
+          "name": "Urbn Leaf",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "909 Vista Way W, Vista 92083",
+          "license": "C10-0000776-LIC (Adult-Use and Medicinal), exp. 1/15/2027",
+          "checked": "license checked Dec. 3, 2026",
+          "link": {
+            "href": "https://www.urbnleaf.com/vista",
+            "label": "Urbn Leaf Vista →"
+          }
+        },
+        {
+          "name": "BUZZ Cannabis",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "22812 Palomar St, Ste 100, Wildomar 92595",
+          "license": "C10-0001371-LIC (Adult-Use and Medicinal), exp. 7/30/2027",
+          "checked": "license checked Dec. 3, 2026",
+          "link": {
+            "href": "https://buzzcannabis.com/about/wildomar-palomar",
+            "label": "BUZZ Cannabis →"
+          }
+        },
+        {
+          "name": "The Cake House",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "32475 Clinton Keith Rd, Wildomar 92595",
+          "license": "C10-0000859-LIC (Adult-Use and Medicinal), exp. 8/11/2027",
+          "checked": "license checked Dec. 3, 2026",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/wildomar/",
+            "label": "The Cake House →"
+          }
+        },
+        {
+          "name": "STIIIZY Wildomar",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "36330 Hidden Springs Rd, Suite B–C, Wildomar 92595",
+          "license": "C10-0001252-LIC (Adult-Use), exp. 4/6/2027",
+          "checked": "license checked Dec. 3, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/wildomar-dispensary",
+            "label": "STIIIZY Wildomar →"
+          }
+        },
+        {
+          "name": "STIIIZY Mission Trail",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "33980 Mission Trail, Unit A & B, Wildomar 92592",
+          "license": "C10-0001667-LIC (Adult-Use and Medicinal), exp. 1/28/2027",
+          "checked": "license checked Dec. 3, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/lake-elsinore-dispensary",
+            "label": "STIIIZY Mission Trail →"
+          }
+        }
+      ]
+    }
+  },
+  "foodDay": {
+    "intro": "The unofficial food holiday on today's calendar, plus a verified SoCal spot when we can find one.",
+    "datetime": "2026-12-03",
+    "dateLabel": "Dec 3",
+    "weekday": "Thursday",
+    "category": "Today's food holiday",
+    "categoryClass": "cult",
+    "title": "National Green Bean Casserole Day",
+    "body": "December 3 is National Green Bean Casserole Day, per National Today: the creamy, crunchy-onion side that shows up at every holiday table whether anyone asked or not. It's comfort food with a fried topping, which makes it a stealth munchies classic. We looked for a SoCal restaurant listing it on its own menu today and couldn't confirm one, so this one's a home-kitchen holiday.",
+    "source": {
+      "href": "https://nationaltoday.com/national-green-bean-casserole-day/",
+      "label": "National Today →"
+    },
+    "place": {
+      "area": "SoCal pick · none verified",
+      "name": "Your own kitchen",
+      "address": "No restaurant menu confirmed today",
+      "hours": "Whenever the oven is free",
+      "note": "We could not confirm a SoCal restaurant listing green bean casserole on its own menu on Dec. 3, 2026, so we are not naming one. National Today has the backstory.",
+      "link": {
+        "href": "https://nationaltoday.com/national-green-bean-casserole-day/",
+        "label": "About the day →"
+      }
+    }
+  },
+  "munchies": {
+    "intro": "Where to refuel in SoCal when the snack voice gets loud. Sites checked Dec. 3, 2026. Hours change, so confirm before you go.",
+    "places": [
+      {
+        "area": "Temecula",
+        "name": "Old Town Pub & Grub",
+        "address": "28677 Old Town Front St, Temecula",
+        "hours": "Check current hours before you go",
+        "body": "The menu is basically a love letter to fried things: beer-battered fries and onion rings, pickle chips, cheese curds and a big Bavarian pretzel with jalapeño cheese sauce. Porch seating over Old Town Front Street.",
+        "link": {
+          "href": "https://www.oldtownpubtemecula.com/menu.html",
+          "label": "See the menu →"
+        }
+      },
+      {
+        "area": "Los Angeles",
+        "name": "Pink's Hot Dogs",
+        "address": "709 N La Brea Ave, Los Angeles",
+        "hours": "Check current hours before you go",
+        "body": "A family-owned La Brea hot dog stand with a menu built for the munchies: 9-inch stretch dogs, chili cheese dogs, the Brando, a Philly cheesesteak dog and a spicy Ozzy dog with nacho cheese and guacamole.",
+        "link": {
+          "href": "https://www.pinkshollywood.com/",
+          "label": "pinkshollywood.com →"
+        }
+      },
+      {
+        "area": "Inglewood",
+        "name": "Randy's Donuts",
+        "address": "805 W Manchester Blvd, Inglewood",
+        "hours": "Check current hours before you go",
+        "body": "A self-described iconic LA landmark, \"world famous since 1952.\" The original Inglewood shop is a late-night legend; confirm current hours before a 3 a.m. run. The site is currently teasing its holiday donuts.",
+        "link": {
+          "href": "https://randysdonuts.com/",
+          "label": "randysdonuts.com →"
+        }
+      },
+      {
+        "area": "San Diego County",
+        "name": "Tacos El Gordo (Chula Vista)",
+        "address": "556 Broadway, Chula Vista",
+        "hours": "Check current hours before you go",
+        "body": "A taco stop on Broadway in Chula Vista from a family business that opened its first San Diego location in 1998. Check the site for the current menu.",
+        "link": {
+          "href": "https://tacoselgordobc.com/",
+          "label": "tacoselgordobc.com →"
+        }
+      }
+    ],
+    "driveLead": "Don't drive high.",
+    "driveRest": "Get the snacks delivered, take a rideshare, or hand the keys to a sober friend."
+  },
+  "picks": {
+    "intro": "Shows, events and tools worth your attention this week. Not paid placements.",
+    "items": [
+      {
+        "kind": "Show · Streaming now",
+        "title": "Christmas with Snoop",
+        "body": "Snoop's holiday special, with guests including Martha Stewart, Gwen Stefani, Jamie Foxx and Kristin Chenoweth, aired Dec. 2 on NBC and streams exclusively on Peacock starting Thursday, Dec. 3, per NBC.",
+        "link": {
+          "href": "https://www.nbc.com/nbc-insider/how-to-watch-christmas-with-snoop",
+          "label": "How to watch (NBC) →"
+        }
+      },
+      {
+        "kind": "Game · Jan. 2",
+        "title": "Snoop Dogg Arizona Bowl",
+        "body": "The college bowl game carrying Snoop's name kicks off Saturday, Jan. 2, 2027 in Tucson and airs on The CW, per the bowl's site. It's a non-profit bowl that says 100% of net proceeds go to charity. Teams weren't confirmed on the bowl's page when we checked.",
+        "link": {
+          "href": "https://thearizonabowl.com/about-us/",
+          "label": "The Arizona Bowl →"
+        }
+      },
+      {
+        "kind": "Tool · Free",
+        "title": "Real CA Cannabis: Find Legal Retailers",
+        "body": "The California Department of Cannabis Control runs a free retailer finder, and the DCC license search lists license status and expiration. It's the quickest way to check that a shop or delivery service is licensed before you buy. We used the DCC license search for every deal above.",
+        "link": {
+          "href": "https://real.cannabis.ca.gov/licensed-retailers/",
+          "label": "Find legal retailers →"
+        },
+        "also": {
+          "href": "https://search.cannabis.ca.gov/",
+          "label": "License search"
+        }
+      }
+    ]
+  }
+}
