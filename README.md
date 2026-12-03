@@ -222,4 +222,16 @@ Worker name: `snn-submit`. Binding: `EMAIL`, a send_email binding whose `destina
 
 Fonts are Barlow Condensed and Inter, SIL Open Font License 1.1, in `assets/fonts/` with their license texts. The wordmark is inline SVG. Share cards use `assets/images/og.png`, an original SNN graphic in the repo. Share-on-X links are ordinary `https://twitter.com/intent/tweet` anchors. They are not scripts and they do not load a tracker.
 
-The published site also gets `CNAME` (`snn.burnschronikstudios.com`), `robots.txt`, `sitemap.xml`, and `.nojekyll`.
+The published site also gets `CNAME` (`snn.burnschronikstudios.com`), `robots.txt`, `sitemap.xml`, `feed.xml`, and `.nojekyll`. Those files belong to snn.burnschronikstudios.com only. This repo does not publish anything at the root of burnschronikstudios.com, and it does not add or change `app-ads.txt`.
+
+## Search, the sitemap, and the feed
+
+Every build rewrites `sitemap.xml`, `robots.txt`, and `feed.xml` from the files in `content/`. Pushing the day's edition to `main` is what keeps them current. There is no separate sitemap edit.
+
+`robots.txt` allows all crawlers and points at `https://snn.burnschronikstudios.com/sitemap.xml`. The sitemap lists the homepage, every section page (`/news/`, `/deals/`, `/munchies/`, `/culture/`, `/grow/`, `/strains/`, `/recipes/`, `/photos/`, `/about/`), every `/editions/YYYY-MM-DD/`, every published culture and grow article, and `/archive/` once a second edition exists. Each URL has a `lastmod`: the edition date for the front page, news, deals, munchies, about, and that edition; the column date for a culture or grow piece; `weekOf` for the recipe and the photo; the later of the strain month and the latest edition for `/strains/`.
+
+`feed.xml` is the RSS feed. It lists the latest 30 news stories and published culture or grow columns, newest first. Each item uses 8:00 AM Pacific on its date. Every HTML page links that feed from the head. Draft files (a leading underscore or `"publish": false`) stay out of the feed and the sitemap.
+
+Page titles, descriptions, and canonical URLs are per page. The homepage canonical is `/`. An edition's canonical is `/editions/YYYY-MM-DD/`. Open Graph and Twitter card tags stay on every page, using `images/og.png`. The homepage also carries Organization and WebSite structured data. News stories and culture or grow columns carry NewsArticle structured data. The author is the organization named on the byline: `SNN`, `SNN Culture Desk`, or `SNN Grow Desk`. The publisher is BurnsChronik Studios.
+
+`/about/` states who publishes SNN, the corrections address snn@burnschronikstudios.com, and the editorial rules: sources linked, deals dated, adults 21+, no medical claims. News stories show a By SNN line and the edition date. Columns show the desk byline and the column date. The 21+ notice stays on every page. None of this adds an analytics or tracking script.
