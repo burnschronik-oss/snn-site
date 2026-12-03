@@ -45,7 +45,7 @@ const SCHEDULES = {
 let SITE = null;
 const WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
-const CATEGORIES = ["fed", "state", "biz", "sci", "cult"];
+const CATEGORIES = ["fed", "state", "biz", "sci", "cult", "pop"];
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 function fail(message) {
@@ -1109,6 +1109,7 @@ function renderNav(prefix, { showArchive }) {
     ["deals/", "Deals"],
     ["munchies/", "Munchies"],
     ["culture/", "Culture"],
+    ["pop-culture/", "Pop Culture"],
     ["grow/", "Grow"],
     ["strains/", "Strains"],
     ["recipes/", "Recipes"],
@@ -1128,11 +1129,13 @@ function shareLink(prefix, urlPath, text) {
   return `<p class="share-row"><a href="${esc(href)}">Share on X</a></p>`;
 }
 
-function moduleCards(edition, { prefix, potw, strain, recipe, culture, grow }) {
+function moduleCards(edition, { prefix, potw, strain, recipe, culture, grow, stories = [] }) {
   const latestCulture = culture[0];
   const latestGrow = grow[0];
+  const latestPop = stories.find((story) => story.categoryClass === "pop");
   const cards = [
     ["Culture", latestCulture ? latestCulture.title : "The column starts when the desk files", latestCulture ? latestCulture.dek : "Long pieces from the SNN Culture Desk. No column is up yet.", `${prefix}culture/`],
+    ["Pop Culture", latestPop ? latestPop.headline : "Shows, movies, music", latestPop ? latestPop.dek : "Cannabis in the mainstream, with the source attached.", `${prefix}pop-culture/`],
     ["Deals", "SoCal deals, closest to Temecula", edition.deals.intro, `${prefix}deals/`],
     ["Strain", strain.strain, strain.blurb, `${prefix}strains/`],
     ["Recipe", recipe.title, recipe.intro, `${prefix}recipes/`],
@@ -1451,6 +1454,14 @@ function pageShell(title, description, canonicalPath, prefix, body, showArchive,
   });
 }
 
+function renderPopCulturePage(stories, prefix) {
+  const pops = stories.filter((story) => story.categoryClass === "pop");
+  const list = pops.length
+    ? pops.map((story) => renderRiverItem(story, prefix)).join("\n")
+    : `<p class="empty-col">Nothing filed in Pop Culture yet.</p>`;
+  return `<main id="top" class="wrap"><section class="sec" id="pop-culture"><div class="sec-h"><h2>Pop Culture</h2><p>Cannabis in mainstream shows, movies, music, and celebrity news. Newest first. Sources linked. No stills.</p></div></section>${shareLink(prefix, "/pop-culture/", "SNN Pop Culture")}<section class="river" aria-label="Pop Culture stories">${list}</section></main>`;
+}
+
 function renderNewsPage(stories, prefix) {
   const list = stories.map((story) => renderRiverItem(story, prefix)).join("\n");
   return `<main id="top" class="wrap"><section class="sec" id="news"><div class="sec-h"><h2>News</h2><p>Every story, newest first. Older pieces stay on this page.</p></div></section>${shareLink(prefix, "/news/", "SNN News")}<section class="river" aria-label="All stories">${list}</section></main>`;
@@ -1656,6 +1667,7 @@ function sitemapEntries({ editions, culture, grow, stories = [], strain, recipe,
   const entries = [
     ["/", latest],
     ["/news/", latest],
+    ["/pop-culture/", stories.some((story) => story.categoryClass === "pop") ? stories.find((story) => story.categoryClass === "pop").date : latest],
     ["/deals/", latest],
     ["/munchies/", latest],
     ["/culture/", columnDate(culture)],
@@ -1722,6 +1734,8 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   const catalog = stories.length ? stories : editionStories(latest, []);
   const leadLine = (catalog[0] && catalog[0].headline) || latest.topStories.lead.headline;
   writeSection("news", "SNN News", clip(`SNN news, newest first. Latest: ${leadLine}`), renderNewsPage(catalog, sectionPrefix));
+  const popStories = catalog.filter((story) => story.categoryClass === "pop");
+  writeSection("pop-culture", "SNN Pop Culture", popStories[0] ? clip(popStories[0].dek) : "Cannabis in mainstream shows, movies, music, and celebrity news.", renderPopCulturePage(catalog, sectionPrefix));
   for (const story of stories) {
     const rel = (story.path || storyPath(story)).replace(/^\//, "").replace(/\/$/, "");
     const dir = path.join(outDir, rel);
@@ -1854,6 +1868,11 @@ function assertOutput(outDir, editions, potw) {
   if (!titleOf(home) || titleOf(home) === titleOf(editionHtml)) fail("Homepage and edition titles are not unique");
   const newsHtml = fs.readFileSync(path.join(outDir, "news", "index.html"), "utf8");
   if (!newsHtml.includes("By SNN")) fail("News stories are missing the SNN byline");
+  const popPage = fs.readFileSync(path.join(outDir, "pop-culture", "index.html"), "utf8");
+  for (const name of ["Seth Rogen", "The Gentlemen", "Harold", "Halima"]) {
+    if (!popPage.includes(name)) fail(`Pop Culture page is missing ${name}`);
+  }
+  if (!home.includes('href="pop-culture/"')) fail("Homepage is missing the Pop Culture module");
   if (!home.includes("Picture of the Week")) fail("Homepage is missing Picture of the Week");
   if (!home.includes("every day by 8 AM Pacific")) fail("Homepage is not on the daily schedule");
   const photosPage = fs.readFileSync(path.join(outDir, "photos", "index.html"), "utf8");

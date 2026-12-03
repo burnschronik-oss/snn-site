@@ -80,7 +80,7 @@ section.sec{padding:44px 0 8px}
 .sec-h h2::after{content:"";position:absolute;left:0;bottom:-8px;width:100%;height:8px;background:var(--red);z-index:-1}
 .sec-h p{margin:0;color:var(--muted);font-size:14.5px;flex:1;min-width:200px}
 .cat{display:inline-block;font:800 14px/1 var(--disp);text-transform:uppercase;letter-spacing:.12em;background:var(--ink);color:var(--lime);padding:5px 8px;border-radius:3px}
-.cat.fed{background:var(--red);color:#fff}.cat.state{background:var(--haze);color:#fff}.cat.biz{background:var(--ink);color:var(--gold)}.cat.sci{background:var(--green);color:#fff}.cat.cult{background:var(--gold);color:var(--ink)}
+.cat.fed{background:var(--red);color:#fff}.cat.state{background:var(--haze);color:#fff}.cat.biz{background:var(--ink);color:var(--gold)}.cat.sci{background:var(--green);color:#fff}.cat.cult{background:var(--gold);color:var(--ink)}.cat.pop{background:var(--lime);color:var(--ink)}
 .meta{font-size:13px;color:var(--muted);margin:0 0 6px}
 .meta b{color:var(--ink)}
 
