@@ -56,13 +56,13 @@ function fail(message) {
   throw err;
 }
 
-const ARTICLE_IMAGE_RE = /^images\/articles\/[A-Za-z0-9][A-Za-z0-9._-]*\.(webp|jpe?g)$/;
+const ARTICLE_IMAGE_RE = /^images\/articles\/(photos\/)?[A-Za-z0-9][A-Za-z0-9._-]*\.(webp|jpe?g)$/;
 const ILLUSTRATION_CAPTION = "Illustration by The Stoner Post.";
 
 // Article hero and social image. Hero is 1600x900 (WebP or JPG), og is 1200x630 (JPG). Each stays under 300KB.
 function validateArticleImage(image, where) {
   if (!image || typeof image !== "object" || Array.isArray(image)) fail(`${where} must be an object`);
-  only(image, ["image", "og", "alt", "caption", "width", "height"], where);
+  only(image, ["image", "og", "alt", "caption", "credit", "width", "height"], where);
   for (const key of ["image", "og"]) {
     const rel = str(image, key, where);
     if (!ARTICLE_IMAGE_RE.test(rel)) fail(`${where}.${key} must look like images/articles/name-hero.webp or images/articles/name-og.jpg`);
@@ -73,15 +73,46 @@ function validateArticleImage(image, where) {
   }
   str(image, "alt", where);
   if (image.caption !== undefined && image.caption !== "") str(image, "caption", where);
+  if (image.credit !== undefined) validatePhotoCredit(image.credit, `${where}.credit`);
   if (!Number.isInteger(image.width) || image.width < 1) fail(`${where}.width must be a positive integer`);
   if (!Number.isInteger(image.height) || image.height < 1) fail(`${where}.height must be a positive integer`);
+}
+
+// Real photos carry a credit: one object or a list of them (a photo made from two pictures).
+// { author, authorUrl?, source, sourceUrl, license, licenseUrl?, subject? }. Only licensed photos are allowed:
+// public domain, CC0, CC BY, CC BY-SA, or the Unsplash and Pexels licenses. See notes/photo-licensing.md.
+function validatePhotoCredit(credit, where) {
+  const list = Array.isArray(credit) ? credit : [credit];
+  if (!list.length) fail(`${where} must not be empty`);
+  list.forEach((c, i) => {
+    const at = Array.isArray(credit) ? `${where}[${i}]` : where;
+    if (!c || typeof c !== "object" || Array.isArray(c)) fail(`${at} must be an object`);
+    only(c, ["author", "authorUrl", "source", "sourceUrl", "license", "licenseUrl", "subject"], at);
+    ["author", "source", "sourceUrl", "license"].forEach((key) => str(c, key, at));
+    for (const key of ["authorUrl", "sourceUrl", "licenseUrl"]) {
+      if (c[key] !== undefined && !/^https:\/\//.test(c[key])) fail(`${at}.${key} must be an https link`);
+    }
+    if (c.subject !== undefined) str(c, "subject", at);
+  });
+}
+
+function renderPhotoCredit(credit) {
+  const list = Array.isArray(credit) ? credit : [credit];
+  const one = (c) => {
+    const author = c.authorUrl ? `<a href="${esc(c.authorUrl)}" rel="noopener">${esc(c.author)}</a>` : esc(c.author);
+    const source = `<a href="${esc(c.sourceUrl)}" rel="noopener">${esc(c.source)}</a>`;
+    const license = c.licenseUrl ? `<a href="${esc(c.licenseUrl)}" rel="noopener">${esc(c.license)}</a>` : esc(c.license);
+    return `${c.subject ? `${esc(c.subject)}: ` : ""}${author} / ${source}, ${license}`;
+  };
+  return `<span class="photo-credit">Photo${list.length > 1 ? "s" : ""}: ${list.map(one).join("; ")}</span>`;
 }
 
 function renderHero(image, prefix, { eager = false } = {}) {
   if (!image) return "";
   const load = eager ? ' fetchpriority="high"' : ' loading="lazy"';
-  const caption = image.caption || ILLUSTRATION_CAPTION;
-  return `<figure class="hero"><img src="${esc((prefix || "") + image.image)}" alt="${esc(image.alt)}" width="${image.width}" height="${image.height}"${load} decoding="async"><figcaption>${esc(caption)}</figcaption></figure>`;
+  const caption = image.caption || (image.credit ? "" : ILLUSTRATION_CAPTION);
+  const credit = image.credit ? renderPhotoCredit(image.credit) : "";
+  return `<figure class="hero"><img src="${esc((prefix || "") + image.image)}" alt="${esc(image.alt)}" width="${image.width}" height="${image.height}"${load} decoding="async"><figcaption>${esc(caption)}${credit}</figcaption></figure>`;
 }
 
 function renderThumb(image, prefix) {

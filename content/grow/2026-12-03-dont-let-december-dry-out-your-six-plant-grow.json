@@ -159,10 +159,17 @@
     }
   ],
   "image": {
-    "image": "images/articles/dont-let-december-dry-out-your-six-plant-grow-hero.webp",
-    "og": "images/articles/dont-let-december-dry-out-your-six-plant-grow-og.jpg",
-    "alt": "Illustration of a grow tent with six cannabis plants in fabric bags on a tray, with a humidifier, a gauge and a frosty window.",
-    "caption": "Illustration by The Stoner Post.",
+    "image": "images/articles/photos/dont-let-december-dry-out-your-six-plant-grow-hero.webp",
+    "og": "images/articles/photos/dont-let-december-dry-out-your-six-plant-grow-og.jpg",
+    "alt": "A close-up of a flowering cannabis plant with purple-tinged leaves in a greenhouse.",
+    "caption": "A Blue Dream cannabis plant in a greenhouse in Denver (file photo).",
+    "credit": {
+      "author": "My 420 Tours",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blooming_Blue_Dream.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
     "width": 1600,
     "height": 900
   }

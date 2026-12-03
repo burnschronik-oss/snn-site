@@ -71,6 +71,7 @@ Every story, culture column, grow column and review carries one hero image, made
 
 - Make the picture with the house-style prompt, then run `python3 scripts/export-article-image.py <generated-file> <slug>`. It writes `assets/images/articles/<slug>-hero.webp` (1600x900) and `<slug>-og.jpg` (1200x630), each under 250 KB.
 - Original or properly licensed art only. No news-outlet photos, brand product shots, logos, official seals, text in the image, real people's likenesses, or medical-claim imagery. Products are generic.
+- Real photos: when a properly licensed photo fits the story, use it instead of an illustration. Files go in `assets/images/articles/photos/`, the `image` block gets a `credit` object, and `content/photo-credits.json` records the source, author and license. Rules and the block shape are in `notes/photo-licensing.md`. Public domain, CC0, CC BY and CC BY-SA only.
 - The hero shows on the story page (loaded first) and the same file is used as a lazy-loaded thumbnail in the News, Pop Culture, Lifestyle and Reviews lists. The 1200x630 file is the `og:image` and Twitter card image. A piece with no `image` falls back to `images/og.png`.
 - The Deals and Munchies pages take theirs from `sectionImages` in `content/site.json`.
 - The build fails if an image path is wrong, a file is missing or over 300 KB, or the alt text is empty.

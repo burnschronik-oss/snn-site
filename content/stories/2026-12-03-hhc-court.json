@@ -44,10 +44,17 @@
     }
   },
   "image": {
-    "image": "images/articles/hhc-court-hero.webp",
-    "og": "images/articles/hhc-court-og.jpg",
-    "alt": "Illustration of a gavel smashing a red stamp block beside scales of justice holding a lab flask and a hemp leaf, with torn rule pages flying.",
-    "caption": "Illustration by The Stoner Post.",
+    "image": "images/articles/photos/hhc-court-hero.webp",
+    "og": "images/articles/photos/hhc-court-og.jpg",
+    "alt": "The Lewis F. Powell Jr. U.S. Courthouse in Richmond, Virginia, a brick federal building with a red tile roof, with downtown office towers behind it.",
+    "caption": "The Lewis F. Powell Jr. U.S. Courthouse in Richmond, Va., home of the Fourth Circuit.",
+    "credit": {
+      "author": "Acroterion",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Richmond_Federal_Appeals_Court_and_skyline_VA1.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
     "width": 1600,
     "height": 900
   }

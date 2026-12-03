@@ -19,10 +19,17 @@
     "prefix": "background:"
   },
   "image": {
-    "image": "images/articles/colorado-hemp-guidance-hero.webp",
-    "og": "images/articles/colorado-hemp-guidance-og.jpg",
-    "alt": "Illustration of snow-capped mountains and a hemp field divided by a glowing dotted border line, with a shield and a loose memo in the foreground.",
-    "caption": "Illustration by The Stoner Post.",
+    "image": "images/articles/photos/colorado-hemp-guidance-hero.webp",
+    "og": "images/articles/photos/colorado-hemp-guidance-og.jpg",
+    "alt": "The Colorado State Capitol in Denver with its gold dome, seen from the front lawn on a sunny day with evergreen trees on both sides.",
+    "caption": "The Colorado State Capitol in Denver.",
+    "credit": {
+      "author": "xiquinhosilva",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colorado_State_Capitol_-_54046380855.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
     "width": 1600,
     "height": 900
   }

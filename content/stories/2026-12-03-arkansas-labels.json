@@ -14,10 +14,17 @@
     "label": "Read at CannabisNews.org →"
   },
   "image": {
-    "image": "images/articles/arkansas-labels-hero.webp",
-    "og": "images/articles/arkansas-labels-og.jpg",
-    "alt": "Illustration of an amber medicine-style jar with a blank label showing a warning triangle, phone and leaf icon, next to a checklist clipboard.",
-    "caption": "Illustration by The Stoner Post.",
+    "image": "images/articles/photos/arkansas-labels-hero.webp",
+    "og": "images/articles/photos/arkansas-labels-og.jpg",
+    "alt": "The Arkansas State Capitol in Little Rock, a white domed building with columns and a green lawn in front.",
+    "caption": "The Arkansas State Capitol in Little Rock.",
+    "credit": {
+      "author": "Daniel Schwen",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arkansas_State_Capitol.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
     "width": 1600,
     "height": 900
   }

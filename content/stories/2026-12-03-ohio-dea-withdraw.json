@@ -19,10 +19,17 @@
     "prefix": "background:"
   },
   "image": {
-    "image": "images/articles/ohio-dea-withdraw-hero.webp",
-    "og": "images/articles/ohio-dea-withdraw-og.jpg",
-    "alt": "Illustration of application forms tangled in red tape being pulled out of a mailbox, with a farmhouse and silos behind.",
-    "caption": "Illustration by The Stoner Post.",
+    "image": "images/articles/photos/ohio-dea-withdraw-hero.webp",
+    "og": "images/articles/photos/ohio-dea-withdraw-og.jpg",
+    "alt": "A corner of the Ohio Statehouse in Columbus, a pale stone building with tall columns, with downtown towers behind it.",
+    "caption": "The Ohio Statehouse in Columbus.",
+    "credit": {
+      "author": "Warren LeMay",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ohio_State_House,_Columbus,_OH_-_48310712132.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
     "width": 1600,
     "height": 900
   }

@@ -477,6 +477,9 @@ html[data-theme="dark"] .potw-photo img,html[data-theme="dark"] .strain-photo im
 .hero{margin:0 0 16px}
 .hero img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:8px;background:var(--ink)}
 .hero figcaption{font-size:13px;line-height:1.35;margin-top:6px;color:var(--muted)}
+.hero figcaption .photo-credit{display:block;font-size:12px}
+.hero figcaption .photo-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.hero figcaption .photo-credit:not(:first-child){margin-top:2px}
 .story.big .hero figcaption{color:#c8c4b6}
 .card.story .hero{margin:-18px -18px 12px}
 .card.story .hero img{border-radius:8px 8px 0 0}

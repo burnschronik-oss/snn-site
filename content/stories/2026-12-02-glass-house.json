@@ -14,10 +14,17 @@
     "label": "Read the release →"
   },
   "image": {
-    "image": "images/articles/glass-house-hero.webp",
-    "og": "images/articles/glass-house-og.jpg",
-    "alt": "Illustration of a glass greenhouse full of plants on a California hillside at sunset, with a large brass key in the foreground.",
-    "caption": "Illustration by The Stoner Post.",
+    "image": "images/articles/photos/glass-house-hero.webp",
+    "og": "images/articles/photos/glass-house-og.jpg",
+    "alt": "Rows of cannabis plants growing in a large commercial greenhouse with a glass roof and a center aisle.",
+    "caption": "A commercial cannabis greenhouse in Denver. File photo; not a Glass House facility.",
+    "credit": {
+      "author": "Cannabis Tours",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Commercial_Cannabis_Greenhouse_Facility.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
     "width": 1600,
     "height": 900
   }

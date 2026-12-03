@@ -43,10 +43,16 @@
     }
   },
   "image": {
-    "image": "images/articles/hemp-deadline-hero.webp",
-    "og": "images/articles/hemp-deadline-og.jpg",
-    "alt": "Illustration of a gold hourglass with lime-green sand running out in a hemp field, with a capitol dome on the horizon.",
-    "caption": "Illustration by The Stoner Post.",
+    "image": "images/articles/photos/hemp-deadline-hero.webp",
+    "og": "images/articles/photos/hemp-deadline-og.jpg",
+    "alt": "A hemp leaf held up against a white board inside a hemp farm's high tunnel in Indiana.",
+    "caption": "Hemp at a USDA-featured farm in Crawford County, Ind. (June 2022 file photo).",
+    "credit": {
+      "author": "USDA NRCS",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indiana_Hemp_Farm_(20220623-NRCS-BJOC-107).jpg",
+      "license": "Public domain"
+    },
     "width": 1600,
     "height": 900
   }

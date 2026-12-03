@@ -14,10 +14,17 @@
     "label": "Read at Marijuana Moment →"
   },
   "image": {
-    "image": "images/articles/pennsylvania-2027-bills-hero.webp",
-    "og": "images/articles/pennsylvania-2027-bills-og.jpg",
-    "alt": "Illustration of a red-brick colonial statehouse framed by a stone keystone arch, with three rolled bills tied in ribbons and a cannabis leaf on the steps.",
-    "caption": "Illustration by The Stoner Post.",
+    "image": "images/articles/photos/pennsylvania-2027-bills-hero.webp",
+    "og": "images/articles/photos/pennsylvania-2027-bills-og.jpg",
+    "alt": "The Pennsylvania State Capitol in Harrisburg, with its green dome rising above the building under a deep blue sky.",
+    "caption": "The Pennsylvania State Capitol in Harrisburg.",
+    "credit": {
+      "author": "Kumar Appaiah",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pennsylvania_State_Capitol_East_Side.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
     "width": 1600,
     "height": 900
   }

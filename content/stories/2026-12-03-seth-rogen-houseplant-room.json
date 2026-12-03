@@ -14,10 +14,17 @@
     "label": "Read at Wallpaper* →"
   },
   "image": {
-    "image": "images/articles/seth-rogen-houseplant-room-hero.webp",
-    "og": "images/articles/seth-rogen-houseplant-room-og.jpg",
-    "alt": "Illustration of a cozy mid-century living room with a lime-green sofa, many houseplants, a record player and a coffee table with board games and tea.",
-    "caption": "Illustration by The Stoner Post.",
+    "image": "images/articles/photos/seth-rogen-houseplant-room-hero.webp",
+    "og": "images/articles/photos/seth-rogen-houseplant-room-og.jpg",
+    "alt": "Seth Rogen in glasses and a dark jacket, smiling slightly in front of a Sundance Film Festival backdrop.",
+    "caption": "Seth Rogen at the Sundance Film Festival (file photo).",
+    "credit": {
+      "author": "Colleen Sturtevant",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seth_Rogen_at_the_Sundance_Film_Festival_2026.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
     "width": 1600,
     "height": 900
   }

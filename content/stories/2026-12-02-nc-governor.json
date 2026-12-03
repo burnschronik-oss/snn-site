@@ -14,10 +14,17 @@
     "label": "Read at NC Newsline →"
   },
   "image": {
-    "image": "images/articles/nc-governor-hero.webp",
-    "og": "images/articles/nc-governor-og.jpg",
-    "alt": "Illustration of a modest, government-style shop at night with plain jars in the window, a leaf emblem over the door and a velvet rope outside.",
-    "caption": "Illustration by The Stoner Post.",
+    "image": "images/articles/photos/nc-governor-hero.webp",
+    "og": "images/articles/photos/nc-governor-og.jpg",
+    "alt": "The North Carolina State Capitol in Raleigh, a stone Greek Revival building with a low dome, framed by trees under a blue sky.",
+    "caption": "The North Carolina State Capitol in Raleigh.",
+    "credit": {
+      "author": "P. Hughes",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raleigh_-_North_Carolina_State_Capitol.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
     "width": 1600,
     "height": 900
   }

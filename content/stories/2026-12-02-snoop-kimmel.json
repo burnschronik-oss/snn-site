@@ -14,10 +14,17 @@
     "label": "Read at BroadwayWorld →"
   },
   "image": {
-    "image": "images/articles/snoop-kimmel-hero.webp",
-    "og": "images/articles/snoop-kimmel-og.jpg",
-    "alt": "Illustration of an empty late-night talk show set with a desk, two armchairs, a city skyline backdrop, a brownstone stoop, a vinyl record and a clapperboard.",
-    "caption": "Illustration by The Stoner Post.",
+    "image": "images/articles/photos/snoop-kimmel-hero.webp",
+    "og": "images/articles/photos/snoop-kimmel-og.jpg",
+    "alt": "Snoop Dogg in sunglasses and a blue bandana-print shirt, holding a gold microphone and smiling on stage.",
+    "caption": "Snoop Dogg on stage in Sydney in 2023 (file photo).",
+    "credit": {
+      "author": "Bruce Baker",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snoop_Dogg,_Sydney,_2023_-_53775518219.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
     "width": 1600,
     "height": 900
   }

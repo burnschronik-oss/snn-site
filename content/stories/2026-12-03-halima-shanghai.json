@@ -14,10 +14,17 @@
     "label": "Read at Variety →"
   },
   "image": {
-    "image": "images/articles/halima-shanghai-hero.webp",
-    "og": "images/articles/halima-shanghai-og.jpg",
-    "alt": "Illustration of a film reel and movie camera between a Moroccan tiled archway and the Shanghai skyline, with a gold laurel wreath and a potted cannabis plant.",
-    "caption": "Illustration by The Stoner Post.",
+    "image": "images/articles/photos/halima-shanghai-hero.webp",
+    "og": "images/articles/photos/halima-shanghai-og.jpg",
+    "alt": "The Pudong skyline in Shanghai across the river at dusk, with the Oriental Pearl Tower and skyscrapers.",
+    "caption": "Shanghai's Pudong skyline, where the festival is held.",
+    "credit": {
+      "author": "Ernest Jourdier",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_skyline_Pudong.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
     "width": 1600,
     "height": 900
   }

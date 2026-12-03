@@ -14,10 +14,26 @@
     "label": "Read at Variety →"
   },
   "image": {
-    "image": "images/articles/harold-kumar-4-hero.webp",
-    "og": "images/articles/harold-kumar-4-og.jpg",
-    "alt": "Illustration of a stack of script pages, a paper bag of sliders and fries, a clapperboard and a vintage car under a night sky with green smoke.",
-    "caption": "Illustration by The Stoner Post.",
+    "image": "images/articles/photos/harold-kumar-4-hero.webp",
+    "og": "images/articles/photos/harold-kumar-4-og.jpg",
+    "alt": "Side-by-side portraits of actor John Cho on the left and actor Kal Penn on the right, who played Harold and Kumar.",
+    "caption": "John Cho and Kal Penn, who starred in the first film (file photos).",
+    "credit": [
+      {
+        "author": "Aubrey Gemignani, NASA",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Cho_in_2018.jpg",
+        "license": "Public domain",
+        "subject": "John Cho"
+      },
+      {
+        "author": "Office of Public Engagement, The White House",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kal_Penn,_Office_of_Public_Engagement.jpg",
+        "license": "Public domain",
+        "subject": "Kal Penn"
+      }
+    ],
     "width": 1600,
     "height": 900
   }

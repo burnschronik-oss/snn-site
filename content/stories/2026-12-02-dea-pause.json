@@ -19,10 +19,17 @@
     "prefix": "background:"
   },
   "image": {
-    "image": "images/articles/dea-pause-hero.webp",
-    "og": "images/articles/dea-pause-og.jpg",
-    "alt": "Illustration of a columned courthouse at dusk with a glowing lime pause symbol above it and a gavel and cannabis leaf on the steps.",
-    "caption": "Illustration by The Stoner Post.",
+    "image": "images/articles/photos/dea-pause-hero.webp",
+    "og": "images/articles/photos/dea-pause-og.jpg",
+    "alt": "The entrance of the E. Barrett Prettyman United States Court House in Washington, D.C., with its engraved sign and a stone relief panel beside the doors.",
+    "caption": "The E. Barrett Prettyman U.S. Courthouse in Washington, D.C., where the D.C. Circuit sits.",
+    "credit": {
+      "author": "Tony Webster",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:E._Barrett_Prettyman_United_States_Court_House_-_Federal_Court.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
     "width": 1600,
     "height": 900
   }
