@@ -1,6 +1,6 @@
 # Stoner News Network
 
-SNN is a cannabis magazine for adults 21+, published by BurnsChronik Studios in Temecula, CA. A new edition comes out every Monday.
+SNN is a cannabis magazine for adults 21+, published by BurnsChronik Studios in Temecula, CA. A new edition comes out every day by 8:00 AM Pacific.
 
 - Custom domain: https://snn.burnschronikstudios.com
 - Project URL: https://burnschronik-oss.github.io/snn-site/
@@ -12,13 +12,30 @@ The live site is static HTML. A push to `main` runs `node scripts/build.js` in G
 
 ## Publishing days
 
-`content/site.json` has one switch, `schedule`.
+`content/site.json` has `schedule` and `submitEndpoint`.
 
-- `"weekly"` (current): the masthead, footer, about line, archive line, and meta description say a new edition comes out every Monday.
+- `"daily"` (current): the masthead, footer, about line, archive line, and meta description say a new edition comes out every day by 8:00 AM Pacific.
 - `"mwf"`: those same lines say Monday, Wednesday, and Friday.
-- `"daily"`: those same lines switch back to daily wording. No other template edit is required.
+- `"weekly"`: those same lines say a new edition comes out every Monday.
 
-Have Monday's edition on `main` by 8:00 AM Pacific. Sean set this on Dec. 2, 2026, and may publish more often later by changing `schedule`. Other days do not need a new file. Edition URLs stay `/editions/YYYY-MM-DD/`. Issue 1 (Dec. 2) stays the current issue until the next Monday file lands.
+Have the day's edition on `main` by 8:00 AM Pacific. Edition URLs stay `/editions/YYYY-MM-DD/`. The homepage is always the latest edition file. Weekly features stay on their own cadence even when the edition is daily: Picture of the Week and Infused Recipe of the Week refresh on Mondays, Grow Tips is a weekly column, and Strain of the Month changes once a month. A daily edition keeps showing the current weekly and monthly files. It does not need a new copy of them.
+
+## How the pages fit together
+
+The front page (`/` and each `/editions/YYYY-MM-DD/`) is the tabloid: the lead story, a headline grid, and a short card for each section. The sticky nav links to the section pages. On a narrow screen the nav collapses to a Menu button.
+
+| Page | What it shows | File that feeds it |
+| --- | --- | --- |
+| `/` and `/editions/YYYY-MM-DD/` | That day's lead story, the other headlines, and section cards | `content/editions/YYYY-MM-DD.json` |
+| `/news/` | Every edition's top stories, newest first | each edition's `topStories` |
+| `/deals/` | SoCal Deals, including shops closest to Temecula | each edition's `deals` |
+| `/munchies/` | National Food Day and the munchies list | each edition's `foodDay` and `munchies` |
+| `/culture/` and `/culture/<slug>/` | Culture columns, newest first | `content/culture/YYYY-MM-DD-slug.json` |
+| `/grow/` and `/grow/<slug>/` | Grow Tips, newest first, plus Submit your grow | `content/grow/YYYY-MM-DD-slug.json` |
+| `/strains/` | Strain of the Month and each edition's Picks | `content/strain-of-the-month.json` and each edition's `picks` |
+| `/recipes/` | Infused Recipe of the Week, with the print button | `content/recipe-of-the-week.json` |
+| `/photos/` | Picture of the Week and Submit your shot | `content/picture-of-the-week.json` |
+| `/archive/` | Every edition, newest first. The nav link appears only when a second edition exists | the edition files |
 
 ## Add the next edition
 
@@ -27,12 +44,12 @@ The action does not write the edition. An editor adds one file, then commits or 
 1. Copy `content/editions/2026-12-02.json` to `content/editions/YYYY-MM-DD.json`. The date in the filename is the issue date. December 3, 2026 is `content/editions/2026-12-03.json`.
 2. Set `issue` to the next whole number. Issue 1 is 2026-12-02, so the next edition is `2`.
 3. Replace the fields in the file. Every story, deal, place, and pick needs its own `https` source link.
-4. In that same Monday commit, replace `content/recipe-of-the-week.json` when the recipe changes, and `content/picture-of-the-week.json` when the photo changes. Leave either file alone and it stays on the site.
+4. On Mondays, replace `content/recipe-of-the-week.json` and `content/picture-of-the-week.json` when those change, and add that week's Grow Tips file under `content/grow/`. Leave a weekly file alone and the current one stays on the site. Culture columns land whenever the desk files one. Strain of the Month changes in its own monthly commit.
 5. Open a pull request, or commit straight to `main`. A pull request runs the same build and does not publish. Merging into `main` publishes. The homepage becomes the new edition. The previous one stays at `/editions/YYYY-MM-DD/`.
 
 If the file is wrong, the build stops and names the file and field. Fix that and push again.
 
-With one edition the nav has Top Stories, Munchies, Picks, and SoCal Deals. When a second edition file exists, the build adds an Archive link and an `/archive/` page. It does not add that link for issue 1 alone.
+The nav always lists Front, News, Deals, Munchies, Culture, Grow, Strains, Recipes, and Photos. When a second edition file exists, the build adds an Archive link and an `/archive/` page. It does not add that link for issue 1 alone.
 
 Check it locally before pushing:
 
@@ -103,9 +120,21 @@ A gap card, for a region you checked and could not verify, sets `"type": "gap"` 
 
 In prose fields (`headline`, `body`, `what`, `details`, `caveat`, `expires`, `license`, food and place notes, munchies and picks prose, and the picture caption), wrap a phrase in single asterisks for italics: `*Jimmy Kimmel Live*`. Do not put HTML in any field. Write an ampersand as `&`. The build escapes it.
 
+## Culture column
+
+Long pieces live in `content/culture/YYYY-MM-DD-slug.json` and publish at `/culture/slug/`. The index is `/culture/`. Fields: `title`, `dek`, `byline`, `date`, `slug`, `tags`, `body` (paragraphs; a phrase in `[label](https://...)` becomes a link, and `*italics*` stay italics), and `sources` (`href` and `label`). `byline` must be exactly `SNN Culture Desk`. Do not invent a person's name.
+
+A file whose name starts with `_`, or that sets `"publish": false`, is a draft. The default build skips it. `node scripts/build.js --drafts` includes drafts for a local look and is not what GitHub Actions runs. `content/culture/_2026-12-02-placeholder.json` is that draft. Copy it when you write the first real column, drop the underscore, and remove `publish` or set it to true.
+
+## Grow Tips
+
+`content/grow/YYYY-MM-DD-slug.json` uses the same fields as a culture column. `byline` must be exactly `SNN Grow Desk`. Publish one a week. Frame it for adults 21 and older, tell readers to check state and local law, and remember California allows adults 21+ to grow up to six plants at home. No medical claims. The same draft rule applies. `content/grow/_2026-12-02-placeholder.json` is the unpublished template. The first real column is not in the repo yet.
+
+`/grow/` also has Submit your grow: a photo, strain name, indoor or outdoor, medium, week, grow details, credit name, city, a 21+ checkbox, a permission checkbox, and a honeypot. The form posts to `submitEndpoint` with a hidden `kind` of `grow`. The photo form posts `kind` of `photo`.
+
 ## Update Strain of the Month
 
-The pick is not part of the edition file. `content/strain-of-the-month.json` is rendered on the homepage and every edition page, just after Picture of the Week, until you replace it. Change it once a month, in its own commit.
+The pick is not part of the edition file. `content/strain-of-the-month.json` is the Strain of the Month on `/strains/`, and the front page links to it. Change it once a month, in its own commit. Each edition's Picks list is also on `/strains/`, newest edition first.
 
 Leave `image` out unless the file is already in this repo under `assets/images/`. The build rejects a remote image address. Do not hotlink a shop photo. Do not put a price in any field. The page always adds this line, so you do not copy it into the file: adults 21+ should check state and local seed laws, and California allows adults 21+ to grow up to six plants at home.
 
@@ -130,7 +159,7 @@ December 2026 is Dirty Unicorn (F) by Dirty Bird Genetics, from the North Atlant
 
 ## Update Infused Recipe of the Week
 
-`content/recipe-of-the-week.json` is rendered on every edition, after Strain of the Month and before National Food Day. SoCal Deals stays at the bottom. Replace the file in the Monday edition commit. If you skip it, last week's recipe stays up.
+`content/recipe-of-the-week.json` is the recipe on `/recipes/`. The front page links to it. Replace the file on Mondays. If you skip it, last week's recipe stays up. The print button stays in the template.
 
 The safety box is part of the template, not the file. Every recipe page says: adults 21+ only, where legal; potency varies and SNN can't tell you the dose; start with a small piece and wait at least 2 hours; label them and keep them from kids and pets; don't drive. Do not add a milligram dose or a medical claim. The build rejects a field that contains a dollar price or a milligram amount.
 
@@ -155,7 +184,7 @@ A **Print recipe** button on the card calls `window.print` after adding `is-prin
 
 ## Update Picture of the Week
 
-The photo is not part of the edition file. `content/picture-of-the-week.json` is rendered onto the homepage and every edition page until you change it. Update it once a week, in its own commit, not inside an edition commit.
+The photo is not part of the edition file. `content/picture-of-the-week.json` is Picture of the Week on `/photos/`. The front page links to it. Update it on Mondays.
 
 1. Put a new `.webp` or `.jpg` in `assets/images/`. Keep it under 300KB. The build rejects a larger file.
 2. Edit `content/picture-of-the-week.json`:
@@ -171,7 +200,7 @@ The photo is not part of the edition file. `content/picture-of-the-week.json` is
 3. Record the source URL and license in `notes/`. That folder is not published.
 4. Use a photo whose license allows free commercial use without asking: Unsplash, Pexels, or Wikimedia Commons CC0 or public domain. Do not use a share-alike license. No people, no brands, no logos.
 
-The "Submit your shot" box is part of the page template, not the weekly file. It stays a `mailto` link to snn@burnschronikstudios.com with the subject `SNN Picture of the Week`. The rules on the page are: you must be 21 or older, the photo must be your own, submitting gives SNN permission to publish it with credit, no identifiable people without their consent, and nothing illegal under California law. There is no upload form.
+The "Submit your shot" box is part of the page template, not the weekly file. The rules on the page are: you must be 21 or older, the photo must be your own, submitting gives SNN permission to publish it with credit, no identifiable people without their consent, and nothing illegal under California law. The form posts to the Worker. If that send fails, the fallback email uses the subject `SNN Picture of the Week`.
 
 ## What stays on every page
 
@@ -179,9 +208,9 @@ The 21+ gate, the disclaimer at the top, and the footer are in `scripts/build.js
 
 ## Photo submissions
 
-The Picture of the Week button opens an on-page form: choose a photo, preview it, optional name, city, and caption, and two required checkboxes. The browser shrinks large images before upload. `submitEndpoint` in `content/site.json` is the POST URL. It is empty until the Worker below is deployed, and an empty or failed upload falls back to a prefilled email to snn@burnschronikstudios.com. There is no third-party script and no analytics.
+The Picture of the Week button opens an on-page form: choose a photo, preview it, optional name, city, and caption, and two required checkboxes. Submit your grow, on `/grow/`, uses the same upload path and adds strain, indoor or outdoor, medium, week, and grow details. The browser shrinks large images before upload. `submitEndpoint` in `content/site.json` is the POST URL (`https://snn-submit.burnschronik.workers.dev`). A failed upload falls back to a prefilled email to snn@burnschronikstudios.com. There is no third-party script and no analytics.
 
-The Worker lives in `worker/` and is not deployed from this repo's GitHub Action.
+The Worker lives in `worker/` and is not deployed from this repo's GitHub Action. The copy in this repo now sets the email subject from the form's `kind` field: `SNN Picture of the Week` or `SNN Submit Your Grow`. A missing or unknown `kind` stays `SNN Picture of the Week`, so the Worker that is already live keeps accepting photo posts. **That live Worker still needs a redeploy before grow emails use the new subject and the extra fields.** Do not assume a push to `main` redeploys it.
 
 1. `cd worker`
 2. `npx wrangler login` (or set `CLOUDFLARE_API_TOKEN`)
@@ -191,6 +220,6 @@ The Worker lives in `worker/` and is not deployed from this repo's GitHub Action
 
 Worker name: `snn-submit`. Binding: `EMAIL`, a send_email binding whose `destination_address` is `burnschronik@gmail.com`. The message is sent from `snn@burnschronikstudios.com`. The Worker accepts posts only from `https://snn.burnschronikstudios.com`. It does not use R2, KV, or any paid feature. Deploy steps are repeated in `worker/README.md`.
 
-Fonts are Barlow Condensed and Inter, SIL Open Font License 1.1, in `assets/fonts/` with their license texts. The wordmark is inline SVG.
+Fonts are Barlow Condensed and Inter, SIL Open Font License 1.1, in `assets/fonts/` with their license texts. The wordmark is inline SVG. Share cards use `assets/images/og.png`, an original SNN graphic in the repo. Share-on-X links are ordinary `https://twitter.com/intent/tweet` anchors. They are not scripts and they do not load a tracker.
 
 The published site also gets `CNAME` (`snn.burnschronikstudios.com`), `robots.txt`, `sitemap.xml`, and `.nojekyll`.

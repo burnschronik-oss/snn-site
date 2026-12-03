@@ -58,13 +58,20 @@ function bytesToBase64(bytes) {
   return btoa(binary);
 }
 
-function buildRawMessage({ credit, city, caption, filename, contentType, bytes }) {
+function buildRawMessage({ kind, credit, city, caption, strain, setting, medium, week, details, filename, contentType, bytes }) {
   const boundary = "snn-" + crypto.randomUUID();
+  const subject = kind === "grow" ? "SNN Submit Your Grow" : "SNN Picture of the Week";
   const text = [
-    "A Picture of the Week submission arrived from snn.burnschronikstudios.com.",
+    "A submission arrived from snn.burnschronikstudios.com.",
+    "Kind: " + kind,
     "",
     "Name / credit: " + (credit || "(none)"),
     "City: " + (city || "(none)"),
+    "Strain: " + (strain || "(none)"),
+    "Indoor or outdoor: " + (setting || "(none)"),
+    "Medium: " + (medium || "(none)"),
+    "Week: " + (week || "(none)"),
+    "Grow details: " + (details || "(none)"),
     "Caption: " + (caption || "(none)"),
     "",
     "The sender checked both boxes: they are 21 or older, they took the photo, and SNN may publish it with credit.",
@@ -76,7 +83,7 @@ function buildRawMessage({ credit, city, caption, filename, contentType, bytes }
     "MIME-Version: 1.0",
     "From: Stoner News Network <" + FROM + ">",
     "To: " + TO,
-    "Subject: SNN Picture of the Week",
+    "Subject: " + subject,
     "Content-Type: multipart/mixed; boundary=\"" + boundary + "\"",
     "",
     "--" + boundary,
@@ -136,10 +143,17 @@ export default {
 
     const bytes = new Uint8Array(await photo.arrayBuffer());
     const filename = (headerSafe(photo.name) || "shot") + (/\.[a-z0-9]+$/i.test(photo.name || "") ? "" : "." + ext);
+    const kind = headerSafe(form.get("kind")) === "grow" ? "grow" : "photo";
     const raw = buildRawMessage({
+      kind,
       credit: headerSafe(form.get("credit")),
       city: headerSafe(form.get("city")),
       caption: headerSafe(form.get("caption")),
+      strain: headerSafe(form.get("strain")),
+      setting: headerSafe(form.get("setting")),
+      medium: headerSafe(form.get("medium")),
+      week: headerSafe(form.get("week")),
+      details: headerSafe(form.get("details")),
       filename,
       contentType,
       bytes,
