@@ -18,16 +18,18 @@ The live site is static HTML. A push to `main` runs `node scripts/build.js` in G
 - `"mwf"`: those same lines say Monday, Wednesday, and Friday.
 - `"weekly"`: those same lines say a new edition comes out every Monday.
 
-Have the day's edition on `main` by 8:00 AM Pacific. Edition URLs stay `/editions/YYYY-MM-DD/`. The homepage is always the latest edition file. Weekly features stay on their own cadence even when the edition is daily: Picture of the Week and Infused Recipe of the Week refresh on Mondays, Grow Tips runs each Wednesday from the SNN Grow Desk, and Strain of the Month changes once a month. A daily edition keeps showing the current weekly and monthly files. It does not need a new copy of them.
+Have the day's new stories and module refresh on `main` by 8:00 AM Pacific. The homepage is a rolling front page: older stories stay up, and new ones are added on top. `/editions/YYYY-MM-DD/` stays as that day's roundup. Weekly features stay on their own cadence: Picture of the Week and Infused Recipe of the Week refresh on Mondays, Grow Tips runs each Wednesday from the SNN Grow Desk, and Strain of the Month changes once a month.
 
 ## How the pages fit together
 
-The front page (`/` and each `/editions/YYYY-MM-DD/`) is the tabloid: the lead story, a headline grid, and a short card for each section. The sticky nav links to the section pages. On a narrow screen the nav collapses to a Menu button.
+The front page is the tabloid: one lead story, a secondary row, a Latest river, then the section modules. The sticky nav links to the section pages. On a narrow screen the nav collapses to a Menu button.
 
 | Page | What it shows | File that feeds it |
 | --- | --- | --- |
-| `/` and `/editions/YYYY-MM-DD/` | That day's lead story, the other headlines, and section cards | `content/editions/YYYY-MM-DD.json` |
-| `/news/` | Every edition's top stories, newest first | each edition's `topStories` |
+| `/` | Lead story, secondary row, Latest river, then Deals, Munchies, Food Day, Picks, Picture of the Week, Recipe, Strain, Grow, and Culture | `content/stories/` plus the latest edition's daily modules |
+| `/news/YYYY/MM/DD/slug/` | One story: headline, dek, summary, source, date, section, share, and NewsArticle data | `content/stories/YYYY-MM-DD-slug.json` |
+| `/news/` | Every story, newest first | `content/stories/` |
+| `/editions/YYYY-MM-DD/` | That day's roundup. The URL stays up after newer stories land | `content/editions/YYYY-MM-DD.json` and the stories dated that day |
 | `/deals/` | SoCal Deals, including shops closest to Temecula | each edition's `deals` |
 | `/munchies/` | National Food Day and the munchies list | each edition's `foodDay` and `munchies` |
 | `/culture/` and `/culture/<slug>/` | Culture columns, newest first | `content/culture/YYYY-MM-DD-slug.json` |
@@ -37,15 +39,17 @@ The front page (`/` and each `/editions/YYYY-MM-DD/`) is the tabloid: the lead s
 | `/photos/` | Picture of the Week and Submit your shot | `content/picture-of-the-week.json` |
 | `/archive/` | Every edition, newest first. The nav link appears only when a second edition exists | the edition files |
 
-## Add the next edition
+## Daily workflow
 
-The action does not write the edition. An editor adds one file, then commits or opens a pull request.
+Add stories. Do not delete old story files. The front page puts the newest ones on top and leaves the rest in the Latest river and on `/news/`.
 
-1. Copy `content/editions/2026-12-02.json` to `content/editions/YYYY-MM-DD.json`. The date in the filename is the issue date. December 3, 2026 is `content/editions/2026-12-03.json`.
-2. Set `issue` to the next whole number. Issue 1 is 2026-12-02, so the next edition is `2`.
-3. Replace the fields in the file. Every story, deal, place, and pick needs its own `https` source link.
+1. Add `content/stories/YYYY-MM-DD-slug.json`. The date is the day SNN publishes it. `slug` is lowercase words separated by hyphens, and it has to match the filename. Required fields: `date`, `slug`, `category` (the section tag), `categoryClass` (`fed`, `state`, `biz`, `sci`, or `cult`), `source`, `published` (the source's own date line), `headline`, `dek`, `body` (the original summary), and `link` (`href` and `label`, both `https`). Optional: `lead` (`true` on the one story that should be the big lead; if none is flagged, the newest story is the lead), `position` (order within the same day, low numbers first), `updated` (`YYYY-MM-DD`, shown as Updated), `also`, and `clock` (the countdown block, same shape as the Dec. 11 hemp story).
+2. To make that story the lead, set `"lead": true` on it. Take `"lead": true` off the previous lead when you want a different one on top. Leaving it set keeps that story as the lead until a newer flagged story exists.
+3. Refresh the daily modules in the latest `content/editions/YYYY-MM-DD.json`: `deals`, `foodDay`, `munchies`, and `picks`. Keep each deal's `checked` line. When an offer has a known end date, set `expiresOn` to `YYYY-MM-DD`. The current deals page drops a deal once that date is in the past. Prose in `expires` can stay for the reader. If you do not know an end date, leave `expiresOn` off and the deal stays up.
 4. On Mondays, replace `content/recipe-of-the-week.json` and `content/picture-of-the-week.json` when those change. On Wednesdays, add that week's Grow Tips file under `content/grow/`. The byline is `SNN Grow Desk`. Leave a weekly file alone and the current one stays on the site. Culture columns land whenever the desk files one. Strain of the Month changes in its own monthly commit.
-5. Open a pull request, or commit straight to `main`. A pull request runs the same build and does not publish. Merging into `main` publishes. The homepage becomes the new edition. The previous one stays at `/editions/YYYY-MM-DD/`.
+5. Commit. A pull request runs the same build and does not publish. Merging into `main` publishes. The new story is at `/news/YYYY/MM/DD/slug/`, in the sitemap, and in the RSS feed. Old story files stay. `/editions/YYYY-MM-DD/` keeps that day's roundup.
+
+A new edition file is only needed when the daily modules change on a new date. Copy `content/editions/2026-12-02.json`, set the next `issue` number, and replace `deals`, `foodDay`, `munchies`, and `picks`. Stories for that day still live in `content/stories/`, not inside the edition file.
 
 If the file is wrong, the build stops and names the file and field. Fix that and push again.
 
@@ -228,7 +232,7 @@ The published site also gets `CNAME` (`snn.burnschronikstudios.com`), `robots.tx
 
 Every build rewrites `sitemap.xml`, `robots.txt`, and `feed.xml` from the files in `content/`. Pushing the day's edition to `main` is what keeps them current. There is no separate sitemap edit.
 
-`robots.txt` allows all crawlers and points at `https://snn.burnschronikstudios.com/sitemap.xml`. The sitemap lists the homepage, every section page (`/news/`, `/deals/`, `/munchies/`, `/culture/`, `/grow/`, `/strains/`, `/recipes/`, `/photos/`, `/about/`, `/privacy/`), every `/editions/YYYY-MM-DD/`, every published culture and grow article, and `/archive/` once a second edition exists. Each URL has a `lastmod`: the edition date for the front page, news, deals, munchies, about, privacy, and that edition; the column date for a culture or grow piece; `weekOf` for the recipe and the photo; the later of the strain month and the latest edition for `/strains/`.
+`robots.txt` allows all crawlers and points at `https://snn.burnschronikstudios.com/sitemap.xml`. The sitemap lists the homepage, every section page (`/news/`, `/deals/`, `/munchies/`, `/culture/`, `/grow/`, `/strains/`, `/recipes/`, `/photos/`, `/about/`, `/privacy/`), every story at `/news/YYYY/MM/DD/slug/`, every `/editions/YYYY-MM-DD/`, every published culture and grow article, and `/archive/` once a second edition exists. The RSS feed includes every story URL. Each URL has a `lastmod`: the edition date for the front page, news, deals, munchies, about, privacy, and that edition; the column date for a culture or grow piece; `weekOf` for the recipe and the photo; the later of the strain month and the latest edition for `/strains/`.
 
 `feed.xml` is the RSS feed. It lists the latest 30 news stories and published culture or grow columns, newest first. Each item uses 8:00 AM Pacific on its date. Every HTML page links that feed from the head. Draft files (a leading underscore or `"publish": false`) stay out of the feed and the sitemap.
 

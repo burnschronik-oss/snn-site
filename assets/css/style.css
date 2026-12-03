@@ -93,7 +93,8 @@ section.sec{padding:44px 0 8px}
 .lead{display:grid;grid-template-columns:1.35fr 1fr;gap:26px;margin-bottom:26px;align-items:start}
 .lead .big,.story.big{background:var(--ink);color:#f4f1e6;border-radius:12px;padding:28px 28px 24px;position:relative;overflow:hidden}
 .lead .big::before{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,var(--haze),transparent 65%);opacity:.8}
-.lead .big h3,.story.big h3{font-size:clamp(34px,4.4vw,54px);line-height:1;color:#fff;position:relative}
+.lead .big h3,.story.big h3,.story.big h3 a{font-size:clamp(34px,4.4vw,54px);line-height:1;color:#fff;position:relative;text-decoration:none}
+.story.big h3 a:hover{color:var(--lime)}
 .lead .big .meta,.story.big .meta,.story.big .byline{color:#f4f1e6}.lead .big .meta b,.story.big .meta b{color:#fff}
 .lead .big .src,.story.big .src{border-color:var(--lime);color:#fff}
 .lead .big .src:hover,.story.big .src:hover{color:var(--ink)}
@@ -282,6 +283,14 @@ dialog#shot-dialog::backdrop{background:rgba(13,13,18,.72)}
 .hed-grid a{display:block;background:#fff;border:2px solid var(--ink);border-radius:8px;box-shadow:4px 4px 0 var(--ink);padding:12px 14px;text-decoration:none}
 .hed-grid a:hover{background:var(--lime)}
 .hed-grid strong{display:block;margin-top:8px;font:800 26px/1.05 var(--disp)}
+.hed-grid .when,.river-item .when{display:block;margin-top:8px;font:700 13px/1.3 var(--body);letter-spacing:0;text-transform:none;color:var(--muted)}
+.river{display:grid;gap:10px;margin:0 0 18px}
+.river-item{display:block;background:#fff;border:2px solid var(--ink);border-radius:8px;box-shadow:4px 4px 0 var(--ink);padding:12px 14px;text-decoration:none}
+.river-item:hover{background:var(--lime)}
+.river-item strong{display:block;margin-top:8px;font:800 28px/1.05 var(--disp)}
+.river-item em{display:block;margin-top:6px;font-style:normal;font-size:15px;color:var(--muted)}
+.more-news{margin:0 0 26px}
+.more-news a{font:800 26px/1 var(--disp);letter-spacing:.04em;text-transform:uppercase;text-decoration:none;background:var(--red);color:#fff;border:3px solid var(--ink);border-radius:8px;box-shadow:4px 4px 0 var(--ink);padding:10px 14px;display:inline-block}
 .tease-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 28px}
 .tease{display:flex;flex-direction:column;gap:6px;background:#fff;border:2px solid var(--ink);border-radius:8px;box-shadow:4px 4px 0 var(--ink);padding:12px;text-decoration:none;min-height:140px}
 .tease:hover{background:var(--lime)}
