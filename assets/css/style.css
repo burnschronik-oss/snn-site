@@ -47,12 +47,14 @@ img,svg{max-width:100%}
 .pill21{background:var(--red);color:#fff;font-weight:800;padding:2px 9px;border-radius:99px;letter-spacing:.04em}
 
 /* ---------- masthead ---------- */
-.mast{background:#fff;border-bottom:6px solid var(--red)}
+.mast{background:#fff;border-bottom:6px solid var(--red);position:sticky;top:0;z-index:50}
+.nav-toggle{display:none;font:800 18px/1 var(--disp);letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:#fff;border:0;border-radius:6px;padding:10px 14px;cursor:pointer}
+.nav-toggle:focus-visible{outline:3px solid var(--haze);outline-offset:2px}
 .mast .wrap{display:flex;align-items:center;gap:22px;padding-top:16px;padding-bottom:14px;flex-wrap:wrap}
 .logo{display:block;width:260px;height:auto}
 .tag{font:700 20px/1.1 var(--disp);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);flex:1;min-width:200px}
 .tag em{font-style:normal;color:var(--green)}
-nav.main{display:flex;gap:6px;flex-wrap:wrap}
+nav.main{display:flex;gap:6px;flex-wrap:wrap;flex:1 0 100%;border-top:3px solid var(--ink);padding-top:8px}
 nav.main a{font:800 19px/1 var(--disp);text-transform:uppercase;letter-spacing:.07em;text-decoration:none;padding:10px 14px;border-radius:6px;background:var(--ink);color:#fff}
 nav.main a:hover{background:var(--red)}
 
@@ -242,10 +244,10 @@ dialog#shot-dialog::backdrop{background:rgba(13,13,18,.72)}
 .file-btn input{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .file-btn:focus-within{outline:3px solid var(--haze);outline-offset:2px}
 #shot-preview{width:100%;height:auto;border-radius:8px;border:2px solid var(--ink);background:#111}
-#shot-form label{display:grid;gap:4px;font-size:14px;font-weight:700}
-#shot-form input,#shot-form textarea{font:16px/1.4 var(--body);padding:8px 10px;border:2px solid var(--ink);border-radius:8px;background:#fff}
-#shot-form .check{display:flex;gap:8px;align-items:flex-start;font-weight:650}
-#shot-form .check input{width:1.15rem;height:1.15rem;margin-top:2px}
+#shot-form label,.upload-form label{display:grid;gap:4px;font-size:14px;font-weight:700}
+#shot-form input,#shot-form textarea,#shot-form select,.upload-form input,.upload-form textarea,.upload-form select{font:16px/1.4 var(--body);padding:8px 10px;border:2px solid var(--ink);border-radius:8px;background:#fff;max-width:100%}
+#shot-form .check,.upload-form .check{display:flex;gap:8px;align-items:flex-start;font-weight:650}
+#shot-form .check input,.upload-form .check input{width:1.15rem;height:1.15rem;margin-top:2px}
 .hp{position:absolute;left:-9999px;height:1px;width:1px;overflow:hidden}
 #shot-status{min-height:1.2em;margin:0;font-size:14.5px}
 #shot-status.is-ok{color:#0b6a31;font-weight:700}
@@ -274,6 +276,32 @@ dialog#shot-dialog::backdrop{background:rgba(13,13,18,.72)}
 .archive-list .issue{display:block;margin-top:4px;font-size:13px;color:var(--muted)}
 .archive-list .hed{display:block;margin-top:6px;font-weight:700}
 
+.front-lead{margin-top:18px}
+.front-lead .story.big{margin-bottom:18px}
+.hed-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 22px}
+.hed-grid a{display:block;background:#fff;border:2px solid var(--ink);border-radius:8px;box-shadow:4px 4px 0 var(--ink);padding:12px 14px;text-decoration:none}
+.hed-grid a:hover{background:var(--lime)}
+.hed-grid strong{display:block;margin-top:8px;font:800 26px/1.05 var(--disp)}
+.tease-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 28px}
+.tease{display:flex;flex-direction:column;gap:6px;background:#fff;border:2px solid var(--ink);border-radius:8px;box-shadow:4px 4px 0 var(--ink);padding:12px;text-decoration:none;min-height:140px}
+.tease:hover{background:var(--lime)}
+.tease span{font:800 13px/1 var(--disp);letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.tease strong{font:800 22px/1.05 var(--disp)}
+.tease em{font-style:normal;font-size:13.5px;color:var(--muted)}
+.share-row{margin:12px 0}
+.share-row a{font-weight:800}
+.column{max-width:720px}
+.column h2{font:800 clamp(36px,5vw,58px)/0.95 var(--disp);margin:8px 0}
+.dek{font-size:20px}
+.byline{font-weight:800}
+.empty-col{font-size:16px}
+.grow-form{max-width:640px}
+@media (max-width:800px){
+  .nav-toggle{display:inline-block}
+  .mast .main{display:none;width:100%}
+  .mast.is-open .main{display:flex;flex-direction:column}
+  .hed-grid,.tease-grid{grid-template-columns:1fr}
+}
 @media (max-width:980px){
   .potw{grid-template-columns:1fr}
 }

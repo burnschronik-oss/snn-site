@@ -17,10 +17,10 @@ const ROOT = path.resolve(__dirname, "..");
 const ORIGIN = "https://snn.burnschronikstudios.com";
 const SCHEDULES = {
   daily: {
-    taglineHtml: "Daily cannabis news. <em>Mellow delivery.</em>",
-    meta: "SNN: a daily online cannabis magazine for adults 21+. Top stories, SoCal deals, munchies and picks.",
-    aboutHtml: "SNN is a daily online cannabis magazine for adults 21+, published by <strong>BurnsChronik Studios</strong>, Temecula, CA. The name is a playful nod to cable news. We're not affiliated with any news network.",
-    archive: "Past editions of SNN, a daily cannabis magazine for adults 21+ from BurnsChronik Studios.",
+    taglineHtml: "A new edition every day by 8 AM Pacific. <em>Mellow delivery.</em>",
+    meta: "SNN: a cannabis magazine for adults 21+. A new edition every day by 8 AM Pacific. Top stories, SoCal deals, munchies and picks.",
+    aboutHtml: "SNN is an online cannabis magazine for adults 21+, with a new edition every day by 8 AM Pacific, published by <strong>BurnsChronik Studios</strong>, Temecula, CA. The name is a playful nod to cable news. We're not affiliated with any news network.",
+    archive: "Past editions of SNN, a cannabis magazine for adults 21+ from BurnsChronik Studios. A new edition every day by 8 AM Pacific.",
   },
   mwf: {
     taglineHtml: "New editions every Monday, Wednesday &amp; Friday. <em>Mellow delivery.</em>",
@@ -62,7 +62,7 @@ function loadSite() {
   return SITE;
 }
 
-function shotMailto() {
+function shotMailto(subject) {
   const body = [
     "Name / credit: ",
     "City: ",
@@ -72,7 +72,7 @@ function shotMailto() {
     "",
     "Please attach the photo in your email app.",
   ].join("\n");
-  return "mailto:snn@burnschronikstudios.com?subject=" + encodeURIComponent("SNN Picture of the Week") + "&body=" + encodeURIComponent(body);
+  return "mailto:snn@burnschronikstudios.com?subject=" + encodeURIComponent(subject || "SNN Picture of the Week") + "&body=" + encodeURIComponent(body);
 }
 
 function readJson(file) {
@@ -413,6 +413,66 @@ function loadStrain() {
   return strain;
 }
 
+function richText(text) {
+  const re = /\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g;
+  let out = "";
+  let last = 0;
+  let match;
+  while ((match = re.exec(text))) {
+    out += inline(text.slice(last, match.index));
+    out += extLink(match[2], match[1]);
+    last = match.index + match[0].length;
+  }
+  out += inline(text.slice(last));
+  return out;
+}
+
+function xIntent(url, text) {
+  return "https://twitter.com/intent/tweet?url=" + encodeURIComponent(url) + "&text=" + encodeURIComponent(text);
+}
+
+function loadColumns(folder, byline, includeDrafts) {
+  const dir = path.join(ROOT, "content", folder);
+  if (!fs.existsSync(dir)) return [];
+  const articles = [];
+  for (const name of fs.readdirSync(dir).filter((item) => item.endsWith(".json")).sort()) {
+    const where = `content/${folder}/${name}`;
+    const article = readJson(path.join(dir, name));
+    const draft = name.startsWith("_") || article.publish === false;
+    if (draft && !includeDrafts) continue;
+    validateColumn(article, name, where, byline, folder);
+    articles.push(article);
+  }
+  articles.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  return articles;
+}
+
+function validateColumn(article, fileName, where, byline, folder) {
+  only(article, ["publish", "title", "dek", "byline", "date", "slug", "tags", "body", "sources"], where);
+  str(article, "title", where);
+  str(article, "dek", where);
+  if (article.byline !== byline) fail(`${where}.byline must be "${byline}"`);
+  parseIso(article.date, `${where}.date`);
+  const slug = str(article, "slug", where);
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) fail(`${where}.slug must be lowercase words separated by hyphens`);
+  const expected = `${article.publish === false || fileName.startsWith("_") ? "_" : ""}${article.date}-${slug}.json`;
+  const bare = fileName.replace(/^_/, "");
+  if (bare !== `${article.date}-${slug}.json` && fileName !== expected) {
+    fail(`${where} must be named _${article.date}-${slug}.json or ${article.date}-${slug}.json`);
+  }
+  if (!Array.isArray(article.tags)) fail(`${where}.tags must be an array`);
+  article.tags.forEach((tag, index) => {
+    if (typeof tag !== "string" || !tag.trim()) fail(`${where}.tags[${index}] must be a non-empty string`);
+  });
+  if (!Array.isArray(article.body) || article.body.length < 1) fail(`${where}.body must be an array of paragraphs`);
+  article.body.forEach((paragraph, index) => {
+    if (typeof paragraph !== "string" || !paragraph.trim()) fail(`${where}.body[${index}] must be a non-empty string`);
+  });
+  if (!Array.isArray(article.sources)) fail(`${where}.sources must be an array`);
+  article.sources.forEach((source, index) => link(source, `${where}.sources[${index}]`));
+  article.path = `/${folder}/${slug}/`;
+}
+
 function loadRecipe() {
   const where = "content/recipe-of-the-week.json";
   const recipe = readJson(path.join(ROOT, where));
@@ -624,10 +684,11 @@ function renderDeals(edition) {
   </section>`;
 }
 
-function renderFood(food) {
+function renderFood(food, sectionId) {
   const extra = food.also ? ` ${alsoHtml(food.also)}` : "";
-  return `<section class="sec" id="food-day" aria-labelledby="h-food">
-    <div class="sec-h"><h2 id="h-food">National Food Day</h2><p>${esc(food.intro)}</p></div>
+  const id = sectionId || "food-day";
+  return `<section class="sec" id="${esc(id)}" aria-labelledby="h-${esc(id)}">
+    <div class="sec-h"><h2 id="h-${esc(id)}">National Food Day</h2><p>${esc(food.intro)}</p></div>
     <article class="foodday">
       <div class="foodday-when">
         <time datetime="${esc(food.datetime)}">${esc(food.dateLabel)}</time>
@@ -651,7 +712,8 @@ function renderFood(food) {
   </section>`;
 }
 
-function renderMunchies(mun) {
+function renderMunchies(mun, sectionId) {
+  const id = sectionId || "munchies";
   const cards = mun.places.map((place) => `<article class="card">
         <span class="area">${esc(place.area)}</span>
         <h3>${esc(place.name)}</h3>
@@ -660,8 +722,8 @@ function renderMunchies(mun) {
         <p>${inline(place.body)}</p>
         ${extLink(place.link.href, place.link.label, "src")}
       </article>`).join("\n      ");
-  return `<section class="sec" id="munchies" aria-labelledby="h-mun">
-    <div class="sec-h"><h2 id="h-mun">Munchies</h2><p>${esc(mun.intro)}</p></div>
+  return `<section class="sec" id="${esc(id)}" aria-labelledby="h-${esc(id)}">
+    <div class="sec-h"><h2 id="h-${esc(id)}">Munchies</h2><p>${esc(mun.intro)}</p></div>
     <div class="mun">
       ${cards}
     </div>
@@ -679,9 +741,10 @@ function renderPick(item) {
       </article>`;
 }
 
-function renderPicks(edition) {
-  return `<section class="sec" id="picks" aria-labelledby="h-picks">
-    <div class="sec-h"><h2 id="h-picks">Picks</h2><p>${esc(edition.picks.intro)}</p></div>
+function renderPicks(edition, sectionId) {
+  const id = sectionId || "picks";
+  return `<section class="sec" id="${esc(id)}" aria-labelledby="h-${esc(id)}">
+    <div class="sec-h"><h2 id="h-${esc(id)}">Picks</h2><p>${esc(edition.picks.intro)}</p></div>
     <div class="grid3">
       ${edition.picks.items.map(renderPick).join("\n      ")}
     </div>
@@ -724,14 +787,15 @@ function renderPicture(potw, prefix) {
       </aside>
     </div>
     <dialog id="shot-dialog" aria-labelledby="shot-dialog-h">
-      <form id="shot-form" data-endpoint="${esc(SITE.submitEndpoint)}" method="post" action="#shot-form">
+      <form id="shot-form" class="upload-form" data-endpoint="${esc(SITE.submitEndpoint)}" method="post" action="#shot-form">
+        <input type="hidden" name="kind" value="photo">
         <h3 id="shot-dialog-h">Get your pic on SNN</h3>
         <p class="shot-lead">Choose a photo. On a phone, that opens the camera roll or the camera.</p>
         <div class="shot-fields">
           <label class="file-btn">Choose photo
             <input type="file" name="photo" accept="image/*" required>
           </label>
-          <img id="shot-preview" alt="" hidden>
+          <img id="shot-preview" data-preview alt="" hidden>
           <label>Name / credit <input name="credit" autocomplete="name"></label>
           <label>City <input name="city" autocomplete="address-level2"></label>
           <label>Caption <textarea name="caption" rows="3"></textarea></label>
@@ -739,12 +803,12 @@ function renderPicture(potw, prefix) {
           <label class="check"><input type="checkbox" name="age21" value="yes" required> I'm 21+</label>
           <label class="check"><input type="checkbox" name="permission" value="yes" required> I took this photo and SNN may publish it with credit</label>
         </div>
-        <p id="shot-status" role="status"></p>
+        <p id="shot-status" data-status role="status"></p>
         <div class="shot-actions">
           <button type="submit" class="shot-send">Send</button>
           <button type="button" class="shot-cancel" id="shot-close">Close</button>
         </div>
-        <p class="shot-fallback" id="shot-fallback" hidden><a class="shot-mail" id="shot-mail" href="${esc(shotMailto())}">Email it instead</a></p>
+        <p class="shot-fallback" id="shot-fallback" data-fallback hidden><a class="shot-mail" id="shot-mail" data-mail href="${esc(shotMailto())}">Email it instead</a></p>
       </form>
     </dialog>
   </section>`;
@@ -824,29 +888,70 @@ function renderRecipe(recipe) {
   </section>`;
 }
 
-function renderNav(prefix, { showArchive, archivePage }) {
+function renderNav(prefix, { showArchive }) {
   const sections = [
-    ["top-stories", "Top Stories"],
-    ["munchies", "Munchies"],
-    ["picks", "Picks"],
-    ["deals", "SoCal Deals"],
+    ["", "Front"],
+    ["news/", "News"],
+    ["deals/", "Deals"],
+    ["munchies/", "Munchies"],
+    ["culture/", "Culture"],
+    ["grow/", "Grow"],
+    ["strains/", "Strains"],
+    ["recipes/", "Recipes"],
+    ["photos/", "Photos"],
   ];
-  const links = sections.map(([id, label]) => {
-    const href = archivePage ? `${prefix}#${id}` : `#${id}`;
-    return `<a href="${href}">${label}</a>`;
-  });
-  if (showArchive) {
-    const href = archivePage ? "#top" : `${prefix}archive/`;
-    links.push(`<a href="${href}">Archive</a>`);
-  }
-  return `<nav class="main" aria-label="Sections">\n    ${links.join("\n    ")}\n  </nav>`;
+  const links = sections.map(([path, label]) => `<a href="${esc((prefix || "") + (path || (prefix ? "" : "./")))}">${label}</a>`);
+  if (showArchive) links.push(`<a href="${esc(prefix + "archive/")}">Archive</a>`);
+  return `<button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-menu">Menu</button>
+  <nav class="main" id="site-menu" aria-label="Sections">
+    ${links.join("\n    ")}
+  </nav>`;
 }
 
-function renderTicker(items) {
+function shareLink(prefix, urlPath, text) {
+  const href = xIntent(ORIGIN + urlPath, text);
+  return `<p class="share-row"><a href="${esc(href)}">Share on X</a></p>`;
+}
+
+function renderFront(edition, { prefix, potw, strain, recipe, culture, grow }) {
+  const top = edition.topStories;
+  const rest = [...top.secondary, ...top.more];
+  const heds = rest.map((story) => {
+    const href = `${prefix}news/#${story.id || "story"}`;
+    return `<a href="${esc(href)}"><span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span><strong>${inline(story.headline)}</strong></a>`;
+  }).join("\n      ");
+  const latestCulture = culture[0];
+  const latestGrow = grow[0];
+  const cards = [
+    ["Culture", latestCulture ? latestCulture.title : "The column starts when the desk files", latestCulture ? latestCulture.dek : "Long pieces from the SNN Culture Desk. No column is up yet.", `${prefix}culture/`],
+    ["Deals", "SoCal deals, closest to Temecula", edition.deals.intro, `${prefix}deals/`],
+    ["Strain", strain.strain, strain.blurb, `${prefix}strains/`],
+    ["Recipe", recipe.title, recipe.intro, `${prefix}recipes/`],
+    ["Grow", latestGrow ? latestGrow.title : "Grow Tips", latestGrow ? latestGrow.dek : "Home-grow notes from the SNN Grow Desk. Nothing filed yet.", `${prefix}grow/`],
+    ["Picture of the Week", potw.title, potw.caption, `${prefix}photos/`],
+    ["Food day", edition.foodDay.title, edition.foodDay.intro, `${prefix}munchies/#food-day`],
+  ];
+  const teasers = cards.map(([kicker, title, dek, href]) => `<a class="tease" href="${esc(href)}"><span>${esc(kicker)}</span><strong>${inline(title)}</strong><em>${inline(dek)}</em></a>`).join("\n      ");
+  return `${partial("notice.html")}
+  ${shareLink(prefix, `/editions/${edition.date}/`, `SNN · Issue ${pad(edition.issue)} · ${edition.dateShort}`)}
+  <section class="front-lead" aria-label="Lead story">
+    ${renderStory(top.lead, true)}
+  </section>
+  <section class="hed-grid" aria-label="More headlines">
+      ${heds}
+  </section>
+  <section class="tease-grid" aria-label="Sections">
+      ${teasers}
+  </section>`;
+}
+
+function renderTicker(items, prefix) {
+  const hrefFor = (item) => (item.link.startsWith("#") ? `${prefix || ""}news/${item.link}` : item.link);
   const link = (item, hidden) => {
+    const href = hrefFor(item);
     const extra = hidden ? ` aria-hidden="true" tabindex="-1"` : "";
-    const external = /^https:\/\//.test(item.link) ? ` rel="noopener" target="_blank"` : "";
-    return `<a href="${esc(item.link)}"${external}${extra}>${esc(item.text)}</a>`;
+    const external = /^https:\/\//.test(href) ? ` rel="noopener" target="_blank"` : "";
+    return `<a href="${esc(href)}"${external}${extra}>${esc(item.text)}</a>`;
   };
   const first = items.map((item) => link(item, false)).join("\n    ");
   const copy = items.map((item) => link(item, true)).join("\n    ");
@@ -860,7 +965,7 @@ function renderTicker(items) {
 }
 
 function renderDocument({ title, description, canonicalPath, prefix, topLeft, main, showArchive, archivePage, fine }) {
-  const homeHref = archivePage ? prefix : "#top";
+  const homeHref = prefix || "./";
   const logo = `<svg class="logo" viewBox="0 0 296 76" role="img" aria-label="SNN – Stoner News Network"><use href="#snn-logo"/></svg>`;
   return `<!doctype html>
 <html lang="en">
@@ -870,6 +975,15 @@ function renderDocument({ title, description, canonicalPath, prefix, topLeft, ma
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${esc(ORIGIN + canonicalPath)}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:url" content="${esc(ORIGIN + canonicalPath)}">
+<meta property="og:image" content="${esc(ORIGIN + "/images/og.png")}">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(description)}">
+<meta name="twitter:image" content="${esc(ORIGIN + "/images/og.png")}">
 <link rel="stylesheet" href="${esc(prefix)}css/style.css">
 <noscript><style>#gate{display:none}</style></noscript>
 </head>
@@ -911,26 +1025,20 @@ ${partial("gate.js.html")}
 ${partial("countdown.js.html")}
 ${partial("submit.js.html")}
 ${partial("print-recipe.js.html")}
+${partial("nav.js.html")}
 </body>
 </html>
 `;
 }
 
-function renderEditionPage(edition, { prefix, canonicalPath, showArchive, potw, strain, recipe }) {
+function renderEditionPage(edition, ctx) {
+  const { prefix, canonicalPath, showArchive } = ctx;
   const number = pad(edition.issue);
   const title = `SNN — Stoner News Network · Issue No. ${number} · ${edition.dateShort}`;
   const topLeft = `<span><strong>${esc(edition.weekday)}, ${esc(edition.dateDisplay)}</strong> · Issue No. ${number} · Reporting from ${esc(edition.location)}</span>`;
-  const main = `${renderTicker(edition.ticker)}
+  const main = `${renderTicker(edition.ticker, prefix)}
 <main id="top" class="wrap">
-  ${partial("notice.html")}
-  ${renderTopStories(edition)}
-  ${renderPicture(potw, prefix)}
-  ${renderStrain(strain, prefix)}
-  ${renderRecipe(recipe)}
-  ${renderFood(edition.foodDay)}
-  ${renderMunchies(edition.munchies)}
-  ${renderPicks(edition)}
-  ${renderDeals(edition)}
+  ${renderFront(edition, ctx)}
 </main>`;
   const fine = `Issue No. ${number} · ${edition.dateDisplay}. No trackers, no analytics, no external requests. Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. Wordmark is an original SNN design.`;
   return renderDocument({
@@ -954,7 +1062,7 @@ function renderArchivePage(editions, { prefix, potwIgnored }) {
         <span class="issue">Issue No. ${pad(edition.issue)}</span>
         <span class="hed">${esc(edition.topStories.lead.headline)}</span>
       </a></li>`).join("\n      ");
-  const main = `${renderTicker(latest.ticker)}
+  const main = `${renderTicker(latest.ticker, prefix)}
 <main id="top" class="wrap">
   ${partial("notice.html")}
   <section class="sec" aria-labelledby="h-arch">
@@ -991,7 +1099,103 @@ function walk(dir) {
   return out;
 }
 
-function buildSite({ editions, potw, strain, recipe, outDir }) {
+function pageShell(title, description, canonicalPath, prefix, body, showArchive) {
+  return renderDocument({
+    title,
+    description,
+    canonicalPath,
+    prefix,
+    topLeft: `<span><strong>${esc(title)}</strong></span>`,
+    main: `${body}`,
+    showArchive,
+    archivePage: false,
+    fine: "No trackers, no analytics, no external requests. Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. Wordmark is an original SNN design.",
+  });
+}
+
+function renderNewsPage(editions, prefix) {
+  const blocks = editions.map((edition, index) => {
+    const stories = [edition.topStories.lead, ...edition.topStories.secondary, ...edition.topStories.more].map((story, storyIndex) => {
+      if (index === 0) return story;
+      return Object.assign({}, story, { id: `${edition.date}-${story.id || storyIndex}`, clock: undefined });
+    });
+    return `<section class="sec"><div class="sec-h"><h2>${esc(edition.dateDisplay)}</h2><p>Issue No. ${pad(edition.issue)}</p></div>
+      ${stories.map((story, storyIndex) => renderStory(story, index === 0 && storyIndex === 0)).join("\n")}
+    </section>`;
+  }).join("\n");
+  return `<main id="top" class="wrap"><section class="sec" id="news"><div class="sec-h"><h2>News</h2><p>Top stories from every edition, newest first.</p></div></section>${shareLink(prefix, "/news/", "SNN News")}${blocks}</main>`;
+}
+
+function renderDealsPage(editions, prefix) {
+  const blocks = editions.map((edition, index) => index === 0
+    ? renderDeals(edition)
+    : `<section class="sec"><div class="sec-h"><h2>${esc(edition.dateDisplay)}</h2></div><div class="grid3">${edition.deals.items.map(renderDeal).join("")}</div></section>`).join("\n");
+  return `<main id="top" class="wrap">${shareLink(prefix, "/deals/", "SNN SoCal Deals")}${blocks}</main>`;
+}
+
+function renderMunchiesPage(editions, prefix) {
+  const blocks = editions.map((edition, index) => `<section class="sec"><div class="sec-h"><h2>${esc(edition.dateDisplay)}</h2></div>${renderFood(edition.foodDay, index === 0 ? "food-day" : `food-day-${edition.date}`)}${renderMunchies(edition.munchies, index === 0 ? "munchies" : `munchies-${edition.date}`)}</section>`).join("\n");
+  return `<main id="top" class="wrap"><section class="sec" id="munchies-index"><div class="sec-h"><h2>Munchies</h2><p>National Food Day and where to eat, newest edition first.</p></div></section>${shareLink(prefix, "/munchies/", "SNN Munchies")}${blocks}</main>`;
+}
+
+function renderColumnIndex(articles, folder, title, intro, prefix) {
+  const list = articles.length
+    ? `<ul class="archive-list">${articles.map((article) => `<li><a href="${prefix}${folder}/${article.slug}/"><time datetime="${esc(article.date)}">${esc(formatLong(article.date))}</time><span class="hed">${esc(article.title)}</span><span class="issue">${esc(article.dek)}</span></a></li>`).join("")}</ul>`
+    : `<p class="empty-col">Nothing filed yet. The ${esc(title)} writes under the house name, not a made-up person.</p>`;
+  return `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>${esc(title)}</h2><p>${esc(intro)}</p></div>${shareLink(prefix, `/${folder}/`, `SNN ${title}`)}${list}</section></main>`;
+}
+
+function renderArticle(article, prefix) {
+  const paragraphs = article.body.map((paragraph) => `<p>${richText(paragraph)}</p>`).join("\n");
+  const sources = article.sources.length
+    ? `<ul>${article.sources.map((source) => `<li>${extLink(source.href, source.label)}</li>`).join("")}</ul>`
+    : "";
+  const tags = article.tags.map((tag) => `<span>${esc(tag)}</span>`).join(" ");
+  return `<main id="top" class="wrap"><article class="column">
+    <p class="week">${esc(formatLong(article.date))}</p>
+    <h2>${esc(article.title)}</h2>
+    <p class="dek">${esc(article.dek)}</p>
+    <p class="byline">${esc(article.byline)}</p>
+    ${shareLink(prefix, article.path, article.title)}
+    ${paragraphs}
+    <p class="tags">${tags}</p>
+    <h3>Sources</h3>
+    ${sources}
+  </article></main>`;
+}
+
+function renderGrowForm() {
+  return `<section class="sec" id="submit-grow">
+    <div class="sec-h"><h2>Submit your grow</h2><p>Adults 21+ only. A person reads this. No account and no tracker.</p></div>
+    <form id="grow-form" class="upload-form grow-form" data-endpoint="${esc(SITE.submitEndpoint)}" method="post" action="#grow-form">
+      <input type="hidden" name="kind" value="grow">
+      <div class="shot-fields">
+        <label class="file-btn">Choose a grow photo
+          <input type="file" name="photo" accept="image/*" required>
+        </label>
+        <img data-preview alt="" hidden>
+        <label>Strain name <input name="strain" required></label>
+        <label>Indoor or outdoor
+          <select name="setting"><option>Indoor</option><option>Outdoor</option><option>Greenhouse</option></select>
+        </label>
+        <label>Medium <input name="medium" placeholder="Soil, coco, living soil"></label>
+        <label>Week <input name="week" placeholder="Flower week 4"></label>
+        <label>Grow details <textarea name="details" rows="4"></textarea></label>
+        <label>Name / credit <input name="credit" autocomplete="name"></label>
+        <label>City <input name="city" autocomplete="address-level2"></label>
+        <label class="hp">Company <input name="company" tabindex="-1" autocomplete="off"></label>
+        <label class="check"><input type="checkbox" name="age21" value="yes" required> I'm 21+</label>
+        <label class="check"><input type="checkbox" name="permission" value="yes" required> I took this photo and SNN may publish it with credit</label>
+        <p class="strain-law">Adults 21+ only. Check your state and local law before you grow. California allows adults 21+ to grow up to six plants at home. This is not medical advice.</p>
+      </div>
+      <p data-status role="status"></p>
+      <div class="shot-actions"><button type="submit" class="shot-send">Send</button></div>
+      <p data-fallback hidden><a data-mail href="${esc(shotMailto("SNN Submit Your Grow"))}">Email it instead</a></p>
+    </form>
+  </section>`;
+}
+
+function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], outDir }) {
   fs.rmSync(outDir, { recursive: true, force: true });
   fs.mkdirSync(outDir, { recursive: true });
   const showArchive = editions.length > 1;
@@ -1004,6 +1208,8 @@ function buildSite({ editions, potw, strain, recipe, outDir }) {
     potw,
     strain,
     recipe,
+    culture,
+    grow,
   }));
 
   for (const edition of editions) {
@@ -1016,7 +1222,31 @@ function buildSite({ editions, potw, strain, recipe, outDir }) {
       potw,
       strain,
       recipe,
+      culture,
+      grow,
     }));
+  }
+
+  const sectionPrefix = "../";
+  const writeSection = (slug, title, description, body) => {
+    const dir = path.join(outDir, slug);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, "index.html"), pageShell(title, description, `/${slug}/`, sectionPrefix, body, showArchive));
+  };
+  writeSection("news", "SNN News", "Top stories from every SNN edition.", renderNewsPage(editions, sectionPrefix));
+  writeSection("deals", "SNN SoCal Deals", "Licensed California retail deals, newest edition first.", renderDealsPage(editions, sectionPrefix));
+  writeSection("munchies", "SNN Munchies", "Food day and snack stops, newest edition first.", renderMunchiesPage(editions, sectionPrefix));
+  writeSection("culture", "SNN Culture", "Columns from the SNN Culture Desk.", renderColumnIndex(culture, "culture", "Culture", "Long reads from the SNN Culture Desk.", sectionPrefix));
+  writeSection("strains", "SNN Strains", strain.strain, `<main id="top" class="wrap">${shareLink(sectionPrefix, "/strains/", "SNN Strains")}${renderStrain(strain, sectionPrefix)}${editions.map((edition, index) => `<section class="sec"><div class="sec-h"><h2>Picks · ${esc(edition.dateDisplay)}</h2></div>${renderPicks(edition, index === 0 ? "picks" : `picks-${edition.date}`)}</section>`).join("")}</main>`);
+  writeSection("recipes", "SNN Recipes", recipe.title, `<main id="top" class="wrap">${shareLink(sectionPrefix, "/recipes/", recipe.title)}${renderRecipe(recipe)}</main>`);
+  writeSection("photos", "SNN Photos", potw.title, `<main id="top" class="wrap">${shareLink(sectionPrefix, "/photos/", "SNN Picture of the Week")}${renderPicture(potw, sectionPrefix)}</main>`);
+  const growIndex = renderColumnIndex(grow, "grow", "Grow", "Weekly home-grow notes from the SNN Grow Desk. Adults 21+ only. Check your state and local law. California allows adults 21+ to grow up to six plants.", sectionPrefix);
+  writeSection("grow", "SNN Grow", "Grow tips for adults 21+.", growIndex.replace("</main>", `${renderGrowForm()}</main>`));
+  for (const article of [...culture, ...grow]) {
+    const folder = article.path.startsWith("/grow/") ? "grow" : "culture";
+    const dir = path.join(outDir, folder, article.slug);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, "index.html"), pageShell(article.title, article.dek, article.path, "../../", renderArticle(article, "../../"), showArchive));
   }
 
   if (showArchive) {
@@ -1030,6 +1260,7 @@ function buildSite({ editions, potw, strain, recipe, outDir }) {
   const imageDest = path.join(outDir, potw.image);
   fs.mkdirSync(path.dirname(imageDest), { recursive: true });
   fs.copyFileSync(potw.src, imageDest);
+  fs.copyFileSync(path.join(ROOT, "assets", "images", "og.png"), path.join(outDir, "images", "og.png"));
   if (strain.src) {
     const strainDest = path.join(outDir, strain.image);
     fs.mkdirSync(path.dirname(strainDest), { recursive: true });
@@ -1039,7 +1270,7 @@ function buildSite({ editions, potw, strain, recipe, outDir }) {
   fs.writeFileSync(path.join(outDir, "CNAME"), "snn.burnschronikstudios.com\n");
   fs.writeFileSync(path.join(outDir, ".nojekyll"), "");
   fs.writeFileSync(path.join(outDir, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);
-  const urls = ["/", ...editions.map((edition) => `/editions/${edition.date}/`)];
+  const urls = ["/", "/news/", "/deals/", "/munchies/", "/culture/", "/grow/", "/strains/", "/recipes/", "/photos/", ...editions.map((edition) => `/editions/${edition.date}/`), ...culture.map((article) => article.path), ...grow.map((article) => article.path)];
   if (showArchive) urls.push("/archive/");
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((url) => `  <url><loc>${ORIGIN}${url}</loc></url>`).join("\n")}\n</urlset>\n`;
   fs.writeFileSync(path.join(outDir, "sitemap.xml"), sitemap);
@@ -1086,8 +1317,11 @@ function assertOutput(outDir, editions, potw) {
   const home = fs.readFileSync(path.join(outDir, "index.html"), "utf8");
   if (!home.includes(esc(editions[0].topStories.lead.headline))) fail("Homepage is not the latest edition");
   if (!home.includes("Picture of the Week")) fail("Homepage is missing Picture of the Week");
-  if (!home.includes("SNN%20Picture%20of%20the%20Week")) fail("Submit box mailto subject is wrong");
-  if (!home.includes(esc(potw.photographer)) || !home.includes(esc(potw.license))) fail("Photo credit is missing");
+  if (!home.includes("every day by 8 AM Pacific")) fail("Homepage is not on the daily schedule");
+  const photosPage = fs.readFileSync(path.join(outDir, "photos", "index.html"), "utf8");
+  if (!photosPage.includes("SNN%20Picture%20of%20the%20Week")) fail("Photo page mailto subject is wrong");
+  if (!fs.existsSync(path.join(outDir, "images", "og.png"))) fail("OG image was not published");
+  if (!photosPage.includes(esc(potw.photographer)) || !photosPage.includes(esc(potw.license))) fail("Photo credit is missing");
   if (!fs.existsSync(path.join(outDir, potw.image))) fail("Picture of the Week image was not published");
 
   const showArchive = editions.length > 1;
@@ -1131,7 +1365,7 @@ function assertLocalRefs(outDir, file, text) {
   }
 }
 
-function selfTest(editions, potw, strain, recipe) {
+function selfTest(editions, potw, strain, recipe, culture, grow) {
   const copy = JSON.parse(JSON.stringify(editions[0]));
   copy.date = "2026-12-03";
   copy.issue = 2;
@@ -1142,7 +1376,7 @@ function selfTest(editions, potw, strain, recipe) {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), "snn-self-"));
   const outOne = fs.mkdtempSync(path.join(os.tmpdir(), "snn-one-"));
   try {
-    buildSite({ editions: [copy, editions[0]], potw, strain, recipe, outDir: out });
+    buildSite({ editions: [copy, editions[0]], potw, strain, recipe, culture, grow, outDir: out });
     const home = fs.readFileSync(path.join(out, "index.html"), "utf8");
     if (!home.includes("Self-test headline for December 3")) fail("self-test: homepage was not the newer edition");
     const archive = fs.readFileSync(path.join(out, "archive", "index.html"), "utf8");
@@ -1150,7 +1384,7 @@ function selfTest(editions, potw, strain, recipe) {
     const older = fs.readFileSync(path.join(out, "editions", "2026-12-02", "index.html"), "utf8");
     if (!older.includes(">Archive<")) fail("self-test: older edition is missing Archive");
     if (!older.includes("Hemp Farmers to Congress")) fail("self-test: older edition lost its story");
-    buildSite({ editions: [editions[0]], potw, strain, recipe, outDir: outOne });
+    buildSite({ editions: [editions[0]], potw, strain, recipe, culture, grow, outDir: outOne });
     console.log("self-test ok");
   } finally {
     fs.rmSync(out, { recursive: true, force: true });
@@ -1164,12 +1398,15 @@ function main() {
   const potw = loadPotw();
   const strain = loadStrain();
   const recipe = loadRecipe();
+  const includeDrafts = process.argv.includes("--drafts");
+  const culture = loadColumns("culture", "SNN Culture Desk", includeDrafts);
+  const grow = loadColumns("grow", "SNN Grow Desk", includeDrafts);
   if (process.argv.includes("--self-test")) {
-    selfTest(editions, potw, strain, recipe);
+    selfTest(editions, potw, strain, recipe, culture, grow);
     return;
   }
   const outDir = path.join(ROOT, "dist");
-  buildSite({ editions, potw, strain, recipe, outDir });
+  buildSite({ editions, potw, strain, recipe, culture, grow, outDir });
   const archive = editions.length > 1 ? "archive page on" : "no archive link";
   console.log(`Built ${editions.length} edition(s) → dist/ (${archive})`);
   console.log(`Latest: ${editions[0].date} · picture week of ${potw.weekOf} · ${potw.bytes} bytes`);

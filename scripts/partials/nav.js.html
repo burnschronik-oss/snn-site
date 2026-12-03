@@ -1,0 +1,11 @@
+<script>
+(function(){
+  var button = document.querySelector(".nav-toggle");
+  var mast = document.querySelector(".mast");
+  if (!button || !mast) return;
+  button.addEventListener("click", function(){
+    var open = mast.classList.toggle("is-open");
+    button.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+})();
+</script>
