@@ -48,11 +48,32 @@ The site opens in dark mode. A Light / Dark control in the header stores the cho
 
 Add stories. Do not delete old story files. The front page puts the newest ones on top and leaves the rest in the Latest river and on `/news/`.
 
-1. Add `content/stories/YYYY-MM-DD-slug.json`. The date is the day The Stoner Post publishes it. `slug` is lowercase words separated by hyphens, and it has to match the filename. Required fields: `date`, `slug`, `category` (the section tag), `categoryClass` (`fed`, `state`, `biz`, `sci`, `cult`, `pop`, or `life`), `source`, `published` (the source's own date line), `headline`, `dek`, `body` (the original summary), and `link` (`href` and `label`, both `https`). Optional: `lead` (`true` on the one story that should be the big lead; if none is flagged, the newest story is the lead), `position` (order within the same day, low numbers first), `updated` (`YYYY-MM-DD`, shown as Updated), `also`, and `clock` (the countdown block, same shape as the Dec. 11 hemp story).
+1. Add `content/stories/YYYY-MM-DD-slug.json`. The date is the day The Stoner Post publishes it. `slug` is lowercase words separated by hyphens, and it has to match the filename. Required fields: `date`, `slug`, `category` (the section tag), `categoryClass` (`fed`, `state`, `biz`, `sci`, `cult`, `pop`, or `life`), `source`, `published` (the source's own date line), `headline`, `dek`, `body` (the original summary), and `link` (`href` and `label`, both `https`). Optional: `lead` (`true` on the one story that should be the big lead; if none is flagged, the newest story is the lead), `position` (order within the same day, low numbers first), `updated` (`YYYY-MM-DD`, shown as Updated), `also`, and `clock` (the countdown block, same shape as the Dec. 11 hemp story). Every new story, culture column, grow column and review also gets an `image` block (see "Article images" below).
 2. To make that story the lead, set `"lead": true` on it. Take `"lead": true` off the previous lead when you want a different one on top. Leaving it set keeps that story as the lead until a newer flagged story exists.
 3. Refresh the daily modules in the latest `content/editions/YYYY-MM-DD.json`: `deals`, `foodDay`, `munchies`, and `picks`. Keep each deal's `checked` line. When an offer has a known end date, set `expiresOn` to `YYYY-MM-DD`. The current deals page drops a deal once that date is in the past. Prose in `expires` can stay for the reader. If you do not know an end date, leave `expiresOn` off and the deal stays up.
 4. On Mondays, replace `content/recipe-of-the-week.json` and `content/picture-of-the-week.json` when those change. On Wednesdays, add that week's Grow Tips file under `content/grow/`. The byline is `The Stoner Post Grow Desk`. The Weekly Burn, the reviews column, is filed under `content/reviews/` when Sean signs off a piece. Leave a weekly file alone and the current one stays on the site. Culture columns land whenever the desk files one. Strain of the Month changes in its own monthly commit.
 5. Commit. A pull request runs the same build and does not publish. Merging into `main` publishes. The new story is at `/news/YYYY/MM/DD/slug/`, in the sitemap, and in the RSS feed. Old story files stay. `/editions/YYYY-MM-DD/` keeps that day's roundup.
+
+### Article images
+
+Every story, culture column, grow column and review carries one hero image, made in the house style in `notes/image-style.md`. Add this block at the end of the piece's JSON file:
+
+```json
+"image": {
+  "image": "images/articles/<slug>-hero.webp",
+  "og": "images/articles/<slug>-og.jpg",
+  "alt": "One plain sentence saying what the picture shows.",
+  "caption": "Illustration by The Stoner Post.",
+  "width": 1600,
+  "height": 900
+}
+```
+
+- Make the picture with the house-style prompt, then run `python3 scripts/export-article-image.py <generated-file> <slug>`. It writes `assets/images/articles/<slug>-hero.webp` (1600x900) and `<slug>-og.jpg` (1200x630), each under 250 KB.
+- Original or properly licensed art only. No news-outlet photos, brand product shots, logos, official seals, text in the image, real people's likenesses, or medical-claim imagery. Products are generic.
+- The hero shows on the story page (loaded first) and the same file is used as a lazy-loaded thumbnail in the News, Pop Culture, Lifestyle and Reviews lists. The 1200x630 file is the `og:image` and Twitter card image. A piece with no `image` falls back to `images/og.png`.
+- The Deals and Munchies pages take theirs from `sectionImages` in `content/site.json`.
+- The build fails if an image path is wrong, a file is missing or over 300 KB, or the alt text is empty.
 
 A new edition file is only needed when the daily modules change on a new date. Copy `content/editions/2026-12-02.json`, set the next `issue` number, and replace `deals`, `foodDay`, `munchies`, and `picks`. Stories for that day still live in `content/stories/`, not inside the edition file.
 

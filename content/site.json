@@ -1,4 +1,22 @@
 {
   "schedule": "daily",
-  "submitEndpoint": "https://snn-submit.burnschronik.workers.dev"
+  "submitEndpoint": "https://snn-submit.burnschronik.workers.dev",
+  "sectionImages": {
+    "deals": {
+      "image": "images/articles/deals-hero.webp",
+      "og": "images/articles/deals-og.jpg",
+      "alt": "Illustration of a map pin over a Southern California street of small shops and palm trees, with price tags, a shopping bag and an alarm clock.",
+      "caption": "Illustration by The Stoner Post.",
+      "width": 1600,
+      "height": 900
+    },
+    "munchies": {
+      "image": "images/articles/munchies-hero.webp",
+      "og": "images/articles/munchies-og.jpg",
+      "alt": "Illustration of a late-night snack spread: fries, onion rings, a chili cheese dog, tacos, a donut and a green bean casserole, under a crescent moon.",
+      "caption": "Illustration by The Stoner Post.",
+      "width": 1600,
+      "height": 900
+    }
+  }
 }

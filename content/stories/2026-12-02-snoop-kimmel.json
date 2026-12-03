@@ -12,5 +12,13 @@
   "link": {
     "href": "https://www.broadwayworld.com/bwwtv/article/Snoop-Dogg-Previews-His-Biopic-and-Christmas-Special-on-Kimmel-20261201",
     "label": "Read at BroadwayWorld →"
+  },
+  "image": {
+    "image": "images/articles/snoop-kimmel-hero.webp",
+    "og": "images/articles/snoop-kimmel-og.jpg",
+    "alt": "Illustration of an empty late-night talk show set with a desk, two armchairs, a city skyline backdrop, a brownstone stoop, a vinyl record and a clapperboard.",
+    "caption": "Illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
   }
 }

@@ -161,5 +161,13 @@
       "url": "https://whereleaf.com/can-you-gift-weed/",
       "date": "2026-11-27"
     }
-  ]
+  ],
+  "image": {
+    "image": "images/articles/cousin-walk-has-a-sponsor-hero.webp",
+    "og": "images/articles/cousin-walk-has-a-sponsor-og.jpg",
+    "alt": "Illustration of a lit house with a holiday dinner and a pie in the window, as two silhouettes walk off down an autumn street at night.",
+    "caption": "Illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
+  }
 }

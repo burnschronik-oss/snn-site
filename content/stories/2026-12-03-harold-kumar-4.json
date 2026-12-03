@@ -12,5 +12,13 @@
   "link": {
     "href": "https://variety.com/2026/film/global/harold-kumar-4-greg-shapiro-1236803633/",
     "label": "Read at Variety →"
+  },
+  "image": {
+    "image": "images/articles/harold-kumar-4-hero.webp",
+    "og": "images/articles/harold-kumar-4-og.jpg",
+    "alt": "Illustration of a stack of script pages, a paper bag of sliders and fries, a clapperboard and a vintage car under a night sky with green smoke.",
+    "caption": "Illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
   }
 }

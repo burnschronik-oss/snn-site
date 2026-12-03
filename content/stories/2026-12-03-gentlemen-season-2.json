@@ -12,5 +12,13 @@
   "link": {
     "href": "https://variety.com/2026/tv/reviews/the-gentlemen-season-2-review-netflix-1236842633/",
     "label": "Read at Variety →"
+  },
+  "image": {
+    "image": "images/articles/gentlemen-season-2-hero.webp",
+    "og": "images/articles/gentlemen-season-2-og.jpg",
+    "alt": "Illustration of an English country manor at night with green grow-light glow in the cellar windows, a greenhouse beside it and a gold coronet above.",
+    "caption": "Illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
   }
 }
