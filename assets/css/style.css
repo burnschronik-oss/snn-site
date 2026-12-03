@@ -314,6 +314,13 @@ dialog#shot-dialog::backdrop{background:rgba(13,13,18,.72)}
 .column ul{margin:0 0 16px;padding-left:1.2em}
 .column li{margin:0 0 8px}
 .column a{text-decoration:underline}
+.kit-facts{margin:18px 0 8px;display:grid;gap:12px}
+.kit-facts div{display:grid;grid-template-columns:8.5rem 1fr;gap:10px;align-items:baseline}
+.kit-facts dt{font:800 14px/1.1 var(--disp);letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+.kit-facts dd{margin:0}
+@media (max-width:640px){
+  .kit-facts div{grid-template-columns:1fr;gap:2px}
+}
 .dek{font-size:20px}
 .byline{font-weight:800}
 .empty-col{font-size:16px}
