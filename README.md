@@ -6,7 +6,7 @@ SNN is a cannabis magazine for adults 21+, published by BurnsChronik Studios in 
 - Project URL: https://burnschronik-oss.github.io/snn-site/
 - Corrections: snn@burnschronikstudios.com
 
-The live site is static HTML. A push to `main` runs `node scripts/build.js` in GitHub Actions and deploys the `dist/` folder to GitHub Pages. The action uses the free GitHub-hosted runner. It does not install packages, call an API, or add analytics.
+The live site is static HTML. A push to `main` runs `node scripts/build.js` in GitHub Actions and deploys the `dist/` folder to GitHub Pages. The action uses the free GitHub-hosted runner. It does not install packages or call an API.
 
 `notes/` is source material and is never published. Do not put an edition file there.
 
@@ -18,7 +18,7 @@ The live site is static HTML. A push to `main` runs `node scripts/build.js` in G
 - `"mwf"`: those same lines say Monday, Wednesday, and Friday.
 - `"weekly"`: those same lines say a new edition comes out every Monday.
 
-Have the day's edition on `main` by 8:00 AM Pacific. Edition URLs stay `/editions/YYYY-MM-DD/`. The homepage is always the latest edition file. Weekly features stay on their own cadence even when the edition is daily: Picture of the Week and Infused Recipe of the Week refresh on Mondays, Grow Tips is a weekly column, and Strain of the Month changes once a month. A daily edition keeps showing the current weekly and monthly files. It does not need a new copy of them.
+Have the day's edition on `main` by 8:00 AM Pacific. Edition URLs stay `/editions/YYYY-MM-DD/`. The homepage is always the latest edition file. Weekly features stay on their own cadence even when the edition is daily: Picture of the Week and Infused Recipe of the Week refresh on Mondays, Grow Tips runs each Wednesday from the SNN Grow Desk, and Strain of the Month changes once a month. A daily edition keeps showing the current weekly and monthly files. It does not need a new copy of them.
 
 ## How the pages fit together
 
@@ -44,7 +44,7 @@ The action does not write the edition. An editor adds one file, then commits or 
 1. Copy `content/editions/2026-12-02.json` to `content/editions/YYYY-MM-DD.json`. The date in the filename is the issue date. December 3, 2026 is `content/editions/2026-12-03.json`.
 2. Set `issue` to the next whole number. Issue 1 is 2026-12-02, so the next edition is `2`.
 3. Replace the fields in the file. Every story, deal, place, and pick needs its own `https` source link.
-4. On Mondays, replace `content/recipe-of-the-week.json` and `content/picture-of-the-week.json` when those change, and add that week's Grow Tips file under `content/grow/`. Leave a weekly file alone and the current one stays on the site. Culture columns land whenever the desk files one. Strain of the Month changes in its own monthly commit.
+4. On Mondays, replace `content/recipe-of-the-week.json` and `content/picture-of-the-week.json` when those change. On Wednesdays, add that week's Grow Tips file under `content/grow/`. The byline is `SNN Grow Desk`. Leave a weekly file alone and the current one stays on the site. Culture columns land whenever the desk files one. Strain of the Month changes in its own monthly commit.
 5. Open a pull request, or commit straight to `main`. A pull request runs the same build and does not publish. Merging into `main` publishes. The homepage becomes the new edition. The previous one stays at `/editions/YYYY-MM-DD/`.
 
 If the file is wrong, the build stops and names the file and field. Fix that and push again.
@@ -128,7 +128,7 @@ A file whose name starts with `_`, or that sets `"publish": false`, is a draft. 
 
 ## Grow Tips
 
-`content/grow/YYYY-MM-DD-slug.json` uses the same fields as a culture column. `byline` must be exactly `SNN Grow Desk`. Publish one a week. Frame it for adults 21 and older, tell readers to check state and local law, and remember California allows adults 21+ to grow up to six plants at home. No medical claims. The same draft rule applies. `content/grow/_2026-12-02-placeholder.json` is the unpublished template. The first real column is not in the repo yet.
+`content/grow/YYYY-MM-DD-slug.json` uses the same fields as a culture column. `byline` must be exactly `SNN Grow Desk`. Publish one each Wednesday. The first column is dated 2026-12-03. Frame it for adults 21 and older, tell readers to check state and local law, and remember California allows adults 21+ to grow up to six plants at home. No medical claims. The same draft rule applies. `content/grow/_2026-12-02-placeholder.json` is the unpublished template. The first real column is not in the repo yet.
 
 `/grow/` also has Submit your grow: a photo, strain name, indoor or outdoor, medium, week, grow details, credit name, city, a 21+ checkbox, a permission checkbox, and a honeypot. The form posts to `submitEndpoint` with a hidden `kind` of `grow`. The photo form posts `kind` of `photo`.
 
@@ -204,11 +204,11 @@ The "Submit your shot" box is part of the page template, not the weekly file. Th
 
 ## What stays on every page
 
-The 21+ gate, the disclaimer at the top, and the footer are in `scripts/build.js` and `scripts/partials/`. They are not fields in the edition file, so an edition edit cannot drop them. The footer mail link is snn@burnschronikstudios.com. Pages do not load trackers, analytics, remote fonts, remote images, or remote scripts. Source links are ordinary links a reader chooses to open.
+The 21+ gate, the disclaimer at the top, and the footer are in `scripts/build.js` and `scripts/partials/`. They are not fields in the edition file, so an edition edit cannot drop them. The footer mail link is snn@burnschronikstudios.com. Pages do not load remote fonts or remote images. Source links are ordinary links a reader chooses to open. Every page, including future editions, loads one script just before `</body>`: Cloudflare Web Analytics, the free cookieless beacon. The footer and the About page say so. There is no content-security-policy meta tag. This repo does not change burnschronikstudios.com or `app-ads.txt`.
 
 ## Photo submissions
 
-The Picture of the Week button opens an on-page form: choose a photo, preview it, optional name, city, and caption, and two required checkboxes. Submit your grow, on `/grow/`, uses the same upload path and adds strain, indoor or outdoor, medium, week, and grow details. The browser shrinks large images before upload. `submitEndpoint` in `content/site.json` is the POST URL (`https://snn-submit.burnschronik.workers.dev`). A failed upload falls back to a prefilled email to snn@burnschronikstudios.com. There is no third-party script and no analytics.
+The Picture of the Week button opens an on-page form: choose a photo, preview it, optional name, city, and caption, and two required checkboxes. Submit your grow, on `/grow/`, uses the same upload path and adds strain, indoor or outdoor, medium, week, and grow details. The browser shrinks large images before upload. `submitEndpoint` in `content/site.json` is the POST URL (`https://snn-submit.burnschronik.workers.dev`). A failed upload falls back to a prefilled email to snn@burnschronikstudios.com. The form does not add its own script. Visit counts use the sitewide Cloudflare beacon.
 
 The Worker lives in `worker/` and is not deployed from this repo's GitHub Action. The copy in this repo now sets the email subject from the form's `kind` field: `SNN Picture of the Week` or `SNN Submit Your Grow`. A missing or unknown `kind` stays `SNN Picture of the Week`, so the Worker that is already live keeps accepting photo posts. **That live Worker still needs a redeploy before grow emails use the new subject and the extra fields.** Do not assume a push to `main` redeploys it.
 
@@ -234,4 +234,4 @@ Every build rewrites `sitemap.xml`, `robots.txt`, and `feed.xml` from the files 
 
 Page titles, descriptions, and canonical URLs are per page. The homepage canonical is `/`. An edition's canonical is `/editions/YYYY-MM-DD/`. Open Graph and Twitter card tags stay on every page, using `images/og.png`. The homepage also carries Organization and WebSite structured data. News stories and culture or grow columns carry NewsArticle structured data. The author is the organization named on the byline: `SNN`, `SNN Culture Desk`, or `SNN Grow Desk`. The publisher is BurnsChronik Studios.
 
-`/about/` states who publishes SNN, the corrections address snn@burnschronikstudios.com, and the editorial rules: sources linked, deals dated, adults 21+, no medical claims. News stories show a By SNN line and the edition date. Columns show the desk byline and the column date. The 21+ notice stays on every page. None of this adds an analytics or tracking script.
+`/about/` states who publishes SNN, the corrections address snn@burnschronikstudios.com, and the editorial rules: sources linked, deals dated, adults 21+, no medical claims. News stories show a By SNN line and the edition date. Columns show the desk byline and the column date. The 21+ notice stays on every page. Visit counts use Cloudflare Web Analytics, which sets no cookie and does not follow a reader from site to site.
