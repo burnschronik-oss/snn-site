@@ -431,6 +431,63 @@ function xIntent(url, text) {
   return "https://twitter.com/intent/tweet?url=" + encodeURIComponent(url) + "&text=" + encodeURIComponent(text);
 }
 
+function plain(text) {
+  return String(text || "").replace(/\*([^*]+)\*/g, "$1").replace(/\s+/g, " ").trim();
+}
+
+function clip(text, max = 220) {
+  const clean = plain(text);
+  if (clean.length <= max) return clean;
+  return clean.slice(0, max - 1).replace(/\s+\S*$/, "") + "…";
+}
+
+function nthSunday(year, monthIndex, n) {
+  const first = new Date(Date.UTC(year, monthIndex, 1));
+  return 1 + ((7 - first.getUTCDay()) % 7) + (n - 1) * 7;
+}
+
+function pacificOffset(iso) {
+  const [year, month, day] = iso.split("-").map(Number);
+  const start = nthSunday(year, 2, 2);
+  const end = nthSunday(year, 10, 1);
+  const dst = (month > 3 && month < 11) || (month === 3 && day >= start) || (month === 11 && day < end);
+  return dst ? "-07:00" : "-08:00";
+}
+
+function publishedStamp(iso) {
+  return `${iso}T08:00:00${pacificOffset(iso)}`;
+}
+
+function rfc822(iso) {
+  return new Date(publishedStamp(iso)).toUTCString();
+}
+
+function xmlEscape(value) {
+  return String(value).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+
+function jsonLdScript(data) {
+  return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>`;
+}
+
+function newsArticleLd({ headline, description, url, date, author }) {
+  return {
+    "@type": "NewsArticle",
+    headline,
+    description: clip(description),
+    datePublished: publishedStamp(date),
+    dateModified: publishedStamp(date),
+    author: { "@type": "Organization", name: author },
+    publisher: {
+      "@type": "Organization",
+      name: "BurnsChronik Studios",
+      logo: { "@type": "ImageObject", url: `${ORIGIN}/images/og.png` },
+    },
+    mainEntityOfPage: url,
+    image: [`${ORIGIN}/images/og.png`],
+  };
+}
+
 function loadColumns(folder, byline, includeDrafts) {
   const dir = path.join(ROOT, "content", folder);
   if (!fs.existsSync(dir)) return [];
@@ -574,13 +631,17 @@ function renderClock(clock) {
       </div>`;
 }
 
-function renderStory(storyItem, isLead) {
+function renderStory(storyItem, isLead, desk) {
   const clock = isLead ? renderClock(storyItem.clock) : "";
   const extra = alsoHtml(storyItem.also, { lead: isLead });
   const idAttr = storyItem.id ? ` id="${esc(storyItem.id)}"` : "";
+  const byline = desk
+    ? `<p class="byline">By ${esc(desk.name)} · <time datetime="${esc(desk.date)}">${esc(desk.dateDisplay)}</time></p>`
+    : "";
   return `<article class="${isLead ? "story big" : "card story"}"${idAttr}>
         <span class="cat ${esc(storyItem.categoryClass)}">${esc(storyItem.category)}</span>
         <p class="meta"><b>${esc(storyItem.source)}</b> · ${esc(storyItem.published)}</p>
+        ${byline}
         <h3>${inline(storyItem.headline)}</h3>
         ${paragraphs(storyItem.body)}
         ${extLink(storyItem.link.href, storyItem.link.label, "src")}
@@ -899,6 +960,7 @@ function renderNav(prefix, { showArchive }) {
     ["strains/", "Strains"],
     ["recipes/", "Recipes"],
     ["photos/", "Photos"],
+    ["about/", "About"],
   ];
   const links = sections.map(([path, label]) => `<a href="${esc((prefix || "") + (path || (prefix ? "" : "./")))}">${label}</a>`);
   if (showArchive) links.push(`<a href="${esc(prefix + "archive/")}">Archive</a>`);
@@ -935,7 +997,7 @@ function renderFront(edition, { prefix, potw, strain, recipe, culture, grow }) {
   return `${partial("notice.html")}
   ${shareLink(prefix, `/editions/${edition.date}/`, `SNN · Issue ${pad(edition.issue)} · ${edition.dateShort}`)}
   <section class="front-lead" aria-label="Lead story">
-    ${renderStory(top.lead, true)}
+    ${renderStory(top.lead, true, { name: "SNN", date: edition.date, dateDisplay: edition.dateDisplay })}
   </section>
   <section class="hed-grid" aria-label="More headlines">
       ${heds}
@@ -964,7 +1026,7 @@ function renderTicker(items, prefix) {
 </div>`;
 }
 
-function renderDocument({ title, description, canonicalPath, prefix, topLeft, main, showArchive, archivePage, fine }) {
+function renderDocument({ title, description, canonicalPath, prefix, topLeft, main, showArchive, archivePage, fine, jsonLd, ogType }) {
   const homeHref = prefix || "./";
   const logo = `<svg class="logo" viewBox="0 0 296 76" role="img" aria-label="SNN – Stoner News Network"><use href="#snn-logo"/></svg>`;
   return `<!doctype html>
@@ -979,11 +1041,13 @@ function renderDocument({ title, description, canonicalPath, prefix, topLeft, ma
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${esc(ORIGIN + canonicalPath)}">
 <meta property="og:image" content="${esc(ORIGIN + "/images/og.png")}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="${esc(ogType || "website")}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(description)}">
 <meta name="twitter:image" content="${esc(ORIGIN + "/images/og.png")}">
+<link rel="alternate" type="application/rss+xml" title="SNN" href="${esc((prefix || "") + "feed.xml")}">
+${jsonLd || ""}
 <link rel="stylesheet" href="${esc(prefix)}css/style.css">
 <noscript><style>#gate{display:none}</style></noscript>
 </head>
@@ -1017,7 +1081,7 @@ ${partial("sprite.html")}
 ${main}
 <footer>
   <div class="wrap">
-    ${partial("footer-cols.html").replace("{{ABOUT}}", SITE.aboutHtml)}
+    ${partial("footer-cols.html").replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/"))}
     <p class="fine">${esc(fine)}</p>
   </div>
 </footer>
@@ -1034,7 +1098,36 @@ ${partial("nav.js.html")}
 function renderEditionPage(edition, ctx) {
   const { prefix, canonicalPath, showArchive } = ctx;
   const number = pad(edition.issue);
-  const title = `SNN — Stoner News Network · Issue No. ${number} · ${edition.dateShort}`;
+  const isHome = canonicalPath === "/";
+  const title = isHome
+    ? "SNN — Stoner News Network"
+    : `SNN — Stoner News Network · Issue No. ${number} · ${edition.dateShort}`;
+  const description = isHome
+    ? SITE.meta
+    : clip(`${edition.topStories.lead.headline}. ${edition.topStories.lead.body.split("\n")[0]}`);
+  const jsonLd = isHome
+    ? jsonLdScript({
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": `${ORIGIN}/#publisher`,
+          name: "BurnsChronik Studios",
+          url: `${ORIGIN}/`,
+          email: "snn@burnschronikstudios.com",
+          logo: { "@type": "ImageObject", url: `${ORIGIN}/images/og.png` },
+        },
+        {
+          "@type": "WebSite",
+          "@id": `${ORIGIN}/#website`,
+          name: "Stoner News Network",
+          alternateName: "SNN",
+          url: `${ORIGIN}/`,
+          publisher: { "@id": `${ORIGIN}/#publisher` },
+        },
+      ],
+    })
+    : "";
   const topLeft = `<span><strong>${esc(edition.weekday)}, ${esc(edition.dateDisplay)}</strong> · Issue No. ${number} · Reporting from ${esc(edition.location)}</span>`;
   const main = `${renderTicker(edition.ticker, prefix)}
 <main id="top" class="wrap">
@@ -1043,7 +1136,7 @@ function renderEditionPage(edition, ctx) {
   const fine = `Issue No. ${number} · ${edition.dateDisplay}. No trackers, no analytics, no external requests. Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. Wordmark is an original SNN design.`;
   return renderDocument({
     title,
-    description: SITE.meta,
+    description,
     canonicalPath,
     prefix,
     topLeft,
@@ -1051,6 +1144,7 @@ function renderEditionPage(edition, ctx) {
     showArchive,
     archivePage: false,
     fine,
+    jsonLd,
   });
 }
 
@@ -1099,7 +1193,7 @@ function walk(dir) {
   return out;
 }
 
-function pageShell(title, description, canonicalPath, prefix, body, showArchive) {
+function pageShell(title, description, canonicalPath, prefix, body, showArchive, jsonLd, ogType) {
   return renderDocument({
     title,
     description,
@@ -1110,6 +1204,8 @@ function pageShell(title, description, canonicalPath, prefix, body, showArchive)
     showArchive,
     archivePage: false,
     fine: "No trackers, no analytics, no external requests. Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. Wordmark is an original SNN design.",
+    jsonLd,
+    ogType,
   });
 }
 
@@ -1120,7 +1216,7 @@ function renderNewsPage(editions, prefix) {
       return Object.assign({}, story, { id: `${edition.date}-${story.id || storyIndex}`, clock: undefined });
     });
     return `<section class="sec"><div class="sec-h"><h2>${esc(edition.dateDisplay)}</h2><p>Issue No. ${pad(edition.issue)}</p></div>
-      ${stories.map((story, storyIndex) => renderStory(story, index === 0 && storyIndex === 0)).join("\n")}
+      ${stories.map((story, storyIndex) => renderStory(story, index === 0 && storyIndex === 0, { name: "SNN", date: edition.date, dateDisplay: edition.dateDisplay })).join("\n")}
     </section>`;
   }).join("\n");
   return `<main id="top" class="wrap"><section class="sec" id="news"><div class="sec-h"><h2>News</h2><p>Top stories from every edition, newest first.</p></div></section>${shareLink(prefix, "/news/", "SNN News")}${blocks}</main>`;
@@ -1152,10 +1248,10 @@ function renderArticle(article, prefix) {
     : "";
   const tags = article.tags.map((tag) => `<span>${esc(tag)}</span>`).join(" ");
   return `<main id="top" class="wrap"><article class="column">
-    <p class="week">${esc(formatLong(article.date))}</p>
+    <p class="week"><time datetime="${esc(article.date)}">${esc(formatLong(article.date))}</time></p>
     <h2>${esc(article.title)}</h2>
     <p class="dek">${esc(article.dek)}</p>
-    <p class="byline">${esc(article.byline)}</p>
+    <p class="byline">By ${esc(article.byline)}</p>
     ${shareLink(prefix, article.path, article.title)}
     ${paragraphs}
     <p class="tags">${tags}</p>
@@ -1195,6 +1291,138 @@ function renderGrowForm() {
   </section>`;
 }
 
+function newsStoryId(edition, story, storyIndex, isLatest) {
+  if (isLatest) return story.id || "story";
+  return `${edition.date}-${story.id || storyIndex}`;
+}
+
+function newsArticlesLd(editions) {
+  const graph = [];
+  editions.forEach((edition, index) => {
+    const stories = [edition.topStories.lead, ...edition.topStories.secondary, ...edition.topStories.more];
+    stories.forEach((story, storyIndex) => {
+      const id = newsStoryId(edition, story, storyIndex, index === 0);
+      graph.push(newsArticleLd({
+        headline: story.headline,
+        description: story.body.split("\n")[0],
+        url: `${ORIGIN}/news/#${id}`,
+        date: edition.date,
+        author: "SNN",
+      }));
+    });
+  });
+  return jsonLdScript({ "@context": "https://schema.org", "@graph": graph.slice(0, 30) });
+}
+
+function columnArticleLd(article) {
+  return jsonLdScript({
+    "@context": "https://schema.org",
+    ...newsArticleLd({
+      headline: article.title,
+      description: article.dek,
+      url: `${ORIGIN}${article.path}`,
+      date: article.date,
+      author: article.byline,
+    }),
+  });
+}
+
+function renderAbout(prefix) {
+  return `<main id="top" class="wrap"><article class="column">
+    <h2>About SNN</h2>
+    <p class="dek">Stoner News Network is published by BurnsChronik Studios in Temecula, California, for adults 21 and older.</p>
+    <p>Email <a href="mailto:snn@burnschronikstudios.com">snn@burnschronikstudios.com</a> for a correction, a tip, or a question. A person reads it.</p>
+    <h3>Editorial standards</h3>
+    <ul>
+      <li>News summaries are original and link to the source they came from. The source line keeps that publication's date. The SNN byline date is the edition date.</li>
+      <li>Deals are checked and dated. Prices and availability change, so verify them with the retailer. SNN does not sell cannabis and does not take payment for a deal listing.</li>
+      <li>Adults 21 and older only. The age notice stays on every page.</li>
+      <li>No medical claims. Nothing on SNN is medical advice or a recommendation to use cannabis.</li>
+      <li>Culture columns run under the byline SNN Culture Desk. Grow Tips run under SNN Grow Desk. SNN does not invent a person's name for a byline.</li>
+    </ul>
+    ${shareLink(prefix, "/about/", "About SNN")}
+  </article></main>`;
+}
+
+function feedItems(editions, culture, grow) {
+  const items = [];
+  editions.forEach((edition, index) => {
+    const stories = [edition.topStories.lead, ...edition.topStories.secondary, ...edition.topStories.more];
+    stories.forEach((story, storyIndex) => {
+      const id = newsStoryId(edition, story, storyIndex, index === 0);
+      items.push({
+        title: story.headline,
+        link: `${ORIGIN}/news/#${id}`,
+        date: edition.date,
+        description: story.body.split("\n")[0],
+        author: "SNN",
+      });
+    });
+  });
+  for (const article of [...culture, ...grow]) {
+    items.push({
+      title: article.title,
+      link: `${ORIGIN}${article.path}`,
+      date: article.date,
+      description: article.dek,
+      author: article.byline,
+    });
+  }
+  items.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  return items.slice(0, 30);
+}
+
+function renderFeed(items) {
+  const rows = items.map((item) => `    <item>
+      <title>${xmlEscape(item.title)}</title>
+      <link>${xmlEscape(item.link)}</link>
+      <guid isPermaLink="true">${xmlEscape(item.link)}</guid>
+      <pubDate>${rfc822(item.date)}</pubDate>
+      <description>${xmlEscape(plain(item.description))}</description>
+      <dc:creator>${xmlEscape(item.author)}</dc:creator>
+    </item>`).join("\n");
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Stoner News Network</title>
+    <link>${ORIGIN}/</link>
+    <description>${xmlEscape(SITE.meta)}</description>
+    <language>en-us</language>
+    <lastBuildDate>${rfc822(items[0] ? items[0].date : "2026-12-02")}</lastBuildDate>
+${rows}
+  </channel>
+</rss>
+`;
+}
+
+function sitemapEntries({ editions, culture, grow, strain, recipe, potw, showArchive }) {
+  const latest = editions[0].date;
+  const columnDate = (articles) => (articles[0] ? articles[0].date : latest);
+  const strainDate = `${strain.month}-01` > latest ? `${strain.month}-01` : latest;
+  const entries = [
+    ["/", latest],
+    ["/news/", latest],
+    ["/deals/", latest],
+    ["/munchies/", latest],
+    ["/culture/", columnDate(culture)],
+    ["/grow/", columnDate(grow)],
+    ["/strains/", strainDate],
+    ["/recipes/", recipe.weekOf],
+    ["/photos/", potw.weekOf],
+    ["/about/", latest],
+  ];
+  for (const edition of editions) entries.push([`/editions/${edition.date}/`, edition.date]);
+  for (const article of culture) entries.push([article.path, article.date]);
+  for (const article of grow) entries.push([article.path, article.date]);
+  if (showArchive) entries.push(["/archive/", latest]);
+  return entries;
+}
+
+function renderSitemap(entries) {
+  const rows = entries.map(([url, lastmod]) => `  <url><loc>${xmlEscape(ORIGIN + url)}</loc><lastmod>${lastmod}</lastmod></url>`).join("\n");
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rows}\n</urlset>\n`;
+}
+
 function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], outDir }) {
   fs.rmSync(outDir, { recursive: true, force: true });
   fs.mkdirSync(outDir, { recursive: true });
@@ -1203,7 +1431,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], ou
 
   fs.writeFileSync(path.join(outDir, "index.html"), renderEditionPage(latest, {
     prefix: "",
-    canonicalPath: `/editions/${latest.date}/`,
+    canonicalPath: "/",
     showArchive,
     potw,
     strain,
@@ -1228,25 +1456,28 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], ou
   }
 
   const sectionPrefix = "../";
-  const writeSection = (slug, title, description, body) => {
+  const writeSection = (slug, title, description, body, jsonLd, ogType) => {
     const dir = path.join(outDir, slug);
     fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join(dir, "index.html"), pageShell(title, description, `/${slug}/`, sectionPrefix, body, showArchive));
+    fs.writeFileSync(path.join(dir, "index.html"), pageShell(title, description, `/${slug}/`, sectionPrefix, body, showArchive, jsonLd, ogType));
   };
-  writeSection("news", "SNN News", "Top stories from every SNN edition.", renderNewsPage(editions, sectionPrefix));
-  writeSection("deals", "SNN SoCal Deals", "Licensed California retail deals, newest edition first.", renderDealsPage(editions, sectionPrefix));
-  writeSection("munchies", "SNN Munchies", "Food day and snack stops, newest edition first.", renderMunchiesPage(editions, sectionPrefix));
-  writeSection("culture", "SNN Culture", "Columns from the SNN Culture Desk.", renderColumnIndex(culture, "culture", "Culture", "Long reads from the SNN Culture Desk.", sectionPrefix));
-  writeSection("strains", "SNN Strains", strain.strain, `<main id="top" class="wrap">${shareLink(sectionPrefix, "/strains/", "SNN Strains")}${renderStrain(strain, sectionPrefix)}${editions.map((edition, index) => `<section class="sec"><div class="sec-h"><h2>Picks · ${esc(edition.dateDisplay)}</h2></div>${renderPicks(edition, index === 0 ? "picks" : `picks-${edition.date}`)}</section>`).join("")}</main>`);
-  writeSection("recipes", "SNN Recipes", recipe.title, `<main id="top" class="wrap">${shareLink(sectionPrefix, "/recipes/", recipe.title)}${renderRecipe(recipe)}</main>`);
-  writeSection("photos", "SNN Photos", potw.title, `<main id="top" class="wrap">${shareLink(sectionPrefix, "/photos/", "SNN Picture of the Week")}${renderPicture(potw, sectionPrefix)}</main>`);
+  const leadLine = latest.topStories.lead.headline;
+  writeSection("news", "SNN News", clip(`SNN news, newest first. Latest: ${leadLine}`), renderNewsPage(editions, sectionPrefix), newsArticlesLd(editions));
+  writeSection("deals", "SNN SoCal Deals", clip(`Licensed California retail deals checked ${latest.dateDisplay}. The closest shops to Temecula are in Vista and Wildomar.`), renderDealsPage(editions, sectionPrefix));
+  writeSection("munchies", "SNN Munchies", clip(`National Food Day and snack stops for ${latest.dateDisplay}. Adults 21+.`), renderMunchiesPage(editions, sectionPrefix));
+  writeSection("culture", "SNN Culture", culture[0] ? clip(culture[0].dek) : "Culture columns from the SNN Culture Desk. No column is filed yet.", renderColumnIndex(culture, "culture", "Culture", "Long reads from the SNN Culture Desk.", sectionPrefix));
+  writeSection("strains", `SNN Strains · ${strain.strain}`, clip(`${strain.strain} is Strain of the Month. ${strain.blurb}`), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/strains/", "SNN Strains")}${renderStrain(strain, sectionPrefix)}${editions.map((edition, index) => `<section class="sec"><div class="sec-h"><h2>Picks · ${esc(edition.dateDisplay)}</h2></div>${renderPicks(edition, index === 0 ? "picks" : `picks-${edition.date}`)}</section>`).join("")}</main>`);
+  writeSection("recipes", `SNN Recipes · ${recipe.title}`, clip(recipe.intro), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/recipes/", recipe.title)}${renderRecipe(recipe)}</main>`);
+  writeSection("photos", `SNN Photos · ${potw.title}`, clip(potw.caption), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/photos/", "SNN Picture of the Week")}${renderPicture(potw, sectionPrefix)}</main>`);
   const growIndex = renderColumnIndex(grow, "grow", "Grow", "Weekly home-grow notes from the SNN Grow Desk. Adults 21+ only. Check your state and local law. California allows adults 21+ to grow up to six plants.", sectionPrefix);
-  writeSection("grow", "SNN Grow", "Grow tips for adults 21+.", growIndex.replace("</main>", `${renderGrowForm()}</main>`));
+  writeSection("grow", "SNN Grow", grow[0] ? clip(grow[0].dek) : "Weekly Grow Tips from the SNN Grow Desk for adults 21+. Nothing is filed yet.", growIndex.replace("</main>", `${renderGrowForm()}</main>`));
+  writeSection("about", "About SNN", "Who publishes Stoner News Network, how to reach the desk, and the rules: sources linked, deals dated, adults 21+, no medical claims.", renderAbout(sectionPrefix));
   for (const article of [...culture, ...grow]) {
     const folder = article.path.startsWith("/grow/") ? "grow" : "culture";
+    const sectionName = folder === "grow" ? "SNN Grow" : "SNN Culture";
     const dir = path.join(outDir, folder, article.slug);
     fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join(dir, "index.html"), pageShell(article.title, article.dek, article.path, "../../", renderArticle(article, "../../"), showArchive));
+    fs.writeFileSync(path.join(dir, "index.html"), pageShell(`${sectionName} · ${article.title}`, article.dek, article.path, "../../", renderArticle(article, "../../"), showArchive, columnArticleLd(article), "article"));
   }
 
   if (showArchive) {
@@ -1270,10 +1501,9 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], ou
   fs.writeFileSync(path.join(outDir, "CNAME"), "snn.burnschronikstudios.com\n");
   fs.writeFileSync(path.join(outDir, ".nojekyll"), "");
   fs.writeFileSync(path.join(outDir, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);
-  const urls = ["/", "/news/", "/deals/", "/munchies/", "/culture/", "/grow/", "/strains/", "/recipes/", "/photos/", ...editions.map((edition) => `/editions/${edition.date}/`), ...culture.map((article) => article.path), ...grow.map((article) => article.path)];
-  if (showArchive) urls.push("/archive/");
-  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((url) => `  <url><loc>${ORIGIN}${url}</loc></url>`).join("\n")}\n</urlset>\n`;
-  fs.writeFileSync(path.join(outDir, "sitemap.xml"), sitemap);
+  const entries = sitemapEntries({ editions, culture, grow, strain, recipe, potw, showArchive });
+  fs.writeFileSync(path.join(outDir, "sitemap.xml"), renderSitemap(entries));
+  fs.writeFileSync(path.join(outDir, "feed.xml"), renderFeed(feedItems(editions, culture, grow)));
 
   assertOutput(outDir, editions, potw);
   return outDir;
@@ -1314,8 +1544,27 @@ function assertOutput(outDir, editions, potw) {
     if (!target.startsWith(outDir + path.sep) || !fs.existsSync(target)) fail(`css references a missing file: ${raw}`);
   }
 
+  const sitemap = fs.readFileSync(path.join(outDir, "sitemap.xml"), "utf8");
+  if (!sitemap.includes("<lastmod>")) fail("sitemap.xml is missing lastmod");
+  for (const loc of ["/about/", "/recipes/", "/strains/", "/news/", `/editions/${editions[0].date}/`]) {
+    if (!sitemap.includes(`${ORIGIN}${loc}`)) fail(`sitemap.xml is missing ${loc}`);
+  }
+  const feed = fs.readFileSync(path.join(outDir, "feed.xml"), "utf8");
+  if (!feed.includes("<item>") || !feed.includes(editions[0].topStories.lead.headline)) fail("feed.xml is missing the latest story");
+  if (feed.includes("PLACEHOLDER")) fail("feed.xml includes an unpublished placeholder");
   const home = fs.readFileSync(path.join(outDir, "index.html"), "utf8");
   if (!home.includes(esc(editions[0].topStories.lead.headline))) fail("Homepage is not the latest edition");
+  if (!home.includes(`rel="canonical" href="${ORIGIN}/"`)) fail("Homepage canonical is not /");
+  if (!home.includes('"@type":"WebSite"') && !home.includes('"@type": "WebSite"')) fail("Homepage is missing WebSite JSON-LD");
+  if (!home.includes("application/rss+xml")) fail("Homepage is missing the feed link");
+  const about = fs.readFileSync(path.join(outDir, "about", "index.html"), "utf8");
+  if (!about.includes("No medical claims")) fail("About page is missing the medical-claims rule");
+  if (!about.includes("mailto:snn@burnschronikstudios.com")) fail("About page is missing the desk email");
+  const editionHtml = fs.readFileSync(path.join(outDir, "editions", editions[0].date, "index.html"), "utf8");
+  const titleOf = (html) => (html.match(/<title>([^<]*)<\/title>/) || [])[1];
+  if (!titleOf(home) || titleOf(home) === titleOf(editionHtml)) fail("Homepage and edition titles are not unique");
+  const newsHtml = fs.readFileSync(path.join(outDir, "news", "index.html"), "utf8");
+  if (!newsHtml.includes("By SNN")) fail("News stories are missing the SNN byline");
   if (!home.includes("Picture of the Week")) fail("Homepage is missing Picture of the Week");
   if (!home.includes("every day by 8 AM Pacific")) fail("Homepage is not on the daily schedule");
   const photosPage = fs.readFileSync(path.join(outDir, "photos", "index.html"), "utf8");
