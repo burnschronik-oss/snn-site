@@ -29,6 +29,7 @@ The front page is the tabloid: one lead story, a secondary row, a Latest river, 
 | `/` | Lead story, secondary row, Latest river, then Deals, Munchies, Food Day, Picks, Picture of the Week, Recipe, Strain, Grow, and Culture | `content/stories/` plus the latest edition's daily modules |
 | `/news/YYYY/MM/DD/slug/` | One story: headline, dek, summary, source, date, section, share, and NewsArticle data | `content/stories/YYYY-MM-DD-slug.json` |
 | `/news/` | Every story, newest first | `content/stories/` |
+| `/pop-culture/` | Stories tagged Pop Culture (`categoryClass` `pop`), newest first | `content/stories/` |
 | `/editions/YYYY-MM-DD/` | That day's roundup. The URL stays up after newer stories land | `content/editions/YYYY-MM-DD.json` and the stories dated that day |
 | `/deals/` | SoCal Deals, including shops closest to Temecula | each edition's `deals` |
 | `/munchies/` | National Food Day and the munchies list | each edition's `foodDay` and `munchies` |
@@ -43,7 +44,7 @@ The front page is the tabloid: one lead story, a secondary row, a Latest river, 
 
 Add stories. Do not delete old story files. The front page puts the newest ones on top and leaves the rest in the Latest river and on `/news/`.
 
-1. Add `content/stories/YYYY-MM-DD-slug.json`. The date is the day SNN publishes it. `slug` is lowercase words separated by hyphens, and it has to match the filename. Required fields: `date`, `slug`, `category` (the section tag), `categoryClass` (`fed`, `state`, `biz`, `sci`, or `cult`), `source`, `published` (the source's own date line), `headline`, `dek`, `body` (the original summary), and `link` (`href` and `label`, both `https`). Optional: `lead` (`true` on the one story that should be the big lead; if none is flagged, the newest story is the lead), `position` (order within the same day, low numbers first), `updated` (`YYYY-MM-DD`, shown as Updated), `also`, and `clock` (the countdown block, same shape as the Dec. 11 hemp story).
+1. Add `content/stories/YYYY-MM-DD-slug.json`. The date is the day SNN publishes it. `slug` is lowercase words separated by hyphens, and it has to match the filename. Required fields: `date`, `slug`, `category` (the section tag), `categoryClass` (`fed`, `state`, `biz`, `sci`, `cult`, or `pop`), `source`, `published` (the source's own date line), `headline`, `dek`, `body` (the original summary), and `link` (`href` and `label`, both `https`). Optional: `lead` (`true` on the one story that should be the big lead; if none is flagged, the newest story is the lead), `position` (order within the same day, low numbers first), `updated` (`YYYY-MM-DD`, shown as Updated), `also`, and `clock` (the countdown block, same shape as the Dec. 11 hemp story).
 2. To make that story the lead, set `"lead": true` on it. Take `"lead": true` off the previous lead when you want a different one on top. Leaving it set keeps that story as the lead until a newer flagged story exists.
 3. Refresh the daily modules in the latest `content/editions/YYYY-MM-DD.json`: `deals`, `foodDay`, `munchies`, and `picks`. Keep each deal's `checked` line. When an offer has a known end date, set `expiresOn` to `YYYY-MM-DD`. The current deals page drops a deal once that date is in the past. Prose in `expires` can stay for the reader. If you do not know an end date, leave `expiresOn` off and the deal stays up.
 4. On Mondays, replace `content/recipe-of-the-week.json` and `content/picture-of-the-week.json` when those change. On Wednesdays, add that week's Grow Tips file under `content/grow/`. The byline is `SNN Grow Desk`. Leave a weekly file alone and the current one stays on the site. Culture columns land whenever the desk files one. Strain of the Month changes in its own monthly commit.
@@ -77,7 +78,7 @@ Open `http://127.0.0.1:8080/` and `http://127.0.0.1:8080/editions/YYYY-MM-DD/`.
 | Field | What it is |
 | --- | --- |
 | `category` | Chip label, such as `Federal law · Hemp` |
-| `categoryClass` | One of `fed`, `state`, `biz`, `sci`, `cult` |
+| `categoryClass` | One of `fed`, `state`, `biz`, `sci`, `cult`, `pop`. Use `pop` and the category `Pop Culture` for mainstream shows, movies, music, and on-the-record celebrity news. Those stories also list on `/pop-culture/`. |
 | `source` | Publication name, shown in bold |
 | `published` | The rest of that byline, copied from the source. Issue 1 uses `Published Dec. 1, 2026` or, for the Glass House release, `Dec. 1, 2026` |
 | `headline` | Story title |
