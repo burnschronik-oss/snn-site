@@ -1,6 +1,6 @@
-# SNN photo submissions
+# The Stoner Post submissions
 
-A free-plan Cloudflare Worker. It accepts one photo from https://snn.burnschronikstudios.com and emails it to burnschronik@gmail.com through Email Routing. No R2, no KV, no paid features.
+A free-plan Cloudflare Worker. It accepts a submission from https://thestonerpost.com (and, during the move, https://snn.burnschronikstudios.com) and emails it to burnschronik@gmail.com through Email Routing. No R2, no KV, no paid features. The public endpoint stays https://snn-submit.burnschronik.workers.dev.
 
 ## Deploy
 

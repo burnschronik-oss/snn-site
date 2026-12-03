@@ -54,7 +54,7 @@
     }
     function mailtoHref(){
       var kind = (form.kind && form.kind.value) || "photo";
-      var subject = kind === "grow" ? "SNN Submit Your Grow" : kind === "review" ? "SNN Review Submission" : "SNN Picture of the Week";
+      var subject = kind === "grow" ? "The Stoner Post Submit Your Grow" : kind === "review" ? "The Stoner Post Review Submission" : "The Stoner Post Picture of the Week";
       var body = [
         "Name / credit: " + ((form.credit && form.credit.value) || ""),
         "Email: " + ((form.email && form.email.value) || ""),
@@ -69,11 +69,11 @@
         "Strain: " + ((form.strain && form.strain.value) || ""),
         "Caption: " + ((form.caption && form.caption.value) || ""),
         "",
-        "I'm 21+, and SNN can publish this with credit. A submission is not a promise of a review.",
+        "I'm 21+, and The Stoner Post can publish this with credit. A submission is not a promise of a review.",
         "",
         "Please attach a photo in your email app if you have one."
       ].join("\n");
-      return "mailto:snn@burnschronikstudios.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+      return "mailto:tips@thestonerpost.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     }
     form.addEventListener("submit", async function(event){
       event.preventDefault();

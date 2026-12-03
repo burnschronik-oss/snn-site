@@ -2,15 +2,15 @@
   "publish": false,
   "title": "PLACEHOLDER — Culture column template",
   "dek": "This file is a template. The build skips it. Replace it with a real column before you remove the leading underscore.",
-  "byline": "SNN Culture Desk",
+  "byline": "The Stoner Post Culture Desk",
   "date": "2026-12-02",
   "slug": "placeholder",
   "tags": ["template"],
   "body": [
-    "PLACEHOLDER. Do not publish this file. Copy it to content/culture/YYYY-MM-DD-your-slug.json, set publish to true or delete that field, and write the column under the byline SNN Culture Desk.",
-    "Paragraphs can include a source link like [SNN](https://snn.burnschronikstudios.com/) and *italics*. Do not invent a human byline."
+    "PLACEHOLDER. Do not publish this file. Copy it to content/culture/YYYY-MM-DD-your-slug.json, set publish to true or delete that field, and write the column under the byline The Stoner Post Culture Desk.",
+    "Paragraphs can include a source link like [The Stoner Post](https://thestonerpost.com/) and *italics*. Do not invent a human byline."
   ],
   "sources": [
-    { "href": "https://snn.burnschronikstudios.com/", "label": "Stoner News Network" }
+    { "href": "https://thestonerpost.com/", "label": "The Stoner Post" }
   ]
 }
