@@ -1,0 +1,62 @@
+{
+  "publish": true,
+  "title": "SomaRosa Mimosa: Great Citrus Flavor, an Even Burn, and a Decent High",
+  "dek": "SNN's first Weekly Burn: Editor-in-Chief Sean Burns tries SomaRosa Mimosa, a 3.5-gram sativa bought at Off The Charts in Miramar. Bright lemon-citrus taste, buds denser than he'd like, and a 3.14% terpene label he'd take down a notch.",
+  "byline": "Sean Burns, Editor-in-Chief",
+  "date": "2026-12-03",
+  "slug": "somarosa-mimosa",
+  "section": "reviews",
+  "column": "The Weekly Burn",
+  "category": "strain",
+  "reader_review": false,
+  "disclosure": "Purchased by SNN at Off The Charts in Miramar, a licensed California shop. SomaRosa did not pay for, see, or approve this review in advance. We bought this ourselves; no free product.",
+  "notice_21": "Adults 21+ only. This is one person's session, not medical advice, and not a lab result. We don't sell cannabis. Never drive impaired. Laws vary; know the rules where you are.",
+  "product": {
+    "name": "Mimosa",
+    "brand": "Soma Rosa Farms",
+    "type": "Flower, sativa (per the label)",
+    "retailer": "Off The Charts",
+    "retailer_city": "Miramar, San Diego",
+    "package": "Net wt. 3.5 g packaged flower; label also lists .123 oz; pkg/mfg date Oct. 7, 2026 (per the label)",
+    "batch": "23-1190-R2 (per the label)",
+    "label_thc": "27.48% (per the label)",
+    "label_terpenes": "3.14% (per the label)",
+    "license_checked": "Retailer license C10-0001675-LIC (Otc Miramar LLC dba Off the Charts) confirmed Active on the DCC search, Dec. 2, 2026. Brand license not independently confirmed in that search."
+  },
+  "body": [
+    "I recently picked up SomaRosa Mimosa — Soma Rosa Farms packaged flower, 3.5 grams — at [Off The Charts](https://www.offthechartsshop.com/miramar) in Miramar, San Diego. Per the label, it's a sativa, with THC at 27.48 percent and total cannabinoids at 29.08 percent. The flavor is the headline: a great limonene-citrus snap, lemony and bright, and the taste is good overall. That's what I came for, and that's what I got. The photos here are the bag and the label only. I'd already smoked the flower by the time we shot it; we'll get the bud and the burn next time.",
+    "The flower wasn't too dry, which I appreciated, but it was denser than I like. The label puts total terpenes at 3.14 percent. In my professional opinion, it smoked closer to 2. Some of that almost always gets lost in translation between packaging, sifting, and a little drying time on the shelf. The label is a snapshot. The smoke is the test.",
+    "It's a good smoke, though. It lights easily and burns evenly. The high is decent — not a knockout, not a letdown. If you want that citrus-forward Mimosa flavor from a shop shelf in San Diego, this one holds up."
+  ],
+  "sources": [
+    {
+      "title": "Off The Charts Miramar",
+      "outlet": "Off The Charts",
+      "url": "https://www.offthechartsshop.com/miramar"
+    },
+    {
+      "title": "C10-0001675-LIC license search",
+      "outlet": "California Department of Cannabis Control",
+      "url": "https://search.cannabis.ca.gov/results?searchQuery=C10-0001675-LIC",
+      "date": "2026-12-02"
+    }
+  ],
+  "photos": [
+    {
+      "image": "images/somarosa-mimosa-bag.webp",
+      "alt": "Front of a Soma Rosa Farms packaged flower bag, 3.5 grams, with a leaf illustration, a clear flower-shaped window, and the California cannabis universal symbol.",
+      "caption": "Soma Rosa Farms Mimosa, 3.5 g packaged flower bag. Photo by Sean Burns.",
+      "credit": "Sean Burns",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "image": "images/somarosa-mimosa-label.webp",
+      "alt": "White product label on Soma Rosa Farms Mimosa packaged flower, 3.5 grams, marked sativa, with labeled THC, terpene, and cannabinoid percentages, a package date of October 7, 2026, and a batch number.",
+      "caption": "The package label. Photo by Sean Burns. These photos are the bag and label only; the flower had already been smoked.",
+      "credit": "Sean Burns",
+      "width": 1200,
+      "height": 1600
+    }
+  ]
+}
