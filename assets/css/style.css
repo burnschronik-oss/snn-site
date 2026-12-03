@@ -345,7 +345,7 @@ dialog#shot-dialog::backdrop{background:rgba(13,13,18,.72)}
 .share-row a{font-weight:800;color:var(--link)}
 .column{max-width:720px}
 .review-photos{display:grid;gap:16px;margin:8px 0 20px}
-.review-photo{margin:0;background:#fff;border:3px solid var(--ink);border-radius:12px;padding:10px 10px 12px;box-shadow:5px 5px 0 var(--ink)}
+.review-photo{margin:0;background:var(--card);border:3px solid var(--border);border-radius:12px;padding:10px 10px 12px;box-shadow:5px 5px 0 var(--shadow)}
 .review-photo img{display:block;width:100%;height:auto;border-radius:8px;background:#1a1a1f}
 .review-photo figcaption{font-size:13.5px;color:var(--muted);margin:10px 4px 0}
 .column h1{font:800 clamp(36px,5vw,58px)/0.95 var(--disp);margin:8px 0}
