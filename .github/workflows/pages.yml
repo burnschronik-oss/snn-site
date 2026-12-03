@@ -1,4 +1,4 @@
-name: Publish SNN
+name: Publish The Stoner Post
 
 on:
   push:
