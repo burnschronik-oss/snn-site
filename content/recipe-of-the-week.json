@@ -1,0 +1,45 @@
+{
+  "weekOf": "2026-12-02",
+  "title": "Classic cannabis brownies",
+  "intro": "Two jobs, one pan. Make the butter, then bake the brownies. This card will not guess how strong your batch is.",
+  "parts": [
+    {
+      "name": "1. Cannabutter",
+      "note": "You need a finished 1/2 cup for the brownies. Start with a full stick so a little can stay in the strainer.",
+      "ingredients": [
+        "1/2 cup (1 stick / 113 g) unsalted butter, plus a spoonful extra",
+        "3.5 to 7 grams cannabis flower, ground",
+        "1/2 cup water"
+      ],
+      "steps": [
+        "Heat the oven to 240°F (115°C). Spread the ground flower on a parchment-lined baking sheet. Bake 40 minutes, stirring once. It should look toasted, not black. That bake is the decarb.",
+        "Put the butter and water in a small saucepan on the lowest heat. When the butter melts, stir in the toasted flower.",
+        "Keep it at a bare shimmer for 45 to 60 minutes. Stir now and then. If it boils hard, pull it off. You want a warm bath, not fried flower.",
+        "Pour it through cheesecloth or a fine strainer into a heatproof jar. Let it drip. A gentle press is enough. Don't wring so hard that grit ends up in the butter.",
+        "Cool, then chill until the fat firms. If water has settled underneath, lift the butter off and throw the water out. Measure 1/2 cup for the brownies. Short a little? Top it up with plain butter."
+      ]
+    },
+    {
+      "name": "2. The brownies",
+      "pan": "8-inch square pan",
+      "bake": "325°F (165°C) for 25–30 minutes",
+      "yield": "16 small squares",
+      "ingredients": [
+        "1/2 cup cannabutter, from the step above",
+        "1 cup (200 g) granulated sugar",
+        "2 large eggs",
+        "1 teaspoon vanilla extract",
+        "1/3 cup (30 g) unsweetened cocoa powder",
+        "1/2 cup (65 g) all-purpose flour",
+        "1/4 teaspoon fine salt"
+      ],
+      "steps": [
+        "Heat the oven to 325°F (165°C). Line the pan with parchment, or butter it.",
+        "Melt the cannabutter if it is solid. Whisk in the sugar, then the eggs and vanilla, until the bowl looks glossy.",
+        "Sift in the cocoa, flour, and salt. Stir just until the dry streaks disappear. The batter should be thick.",
+        "Spread it in the pan. Bake 25 to 30 minutes. The edges should be set, and a toothpick in the center should come out with a few moist crumbs, not raw batter.",
+        "Cool in the pan until the slab is firm, at least an hour, then cut 16 squares. They settle as they cool, and they take their time once you eat one."
+      ]
+    }
+  ]
+}

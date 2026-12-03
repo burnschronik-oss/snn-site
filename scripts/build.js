@@ -28,6 +28,12 @@ const SCHEDULES = {
     aboutHtml: "SNN is an online cannabis magazine for adults 21+, with new editions every Monday, Wednesday, and Friday, published by <strong>BurnsChronik Studios</strong>, Temecula, CA. The name is a playful nod to cable news. We're not affiliated with any news network.",
     archive: "Past editions of SNN, a cannabis magazine for adults 21+ from BurnsChronik Studios. New editions every Monday, Wednesday, and Friday.",
   },
+  weekly: {
+    taglineHtml: "New editions every Monday. <em>Mellow delivery.</em>",
+    meta: "SNN: a cannabis magazine for adults 21+. New editions every Monday. Top stories, SoCal deals, munchies and picks.",
+    aboutHtml: "SNN is an online cannabis magazine for adults 21+, with a new edition every Monday, published by <strong>BurnsChronik Studios</strong>, Temecula, CA. The name is a playful nod to cable news. We're not affiliated with any news network.",
+    archive: "Past editions of SNN, a cannabis magazine for adults 21+ from BurnsChronik Studios. New editions every Monday.",
+  },
 };
 let SITE = null;
 const WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
@@ -46,7 +52,7 @@ function loadSite() {
   const site = readJson(file);
   only(site, ["schedule", "submitEndpoint"], "content/site.json");
   const schedule = str(site, "schedule", "content/site.json");
-  if (!SCHEDULES[schedule]) fail('content/site.json schedule must be "daily" or "mwf"');
+  if (!SCHEDULES[schedule]) fail('content/site.json schedule must be "daily", "mwf", or "weekly"');
   const submitEndpoint = site.submitEndpoint === undefined ? "" : site.submitEndpoint;
   if (typeof submitEndpoint !== "string") fail("content/site.json submitEndpoint must be a string");
   if (submitEndpoint && !/^https:\/\//.test(submitEndpoint)) {
@@ -407,6 +413,35 @@ function loadStrain() {
   return strain;
 }
 
+function loadRecipe() {
+  const where = "content/recipe-of-the-week.json";
+  const recipe = readJson(path.join(ROOT, where));
+  only(recipe, ["weekOf", "title", "intro", "parts", "adaptedFrom"], where);
+  parseIso(recipe.weekOf, `${where}.weekOf`);
+  str(recipe, "title", where);
+  str(recipe, "intro", where);
+  if (!Array.isArray(recipe.parts) || recipe.parts.length < 1) fail(`${where}.parts must list at least one part`);
+  recipe.parts.forEach((part, index) => {
+    const at = `${where}.parts[${index}]`;
+    only(part, ["name", "note", "pan", "bake", "yield", "ingredients", "steps"], at);
+    str(part, "name", at);
+    ["note", "pan", "bake", "yield"].forEach((key) => optionalStr(part, key, at));
+    if (!Array.isArray(part.ingredients) || part.ingredients.length < 1) fail(`${at}.ingredients must list amounts`);
+    part.ingredients.forEach((item, itemIndex) => {
+      if (typeof item !== "string" || !item.trim()) fail(`${at}.ingredients[${itemIndex}] must be a non-empty string`);
+    });
+    if (!Array.isArray(part.steps) || part.steps.length < 1) fail(`${at}.steps must be numbered in order`);
+    part.steps.forEach((item, itemIndex) => {
+      if (typeof item !== "string" || !item.trim()) fail(`${at}.steps[${itemIndex}] must be a non-empty string`);
+    });
+  });
+  if (recipe.adaptedFrom) link(recipe.adaptedFrom, `${where}.adaptedFrom`);
+  const flat = JSON.stringify(recipe);
+  if (/\$\s*\d/.test(flat)) fail(`${where} must not include a price`);
+  if (/\d+\s*mg\b/i.test(flat)) fail(`${where} must not invent a milligram dose`);
+  return recipe;
+}
+
 function esc(value) {
   return String(value)
     .replace(/&/g, "&amp;")
@@ -751,6 +786,42 @@ function renderStrain(strain, prefix) {
   </section>`;
 }
 
+function renderRecipe(recipe) {
+  const parts = recipe.parts.map((part) => {
+    const facts = ["pan", "bake", "yield"].filter((key) => part[key]).map((key) => `<span><b>${esc(key === "yield" ? "Yield" : key === "bake" ? "Bake" : "Pan")}</b> ${esc(part[key])}</span>`).join("");
+    const ingredients = part.ingredients.map((item) => `<li>${inline(item)}</li>`).join("");
+    const steps = part.steps.map((item) => `<li>${inline(item)}</li>`).join("");
+    const note = part.note ? `<p class="recipe-note">${inline(part.note)}</p>` : "";
+    return `<article class="recipe-part">
+        <h3>${esc(part.name)}</h3>
+        ${note}
+        ${facts ? `<p class="recipe-facts">${facts}</p>` : ""}
+        <h4>Ingredients</h4>
+        <ul>${ingredients}</ul>
+        <h4>Steps</h4>
+        <ol>${steps}</ol>
+      </article>`;
+  }).join("\n      ");
+  const credit = recipe.adaptedFrom
+    ? `<p class="recipe-credit">Adapted from ${extLink(recipe.adaptedFrom.href, recipe.adaptedFrom.label)}.</p>`
+    : "";
+  return `<section class="sec" id="recipe" aria-labelledby="h-recipe">
+    <div class="sec-h"><h2 id="h-recipe">Infused Recipe of the Week</h2><p>One kitchen project for the week, kept on every edition until the next Monday. Not a paid placement.</p></div>
+    <article class="recipe">
+      <p class="week">Week of ${esc(formatLong(recipe.weekOf))}</p>
+      <h3 class="recipe-title">${esc(recipe.title)}</h3>
+      <p>${inline(recipe.intro)}</p>
+      <div class="recipe-parts">
+      ${parts}
+      </div>
+      ${credit}
+      <aside class="recipe-safe">
+        <p><strong>Adults 21+ only, where legal.</strong> Potency varies a lot with flower and method, and SNN can't tell you the dose of your batch. Start low (a small piece), wait at least 2 hours before eating more, since edibles kick in slowly. Label them clearly and keep them away from kids and pets. Don't drive.</p>
+      </aside>
+    </article>
+  </section>`;
+}
+
 function renderNav(prefix, { showArchive, archivePage }) {
   const sections = [
     ["top-stories", "Top Stories"],
@@ -842,7 +913,7 @@ ${partial("submit.js.html")}
 `;
 }
 
-function renderEditionPage(edition, { prefix, canonicalPath, showArchive, potw, strain }) {
+function renderEditionPage(edition, { prefix, canonicalPath, showArchive, potw, strain, recipe }) {
   const number = pad(edition.issue);
   const title = `SNN — Stoner News Network · Issue No. ${number} · ${edition.dateShort}`;
   const topLeft = `<span><strong>${esc(edition.weekday)}, ${esc(edition.dateDisplay)}</strong> · Issue No. ${number} · Reporting from ${esc(edition.location)}</span>`;
@@ -852,6 +923,7 @@ function renderEditionPage(edition, { prefix, canonicalPath, showArchive, potw, 
   ${renderTopStories(edition)}
   ${renderPicture(potw, prefix)}
   ${renderStrain(strain, prefix)}
+  ${renderRecipe(recipe)}
   ${renderFood(edition.foodDay)}
   ${renderMunchies(edition.munchies)}
   ${renderPicks(edition)}
@@ -916,7 +988,7 @@ function walk(dir) {
   return out;
 }
 
-function buildSite({ editions, potw, strain, outDir }) {
+function buildSite({ editions, potw, strain, recipe, outDir }) {
   fs.rmSync(outDir, { recursive: true, force: true });
   fs.mkdirSync(outDir, { recursive: true });
   const showArchive = editions.length > 1;
@@ -928,6 +1000,7 @@ function buildSite({ editions, potw, strain, outDir }) {
     showArchive,
     potw,
     strain,
+    recipe,
   }));
 
   for (const edition of editions) {
@@ -939,6 +1012,7 @@ function buildSite({ editions, potw, strain, outDir }) {
       showArchive,
       potw,
       strain,
+      recipe,
     }));
   }
 
@@ -1054,7 +1128,7 @@ function assertLocalRefs(outDir, file, text) {
   }
 }
 
-function selfTest(editions, potw, strain) {
+function selfTest(editions, potw, strain, recipe) {
   const copy = JSON.parse(JSON.stringify(editions[0]));
   copy.date = "2026-12-03";
   copy.issue = 2;
@@ -1065,7 +1139,7 @@ function selfTest(editions, potw, strain) {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), "snn-self-"));
   const outOne = fs.mkdtempSync(path.join(os.tmpdir(), "snn-one-"));
   try {
-    buildSite({ editions: [copy, editions[0]], potw, strain, outDir: out });
+    buildSite({ editions: [copy, editions[0]], potw, strain, recipe, outDir: out });
     const home = fs.readFileSync(path.join(out, "index.html"), "utf8");
     if (!home.includes("Self-test headline for December 3")) fail("self-test: homepage was not the newer edition");
     const archive = fs.readFileSync(path.join(out, "archive", "index.html"), "utf8");
@@ -1073,7 +1147,7 @@ function selfTest(editions, potw, strain) {
     const older = fs.readFileSync(path.join(out, "editions", "2026-12-02", "index.html"), "utf8");
     if (!older.includes(">Archive<")) fail("self-test: older edition is missing Archive");
     if (!older.includes("Hemp Farmers to Congress")) fail("self-test: older edition lost its story");
-    buildSite({ editions: [editions[0]], potw, strain, outDir: outOne });
+    buildSite({ editions: [editions[0]], potw, strain, recipe, outDir: outOne });
     console.log("self-test ok");
   } finally {
     fs.rmSync(out, { recursive: true, force: true });
@@ -1086,12 +1160,13 @@ function main() {
   const editions = loadEditions();
   const potw = loadPotw();
   const strain = loadStrain();
+  const recipe = loadRecipe();
   if (process.argv.includes("--self-test")) {
-    selfTest(editions, potw, strain);
+    selfTest(editions, potw, strain, recipe);
     return;
   }
   const outDir = path.join(ROOT, "dist");
-  buildSite({ editions, potw, strain, outDir });
+  buildSite({ editions, potw, strain, recipe, outDir });
   const archive = editions.length > 1 ? "archive page on" : "no archive link";
   console.log(`Built ${editions.length} edition(s) → dist/ (${archive})`);
   console.log(`Latest: ${editions[0].date} · picture week of ${potw.weekOf} · ${potw.bytes} bytes`);

@@ -1,6 +1,6 @@
 # Stoner News Network
 
-SNN is a cannabis magazine for adults 21+, published by BurnsChronik Studios in Temecula, CA. New editions go up Monday, Wednesday, and Friday.
+SNN is a cannabis magazine for adults 21+, published by BurnsChronik Studios in Temecula, CA. A new edition comes out every Monday.
 
 - Custom domain: https://snn.burnschronikstudios.com
 - Project URL: https://burnschronik-oss.github.io/snn-site/
@@ -14,10 +14,11 @@ The live site is static HTML. A push to `main` runs `node scripts/build.js` in G
 
 `content/site.json` has one switch, `schedule`.
 
-- `"mwf"` (current): the masthead, footer, archive line, and meta description say new editions go up Monday, Wednesday, and Friday.
+- `"weekly"` (current): the masthead, footer, about line, archive line, and meta description say a new edition comes out every Monday.
+- `"mwf"`: those same lines say Monday, Wednesday, and Friday.
 - `"daily"`: those same lines switch back to daily wording. No other template edit is required.
 
-Have a Monday, Wednesday, or Friday edition on `main` by 8:00 AM Pacific. Other days do not need a new file. Edition URLs stay `/editions/YYYY-MM-DD/`.
+Have Monday's edition on `main` by 8:00 AM Pacific. Sean set this on Dec. 2, 2026, and may publish more often later by changing `schedule`. Other days do not need a new file. Edition URLs stay `/editions/YYYY-MM-DD/`. Issue 1 (Dec. 2) stays the current issue until the next Monday file lands.
 
 ## Add the next edition
 
@@ -26,7 +27,7 @@ The action does not write the edition. An editor adds one file, then commits or 
 1. Copy `content/editions/2026-12-02.json` to `content/editions/YYYY-MM-DD.json`. The date in the filename is the issue date. December 3, 2026 is `content/editions/2026-12-03.json`.
 2. Set `issue` to the next whole number. Issue 1 is 2026-12-02, so the next edition is `2`.
 3. Replace the fields in the file. Every story, deal, place, and pick needs its own `https` source link.
-4. Leave `content/picture-of-the-week.json` alone unless you are changing the weekly photo.
+4. In that same Monday commit, replace `content/recipe-of-the-week.json` when the recipe changes, and `content/picture-of-the-week.json` when the photo changes. Leave either file alone and it stays on the site.
 5. Open a pull request, or commit straight to `main`. A pull request runs the same build and does not publish. Merging into `main` publishes. The homepage becomes the new edition. The previous one stays at `/editions/YYYY-MM-DD/`.
 
 If the file is wrong, the build stops and names the file and field. Fix that and push again.
@@ -126,6 +127,29 @@ Fields:
 - `image`, `alt`, `width`, `height`: optional. `image` is a path like `images/dirty-unicorn.webp`, and the file lives at `assets/images/dirty-unicorn.webp`, under 300KB
 
 December 2026 is Dirty Unicorn (F) by Dirty Bird Genetics, from the North Atlantic Seed Co. product page.
+
+## Update Infused Recipe of the Week
+
+`content/recipe-of-the-week.json` is rendered on every edition, after Strain of the Month and before National Food Day. SoCal Deals stays at the bottom. Replace the file in the Monday edition commit. If you skip it, last week's recipe stays up.
+
+The safety box is part of the template, not the file. Every recipe page says: adults 21+ only, where legal; potency varies and SNN can't tell you the dose; start with a small piece and wait at least 2 hours; label them and keep them from kids and pets; don't drive. Do not add a milligram dose or a medical claim. The build rejects a field that contains a dollar price or a milligram amount.
+
+Write the method in your own words. If you follow one published recipe closely, set `adaptedFrom` to `{ "href", "label" }` with a real `https` page. Leave `adaptedFrom` out when the recipe is not tied to one source. No image field. Do not hotlink a photo.
+
+Fields:
+
+- `weekOf`: `YYYY-MM-DD`
+- `title`
+- `intro`: one or two sentences
+- `parts`: at least one object, in order. A cannabutter-then-batter recipe is two parts
+- `parts[].name`
+- `parts[].note`: optional line under the name
+- `parts[].pan`, `parts[].bake`, `parts[].yield`: optional. Use them on the baking part
+- `parts[].ingredients`: list of strings, each with an amount
+- `parts[].steps`: list of strings, shown as a numbered list
+- `adaptedFrom.href` and `adaptedFrom.label`: optional
+
+The first recipe is classic cannabis brownies: a cannabutter (decarb, gentle butter infuse, strain) and an 8-inch pan of brownies baked at 325°F.
 
 ## Update Picture of the Week
 
