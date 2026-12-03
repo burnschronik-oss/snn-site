@@ -54,21 +54,30 @@
     }
     function mailtoHref(){
       var kind = (form.kind && form.kind.value) || "photo";
-      var subject = kind === "grow" ? "SNN Submit Your Grow" : "SNN Picture of the Week";
+      var subject = kind === "grow" ? "SNN Submit Your Grow" : kind === "review" ? "SNN Review Submission" : "SNN Picture of the Week";
       var body = [
         "Name / credit: " + ((form.credit && form.credit.value) || ""),
+        "Email: " + ((form.email && form.email.value) || ""),
         "City: " + ((form.city && form.city.value) || ""),
+        "Type: " + ((form.type && form.type.value) || ""),
+        "Product: " + ((form.product && form.product.value) || ""),
+        "Brand: " + ((form.brand && form.brand.value) || ""),
+        "License: " + ((form.license && form.license.value) || ""),
+        "Retailer: " + ((form.retailer && form.retailer.value) || ""),
+        "Price and date: " + ((form.price && form.price.value) || ""),
+        "Notes: " + ((form.notes && form.notes.value) || ""),
         "Strain: " + ((form.strain && form.strain.value) || ""),
         "Caption: " + ((form.caption && form.caption.value) || ""),
         "",
-        "I'm 21+, this is my photo, and SNN can publish it with credit.",
+        "I'm 21+, and SNN can publish this with credit. A submission is not a promise of a review.",
         "",
-        "Please attach the photo in your email app."
+        "Please attach a photo in your email app if you have one."
       ].join("\n");
       return "mailto:snn@burnschronikstudios.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     }
     form.addEventListener("submit", async function(event){
       event.preventDefault();
+      var kind = (form.kind && form.kind.value) || "photo";
       if (fallback) fallback.hidden = true;
       if (status) { status.className = ""; status.textContent = ""; }
       if (form.company && form.company.value) {
@@ -80,7 +89,8 @@
         return;
       }
       var file = fileInput && fileInput.files && fileInput.files[0];
-      if (!file) {
+      var photoOptional = kind === "review";
+      if (!file && !photoOptional) {
         if (status) { status.textContent = "Choose a photo first."; status.className = "is-error"; }
         return;
       }
@@ -95,14 +105,16 @@
         return;
       }
       if (status) status.textContent = "Sending…";
-      var upload;
-      try { upload = await compress(file); }
-      catch (err) {
-        showFallback("This browser couldn't shrink that photo. Email it instead and attach the picture.");
-        return;
+      var upload = null;
+      if (file) {
+        try { upload = await compress(file); }
+        catch (err) {
+          showFallback("This browser couldn't shrink that photo. Email it instead and attach the picture.");
+          return;
+        }
       }
       var data = new FormData();
-      data.append("photo", upload, upload.name || "shot.jpg");
+      if (upload) data.append("photo", upload, upload.name || "shot.jpg");
       for (var i = 0; i < form.elements.length; i++) {
         var el = form.elements[i];
         if (!el.name || el.type === "file" || el.type === "submit" || el.type === "button") continue;

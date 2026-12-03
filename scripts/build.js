@@ -45,7 +45,7 @@ const SCHEDULES = {
 let SITE = null;
 const WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
-const CATEGORIES = ["fed", "state", "biz", "sci", "cult", "pop"];
+const CATEGORIES = ["fed", "state", "biz", "sci", "cult", "pop", "life"];
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 function fail(message) {
@@ -438,6 +438,81 @@ function liveDeals(edition) {
     return shop;
   });
   return copy;
+}
+
+const REVIEW_CATEGORIES = ["brand", "strain", "seed", "home-grow"];
+const REVIEW_CATEGORY_LABEL = { brand: "Brand", strain: "Strain", seed: "Seed", "home-grow": "Home grow" };
+const REVIEW_NOTICE = "Adults 21+ only. This is one person's session, not medical advice, and not a lab result. We don't sell cannabis. Never drive impaired. Laws vary; know the rules where you are.";
+const RATING_KEYS = ["look", "nose", "flavor", "burn", "feel", "overall", "start", "vigor", "structure"];
+
+function loadReviews(includeDrafts) {
+  const dir = path.join(ROOT, "content", "reviews");
+  if (!fs.existsSync(dir)) return [];
+  const reviews = [];
+  for (const name of fs.readdirSync(dir).filter((item) => item.endsWith(".json")).sort()) {
+    const where = `content/reviews/${name}`;
+    const review = readJson(path.join(dir, name));
+    const draft = name.startsWith("_") || review.publish === false;
+    if (draft && !includeDrafts) continue;
+    validateReview(review, name, where);
+    reviews.push(review);
+  }
+  reviews.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  return reviews;
+}
+
+function reviewPath(review) {
+  const [year, month, day] = review.date.split("-");
+  return `/reviews/${year}/${month}/${day}/${review.slug}/`;
+}
+
+function validateReview(review, fileName, where) {
+  only(review, ["publish", "title", "dek", "byline", "date", "slug", "section", "column", "category", "reader_review", "tags", "disclosure", "notice_21", "product", "rating", "body", "sources", "photos"], where);
+  str(review, "title", where);
+  str(review, "dek", where);
+  str(review, "byline", where);
+  parseIso(review.date, `${where}.date`);
+  const slug = str(review, "slug", where);
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) fail(`${where}.slug must be lowercase words separated by hyphens`);
+  const bare = fileName.replace(/^_/, "");
+  if (bare !== `${review.date}-${slug}.json`) fail(`${where} must be named ${review.date}-${slug}.json`);
+  if (review.column !== undefined && review.column !== "The Weekly Burn") fail(`${where}.column must be "The Weekly Burn"`);
+  const category = str(review, "category", where);
+  if (!REVIEW_CATEGORIES.includes(category)) fail(`${where}.category must be one of: ${REVIEW_CATEGORIES.join(", ")}`);
+  if (review.reader_review !== undefined && typeof review.reader_review !== "boolean") fail(`${where}.reader_review must be true or false`);
+  str(review, "disclosure", where);
+  if (review.notice_21) str(review, "notice_21", where);
+  if (!Array.isArray(review.body) || review.body.length < 1) fail(`${where}.body must list paragraphs`);
+  review.body.forEach((block, index) => validateColumnBlock(block, `${where}.body[${index}]`));
+  if (review.sources) {
+    if (!Array.isArray(review.sources)) fail(`${where}.sources must be an array`);
+    review.sources.forEach((source, index) => validateColumnSource(source, `${where}.sources[${index}]`));
+  } else {
+    review.sources = [];
+  }
+  if (review.product) validateReviewProduct(review.product, `${where}.product`);
+  if (review.rating) validateReviewRating(review.rating, `${where}.rating`);
+  review.path = reviewPath(review);
+  review.column = "The Weekly Burn";
+}
+
+function validateReviewProduct(product, where) {
+  only(product, ["name", "brand", "type", "lineage", "retailer", "retailer_city", "purchase_date", "price_paid", "package", "batch", "label_thc", "label_terpenes", "lab", "license", "license_checked"], where);
+  Object.keys(product).forEach((key) => {
+    if (product[key] !== undefined && product[key] !== "") str(product, key, where);
+  });
+}
+
+function validateReviewRating(rating, where) {
+  only(rating, ["scale", "look", "nose", "flavor", "burn", "feel", "overall", "stage_label", "start", "vigor", "structure", "notes_to_date"], where);
+  RATING_KEYS.forEach((key) => {
+    const value = rating[key];
+    if (value === undefined || value === null || value === "") return;
+    if (typeof value !== "number" || value < 1 || value > 5) fail(`${where}.${key} must be a number from 1 to 5, or null`);
+  });
+  ["stage_label", "notes_to_date"].forEach((key) => {
+    if (rating[key]) str(rating, key, where);
+  });
 }
 
 function loadPotw() {
@@ -1110,7 +1185,9 @@ function renderNav(prefix, { showArchive }) {
     ["munchies/", "Munchies"],
     ["culture/", "Culture"],
     ["pop-culture/", "Pop Culture"],
+    ["lifestyle/", "Lifestyle"],
     ["grow/", "Grow"],
+    ["reviews/", "Reviews"],
     ["strains/", "Strains"],
     ["recipes/", "Recipes"],
     ["photos/", "Photos"],
@@ -1129,13 +1206,17 @@ function shareLink(prefix, urlPath, text) {
   return `<p class="share-row"><a href="${esc(href)}">Share on X</a></p>`;
 }
 
-function moduleCards(edition, { prefix, potw, strain, recipe, culture, grow, stories = [] }) {
+function moduleCards(edition, { prefix, potw, strain, recipe, culture, grow, stories = [], reviews = [] }) {
   const latestCulture = culture[0];
   const latestGrow = grow[0];
   const latestPop = stories.find((story) => story.categoryClass === "pop");
+  const latestLife = stories.find((story) => story.categoryClass === "life");
+  const latestReview = reviews[0];
   const cards = [
     ["Culture", latestCulture ? latestCulture.title : "The column starts when the desk files", latestCulture ? latestCulture.dek : "Long pieces from the SNN Culture Desk. No column is up yet.", `${prefix}culture/`],
     ["Pop Culture", latestPop ? latestPop.headline : "Shows, movies, music", latestPop ? latestPop.dek : "Cannabis in the mainstream, with the source attached.", `${prefix}pop-culture/`],
+    ["Lifestyle", latestLife ? latestLife.headline : "Apparel, gear, and the rest of the day", latestLife ? latestLife.dek : "Streetwear, gear, munchies, energy drinks, games, and events.", `${prefix}lifestyle/`],
+    ["The Weekly Burn", latestReview ? latestReview.title : "Reviews by Sean Burns", latestReview ? latestReview.dek : "First-hand notes on brands, strains, seeds, and home-grow plants. Nothing filed yet.", `${prefix}reviews/`],
     ["Deals", "SoCal deals, closest to Temecula", edition.deals.intro, `${prefix}deals/`],
     ["Strain", strain.strain, strain.blurb, `${prefix}strains/`],
     ["Recipe", recipe.title, recipe.intro, `${prefix}recipes/`],
@@ -1321,7 +1402,7 @@ ${partial("sprite.html")}
 ${main}
 <footer>
   <div class="wrap">
-    ${partial("footer-cols.html").replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/"))}
+    ${partial("footer-cols.html").replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/")).replaceAll("{{LIFESTYLE_LINK}}", esc((prefix || "") + "lifestyle/")).replaceAll("{{REVIEWS_LINK}}", esc((prefix || "") + "reviews/")).replaceAll("{{REVIEWS_SUBMIT_LINK}}", esc((prefix || "") + "reviews/#submit"))}
     ${renderSignup(prefix, "footer")}
     <p class="fine">${esc(fine)}</p>
   </div>
@@ -1455,6 +1536,146 @@ function pageShell(title, description, canonicalPath, prefix, body, showArchive,
   });
 }
 
+function renderLifestylePage(stories, prefix) {
+  const items = stories.filter((story) => story.categoryClass === "life");
+  const list = items.length
+    ? items.map((story) => renderRiverItem(story, prefix)).join("\n")
+    : `<p class="empty-col">Nothing filed in Lifestyle yet. Apparel, streetwear, gear, munchies, energy drinks, games, and events will land here.</p>`;
+  return `<main id="top" class="wrap"><section class="sec" id="lifestyle"><div class="sec-h"><h2>Lifestyle</h2><p>Apparel, streetwear, gear, munchies, energy drinks, games, and events. Newest first.</p></div></section>${shareLink(prefix, "/lifestyle/", "SNN Lifestyle")}<section class="river" aria-label="Lifestyle stories">${list}</section></main>`;
+}
+
+function presentFacts(product) {
+  if (!product) return [];
+  const labels = {
+    name: "Name",
+    brand: "Brand",
+    type: "Type",
+    lineage: "Lineage",
+    retailer: "Retailer",
+    retailer_city: "City",
+    purchase_date: "Purchased",
+    price_paid: "Price paid",
+    package: "Package",
+    batch: "Batch",
+    label_thc: "Label THC",
+    label_terpenes: "Label terpenes",
+    lab: "Lab",
+    license: "License",
+    license_checked: "License checked",
+  };
+  return Object.keys(labels).filter((key) => product[key]).map((key) => [labels[key], product[key]]);
+}
+
+function renderFacts(product) {
+  const rows = presentFacts(product);
+  if (!rows.length) return "";
+  return `<dl class="kit-facts review-facts">${rows.map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join("")}</dl>`;
+}
+
+function renderRating(rating) {
+  if (!rating || rating.overall === null || rating.overall === undefined || rating.overall === "") {
+    const stage = [];
+    if (rating && rating.stage_label) stage.push(["Stage", rating.stage_label]);
+    ["start", "vigor", "structure"].forEach((key) => {
+      if (rating && rating[key] !== null && rating[key] !== undefined && rating[key] !== "") stage.push([key, String(rating[key])]);
+    });
+    if (rating && rating.notes_to_date) stage.push(["Notes", rating.notes_to_date]);
+    if (!stage.length) return "";
+    return `<aside class="rating-card"><h3>Stage notes, no smoke score</h3><dl class="kit-facts">${stage.map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join("")}</dl></aside>`;
+  }
+  const rows = [["Look", "look"], ["Nose", "nose"], ["Flavor", "flavor"], ["Burn", "burn"], ["Feel", "feel"], ["Overall", "overall"]]
+    .filter(([, key]) => rating[key] !== null && rating[key] !== undefined && rating[key] !== "");
+  return `<aside class="rating-card"><h3>The Weekly Burn</h3><p class="overall">${esc(String(rating.overall))}<span>/5</span></p><dl class="kit-facts">${rows.map(([label, key]) => `<div><dt>${esc(label)}</dt><dd>${esc(String(rating[key]))}</dd></div>`).join("")}</dl></aside>`;
+}
+
+function renderReviewForm() {
+  const mail = "mailto:snn@burnschronikstudios.com?subject=" + encodeURIComponent("SNN Review Submission");
+  return `<section class="sec" id="submit">
+    <div class="sec-h"><h2>Send a submission</h2><p>Readers and brands can write in. We do not promise a review or a score. A person reads it. No account.</p></div>
+    <form id="review-form" class="upload-form review-form" data-endpoint="${esc(SITE.submitEndpoint)}" method="post" action="#submit">
+      <input type="hidden" name="kind" value="review">
+      <div class="shot-fields">
+        <label>Type
+          <select name="type" required>
+            <option value="">Choose one</option>
+            <option value="brand">Brand</option>
+            <option value="strain">Strain</option>
+            <option value="seed">Seed</option>
+            <option value="home-grow">Home grow</option>
+          </select>
+        </label>
+        <label>Product <input name="product" required></label>
+        <label>Brand <input name="brand"></label>
+        <label>License <input name="license" placeholder="California retail license, if you have it"></label>
+        <label>Retailer <input name="retailer"></label>
+        <label>Price and date <input name="price" placeholder="What you paid, and when"></label>
+        <label>Notes <textarea name="notes" rows="4"></textarea></label>
+        <label>Name / credit <input name="credit" autocomplete="name"></label>
+        <label>Email <input name="email" type="email" autocomplete="email"></label>
+        <label>City <input name="city" autocomplete="address-level2"></label>
+        <label class="file-btn">Photo, optional
+          <input type="file" name="photo" accept="image/*">
+        </label>
+        <img data-preview alt="" hidden>
+        <label class="hp">Company <input name="company" tabindex="-1" autocomplete="off"></label>
+        <label class="check"><input type="checkbox" name="age21" value="yes" required> I'm 21+</label>
+        <label class="check"><input type="checkbox" name="permission" value="yes" required> SNN may publish this with credit. A submission is not a promise of a review or a score.</label>
+        <p class="strain-law">${esc(REVIEW_NOTICE)}</p>
+      </div>
+      <p data-status role="status"></p>
+      <div class="shot-actions"><button type="submit" class="shot-send">Send</button></div>
+      <p data-fallback hidden><a data-mail href="${esc(mail)}">Email it instead</a></p>
+    </form>
+  </section>`;
+}
+
+function renderReviewsIndex(reviews, prefix) {
+  const list = reviews.length
+    ? reviews.map((review) => {
+      const score = review.rating && review.rating.overall !== null && review.rating.overall !== undefined && review.rating.overall !== ""
+        ? `<span class="when">${esc(String(review.rating.overall))}/5</span>`
+        : "";
+      const who = review.reader_review ? "Reader review" : "Sean Burns";
+      return `<a class="river-item" href="${esc((prefix || "") + review.path.replace(/^\//, ""))}"><span class="cat life">${esc(REVIEW_CATEGORY_LABEL[review.category] || review.category)}</span><strong>${esc(review.title)}</strong><em>${esc(review.dek)}</em><span class="when">${esc(who)} · <time datetime="${esc(review.date)}">${esc(formatLong(review.date))}</time> ${score}</span></a>`;
+    }).join("\n")
+    : `<p class="empty-col">Nothing filed in The Weekly Burn yet. The first review lands when Sean signs off.</p>`;
+  return `<main id="top" class="wrap">
+    <section class="sec" id="reviews">
+      <p class="week">The Weekly Burn · 21+</p>
+      <div class="sec-h"><h2>The Weekly Burn</h2><p>Weekly first-hand reviews by Editor-in-Chief Sean Burns.</p></div>
+      <p>Brands, strains, seeds, and home-grow plants. Readers and brands can send something in. We do not promise a review or a score. We don't sell cannabis. This is not medical advice.</p>
+      <p class="strain-law">Purchased by SNN or legally grown. Disclosure every time. Licensed California retail only when a shop is involved. Sean has the final say. ${esc(REVIEW_NOTICE)}</p>
+      ${shareLink(prefix, "/reviews/", "The Weekly Burn")}
+      <section class="river" aria-label="Reviews">${list}</section>
+    </section>
+    ${renderReviewForm()}
+  </main>`;
+}
+
+function renderReviewArticle(review, prefix) {
+  const who = review.reader_review
+    ? `Reader review, edited by SNN${review.byline ? `. ${review.byline}` : ""}`
+    : review.byline;
+  const body = review.body.map((block) => renderColumnBlock(block)).join("\n");
+  const sources = review.sources && review.sources.length
+    ? `<h3>Sources</h3><ul>${review.sources.map((source) => renderColumnSource(source)).join("")}</ul>`
+    : "";
+  return `<main id="top" class="wrap"><article class="column">
+    <p class="week">The Weekly Burn · ${esc(REVIEW_CATEGORY_LABEL[review.category] || review.category)} · 21+</p>
+    <h1>${esc(review.title)}</h1>
+    <p class="dek">${esc(review.dek)}</p>
+    <p class="byline">${esc(who)}</p>
+    <p class="byline"><time datetime="${esc(review.date)}">${esc(formatLong(review.date))}</time></p>
+    <p>${esc(review.disclosure)}</p>
+    <p class="strain-law">${esc(review.notice_21 || REVIEW_NOTICE)}</p>
+    ${renderFacts(review.product)}
+    ${body}
+    ${renderRating(review.rating)}
+    ${sources}
+    ${shareLink(prefix, review.path, review.title)}
+  </article></main>`;
+}
+
 function renderPopCulturePage(stories, prefix) {
   const pops = stories.filter((story) => story.categoryClass === "pop");
   const list = pops.length
@@ -1586,6 +1807,7 @@ function renderAbout(prefix) {
     <p>Sean Burns, Editor-in-Chief.</p>
     <h3>On the ground</h3>
     <p>SNN shows up. We go to Southern California cannabis events and write about them firsthand: live coverage, interviews with growers, brands, and personalities, taste tests, and hands-on reviews by Editor-in-Chief Sean Burns. If it is worth the drive, we are there with a notebook, not a press release.</p>
+    <p>The weekly column is <a href="${esc((prefix || "") + "reviews/")}">The Weekly Burn</a>.</p>
     <h3>Editorial standards</h3>
     <ul>
       <li>Every story links its real source. We summarize and link. We never copy articles.</li>
@@ -1613,7 +1835,8 @@ function renderMediaKit(prefix) {
       <div><dt>Founded</dt><dd>December 2026</dd></div>
       <div><dt>Location</dt><dd>Temecula, CA. Covers Southern California and national cannabis news.</dd></div>
       <div><dt>Beats</dt><dd>Policy, legalization, business, science, culture, pop culture, Southern California licensed dispensary deals, munchies, and grow tips.</dd></div>
-      <div><dt>Formats</dt><dd>Daily news, deals roundup, munchies guides, grow column, live event coverage, interviews, taste tests and firsthand reviews, and a newsletter.</dd></div>
+      <div><dt>Formats</dt><dd>Daily news, deals roundup, munchies guides, grow column, live event coverage, interviews, taste tests and firsthand reviews, The Weekly Burn, and a newsletter.</dd></div>
+      <div><dt>Reviews</dt><dd><a href="${esc((prefix || "") + "reviews/")}">The Weekly Burn</a>. <a href="${esc((prefix || "") + "reviews/#submit")}">Send a submission</a>.</dd></div>
       <div><dt>Social</dt><dd>X <a href="https://x.com/burnschronik" rel="noopener" target="_blank">@burnschronik</a></dd></div>
       <div><dt>Newsletter</dt><dd><a href="${home}">Sign up on the homepage</a></dd></div>
       <div><dt>Audience</dt><dd>Audience stats available on request.</dd></div>
@@ -1633,6 +1856,8 @@ function renderPrivacy(prefix) {
     <p>${VISIT_NOTE} That beacon is the only analytics script on these pages.</p>
     <h3>Photos and grows you send</h3>
     <p>Picture of the Week and Submit your grow are forms on this site. What you type, and the photo you attach, is emailed to SNN. A person reads it. We do not put that photo or those details into an account, because there are no accounts.</p>
+    <h3>Review submissions</h3>
+    <p>If you send a pitch from the Reviews page, that form is emailed to SNN. A person reads it. A photo is optional. There are no accounts, and sending one is not a promise of a review or a score.</p>
     <h3>Newsletter</h3>
     <p>Signups are handled by Kit (kit.com), which stores your email to send the newsletter. Read <a href="https://kit.com/privacy" rel="noopener" target="_blank">Kit's privacy policy</a>. You can unsubscribe from any email.</p>
     <h3>Ads, later</h3>
@@ -1643,7 +1868,7 @@ function renderPrivacy(prefix) {
   </article></main>`;
 }
 
-function feedItems(stories, culture, grow) {
+function feedItems(stories, culture, grow, reviews = []) {
   const items = [];
   stories.forEach((story) => {
     items.push({
@@ -1654,6 +1879,15 @@ function feedItems(stories, culture, grow) {
       author: "SNN",
     });
   });
+  for (const review of reviews) {
+    items.push({
+      title: review.title,
+      link: `${ORIGIN}${review.path}`,
+      date: review.date,
+      description: review.dek,
+      author: review.reader_review ? "Reader review, edited by SNN" : "Sean Burns, Editor-in-Chief",
+    });
+  }
   for (const article of [...culture, ...grow]) {
     items.push({
       title: article.title,
@@ -1690,13 +1924,15 @@ ${rows}
 `;
 }
 
-function sitemapEntries({ editions, culture, grow, stories = [], strain, recipe, potw, showArchive }) {
+function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], strain, recipe, potw, showArchive }) {
   const latest = editions[0].date;
   const columnDate = (articles) => (articles[0] ? articles[0].date : latest);
   const strainDate = `${strain.month}-01` > latest ? `${strain.month}-01` : latest;
   const entries = [
     ["/", latest],
     ["/news/", latest],
+    ["/lifestyle/", stories.some((story) => story.categoryClass === "life") ? stories.find((story) => story.categoryClass === "life").date : latest],
+    ["/reviews/", reviews[0] ? reviews[0].date : latest],
     ["/pop-culture/", stories.some((story) => story.categoryClass === "pop") ? stories.find((story) => story.categoryClass === "pop").date : latest],
     ["/deals/", latest],
     ["/munchies/", latest],
@@ -1713,6 +1949,7 @@ function sitemapEntries({ editions, culture, grow, stories = [], strain, recipe,
   for (const article of culture) entries.push([article.path, article.date]);
   for (const article of grow) entries.push([article.path, article.date]);
   for (const story of stories) entries.push([story.path || storyPath(story), story.updated || story.date]);
+  for (const review of reviews) entries.push([review.path, review.date]);
   if (showArchive) entries.push(["/archive/", latest]);
   return entries;
 }
@@ -1722,7 +1959,7 @@ function renderSitemap(entries) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rows}\n</urlset>\n`;
 }
 
-function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], stories = [], outDir }) {
+function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], stories = [], reviews = [], outDir }) {
   fs.rmSync(outDir, { recursive: true, force: true });
   fs.mkdirSync(outDir, { recursive: true });
   const showArchive = editions.length > 1;
@@ -1738,6 +1975,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
     culture,
     grow,
     stories,
+    reviews,
   }));
 
   for (const edition of editions) {
@@ -1753,6 +1991,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
       culture,
       grow,
       stories,
+      reviews,
     }));
   }
 
@@ -1767,6 +2006,25 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   writeSection("news", "SNN News", clip(`SNN news, newest first. Latest: ${leadLine}`), renderNewsPage(catalog, sectionPrefix));
   const popStories = catalog.filter((story) => story.categoryClass === "pop");
   writeSection("pop-culture", "SNN Pop Culture", popStories[0] ? clip(popStories[0].dek) : "Cannabis in mainstream shows, movies, music, and celebrity news.", renderPopCulturePage(catalog, sectionPrefix));
+  const lifeStories = catalog.filter((story) => story.categoryClass === "life");
+  writeSection("lifestyle", "SNN Lifestyle", lifeStories[0] ? clip(lifeStories[0].dek) : "Apparel, streetwear, gear, munchies, energy drinks, games, and events.", renderLifestylePage(catalog, sectionPrefix));
+  writeSection("reviews", "The Weekly Burn", reviews[0] ? clip(reviews[0].dek) : "Weekly first-hand reviews by Editor-in-Chief Sean Burns. Nothing filed yet.", renderReviewsIndex(reviews, sectionPrefix));
+  for (const review of reviews) {
+    const rel = review.path.replace(/^\//, "").replace(/\/$/, "");
+    const dir = path.join(outDir, rel);
+    fs.mkdirSync(dir, { recursive: true });
+    const prefix = "../".repeat(rel.split("/").length);
+    fs.writeFileSync(path.join(dir, "index.html"), pageShell(
+      `${review.title} · The Weekly Burn`,
+      review.dek,
+      review.path,
+      prefix,
+      renderReviewArticle(review, prefix),
+      showArchive,
+      storyJsonLd({ headline: review.title, dek: review.dek, path: review.path, date: review.date, updated: review.date }),
+      "article",
+    ));
+  }
   for (const story of stories) {
     const rel = (story.path || storyPath(story)).replace(/^\//, "").replace(/\/$/, "");
     const dir = path.join(outDir, rel);
@@ -1823,9 +2081,9 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   fs.writeFileSync(path.join(outDir, "CNAME"), "snn.burnschronikstudios.com\n");
   fs.writeFileSync(path.join(outDir, ".nojekyll"), "");
   fs.writeFileSync(path.join(outDir, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);
-  const entries = sitemapEntries({ editions, culture, grow, stories, strain, recipe, potw, showArchive });
+  const entries = sitemapEntries({ editions, culture, grow, stories, reviews, strain, recipe, potw, showArchive });
   fs.writeFileSync(path.join(outDir, "sitemap.xml"), renderSitemap(entries));
-  fs.writeFileSync(path.join(outDir, "feed.xml"), renderFeed(feedItems(stories.length ? stories : catalog, culture, grow)));
+  fs.writeFileSync(path.join(outDir, "feed.xml"), renderFeed(feedItems(stories.length ? stories : catalog, culture, grow, reviews)));
 
   assertOutput(outDir, editions, potw);
   return outDir;
@@ -1909,6 +2167,19 @@ function assertOutput(outDir, editions, potw) {
     if (!popPage.includes(name)) fail(`Pop Culture page is missing ${name}`);
   }
   if (!home.includes('href="pop-culture/"')) fail("Homepage is missing the Pop Culture module");
+  if (!home.includes('href="lifestyle/"')) fail("Homepage is missing the Lifestyle module");
+  if (!home.includes('href="reviews/"')) fail("Homepage is missing The Weekly Burn module");
+  const lifestyle = fs.readFileSync(path.join(outDir, "lifestyle", "index.html"), "utf8");
+  if (!lifestyle.includes("Nothing filed in Lifestyle yet")) fail("Lifestyle page is missing its empty state");
+  const reviewsPage = fs.readFileSync(path.join(outDir, "reviews", "index.html"), "utf8");
+  if (!reviewsPage.includes("The Weekly Burn")) fail("Reviews page is missing the column name");
+  if (!reviewsPage.includes('name="kind" value="review"')) fail("Reviews form is missing kind=review");
+  if (!reviewsPage.includes("SNN%20Review%20Submission")) fail("Reviews mailto subject is wrong");
+  if (!reviewsPage.includes('name="company"')) fail("Reviews form is missing the honeypot");
+  if (reviewsPage.includes("SomaRosa")) fail("A review was published before Sean signed off");
+  if (!about.includes("The Weekly Burn")) fail("About page is missing the reviews link");
+  const privacyPage = fs.readFileSync(path.join(outDir, "privacy", "index.html"), "utf8");
+  if (!privacyPage.includes("Review submissions")) fail("Privacy page is missing review submissions");
   if (!home.includes("Picture of the Week")) fail("Homepage is missing Picture of the Week");
   if (!home.includes("every day by 8 AM Pacific")) fail("Homepage is not on the daily schedule");
   const photosPage = fs.readFileSync(path.join(outDir, "photos", "index.html"), "utf8");
@@ -2014,12 +2285,13 @@ function main() {
   const culture = loadColumns("culture", "SNN Culture Desk", includeDrafts);
   const grow = loadColumns("grow", "SNN Grow Desk", includeDrafts);
   const stories = loadStories();
+  const reviews = loadReviews(includeDrafts);
   if (process.argv.includes("--self-test")) {
-    selfTest(editions, potw, strain, recipe, culture, grow, stories);
+    selfTest(editions, potw, strain, recipe, culture, grow, stories, reviews);
     return;
   }
   const outDir = path.join(ROOT, "dist");
-  buildSite({ editions, potw, strain, recipe, culture, grow, stories, outDir });
+  buildSite({ editions, potw, strain, recipe, culture, grow, stories, reviews, outDir });
   const archive = editions.length > 1 ? "archive page on" : "no archive link";
   console.log(`Built ${editions.length} edition(s) → dist/ (${archive})`);
   console.log(`Latest: ${editions[0].date} · picture week of ${potw.weekOf} · ${potw.bytes} bytes`);

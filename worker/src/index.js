@@ -58,15 +58,29 @@ function bytesToBase64(bytes) {
   return btoa(binary);
 }
 
-function buildRawMessage({ kind, credit, city, caption, strain, setting, medium, week, details, filename, contentType, bytes }) {
+function submissionKind(value) {
+  const kind = headerSafe(value);
+  if (kind === "grow" || kind === "review") return kind;
+  return "photo";
+}
+
+function buildRawMessage({ kind, credit, email, city, caption, strain, setting, medium, week, details, reviewType, product, brand, license, retailer, price, notes, filename, contentType, bytes }) {
   const boundary = "snn-" + crypto.randomUUID();
-  const subject = kind === "grow" ? "SNN Submit Your Grow" : "SNN Picture of the Week";
+  const subject = kind === "grow" ? "SNN Submit Your Grow" : kind === "review" ? "SNN Review Submission" : "SNN Picture of the Week";
   const text = [
     "A submission arrived from snn.burnschronikstudios.com.",
     "Kind: " + kind,
     "",
     "Name / credit: " + (credit || "(none)"),
+    "Email: " + (email || "(none)"),
     "City: " + (city || "(none)"),
+    "Type: " + (reviewType || "(none)"),
+    "Product: " + (product || "(none)"),
+    "Brand: " + (brand || "(none)"),
+    "License: " + (license || "(none)"),
+    "Retailer: " + (retailer || "(none)"),
+    "Price and date: " + (price || "(none)"),
+    "Notes: " + (notes || "(none)"),
     "Strain: " + (strain || "(none)"),
     "Indoor or outdoor: " + (setting || "(none)"),
     "Medium: " + (medium || "(none)"),
@@ -74,16 +88,25 @@ function buildRawMessage({ kind, credit, city, caption, strain, setting, medium,
     "Grow details: " + (details || "(none)"),
     "Caption: " + (caption || "(none)"),
     "",
-    "The sender checked both boxes: they are 21 or older, they took the photo, and SNN may publish it with credit.",
+    "The sender checked both boxes: they are 21 or older, and SNN may publish this with credit.",
     "",
   ].join("\r\n");
-  const safeName = headerSafe(filename).replace(/"/g, "") || "shot";
-  const encoded = wrapBase64(bytesToBase64(bytes));
-  const raw = [
+  const headers = [
     "MIME-Version: 1.0",
     "From: Stoner News Network <" + FROM + ">",
     "To: " + TO,
     "Subject: " + subject,
+  ];
+  if (!bytes) {
+    return headers.concat([
+      "Content-Type: text/plain; charset=utf-8",
+      "",
+      text,
+    ]).join("\r\n");
+  }
+  const safeName = headerSafe(filename).replace(/"/g, "") || "shot";
+  const encoded = wrapBase64(bytesToBase64(bytes));
+  return headers.concat([
     "Content-Type: multipart/mixed; boundary=\"" + boundary + "\"",
     "",
     "--" + boundary,
@@ -99,8 +122,7 @@ function buildRawMessage({ kind, credit, city, caption, strain, setting, medium,
     encoded,
     "--" + boundary + "--",
     "",
-  ].join("\r\n");
-  return raw;
+  ]).join("\r\n");
 }
 
 export default {
@@ -129,24 +151,28 @@ export default {
       return json(400, { ok: false, error: "checks" });
     }
 
+    const kind = submissionKind(form.get("kind"));
     const photo = form.get("photo");
-    if (!photo || typeof photo.arrayBuffer !== "function") {
+    const hasPhoto = photo && typeof photo.arrayBuffer === "function" && photo.size > 0;
+    if (!hasPhoto && kind !== "review") {
       return json(400, { ok: false, error: "photo" });
     }
-    if (photo.size > MAX_BYTES) {
-      return json(400, { ok: false, error: "size" });
+    let filename = "";
+    let contentType = "";
+    let bytes = null;
+    if (hasPhoto) {
+      if (photo.size > MAX_BYTES) return json(400, { ok: false, error: "size" });
+      const type = (photo.type || "").toLowerCase();
+      const ext = extension(photo.name, type);
+      if (!ext) return json(400, { ok: false, error: "type" });
+      contentType = TYPES[type] ? type : "image/" + (ext === "jpg" ? "jpeg" : ext);
+      bytes = new Uint8Array(await photo.arrayBuffer());
+      filename = (headerSafe(photo.name) || "shot") + (/\.[a-z0-9]+$/i.test(photo.name || "") ? "" : "." + ext);
     }
-    const type = (photo.type || "").toLowerCase();
-    const ext = extension(photo.name, type);
-    if (!ext) return json(400, { ok: false, error: "type" });
-    const contentType = TYPES[type] ? type : "image/" + (ext === "jpg" ? "jpeg" : ext);
-
-    const bytes = new Uint8Array(await photo.arrayBuffer());
-    const filename = (headerSafe(photo.name) || "shot") + (/\.[a-z0-9]+$/i.test(photo.name || "") ? "" : "." + ext);
-    const kind = headerSafe(form.get("kind")) === "grow" ? "grow" : "photo";
     const raw = buildRawMessage({
       kind,
       credit: headerSafe(form.get("credit")),
+      email: headerSafe(form.get("email")),
       city: headerSafe(form.get("city")),
       caption: headerSafe(form.get("caption")),
       strain: headerSafe(form.get("strain")),
@@ -154,6 +180,13 @@ export default {
       medium: headerSafe(form.get("medium")),
       week: headerSafe(form.get("week")),
       details: headerSafe(form.get("details")),
+      reviewType: headerSafe(form.get("type")),
+      product: headerSafe(form.get("product")),
+      brand: headerSafe(form.get("brand")),
+      license: headerSafe(form.get("license")),
+      retailer: headerSafe(form.get("retailer")),
+      price: headerSafe(form.get("price")),
+      notes: headerSafe(form.get("notes")),
       filename,
       contentType,
       bytes,
