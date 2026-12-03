@@ -1355,6 +1355,110 @@ function renderRiverItem(story, prefix) {
   return `<a class="river-item" href="${esc(storyHref(story, prefix))}">${text}</a>`;
 }
 
+
+let HOUSE_ADS = null;
+
+function loadHouseAds() {
+  if (HOUSE_ADS) return HOUSE_ADS;
+  const file = path.join(ROOT, "content", "house-ads.json");
+  const data = readJson(file);
+  const where = "content/house-ads.json";
+  only(data, ["kicker", "items", "placements"], where);
+  const kicker = str(data, "kicker", where);
+  if (!Array.isArray(data.items) || !data.items.length) fail(`${where}.items must list at least one product`);
+  const ids = new Set();
+  const items = data.items.map((item, index) => {
+    const at = `${where}.items[${index}]`;
+    only(item, ["id", "name", "blurb", "brand", "pool", "href", "cta", "icon", "iconWidth", "iconHeight", "art", "artWidth", "artHeight", "artAlt", "status"], at);
+    const id = str(item, "id", at);
+    if (ids.has(id)) fail(`${at}.id is duplicated`);
+    ids.add(id);
+    if (item.pool !== "live" && item.pool !== "coming") fail(`${at}.pool must be "live" or "coming"`);
+    const href = httpsUrl(item.href, `${at}.href`);
+    const icon = str(item, "icon", at);
+    const art = str(item, "art", at);
+    for (const rel of [icon, art]) {
+      const abs = path.join(ROOT, "assets", rel);
+      if (!fs.existsSync(abs)) fail(`${at} is missing asset ${rel}`);
+    }
+    if (!Number.isInteger(item.iconWidth) || !Number.isInteger(item.iconHeight) || item.iconWidth < 1 || item.iconHeight < 1) {
+      fail(`${at} icon size must be a positive integer`);
+    }
+    if (!Number.isInteger(item.artWidth) || !Number.isInteger(item.artHeight) || item.artWidth < 1 || item.artHeight < 1) {
+      fail(`${at} art size must be a positive integer`);
+    }
+    return {
+      id,
+      name: str(item, "name", at),
+      blurb: str(item, "blurb", at),
+      brand: str(item, "brand", at),
+      pool: item.pool,
+      href,
+      cta: str(item, "cta", at),
+      icon,
+      iconWidth: item.iconWidth,
+      iconHeight: item.iconHeight,
+      art,
+      artWidth: item.artWidth,
+      artHeight: item.artHeight,
+      artAlt: str(item, "artAlt", at),
+      status: item.status === undefined ? "" : str(item, "status", at),
+    };
+  });
+  only(data.placements, ["feed", "banner", "article", "footer"], `${where}.placements`);
+  const placements = {};
+  for (const key of ["feed", "banner", "article", "footer"]) {
+    const at = `${where}.placements.${key}`;
+    const placement = data.placements[key];
+    only(placement, ["style", "pool"], at);
+    const style = str(placement, "style", at);
+    if (!["card", "banner", "strip"].includes(style)) fail(`${at}.style must be "card", "banner", or "strip"`);
+    const pool = str(placement, "pool", at);
+    const poolItems = pool === "all" ? items : items.filter((item) => item.pool === pool);
+    if (!poolItems.length) fail(`${at} pool "${pool}" is empty`);
+    placements[key] = { style, pool, items: poolItems };
+  }
+  HOUSE_ADS = { kicker, items, placements };
+  return HOUSE_ADS;
+}
+
+function houseAsset(prefix, rel) {
+  return esc((prefix || "") + rel);
+}
+
+function renderHouseAdItem(item, style, prefix, visible) {
+  const hidden = visible ? "" : " hidden";
+  const status = item.status ? `<span class="house-ad-status">${esc(item.status)}</span>` : "";
+  const icon = `<img class="house-ad-icon" src="${houseAsset(prefix, item.icon)}" width="${item.iconWidth}" height="${item.iconHeight}" alt="" decoding="async">`;
+  const art = `<figure class="house-ad-art"><img src="${houseAsset(prefix, item.art)}" width="${item.artWidth}" height="${item.artHeight}" alt="${esc(item.artAlt)}" decoding="async"></figure>`;
+  const cta = `<a class="house-ad-cta" href="${esc(item.href)}" rel="noopener" target="_blank">${esc(item.cta)}<span class="sr-only"> (opens in a new tab)</span></a>`;
+  const copy = `<div class="house-ad-copy">
+      <p class="house-ad-brand">${esc(item.brand)}</p>
+      ${status}
+      <h3>${esc(item.name)}</h3>
+      <p>${esc(item.blurb)}</p>
+      ${style === "strip" ? "" : cta}
+    </div>`;
+  if (style === "banner") return `<div class="house-ad-item"${hidden}>${art}${copy}</div>`;
+  if (style === "strip") return `<div class="house-ad-item"${hidden}>${icon}${copy}${cta}</div>`;
+  return `<div class="house-ad-item"${hidden}>${icon}${copy}</div>`;
+}
+
+function renderHouseAd(placementId, prefix) {
+  const ads = loadHouseAds();
+  const placement = ads.placements[placementId];
+  if (!placement) fail(`Unknown house-ad placement: ${placementId}`);
+  const items = placement.items.map((item, index) => renderHouseAdItem(item, placement.style, prefix, index === 0)).join("\n    ");
+  const inner = `<p class="house-ad-kicker">${esc(ads.kicker)}</p>
+    ${items}`;
+  if (placement.style === "strip") {
+    return `<aside class="house-ad house-ad-strip" data-house-ad="${esc(placementId)}" aria-label="${esc(ads.kicker)}"><div class="wrap">${inner}</div></aside>`;
+  }
+  return `<aside class="house-ad house-ad-${esc(placement.style)} house-ad-place-${esc(placementId)}" data-house-ad="${esc(placementId)}" aria-label="${esc(ads.kicker)}">
+    ${inner}
+  </aside>`;
+}
+
 function renderRollingFront(stories, edition, ctx) {
   const { prefix } = ctx;
   const lead = pickLead(stories);
@@ -1376,10 +1480,12 @@ function renderRollingFront(stories, edition, ctx) {
   <section class="hed-grid" aria-label="Secondary stories">
       ${heds}
   </section>
+  ${renderHouseAd("feed", prefix)}
   <section class="river" aria-label="Latest">
       ${riverHtml}
   </section>
   ${moreLink}
+  ${renderHouseAd("banner", prefix)}
   ${renderSignup(prefix, "home")}
   <section class="tease-grid" aria-label="Sections">
       ${moduleCards(edition, ctx)}
@@ -1527,6 +1633,7 @@ ${jsonLd || ""}
   ${renderNav(prefix, { showArchive, archivePage })}
 </div></header>
 ${main}
+${renderHouseAd("footer", prefix)}
 <footer>
   <div class="wrap">
     ${partial("footer-cols.html").replace("{{LOGO_DARK}}", logoDark).replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/")).replaceAll("{{LIFESTYLE_LINK}}", esc((prefix || "") + "lifestyle/")).replaceAll("{{REVIEWS_LINK}}", esc((prefix || "") + "reviews/")).replaceAll("{{REVIEWS_SUBMIT_LINK}}", esc((prefix || "") + "reviews/#submit"))}
@@ -1540,6 +1647,7 @@ ${partial("submit.js.html")}
 ${partial("print-recipe.js.html")}
 ${partial("nav.js.html")}
 ${partial("theme.js.html")}
+${partial("house-ads.js.html")}
 ${partial("analytics.html")}
 </body>
 </html>
@@ -1822,7 +1930,9 @@ function renderReviewArticle(review, prefix) {
     ${renderReviewPhotos(review.photos, prefix)}
     ${sources}
     ${shareLink(prefix, review.path, review.title)}
-  </article></main>`;
+  </article>
+  ${renderHouseAd("article", prefix)}
+  </main>`;
 }
 
 function renderPopCulturePage(stories, prefix) {
@@ -1874,7 +1984,9 @@ function renderArticle(article, prefix) {
     <p class="tags">${tags}</p>
     <h3>Sources</h3>
     ${sources}
-  </article></main>`;
+  </article>
+  ${renderHouseAd("article", prefix)}
+  </main>`;
 }
 
 function renderGrowForm() {
@@ -1933,7 +2045,9 @@ function renderStoryArticle(story, prefix) {
     <p class="dek">${inline(story.dek)}</p>
     ${renderStory(withHref(story, prefix), true, { name: "The Stoner Post", date: story.date, dateDisplay: formatLong(story.date) })}
     ${shareLink(prefix, story.path || storyPath(story), story.headline)}
-  </article></main>`;
+  </article>
+  ${renderHouseAd("article", prefix)}
+  </main>`;
 }
 
 function columnArticleLd(article) {
@@ -2013,8 +2127,9 @@ function renderPrivacy(prefix) {
     <p>If you send a pitch from the Reviews page, that form is emailed to The Stoner Post. A person reads it. A photo is optional. There are no accounts, and sending one is not a promise of a review or a score.</p>
     <h3>Newsletter</h3>
     <p>Signups are handled by Kit (kit.com), which stores your email to send the newsletter. Read <a href="https://kit.com/privacy" rel="noopener" target="_blank">Kit's privacy policy</a>. You can unsubscribe from any email.</p>
-    <h3>Ads, later</h3>
-    <p>Ads may show later through the Mantis Ad Network. They are not on the site now. This section will be updated before any ads go live.</p>
+    <h3>Ads</h3>
+    <p>The Stoner Post shows house ads for games and apps from BurnsChronik Studios, the publisher of this site. Those are ordinary links to the studio site or an official store page. They do not use tracking pixels, cookies, or third-party ad code.</p>
+    <p>Ads may show later through the Mantis Ad Network. Mantis ads are not on the site now. This section will be updated before any Mantis ads go live.</p>
     <h3>Contact</h3>
     <p>Questions about this page, a correction, or something you sent us: email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a>.</p>
     ${shareLink(prefix, "/privacy/", "The Stoner Post Privacy")}
@@ -2229,6 +2344,8 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   fs.copyFileSync(path.join(ROOT, "assets", "images", "og.png"), path.join(outDir, "images", "og.png"));
   const articleImages = path.join(ROOT, "assets", "images", "articles");
   if (fs.existsSync(articleImages)) copyDir(articleImages, path.join(outDir, "images", "articles"));
+  const houseAdsImages = path.join(ROOT, "assets", "images", "house-ads");
+  if (fs.existsSync(houseAdsImages)) copyDir(houseAdsImages, path.join(outDir, "images", "house-ads"));
   for (const name of ["og.svg", "wordmark-compact-on-dark.svg", "wordmark-compact-on-light.svg"]) {
     fs.copyFileSync(path.join(ROOT, "assets", "images", name), path.join(outDir, "images", name));
   }
@@ -2343,6 +2460,32 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!privacy.includes("https://kit.com/privacy")) fail("Privacy page is missing Kit's privacy policy");
   if (!privacy.includes("unsubscribe from any email")) fail("Privacy page is missing the unsubscribe line");
   if (!privacy.includes("Mantis Ad Network")) fail("Privacy page is missing the ads note");
+  if (!privacy.includes("house ads")) fail("Privacy page is missing the house-ads note");
+  if (!privacy.includes("do not use tracking pixels")) fail("Privacy page is missing the house-ads tracking note");
+  const ads = loadHouseAds();
+  const homeHas = (name) => home.includes(`data-house-ad="${name}"`);
+  if (!homeHas("feed") || !homeHas("banner") || !homeHas("footer")) fail("Homepage is missing a house-ad placement");
+  if (!home.includes("From our studio")) fail("Homepage is missing the house-ad label");
+  if (home.includes("Winterfrost") || home.toLowerCase().includes("inkplan")) fail("Homepage includes the workbook ad that should stay off");
+  const storySample = stories[0] && (stories[0].path || "").replace(/^\//, "").replace(/\/$/, "");
+  if (storySample) {
+    const storyHtml = fs.readFileSync(path.join(outDir, storySample, "index.html"), "utf8");
+    if (!storyHtml.includes('data-house-ad="article"')) fail("Story pages are missing the end-of-article house ad");
+    if (!storyHtml.includes('data-house-ad="footer"')) fail("Story pages are missing the footer house ad");
+  }
+  for (const file of htmlFiles) {
+    const text = fs.readFileSync(file, "utf8");
+    const name = rel(file);
+    if (/doubleclick|googlesyndication|adnxs|adsense|taboola|outbrain/i.test(text)) fail(`${name} contains third-party ad code`);
+    if (text.includes("data-house-ad=") && /play\.google\.com|burnschronikstudios\.com/.test(text) === false) {
+      fail(`${name} has a house ad without a studio or Play Store link`);
+    }
+  }
+  for (const item of ads.items) {
+    if (!fs.existsSync(path.join(outDir, item.icon)) || !fs.existsSync(path.join(outDir, item.art))) {
+      fail(`Published site is missing house-ad art for ${item.id}`);
+    }
+  }
   if ((home.match(/stoner-news-network\.kit\.com\/c23446c882\/index\.js/g) || []).length < 2) {
     fail("Homepage is missing the larger signup and the footer signup");
   }

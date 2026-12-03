@@ -237,6 +237,11 @@ The "Submit your shot" box is part of the page template, not the weekly file. Th
 
 The 21+ gate, the disclaimer at the top, and the footer are in `scripts/build.js` and `scripts/partials/`. They are not fields in the edition file, so an edition edit cannot drop them. The footer mail link is tips@thestonerpost.com. Pages do not load remote fonts or remote images. Source links are ordinary links a reader chooses to open. Every page, including future editions, loads one script just before `</body>`: Cloudflare Web Analytics, the free cookieless beacon. The footer and the About page say so. There is no content-security-policy meta tag. This repo does not change burnschronikstudios.com or `app-ads.txt`.
 
+## House ads
+
+The site can show first-party house ads for BurnsChronik games and apps. They are ordinary links, labeled "From our studio," with no tracking pixels, cookies, or third-party ad code. Edit `content/house-ads.json` to change the products, copy, or which placement rotates which pool (`live` or `coming`). Official icons and screenshots live in `assets/images/house-ads/`. `scripts/build.js` renders four placements: an in-feed card and a mid-page banner on the front page, an end-of-article card on stories, columns and reviews, and a footer strip on every page. A short inline script picks one product per placement from the path, so the same page always shows the same ad. Links open the official Play Store listing or studio page with `rel="noopener"`. Do not invent ratings, download counts, or store links. The Privacy page describes these ads.
+
+
 ## Photo submissions
 
 The Picture of the Week button opens an on-page form: choose a photo, preview it, optional name, city, and caption, and two required checkboxes. Submit your grow, on `/grow/`, uses the same upload path and adds strain, indoor or outdoor, medium, week, and grow details. The browser shrinks large images before upload. `submitEndpoint` in `content/site.json` is the POST URL (`https://snn-submit.burnschronik.workers.dev`). A failed upload falls back to a prefilled email to tips@thestonerpost.com. The form does not add its own script. Visit counts use the sitewide Cloudflare beacon.

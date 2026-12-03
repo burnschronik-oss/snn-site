@@ -1,0 +1,28 @@
+<script>
+(function(){
+  var slots = document.querySelectorAll("[data-house-ad]");
+  if (!slots.length) return;
+  var path = location.pathname || "/";
+  var offset = { feed: 0, banner: 1, article: 0, footer: 0 };
+  function hash(value){
+    var h = 2166136261;
+    for (var i = 0; i < value.length; i++) {
+      h ^= value.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return h >>> 0;
+  }
+  var base = hash(path);
+  for (var s = 0; s < slots.length; s++) {
+    var slot = slots[s];
+    var items = slot.querySelectorAll(".house-ad-item");
+    if (items.length < 2) continue;
+    var name = slot.getAttribute("data-house-ad") || "";
+    var pick = (base + (offset[name] || 0) + hash(name)) % items.length;
+    for (var i = 0; i < items.length; i++) {
+      if (i === pick) items[i].removeAttribute("hidden");
+      else items[i].setAttribute("hidden", "");
+    }
+  }
+})();
+</script>
