@@ -15,6 +15,8 @@ const path = require("path");
 
 const ROOT = path.resolve(__dirname, "..");
 const ORIGIN = "https://snn.burnschronikstudios.com";
+const VISIT_NOTE = "We count visits with Cloudflare Web Analytics, which uses no cookies and doesn't track you across sites.";
+const BEACON = "<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"74684c2eb9364857877c68a96a18c7e2\"}'></script><!-- End Cloudflare Web Analytics -->";
 const SCHEDULES = {
   daily: {
     taglineHtml: "A new edition every day by 8 AM Pacific. <em>Mellow delivery.</em>",
@@ -522,12 +524,62 @@ function validateColumn(article, fileName, where, byline, folder) {
     if (typeof tag !== "string" || !tag.trim()) fail(`${where}.tags[${index}] must be a non-empty string`);
   });
   if (!Array.isArray(article.body) || article.body.length < 1) fail(`${where}.body must be an array of paragraphs`);
-  article.body.forEach((paragraph, index) => {
-    if (typeof paragraph !== "string" || !paragraph.trim()) fail(`${where}.body[${index}] must be a non-empty string`);
-  });
+  article.body.forEach((block, index) => validateColumnBlock(block, `${where}.body[${index}]`));
   if (!Array.isArray(article.sources)) fail(`${where}.sources must be an array`);
-  article.sources.forEach((source, index) => link(source, `${where}.sources[${index}]`));
+  article.sources.forEach((source, index) => validateColumnSource(source, `${where}.sources[${index}]`));
   article.path = `/${folder}/${slug}/`;
+}
+
+function validateColumnBlock(block, where) {
+  if (typeof block === "string") {
+    if (!block.trim()) fail(`${where} must be a non-empty string`);
+    return;
+  }
+  only(block, ["type", "html"], where);
+  const type = str(block, "type", where);
+  if (!["p", "h2", "h3", "ul"].includes(type)) fail(`${where}.type must be p, h2, h3, or ul`);
+  assertColumnHtml(str(block, "html", where), where);
+}
+
+function assertColumnHtml(html, where) {
+  if (/<\s*script|<\s*iframe|javascript:|on[a-z]+\s*=/i.test(html)) fail(`${where}.html has a disallowed tag or attribute`);
+  for (const tag of html.match(/<\/?\s*([a-z0-9]+)/gi) || []) {
+    const name = tag.replace(/<\/?\s*/, "").toLowerCase();
+    if (!["a", "em", "strong", "li", "br"].includes(name)) fail(`${where}.html uses a <${name}> tag this build does not allow`);
+  }
+  for (const raw of html.match(/href\s*=\s*"[^"]*"/gi) || []) {
+    const href = raw.replace(/^href\s*=\s*"/i, "").replace(/"$/, "");
+    if (/^https:\/\//i.test(href)) continue;
+    if (/^(?:\.\.\/)+#[a-z0-9-]+$/.test(href) || /^#[a-z0-9-]+$/.test(href)) continue;
+    fail(`${where}.html link must be an https URL or an on-site anchor: ${href}`);
+  }
+}
+
+function validateColumnSource(source, where) {
+  if (source && source.href) {
+    link(source, where);
+    return;
+  }
+  only(source, ["title", "outlet", "url", "date"], where);
+  httpsUrl(str(source, "url", where), `${where}.url`);
+  str(source, "title", where);
+  str(source, "outlet", where);
+  if (source.date === undefined || source.date === "") return;
+  parseIso(source.date, `${where}.date`);
+}
+
+function renderColumnBlock(block) {
+  if (typeof block === "string") return `<p>${richText(block)}</p>`;
+  const html = block.html;
+  if (block.type === "ul") return `<ul>${html}</ul>`;
+  if (block.type === "h2" || block.type === "h3") return `<${block.type}>${html}</${block.type}>`;
+  return `<p>${html}</p>`;
+}
+
+function renderColumnSource(source) {
+  if (source.href) return `<li>${extLink(source.href, source.label)}</li>`;
+  const when = source.date ? ` · <time datetime="${esc(source.date)}">${esc(formatLong(source.date))}</time>` : "";
+  return `<li>${extLink(source.url, source.title)} — ${esc(source.outlet)}${when}</li>`;
 }
 
 function loadRecipe() {
@@ -1090,6 +1142,7 @@ ${partial("countdown.js.html")}
 ${partial("submit.js.html")}
 ${partial("print-recipe.js.html")}
 ${partial("nav.js.html")}
+${partial("analytics.html")}
 </body>
 </html>
 `;
@@ -1133,7 +1186,7 @@ function renderEditionPage(edition, ctx) {
 <main id="top" class="wrap">
   ${renderFront(edition, ctx)}
 </main>`;
-  const fine = `Issue No. ${number} · ${edition.dateDisplay}. No trackers, no analytics, no external requests. Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. Wordmark is an original SNN design.`;
+  const fine = `Issue No. ${number} · ${edition.dateDisplay}. ${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. Wordmark is an original SNN design.`;
   return renderDocument({
     title,
     description,
@@ -1175,7 +1228,7 @@ function renderArchivePage(editions, { prefix, potwIgnored }) {
     main,
     showArchive: true,
     archivePage: true,
-    fine: "No trackers, no analytics, no external requests. Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. Wordmark is an original SNN design.",
+    fine: `${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. Wordmark is an original SNN design.`,
   });
 }
 
@@ -1203,7 +1256,7 @@ function pageShell(title, description, canonicalPath, prefix, body, showArchive,
     main: `${body}`,
     showArchive,
     archivePage: false,
-    fine: "No trackers, no analytics, no external requests. Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. Wordmark is an original SNN design.",
+    fine: `${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. Wordmark is an original SNN design.`,
     jsonLd,
     ogType,
   });
@@ -1242,14 +1295,14 @@ function renderColumnIndex(articles, folder, title, intro, prefix) {
 }
 
 function renderArticle(article, prefix) {
-  const paragraphs = article.body.map((paragraph) => `<p>${richText(paragraph)}</p>`).join("\n");
+  const paragraphs = article.body.map((block) => renderColumnBlock(block)).join("\n");
   const sources = article.sources.length
-    ? `<ul>${article.sources.map((source) => `<li>${extLink(source.href, source.label)}</li>`).join("")}</ul>`
+    ? `<ul>${article.sources.map((source) => renderColumnSource(source)).join("")}</ul>`
     : "";
   const tags = article.tags.map((tag) => `<span>${esc(tag)}</span>`).join(" ");
   return `<main id="top" class="wrap"><article class="column">
     <p class="week"><time datetime="${esc(article.date)}">${esc(formatLong(article.date))}</time></p>
-    <h2>${esc(article.title)}</h2>
+    <h1>${esc(article.title)}</h1>
     <p class="dek">${esc(article.dek)}</p>
     <p class="byline">By ${esc(article.byline)}</p>
     ${shareLink(prefix, article.path, article.title)}
@@ -1332,6 +1385,7 @@ function renderAbout(prefix) {
     <h2>About SNN</h2>
     <p class="dek">Stoner News Network is published by BurnsChronik Studios in Temecula, California, for adults 21 and older.</p>
     <p>Email <a href="mailto:snn@burnschronikstudios.com">snn@burnschronikstudios.com</a> for a correction, a tip, or a question. A person reads it.</p>
+    <p>${VISIT_NOTE}</p>
     <h3>Editorial standards</h3>
     <ul>
       <li>News summaries are original and link to the source they came from. The source line keeps that publication's date. The SNN byline date is the edition date.</li>
@@ -1525,7 +1579,13 @@ function assertOutput(outDir, editions, potw) {
     const name = rel(file);
     if (/noindex/i.test(text)) fail(`${name} still contains noindex`);
     if (/preview-bar|>PREVIEW</.test(text)) fail(`${name} still contains the preview banner`);
-    if (/<script[^>]+src=/i.test(text)) fail(`${name} loads an external script`);
+    if (!text.includes(BEACON)) fail(`${name} is missing the Cloudflare Web Analytics beacon`);
+    if (!text.includes(VISIT_NOTE)) fail(`${name} is missing the analytics disclosure`);
+    for (const match of text.matchAll(/<script\b[^>]*\bsrc=['"]([^'"]+)['"]/gi)) {
+      if (match[1] !== "https://static.cloudflareinsights.com/beacon.min.js") {
+        fail(`${name} loads an external script: ${match[1]}`);
+      }
+    }
     if (/<link[^>]*rel=["']stylesheet["'][^>]*href=["']https?:/i.test(text)) fail(`${name} loads an external stylesheet`);
     if (/<img[^>]+src=["']https?:/i.test(text)) fail(`${name} loads an external image`);
     if (/<iframe/i.test(text)) fail(`${name} contains an iframe`);
