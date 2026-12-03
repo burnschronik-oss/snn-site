@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-02",
+  "slug": "hemp-deadline",
+  "position": 1,
+  "category": "Federal law · Hemp",
+  "categoryClass": "fed",
+  "source": "Marijuana Moment",
+  "published": "Published Dec. 1, 2026",
+  "headline": "Hemp Farmers to Congress: Please Hit Snooze on the Dec. 11 THC Cutoff",
+  "dek": "Growers from 13 states, California among them, are urging lawmakers to delay or replace the federal hemp redefinition that takes effect Dec. 11, when most hemp products above 0.4 mg of total THC per container stop counting as hemp.",
+  "body": "Growers from 13 states, California among them, are urging lawmakers to delay or replace the federal hemp redefinition that takes effect Dec. 11, when most hemp products above 0.4 mg of total THC per container stop counting as hemp. They're backing the bipartisan Sheehy–Klobuchar Hemp Guardrails Act, or failing that a one- to two-year extension. The likeliest vehicle is the year-end funding bill, but at least two GOP senators say they won't support a spending bill that reverses the ban, while the White House is pushing for language protecting non-intoxicating CBD products.",
+  "link": {
+    "href": "https://www.marijuanamoment.net/hemp-farmers-plead-with-congress-to-delay-thc-product-ban-scheduled-for-next-week-and-enact-regulations-instead/",
+    "label": "Read at Marijuana Moment →"
+  },
+  "lead": true,
+  "also": {
+    "href": "https://www.whas11.com/article/news/politics/federal-hemp-ban-congress-december-11/417-78b86b6e-e38e-412c-b9ae-9546d7041d47",
+    "label": "WHAS11/AP, Dec. 1",
+    "prefix": "also:"
+  },
+  "clock": {
+    "until": "2026-12-11T05:00:00Z",
+    "fallback": "The rest of the federal hemp redefinition takes effect December 11, 2026. A browser with JavaScript shows a live countdown here.",
+    "after": "The Dec. 11 change is now in effect.",
+    "explain": "On December 11, 2026, most of the hemp redefinition in Public Law 119-37 starts to apply. Public Law 119-103, section 2019, held the rest of that change back until that date. Until then, the new language applies only to products with cannabinoids the cannabis plant cannot make naturally. Starting December 11, hemp is measured by total THC, including THCA, at not more than 0.3% on a dry-weight basis, rather than delta-9 THC alone. A finished product with more than 0.4 mg per container of total THC, counting other cannabinoids with similar effects, no longer counts as hemp. Viable seeds from a plant over that 0.3% total-THC line are out of the hemp definition too. Seeds from a plant at or under the line still count as hemp, because the definition still includes the seeds of a hemp plant. The statute does not add a separate mail or delivery rule. What changes is the classification: a seed or product that no longer counts as hemp is treated as marijuana under the Controlled Substances Act. The law names December 11 and not an hour. This countdown uses 12:00 a.m. Eastern.",
+    "sources": [
+      {
+        "href": "https://www.congress.gov/119/plaws/publ103/PLAW-119publ103.htm",
+        "label": "Public Law 119-103"
+      },
+      {
+        "href": "https://uscode.house.gov/us/usc/119-149/t7/chapter38-subchapterVII.html",
+        "label": "7 U.S.C. 1639o"
+      },
+      {
+        "href": "https://www.congress.gov/crs-product/LSB11496",
+        "label": "CRS LSB11496"
+      }
+    ],
+    "action": {
+      "href": "https://hempsupporter.com/bill/stop-the-hemp-ban-before-december-11th/",
+      "label": "Contact Congress via the U.S. Hemp Roundtable →"
+    }
+  }
+}
