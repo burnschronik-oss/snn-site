@@ -492,6 +492,7 @@ function validateReview(review, fileName, where) {
   }
   if (review.product) validateReviewProduct(review.product, `${where}.product`);
   if (review.rating) validateReviewRating(review.rating, `${where}.rating`);
+  if (review.photos !== undefined) validateReviewPhotos(review.photos, where);
   review.path = reviewPath(review);
   review.column = "The Weekly Burn";
 }
@@ -500,6 +501,30 @@ function validateReviewProduct(product, where) {
   only(product, ["name", "brand", "type", "lineage", "retailer", "retailer_city", "purchase_date", "price_paid", "package", "batch", "label_thc", "label_terpenes", "lab", "license", "license_checked"], where);
   Object.keys(product).forEach((key) => {
     if (product[key] !== undefined && product[key] !== "") str(product, key, where);
+  });
+}
+
+function validateReviewPhotos(photos, where) {
+  if (!Array.isArray(photos)) fail(`${where}.photos must be an array`);
+  photos.forEach((photo, index) => {
+    const at = `${where}.photos[${index}]`;
+    if (!photo || typeof photo !== "object" || Array.isArray(photo)) fail(`${at} must be an object`);
+    only(photo, ["image", "alt", "caption", "credit", "width", "height"], at);
+    const image = str(photo, "image", at);
+    if (!/^images\/[A-Za-z0-9][A-Za-z0-9._-]*\.(webp|jpe?g)$/.test(image)) {
+      fail(`${at}.image must look like images/photo.webp or images/photo.jpg`);
+    }
+    const src = path.join(ROOT, "assets", image);
+    if (!fs.existsSync(src)) fail(`${at}.image does not match a file at assets/${image}`);
+    const bytes = fs.statSync(src).size;
+    if (bytes > 300 * 1024) fail(`${at} image is ${bytes} bytes. Keep it under 300KB.`);
+    str(photo, "alt", at);
+    if (photo.caption !== undefined && photo.caption !== "") str(photo, "caption", at);
+    if (photo.credit !== undefined && photo.credit !== "") str(photo, "credit", at);
+    if (!Number.isInteger(photo.width) || photo.width < 1) fail(`${at}.width must be a positive integer`);
+    if (!Number.isInteger(photo.height) || photo.height < 1) fail(`${at}.height must be a positive integer`);
+    photo.src = src;
+    photo.bytes = bytes;
   });
 }
 
@@ -1652,6 +1677,21 @@ function renderReviewsIndex(reviews, prefix) {
   </main>`;
 }
 
+function renderReviewPhotos(photos, prefix) {
+  if (!Array.isArray(photos) || !photos.length) return "";
+  const figures = photos.map((photo) => {
+    let caption = photo.caption || "";
+    if (photo.credit && !caption.includes(photo.credit)) {
+      caption = caption ? `${caption} Photo by ${photo.credit}.` : `Photo by ${photo.credit}.`;
+    }
+    return `<figure class="review-photo">
+        <img src="${esc((prefix || "") + photo.image)}" alt="${esc(photo.alt)}" width="${photo.width}" height="${photo.height}">
+        ${caption ? `<figcaption>${esc(caption)}</figcaption>` : ""}
+      </figure>`;
+  }).join("\n");
+  return `<div class="review-photos">${figures}</div>`;
+}
+
 function renderReviewArticle(review, prefix) {
   const who = review.reader_review
     ? `Reader review, edited by SNN${review.byline ? `. ${review.byline}` : ""}`
@@ -1671,6 +1711,7 @@ function renderReviewArticle(review, prefix) {
     ${renderFacts(review.product)}
     ${body}
     ${renderRating(review.rating)}
+    ${renderReviewPhotos(review.photos, prefix)}
     ${sources}
     ${shareLink(prefix, review.path, review.title)}
   </article></main>`;
@@ -2077,6 +2118,14 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
     fs.mkdirSync(path.dirname(strainDest), { recursive: true });
     fs.copyFileSync(strain.src, strainDest);
   }
+  for (const review of reviews) {
+    for (const photo of review.photos || []) {
+      if (!photo.src) continue;
+      const dest = path.join(outDir, photo.image);
+      fs.mkdirSync(path.dirname(dest), { recursive: true });
+      fs.copyFileSync(photo.src, dest);
+    }
+  }
 
   fs.writeFileSync(path.join(outDir, "CNAME"), "snn.burnschronikstudios.com\n");
   fs.writeFileSync(path.join(outDir, ".nojekyll"), "");
@@ -2176,7 +2225,18 @@ function assertOutput(outDir, editions, potw) {
   if (!reviewsPage.includes('name="kind" value="review"')) fail("Reviews form is missing kind=review");
   if (!reviewsPage.includes("SNN%20Review%20Submission")) fail("Reviews mailto subject is wrong");
   if (!reviewsPage.includes('name="company"')) fail("Reviews form is missing the honeypot");
-  if (reviewsPage.includes("SomaRosa")) fail("A review was published before Sean signed off");
+  if (!reviewsPage.includes("SomaRosa Mimosa: Great Citrus Flavor, an Even Burn, and a Decent High")) {
+    fail("Reviews index is missing the SomaRosa Mimosa review");
+  }
+  if (!reviewsPage.includes("reviews/2026/12/03/somarosa-mimosa/")) fail("Reviews index is missing the SomaRosa review link");
+  const somaReview = fs.readFileSync(path.join(outDir, "reviews", "2026", "12", "03", "somarosa-mimosa", "index.html"), "utf8");
+  if (!somaReview.includes("somarosa-mimosa-bag.webp") || !somaReview.includes("somarosa-mimosa-label.webp")) {
+    fail("SomaRosa review is missing its bag and label photos");
+  }
+  if (!somaReview.includes("Photo by Sean Burns")) fail("SomaRosa review is missing the photo credit");
+  if (somaReview.includes('class="rating-card"')) fail("SomaRosa review must not show a score card");
+  if (!fs.existsSync(path.join(outDir, "images", "somarosa-mimosa-bag.webp"))) fail("SomaRosa bag photo was not copied into the site");
+  if (!fs.existsSync(path.join(outDir, "images", "somarosa-mimosa-label.webp"))) fail("SomaRosa label photo was not copied into the site");
   if (!about.includes("The Weekly Burn")) fail("About page is missing the reviews link");
   const privacyPage = fs.readFileSync(path.join(outDir, "privacy", "index.html"), "utf8");
   if (!privacyPage.includes("Review submissions")) fail("Privacy page is missing review submissions");
@@ -2229,7 +2289,7 @@ function assertLocalRefs(outDir, file, text) {
   }
 }
 
-function selfTest(editions, potw, strain, recipe, culture, grow, stories) {
+function selfTest(editions, potw, strain, recipe, culture, grow, stories, reviews = []) {
   const copy = JSON.parse(JSON.stringify(editions[0]));
   copy.date = "2026-12-03";
   copy.issue = 2;
@@ -2257,7 +2317,7 @@ function selfTest(editions, potw, strain, recipe, culture, grow, stories) {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), "snn-self-"));
   const outOne = fs.mkdtempSync(path.join(os.tmpdir(), "snn-one-"));
   try {
-    buildSite({ editions: [copy, editions[0]], potw, strain, recipe, culture, grow, stories: [fake, ...stories], outDir: out });
+    buildSite({ editions: [copy, editions[0]], potw, strain, recipe, culture, grow, stories: [fake, ...stories], reviews, outDir: out });
     const deals = fs.readFileSync(path.join(out, "deals", "index.html"), "utf8");
     if (deals.includes("Expired Test Shop")) fail("self-test: an expired deal stayed on the current deals page");
     const home = fs.readFileSync(path.join(out, "index.html"), "utf8");
@@ -2267,7 +2327,7 @@ function selfTest(editions, potw, strain, recipe, culture, grow, stories) {
     const older = fs.readFileSync(path.join(out, "editions", "2026-12-02", "index.html"), "utf8");
     if (!older.includes(">Archive<")) fail("self-test: older edition is missing Archive");
     if (!older.includes("Hemp Farmers to Congress")) fail("self-test: older edition lost its story");
-    buildSite({ editions: [editions[0]], potw, strain, recipe, culture, grow, stories, outDir: outOne });
+    buildSite({ editions: [editions[0]], potw, strain, recipe, culture, grow, stories, reviews, outDir: outOne });
     console.log("self-test ok");
   } finally {
     fs.rmSync(out, { recursive: true, force: true });
