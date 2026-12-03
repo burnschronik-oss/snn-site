@@ -41,5 +41,13 @@
       "href": "https://hempsupporter.com/bill/stop-the-hemp-ban-before-december-11th/",
       "label": "Contact Congress via the U.S. Hemp Roundtable →"
     }
+  },
+  "image": {
+    "image": "images/articles/hemp-deadline-hero.webp",
+    "og": "images/articles/hemp-deadline-og.jpg",
+    "alt": "Illustration of a gold hourglass with lime-green sand running out in a hemp field, with a capitol dome on the horizon.",
+    "caption": "Illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
   }
 }

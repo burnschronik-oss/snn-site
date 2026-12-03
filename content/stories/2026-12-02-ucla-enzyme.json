@@ -12,5 +12,13 @@
   "link": {
     "href": "https://www.nature.com/articles/s41467-026-79495-5",
     "label": "Read the paper →"
+  },
+  "image": {
+    "image": "images/articles/ucla-enzyme-hero.webp",
+    "og": "images/articles/ucla-enzyme-og.jpg",
+    "alt": "Illustration of a looping lime and purple protein ribbon around a small gold gate, with a faint cannabis leaf behind it.",
+    "caption": "Illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
   }
 }

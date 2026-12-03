@@ -12,5 +12,13 @@
   "link": {
     "href": "https://www.sec.gov/Archives/edgar/data/0001228454/000119312526483009/d79585dex991.htm",
     "label": "Read the release (SEC) →"
+  },
+  "image": {
+    "image": "images/articles/bcb-bank-exit-hero.webp",
+    "og": "images/articles/bcb-bank-exit-og.jpg",
+    "alt": "Illustration of an open bank vault packed with folders stamped with a leaf, with more folders loaded on a hand truck.",
+    "caption": "Illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
   }
 }

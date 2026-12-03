@@ -12,5 +12,13 @@
   "link": {
     "href": "https://ncnewsline.com/2026/12/01/north-carolina-governor-favors-abc-model-for-cannabis-legalization/",
     "label": "Read at NC Newsline →"
+  },
+  "image": {
+    "image": "images/articles/nc-governor-hero.webp",
+    "og": "images/articles/nc-governor-og.jpg",
+    "alt": "Illustration of a modest, government-style shop at night with plain jars in the window, a leaf emblem over the door and a velvet rope outside.",
+    "caption": "Illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
   }
 }

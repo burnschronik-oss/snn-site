@@ -58,5 +58,13 @@
       "width": 1200,
       "height": 1600
     }
-  ]
+  ],
+  "image": {
+    "image": "images/articles/somarosa-mimosa-hero.webp",
+    "og": "images/articles/somarosa-mimosa-og.jpg",
+    "alt": "Illustration of a glass jar of cannabis flower beside a plain kraft pouch, sliced lemons and oranges and a glass of orange juice.",
+    "caption": "Illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
+  }
 }

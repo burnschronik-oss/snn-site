@@ -12,5 +12,13 @@
   "link": {
     "href": "https://www.cannabisnews.org/united-states-cannabis-news/arkansas-medical-marijuana-labeling-rules-added-substances-poison-control-allergens/",
     "label": "Read at CannabisNews.org →"
+  },
+  "image": {
+    "image": "images/articles/arkansas-labels-hero.webp",
+    "og": "images/articles/arkansas-labels-og.jpg",
+    "alt": "Illustration of an amber medicine-style jar with a blank label showing a warning triangle, phone and leaf icon, next to a checklist clipboard.",
+    "caption": "Illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
   }
 }

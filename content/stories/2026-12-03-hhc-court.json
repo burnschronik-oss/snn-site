@@ -42,5 +42,13 @@
       "href": "https://hempsupporter.com/bill/stop-the-hemp-ban-before-december-11th/",
       "label": "Contact Congress via the U.S. Hemp Roundtable →"
     }
+  },
+  "image": {
+    "image": "images/articles/hhc-court-hero.webp",
+    "og": "images/articles/hhc-court-og.jpg",
+    "alt": "Illustration of a gavel smashing a red stamp block beside scales of justice holding a lab flask and a hemp leaf, with torn rule pages flying.",
+    "caption": "Illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
   }
 }

@@ -157,5 +157,13 @@
       "url": "https://www.northatlanticseed.com/product/dirty-unicorn/",
       "date": ""
     }
-  ]
+  ],
+  "image": {
+    "image": "images/articles/dont-let-december-dry-out-your-six-plant-grow-hero.webp",
+    "og": "images/articles/dont-let-december-dry-out-your-six-plant-grow-og.jpg",
+    "alt": "Illustration of a grow tent with six cannabis plants in fabric bags on a tray, with a humidifier, a gauge and a frosty window.",
+    "caption": "Illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
+  }
 }

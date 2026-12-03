@@ -12,5 +12,13 @@
   "link": {
     "href": "https://variety.com/2026/film/festivals/yassine-el-idrissi-halima-shanghai-film-festival-1236782547/",
     "label": "Read at Variety →"
+  },
+  "image": {
+    "image": "images/articles/halima-shanghai-hero.webp",
+    "og": "images/articles/halima-shanghai-og.jpg",
+    "alt": "Illustration of a film reel and movie camera between a Moroccan tiled archway and the Shanghai skyline, with a gold laurel wreath and a potted cannabis plant.",
+    "caption": "Illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
   }
 }

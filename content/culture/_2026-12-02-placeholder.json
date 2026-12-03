@@ -8,7 +8,7 @@
   "tags": ["template"],
   "body": [
     "PLACEHOLDER. Do not publish this file. Copy it to content/culture/YYYY-MM-DD-your-slug.json, set publish to true or delete that field, and write the column under the byline The Stoner Post Culture Desk.",
-    "Paragraphs can include a source link like [The Stoner Post](https://thestonerpost.com/) and *italics*. Do not invent a human byline."
+    "Every published column also needs an image block at the end of the file (image, og, alt, caption, width, height; see README, Article images). Paragraphs can include a source link like [The Stoner Post](https://thestonerpost.com/) and *italics*. Do not invent a human byline."
   ],
   "sources": [
     { "href": "https://thestonerpost.com/", "label": "The Stoner Post" }

@@ -17,5 +17,13 @@
     "href": "https://thestonerpost.com/news/2026/12/02/hemp-deadline/",
     "label": "Our Dec. 2 story on the Dec. 11 cutoff",
     "prefix": "background:"
+  },
+  "image": {
+    "image": "images/articles/colorado-hemp-guidance-hero.webp",
+    "og": "images/articles/colorado-hemp-guidance-og.jpg",
+    "alt": "Illustration of snow-capped mountains and a hemp field divided by a glowing dotted border line, with a shield and a loose memo in the foreground.",
+    "caption": "Illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
   }
 }

@@ -8,7 +8,8 @@
   "tags": ["template", "home grow"],
   "body": [
     "PLACEHOLDER. Do not publish this file. Copy it to content/grow/YYYY-MM-DD-your-slug.json and write the weekly Grow Tips column under the byline The Stoner Post Grow Desk.",
-    "Frame every piece for adults 21 and older. Tell readers to check state and local law. California allows adults 21+ to grow up to six plants at home. Do not make medical claims."
+    "Frame every piece for adults 21 and older. Tell readers to check state and local law. California allows adults 21+ to grow up to six plants at home. Do not make medical claims.",
+    "Every published column also needs an image block at the end of the file (image, og, alt, caption, width, height; see README, Article images)."
   ],
   "sources": [
     { "href": "https://thestonerpost.com/", "label": "The Stoner Post" }

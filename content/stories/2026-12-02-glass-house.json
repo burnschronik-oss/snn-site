@@ -12,5 +12,13 @@
   "link": {
     "href": "https://glasshousebrands.com/press-release/glass-house-brands-promotes-graham-farrar-to-chief-executive-officer/",
     "label": "Read the release →"
+  },
+  "image": {
+    "image": "images/articles/glass-house-hero.webp",
+    "og": "images/articles/glass-house-og.jpg",
+    "alt": "Illustration of a glass greenhouse full of plants on a California hillside at sunset, with a large brass key in the foreground.",
+    "caption": "Illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
   }
 }

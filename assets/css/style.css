@@ -472,3 +472,22 @@ html[data-theme="dark"] .potw-photo img,html[data-theme="dark"] .strain-photo im
 .column th,.column td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top;color:var(--text)}
 .column th{background:var(--nav);color:#fff}
 .column figcaption,figcaption{color:var(--muted)}
+
+/* Article images: 1600x900 hero on every story, column and review; small lazy thumbnails in lists */
+.hero{margin:0 0 16px}
+.hero img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:8px;background:var(--ink)}
+.hero figcaption{font-size:13px;line-height:1.35;margin-top:6px;color:var(--muted)}
+.story.big .hero figcaption{color:#c8c4b6}
+.card.story .hero{margin:-18px -18px 12px}
+.card.story .hero img{border-radius:8px 8px 0 0}
+.card.story .hero figcaption{padding:0 18px}
+html[data-theme="dark"] .column .hero img{background:var(--ink);box-shadow:none}
+.river-item.has-thumb{display:grid;grid-template-columns:200px 1fr;gap:14px;align-items:start}
+.river-thumb{display:block;width:200px;height:auto;aspect-ratio:16/9;border-radius:6px;background:var(--ink)}
+.river-text{display:block;min-width:0}
+.river-text strong{margin-top:8px}
+@media (max-width:560px){
+  .river-item.has-thumb{grid-template-columns:1fr;gap:10px}
+  .river-thumb{width:100%}
+}
+.story.big .hero{align-self:stretch;width:100%}
