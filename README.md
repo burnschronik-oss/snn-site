@@ -28,16 +28,16 @@ The site opens in dark mode. A Light / Dark control in the header stores the cho
 
 | Page | What it shows | File that feeds it |
 | --- | --- | --- |
-| `/` | Lead story, secondary row, Latest river, then Deals, Munchies, Food Day, Picks, Picture of the Week, Recipe, Strain, Grow, and Culture | `content/stories/` plus the latest edition's daily modules |
+| `/` | Lead story, secondary row, Latest river, then Deals, Munchies, Food Day, Picks, Picture of the Week, Recipe, Strain, Grow, Culture & Lifestyle, and Pop Culture | `content/stories/` plus the latest edition's daily modules |
 | `/news/YYYY/MM/DD/slug/` | One story: headline, dek, summary, source, date, section, share, and NewsArticle data | `content/stories/YYYY-MM-DD-slug.json` |
 | `/news/` | Every story, newest first | `content/stories/` |
 | `/pop-culture/` | Stories tagged Pop Culture (`categoryClass` `pop`), newest first | `content/stories/` |
-| `/lifestyle/` | Stories tagged Lifestyle (`categoryClass` `life`), newest first | `content/stories/` |
+| `/lifestyle/` | Redirects to `/culture/` (GitHub Pages has no server redirects, so this is a static redirect page) | built by `scripts/build.js` |
 | `/reviews/` and `/reviews/YYYY/MM/DD/slug/` | The Weekly Burn. No review is published until Sean signs off | `content/reviews/YYYY-MM-DD-slug.json` |
 | `/editions/YYYY-MM-DD/` | That day's roundup. The URL stays up after newer stories land | `content/editions/YYYY-MM-DD.json` and the stories dated that day |
 | `/deals/` | SoCal Deals, including shops closest to Temecula | each edition's `deals` |
 | `/munchies/` | National Food Day and the munchies list | each edition's `foodDay` and `munchies` |
-| `/culture/` and `/culture/<slug>/` | Culture columns, newest first | `content/culture/YYYY-MM-DD-slug.json` |
+| `/culture/` and `/culture/<slug>/` | Culture & Lifestyle: culture columns plus stories tagged `cult` or `life`, newest first. Column URLs stay `/culture/<slug>/` | `content/culture/YYYY-MM-DD-slug.json` and `content/stories/` |
 | `/grow/` and `/grow/<slug>/` | Grow Tips, newest first, plus Submit your grow | `content/grow/YYYY-MM-DD-slug.json` |
 | `/strains/` | Strain of the Month and each edition's Picks | `content/strain-of-the-month.json` and each edition's `picks` |
 | `/recipes/` | Infused Recipe of the Week, with the print button | `content/recipe-of-the-week.json` |
@@ -72,7 +72,7 @@ Every story, culture column, grow column and review carries one hero image, made
 - Make the picture with the house-style prompt, then run `python3 scripts/export-article-image.py <generated-file> <slug>`. It writes `assets/images/articles/<slug>-hero.webp` (1600x900) and `<slug>-og.jpg` (1200x630), each under 250 KB.
 - Original or properly licensed art only. No news-outlet photos, brand product shots, logos, official seals, text in the image, real people's likenesses, or medical-claim imagery. Products are generic.
 - Real photos: when a properly licensed photo fits the story, use it instead of an illustration. Files go in `assets/images/articles/photos/`, the `image` block gets a `credit` object, and `content/photo-credits.json` records the source, author and license. Rules and the block shape are in `notes/photo-licensing.md`. Public domain, CC0, CC BY and CC BY-SA only.
-- The hero shows on the story page (loaded first) and the same file is used as a lazy-loaded thumbnail in the News, Pop Culture, Lifestyle and Reviews lists. The 1200x630 file is the `og:image` and Twitter card image. A piece with no `image` falls back to `images/og.png`.
+- The hero shows on the story page (loaded first) and the same file is used as a lazy-loaded thumbnail in the News, Pop Culture, Culture & Lifestyle and Reviews lists. The 1200x630 file is the `og:image` and Twitter card image. A piece with no `image` falls back to `images/og.png`.
 - The Deals and Munchies pages take theirs from `sectionImages` in `content/site.json`.
 - The build fails if an image path is wrong, a file is missing or over 300 KB, or the alt text is empty.
 
@@ -80,7 +80,7 @@ A new edition file is only needed when the daily modules change on a new date. C
 
 If the file is wrong, the build stops and names the file and field. Fix that and push again.
 
-The nav always lists Front, News, Deals, Munchies, Culture, Grow, Strains, Recipes, and Photos. When a second edition file exists, the build adds an Archive link and an `/archive/` page. It does not add that link for issue 1 alone.
+The nav always lists Front, News, Deals, Munchies, Culture & Lifestyle, Pop Culture, Grow, Reviews, Strains, Recipes, Photos, and About. When a second edition file exists, the build adds an Archive link and an `/archive/` page. It does not add that link for issue 1 alone.
 
 Check it locally before pushing:
 
@@ -104,7 +104,7 @@ Open `http://127.0.0.1:8080/` and `http://127.0.0.1:8080/editions/YYYY-MM-DD/`.
 | Field | What it is |
 | --- | --- |
 | `category` | Chip label, such as `Federal law · Hemp` |
-| `categoryClass` | One of `fed`, `state`, `biz`, `sci`, `cult`, `pop`, `life`. Use `pop` and the category `Pop Culture` for mainstream shows, movies, music, and on-the-record celebrity news (`/pop-culture/`). Use `life` and the category `Lifestyle` for apparel, streetwear, gear, munchies, energy drinks, games, and events (`/lifestyle/`). |
+| `categoryClass` | One of `fed`, `state`, `biz`, `sci`, `cult`, `pop`, `life`. Use `pop` and the category `Pop Culture` for mainstream shows, movies, music, and on-the-record celebrity news (`/pop-culture/`). Use `cult` or `life` and the category `Culture & Lifestyle` for culture and lifestyle news — apparel, streetwear, gear, munchies, energy drinks, games, and events (`/culture/`). Long culture columns still go in `content/culture/`. |
 | `source` | Publication name, shown in bold |
 | `published` | The rest of that byline, copied from the source. Issue 1 uses `Published Dec. 1, 2026` or, for the Glass House release, `Dec. 1, 2026` |
 | `headline` | Story title |
@@ -153,7 +153,7 @@ In prose fields (`headline`, `body`, `what`, `details`, `caveat`, `expires`, `li
 
 ## Culture column
 
-Long pieces live in `content/culture/YYYY-MM-DD-slug.json` and publish at `/culture/slug/`. The index is `/culture/`. Fields: `title`, `dek`, `byline`, `date`, `slug`, `tags`, `body` (paragraphs; a phrase in `[label](https://...)` becomes a link, and `*italics*` stay italics), and `sources` (`href` and `label`). `byline` must be exactly `The Stoner Post Culture Desk`. Do not invent a person's name.
+Long pieces live in `content/culture/YYYY-MM-DD-slug.json` and publish at `/culture/slug/`. The Culture & Lifestyle index is `/culture/`, and it also lists news stories tagged `cult` or `life`. Fields: `title`, `dek`, `byline`, `date`, `slug`, `tags`, `body` (paragraphs; a phrase in `[label](https://...)` becomes a link, and `*italics*` stay italics), and `sources` (`href` and `label`). `byline` must be exactly `The Stoner Post Culture Desk`. Do not invent a person's name.
 
 A file whose name starts with `_`, or that sets `"publish": false`, is a draft. The default build skips it. `node scripts/build.js --drafts` includes drafts for a local look and is not what GitHub Actions runs. `content/culture/_2026-12-02-placeholder.json` is that draft. Copy it when you write the first real column, drop the underscore, and remove `publish` or set it to true.
 
@@ -264,7 +264,7 @@ The published site also gets `CNAME` (`thestonerpost.com`), `robots.txt`, `sitem
 
 Every build rewrites `sitemap.xml`, `robots.txt`, and `feed.xml` from the files in `content/`. Pushing the day's edition to `main` is what keeps them current. There is no separate sitemap edit.
 
-`robots.txt` allows all crawlers and points at `https://thestonerpost.com/sitemap.xml`. The sitemap lists the homepage, every section page (`/news/`, `/deals/`, `/munchies/`, `/culture/`, `/grow/`, `/strains/`, `/recipes/`, `/photos/`, `/about/`, `/privacy/`), every story at `/news/YYYY/MM/DD/slug/`, every `/editions/YYYY-MM-DD/`, every published culture and grow article, and `/archive/` once a second edition exists. The RSS feed includes every story URL. Each URL has a `lastmod`: the edition date for the front page, news, deals, munchies, about, privacy, and that edition; the column date for a culture or grow piece; `weekOf` for the recipe and the photo; the later of the strain month and the latest edition for `/strains/`.
+`robots.txt` allows all crawlers and points at `https://thestonerpost.com/sitemap.xml`. The sitemap lists the homepage, every section page (`/news/`, `/deals/`, `/munchies/`, `/culture/`, `/pop-culture/`, `/reviews/`, `/grow/`, `/strains/`, `/recipes/`, `/photos/`, `/about/`, `/media-kit/`, `/privacy/`), every story at `/news/YYYY/MM/DD/slug/`, every `/editions/YYYY-MM-DD/`, every published culture and grow article, and `/archive/` once a second edition exists. `/lifestyle/` redirects to `/culture/` and is not in the sitemap. The RSS feed includes every story URL. Each URL has a `lastmod`: the edition date for the front page, news, deals, munchies, about, privacy, and that edition; the newest Culture & Lifestyle item (column or tagged story) for `/culture/`; the column date for a culture or grow piece; `weekOf` for the recipe and the photo; the later of the strain month and the latest edition for `/strains/`.
 
 `feed.xml` is the RSS feed. It lists the latest 30 news stories and published culture or grow columns, newest first. Each item uses 8:00 AM Pacific on its date. Every HTML page links that feed from the head. Draft files (a leading underscore or `"publish": false`) stay out of the feed and the sitemap.
 

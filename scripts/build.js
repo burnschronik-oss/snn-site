@@ -48,6 +48,8 @@ let SITE = null;
 const WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const CATEGORIES = ["fed", "state", "biz", "sci", "cult", "pop", "life"];
+const CULTURE_LIFESTYLE_NAME = "Culture & Lifestyle";
+const CULTURE_LIFESTYLE_CLASSES = new Set(["cult", "life"]);
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 function fail(message) {
@@ -489,6 +491,27 @@ function storyPath(story) {
 
 function storyHref(story, prefix) {
   return `${prefix || ""}${storyPath(story).replace(/^\//, "")}`;
+}
+
+
+function isCultureLifestyleStory(story) {
+  return CULTURE_LIFESTYLE_CLASSES.has(story.categoryClass);
+}
+
+function cultureLifestyleStories(stories) {
+  return stories.filter(isCultureLifestyleStory);
+}
+
+function latestCultureLifestyle(culture, stories) {
+  const items = [];
+  for (const article of culture) {
+    items.push({ date: article.date, title: article.title, dek: article.dek });
+  }
+  for (const story of cultureLifestyleStories(stories)) {
+    items.push({ date: story.updated || story.date, title: story.headline, dek: story.dek });
+  }
+  items.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  return items[0] || null;
 }
 
 function pickLead(stories) {
@@ -1292,9 +1315,8 @@ function renderNav(prefix, { showArchive }) {
     ["news/", "News"],
     ["deals/", "Deals"],
     ["munchies/", "Munchies"],
-    ["culture/", "Culture"],
+    ["culture/", CULTURE_LIFESTYLE_NAME],
     ["pop-culture/", "Pop Culture"],
-    ["lifestyle/", "Lifestyle"],
     ["grow/", "Grow"],
     ["reviews/", "Reviews"],
     ["strains/", "Strains"],
@@ -1316,15 +1338,13 @@ function shareLink(prefix, urlPath, text) {
 }
 
 function moduleCards(edition, { prefix, potw, strain, recipe, culture, grow, stories = [], reviews = [] }) {
-  const latestCulture = culture[0];
+  const latestMerged = latestCultureLifestyle(culture, stories);
   const latestGrow = grow[0];
   const latestPop = stories.find((story) => story.categoryClass === "pop");
-  const latestLife = stories.find((story) => story.categoryClass === "life");
   const latestReview = reviews[0];
   const cards = [
-    ["Culture", latestCulture ? latestCulture.title : "The column starts when the desk files", latestCulture ? latestCulture.dek : "Long pieces from The Stoner Post Culture Desk. No column is up yet.", `${prefix}culture/`],
+    [CULTURE_LIFESTYLE_NAME, latestMerged ? latestMerged.title : "The section starts when the desk files", latestMerged ? latestMerged.dek : "Culture columns, plus apparel, gear, munchies, energy drinks, games, and events. Nothing is up yet.", `${prefix}culture/`],
     ["Pop Culture", latestPop ? latestPop.headline : "Shows, movies, music", latestPop ? latestPop.dek : "Cannabis in the mainstream, with the source attached.", `${prefix}pop-culture/`],
-    ["Lifestyle", latestLife ? latestLife.headline : "Apparel, gear, and the rest of the day", latestLife ? latestLife.dek : "Streetwear, gear, munchies, energy drinks, games, and events.", `${prefix}lifestyle/`],
     ["The Weekly Burn", latestReview ? latestReview.title : "Reviews by Sean Burns", latestReview ? latestReview.dek : "First-hand notes on brands, strains, seeds, and home-grow plants. Nothing filed yet.", `${prefix}reviews/`],
     ["Deals", "SoCal deals, closest to Temecula", edition.deals.intro, `${prefix}deals/`],
     ["Strain", strain.strain, strain.blurb, `${prefix}strains/`],
@@ -1564,7 +1584,7 @@ function renderTicker(items, prefix) {
 </div>`;
 }
 
-function renderDocument({ title, description, canonicalPath, prefix, topLeft, main, showArchive, archivePage, fine, jsonLd, ogType, ogImage }) {
+function renderDocument({ title, description, canonicalPath, prefix, topLeft, main, showArchive, archivePage, fine, jsonLd, ogType, ogImage, redirectTo }) {
   const homeHref = prefix || "./";
   const logoDark = esc((prefix || "") + "images/wordmark-compact-on-dark.svg");
   const logoLight = esc((prefix || "") + "images/wordmark-compact-on-light.svg");
@@ -1579,7 +1599,9 @@ function renderDocument({ title, description, canonicalPath, prefix, topLeft, ma
 ${partial("theme-head.html")}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<link rel="canonical" href="${esc(ORIGIN + canonicalPath)}">
+<link rel="canonical" href="${esc(ORIGIN + canonicalPath)}">${redirectTo ? `
+<meta http-equiv="refresh" content="0;url=${esc(redirectTo)}">
+<script>location.replace(${JSON.stringify(redirectTo)});</script>` : ""}
 <link rel="icon" href="${esc(ORIGIN + "/favicon.svg")}" type="image/svg+xml">
 <link rel="icon" href="${esc(ORIGIN + "/favicon.ico")}" sizes="48x48">
 <link rel="icon" href="${esc(ORIGIN + "/favicon-32.png")}" type="image/png" sizes="32x32">
@@ -1636,7 +1658,7 @@ ${main}
 ${renderHouseAd("footer", prefix)}
 <footer>
   <div class="wrap">
-    ${partial("footer-cols.html").replace("{{LOGO_DARK}}", logoDark).replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/")).replaceAll("{{LIFESTYLE_LINK}}", esc((prefix || "") + "lifestyle/")).replaceAll("{{REVIEWS_LINK}}", esc((prefix || "") + "reviews/")).replaceAll("{{REVIEWS_SUBMIT_LINK}}", esc((prefix || "") + "reviews/#submit"))}
+    ${partial("footer-cols.html").replace("{{LOGO_DARK}}", logoDark).replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/")).replaceAll("{{CULTURE_LINK}}", esc((prefix || "") + "culture/")).replaceAll("{{REVIEWS_LINK}}", esc((prefix || "") + "reviews/")).replaceAll("{{REVIEWS_SUBMIT_LINK}}", esc((prefix || "") + "reviews/#submit"))}
     ${renderSignup(prefix, "footer")}
     <p class="fine">${esc(fine)}</p>
   </div>
@@ -1756,7 +1778,7 @@ function walk(dir) {
   return out;
 }
 
-function pageShell(title, description, canonicalPath, prefix, body, showArchive, jsonLd, ogType, ogImage) {
+function pageShell(title, description, canonicalPath, prefix, body, showArchive, jsonLd, ogType, ogImage, redirectTo) {
   return renderDocument({
     title,
     description,
@@ -1770,15 +1792,27 @@ function pageShell(title, description, canonicalPath, prefix, body, showArchive,
     jsonLd,
     ogType,
     ogImage,
+    redirectTo,
   });
 }
 
-function renderLifestylePage(stories, prefix) {
-  const items = stories.filter((story) => story.categoryClass === "life");
+function renderColumnRiverItem(article, prefix) {
+  const href = `${prefix || ""}culture/${article.slug}/`;
+  const text = `<span class="cat cult">${esc(CULTURE_LIFESTYLE_NAME)}</span><strong>${inline(article.title)}</strong><em>${inline(article.dek)}</em><span class="when">By ${esc(article.byline)} · <time datetime="${esc(article.date)}">${esc(formatLong(article.date))}</time></span>`;
+  if (article.image) return `<a class="river-item has-thumb" href="${esc(href)}">${renderThumb(article.image, prefix)}<span class="river-text">${text}</span></a>`;
+  return `<a class="river-item" href="${esc(href)}">${text}</a>`;
+}
+
+function renderCultureLifestylePage(stories, culture, prefix) {
+  const items = [
+    ...culture.map((article) => ({ date: article.date, html: renderColumnRiverItem(article, prefix) })),
+    ...cultureLifestyleStories(stories).map((story) => ({ date: story.updated || story.date, html: renderRiverItem(story, prefix) })),
+  ].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
   const list = items.length
-    ? items.map((story) => renderRiverItem(story, prefix)).join("\n")
-    : `<p class="empty-col">Nothing filed in Lifestyle yet. Apparel, streetwear, gear, munchies, energy drinks, games, and events will land here.</p>`;
-  return `<main id="top" class="wrap"><section class="sec" id="lifestyle"><div class="sec-h"><h2>Lifestyle</h2><p>Apparel, streetwear, gear, munchies, energy drinks, games, and events. Newest first.</p></div></section>${shareLink(prefix, "/lifestyle/", "The Stoner Post Lifestyle")}<section class="river" aria-label="Lifestyle stories">${list}</section></main>`;
+    ? items.map((item) => item.html).join("\n")
+    : `<p class="empty-col">Nothing filed in Culture &amp; Lifestyle yet. Columns, apparel, streetwear, gear, munchies, energy drinks, games, and events will land here.</p>`;
+  const intro = "Culture columns, plus apparel, streetwear, gear, munchies, energy drinks, games, and events. Newest first.";
+  return `<main id="top" class="wrap"><section class="sec" id="culture"><div class="sec-h"><h2>${esc(CULTURE_LIFESTYLE_NAME)}</h2><p>${esc(intro)}</p></div></section>${shareLink(prefix, "/culture/", "The Stoner Post Culture & Lifestyle")}<section class="river" aria-label="Culture and lifestyle">${list}</section></main>`;
 }
 
 function presentFacts(product) {
@@ -2068,7 +2102,7 @@ function renderAbout(prefix) {
   return `<main id="top" class="wrap"><article class="column">
     <h2>About The Stoner Post</h2>
     <p class="dek">The Stoner Post is a daily cannabis magazine for adults 21 and older, from BurnsChronik Studios in Temecula, California. It launched in December 2026.</p>
-    <p>The Stoner Post covers US cannabis news: policy, legalization, business, science, and culture. It also covers licensed dispensary deals in Southern California, munchies, grow tips, culture, and pop culture.</p>
+    <p>The Stoner Post covers US cannabis news: policy, legalization, business, science, and culture. It also covers licensed dispensary deals in Southern California, munchies, grow tips, culture and lifestyle, and pop culture.</p>
     <h3>Masthead</h3>
     <p>Sean Burns, Editor-in-Chief.</p>
     <h3>On the ground</h3>
@@ -2101,7 +2135,7 @@ function renderMediaKit(prefix) {
       <div><dt>Contact</dt><dd><a href="mailto:sean@thestonerpost.com">sean@thestonerpost.com</a></dd></div>
       <div><dt>Founded</dt><dd>December 2026</dd></div>
       <div><dt>Location</dt><dd>Temecula, CA. Covers Southern California and national cannabis news.</dd></div>
-      <div><dt>Beats</dt><dd>Policy, legalization, business, science, culture, pop culture, Southern California licensed dispensary deals, munchies, and grow tips.</dd></div>
+      <div><dt>Beats</dt><dd>Policy, legalization, business, science, culture and lifestyle, pop culture, Southern California licensed dispensary deals, munchies, and grow tips.</dd></div>
       <div><dt>Formats</dt><dd>Daily news, deals roundup, munchies guides, grow column, live event coverage, interviews, taste tests and firsthand reviews, The Weekly Burn, and a newsletter.</dd></div>
       <div><dt>Reviews</dt><dd><a href="${esc((prefix || "") + "reviews/")}">The Weekly Burn</a>. <a href="${esc((prefix || "") + "reviews/#submit")}">Send a submission</a>.</dd></div>
       <div><dt>Social</dt><dd>X <a href="https://x.com/TheStonerPost" rel="noopener" target="_blank">@TheStonerPost</a></dd></div>
@@ -2199,12 +2233,11 @@ function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], s
   const entries = [
     ["/", latest],
     ["/news/", latest],
-    ["/lifestyle/", stories.some((story) => story.categoryClass === "life") ? stories.find((story) => story.categoryClass === "life").date : latest],
     ["/reviews/", reviews[0] ? reviews[0].date : latest],
     ["/pop-culture/", stories.some((story) => story.categoryClass === "pop") ? stories.find((story) => story.categoryClass === "pop").date : latest],
     ["/deals/", latest],
     ["/munchies/", latest],
-    ["/culture/", columnDate(culture)],
+    ["/culture/", (latestCultureLifestyle(culture, stories) || { date: latest }).date],
     ["/grow/", columnDate(grow)],
     ["/strains/", strainDate],
     ["/recipes/", recipe.weekOf],
@@ -2274,8 +2307,23 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   writeSection("news", "The Stoner Post News", clip(`The Stoner Post news, newest first. Latest: ${leadLine}`), renderNewsPage(catalog, sectionPrefix));
   const popStories = catalog.filter((story) => story.categoryClass === "pop");
   writeSection("pop-culture", "The Stoner Post Pop Culture", popStories[0] ? clip(popStories[0].dek) : "Cannabis in mainstream shows, movies, music, and celebrity news.", renderPopCulturePage(catalog, sectionPrefix));
-  const lifeStories = catalog.filter((story) => story.categoryClass === "life");
-  writeSection("lifestyle", "The Stoner Post Lifestyle", lifeStories[0] ? clip(lifeStories[0].dek) : "Apparel, streetwear, gear, munchies, energy drinks, games, and events.", renderLifestylePage(catalog, sectionPrefix));
+  const mergedLatest = latestCultureLifestyle(culture, catalog);
+  writeSection("culture", "The Stoner Post Culture & Lifestyle", mergedLatest ? clip(mergedLatest.dek) : "Culture columns, plus apparel, streetwear, gear, munchies, energy drinks, games, and events. Nothing is filed yet.", renderCultureLifestylePage(catalog, culture, sectionPrefix));
+  const lifestyleDir = path.join(outDir, "lifestyle");
+  fs.mkdirSync(lifestyleDir, { recursive: true });
+  const lifestyleBody = `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>${esc(CULTURE_LIFESTYLE_NAME)}</h2><p>This section now lives at <a href="../culture/">Culture &amp; Lifestyle</a>.</p></div></section></main>`;
+  fs.writeFileSync(path.join(lifestyleDir, "index.html"), pageShell(
+    "The Stoner Post Culture & Lifestyle",
+    "Culture columns, plus apparel, streetwear, gear, munchies, energy drinks, games, and events. This section now lives at /culture/.",
+    "/culture/",
+    sectionPrefix,
+    lifestyleBody,
+    showArchive,
+    undefined,
+    undefined,
+    undefined,
+    "../culture/",
+  ));
   writeSection("reviews", "The Weekly Burn", reviews[0] ? clip(reviews[0].dek) : "Weekly first-hand reviews by Editor-in-Chief Sean Burns. Nothing filed yet.", renderReviewsIndex(reviews, sectionPrefix));
   for (const review of reviews) {
     const rel = review.path.replace(/^\//, "").replace(/\/$/, "");
@@ -2313,7 +2361,6 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   }
   writeSection("deals", "The Stoner Post SoCal Deals", clip(`Licensed California retail deals checked ${latest.dateDisplay}. The closest shops to Temecula are in Vista and Wildomar.`), renderDealsPage(editions, sectionPrefix), undefined, undefined, ogImageFor(SITE.sectionImages.deals));
   writeSection("munchies", "The Stoner Post Munchies", clip(`National Food Day and snack stops for ${latest.dateDisplay}. Adults 21+.`), renderMunchiesPage(editions, sectionPrefix), undefined, undefined, ogImageFor(SITE.sectionImages.munchies));
-  writeSection("culture", "The Stoner Post Culture", culture[0] ? clip(culture[0].dek) : "Culture columns from The Stoner Post Culture Desk. No column is filed yet.", renderColumnIndex(culture, "culture", "Culture", "Long reads from The Stoner Post Culture Desk.", sectionPrefix));
   writeSection("strains", `The Stoner Post Strains · ${strain.strain}`, clip(`${strain.strain} is Strain of the Month. ${strain.blurb}`), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/strains/", "The Stoner Post Strains")}${renderStrain(strain, sectionPrefix)}${editions.map((edition, index) => `<section class="sec"><div class="sec-h"><h2>Picks · ${esc(edition.dateDisplay)}</h2></div>${renderPicks(edition, index === 0 ? "picks" : `picks-${edition.date}`)}</section>`).join("")}</main>`);
   writeSection("recipes", `The Stoner Post Recipes · ${recipe.title}`, clip(recipe.intro), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/recipes/", recipe.title)}${renderRecipe(recipe)}</main>`);
   writeSection("photos", `The Stoner Post Photos · ${potw.title}`, clip(potw.caption), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/photos/", "The Stoner Post Picture of the Week")}${renderPicture(potw, sectionPrefix)}</main>`);
@@ -2324,7 +2371,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   writeSection("privacy", "The Stoner Post Privacy", "How The Stoner Post handles visits, photo and grow submissions, a future newsletter, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
   for (const article of [...culture, ...grow]) {
     const folder = article.path.startsWith("/grow/") ? "grow" : "culture";
-    const sectionName = folder === "grow" ? "The Stoner Post Grow" : "The Stoner Post Culture";
+    const sectionName = folder === "grow" ? "The Stoner Post Grow" : "The Stoner Post Culture & Lifestyle";
     const dir = path.join(outDir, folder, article.slug);
     fs.mkdirSync(dir, { recursive: true });
     fs.writeFileSync(path.join(dir, "index.html"), pageShell(`${sectionName} · ${article.title}`, article.dek, article.path, "../../", renderArticle(article, "../../"), showArchive, columnArticleLd(article), "article", ogImageFor(article.image)));
@@ -2501,10 +2548,19 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     if (!popPage.includes(name)) fail(`Pop Culture page is missing ${name}`);
   }
   if (!home.includes('href="pop-culture/"')) fail("Homepage is missing the Pop Culture module");
-  if (!home.includes('href="lifestyle/"')) fail("Homepage is missing the Lifestyle module");
+  if (!home.includes('href="culture/"')) fail("Homepage is missing the Culture & Lifestyle module");
+  if (home.includes('href="lifestyle/"')) fail("Homepage still links to the old Lifestyle section");
+  if (!home.includes("Culture &amp; Lifestyle")) fail("Homepage is missing the Culture & Lifestyle label");
   if (!home.includes('href="reviews/"')) fail("Homepage is missing The Weekly Burn module");
+  const culturePage = fs.readFileSync(path.join(outDir, "culture", "index.html"), "utf8");
+  if (!culturePage.includes("Culture &amp; Lifestyle")) fail("Culture & Lifestyle page is missing its heading");
+  if (!culturePage.includes("Cousin Walk")) fail("Culture & Lifestyle page is missing the culture column");
+  if (!culturePage.includes("Snoop Dogg")) fail("Culture & Lifestyle page is missing the Culture story");
   const lifestyle = fs.readFileSync(path.join(outDir, "lifestyle", "index.html"), "utf8");
-  if (!lifestyle.includes("Nothing filed in Lifestyle yet")) fail("Lifestyle page is missing its empty state");
+  if (!lifestyle.includes(`rel="canonical" href="${ORIGIN}/culture/"`)) fail("Lifestyle redirect is missing the /culture/ canonical");
+  if (!lifestyle.includes('http-equiv="refresh"') || !lifestyle.includes("../culture/")) fail("Lifestyle redirect is missing the meta refresh");
+  if (!lifestyle.includes("location.replace")) fail("Lifestyle redirect is missing the JavaScript redirect");
+  if (sitemap.includes(`${ORIGIN}/lifestyle/`)) fail("sitemap.xml should not list the redirected /lifestyle/ URL");
   const reviewsPage = fs.readFileSync(path.join(outDir, "reviews", "index.html"), "utf8");
   if (!reviewsPage.includes("The Weekly Burn")) fail("Reviews page is missing the column name");
   if (!reviewsPage.includes('name="kind" value="review"')) fail("Reviews form is missing kind=review");
