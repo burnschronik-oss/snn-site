@@ -1,8 +1,5 @@
 <script>
 (function(){
-  var buttons = document.querySelectorAll(".share-native");
-  if (!buttons.length) return;
-
   function fallbackCopy(url){
     var input = document.createElement("textarea");
     input.value = url;
@@ -30,30 +27,63 @@
     window.setTimeout(function(){ label.textContent = previous; }, 2000);
   }
 
-  for (var i = 0; i < buttons.length; i++) {
+  function setNote(row, text){
+    if (!row) return;
+    var note = row.querySelector(".share-note");
+    if (!note) return;
+    if (!text) {
+      note.hidden = true;
+      note.textContent = "";
+      return;
+    }
+    note.hidden = false;
+    note.textContent = text;
+  }
+
+  var canShare = typeof navigator.share === "function";
+
+  var instagram = document.querySelectorAll(".share-instagram");
+  for (var i = 0; i < instagram.length; i++) {
     (function(button){
       var title = button.getAttribute("data-share-title") || document.title;
       var url = button.getAttribute("data-share-url") || location.href;
-      var label = button.querySelector(".share-native-label") || button;
-      var canShare = typeof navigator.share === "function";
-      button.hidden = false;
-      if (canShare) {
-        label.textContent = "Share";
-        button.setAttribute("aria-label", "Share this page");
-      } else {
-        label.textContent = "Copy link";
-        button.setAttribute("aria-label", "Copy link to this page");
-      }
+      var row = button.closest ? button.closest(".share-row") : button.parentNode;
       button.addEventListener("click", function(){
+        function copied(ok){
+          setNote(row, ok ? "Link copied. Paste it in your Instagram story or bio." : "Copy failed.");
+        }
         if (canShare) {
-          navigator.share({ title: title, url: url }).catch(function(){});
+          navigator.share({ title: title, url: url }).catch(function(err){
+            if (err && err.name === "AbortError") return;
+            copyUrl(url).then(copied);
+          });
           return;
         }
+        copyUrl(url).then(copied);
+      });
+    })(instagram[i]);
+  }
+
+  var copies = document.querySelectorAll(".share-copy");
+  for (var j = 0; j < copies.length; j++) {
+    (function(button){
+      var url = button.getAttribute("data-share-url") || location.href;
+      var label = button.querySelector(".share-copy-label") || button;
+      var row = button.closest ? button.closest(".share-row") : button.parentNode;
+      if (canShare) {
+        button.hidden = true;
+        return;
+      }
+      button.hidden = false;
+      label.textContent = "Copy link";
+      button.setAttribute("aria-label", "Copy link to this page");
+      button.addEventListener("click", function(){
         copyUrl(url).then(function(ok){
+          setNote(row, "");
           flash(label, ok ? "Link copied" : "Copy failed");
         });
       });
-    })(buttons[i]);
+    })(copies[j]);
   }
 })();
 </script>

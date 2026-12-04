@@ -1340,6 +1340,7 @@ function shareIcon(name) {
   const icons = {
     x: '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3.2 2.2 8 7.2 12.8 2.2l1 1L9 8.2l4.8 5-1 1L8 9.2l-4.8 5-1-1 4.8-5-4.8-5z"/></svg>',
     facebook: '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M9.3 14.5V8.7h2l.3-2.4H9.3V4.9c0-.6.3-1.1 1.2-1.1h1.1V1.6h-1.5C8.1 1.6 6.7 2.8 6.7 4.8v1.5H5v2.4h1.7v5.8z"/></svg>',
+    instagram: '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M4.2 2.8h7.6A2 2 0 0 1 13.8 4.8v6.4A2 2 0 0 1 11.8 13.2H4.2A2 2 0 0 1 2.2 11.2V4.8A2 2 0 0 1 4.2 2.8zM8 5.55a2.45 2.45 0 1 0 0 4.9 2.45 2.45 0 0 0 0-4.9z"/><circle cx="11.3" cy="5.15" r=".7"/></svg>',
     share: '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M10.2 4 6.3 6.2a2.5 2.5 0 0 1 0 3.6l3.9 2.2a2.4 2.4 0 1 1-.65 1.25L5.65 11.1a2.4 2.4 0 1 1 0-6.2l3.9-2.2A2.4 2.4 0 1 1 10.2 4z"/></svg>',
   };
   const svg = icons[name];
@@ -1359,7 +1360,9 @@ function facebookShare(url) {
 function shareLink(prefix, urlPath, text) {
   const url = pageUrl(urlPath);
   const href = xIntent(url, text);
-  return `<p class="share-row"><a href="${esc(href)}">${shareIcon("x")}Share on X</a> <a href="${esc(facebookShare(url))}" rel="noopener" target="_blank">${shareIcon("facebook")}Share on Facebook</a> <button type="button" class="share-native" hidden data-share-title="${esc(plain(text))}" data-share-url="${esc(url)}">${shareIcon("share")}<span class="share-native-label" aria-live="polite">Share</span></button></p>`;
+  const title = esc(plain(text));
+  const shareUrl = esc(url);
+  return `<p class="share-row"><a href="${esc(href)}">${shareIcon("x")}Share on X</a> <a href="${esc(facebookShare(url))}" rel="noopener" target="_blank">${shareIcon("facebook")}Share on Facebook</a> <button type="button" class="share-instagram" data-share-title="${title}" data-share-url="${shareUrl}">${shareIcon("instagram")}Share on Instagram</button> <button type="button" class="share-copy" hidden data-share-url="${shareUrl}">${shareIcon("share")}<span class="share-copy-label">Copy link</span></button> <span class="share-note" hidden aria-live="polite"></span></p>`;
 }
 
 function moduleCards(edition, { prefix, potw, strain, recipe, culture, grow, stories = [], reviews = [] }) {
@@ -2597,6 +2600,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     if (!storyHtml.includes(`sharer.php?u=${encodeURIComponent(canonical)}`)) fail("Story page Facebook share is missing the canonical URL");
     const xHref = xIntent(canonical, stories[0].headline);
     if (!storyHtml.includes(`href="${esc(xHref)}"`)) fail("Story page X share link changed");
+    if (!storyHtml.includes("Share on Instagram") || !storyHtml.includes('class="share-instagram"') || !storyHtml.includes(`data-share-url="${esc(canonical)}"`)) fail("Story page is missing the Instagram share button");
   }
   for (const file of htmlFiles) {
     const text = fs.readFileSync(file, "utf8");
@@ -2618,9 +2622,10 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!home.includes('href="privacy/"')) fail("Homepage footer is missing the privacy link");
   if (!home.includes("https://x.com/TheStonerPost")) fail("Homepage footer is missing the X follow link");
   if (!home.includes("https://www.facebook.com/profile.php?id=61597035548644")) fail("Homepage footer is missing the Facebook follow link");
-  if (/instagram\.com/i.test(home)) fail("Homepage should not guess an Instagram handle");
+  if (!home.includes("https://www.instagram.com/thestonerpostmag/")) fail("Homepage footer is missing the Instagram follow link");
   if (!home.includes("Share on X") || !home.includes("https://www.facebook.com/sharer/sharer.php?u=")) fail("Homepage is missing the X and Facebook share links");
-  if (!home.includes('class="share-native"')) fail("Homepage is missing the native share button");
+  if (!home.includes("Share on Instagram") || !home.includes('class="share-instagram"')) fail("Homepage is missing the Instagram share button");
+  if (!home.includes('class="share-copy"')) fail("Homepage is missing the copy-link button");
   if (!about.includes("mailto:tips@thestonerpost.com")) fail("About page is missing the desk email");
   const editionHtml = fs.readFileSync(path.join(outDir, "editions", editions[0].date, "index.html"), "utf8");
   const titleOf = (html) => (html.match(/<title>([^<]*)<\/title>/) || [])[1];
