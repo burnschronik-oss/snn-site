@@ -1999,7 +1999,7 @@ function renderReviewsIndex(reviews, prefix) {
   return `<main id="top" class="wrap">
     <section class="sec" id="reviews">
       <p class="week">The Weekly Burn · 21+</p>
-      <div class="sec-h"><h2>The Weekly Burn</h2><p>Weekly first-hand reviews by Editor-in-Chief Sean Burns.</p></div>
+      <div class="sec-h"><h2>The Weekly Burn</h2><p>Weekly first-hand reviews by Publisher Sean Burns.</p></div>
       <p>Brands, strains, seeds, and home-grow plants. Readers and brands can send something in. We do not promise a review or a score. We don't sell cannabis. This is not medical advice.</p>
       <p class="strain-law">Purchased by The Stoner Post or legally grown. Disclosure every time. Licensed California retail only when a shop is involved. Sean has the final say. ${esc(REVIEW_NOTICE)}</p>
       ${shareLink(prefix, "/reviews/", "The Weekly Burn")}
@@ -2202,9 +2202,9 @@ function renderAbout(prefix) {
     <p class="dek">The Stoner Post is a daily cannabis magazine for adults 21 and older, from BurnsChronik Studios in Temecula, California. It launched in December 2026.</p>
     <p>The Stoner Post covers US cannabis news: policy, legalization, business, science, and culture. It also covers licensed dispensary deals in Southern California, munchies, grow tips, culture and lifestyle, and pop culture.</p>
     <h3>Masthead</h3>
-    <p>Sean Burns, Editor-in-Chief.</p>
+    <p>Sean Burns, Publisher.</p>
     <h3>On the ground</h3>
-    <p>The Stoner Post shows up. We go to Southern California cannabis events and write about them firsthand: live coverage, interviews with growers, brands, and personalities, taste tests, and hands-on reviews by Editor-in-Chief Sean Burns. If it is worth the drive, we are there with a notebook, not a press release.</p>
+    <p>The Stoner Post shows up. We go to Southern California cannabis events and write about them firsthand: live coverage, interviews with growers, brands, and personalities, taste tests, and hands-on reviews by Publisher Sean Burns. If it is worth the drive, we are there with a notebook, not a press release.</p>
     <p>The weekly column is <a href="${esc((prefix || "") + "reviews/")}">The Weekly Burn</a>.</p>
     <h3>Editorial standards</h3>
     <ul>
@@ -2229,7 +2229,7 @@ function renderMediaKit(prefix) {
       <div><dt>Outlet</dt><dd>The Stoner Post</dd></div>
       <div><dt>URL</dt><dd><a href="https://thestonerpost.com">thestonerpost.com</a></dd></div>
       <div><dt>Publisher</dt><dd>BurnsChronik Studios</dd></div>
-      <div><dt>Editor</dt><dd>Sean Burns, Editor-in-Chief</dd></div>
+      <div><dt>Publisher</dt><dd>Sean Burns, Publisher</dd></div>
       <div><dt>Contact</dt><dd><a href="mailto:sean@thestonerpost.com">sean@thestonerpost.com</a></dd></div>
       <div><dt>Founded</dt><dd>December 2026</dd></div>
       <div><dt>Location</dt><dd>Temecula, CA. Covers Southern California and national cannabis news.</dd></div>
@@ -2287,7 +2287,7 @@ function feedItems(stories, culture, grow, reviews = []) {
       link: `${ORIGIN}${review.path}`,
       date: review.date,
       description: review.dek,
-      author: review.reader_review ? "Reader review, edited by The Stoner Post" : "Sean Burns, Editor-in-Chief",
+      author: review.reader_review ? "Reader review, edited by The Stoner Post" : "Sean Burns, Publisher",
     });
   }
   for (const article of [...culture, ...grow]) {
@@ -2448,7 +2448,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
     undefined,
     "../culture/",
   ));
-  writeSection("reviews", "The Weekly Burn", reviews[0] ? clip(reviews[0].dek) : "Weekly first-hand reviews by Editor-in-Chief Sean Burns. Nothing filed yet.", renderReviewsIndex(reviews, sectionPrefix));
+  writeSection("reviews", "The Weekly Burn", reviews[0] ? clip(reviews[0].dek) : "Weekly first-hand reviews by Publisher Sean Burns. Nothing filed yet.", renderReviewsIndex(reviews, sectionPrefix));
   for (const review of reviews) {
     const rel = review.path.replace(/^\//, "").replace(/\/$/, "");
     const dir = path.join(outDir, rel);
