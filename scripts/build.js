@@ -48,7 +48,7 @@ let SITE = null;
 const WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const CATEGORIES = ["fed", "state", "biz", "sci", "cult", "pop", "life"];
-const CULTURE_LIFESTYLE_NAME = "Culture & Lifestyle";
+const CULTURE_LIFESTYLE_NAME = "Lifestyle & Culture";
 const CULTURE_LIFESTYLE_CLASSES = new Set(["cult", "life"]);
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -1810,9 +1810,9 @@ function renderCultureLifestylePage(stories, culture, prefix) {
   ].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
   const list = items.length
     ? items.map((item) => item.html).join("\n")
-    : `<p class="empty-col">Nothing filed in Culture &amp; Lifestyle yet. Columns, apparel, streetwear, gear, munchies, energy drinks, games, and events will land here.</p>`;
+    : `<p class="empty-col">Nothing filed in Lifestyle &amp; Culture yet. Columns, apparel, streetwear, gear, munchies, energy drinks, games, and events will land here.</p>`;
   const intro = "Culture columns, plus apparel, streetwear, gear, munchies, energy drinks, games, and events. Newest first.";
-  return `<main id="top" class="wrap"><section class="sec" id="culture"><div class="sec-h"><h2>${esc(CULTURE_LIFESTYLE_NAME)}</h2><p>${esc(intro)}</p></div></section>${shareLink(prefix, "/culture/", "The Stoner Post Culture & Lifestyle")}<section class="river" aria-label="Culture and lifestyle">${list}</section></main>`;
+  return `<main id="top" class="wrap"><section class="sec" id="culture"><div class="sec-h"><h2>${esc(CULTURE_LIFESTYLE_NAME)}</h2><p>${esc(intro)}</p></div></section>${shareLink(prefix, "/culture/", "The Stoner Post Lifestyle & Culture")}<section class="river" aria-label="Lifestyle and culture">${list}</section></main>`;
 }
 
 function presentFacts(product) {
@@ -2308,12 +2308,12 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   const popStories = catalog.filter((story) => story.categoryClass === "pop");
   writeSection("pop-culture", "The Stoner Post Pop Culture", popStories[0] ? clip(popStories[0].dek) : "Cannabis in mainstream shows, movies, music, and celebrity news.", renderPopCulturePage(catalog, sectionPrefix));
   const mergedLatest = latestCultureLifestyle(culture, catalog);
-  writeSection("culture", "The Stoner Post Culture & Lifestyle", mergedLatest ? clip(mergedLatest.dek) : "Culture columns, plus apparel, streetwear, gear, munchies, energy drinks, games, and events. Nothing is filed yet.", renderCultureLifestylePage(catalog, culture, sectionPrefix));
+  writeSection("culture", "The Stoner Post Lifestyle & Culture", mergedLatest ? clip(mergedLatest.dek) : "Culture columns, plus apparel, streetwear, gear, munchies, energy drinks, games, and events. Nothing is filed yet.", renderCultureLifestylePage(catalog, culture, sectionPrefix));
   const lifestyleDir = path.join(outDir, "lifestyle");
   fs.mkdirSync(lifestyleDir, { recursive: true });
-  const lifestyleBody = `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>${esc(CULTURE_LIFESTYLE_NAME)}</h2><p>This section now lives at <a href="../culture/">Culture &amp; Lifestyle</a>.</p></div></section></main>`;
+  const lifestyleBody = `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>${esc(CULTURE_LIFESTYLE_NAME)}</h2><p>This section now lives at <a href="../culture/">Lifestyle &amp; Culture</a>.</p></div></section></main>`;
   fs.writeFileSync(path.join(lifestyleDir, "index.html"), pageShell(
-    "The Stoner Post Culture & Lifestyle",
+    "The Stoner Post Lifestyle & Culture",
     "Culture columns, plus apparel, streetwear, gear, munchies, energy drinks, games, and events. This section now lives at /culture/.",
     "/culture/",
     sectionPrefix,
@@ -2371,7 +2371,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   writeSection("privacy", "The Stoner Post Privacy", "How The Stoner Post handles visits, photo and grow submissions, a future newsletter, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
   for (const article of [...culture, ...grow]) {
     const folder = article.path.startsWith("/grow/") ? "grow" : "culture";
-    const sectionName = folder === "grow" ? "The Stoner Post Grow" : "The Stoner Post Culture & Lifestyle";
+    const sectionName = folder === "grow" ? "The Stoner Post Grow" : "The Stoner Post Lifestyle & Culture";
     const dir = path.join(outDir, folder, article.slug);
     fs.mkdirSync(dir, { recursive: true });
     fs.writeFileSync(path.join(dir, "index.html"), pageShell(`${sectionName} · ${article.title}`, article.dek, article.path, "../../", renderArticle(article, "../../"), showArchive, columnArticleLd(article), "article", ogImageFor(article.image)));
@@ -2550,14 +2550,14 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     if (!popPage.includes(name)) fail(`Pop Culture page is missing ${name}`);
   }
   if (!home.includes('href="pop-culture/"')) fail("Homepage is missing the Pop Culture module");
-  if (!home.includes('href="culture/"')) fail("Homepage is missing the Culture & Lifestyle module");
+  if (!home.includes('href="culture/"')) fail("Homepage is missing the Lifestyle & Culture module");
   if (home.includes('href="lifestyle/"')) fail("Homepage still links to the old Lifestyle section");
-  if (!home.includes("Culture &amp; Lifestyle")) fail("Homepage is missing the Culture & Lifestyle label");
+  if (!home.includes("Lifestyle &amp; Culture")) fail("Homepage is missing the Lifestyle & Culture label");
   if (!home.includes('href="reviews/"')) fail("Homepage is missing The Weekly Burn module");
   const culturePage = fs.readFileSync(path.join(outDir, "culture", "index.html"), "utf8");
-  if (!culturePage.includes("Culture &amp; Lifestyle")) fail("Culture & Lifestyle page is missing its heading");
-  if (!culturePage.includes("Cousin Walk")) fail("Culture & Lifestyle page is missing the culture column");
-  if (!culturePage.includes("Snoop Dogg")) fail("Culture & Lifestyle page is missing the Culture story");
+  if (!culturePage.includes("Lifestyle &amp; Culture")) fail("Lifestyle & Culture page is missing its heading");
+  if (!culturePage.includes("Cousin Walk")) fail("Lifestyle & Culture page is missing the culture column");
+  if (!culturePage.includes("Snoop Dogg")) fail("Lifestyle & Culture page is missing the Culture story");
   const lifestyle = fs.readFileSync(path.join(outDir, "lifestyle", "index.html"), "utf8");
   if (!lifestyle.includes(`rel="canonical" href="${ORIGIN}/culture/"`)) fail("Lifestyle redirect is missing the /culture/ canonical");
   if (!lifestyle.includes('http-equiv="refresh"') || !lifestyle.includes("../culture/")) fail("Lifestyle redirect is missing the meta refresh");
