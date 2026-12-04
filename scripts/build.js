@@ -2684,8 +2684,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!home.includes("https://www.facebook.com/profile.php?id=61597035548644")) fail("Homepage footer is missing the Facebook follow link");
   const footerFollow = (home.match(/<nav class="follow"[\s\S]*?<\/nav>/) || [])[0] || "";
   const followVisible = footerFollow.replace(/<!--[\s\S]*?-->/g, "");
-  if (/instagram\.com/i.test(followVisible)) fail("Homepage footer should hide the Instagram follow link until the account is live");
-  if (!footerFollow.includes("https://www.instagram.com/thestonerpostmag/")) fail("Homepage footer is missing the commented Instagram follow placeholder");
+  if (!followVisible.includes("https://www.instagram.com/thestonerpostmag/")) fail("Homepage footer is missing the Instagram follow link");
   if (!home.includes("Share on X") || !home.includes("https://www.facebook.com/sharer/sharer.php?u=")) fail("Homepage is missing the X and Facebook share links");
   if (!home.includes("Share on Instagram") || !home.includes('class="share-instagram"')) fail("Homepage is missing the Instagram share button");
   if (!home.includes('class="share-copy"')) fail("Homepage is missing the copy-link button");
