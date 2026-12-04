@@ -1,8 +1,8 @@
 {
   "publish": false,
   "title": "STIIIZY Purple Nightmare: Not Purple, Not Quite Premium, Still Gets You Stoned",
-  "dek": "Editor-in-Chief Sean Burns tries STIIIZY's black-bag Purple Nightmare from STIIIZY Wildomar. It's fresh and tastes fine, but it isn't purple, it looks kiefed to him, and it didn't hit like its label. His call: only on a killer deal.",
-  "byline": "Sean Burns, Editor-in-Chief",
+  "dek": "Publisher Sean Burns tries STIIIZY's black-bag Purple Nightmare from STIIIZY Wildomar. It's fresh and tastes fine, but it isn't purple, it looks kiefed to him, and it didn't hit like its label. His call: only on a killer deal.",
+  "byline": "Sean Burns, Publisher",
   "date": "2026-12-07",
   "slug": "stiiizy-purple-nightmare",
   "section": "reviews",
@@ -15,11 +15,11 @@
     "name": "Purple Nightmare (black bag)",
     "brand": "STIIIZY",
     "type": "Flower, hybrid, \"Premium Cannabis\" (per the label)",
-    "retailer": "STIIIZY Wildomar",
+    "retailer": "STIIIZY Wildomar, 36330 Hidden Springs Rd, Suites B & C",
     "retailer_city": "Wildomar, Riverside County",
     "package": "Net wt. 3.5 g (.12 oz); packaged Nov. 19, 2026 by SGI Jackson LLC (per the label)",
     "label_thc": "Total THC 25.86%; total cannabinoids 25.98%; total CBD 0.09% (per the label)",
-    "license_checked": "Retailer license C10-0001252-LIC as listed on STIIIZY's own Wildomar store page, Dec. 4, 2026. Not yet confirmed in the DCC search. Brand license not independently confirmed."
+    "license_checked": "Retailer license C10-0001252-LIC (Sgi Wildomar LLC dba STIIIZY Wildomar, adult-use retailer) confirmed Active on the DCC license search, Dec. 4, 2026; expires Apr. 6, 2027. Brand license not independently confirmed."
   },
   "body": [
     "I picked up STIIIZY's black-bag Purple Nightmare, a 3.5-gram hybrid sold as \"Premium Cannabis,\" at [STIIIZY Wildomar](https://www.stiiizy.com/pages/wildomar-dispensary). Black bag, premium label, a name with \"purple\" in it. I walked out expecting a show. Here's what I actually got.",
@@ -40,6 +40,12 @@
       "title": "STIIIZY Wildomar Dispensary",
       "outlet": "STIIIZY",
       "url": "https://www.stiiizy.com/pages/wildomar-dispensary",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "C10-0001252-LIC license search",
+      "outlet": "California Department of Cannabis Control",
+      "url": "https://search.cannabis.ca.gov/results?searchQuery=C10-0001252-LIC",
       "date": "2026-12-04"
     }
   ],
