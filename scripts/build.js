@@ -16,6 +16,7 @@ const path = require("path");
 const ROOT = path.resolve(__dirname, "..");
 const ORIGIN = "https://thestonerpost.com";
 const TIPS_EMAIL = "tips@thestonerpost.com";
+const INDEXNOW_KEY = "45287135bbe3ad724112e96c57324ee1";
 const BUSINESS_EMAIL = "sean@thestonerpost.com";
 const VISIT_NOTE = "We count visits with Cloudflare Web Analytics, which uses no cookies and doesn't track you across sites.";
 const BEACON = "<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"74684c2eb9364857877c68a96a18c7e2\"}'></script><!-- End Cloudflare Web Analytics -->";
@@ -780,9 +781,12 @@ function newsArticleLd({ headline, description, url, date, modified, author, ima
     author: { "@type": "Organization", name: author },
     publisher: {
       "@type": "Organization",
-      name: "BurnsChronik Studios",
-      logo: { "@type": "ImageObject", url: `${ORIGIN}/images/og.png` },
+      name: "The Stoner Post",
+      url: `${ORIGIN}/`,
+      logo: { "@type": "ImageObject", url: `${ORIGIN}/icon-512.png`, width: 512, height: 512 },
     },
+    inLanguage: "en-US",
+    isAccessibleForFree: true,
     mainEntityOfPage: url,
     image: image ? [`${ORIGIN}/${image.image}`, `${ORIGIN}/${image.og}`] : [`${ORIGIN}/images/og.png`],
   };
@@ -1598,7 +1602,7 @@ function renderDocument({ title, description, canonicalPath, prefix, topLeft, ma
 <meta name="theme-color" content="#0f1115">
 ${partial("theme-head.html")}
 <title>${esc(title)}</title>
-<meta name="description" content="${esc(description)}">
+<meta name="description" content="${esc(clip(description, 160))}">
 <link rel="canonical" href="${esc(ORIGIN + canonicalPath)}">${redirectTo ? `
 <meta http-equiv="refresh" content="0;url=${esc(redirectTo)}">
 <script>location.replace(${JSON.stringify(redirectTo)});</script>` : ""}
@@ -1608,7 +1612,7 @@ ${partial("theme-head.html")}
 <link rel="apple-touch-icon" href="${esc(ORIGIN + "/apple-touch-icon.png")}">
 <link rel="manifest" href="${esc(ORIGIN + "/site.webmanifest")}">
 <meta property="og:title" content="${esc(title)}">
-<meta property="og:description" content="${esc(description)}">
+<meta property="og:description" content="${esc(clip(description, 200))}">
 <meta property="og:url" content="${esc(ORIGIN + canonicalPath)}">
 <meta property="og:image" content="${esc(ogImage ? ogImage.url : ORIGIN + "/images/og.png")}">${ogImage ? `
 <meta property="og:image:width" content="${ogImage.width}">
@@ -1617,10 +1621,10 @@ ${partial("theme-head.html")}
 <meta property="og:type" content="${esc(ogType || "website")}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
-<meta name="twitter:description" content="${esc(description)}">
+<meta name="twitter:description" content="${esc(clip(description, 200))}">
 <meta name="twitter:image" content="${esc(ogImage ? ogImage.url : ORIGIN + "/images/og.png")}">${ogImage ? `
 <meta name="twitter:image:alt" content="${esc(ogImage.alt)}">` : ""}
-<link rel="alternate" type="application/rss+xml" title="The Stoner Post" href="${esc((prefix || "") + "feed.xml")}">
+<link rel="alternate" type="application/rss+xml" title="The Stoner Post" href="${esc(ORIGIN + "/feed.xml")}">
 ${jsonLd || ""}
 <link rel="stylesheet" href="${esc(prefix)}css/style.css">
 <noscript><style>#gate{display:none}</style></noscript>
@@ -2213,10 +2217,16 @@ function renderFeed(items) {
       <dc:creator>${xmlEscape(item.author)}</dc:creator>
     </item>`).join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>The Stoner Post</title>
     <link>${ORIGIN}/</link>
+    <atom:link href="${ORIGIN}/feed.xml" rel="self" type="application/rss+xml"/>
+    <image>
+      <url>${ORIGIN}/icon-512.png</url>
+      <title>The Stoner Post</title>
+      <link>${ORIGIN}/</link>
+    </image>
     <description>${xmlEscape(SITE.meta)}</description>
     <language>en-us</language>
     <lastBuildDate>${rfc822(items[0] ? items[0].date : "2026-12-02")}</lastBuildDate>
@@ -2258,6 +2268,22 @@ function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], s
 function renderSitemap(entries) {
   const rows = entries.map(([url, lastmod]) => `  <url><loc>${xmlEscape(ORIGIN + url)}</loc><lastmod>${lastmod}</lastmod></url>`).join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rows}\n</urlset>\n`;
+}
+
+function renderNewsSitemap(stories, latestDate) {
+  const cutoff = new Date(`${latestDate}T12:00:00Z`);
+  cutoff.setUTCDate(cutoff.getUTCDate() - 1);
+  const cutoffIso = cutoff.toISOString().slice(0, 10);
+  const recent = stories.filter((story) => story.date >= cutoffIso);
+  const rows = recent.map((story) => `  <url>
+    <loc>${xmlEscape(ORIGIN + (story.path || storyPath(story)))}</loc>
+    <news:news>
+      <news:publication><news:name>The Stoner Post</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>${publishedStamp(story.date)}</news:publication_date>
+      <news:title>${xmlEscape(plain(story.headline))}</news:title>
+    </news:news>
+  </url>`).join("\n");
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n${rows}\n</urlset>\n`;
 }
 
 function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], stories = [], reviews = [], outDir }) {
@@ -2420,9 +2446,11 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
 
   fs.writeFileSync(path.join(outDir, "CNAME"), "thestonerpost.com\n");
   fs.writeFileSync(path.join(outDir, ".nojekyll"), "");
-  fs.writeFileSync(path.join(outDir, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);
+  fs.writeFileSync(path.join(outDir, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\nSitemap: ${ORIGIN}/news-sitemap.xml\n`);
+  fs.writeFileSync(path.join(outDir, `${INDEXNOW_KEY}.txt`), `${INDEXNOW_KEY}\n`);
   const entries = sitemapEntries({ editions, culture, grow, stories, reviews, strain, recipe, potw, showArchive });
   fs.writeFileSync(path.join(outDir, "sitemap.xml"), renderSitemap(entries));
+  fs.writeFileSync(path.join(outDir, "news-sitemap.xml"), renderNewsSitemap(stories.length ? stories : [], editions[0].date));
   fs.writeFileSync(path.join(outDir, "feed.xml"), renderFeed(feedItems(stories.length ? stories : catalog, culture, grow, reviews)));
   fs.writeFileSync(path.join(outDir, "404.html"), renderDocument({
     title: "Page not found — The Stoner Post",
@@ -2489,6 +2517,10 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   for (const loc of ["/about/", "/privacy/", "/recipes/", "/strains/", "/news/", `/editions/${editions[0].date}/`]) {
     if (!sitemap.includes(`${ORIGIN}${loc}`)) fail(`sitemap.xml is missing ${loc}`);
   }
+  const newsMap = fs.readFileSync(path.join(outDir, "news-sitemap.xml"), "utf8");
+  if (stories.length && !newsMap.includes("<news:publication_date>")) fail("news-sitemap.xml has no recent stories");
+  if (!fs.readFileSync(path.join(outDir, "robots.txt"), "utf8").includes("/news-sitemap.xml")) fail("robots.txt must list news-sitemap.xml");
+  if (fs.readFileSync(path.join(outDir, `${INDEXNOW_KEY}.txt`), "utf8").trim() !== INDEXNOW_KEY) fail("IndexNow key file is wrong");
   const feed = fs.readFileSync(path.join(outDir, "feed.xml"), "utf8");
   if (!feed.includes("<item>") || !feed.includes(editions[0].topStories.lead.headline)) fail("feed.xml is missing the latest story");
   if (feed.includes("PLACEHOLDER")) fail("feed.xml includes an unpublished placeholder");
