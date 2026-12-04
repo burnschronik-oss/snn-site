@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-04",
+  "slug": "california-weed-tax-flat-market",
+  "position": 1,
+  "category": "California · Business · Feature",
+  "categoryClass": "biz",
+  "source": "The Stoner Post",
+  "published": "Original analysis, Dec. 4, 2026",
+  "headline": "California's Legal Weed Market Is Flat, Not Collapsing. The Tax Cut Did the Disappearing.",
+  "dek": "Tax receipts fell 10.6% from last summer, but the sales-tax line barely moved and county sales look like a market holding still. We broke the state's numbers apart, SoCal included.",
+  "body": "California's legal cannabis market sent the state $255.3 million in taxes last quarter, down from $285.5 million a year earlier. Most of that gap is a rate change: the excise tax was 19% last summer and 15% this one. Sales tax, which didn't change, slipped only 0.5%, and our sum of county-level taxable sales is within about 1.3% of where it was in 2024.\n\nWhy it matters: Riverside County, home to Temecula, posted the steepest drop among the big Southern California counties, and the license count is edging down. The full analysis has the quarter-by-quarter table, the SoCal county breakdown and what to watch when the next numbers land.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/california-weed-tax-flat-market/",
+    "label": "Read the full analysis →"
+  },
+  "image": {
+    "image": "images/articles/photos/california-weed-tax-flat-market-hero.webp",
+    "og": "images/articles/photos/california-weed-tax-flat-market-og.jpg",
+    "alt": "The white dome and sculpted pediment of the California State Capitol in Sacramento against a clear blue sky.",
+    "caption": "The California State Capitol in Sacramento (file photo).",
+    "credit": {
+      "author": "DimiTalen",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dome_and_pediment_with_sculptures,_California_State_Capitol,_Sacramento,_2011.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}
