@@ -1599,6 +1599,7 @@ function renderDocument({ title, description, canonicalPath, prefix, topLeft, ma
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="dark light">
+<meta name="robots" content="max-image-preview:large">
 <meta name="theme-color" content="#0f1115">
 ${partial("theme-head.html")}
 <title>${esc(title)}</title>
@@ -2183,6 +2184,8 @@ function feedItems(stories, culture, grow, reviews = []) {
       date: story.updated || story.date,
       description: story.dek || story.body.split("\n")[0],
       author: "The Stoner Post",
+      content: String(story.body || "").split(/\n+/).map((para) => plain(para)).filter(Boolean),
+      image: story.image && story.image.og ? { url: `${ORIGIN}/${story.image.og}`, type: "image/jpeg", length: (() => { try { return fs.statSync(path.join(ROOT, "assets", story.image.og)).size; } catch (e) { return 0; } })() } : null,
     });
   });
   for (const review of reviews) {
@@ -2214,10 +2217,12 @@ function renderFeed(items) {
       <guid isPermaLink="true">${xmlEscape(item.link)}</guid>
       <pubDate>${rfc822(item.date)}</pubDate>
       <description>${xmlEscape(plain(item.description))}</description>
-      <dc:creator>${xmlEscape(item.author)}</dc:creator>
+      <dc:creator>${xmlEscape(item.author)}</dc:creator>${item.content && item.content.length ? `
+      <content:encoded><![CDATA[${(item.image ? `<p><img src="${item.image.url}" alt="${xmlEscape(plain(item.title))}" width="1200" height="630"></p>` : "") + item.content.map((para) => `<p>${para.replace(/\]\]>/g, "]]&gt;").replace(/&/g, "&amp;").replace(/</g, "&lt;")}</p>`).join("")}<p><a href="${item.link}">Read the full story on The Stoner Post</a></p>]]></content:encoded>` : ""}${item.image ? `
+      <enclosure url="${xmlEscape(item.image.url)}" length="${item.image.length || 0}" type="${item.image.type}"/>` : ""}
     </item>`).join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>The Stoner Post</title>
     <link>${ORIGIN}/</link>
