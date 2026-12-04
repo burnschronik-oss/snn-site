@@ -1,0 +1,59 @@
+<script>
+(function(){
+  var buttons = document.querySelectorAll(".share-native");
+  if (!buttons.length) return;
+
+  function fallbackCopy(url){
+    var input = document.createElement("textarea");
+    input.value = url;
+    input.setAttribute("readonly", "");
+    input.style.position = "absolute";
+    input.style.left = "-9999px";
+    document.body.appendChild(input);
+    input.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(input);
+    return Promise.resolve(ok);
+  }
+
+  function copyUrl(url){
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(url).then(function(){ return true; }).catch(function(){ return fallbackCopy(url); });
+    }
+    return fallbackCopy(url);
+  }
+
+  function flash(label, text){
+    var previous = label.textContent;
+    label.textContent = text;
+    window.setTimeout(function(){ label.textContent = previous; }, 2000);
+  }
+
+  for (var i = 0; i < buttons.length; i++) {
+    (function(button){
+      var title = button.getAttribute("data-share-title") || document.title;
+      var url = button.getAttribute("data-share-url") || location.href;
+      var label = button.querySelector(".share-native-label") || button;
+      var canShare = typeof navigator.share === "function";
+      button.hidden = false;
+      if (canShare) {
+        label.textContent = "Share";
+        button.setAttribute("aria-label", "Share this page");
+      } else {
+        label.textContent = "Copy link";
+        button.setAttribute("aria-label", "Copy link to this page");
+      }
+      button.addEventListener("click", function(){
+        if (canShare) {
+          navigator.share({ title: title, url: url }).catch(function(){});
+          return;
+        }
+        copyUrl(url).then(function(ok){
+          flash(label, ok ? "Link copied" : "Copy failed");
+        });
+      });
+    })(buttons[i]);
+  }
+})();
+</script>

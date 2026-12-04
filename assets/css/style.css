@@ -349,8 +349,16 @@ dialog#shot-dialog::backdrop{background:rgba(13,13,18,.72)}
 .tease strong{font:800 22px/1.05 var(--disp)}
 .tease .tease-dek{font:normal 13.5px/1.4 var(--body);letter-spacing:0;text-transform:none;color:var(--muted)}
 .tease .tease-dek em{font-style:italic}
-.share-row{margin:12px 0}
-.share-row a{font-weight:800;color:var(--link)}
+.share-row{margin:12px 0;display:flex;flex-wrap:wrap;align-items:center;gap:.4em 1.15em}
+.share-row a,.share-row button{font:inherit;font-weight:800;color:var(--link);background:none;border:0;padding:0;cursor:pointer;display:inline-flex;align-items:center;gap:.35em;text-decoration:underline}
+.share-row a:hover,.share-row button:hover{color:var(--red-text)}
+.share-row a:focus-visible,.share-row button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.share-row svg{width:1em;height:1em;fill:currentColor;flex:none}
+.share-row .share-native[hidden]{display:none}
+footer .follow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:12px 0 0}
+footer .follow .follow-label{font:800 14px/1 var(--disp);letter-spacing:.1em;text-transform:uppercase;color:var(--lime)}
+footer .follow a{font-weight:800;text-decoration:none}
+footer .follow a:hover,footer .follow a:focus-visible{text-decoration:underline}
 .column{max-width:720px}
 .review-photos{display:grid;gap:16px;margin:8px 0 20px}
 .review-photo{margin:0;background:var(--card);border:3px solid var(--border);border-radius:12px;padding:10px 10px 12px;box-shadow:5px 5px 0 var(--shadow)}

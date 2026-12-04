@@ -1336,9 +1336,30 @@ function renderNav(prefix, { showArchive }) {
   </nav>`;
 }
 
+function shareIcon(name) {
+  const icons = {
+    x: '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3.2 2.2 8 7.2 12.8 2.2l1 1L9 8.2l4.8 5-1 1L8 9.2l-4.8 5-1-1 4.8-5-4.8-5z"/></svg>',
+    facebook: '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M9.3 14.5V8.7h2l.3-2.4H9.3V4.9c0-.6.3-1.1 1.2-1.1h1.1V1.6h-1.5C8.1 1.6 6.7 2.8 6.7 4.8v1.5H5v2.4h1.7v5.8z"/></svg>',
+    share: '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M10.2 4 6.3 6.2a2.5 2.5 0 0 1 0 3.6l3.9 2.2a2.4 2.4 0 1 1-.65 1.25L5.65 11.1a2.4 2.4 0 1 1 0-6.2l3.9-2.2A2.4 2.4 0 1 1 10.2 4z"/></svg>',
+  };
+  const svg = icons[name];
+  if (!svg) fail(`Unknown share icon: ${name}`);
+  return svg;
+}
+
+function pageUrl(urlPath) {
+  const path = String(urlPath || "");
+  return ORIGIN + (path.startsWith("/") ? path : `/${path}`);
+}
+
+function facebookShare(url) {
+  return "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(url);
+}
+
 function shareLink(prefix, urlPath, text) {
-  const href = xIntent(ORIGIN + urlPath, text);
-  return `<p class="share-row"><a href="${esc(href)}">Share on X</a></p>`;
+  const url = pageUrl(urlPath);
+  const href = xIntent(url, text);
+  return `<p class="share-row"><a href="${esc(href)}">${shareIcon("x")}Share on X</a> <a href="${esc(facebookShare(url))}" rel="noopener" target="_blank">${shareIcon("facebook")}Share on Facebook</a> <button type="button" class="share-native" hidden data-share-title="${esc(plain(text))}" data-share-url="${esc(url)}">${shareIcon("share")}<span class="share-native-label" aria-live="polite">Share</span></button></p>`;
 }
 
 function moduleCards(edition, { prefix, potw, strain, recipe, culture, grow, stories = [], reviews = [] }) {
@@ -1675,6 +1696,7 @@ ${partial("print-recipe.js.html")}
 ${partial("nav.js.html")}
 ${partial("theme.js.html")}
 ${partial("house-ads.js.html")}
+${partial("share.js.html")}
 ${partial("analytics.html")}
 </body>
 </html>
@@ -2571,11 +2593,16 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     const storyHtml = fs.readFileSync(path.join(outDir, storySample, "index.html"), "utf8");
     if (!storyHtml.includes('data-house-ad="article"')) fail("Story pages are missing the end-of-article house ad");
     if (!storyHtml.includes('data-house-ad="footer"')) fail("Story pages are missing the footer house ad");
+    const canonical = ORIGIN + (stories[0].path || storyPath(stories[0]));
+    if (!storyHtml.includes(`sharer.php?u=${encodeURIComponent(canonical)}`)) fail("Story page Facebook share is missing the canonical URL");
+    const xHref = xIntent(canonical, stories[0].headline);
+    if (!storyHtml.includes(`href="${esc(xHref)}"`)) fail("Story page X share link changed");
   }
   for (const file of htmlFiles) {
     const text = fs.readFileSync(file, "utf8");
     const name = rel(file);
     if (/doubleclick|googlesyndication|adnxs|adsense|taboola|outbrain/i.test(text)) fail(`${name} contains third-party ad code`);
+    if (/connect\.facebook\.net|fbevents|fbq\s*\(|facebook\.net\/en_US\/sdk/i.test(text)) fail(`${name} loads a Facebook SDK or pixel`);
     if (text.includes("data-house-ad=") && /play\.google\.com|burnschronikstudios\.com/.test(text) === false) {
       fail(`${name} has a house ad without a studio or Play Store link`);
     }
@@ -2589,6 +2616,11 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     fail("Homepage is missing the larger signup and the footer signup");
   }
   if (!home.includes('href="privacy/"')) fail("Homepage footer is missing the privacy link");
+  if (!home.includes("https://x.com/TheStonerPost")) fail("Homepage footer is missing the X follow link");
+  if (!home.includes("https://www.facebook.com/profile.php?id=61597035548644")) fail("Homepage footer is missing the Facebook follow link");
+  if (/instagram\.com/i.test(home)) fail("Homepage should not guess an Instagram handle");
+  if (!home.includes("Share on X") || !home.includes("https://www.facebook.com/sharer/sharer.php?u=")) fail("Homepage is missing the X and Facebook share links");
+  if (!home.includes('class="share-native"')) fail("Homepage is missing the native share button");
   if (!about.includes("mailto:tips@thestonerpost.com")) fail("About page is missing the desk email");
   const editionHtml = fs.readFileSync(path.join(outDir, "editions", editions[0].date, "index.html"), "utf8");
   const titleOf = (html) => (html.match(/<title>([^<]*)<\/title>/) || [])[1];
