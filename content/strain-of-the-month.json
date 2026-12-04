@@ -4,7 +4,7 @@
   "breeder": "Dirty Bird Genetics",
   "lineage": "Unicorn Poop F1 (GMO x Sophisticated Lady) x Unicorn Poop F1",
   "type": "Indica-dominant hybrid, feminized photoperiod, OMEGA series",
-  "flowering": "60–65 days indoors. Outdoors, it finishes in mid-October.",
+  "flowering": "60\u201365 days indoors. Outdoors, it finishes in mid-October.",
   "yield": "Medium-high",
   "terpenes": "Earthy, funky fuel: limonene, caryophyllene, linalool, and humulene.",
   "effect": "Dirty Bird describes a heady, relaxing stone, in the head and the body, with couch-lock. The breeder says it is not for inexperienced smokers.",
@@ -44,5 +44,11 @@
   "photoCredit": {
     "text": "Photos: North Atlantic Seed Co. / Dirty Bird Genetics, used with permission.",
     "href": "https://www.northatlanticseed.com/product/dirty-unicorn/"
+  },
+  "og": {
+    "image": "images/og-strains-dirty-unicorn.jpg",
+    "alt": "Frosted purple and amber Dirty Unicorn cannabis buds on a black background, with the Dirty Unicorn name in orange and purple lettering.",
+    "width": 1200,
+    "height": 630
   }
 }

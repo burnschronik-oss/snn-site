@@ -15,6 +15,8 @@ const path = require("path");
 
 const ROOT = path.resolve(__dirname, "..");
 const ORIGIN = "https://thestonerpost.com";
+const DEFAULT_OG = "images/og-2026-12.png";
+const DEFAULT_OG_ALT = "The Stoner Post, a daily 21+ cannabis magazine";
 const TIPS_EMAIL = "tips@thestonerpost.com";
 const INDEXNOW_KEY = "45287135bbe3ad724112e96c57324ee1";
 const BUSINESS_EMAIL = "sean@thestonerpost.com";
@@ -121,6 +123,10 @@ function renderHero(image, prefix, { eager = false } = {}) {
 function renderThumb(image, prefix) {
   if (!image) return "";
   return `<img class="river-thumb" src="${esc((prefix || "") + image.image)}" alt="" width="${image.width}" height="${image.height}" loading="lazy" decoding="async">`;
+}
+
+function defaultOgImage() {
+  return { url: `${ORIGIN}/${DEFAULT_OG}`, alt: DEFAULT_OG_ALT, width: 1200, height: 630 };
 }
 
 function ogImageFor(image) {
@@ -706,7 +712,7 @@ function validateStrainPhoto(photo, at, { restrictKeys } = {}) {
 function loadStrain() {
   const where = "content/strain-of-the-month.json";
   const strain = readJson(path.join(ROOT, where));
-  only(strain, ["month", "strain", "breeder", "lineage", "type", "flowering", "yield", "terpenes", "effect", "blurb", "ownerNote", "buy", "source", "image", "alt", "width", "height", "photos", "photoCredit"], where);
+  only(strain, ["month", "strain", "breeder", "lineage", "type", "flowering", "yield", "terpenes", "effect", "blurb", "ownerNote", "buy", "source", "image", "alt", "width", "height", "photos", "photoCredit", "og"], where);
   formatMonth(strain.month, `${where}.month`);
   ["strain", "breeder", "lineage", "type", "flowering", "yield", "terpenes", "effect", "blurb"].forEach((key) => str(strain, key, where));
   only(strain.ownerNote, ["attribution", "text"], `${where}.ownerNote`);
@@ -723,6 +729,20 @@ function loadStrain() {
     only(strain.photoCredit, ["text", "href"], `${where}.photoCredit`);
     str(strain.photoCredit, "text", `${where}.photoCredit`);
     if (!/^https:\/\//.test(strain.photoCredit.href)) fail(`${where}.photoCredit.href must be an https link`);
+  }
+  if (strain.og !== undefined) {
+    const at = `${where}.og`;
+    only(strain.og, ["image", "alt", "width", "height"], at);
+    const image = str(strain.og, "image", at);
+    if (!/^images\/[A-Za-z0-9][A-Za-z0-9._-]*\.jpe?g$/.test(image)) fail(`${at}.image must be a local images/ JPEG`);
+    const src = path.join(ROOT, "assets", image);
+    if (!fs.existsSync(src)) fail(`${at}.image does not match a file at assets/${image}`);
+    const bytes = fs.statSync(src).size;
+    if (bytes > 300 * 1024) fail(`${at} image is ${bytes} bytes. Keep it under 300KB.`);
+    str(strain.og, "alt", at);
+    if (strain.og.width !== 1200 || strain.og.height !== 630) fail(`${at} must be 1200x630`);
+    strain.og.src = src;
+    strain.og.bytes = bytes;
   }
   rejectPrices(strain, where);
   return strain;
@@ -802,7 +822,7 @@ function newsArticleLd({ headline, description, url, date, modified, author, ima
     inLanguage: "en-US",
     isAccessibleForFree: true,
     mainEntityOfPage: url,
-    image: image ? [`${ORIGIN}/${image.image}`, `${ORIGIN}/${image.og}`] : [`${ORIGIN}/images/og.png`],
+    image: image ? [`${ORIGIN}/${image.image}`, `${ORIGIN}/${image.og}`] : [`${ORIGIN}/${DEFAULT_OG}`],
   };
 }
 
@@ -1672,16 +1692,16 @@ ${partial("theme-head.html")}
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(clip(description, 200))}">
 <meta property="og:url" content="${esc(ORIGIN + canonicalPath)}">
-<meta property="og:image" content="${esc(ogImage ? ogImage.url : ORIGIN + "/images/og.png")}">${ogImage ? `
-<meta property="og:image:width" content="${ogImage.width}">
-<meta property="og:image:height" content="${ogImage.height}">
-<meta property="og:image:alt" content="${esc(ogImage.alt)}">` : ""}
+<meta property="og:image" content="${esc((ogImage || defaultOgImage()).url)}">
+<meta property="og:image:width" content="${(ogImage || defaultOgImage()).width}">
+<meta property="og:image:height" content="${(ogImage || defaultOgImage()).height}">
+<meta property="og:image:alt" content="${esc((ogImage || defaultOgImage()).alt)}">
 <meta property="og:type" content="${esc(ogType || "website")}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(clip(description, 200))}">
-<meta name="twitter:image" content="${esc(ogImage ? ogImage.url : ORIGIN + "/images/og.png")}">${ogImage ? `
-<meta name="twitter:image:alt" content="${esc(ogImage.alt)}">` : ""}
+<meta name="twitter:image" content="${esc((ogImage || defaultOgImage()).url)}">
+<meta name="twitter:image:alt" content="${esc((ogImage || defaultOgImage()).alt)}">
 <link rel="alternate" type="application/rss+xml" title="The Stoner Post" href="${esc(ORIGIN + "/feed.xml")}">
 ${jsonLd || ""}
 <link rel="stylesheet" href="${esc(prefix)}css/style.css">
@@ -1759,7 +1779,7 @@ function renderEditionPage(edition, ctx) {
           name: "BurnsChronik Studios",
           url: `${ORIGIN}/`,
           email: TIPS_EMAIL,
-          logo: { "@type": "ImageObject", url: `${ORIGIN}/images/og.png` },
+          logo: { "@type": "ImageObject", url: `${ORIGIN}/${DEFAULT_OG}` },
         },
         {
           "@type": "WebSite",
@@ -2465,7 +2485,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   }
   writeSection("deals", "The Stoner Post SoCal Deals", clip(`Licensed California retail deals checked ${latest.dateDisplay}. The closest shops to Temecula are in Vista and Wildomar.`), renderDealsPage(editions, sectionPrefix), undefined, undefined, ogImageFor(SITE.sectionImages.deals));
   writeSection("munchies", "The Stoner Post Munchies", clip(`National Food Day and snack stops for ${latest.dateDisplay}. Adults 21+.`), renderMunchiesPage(editions, sectionPrefix), undefined, undefined, ogImageFor(SITE.sectionImages.munchies));
-  writeSection("strains", `The Stoner Post Strains · ${strain.strain}`, clip(`${strain.strain} is Strain of the Month. ${strain.blurb}`), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/strains/", "The Stoner Post Strains")}${renderStrain(strain, sectionPrefix)}${editions.map((edition, index) => `<section class="sec"><div class="sec-h"><h2>Picks · ${esc(edition.dateDisplay)}</h2></div>${renderPicks(edition, index === 0 ? "picks" : `picks-${edition.date}`)}</section>`).join("")}</main>`);
+  writeSection("strains", `The Stoner Post Strains · ${strain.strain}`, clip(`${strain.strain} is Strain of the Month. ${strain.blurb}`), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/strains/", "The Stoner Post Strains")}${renderStrain(strain, sectionPrefix)}${editions.map((edition, index) => `<section class="sec"><div class="sec-h"><h2>Picks · ${esc(edition.dateDisplay)}</h2></div>${renderPicks(edition, index === 0 ? "picks" : `picks-${edition.date}`)}</section>`).join("")}</main>`, undefined, undefined, strain.og ? ogImageFor({ og: strain.og.image, alt: strain.og.alt }) : undefined);
   writeSection("recipes", `The Stoner Post Recipes · ${recipe.title}`, clip(recipe.intro), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/recipes/", recipe.title)}${renderRecipe(recipe)}</main>`);
   writeSection("photos", `The Stoner Post Photos · ${potw.title}`, clip(potw.caption), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/photos/", "The Stoner Post Picture of the Week")}${renderPicture(potw, sectionPrefix)}</main>`);
   const growIndex = renderColumnIndex(grow, "grow", "Grow", "Weekly home-grow notes from The Stoner Post Grow Desk. Adults 21+ only. Check your state and local law. California allows adults 21+ to grow up to six plants.", sectionPrefix);
@@ -2493,6 +2513,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   fs.mkdirSync(path.dirname(imageDest), { recursive: true });
   fs.copyFileSync(potw.src, imageDest);
   fs.copyFileSync(path.join(ROOT, "assets", "images", "og.png"), path.join(outDir, "images", "og.png"));
+  fs.copyFileSync(path.join(ROOT, "assets", DEFAULT_OG), path.join(outDir, DEFAULT_OG));
   const articleImages = path.join(ROOT, "assets", "images", "articles");
   if (fs.existsSync(articleImages)) copyDir(articleImages, path.join(outDir, "images", "articles"));
   const houseAdsImages = path.join(ROOT, "assets", "images", "house-ads");
@@ -2513,6 +2534,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   for (const photo of strain.photos || []) {
     if (photo.src) strainImages.push({ src: photo.src, image: photo.image });
   }
+  if (strain.og && strain.og.src) strainImages.push({ src: strain.og.src, image: strain.og.image });
   for (const photo of strainImages) {
     const dest = path.join(outDir, photo.image);
     fs.mkdirSync(path.dirname(dest), { recursive: true });
@@ -2725,6 +2747,19 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   const photosPage = fs.readFileSync(path.join(outDir, "photos", "index.html"), "utf8");
   if (!photosPage.includes("The%20Stoner%20Post%20Picture%20of%20the%20Week")) fail("Photo page mailto subject is wrong");
   if (!fs.existsSync(path.join(outDir, "images", "og.png"))) fail("OG image was not published");
+  if (!fs.existsSync(path.join(outDir, DEFAULT_OG))) fail("Cache-busted default OG image was not published");
+  if (!home.includes(`content="${ORIGIN}/${DEFAULT_OG}"`)) fail("Homepage still points og:image at the old default URL");
+  if (home.includes(`content="${ORIGIN}/images/og.png"`)) fail("Homepage og:image should use the cache-busted default, not images/og.png");
+  const strainsOg = "images/og-strains-dirty-unicorn.jpg";
+  if (!strainsPage.includes(`content="${ORIGIN}/${strainsOg}"`)) fail("/strains/ is missing its Dirty Unicorn og:image");
+  if (!strainsPage.includes('<meta property="og:image:width" content="1200">') || !strainsPage.includes('<meta property="og:image:height" content="630">')) {
+    fail("/strains/ is missing og:image width or height");
+  }
+  if (!fs.existsSync(path.join(outDir, strainsOg))) fail("Strain OG image was not copied into the site");
+  for (const file of walk(outDir).filter((item) => item.endsWith(".html") || item.endsWith(".xml"))) {
+    const published = fs.readFileSync(file, "utf8");
+    if (published.includes("Stoner News Network")) fail(`${path.relative(outDir, file)} still contains Stoner News Network`);
+  }
   for (const name of ["favicon.svg", "favicon.ico", "apple-touch-icon.png", "site.webmanifest", "images/wordmark-compact-on-dark.svg", "images/wordmark-compact-on-light.svg"]) {
     if (!fs.existsSync(path.join(outDir, name))) fail(`${name} was not published`);
   }
