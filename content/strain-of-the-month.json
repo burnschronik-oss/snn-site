@@ -20,5 +20,29 @@
   "source": {
     "href": "https://www.northatlanticseed.com/product/dirty-unicorn/",
     "label": "North Atlantic Seed Co."
+  },
+  "photos": [
+    {
+      "image": "images/dirty-unicorn-buds.webp",
+      "alt": "Frosted purple and amber Dirty Unicorn cannabis buds on a black background, with the Dirty Unicorn name in orange and purple lettering.",
+      "width": 997,
+      "height": 997
+    },
+    {
+      "image": "images/dirty-unicorn-cola.webp",
+      "alt": "A dense Dirty Unicorn cola with purple sugar leaves and orange pistils, heavily coated in trichomes, photographed against a black background.",
+      "width": 1200,
+      "height": 1200
+    },
+    {
+      "image": "images/dirty-unicorn-trichomes.webp",
+      "alt": "Close-up of Dirty Unicorn flower showing thick trichome coverage, orange pistils, and purple calyxes.",
+      "width": 1000,
+      "height": 1000
+    }
+  ],
+  "photoCredit": {
+    "text": "Photos: North Atlantic Seed Co. / Dirty Bird Genetics, used with permission.",
+    "href": "https://www.northatlanticseed.com/product/dirty-unicorn/"
   }
 }

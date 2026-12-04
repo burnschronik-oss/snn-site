@@ -167,7 +167,7 @@ A file whose name starts with `_`, or that sets `"publish": false`, is a draft. 
 
 The pick is not part of the edition file. `content/strain-of-the-month.json` is the Strain of the Month on `/strains/`, and the front page links to it. Change it once a month, in its own commit. Each edition's Picks list is also on `/strains/`, newest edition first.
 
-Leave `image` out unless the file is already in this repo under `assets/images/`. The build rejects a remote image address. Do not hotlink a shop photo. Do not put a price in any field. The page always adds this line, so you do not copy it into the file: adults 21+ should check state and local seed laws, and California allows adults 21+ to grow up to six plants at home.
+Leave photos out unless the files are already in this repo under `assets/images/`. The build rejects a remote image address. Do not hotlink a shop photo. Do not put a price in any field. The page always adds this line, so you do not copy it into the file: adults 21+ should check state and local seed laws, and California allows adults 21+ to grow up to six plants at home.
 
 Fields:
 
@@ -184,9 +184,11 @@ Fields:
 - `ownerNote.attribution` and `ownerNote.text`
 - `buy.href`: `https` page where an adult can buy the seeds. `buy.label`: the button text, such as `See packs at North Atlantic Seed`
 - `source.href` and `source.label`: the page the facts came from. It can be the same URL as `buy`
-- `image`, `alt`, `width`, `height`: optional. `image` is a path like `images/dirty-unicorn.webp`, and the file lives at `assets/images/dirty-unicorn.webp`, under 300KB
+- `photos`: optional. An array of local images, first one the hero, the rest a small gallery. Each item is `{ "image", "alt", "width", "height" }`. `image` is a path like `images/dirty-unicorn-buds.webp`, and the file lives at `assets/images/dirty-unicorn-buds.webp`, under 300KB, about 1200px on the long side
+- `photoCredit`: optional, used with `photos`. `{ "text", "href" }`. The text is shown under the gallery and links to `href`, such as the product page the photos came from. Use this for brand photos used with written permission
+- `image`, `alt`, `width`, `height`: optional single-photo fallback if `photos` is left out
 
-December 2026 is Dirty Unicorn (F) by Dirty Bird Genetics, from the North Atlantic Seed Co. product page.
+December 2026 is Dirty Unicorn (F) by Dirty Bird Genetics, from the North Atlantic Seed Co. product page. The three product photos are used with permission from North Atlantic Seed Co.
 
 ## Update Infused Recipe of the Week
 

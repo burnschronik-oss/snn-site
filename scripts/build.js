@@ -685,10 +685,28 @@ function rejectPrices(value, where) {
   }
 }
 
+function validateStrainPhoto(photo, at, { restrictKeys } = {}) {
+  if (!photo || typeof photo !== "object" || Array.isArray(photo)) fail(`${at} must be an object`);
+  if (restrictKeys) only(photo, ["image", "alt", "width", "height"], at);
+  const image = str(photo, "image", at);
+  if (!/^images\/[A-Za-z0-9][A-Za-z0-9._-]*\.(webp|jpe?g)$/.test(image)) {
+    fail(`${at}.image must be a local images/ file, not a remote URL`);
+  }
+  const src = path.join(ROOT, "assets", image);
+  if (!fs.existsSync(src)) fail(`${at}.image does not match a file at assets/${image}`);
+  const bytes = fs.statSync(src).size;
+  if (bytes > 300 * 1024) fail(`${at} image is ${bytes} bytes. Keep it under 300KB.`);
+  str(photo, "alt", at);
+  if (!Number.isInteger(photo.width) || photo.width < 1) fail(`${at}.width must be a positive integer`);
+  if (!Number.isInteger(photo.height) || photo.height < 1) fail(`${at}.height must be a positive integer`);
+  photo.src = src;
+  photo.bytes = bytes;
+}
+
 function loadStrain() {
   const where = "content/strain-of-the-month.json";
   const strain = readJson(path.join(ROOT, where));
-  only(strain, ["month", "strain", "breeder", "lineage", "type", "flowering", "yield", "terpenes", "effect", "blurb", "ownerNote", "buy", "source", "image", "alt", "width", "height"], where);
+  only(strain, ["month", "strain", "breeder", "lineage", "type", "flowering", "yield", "terpenes", "effect", "blurb", "ownerNote", "buy", "source", "image", "alt", "width", "height", "photos", "photoCredit"], where);
   formatMonth(strain.month, `${where}.month`);
   ["strain", "breeder", "lineage", "type", "flowering", "yield", "terpenes", "effect", "blurb"].forEach((key) => str(strain, key, where));
   only(strain.ownerNote, ["attribution", "text"], `${where}.ownerNote`);
@@ -696,19 +714,15 @@ function loadStrain() {
   str(strain.ownerNote, "text", `${where}.ownerNote`);
   link(strain.buy, `${where}.buy`);
   link(strain.source, `${where}.source`);
-  if (strain.image) {
-    if (!/^images\/[A-Za-z0-9][A-Za-z0-9._-]*\.(webp|jpe?g)$/.test(strain.image)) {
-      fail(`${where}.image must be a local images/ file, not a remote URL`);
-    }
-    const src = path.join(ROOT, "assets", strain.image);
-    if (!fs.existsSync(src)) fail(`${where}.image does not match a file at assets/${strain.image}`);
-    const bytes = fs.statSync(src).size;
-    if (bytes > 300 * 1024) fail(`${where} image is ${bytes} bytes. Keep it under 300KB.`);
-    str(strain, "alt", where);
-    if (!Number.isInteger(strain.width) || strain.width < 1) fail(`${where}.width must be a positive integer`);
-    if (!Number.isInteger(strain.height) || strain.height < 1) fail(`${where}.height must be a positive integer`);
-    strain.src = src;
-    strain.bytes = bytes;
+  if (strain.image) validateStrainPhoto(strain, where);
+  if (strain.photos !== undefined) {
+    if (!Array.isArray(strain.photos) || !strain.photos.length) fail(`${where}.photos must be a non-empty array`);
+    strain.photos.forEach((photo, index) => validateStrainPhoto(photo, `${where}.photos[${index}]`, { restrictKeys: true }));
+  }
+  if (strain.photoCredit !== undefined) {
+    only(strain.photoCredit, ["text", "href"], `${where}.photoCredit`);
+    str(strain.photoCredit, "text", `${where}.photoCredit`);
+    if (!/^https:\/\//.test(strain.photoCredit.href)) fail(`${where}.photoCredit.href must be an https link`);
   }
   rejectPrices(strain, where);
   return strain;
@@ -1239,10 +1253,27 @@ function renderPicture(potw, prefix) {
   </section>`;
 }
 
-function renderStrain(strain, prefix) {
-  const image = strain.image
-    ? `<figure class="strain-photo"><img src="${esc(prefix + strain.image)}" alt="${esc(strain.alt)}" width="${strain.width}" height="${strain.height}"></figure>`
+function renderStrainPhotos(strain, prefix) {
+  const photos = Array.isArray(strain.photos) && strain.photos.length
+    ? strain.photos
+    : (strain.image ? [{ image: strain.image, alt: strain.alt, width: strain.width, height: strain.height }] : []);
+  if (!photos.length) return "";
+  const credit = strain.photoCredit
+    ? `<p class="strain-photo-credit"><a href="${esc(strain.photoCredit.href)}" rel="noopener" target="_blank">${esc(strain.photoCredit.text)}</a></p>`
     : "";
+  const fig = (photo, extraClass, eager) => {
+    const load = eager ? ' fetchpriority="high"' : ' loading="lazy"';
+    return `<figure class="strain-photo${extraClass}"><img src="${esc(prefix + photo.image)}" alt="${esc(photo.alt)}" width="${photo.width}" height="${photo.height}"${load} decoding="async"></figure>`;
+  };
+  const rest = photos.slice(1);
+  const gallery = rest.length
+    ? `<div class="strain-gallery">${rest.map((photo) => fig(photo, "", false)).join("")}</div>`
+    : "";
+  return `<div class="strain-photos">${fig(photos[0], " strain-photo-hero", true)}${gallery}${credit}</div>`;
+}
+
+function renderStrain(strain, prefix) {
+  const image = renderStrainPhotos(strain, prefix);
   const rows = [
     ["Lineage", strain.lineage],
     ["Type", strain.type],
@@ -1254,11 +1285,13 @@ function renderStrain(strain, prefix) {
   return `<section class="sec" id="strain" aria-labelledby="h-strain">
     <div class="sec-h"><h2 id="h-strain">Strain of the Month</h2><p>Buyable genetics, one pick for the month, kept on every edition until the next one. Not a paid placement.</p></div>
     <article class="strain">
-      <div class="strain-copy">
+      <header class="strain-head">
         <p class="week">${esc(formatMonth(strain.month, "strain.month"))}</p>
         <h3>${esc(strain.strain)}</h3>
         <p class="strain-by">${esc(strain.breeder)}</p>
-        ${image}
+      </header>
+      ${image}
+      <div class="strain-copy">
         <p>${inline(strain.blurb)}</p>
         <aside class="owner-note">
           <p class="who">${esc(strain.ownerNote.attribution)}</p>
@@ -2475,10 +2508,15 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   ]) {
     fs.copyFileSync(path.join(ROOT, "assets", "icons", src), path.join(outDir, dest));
   }
-  if (strain.src) {
-    const strainDest = path.join(outDir, strain.image);
-    fs.mkdirSync(path.dirname(strainDest), { recursive: true });
-    fs.copyFileSync(strain.src, strainDest);
+  const strainImages = [];
+  if (strain.src) strainImages.push({ src: strain.src, image: strain.image });
+  for (const photo of strain.photos || []) {
+    if (photo.src) strainImages.push({ src: photo.src, image: photo.image });
+  }
+  for (const photo of strainImages) {
+    const dest = path.join(outDir, photo.image);
+    fs.mkdirSync(path.dirname(dest), { recursive: true });
+    fs.copyFileSync(photo.src, dest);
   }
   for (const review of reviews) {
     for (const photo of review.photos || []) {
@@ -2672,6 +2710,13 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (somaReview.includes('class="rating-card"')) fail("SomaRosa review must not show a score card");
   if (!fs.existsSync(path.join(outDir, "images", "somarosa-mimosa-bag.webp"))) fail("SomaRosa bag photo was not copied into the site");
   if (!fs.existsSync(path.join(outDir, "images", "somarosa-mimosa-label.webp"))) fail("SomaRosa label photo was not copied into the site");
+  const strainsPage = fs.readFileSync(path.join(outDir, "strains", "index.html"), "utf8");
+  for (const name of ["dirty-unicorn-buds.webp", "dirty-unicorn-cola.webp", "dirty-unicorn-trichomes.webp"]) {
+    if (!strainsPage.includes(name)) fail(`Strain of the Month is missing ${name}`);
+    if (!fs.existsSync(path.join(outDir, "images", name))) fail(`Strain photo ${name} was not copied into the site`);
+  }
+  if (!strainsPage.includes("used with permission")) fail("Strain of the Month is missing the photo credit");
+  if (!strainsPage.includes("https://www.northatlanticseed.com/product/dirty-unicorn/")) fail("Strain of the Month credit is missing the product-page link");
   if (!about.includes("The Weekly Burn")) fail("About page is missing the reviews link");
   const privacyPage = fs.readFileSync(path.join(outDir, "privacy", "index.html"), "utf8");
   if (!privacyPage.includes("Review submissions")) fail("Privacy page is missing review submissions");

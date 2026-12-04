@@ -7,6 +7,7 @@ Prefer a real, licensed photo for a story when a good one exists. Keep the illus
 - Wikimedia Commons files under public domain, CC0, CC BY, CC BY-SA. Credit author, license and link the Commons page.
 - Unsplash and Pexels (their licenses). Credit the photographer anyway.
 - Flickr items under CC BY, CC BY-SA or the Public Domain Mark.
+- Brand or product photos used with written permission from the rights holder. Credit the brand on the page and link the source. Do not use a shop photo without that permission.
 
 ## Not allowed
 - News agency or outlet photos (AP, Reuters, Getty, the source article's images). Press-kit images unless the press page grants media use. Google Images. Anything with an unclear license.
