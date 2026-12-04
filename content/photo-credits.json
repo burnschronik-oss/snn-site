@@ -208,6 +208,78 @@
       "originalDimensions": "848x1087",
       "replacedIllustration": "images/articles/harold-kumar-4-hero.webp",
       "checked": "2026-12-03"
+    },
+    {
+      "article": "content/stories/2026-12-04-florida-ag-lawsuit.json",
+      "slug": "florida-ag-lawsuit",
+      "file": "assets/images/articles/photos/florida-ag-lawsuit-hero.webp",
+      "commonsFile": "File:The Old Florida Capitol, Tallahassee, Public Domain.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Old_Florida_Capitol,_Tallahassee,_Public_Domain.jpg",
+      "author": "Civil10",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalDimensions": "4032x3024",
+      "checked": "2026-12-04"
+    },
+    {
+      "article": "content/stories/2026-12-04-hemp-ban-pushback.json",
+      "slug": "hemp-ban-pushback",
+      "file": "assets/images/articles/photos/hemp-ban-pushback-hero.webp",
+      "commonsFile": "File:Hemp Farm MD (20200814-AMS-RAY-0002).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hemp_Farm_MD_(20200814-AMS-RAY-0002).jpg",
+      "author": "USDA AMS",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "originalDimensions": "6240x4160",
+      "checked": "2026-12-04"
+    },
+    {
+      "article": "content/stories/2026-12-04-senate-china-hearing.json",
+      "slug": "senate-china-hearing",
+      "file": "assets/images/articles/photos/senate-china-hearing-hero.webp",
+      "commonsFile": "File:Flickr - USCapitol - Hart Senate Office Building.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Hart_Senate_Office_Building.jpg",
+      "author": "Architect of the Capitol",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "originalDimensions": "2800x1850",
+      "checked": "2026-12-04"
+    },
+    {
+      "article": "content/stories/2026-12-04-ny-towns-lawsuit.json",
+      "slug": "ny-towns-lawsuit",
+      "file": "assets/images/articles/photos/ny-towns-lawsuit-hero.webp",
+      "commonsFile": "File:Albany County Courthouse - Albany, New York.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albany_County_Courthouse_-_Albany,_New_York.png",
+      "author": "Albeit simple",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": "6975x4650",
+      "checked": "2026-12-04"
+    },
+    {
+      "article": "content/stories/2026-12-04-medicare-cbd-brief.json",
+      "slug": "medicare-cbd-brief",
+      "file": "assets/images/articles/photos/medicare-cbd-brief-hero.webp",
+      "commonsFile": "File:E Barrett Prettyman court house front Washington DC 2026-07-31 11-10-38.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:E_Barrett_Prettyman_court_house_front_Washington_DC_2026-07-31_11-10-38.jpg",
+      "author": "G. Edward Johnson",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": "6736x3789",
+      "checked": "2026-12-04"
+    },
+    {
+      "article": "content/stories/2026-12-04-ucsd-cannabinoid-grant.json",
+      "slug": "ucsd-cannabinoid-grant",
+      "file": "assets/images/articles/photos/ucsd-cannabinoid-grant-hero.webp",
+      "commonsFile": "File:Geisel Library, UC San Diego.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geisel_Library,_UC_San_Diego.jpg",
+      "author": "Stephen Bay",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": "6000x4000",
+      "checked": "2026-12-04"
     }
   ]
 }

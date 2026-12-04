@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-04",
+  "slug": "florida-ag-lawsuit",
+  "lead": true,
+  "position": 1,
+  "category": "State law · Florida",
+  "categoryClass": "state",
+  "source": "Florida Phoenix",
+  "published": "Published Dec. 3, 2026",
+  "headline": "Florida's Attorney General Sues Trulieve, Curaleaf and Four Other Medical Marijuana Giants Over Their Marketing",
+  "dek": "James Uthmeier says the state's biggest medical cannabis operators sell weed as medicine without the evidence to back it. The industry calls the suit misguided.",
+  "body": "Florida Attorney General James Uthmeier sued Trulieve, Curaleaf, RISE, MÜV, Sunnyside and Surterra in Highlands County circuit court, claiming they violate the state's Deceptive and Unfair Trade Practices Act by promoting marijuana for conditions the evidence doesn't support while leaving out the risks, especially mental health risks for young adults. The state wants those claims stopped, warnings added, and money for consumers it says were misled, plus public health costs. The Medical Marijuana Business Association of Florida called the suit \"misguided\" at first blush, pointing out that the state health department's Office of Medical Marijuana Use approves operators' marketing; Trulieve said it serves only qualified patients under physician oversight.\n\nWhy it matters: Florida's medical program was approved by 71% of voters in 2016 and has more dispensary locations than any other state. This is a consumer-protection case aimed at how licensed, state-regulated operators talk about their own products, and it comes from an AG who in 2024 led Keep Florida Clean, the committee that fought the state's adult-use ballot measure. If the theory gets traction in court, other states' operators will be rereading their ad copy.",
+  "link": {
+    "href": "https://floridaphoenix.com/2026/12/03/uthmeier-sues-marijuana-companies-in-florida-alleging-deceptive-marketing/",
+    "label": "Read at Florida Phoenix →"
+  },
+  "also": {
+    "href": "https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-files-lawsuit-against-major-marijuana-corporations",
+    "label": "Florida AG's release, Dec. 2",
+    "prefix": "also:"
+  },
+  "image": {
+    "image": "images/articles/photos/florida-ag-lawsuit-hero.webp",
+    "og": "images/articles/photos/florida-ag-lawsuit-og.jpg",
+    "alt": "Florida's Historic Capitol, a white building with red-striped awnings and a dome, with the tower of the modern Florida State Capitol rising behind it.",
+    "caption": "The Historic Capitol and the Florida State Capitol tower in Tallahassee (file photo).",
+    "credit": {
+      "author": "Civil10",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Old_Florida_Capitol,_Tallahassee,_Public_Domain.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-04",
+  "slug": "ucsd-cannabinoid-grant",
+  "position": 6,
+  "category": "Science · UC San Diego",
+  "categoryClass": "sci",
+  "source": "UC San Diego Today",
+  "published": "Dec. 3, 2026",
+  "headline": "UC San Diego Gets About $6 Million From NIH to Study How THC and CBD Affect the Brain's Immune Cells",
+  "dek": "The five-year project will look at people with and without HIV, using spinal fluid samples, donated brain tissue and lab-grown models.",
+  "body": "Researchers at UC San Diego School of Medicine won a roughly $6 million, five-year grant from the National Institute on Drug Abuse to study whether THC and CBD change how immune cells in the central nervous system are programmed, and whether that touches pathways tied to brain inflammation and aging. The team will use samples from a randomized trial in which participants take each compound for two weeks, plus donated brain tissue and a lab model of the barrier between blood and brain. It builds on the group's earlier finding that cannabis use among people with HIV was associated with lower inflammatory markers in blood and spinal fluid.\n\nWhy it matters: it's a big, federally funded look at cannabinoids and neuroinflammation, done just down the road in La Jolla. It's early, basic research, not a treatment, and no results are in yet.",
+  "link": {
+    "href": "https://today.ucsd.edu/story/uc-san-diego-researchers-receive-6-million-to-investigate-how-cannabis-affects-brain-health-and-aging",
+    "label": "Read at UC San Diego Today →"
+  },
+  "also": {
+    "href": "https://reporter.nih.gov/project-details/11392673",
+    "label": "NIH RePORTER project page",
+    "prefix": "also:"
+  },
+  "image": {
+    "image": "images/articles/photos/ucsd-cannabinoid-grant-hero.webp",
+    "og": "images/articles/photos/ucsd-cannabinoid-grant-og.jpg",
+    "alt": "Geisel Library at UC San Diego, a tiered concrete and glass building shaped like stacked hands, under a blue sky.",
+    "caption": "Geisel Library on the UC San Diego campus (file photo).",
+    "credit": {
+      "author": "Stephen Bay",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geisel_Library,_UC_San_Diego.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

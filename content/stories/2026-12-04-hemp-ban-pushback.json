@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-04",
+  "slug": "hemp-ban-pushback",
+  "position": 2,
+  "category": "Federal law · Hemp",
+  "categoryClass": "fed",
+  "source": "Marijuana Moment",
+  "published": "Published Dec. 3, 2026",
+  "headline": "A Week Out From the Hemp THC Ban, Convenience Stores and a Police Group Tell Congress It's a Bad Plan",
+  "dek": "NACS says a ban is \"the fastest way to create an unsafe black market.\" Law Enforcement Action Partnership asks who is supposed to enforce it.",
+  "body": "With the federal hemp redefinition set to start applying Dec. 11, NACS, the convenience store trade group, asked Congress to swap the ban for rules that keep adult sales legal. \"The convenience industry checks more IDs every day than TSA,\" said Margaret Mannion, its director of government relations. Separately, Law Enforcement Action Partnership, a group of current and former police and justice officials, warned that the ban could \"place a significant new burden\" on agencies and said no one has answered who enforces it, how, or with what resources, especially in states whose own laws still allow these products.\n\nWhy it matters: the people who sell hemp THC drinks and gummies and the people who would have to police them are now both on record against the Dec. 11 cutoff. Lawmakers trying to replace the ban with regulations are aiming at the government funding bill that has to pass by next Friday, the same day the change kicks in.",
+  "link": {
+    "href": "https://www.marijuanamoment.net/banning-hemp-products-will-create-an-unsafe-black-market-convenience-store-industry-says/",
+    "label": "Read at Marijuana Moment →"
+  },
+  "also": {
+    "href": "https://www.marijuanamoment.net/police-group-raises-concerns-about-enforcing-new-federal-ban-on-hemp-thc-products/",
+    "label": "the police group's warning, Dec. 3",
+    "prefix": "also:"
+  },
+  "image": {
+    "image": "images/articles/photos/hemp-ban-pushback-hero.webp",
+    "og": "images/articles/photos/hemp-ban-pushback-og.jpg",
+    "alt": "Rows of young hemp plants growing in a field on a Maryland farm, with trees behind them.",
+    "caption": "Hemp growing on a Maryland farm in 2020 (USDA file photo).",
+    "credit": {
+      "author": "USDA AMS",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hemp_Farm_MD_(20200814-AMS-RAY-0002).jpg",
+      "license": "Public domain"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-04",
+  "issue": 3,
+  "weekday": "Friday",
+  "dateDisplay": "December 4, 2026",
+  "dateShort": "Fri., Dec. 4, 2026",
+  "location": "Temecula, CA",
+  "ticker": [
+    {
+      "text": "Florida AG sues six medical marijuana companies over marketing",
+      "link": "#florida-ag-lawsuit"
+    },
+    {
+      "text": "Convenience stores and a police group urge Congress to drop the hemp THC ban",
+      "link": "#hemp-ban-pushback"
+    },
+    {
+      "text": "Senate Intelligence sets Dec. 9 hearing on China-linked crime and illicit weed",
+      "link": "#senate-china-hearing"
+    },
+    {
+      "text": "NY judge dismisses Long Island towns' dispensary-zoning suit",
+      "link": "#ny-towns-lawsuit"
+    },
+    {
+      "text": "Medical cannabis companies defend Medicare's hemp CBD program",
+      "link": "#medicare-cbd-brief"
+    },
+    {
+      "text": "UC San Diego wins about $6M NIH grant to study THC, CBD and brain immune cells",
+      "link": "#ucsd-cannabinoid-grant"
+    },
+    {
+      "text": "Dec. 11: federal hemp redefinition takes effect for most products",
+      "link": "https://www.congress.gov/119/plaws/publ103/PLAW-119publ103.htm"
+    }
+  ],
+  "topStories": {
+    "intro": "US cannabis news: policy, law, business, science and culture. Our summaries are original; every story links to its source.",
+    "lead": {
+      "id": "florida-ag-lawsuit",
+      "category": "State law · Florida",
+      "categoryClass": "state",
+      "source": "Florida Phoenix",
+      "published": "Published Dec. 3, 2026",
+      "headline": "Florida's Attorney General Sues Trulieve, Curaleaf and Four Other Medical Marijuana Giants Over Their Marketing",
+      "body": "Florida Attorney General James Uthmeier sued Trulieve, Curaleaf, RISE, MÜV, Sunnyside and Surterra in Highlands County circuit court, claiming they violate the state's Deceptive and Unfair Trade Practices Act by promoting marijuana for conditions the evidence doesn't support while leaving out the risks, especially mental health risks for young adults. The state wants those claims stopped, warnings added, and money for consumers it says were misled, plus public health costs. The Medical Marijuana Business Association of Florida called the suit \"misguided\" at first blush, pointing out that the state health department's Office of Medical Marijuana Use approves operators' marketing; Trulieve said it serves only qualified patients under physician oversight.\n\nWhy it matters: Florida's medical program was approved by 71% of voters in 2016 and has more dispensary locations than any other state. This is a consumer-protection case aimed at how licensed, state-regulated operators talk about their own products, and it comes from an AG who in 2024 led Keep Florida Clean, the committee that fought the state's adult-use ballot measure. If the theory gets traction in court, other states' operators will be rereading their ad copy.",
+      "link": {
+        "href": "https://floridaphoenix.com/2026/12/03/uthmeier-sues-marijuana-companies-in-florida-alleging-deceptive-marketing/",
+        "label": "Read at Florida Phoenix →"
+      },
+      "also": {
+        "href": "https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-files-lawsuit-against-major-marijuana-corporations",
+        "label": "Florida AG's release, Dec. 2",
+        "prefix": "also:"
+      }
+    },
+    "secondary": [
+      {
+        "id": "hemp-ban-pushback",
+        "category": "Federal law · Hemp",
+        "categoryClass": "fed",
+        "source": "Marijuana Moment",
+        "published": "Published Dec. 3, 2026",
+        "headline": "A Week Out From the Hemp THC Ban, Convenience Stores and a Police Group Tell Congress It's a Bad Plan",
+        "body": "With the federal hemp redefinition set to start applying Dec. 11, NACS, the convenience store trade group, asked Congress to swap the ban for rules that keep adult sales legal. \"The convenience industry checks more IDs every day than TSA,\" said Margaret Mannion, its director of government relations. Separately, Law Enforcement Action Partnership, a group of current and former police and justice officials, warned that the ban could \"place a significant new burden\" on agencies and said no one has answered who enforces it, how, or with what resources, especially in states whose own laws still allow these products.\n\nWhy it matters: the people who sell hemp THC drinks and gummies and the people who would have to police them are now both on record against the Dec. 11 cutoff. Lawmakers trying to replace the ban with regulations are aiming at the government funding bill that has to pass by next Friday, the same day the change kicks in.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/banning-hemp-products-will-create-an-unsafe-black-market-convenience-store-industry-says/",
+          "label": "Read at Marijuana Moment →"
+        },
+        "also": {
+          "href": "https://www.marijuanamoment.net/police-group-raises-concerns-about-enforcing-new-federal-ban-on-hemp-thc-products/",
+          "label": "the police group's warning, Dec. 3",
+          "prefix": "also:"
+        }
+      },
+      {
+        "id": "senate-china-hearing",
+        "category": "Federal law · Congress",
+        "categoryClass": "fed",
+        "source": "Marijuana Moment",
+        "published": "Published Dec. 4, 2026",
+        "headline": "Senate Intelligence Committee Schedules an Open Hearing on China-Linked Crime Groups and the Illicit Weed Market",
+        "body": "The Senate Select Committee on Intelligence will hold an open hearing Wednesday, Dec. 9, titled \"How China-linked Transnational Criminal Organizations Threaten the American People.\" Witnesses haven't been named. Chairman Tom Cotton (R-AR) said the session is meant to alert the public to Chinese organized criminal activity across the country, including in the illicit marijuana market. Cotton recently led a letter from GOP senators asking Attorney General Todd Blanche to investigate Chinese criminal networks in the cannabis and intoxicating hemp markets.\n\nWhy it matters: the hearing lands two days before the hemp THC ban is due to take effect, and the senators' letter tied illegal grows to the hemp \"loophole\" Congress closed. Expect the illicit-market argument to come up as Congress decides whether to delay or soften the ban.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/gop-controlled-senate-committee-announces-hearing-on-chinese-role-in-u-s-marijuana-market/",
+          "label": "Read at Marijuana Moment →"
+        },
+        "also": {
+          "href": "https://www.intelligence.senate.gov/2026/12/03/open-hearing-how-china-linked-transnational-criminal-organizations-threaten-the-american-people/",
+          "label": "Committee hearing notice",
+          "prefix": "also:"
+        }
+      }
+    ],
+    "more": [
+      {
+        "id": "ny-towns-lawsuit",
+        "category": "State law · New York",
+        "categoryClass": "state",
+        "source": "RiverheadLOCAL",
+        "published": "Published Dec. 4, 2026",
+        "headline": "New York Judge Tells Three Long Island Towns: The State Decides Where Dispensaries Go",
+        "body": "An Albany County judge dismissed a lawsuit by Riverhead, Southampton and Brookhaven that tried to overturn parts of New York's Cannabis Law, state rules, and two Cannabis Control Board advisory opinions finding local zoning too restrictive. The Nov. 25 decision says the board can rule on whether local limits make it unreasonably difficult for licensed shops to operate, that towns generally can't sue to invalidate state law, and that the challenge to the regulations was filed after the four-month deadline. Riverhead's code had doubled the state's 500-foot school buffer and added others. The towns can appeal.\n\nWhy it matters: towns that opted in to sales can set time, place and manner rules, but not rules that box licensed shops out. It's a trial-court win for the state's licensing system.",
+        "link": {
+          "href": "https://riverheadlocal.com/2026/12/04/judge-dismisses-riverhead-towns-cannabis-law-challenge/",
+          "label": "Read at RiverheadLOCAL →"
+        },
+        "also": {
+          "href": "https://longisland.news12.com/2026/12/03/judge-dismisses-suffolk-towns-lawsuit-over-cannabis-dispensary-locations/5lYhtCs2fD2k00PAaBHsgo",
+          "label": "News 12 Long Island, Dec. 3",
+          "prefix": "also:"
+        }
+      },
+      {
+        "id": "medicare-cbd-brief",
+        "category": "Federal law · Medicare",
+        "categoryClass": "fed",
+        "source": "Marijuana Moment",
+        "published": "Published Dec. 3, 2026",
+        "headline": "Medical Cannabis Companies Step In to Defend Medicare's Hemp CBD Program in Court",
+        "body": "Two medical marijuana companies, MedPharm Iowa (Bud & Mary's) and Tri-Mountain Pure, asked the U.S. Court of Appeals for the D.C. Circuit for permission to file a brief backing the federal program that covers up to $500 a year in hemp-derived products for eligible Medicare patients. The program's challengers include Smart Approaches to Marijuana and other opponents; a federal judge dismissed their case in May, and they appealed. The companies argue the challengers have only policy objections and lack standing, the same hurdle courts have used to turn away cannabis reform plaintiffs for years.\n\nWhy it matters: the Medicare program is one of the few places the federal government is paying for cannabinoid products. The brief turns the standing rules that have long frustrated reform advocates back on prohibition groups.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/medical-marijuana-companies-defend-trumps-hemp-cbd-medicare-coverage-plan-from-challenge-in-federal-court/",
+          "label": "Read at Marijuana Moment →"
+        }
+      },
+      {
+        "id": "ucsd-cannabinoid-grant",
+        "category": "Science · UC San Diego",
+        "categoryClass": "sci",
+        "source": "UC San Diego Today",
+        "published": "Dec. 3, 2026",
+        "headline": "UC San Diego Gets About $6 Million From NIH to Study How THC and CBD Affect the Brain's Immune Cells",
+        "body": "Researchers at UC San Diego School of Medicine won a roughly $6 million, five-year grant from the National Institute on Drug Abuse to study whether THC and CBD change how immune cells in the central nervous system are programmed, and whether that touches pathways tied to brain inflammation and aging. The team will use samples from a randomized trial in which participants take each compound for two weeks, plus donated brain tissue and a lab model of the barrier between blood and brain. It builds on the group's earlier finding that cannabis use among people with HIV was associated with lower inflammatory markers in blood and spinal fluid.\n\nWhy it matters: it's a big, federally funded look at cannabinoids and neuroinflammation, done just down the road in La Jolla. It's early, basic research, not a treatment, and no results are in yet.",
+        "link": {
+          "href": "https://today.ucsd.edu/story/uc-san-diego-researchers-receive-6-million-to-investigate-how-cannabis-affects-brain-health-and-aging",
+          "label": "Read at UC San Diego Today →"
+        },
+        "also": {
+          "href": "https://reporter.nih.gov/project-details/11392673",
+          "label": "NIH RePORTER project page",
+          "prefix": "also:"
+        }
+      }
+    ],
+    "calendar": [
+      {
+        "datetime": "2026-12-08",
+        "label": "Dec. 8",
+        "text": "California DCC Cannabis Advisory Committee subcommittee on supply-chain payment issues, 10 a.m.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/posts/cannabis-advisory-committee-12-08-2026/",
+          "label": "DCC"
+        }
+      },
+      {
+        "datetime": "2026-12-09",
+        "label": "Dec. 9",
+        "text": "DCC advisory subcommittee on youth access, 10 a.m.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/posts/cannabis-advisory-committee-12-09-2026/",
+          "label": "DCC"
+        }
+      },
+      {
+        "datetime": "2026-12-09",
+        "label": "Dec. 9",
+        "text": "Senate Intelligence Committee open hearing on China-linked crime groups, including the illicit marijuana market, 3 p.m. Eastern.",
+        "link": {
+          "href": "https://www.intelligence.senate.gov/2026/12/03/open-hearing-how-china-linked-transnational-criminal-organizations-threaten-the-american-people/",
+          "label": "Committee"
+        }
+      },
+      {
+        "datetime": "2026-12-11",
+        "label": "Dec. 11",
+        "text": "Federal hemp redefinition takes effect for most products unless Congress acts.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/hemp-farmers-plead-with-congress-to-delay-thc-product-ban-scheduled-for-next-week-and-enact-regulations-instead/",
+          "label": "Marijuana Moment"
+        }
+      },
+      {
+        "datetime": "2026-12-14",
+        "label": "Dec. 14–15",
+        "text": "DCC public comment closes Dec. 14; virtual hearing Dec. 15 on a rule letting dual-designation retailers hold separate A and M licenses.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-04-r/notice/",
+          "label": "DCC notice"
+        }
+      },
+      {
+        "datetime": "2026-12-15",
+        "label": "Dec. 15",
+        "text": "North Carolina Advisory Council on Cannabis final vote on recommendations.",
+        "link": {
+          "href": "https://ncnewsline.com/2026/12/01/north-carolina-governor-favors-abc-model-for-cannabis-legalization/",
+          "label": "NC Newsline"
+        }
+      }
+    ]
+  },
+  "deals": {
+    "intro": "Licensed California retailers only. Temecula does not allow storefront dispensaries, so the closest shops are in Vista and Wildomar, under the other SoCal deals. A deal is shown only when the shop's own page listed one. Checked Dec. 4, 2026. Confirm with the retailer.",
+    "items": [
+      {
+        "region": "Orange County · Santa Ana",
+        "name": "Jaderoom Santa Ana",
+        "where": "2700 S Shannon St, Santa Ana 92704",
+        "what": "\"Freestyle Friday\": mix and match any products",
+        "details": "Spend $100 = 20% off · $150 = 25% off · $200 = 30% off",
+        "expires": "Fridays; no end date listed. The page covers Jaderoom's SoCal stores.",
+        "license": "C10-0000400-LIC (Adult-Use), exp. 7/9/2027, matched by name and address",
+        "checked": "checked Dec. 4, 2026",
+        "link": {
+          "href": "https://www.jaderoom.com/southern-california-weed-deals/",
+          "label": "Retailer's deal page →"
+        },
+        "expiresOn": "2026-12-04"
+      },
+      {
+        "region": "San Diego · Old Town",
+        "name": "KLOVER",
+        "where": "3500 Estudillo St, San Diego 92110",
+        "what": "30% off everything, every day",
+        "details": "Plus 50% off select items that rotate weekly, 5% back for loyalty members, and a posted price-match promise vs. licensed San Diego shops. Deals apply while supplies last.",
+        "expires": "No end date listed (everyday pricing).",
+        "license": "C10-0000174-LIC (Adult-Use & Medicinal), exp. 6/11/2027",
+        "checked": "checked Dec. 4, 2026",
+        "link": {
+          "href": "https://kloverup.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      },
+      {
+        "region": "LA County / OC border · Long Beach",
+        "name": "Haven (Los Alamitos store)",
+        "where": "3401 Norwalk Blvd N, Long Beach 90808 (licensed address)",
+        "what": "Today: Buy 2 Get 2 on all wax; on Camino, Lost Farm and one more listed brand; and on St Ides & Not Your Father's",
+        "details": "Also listed: $10 / $20 / $40 \"Haven Haul\" bundles through Dec. 31 (contents not shown on the page).",
+        "expires": "Buy 2 Get 2 offers dated 12/04/26 only. Haven Haul through 12/31/26.",
+        "license": "C10-0000633-LIC (Adult-Use & Medicinal), exp. 10/9/2027",
+        "checked": "checked Dec. 4, 2026",
+        "link": {
+          "href": "https://myhavenstores.com/los-alamitos/",
+          "label": "Retailer's deal page →"
+        },
+        "expiresOn": "2026-12-04"
+      },
+      {
+        "region": "Riverside County · Lake Elsinore",
+        "name": "Gelato",
+        "where": "31875 Corydon Rd, Ste 140, Lake Elsinore 92530",
+        "what": "\"Happy hour\" 30% off the entire store",
+        "details": "6:00–8:30 a.m., 4:20–5:20 p.m. and 8:30–9:30 p.m. The page also lists brand specials, including 50% off Pacific Reserve, Rype edibles and Miss Grass. Prices shown as out-the-door, taxes included.",
+        "caveat": "The page says \"all month long\" but doesn't name the month. Confirm it's still running.",
+        "license": "C10-0000920-LIC (Adult-Use & Medicinal), exp. 12/21/2026",
+        "checked": "checked Dec. 4, 2026",
+        "link": {
+          "href": "https://gelatoretail.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      }
+    ],
+    "closest": {
+      "title": "Closest to Temecula",
+      "intro": "Temecula bans storefront dispensaries, so there is no licensed shop in the city. These are active DCC retail licenses in Vista (San Diego County) and Wildomar (Riverside County) whose own websites loaded on Dec. 4, 2026. Not an endorsement. The Stoner Post doesn't sell cannabis. 21+.",
+      "shops": [
+        {
+          "name": "The Cake House",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "1275 S Santa Fe Ave #103, Vista 92083",
+          "license": "C10-0000769-LIC (Adult-Use and Medicinal), exp. 12/29/2026",
+          "checked": "license checked Dec. 4, 2026",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/vista/",
+            "label": "The Cake House →"
+          },
+          "deal": {
+            "what": "50% off a first visit",
+            "details": "Listed on the Vista store page (\"50% Off First Visit\").",
+            "expires": "No end date listed.",
+            "checked": "checked Dec. 4, 2026",
+            "link": {
+              "href": "https://cakehousecannabis.com/location/vista/",
+              "label": "See it on their page →"
+            }
+          }
+        },
+        {
+          "name": "March and Ash",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "2465 Dogwood Way, Suite 100, Vista 92081",
+          "license": "C10-0000636-LIC (Adult-Use and Medicinal), exp. 10/14/2027",
+          "checked": "license checked Dec. 4, 2026",
+          "link": {
+            "href": "https://marchandash.com/",
+            "label": "March and Ash →"
+          }
+        },
+        {
+          "name": "STIIIZY Vista",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "415 La Tortuga Dr, Vista 92081",
+          "license": "C10-0000780-LIC (Adult-Use and Medicinal), exp. 2/2/2027",
+          "checked": "license checked Dec. 4, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/vista-dispensary",
+            "label": "STIIIZY Vista →"
+          }
+        },
+        {
+          "name": "Urbn Leaf",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "909 Vista Way W, Vista 92083",
+          "license": "C10-0000776-LIC (Adult-Use and Medicinal), exp. 1/15/2027",
+          "checked": "license checked Dec. 4, 2026",
+          "link": {
+            "href": "https://www.urbnleaf.com/vista",
+            "label": "Urbn Leaf Vista →"
+          }
+        },
+        {
+          "name": "BUZZ Cannabis",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "22812 Palomar St, Ste 100, Wildomar 92595",
+          "license": "C10-0001371-LIC (Adult-Use and Medicinal), exp. 7/30/2027",
+          "checked": "license checked Dec. 4, 2026",
+          "link": {
+            "href": "https://buzzcannabis.com/about/wildomar-palomar",
+            "label": "BUZZ Cannabis →"
+          }
+        },
+        {
+          "name": "The Cake House",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "32475 Clinton Keith Rd, Wildomar 92595",
+          "license": "C10-0000859-LIC (Adult-Use and Medicinal), exp. 8/11/2027",
+          "checked": "license checked Dec. 4, 2026",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/wildomar/",
+            "label": "The Cake House →"
+          }
+        },
+        {
+          "name": "STIIIZY Wildomar",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "36330 Hidden Springs Rd, Suite B–C, Wildomar 92595",
+          "license": "C10-0001252-LIC (Adult-Use), exp. 4/6/2027",
+          "checked": "license checked Dec. 4, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/wildomar-dispensary",
+            "label": "STIIIZY Wildomar →"
+          }
+        },
+        {
+          "name": "STIIIZY Mission Trail",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "33980 Mission Trail, Unit A & B, Wildomar 92592",
+          "license": "C10-0001667-LIC (Adult-Use and Medicinal), exp. 1/28/2027",
+          "checked": "license checked Dec. 4, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/lake-elsinore-dispensary",
+            "label": "STIIIZY Mission Trail →"
+          }
+        }
+      ]
+    }
+  },
+  "foodDay": {
+    "intro": "The unofficial food holiday on today's calendar, plus a verified SoCal spot when we can find one.",
+    "datetime": "2026-12-04",
+    "dateLabel": "Dec 4",
+    "weekday": "Friday",
+    "category": "Today's food holiday",
+    "categoryClass": "cult",
+    "title": "National Cookie Day",
+    "body": "December 4 is National Cookie Day, per National Day Calendar, which notes the word comes from the Dutch *koekie*, \"little cake.\" Warm, cheap, portable and best eaten by the handful, the cookie may be the most honest munchie there is. If your edibles are cookies, today is not the day to lose track of which batch is which: label them and keep them away from kids and pets.",
+    "source": {
+      "href": "https://www.nationaldaycalendar.com/national-cookie-day-december-4",
+      "label": "National Day Calendar →"
+    },
+    "place": {
+      "area": "Westwood · SoCal pick",
+      "name": "Diddy Riese",
+      "address": "926 Broxton Ave, Westwood Village, Los Angeles",
+      "hours": "Hours aren't posted on its site; call the store before a late run",
+      "note": "The in-store menu on its site lists cookies baked from scratch all day in flavors from chocolate chip to white chocolate macadamia, plus build-your-own ice cream sandwiches with two cookies and a scoop.",
+      "link": {
+        "href": "https://diddyriese.com/menu",
+        "label": "See the menu →"
+      }
+    }
+  },
+  "munchies": {
+    "intro": "Where to refuel in SoCal when the snack voice gets loud. Sites checked Dec. 4, 2026. Hours change, so confirm before you go.",
+    "places": [
+      {
+        "area": "Temecula",
+        "name": "Old Town Pub & Grub",
+        "address": "28677 Old Town Front St, Temecula",
+        "hours": "Check current hours before you go",
+        "body": "The menu is basically a love letter to fried things: beer-battered fries and onion rings, pickle chips, cheese curds and a big Bavarian pretzel with jalapeño cheese sauce. Porch seating over Old Town Front Street.",
+        "link": {
+          "href": "https://www.oldtownpubtemecula.com/menu.html",
+          "label": "See the menu →"
+        }
+      },
+      {
+        "area": "Los Angeles · Chinatown",
+        "name": "Philippe the Original",
+        "address": "1001 N. Alameda St, Los Angeles",
+        "hours": "Breakfast served daily 6–10:30 a.m., per its site; check current hours for the rest of the day",
+        "body": "The downtown deli that has been dipping sandwiches since 1908, per its own history. The menu runs from French dips to soups, chili and desserts, and breakfast starts at 6 a.m. for the early-wake-and-bake crowd.",
+        "link": {
+          "href": "https://www.philippes.com/",
+          "label": "philippes.com →"
+        }
+      },
+      {
+        "area": "Los Angeles",
+        "name": "Pink's Hot Dogs",
+        "address": "709 N La Brea Ave, Los Angeles",
+        "hours": "Check current hours before you go",
+        "body": "A family-owned La Brea hot dog stand with a menu built for the munchies: 9-inch stretch dogs, chili cheese dogs, the Brando, a Philly cheesesteak dog and a spicy Ozzy dog with nacho cheese and guacamole.",
+        "link": {
+          "href": "https://www.pinkshollywood.com/",
+          "label": "pinkshollywood.com →"
+        }
+      },
+      {
+        "area": "San Diego County",
+        "name": "Tacos El Gordo (Chula Vista)",
+        "address": "556 Broadway, Chula Vista",
+        "hours": "Check current hours before you go",
+        "body": "A taco stop on Broadway in Chula Vista from a family business that opened its first San Diego location in 1998. Check the site for the current menu.",
+        "link": {
+          "href": "https://tacoselgordobc.com/",
+          "label": "tacoselgordobc.com →"
+        }
+      }
+    ],
+    "driveLead": "Don't drive high.",
+    "driveRest": "Get the snacks delivered, take a rideshare, or hand the keys to a sober friend."
+  },
+  "picks": {
+    "intro": "Shows, events and tools worth your attention this week. Not paid placements.",
+    "items": [
+      {
+        "kind": "Show · Streaming now",
+        "title": "Christmas with Snoop",
+        "body": "Snoop's holiday special, with guests including Martha Stewart, Gwen Stefani, Jamie Foxx and Kristin Chenoweth, aired Dec. 2 on NBC and streams exclusively on Peacock starting Thursday, Dec. 3, per NBC.",
+        "link": {
+          "href": "https://www.nbc.com/nbc-insider/how-to-watch-christmas-with-snoop",
+          "label": "How to watch (NBC) →"
+        }
+      },
+      {
+        "kind": "Watch · Dec. 9",
+        "title": "Senate Intelligence hearing on China-linked crime",
+        "body": "The committee's open, unclassified hearing on China-linked criminal organizations, which Chairman Tom Cotton says will include the illicit marijuana market, is set for Wednesday, Dec. 9 at 3 p.m. Eastern (noon Pacific) in Hart 216. Witnesses weren't listed when we checked. Our story is in Top Stories above.",
+        "link": {
+          "href": "https://www.intelligence.senate.gov/2026/12/03/open-hearing-how-china-linked-transnational-criminal-organizations-threaten-the-american-people/",
+          "label": "Hearing page →"
+        }
+      },
+      {
+        "kind": "Tool · Free",
+        "title": "Real CA Cannabis: Find Legal Retailers",
+        "body": "The California Department of Cannabis Control runs a free retailer finder, and the DCC license search lists license status and expiration. It's the quickest way to check that a shop or delivery service is licensed before you buy. We used the DCC license search for every deal above.",
+        "link": {
+          "href": "https://real.cannabis.ca.gov/licensed-retailers/",
+          "label": "Find legal retailers →"
+        },
+        "also": {
+          "href": "https://search.cannabis.ca.gov/",
+          "label": "License search"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-04",
+  "slug": "ny-towns-lawsuit",
+  "position": 4,
+  "category": "State law · New York",
+  "categoryClass": "state",
+  "source": "RiverheadLOCAL",
+  "published": "Published Dec. 4, 2026",
+  "headline": "New York Judge Tells Three Long Island Towns: The State Decides Where Dispensaries Go",
+  "dek": "Riverhead, Southampton and Brookhaven sued to keep stricter local buffers. An Albany court dismissed the case.",
+  "body": "An Albany County judge dismissed a lawsuit by Riverhead, Southampton and Brookhaven that tried to overturn parts of New York's Cannabis Law, state rules, and two Cannabis Control Board advisory opinions finding local zoning too restrictive. The Nov. 25 decision says the board can rule on whether local limits make it unreasonably difficult for licensed shops to operate, that towns generally can't sue to invalidate state law, and that the challenge to the regulations was filed after the four-month deadline. Riverhead's code had doubled the state's 500-foot school buffer and added others. The towns can appeal.\n\nWhy it matters: towns that opted in to sales can set time, place and manner rules, but not rules that box licensed shops out. It's a trial-court win for the state's licensing system.",
+  "link": {
+    "href": "https://riverheadlocal.com/2026/12/04/judge-dismisses-riverhead-towns-cannabis-law-challenge/",
+    "label": "Read at RiverheadLOCAL →"
+  },
+  "also": {
+    "href": "https://longisland.news12.com/2026/12/03/judge-dismisses-suffolk-towns-lawsuit-over-cannabis-dispensary-locations/5lYhtCs2fD2k00PAaBHsgo",
+    "label": "News 12 Long Island, Dec. 3",
+    "prefix": "also:"
+  },
+  "image": {
+    "image": "images/articles/photos/ny-towns-lawsuit-hero.webp",
+    "og": "images/articles/photos/ny-towns-lawsuit-og.jpg",
+    "alt": "The Albany County Courthouse, a tall neoclassical stone building with flags at its entrance under a blue sky.",
+    "caption": "The Albany County Courthouse in Albany, N.Y. (file photo).",
+    "credit": {
+      "author": "Albeit simple",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albany_County_Courthouse_-_Albany,_New_York.png",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-04",
+  "slug": "senate-china-hearing",
+  "position": 3,
+  "category": "Federal law · Congress",
+  "categoryClass": "fed",
+  "source": "Marijuana Moment",
+  "published": "Published Dec. 4, 2026",
+  "headline": "Senate Intelligence Committee Schedules an Open Hearing on China-Linked Crime Groups and the Illicit Weed Market",
+  "dek": "Chairman Tom Cotton says Wednesday's unclassified session will cover Chinese organized crime, \"including in the illicit marijuana market.\"",
+  "body": "The Senate Select Committee on Intelligence will hold an open hearing Wednesday, Dec. 9, titled \"How China-linked Transnational Criminal Organizations Threaten the American People.\" Witnesses haven't been named. Chairman Tom Cotton (R-AR) said the session is meant to alert the public to Chinese organized criminal activity across the country, including in the illicit marijuana market. Cotton recently led a letter from GOP senators asking Attorney General Todd Blanche to investigate Chinese criminal networks in the cannabis and intoxicating hemp markets.\n\nWhy it matters: the hearing lands two days before the hemp THC ban is due to take effect, and the senators' letter tied illegal grows to the hemp \"loophole\" Congress closed. Expect the illicit-market argument to come up as Congress decides whether to delay or soften the ban.",
+  "link": {
+    "href": "https://www.marijuanamoment.net/gop-controlled-senate-committee-announces-hearing-on-chinese-role-in-u-s-marijuana-market/",
+    "label": "Read at Marijuana Moment →"
+  },
+  "also": {
+    "href": "https://www.intelligence.senate.gov/2026/12/03/open-hearing-how-china-linked-transnational-criminal-organizations-threaten-the-american-people/",
+    "label": "Committee hearing notice",
+    "prefix": "also:"
+  },
+  "image": {
+    "image": "images/articles/photos/senate-china-hearing-hero.webp",
+    "og": "images/articles/photos/senate-china-hearing-og.jpg",
+    "alt": "The Hart Senate Office Building in Washington, a white marble office block with trees and a sidewalk in front.",
+    "caption": "The Hart Senate Office Building, where the Intelligence Committee meets (file photo).",
+    "credit": {
+      "author": "Architect of the Capitol",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Hart_Senate_Office_Building.jpg",
+      "license": "Public domain"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}
