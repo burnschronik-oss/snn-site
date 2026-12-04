@@ -1355,7 +1355,7 @@ function moduleCards(edition, { prefix, potw, strain, recipe, culture, grow, sto
     ["Munchies", edition.munchies.places[0] ? edition.munchies.places[0].name : "Snack stops", edition.munchies.intro, `${prefix}munchies/`],
     ["Food day", edition.foodDay.title, edition.foodDay.intro, `${prefix}munchies/#food-day`],
   ];
-  return cards.map(([kicker, title, dek, href]) => `<a class="tease" href="${esc(href)}"><span>${esc(kicker)}</span><strong>${inline(title)}</strong><em>${inline(dek)}</em></a>`).join("\n      ");
+  return cards.map(([kicker, title, dek, href]) => `<a class="tease" href="${esc(href)}"><span>${esc(kicker)}</span><strong>${inline(title)}</strong><span class="tease-dek">${inline(dek)}</span></a>`).join("\n      ");
 }
 
 function withHref(story, prefix) {
@@ -1370,7 +1370,7 @@ function storyStamp(story) {
 }
 
 function renderRiverItem(story, prefix) {
-  const text = `<span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span><strong>${inline(story.headline)}</strong><em>${inline(story.dek)}</em><span class="when">By The Stoner Post · ${storyStamp(story)}</span>`;
+  const text = `<span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span><strong>${inline(story.headline)}</strong><span class="river-dek">${inline(story.dek)}</span><span class="when">By The Stoner Post · ${storyStamp(story)}</span>`;
   if (story.image) return `<a class="river-item has-thumb" href="${esc(storyHref(story, prefix))}">${renderThumb(story.image, prefix)}<span class="river-text">${text}</span></a>`;
   return `<a class="river-item" href="${esc(storyHref(story, prefix))}">${text}</a>`;
 }
@@ -1798,7 +1798,7 @@ function pageShell(title, description, canonicalPath, prefix, body, showArchive,
 
 function renderColumnRiverItem(article, prefix) {
   const href = `${prefix || ""}culture/${article.slug}/`;
-  const text = `<span class="cat cult">${esc(CULTURE_LIFESTYLE_NAME)}</span><strong>${inline(article.title)}</strong><em>${inline(article.dek)}</em><span class="when">By ${esc(article.byline)} · <time datetime="${esc(article.date)}">${esc(formatLong(article.date))}</time></span>`;
+  const text = `<span class="cat cult">${esc(CULTURE_LIFESTYLE_NAME)}</span><strong>${inline(article.title)}</strong><span class="river-dek">${inline(article.dek)}</span><span class="when">By ${esc(article.byline)} · <time datetime="${esc(article.date)}">${esc(formatLong(article.date))}</time></span>`;
   if (article.image) return `<a class="river-item has-thumb" href="${esc(href)}">${renderThumb(article.image, prefix)}<span class="river-text">${text}</span></a>`;
   return `<a class="river-item" href="${esc(href)}">${text}</a>`;
 }
@@ -1907,7 +1907,7 @@ function renderReviewsIndex(reviews, prefix) {
         ? `<span class="when">${esc(String(review.rating.overall))}/5</span>`
         : "";
       const who = review.reader_review ? "Reader review" : "Sean Burns";
-      const text = `<span class="cat life">${esc(REVIEW_CATEGORY_LABEL[review.category] || review.category)}</span><strong>${esc(review.title)}</strong><em>${esc(review.dek)}</em><span class="when">${esc(who)} · <time datetime="${esc(review.date)}">${esc(formatLong(review.date))}</time> ${score}</span>`;
+      const text = `<span class="cat life">${esc(REVIEW_CATEGORY_LABEL[review.category] || review.category)}</span><strong>${esc(review.title)}</strong><span class="river-dek">${esc(review.dek)}</span><span class="when">${esc(who)} · <time datetime="${esc(review.date)}">${esc(formatLong(review.date))}</time> ${score}</span>`;
       const href = esc((prefix || "") + review.path.replace(/^\//, ""));
       if (review.image) return `<a class="river-item has-thumb" href="${href}">${renderThumb(review.image, prefix)}<span class="river-text">${text}</span></a>`;
       return `<a class="river-item" href="${href}">${text}</a>`;
@@ -2543,6 +2543,8 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!titleOf(home) || titleOf(home) === titleOf(editionHtml)) fail("Homepage and edition titles are not unique");
   const newsHtml = fs.readFileSync(path.join(outDir, "news", "index.html"), "utf8");
   if (!newsHtml.includes("By The Stoner Post")) fail("News stories are missing the Stoner Post byline");
+  if (newsHtml.includes("<em>On <em>Jimmy Kimmel")) fail("News river is nesting em tags around italic deks");
+  if (!newsHtml.includes('class="river-dek"') || !newsHtml.includes("On <em>Jimmy Kimmel Live</em>, Snoop")) fail("Snoop dek should keep inline italics in one river-dek");
   const popPage = fs.readFileSync(path.join(outDir, "pop-culture", "index.html"), "utf8");
   for (const name of ["Seth Rogen", "The Gentlemen", "Harold", "Halima"]) {
     if (!popPage.includes(name)) fail(`Pop Culture page is missing ${name}`);

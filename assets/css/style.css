@@ -326,9 +326,10 @@ dialog#shot-dialog::backdrop{background:rgba(13,13,18,.72)}
 .river{display:grid;gap:10px;margin:0 0 18px}
 .river-item{display:block;background:var(--card);border:2px solid var(--border);border-radius:8px;box-shadow:4px 4px 0 var(--shadow);padding:12px 14px;text-decoration:none}
 .river-item:hover{background:var(--lime);color:var(--ink)}
-.river-item:hover em,.river-item:hover .when{color:var(--ink)}
+.river-item:hover .river-dek,.river-item:hover .when{color:var(--ink)}
 .river-item strong{display:block;margin-top:8px;font:800 28px/1.05 var(--disp)}
-.river-item em{display:block;margin-top:6px;font-style:normal;font-size:15px;color:var(--muted)}
+.river-item .river-dek{display:block;margin-top:6px;font-style:normal;font-size:15px;color:var(--muted)}
+.river-item .river-dek em{display:inline;margin:0;font-style:italic;font-size:inherit;color:inherit}
 .more-news{margin:0 0 26px}
 .signup{background:#fbf9f3;color:#0d0d12;border:3px solid var(--border);border-radius:12px;box-shadow:5px 5px 0 var(--red);padding:16px 16px 14px;margin:22px 0 8px}
 .signup h2{font:800 32px/0.95 var(--disp);letter-spacing:.03em;text-transform:uppercase;margin:0 0 6px}
@@ -343,10 +344,11 @@ dialog#shot-dialog::backdrop{background:rgba(13,13,18,.72)}
 .tease-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 28px}
 .tease{display:flex;flex-direction:column;gap:6px;background:var(--card);border:2px solid var(--border);border-radius:8px;box-shadow:4px 4px 0 var(--shadow);padding:12px;text-decoration:none;min-height:140px}
 .tease:hover{background:var(--lime);color:var(--ink)}
-.tease:hover em,.tease:hover span{color:var(--ink)}
+.tease:hover .tease-dek,.tease:hover span{color:var(--ink)}
 .tease span{font:800 13px/1 var(--disp);letter-spacing:.12em;text-transform:uppercase;color:var(--red-text)}
 .tease strong{font:800 22px/1.05 var(--disp)}
-.tease em{font-style:normal;font-size:13.5px;color:var(--muted)}
+.tease .tease-dek{font:normal 13.5px/1.4 var(--body);letter-spacing:0;text-transform:none;color:var(--muted)}
+.tease .tease-dek em{font-style:italic}
 .share-row{margin:12px 0}
 .share-row a{font-weight:800;color:var(--link)}
 .column{max-width:720px}
