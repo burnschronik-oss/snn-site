@@ -2334,6 +2334,174 @@ ${rows}
 `;
 }
 
+const FEED_NOTICE_21 = "Adults 21+ only. Please consume responsibly.";
+const GROW_NOTICE_21 = "Adults 21+ only. Check your state and local law before you grow. California allows adults 21+ to grow up to six plants at home. This is not medical advice.";
+
+function cdata(html) {
+  return String(html).replace(/]]>/g, "]]]]><![CDATA[>");
+}
+
+function photoCreditPlain(credit) {
+  if (!credit) return "";
+  const list = Array.isArray(credit) ? credit : [credit];
+  return list.map((c) => {
+    const subject = c.subject ? `${c.subject}: ` : "";
+    return `${subject}${c.author} / ${c.source}, ${c.license}`;
+  }).join("; ");
+}
+
+function feedLeadImage(image) {
+  if (!image || !image.og) return null;
+  let length = 0;
+  try {
+    length = fs.statSync(path.join(ROOT, "assets", image.og)).size;
+  } catch (e) {
+    length = 0;
+  }
+  const creditText = image.credit ? photoCreditPlain(image.credit) : (image.caption || "");
+  return {
+    url: `${ORIGIN}/${image.og}`,
+    heroUrl: image.image ? `${ORIGIN}/${image.image}` : `${ORIGIN}/${image.og}`,
+    type: "image/jpeg",
+    length,
+    width: image.width,
+    height: image.height,
+    alt: image.alt || "",
+    caption: image.caption || "",
+    creditHtml: image.credit ? renderPhotoCredit(image.credit) : "",
+    creditText,
+  };
+}
+
+function feedFigure(image, title) {
+  if (!image) return "";
+  const caption = [image.caption ? esc(image.caption) : "", image.creditHtml || ""].filter(Boolean).join(" ");
+  return `<figure><img src="${esc(image.heroUrl)}" alt="${esc(image.alt || plain(title))}" width="${image.width || 1200}" height="${image.height || 630}">${caption ? `<figcaption>${caption}</figcaption>` : ""}</figure>`;
+}
+
+function fullFeedStory(story) {
+  const image = feedLeadImage(story.image);
+  const parts = [];
+  const figure = feedFigure(image, story.headline);
+  if (figure) parts.push(figure);
+  if (story.dek) parts.push(`<p><em>${inline(story.dek)}</em></p>`);
+  parts.push(paragraphs(story.body));
+  parts.push(`<p>${extLink(story.link.href, story.link.label)}</p>`);
+  if (story.also) {
+    const prefix = story.also.prefix ? `${esc(story.also.prefix)} ` : "";
+    parts.push(`<p>${prefix}${extLink(story.also.href, story.also.label)}</p>`);
+  }
+  parts.push(`<p>${esc(FEED_NOTICE_21)}</p>`);
+  return {
+    title: story.headline,
+    link: `${ORIGIN}${story.path || storyPath(story)}`,
+    date: story.updated || story.date,
+    description: story.dek || String(story.body || "").split("\n")[0],
+    author: "The Stoner Post",
+    html: parts.filter(Boolean).join("\n"),
+    image,
+  };
+}
+
+function fullFeedColumn(article, notice) {
+  const image = feedLeadImage(article.image);
+  const parts = [];
+  const figure = feedFigure(image, article.title);
+  if (figure) parts.push(figure);
+  if (article.dek) parts.push(`<p><em>${esc(article.dek)}</em></p>`);
+  parts.push(article.body.map((block) => renderColumnBlock(block)).join("\n"));
+  if (article.sources && article.sources.length) {
+    parts.push(`<h3>Sources</h3><ul>${article.sources.map((source) => renderColumnSource(source)).join("")}</ul>`);
+  }
+  parts.push(`<p>${esc(notice)}</p>`);
+  return {
+    title: article.title,
+    link: `${ORIGIN}${article.path}`,
+    date: article.date,
+    description: article.dek,
+    author: article.byline,
+    html: parts.filter(Boolean).join("\n"),
+    image,
+  };
+}
+
+function fullFeedReview(review) {
+  const image = feedLeadImage(review.image);
+  const who = review.reader_review
+    ? `Reader review, edited by The Stoner Post${review.byline ? `. ${review.byline}` : ""}`
+    : (review.byline || "Sean Burns, Publisher");
+  const parts = [];
+  const figure = feedFigure(image, review.title);
+  if (figure) parts.push(figure);
+  if (review.dek) parts.push(`<p><em>${esc(review.dek)}</em></p>`);
+  if (review.disclosure) parts.push(`<p>${esc(review.disclosure)}</p>`);
+  parts.push(`<p>${esc(review.notice_21 || REVIEW_NOTICE)}</p>`);
+  if (review.product) parts.push(renderFacts(review.product));
+  parts.push(review.body.map((block) => renderColumnBlock(block)).join("\n"));
+  parts.push(renderRating(review.rating));
+  parts.push(renderReviewPhotos(review.photos, `${ORIGIN}/`));
+  if (review.sources && review.sources.length) {
+    parts.push(`<h3>Sources</h3><ul>${review.sources.map((source) => renderColumnSource(source)).join("")}</ul>`);
+  }
+  return {
+    title: review.title,
+    link: `${ORIGIN}${review.path}`,
+    date: review.date,
+    description: review.dek,
+    author: who,
+    html: parts.filter(Boolean).join("\n"),
+    image,
+  };
+}
+
+function fullFeedItems(stories, culture, grow, reviews = []) {
+  const items = [];
+  stories.forEach((story) => items.push(fullFeedStory(story)));
+  for (const review of reviews) items.push(fullFeedReview(review));
+  for (const article of culture) items.push(fullFeedColumn(article, FEED_NOTICE_21));
+  for (const article of grow) items.push(fullFeedColumn(article, GROW_NOTICE_21));
+  items.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  return items;
+}
+
+function renderFullFeed(items) {
+  const rows = items.map((item) => {
+    const media = item.image ? `
+      <enclosure url="${xmlEscape(item.image.url)}" length="${item.image.length || 0}" type="${xmlEscape(item.image.type)}"/>
+      <media:content url="${xmlEscape(item.image.url)}" type="${xmlEscape(item.image.type)}" medium="image" width="1200" height="630"${item.image.length ? ` fileSize="${item.image.length}"` : ""}>${item.image.creditText ? `
+        <media:credit>${xmlEscape(item.image.creditText)}</media:credit>` : ""}
+        <media:description>${xmlEscape(item.image.alt || item.image.caption || "")}</media:description>
+      </media:content>` : "";
+    return `    <item>
+      <title>${xmlEscape(item.title)}</title>
+      <link>${xmlEscape(item.link)}</link>
+      <guid isPermaLink="true">${xmlEscape(item.link)}</guid>
+      <pubDate>${rfc822(item.date)}</pubDate>
+      <description>${xmlEscape(plain(item.description))}</description>
+      <dc:creator>${xmlEscape(item.author)}</dc:creator>
+      <content:encoded><![CDATA[${cdata(item.html)}]]></content:encoded>${media}
+    </item>`;
+  }).join("\n");
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>The Stoner Post</title>
+    <link>${ORIGIN}/</link>
+    <atom:link href="${ORIGIN}/feed-full.xml" rel="self" type="application/rss+xml"/>
+    <image>
+      <url>${ORIGIN}/icon-512.png</url>
+      <title>The Stoner Post</title>
+      <link>${ORIGIN}/</link>
+    </image>
+    <description>${xmlEscape(SITE.meta)}</description>
+    <language>en-us</language>
+    <lastBuildDate>${rfc822(items[0] ? items[0].date : "2026-12-02")}</lastBuildDate>
+${rows}
+  </channel>
+</rss>
+`;
+}
+
 function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], strain, recipe, potw, showArchive }) {
   const latest = editions[0].date;
   const columnDate = (articles) => (articles[0] ? articles[0].date : latest);
@@ -2557,6 +2725,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   fs.writeFileSync(path.join(outDir, "sitemap.xml"), renderSitemap(entries));
   fs.writeFileSync(path.join(outDir, "news-sitemap.xml"), renderNewsSitemap(stories.length ? stories : [], editions[0].date));
   fs.writeFileSync(path.join(outDir, "feed.xml"), renderFeed(feedItems(stories.length ? stories : catalog, culture, grow, reviews)));
+  fs.writeFileSync(path.join(outDir, "feed-full.xml"), renderFullFeed(fullFeedItems(stories.length ? stories : catalog, culture, grow, reviews)));
   fs.writeFileSync(path.join(outDir, "404.html"), renderDocument({
     title: "Page not found — The Stoner Post",
     description: "That page is not on The Stoner Post.",
@@ -2629,6 +2798,24 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   const feed = fs.readFileSync(path.join(outDir, "feed.xml"), "utf8");
   if (!feed.includes("<item>") || !feed.includes(editions[0].topStories.lead.headline)) fail("feed.xml is missing the latest story");
   if (feed.includes("PLACEHOLDER")) fail("feed.xml includes an unpublished placeholder");
+  const fullFeed = fs.readFileSync(path.join(outDir, "feed-full.xml"), "utf8");
+  if (!fullFeed.includes("<item>") || !fullFeed.includes("<content:encoded>")) fail("feed-full.xml is missing full-text items");
+  if (!fullFeed.includes("<dc:creator>") || !fullFeed.includes("<pubDate>") || !fullFeed.includes("<guid")) fail("feed-full.xml is missing byline, date, or guid");
+  if (!fullFeed.includes("media:content") || !fullFeed.includes("<enclosure ")) fail("feed-full.xml is missing lead-image enclosure or media:content");
+  if (!fullFeed.includes("Adults 21+")) fail("feed-full.xml is missing the 21+ line");
+  if (fullFeed.includes("PLACEHOLDER") || /\bSNN\b/.test(fullFeed) || fullFeed.includes("Stoner News Network")) {
+    fail("feed-full.xml includes unpublished copy or retired branding");
+  }
+  const expectedFull = stories.length + culture.length + grow.length + reviews.length;
+  const fullCount = (fullFeed.match(/<item>/g) || []).length;
+  if (stories.length && fullCount !== expectedFull) fail(`feed-full.xml has ${fullCount} items, expected ${expectedFull}`);
+  const hempFeature = culture.find((article) => article.slug === "hemp-cliff-dec-11-guide");
+  if (hempFeature && !fullFeed.includes("How we got to a one-week fuse")) fail("feed-full.xml is missing the hemp feature's full text");
+  const reviewSource = reviews[0] && reviews[0].sources && reviews[0].sources[0];
+  const reviewSourceUrl = reviewSource && (reviewSource.url || reviewSource.href);
+  if (reviewSourceUrl && !fullFeed.includes(typeof reviewSourceUrl === "string" ? reviewSourceUrl : reviewSourceUrl.href)) {
+    fail("feed-full.xml is missing review source links");
+  }
   const home = fs.readFileSync(path.join(outDir, "index.html"), "utf8");
   if (!home.includes(esc(editions[0].topStories.lead.headline))) fail("Homepage is not the latest edition");
   if (!home.includes(`rel="canonical" href="${ORIGIN}/"`)) fail("Homepage canonical is not /");
