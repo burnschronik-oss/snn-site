@@ -2079,11 +2079,26 @@ function storyJsonLd(story) {
   });
 }
 
-function renderStoryArticle(story, prefix) {
+function relatedStories(story, all, limit = 3) {
+  const others = all.filter((item) => item.slug !== story.slug || item.date !== story.date);
+  const same = others.filter((item) => item.categoryClass === story.categoryClass);
+  const rest = others.filter((item) => item.categoryClass !== story.categoryClass);
+  return [...same, ...rest].slice(0, limit);
+}
+
+function renderRelated(story, all, prefix) {
+  const picks = relatedStories(story, all);
+  if (!picks.length) return "";
+  const items = picks.map((item) => `<li><a href="${esc(storyHref(item, prefix))}">${inline(item.headline)}</a> <span class="src2">· ${esc(item.category)}</span></li>`).join("");
+  return `<aside class="related" aria-label="More from The Stoner Post"><h3>More from The Stoner Post</h3><ul>${items}</ul></aside>`;
+}
+
+function renderStoryArticle(story, prefix, all = []) {
   return `<main id="top" class="wrap"><article class="column">
     <p class="dek">${inline(story.dek)}</p>
     ${renderStory(withHref(story, prefix), true, { name: "The Stoner Post", date: story.date, dateDisplay: formatLong(story.date) })}
     ${shareLink(prefix, story.path || storyPath(story), story.headline)}
+    ${renderRelated(story, all, prefix)}
   </article>
   ${renderHouseAd("article", prefix)}
   </main>`;
@@ -2383,7 +2398,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
       story.dek || story.body,
       story.path || storyPath(story),
       prefix,
-      renderStoryArticle(story, prefix),
+      renderStoryArticle(story, prefix, stories),
       showArchive,
       storyJsonLd(story),
       "article",

@@ -549,3 +549,6 @@ html[data-theme="dark"] .column .hero img{background:var(--ink);box-shadow:none}
   body.is-printing-recipe .house-ad-strip{display:none !important}
 }
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.related{margin:28px 0 0;padding-top:14px;border-top:4px solid var(--border)}
+.related h3{font:800 24px/1.05 var(--disp);text-transform:uppercase;margin:0 0 10px}
+.related ul{margin:0;padding-left:1.2em}
