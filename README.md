@@ -3,7 +3,6 @@
 The Stoner Post is a cannabis magazine for adults 21+, published by BurnsChronik Studios in Temecula, CA. A new edition comes out every day by 8:00 AM Pacific.
 
 - Custom domain: https://thestonerpost.com
-- Project URL: https://burnschronik-oss.github.io/snn-site/
 - Corrections: tips@thestonerpost.com
 
 The live site is static HTML. A push to `main` runs `node scripts/build.js` in GitHub Actions and deploys the `dist/` folder to GitHub Pages. The action uses the free GitHub-hosted runner. It does not install packages or call an API.
@@ -247,7 +246,7 @@ The site can show first-party house ads for BurnsChronik games and apps. They ar
 
 ## Photo submissions
 
-The Picture of the Week button opens an on-page form: choose a photo, preview it, optional name, city, and caption, and two required checkboxes. Submit your grow, on `/grow/`, uses the same upload path and adds strain, indoor or outdoor, medium, week, and grow details. The browser shrinks large images before upload. `submitEndpoint` in `content/site.json` is the POST URL (`https://snn-submit.burnschronik.workers.dev`). A failed upload falls back to a prefilled email to tips@thestonerpost.com. The form does not add its own script. Visit counts use the sitewide Cloudflare beacon.
+The Picture of the Week button opens an on-page form: choose a photo, preview it, optional name, city, and caption, and two required checkboxes. Submit your grow, on `/grow/`, uses the same upload path and adds strain, indoor or outdoor, medium, week, and grow details. The browser shrinks large images before upload. `submitEndpoint` in `content/site.json` is the POST URL. A failed upload falls back to a prefilled email to tips@thestonerpost.com. The form does not add its own script. Visit counts use the sitewide Cloudflare beacon.
 
 The Worker lives in `worker/` and is not deployed from this repo's GitHub Action. The copy in this repo now sets the email subject from the form's `kind` field: `The Stoner Post Picture of the Week` or `The Stoner Post Submit Your Grow`. A missing or unknown `kind` stays `The Stoner Post Picture of the Week`, so the Worker that is already live keeps accepting photo posts. **That live Worker still needs a redeploy before grow emails use the new subject and the extra fields.** Do not assume a push to `main` redeploys it.
 
@@ -257,7 +256,7 @@ The Worker lives in `worker/` and is not deployed from this repo's GitHub Action
 4. Copy the `*.workers.dev` URL the command prints.
 5. Set `submitEndpoint` in `content/site.json` to that URL and push to `main`.
 
-Worker name: `snn-submit`. Binding: `EMAIL`, a send_email binding whose `destination_address` is `burnschronik@gmail.com`. The message is still sent from `snn@burnschronikstudios.com`, the address Email Routing already allows. On the site, tips go to `tips@thestonerpost.com` and business mail goes to `sean@thestonerpost.com`. The Worker accepts posts from `https://thestonerpost.com` and, during the move, `https://snn.burnschronikstudios.com`. The public form still posts to `https://snn-submit.burnschronik.workers.dev`. It does not use R2, KV, or any paid feature. Deploy steps are repeated in `worker/README.md`.
+Worker name: the legacy `snn-submit` name (renaming needs a Cloudflare redeploy). Binding: `EMAIL`, a send_email binding whose `destination_address` is `burnschronik@gmail.com`. The message is sent from the studio address Email Routing already allows, with the display name The Stoner Post. On the site, tips go to `tips@thestonerpost.com` and business mail goes to `sean@thestonerpost.com`. The Worker accepts posts from `https://thestonerpost.com`. The public form posts to the Worker's workers.dev URL, set as `submitEndpoint` in `content/site.json`. It does not use R2, KV, or any paid feature. Deploy steps are repeated in `worker/README.md`.
 
 Fonts are Barlow Condensed and Inter, SIL Open Font License 1.1, in `assets/fonts/` with their license texts. The masthead is the words The Stoner Post, set in Barlow Condensed. Share cards use `assets/images/og-2026-12.png` as the site default (a cache-busted copy of the current The Stoner Post card; `assets/images/og.png` stays in the repo and in `dist/`). `/strains/` uses its own 1200x630 card from the Strain of the Month photo. Share-on-X links are ordinary `https://twitter.com/intent/tweet` anchors. Share-on-Facebook links are ordinary `https://www.facebook.com/sharer/sharer.php` anchors with only the canonical URL. They are not scripts and they do not load a tracker, a Meta SDK, or a pixel. Share on Instagram is a first-party button: on a phone it opens the system share sheet so the reader can pick Instagram; otherwise it copies the link and asks the reader to paste it in a story or bio. Desktop also gets a Copy link button. The footer follows X and Facebook. The Instagram follow link is kept as a comment until that account is live.
 

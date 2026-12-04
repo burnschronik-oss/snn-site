@@ -1,6 +1,5 @@
 const ALLOWED_ORIGINS = new Set([
   "https://thestonerpost.com",
-  "https://snn.burnschronikstudios.com",
 ]);
 const FROM = "snn@burnschronikstudios.com";
 const TO = "burnschronik@gmail.com";
@@ -68,7 +67,7 @@ function submissionKind(value) {
 }
 
 function buildRawMessage({ kind, credit, email, city, caption, strain, setting, medium, week, details, reviewType, product, brand, license, retailer, price, notes, filename, contentType, bytes }) {
-  const boundary = "snn-" + crypto.randomUUID();
+  const boundary = "stoner-post-" + crypto.randomUUID();
   const subject = kind === "grow" ? "The Stoner Post Submit Your Grow" : kind === "review" ? "The Stoner Post Review Submission" : "The Stoner Post Picture of the Week";
   const text = [
     "A submission arrived from thestonerpost.com.",
