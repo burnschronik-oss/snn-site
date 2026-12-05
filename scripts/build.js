@@ -528,7 +528,8 @@ function pickLead(stories) {
 }
 
 function todayIso() {
-  return new Date().toISOString().slice(0, 10);
+  // Pacific date, so a rebuild after 4 PM PT doesn't treat it as tomorrow and drop same-day deals.
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 }
 
 function stillRunning(item, today) {
