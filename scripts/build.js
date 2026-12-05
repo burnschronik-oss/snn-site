@@ -1743,7 +1743,7 @@ ${main}
 ${renderHouseAd("footer", prefix)}
 <footer>
   <div class="wrap">
-    ${partial("footer-cols.html").replace("{{LOGO_DARK}}", logoDark).replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/")).replaceAll("{{CULTURE_LINK}}", esc((prefix || "") + "culture/")).replaceAll("{{REVIEWS_LINK}}", esc((prefix || "") + "reviews/")).replaceAll("{{REVIEWS_SUBMIT_LINK}}", esc((prefix || "") + "reviews/#submit"))}
+    ${partial("footer-cols.html").replace("{{LOGO_DARK}}", logoDark).replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/")).replaceAll("{{POLICY_LINK}}", esc((prefix || "") + "editorial-policy/")).replaceAll("{{CULTURE_LINK}}", esc((prefix || "") + "culture/")).replaceAll("{{REVIEWS_LINK}}", esc((prefix || "") + "reviews/")).replaceAll("{{REVIEWS_SUBMIT_LINK}}", esc((prefix || "") + "reviews/#submit"))}
     ${renderSignup(prefix, "footer")}
     <p class="fine">${esc(fine)}</p>
   </div>
@@ -2205,9 +2205,9 @@ function renderAbout(prefix) {
     <p class="dek">The Stoner Post is a daily cannabis magazine for adults 21 and older, from BurnsChronik Studios in Temecula, California. It launched in December 2026.</p>
     <p>The Stoner Post covers US cannabis news: policy, legalization, business, science, and culture. It also covers licensed dispensary deals in Southern California, munchies, grow tips, culture and lifestyle, and pop culture.</p>
     <h3>Masthead</h3>
-    <p>Sean Burns, Publisher.</p>
+    <p>Sean Burns, Publisher &amp; Editor.</p>
     <h3>On the ground</h3>
-    <p>The Stoner Post shows up. We go to Southern California cannabis events and write about them firsthand: live coverage, interviews with growers, brands, and personalities, taste tests, and hands-on reviews by Publisher Sean Burns. If it is worth the drive, we are there with a notebook, not a press release.</p>
+    <p>The Stoner Post shows up. We go to Southern California cannabis events and write about them firsthand: live coverage, interviews with growers, brands, and personalities, taste tests, and hands-on reviews by Publisher &amp; Editor Sean Burns. If it is worth the drive, we are there with a notebook, not a press release.</p>
     <p>The weekly column is <a href="${esc((prefix || "") + "reviews/")}">The Weekly Burn</a>.</p>
     <h3>Editorial standards</h3>
     <ul>
@@ -2216,6 +2216,7 @@ function renderAbout(prefix) {
       <li>No sales. No medical claims. Adults 21 and older only.</li>
       <li>Corrections are made openly. Email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a>.</li>
     </ul>
+    <p>Read the full <a href="${esc((prefix || "") + "editorial-policy/")}">Editorial and Ethics Policy</a>. Event organizers and PR teams: see the <a href="${esc((prefix || "") + "media-kit/")}">Press Kit</a>.</p>
     <h3>Contact</h3>
     <p>News tips and corrections: <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a></p>
     <p>Business and brands: <a href="mailto:sean@thestonerpost.com">sean@thestonerpost.com</a></p>
@@ -2223,29 +2224,108 @@ function renderAbout(prefix) {
   </article></main>`;
 }
 
-function renderMediaKit(prefix) {
-  const home = esc((prefix || "") + "#newsletter");
+function renderMediaKit(prefix, data = {}) {
+  const p = prefix || "";
+  const home = esc(p + "#newsletter");
+  const policy = esc(p + "editorial-policy/");
+  const { reviews = [], culture = [], grow = [], stories = [] } = data;
+  const link = (href, text) => `<li><a href="${esc(href)}">${inline(text)}</a></li>`;
+  const reviewLinks = reviews.slice(0, 3).map((r) => `<li><a href="${esc(p + String(r.path || reviewPath(r)).replace(/^\//, ""))}">${inline(r.title)}</a> <span class="muted">By ${esc(String(r.byline).replace(/,\s*Publisher.*$/, ""))} · ${esc(formatLong(r.date))}</span></li>`).join("\n      ");
+  const deskLinks = [...culture, ...grow].sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 4).map((a) => `<li><a href="${esc(p + String(a.path).replace(/^\//, ""))}">${inline(a.title)}</a> <span class="muted">By ${esc(a.byline)} · ${esc(formatLong(a.date))}</span></li>`).join("\n      ");
+  const deskSlugs = new Set([...culture, ...grow].map((a) => a.slug));
+  const newsLinks = stories.filter((st) => !deskSlugs.has(st.slug)).slice(0, 3).map((st) => `<li><a href="${esc(storyHref(st, p))}">${inline(st.headline)}</a> <span class="muted">By The Stoner Post · ${esc(formatLong(st.date))}</span></li>`).join("\n      ");
   return `<main id="top" class="wrap"><article class="column">
-    <h2>Media Kit</h2>
-    <p class="dek">For event organizers, PR teams, and brands. Adults 21 and older.</p>
+    <h2>Press Kit</h2>
+    <p class="dek">For event organizers, PR teams, and brands. The Stoner Post is a daily cannabis magazine for adults 21 and older.</p>
+    <p class="kit-downloads"><a class="btn" href="${esc(p + "press/the-stoner-post-media-one-pager.pdf")}" download>Download the media one-pager (PDF)</a></p>
+    <h3>About the outlet</h3>
+    <p>The Stoner Post is a daily 21+ cannabis magazine from BurnsChronik Studios in Temecula, California. A new edition goes out every day by 8 AM Pacific. We cover US cannabis news, licensed Southern California dispensary deals, munchies, home-grow tips, culture and lifestyle, and pop culture. We summarize and link to our sources, we buy the cannabis we review, and we go to events in person for interviews, taste tests, and firsthand reviews.</p>
     <dl class="kit-facts">
-      <div><dt>Outlet</dt><dd>The Stoner Post</dd></div>
-      <div><dt>URL</dt><dd><a href="https://thestonerpost.com">thestonerpost.com</a></dd></div>
-      <div><dt>Publisher</dt><dd>BurnsChronik Studios</dd></div>
-      <div><dt>Publisher</dt><dd>Sean Burns, Publisher</dd></div>
-      <div><dt>Contact</dt><dd><a href="mailto:sean@thestonerpost.com">sean@thestonerpost.com</a></dd></div>
-      <div><dt>Founded</dt><dd>December 2026</dd></div>
-      <div><dt>Location</dt><dd>Temecula, CA. Covers Southern California and national cannabis news.</dd></div>
-      <div><dt>Beats</dt><dd>Policy, legalization, business, science, culture and lifestyle, pop culture, Southern California licensed dispensary deals, munchies, and grow tips.</dd></div>
-      <div><dt>Formats</dt><dd>Daily news, deals roundup, munchies guides, grow column, live event coverage, interviews, taste tests and firsthand reviews, The Weekly Burn, and a newsletter.</dd></div>
-      <div><dt>Reviews</dt><dd><a href="${esc((prefix || "") + "reviews/")}">The Weekly Burn</a>. <a href="${esc((prefix || "") + "reviews/#submit")}">Send a submission</a>.</dd></div>
+      <div><dt>Outlet</dt><dd>The Stoner Post, <a href="https://thestonerpost.com">thestonerpost.com</a></dd></div>
+      <div><dt>Published by</dt><dd>BurnsChronik Studios, Temecula, CA</dd></div>
+      <div><dt>Publisher &amp; Editor</dt><dd>Sean Burns</dd></div>
+      <div><dt>Press contact</dt><dd>Sean Burns, <a href="mailto:sean@thestonerpost.com">sean@thestonerpost.com</a></dd></div>
+      <div><dt>Tips and corrections</dt><dd><a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a></dd></div>
+      <div><dt>Launched</dt><dd>December 2026</dd></div>
+      <div><dt>Frequency</dt><dd>A new edition every day by 8 AM Pacific</dd></div>
+      <div><dt>Audience</dt><dd>Adults 21+ only</dd></div>
       <div><dt>Social</dt><dd>X <a href="https://x.com/TheStonerPost" rel="noopener" target="_blank">@TheStonerPost</a></dd></div>
       <div><dt>Newsletter</dt><dd><a href="${home}">Sign up on the homepage</a></dd></div>
-      <div><dt>Audience</dt><dd>Audience stats available on request.</dd></div>
     </dl>
-    <h3>Press credentials and event coverage</h3>
-    <p>The Stoner Post attends and covers cannabis events in person, Southern California first, plus select national shows. Media invites and interview requests are welcome at <a href="mailto:sean@thestonerpost.com">sean@thestonerpost.com</a>.</p>
-    ${shareLink(prefix, "/media-kit/", "The Stoner Post Media Kit")}
+    <h3>Masthead</h3>
+    <ul>
+      <li><strong>Sean Burns</strong>, Publisher &amp; Editor. Writes the coverage and the reviews. <a href="mailto:sean@thestonerpost.com">sean@thestonerpost.com</a></li>
+    </ul>
+    <p>Some columns carry a desk byline, such as The Stoner Post Culture Desk and The Stoner Post Grow Desk. Sean Burns is responsible for everything we publish.</p>
+    <h3>Coverage areas</h3>
+    <ul>
+      <li>US cannabis policy, legalization, business, and science</li>
+      <li>Southern California licensed dispensary deals, each with the date we checked it and its expiry</li>
+      <li>Munchies, home-grow tips, culture and lifestyle, and pop culture</li>
+      <li><a href="${esc(p + "reviews/")}">The Weekly Burn</a>, first-hand product reviews by Sean Burns</li>
+      <li>Live event coverage, interviews, and taste tests</li>
+    </ul>
+    <h3>Recent coverage</h3>
+    ${reviewLinks ? `<p><strong>Bylined reviews</strong></p>\n    <ul>\n      ${reviewLinks}\n    </ul>` : ""}
+    ${deskLinks ? `<p><strong>From our desks</strong></p>\n    <ul>\n      ${deskLinks}\n    </ul>` : ""}
+    ${newsLinks ? `<p><strong>Latest news</strong></p>\n    <ul>\n      ${newsLinks}\n    </ul>` : ""}
+    <h3>Event coverage and press credentials</h3>
+    <p>The Stoner Post attends and covers cannabis events in person, Southern California first, plus select national shows. We can send a signed assignment letter on letterhead that names who is covering your event and what we plan to publish. If we receive a complimentary pass or hospitality, we say so in our coverage. Media invites, credential forms, and interview requests are welcome at <a href="mailto:sean@thestonerpost.com">sean@thestonerpost.com</a>.</p>
+    <h3>Editorial standards</h3>
+    <p>We are independent, we disclose free products in the review itself, we buy cannabis at licensed shops, and we publish corrections openly. Adults 21+ only, with no sales and no medical claims. Read the full <a href="${policy}">Editorial and Ethics Policy</a>.</p>
+    <h3>Logo</h3>
+    <p>Use the logo to identify The Stoner Post in your coverage or event listings. Please do not alter it.</p>
+    <ul>
+      <li><a href="${esc(p + "press/the-stoner-post-logo-512.png")}" download>Round logo, PNG, 512 x 512</a></li>
+      <li><a href="${esc(p + "images/wordmark-compact-on-light.svg")}" download>Wordmark for light backgrounds, SVG</a></li>
+      <li><a href="${esc(p + "images/wordmark-compact-on-dark.svg")}" download>Wordmark for dark backgrounds, SVG</a></li>
+    </ul>
+    ${shareLink(prefix, "/media-kit/", "The Stoner Post Press Kit")}
+  </article></main>`;
+}
+
+function renderEditorialPolicy(prefix) {
+  const p = prefix || "";
+  return `<main id="top" class="wrap"><article class="column">
+    <h2>Editorial and Ethics Policy</h2>
+    <p class="dek">How The Stoner Post decides what to publish, how we handle free products, and what we do when we get something wrong. Adults 21 and older.</p>
+    <h3>Independence</h3>
+    <ul>
+      <li>Brands, retailers, and sponsors cannot buy, approve, or preview our coverage. A review is never promised to anyone.</li>
+      <li>We do not take payment for placements in Deals. Deals come only from licensed California retailers, and each one shows the date we checked it and its expiry.</li>
+      <li>If we ever run sponsored content, it will be labeled as sponsored. House ads for BurnsChronik Studios games and apps are labeled as coming from our studio.</li>
+      <li>Sean Burns, Publisher &amp; Editor, is responsible for everything we publish.</li>
+    </ul>
+    <h3>Sourcing</h3>
+    <ul>
+      <li>Every news item links its real source. We summarize in our own words and link. We do not copy articles.</li>
+      <li>We attribute facts to their source, and we say when a claim comes from a press release or a company.</li>
+      <li>Art is original or licensed, and we credit photos. A file photo is labeled as one.</li>
+    </ul>
+    <h3>Free products and disclosure</h3>
+    <ul>
+      <li><strong>Cannabis.</strong> California licensees cannot give cannabis products to media, so we buy cannabis products at licensed California shops and say so. Our reviews name the shop where we bought the product.</li>
+      <li><strong>Non-cannabis items.</strong> We may accept loaned or free non-cannabis items, such as gear, apparel, or food, for review. When we do, the disclosure appears in the review itself, near the claims it relates to, as the FTC's Endorsement Guides (16 CFR 255.5) call for. It is never only on this page.</li>
+      <li><strong>Events.</strong> If we receive a complimentary pass, travel, or hospitality, we say so in our coverage.</li>
+      <li>Free or loaned items do not earn a brand a good review, a review at all, or a say in what we write.</li>
+    </ul>
+    <h3>21+ and what we do not do</h3>
+    <ul>
+      <li>The Stoner Post is for adults 21 and older.</li>
+      <li>We do not sell cannabis, and we do not publish anything that facilitates illegal activity.</li>
+      <li>No medical claims. Nothing here is medical advice or a recommendation to use cannabis. A review is one person's session, not a lab result.</li>
+      <li>Giveaways follow posted official rules, require no purchase, and never ask entrants to like, follow, or repost.</li>
+    </ul>
+    <h3>Corrections</h3>
+    <ul>
+      <li>If we get a fact wrong, we fix it quickly and add a dated correction note to the story. We do not quietly change what a story said.</li>
+      <li>To report an error, email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a> with the link and what is wrong. Please include a source if you have one.</li>
+      <li>We update stories when the facts change, and we show the date they were updated.</li>
+    </ul>
+    <h3>Questions</h3>
+    <p>Press and brand questions: <a href="mailto:sean@thestonerpost.com">sean@thestonerpost.com</a>. Tips and corrections: <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a>. See also the <a href="${esc(p + "about/")}">About page</a> and the <a href="${esc(p + "media-kit/")}">Press Kit</a>.</p>
+    <p class="muted">Last updated December 2026.</p>
+    ${shareLink(prefix, "/editorial-policy/", "The Stoner Post Editorial and Ethics Policy")}
   </article></main>`;
 }
 
@@ -2564,6 +2644,7 @@ function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], s
     ["/photos/", potw.weekOf],
     ["/about/", latest],
     ["/media-kit/", latest],
+    ["/editorial-policy/", latest],
     ["/privacy/", latest],
     ["/guide/", latest],
   ];
@@ -2704,7 +2785,8 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   const growIndex = renderColumnIndex(grow, "grow", "Grow", "Weekly home-grow notes from The Stoner Post Grow Desk. Adults 21+ only. Check your state and local law. California allows adults 21+ to grow up to six plants.", sectionPrefix);
   writeSection("grow", "The Stoner Post Grow", grow[0] ? clip(grow[0].dek) : "Weekly Grow Tips from The Stoner Post Grow Desk for adults 21+. Nothing is filed yet.", growIndex.replace("</main>", `${renderGrowForm()}</main>`));
   writeSection("about", "About The Stoner Post", "The Stoner Post is a daily 21+ cannabis magazine from BurnsChronik Studios in Temecula, California. Sean Burns is editor-in-chief.", renderAbout(sectionPrefix));
-  writeSection("media-kit", "The Stoner Post Media Kit", "For event organizers, PR teams, and brands. Audience stats available on request.", renderMediaKit(sectionPrefix));
+  writeSection("media-kit", "The Stoner Post Press Kit", "Press kit for event organizers, PR teams, and brands: outlet description, masthead, press contact, coverage areas, recent coverage, and a downloadable media one-pager.", renderMediaKit(sectionPrefix, { reviews, culture, grow, stories }));
+  writeSection("editorial-policy", "The Stoner Post Editorial and Ethics Policy", "Independence, sourcing, free-product disclosure, the 21+ policy, no medical claims, and how The Stoner Post handles corrections.", renderEditorialPolicy(sectionPrefix));
   writeSection("privacy", "The Stoner Post Privacy", "How The Stoner Post handles visits, photo and grow submissions, a future newsletter, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
   writeSection("guide", "Licensed shops near Temecula", "A free guide to 31 state-licensed cannabis shops near Temecula. Licenses checked December 4, 2026. Adults 21+.", renderGuide(sectionPrefix));
   for (const article of [...culture, ...grow]) {
@@ -2730,6 +2812,8 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   fs.copyFileSync(path.join(ROOT, "assets", DEFAULT_OG), path.join(outDir, DEFAULT_OG));
   const articleImages = path.join(ROOT, "assets", "images", "articles");
   if (fs.existsSync(articleImages)) copyDir(articleImages, path.join(outDir, "images", "articles"));
+  const pressAssets = path.join(ROOT, "assets", "press");
+  if (fs.existsSync(pressAssets)) copyDir(pressAssets, path.join(outDir, "press"));
   const houseAdsImages = path.join(ROOT, "assets", "images", "house-ads");
   if (fs.existsSync(houseAdsImages)) copyDir(houseAdsImages, path.join(outDir, "images", "house-ads"));
   for (const name of ["og.svg", "wordmark-compact-on-dark.svg", "wordmark-compact-on-light.svg"]) {
@@ -2872,8 +2956,18 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!about.includes("No medical claims")) fail("About page is missing the medical-claims rule");
   if (!about.includes("On the ground")) fail("About page is missing the live-events section");
   const mediaKit = fs.readFileSync(path.join(outDir, "media-kit", "index.html"), "utf8");
-  if (!mediaKit.includes("taste tests and firsthand reviews")) fail("Media kit is missing live event coverage");
+  if (!mediaKit.includes("taste tests, and firsthand reviews")) fail("Media kit is missing live event coverage");
   if (!mediaKit.includes("in person")) fail("Media kit does not say The Stoner Post attends events in person");
+  if (!mediaKit.includes("Sean Burns</strong>, Publisher &amp; Editor")) fail("Media kit masthead is missing the Publisher & Editor title");
+  if (!mediaKit.includes("mailto:sean@thestonerpost.com") || !mediaKit.includes("mailto:tips@thestonerpost.com")) fail("Media kit is missing the press or tips contact");
+  if (!mediaKit.includes("press/the-stoner-post-media-one-pager.pdf")) fail("Media kit is missing the one-pager link");
+  if (!fs.existsSync(path.join(outDir, "press", "the-stoner-post-media-one-pager.pdf"))) fail("Media one-pager PDF was not copied into the build");
+  if (!mediaKit.includes("Recent coverage")) fail("Media kit is missing recent coverage");
+  const policyPage = fs.readFileSync(path.join(outDir, "editorial-policy", "index.html"), "utf8");
+  for (const needle of ["Independence", "16 CFR 255.5", "Corrections", "No medical claims", "buy cannabis products at licensed California shops"]) {
+    if (!policyPage.includes(needle)) fail(`Editorial policy page is missing: ${needle}`);
+  }
+  if (/\bSNN\b|Stoner News Network/.test(mediaKit + policyPage)) fail("Press kit pages must not use the old brand name");
   const privacy = fs.readFileSync(path.join(outDir, "privacy", "index.html"), "utf8");
   if (!privacy.includes("https://kit.com/privacy")) fail("Privacy page is missing Kit's privacy policy");
   if (!privacy.includes("unsubscribe from any email")) fail("Privacy page is missing the unsubscribe line");
