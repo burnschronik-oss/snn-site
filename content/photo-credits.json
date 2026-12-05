@@ -280,6 +280,30 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "originalDimensions": "6000x4000",
       "checked": "2026-12-04"
+    },
+    {
+      "article": "content/culture/2026-12-04-hemp-cliff-dec-11-guide.json",
+      "slug": "hemp-cliff-dec-11-guide",
+      "file": "assets/images/articles/photos/hemp-cliff-dec-11-guide-hero.webp",
+      "commonsFile": "File:US Capitol Building after sunset.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building_after_sunset.jpg",
+      "author": "Jackson Lanier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalDimensions": "3840x2160 (served size)",
+      "checked": "2026-12-04"
+    },
+    {
+      "article": "content/culture/2026-12-04-california-weed-tax-flat-market.json",
+      "slug": "california-weed-tax-flat-market",
+      "file": "assets/images/articles/photos/california-weed-tax-flat-market-hero.webp",
+      "commonsFile": "File:Dome and pediment with sculptures, California State Capitol, Sacramento, 2011.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dome_and_pediment_with_sculptures,_California_State_Capitol,_Sacramento,_2011.jpg",
+      "author": "DimiTalen",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalDimensions": "3008x2000",
+      "checked": "2026-12-04"
     }
   ]
 }

@@ -22,11 +22,12 @@ const INDEXNOW_KEY = "45287135bbe3ad724112e96c57324ee1";
 const BUSINESS_EMAIL = "sean@thestonerpost.com";
 const VISIT_NOTE = "We count visits with Cloudflare Web Analytics, which uses no cookies and doesn't track you across sites.";
 const BEACON = "<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"74684c2eb9364857877c68a96a18c7e2\"}'></script><!-- End Cloudflare Web Analytics -->";
-const KIT_SIGNUP = `<script async data-uid="c23446c882" src="https://stoner-news-network.kit.com/c23446c882/index.js"></script>`;
+const KIT_SIGNUP = `<script async data-uid="c23446c882" src="https://thestonerpost.kit.com/c23446c882/index.js"></script>`;
 const ALLOWED_SCRIPTS = new Set([
   "https://static.cloudflareinsights.com/beacon.min.js",
-  "https://stoner-news-network.kit.com/c23446c882/index.js",
+  "https://thestonerpost.kit.com/c23446c882/index.js",
 ]);
+const SHOP_GUIDE_URL = "https://thestonerpost.kit.com/fade8d8d9a";
 const SCHEDULES = {
   daily: {
     taglineHtml: "A new edition every day by 8 AM Pacific. <em>Mellow delivery.</em>",
@@ -528,7 +529,8 @@ function pickLead(stories) {
 }
 
 function todayIso() {
-  return new Date().toISOString().slice(0, 10);
+  // Pacific date, so a rebuild after 4 PM PT doesn't treat it as tomorrow and drop same-day deals.
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 }
 
 function stillRunning(item, today) {
@@ -1636,6 +1638,7 @@ function renderSignup(prefix, size) {
     <h2>${title}</h2>
     <p>${size === "home" ? "The day's stories, when there's something worth opening." : "One email. No account."}</p>
     ${KIT_SIGNUP}
+    <p class="signup-guide">New: <a href="${esc(SHOP_GUIDE_URL)}" rel="noopener" target="_blank">free guide to 31 licensed shops near Temecula</a></p>
     <p class="signup-note">21+ only. Unsubscribe anytime. <a href="${privacy}">See our Privacy page.</a></p>
   </aside>`;
 }
@@ -2246,6 +2249,20 @@ function renderMediaKit(prefix) {
   </article></main>`;
 }
 
+function renderGuide(prefix) {
+  const url = esc(SHOP_GUIDE_URL);
+  return `<main id="top" class="wrap"><article class="column">
+    <h2>Licensed shops near Temecula</h2>
+    <p class="dek">A free guide from The Stoner Post. Adults 21+ only.</p>
+    <p>Temecula does not have a licensed cannabis retail shop of its own. This free PDF lists 31 state-licensed shops in nearby cities, with addresses, websites, and California license numbers. Licenses were checked on the <a href="https://search.cannabis.ca.gov/" rel="noopener" target="_blank">California DCC License Search</a> on December 4, 2026. Re-check before you go.</p>
+    <p>The shops are in Wildomar, Lake Elsinore, Canyon Lake, Winchester, Hemet, San Jacinto, Vista, Moreno Valley, and Riverside.</p>
+    <p>The guide is not sponsored. The Stoner Post buys at licensed shops. It does not list hours, deals, or prices, and it is not medical advice.</p>
+    <p>Confirm you are 21 or older and sign up for the newsletter to download the PDF.</p>
+    <p><a class="btn" href="${url}" rel="noopener" target="_blank">Get the free guide</a></p>
+    ${shareLink(prefix, "/guide/", "Licensed shops near Temecula")}
+  </article></main>`;
+}
+
 function renderPrivacy(prefix) {
   return `<main id="top" class="wrap"><article class="column">
     <h2>Privacy</h2>
@@ -2334,6 +2351,201 @@ ${rows}
 `;
 }
 
+const FEED_NOTICE_21 = "Adults 21+ only. Please consume responsibly.";
+const GROW_NOTICE_21 = "Adults 21+ only. Check your state and local law before you grow. California allows adults 21+ to grow up to six plants at home. This is not medical advice.";
+
+function cdata(html) {
+  return String(html).replace(/]]>/g, "]]]]><![CDATA[>");
+}
+
+function photoCreditPlain(credit) {
+  if (!credit) return "";
+  const list = Array.isArray(credit) ? credit : [credit];
+  return list.map((c) => {
+    const subject = c.subject ? `${c.subject}: ` : "";
+    return `${subject}${c.author} / ${c.source}, ${c.license}`;
+  }).join("; ");
+}
+
+function feedBodyPlain(body) {
+  if (!body) return "";
+  if (typeof body === "string") return plain(body);
+  if (!Array.isArray(body)) return "";
+  return body.map((block) => {
+    if (typeof block === "string") return plain(block);
+    if (block && typeof block.html === "string") return plain(block.html.replace(/<[^>]+>/g, " "));
+    return "";
+  }).filter(Boolean).join(" ");
+}
+
+function feedExcerpt(dek, body) {
+  const dekText = plain(dek || "");
+  const bodyText = feedBodyPlain(body);
+  let text = dekText;
+  if (text.length < 300 && bodyText) {
+    const rest = bodyText.startsWith(dekText) ? bodyText.slice(dekText.length).trim() : bodyText;
+    text = [dekText, rest].filter(Boolean).join(" ");
+  }
+  text = text.replace(/\s+/g, " ").trim();
+  if (text.length > 500) text = `${text.slice(0, 500).replace(/\s+\S*$/, "")}…`;
+  return text || dekText;
+}
+
+function feedLeadImage(image) {
+  if (!image || !image.og) return null;
+  let length = 0;
+  try {
+    length = fs.statSync(path.join(ROOT, "assets", image.og)).size;
+  } catch (e) {
+    length = 0;
+  }
+  const creditText = image.credit ? photoCreditPlain(image.credit) : (image.caption || "");
+  return {
+    url: `${ORIGIN}/${image.og}`,
+    heroUrl: image.image ? `${ORIGIN}/${image.image}` : `${ORIGIN}/${image.og}`,
+    type: "image/jpeg",
+    length,
+    width: image.width,
+    height: image.height,
+    alt: image.alt || "",
+    caption: image.caption || "",
+    creditHtml: image.credit ? renderPhotoCredit(image.credit) : "",
+    creditText,
+  };
+}
+
+function feedFigure(image, title) {
+  if (!image) return "";
+  const caption = [image.caption ? esc(image.caption) : "", image.creditHtml || ""].filter(Boolean).join(" ");
+  return `<figure><img src="${esc(image.heroUrl)}" alt="${esc(image.alt || plain(title))}" width="${image.width || 1200}" height="${image.height || 630}">${caption ? `<figcaption>${caption}</figcaption>` : ""}</figure>`;
+}
+
+function fullFeedStory(story) {
+  const image = feedLeadImage(story.image);
+  const parts = [];
+  const figure = feedFigure(image, story.headline);
+  if (figure) parts.push(figure);
+  if (story.dek) parts.push(`<p><em>${inline(story.dek)}</em></p>`);
+  parts.push(paragraphs(story.body));
+  parts.push(`<p>${extLink(story.link.href, story.link.label)}</p>`);
+  if (story.also) {
+    const prefix = story.also.prefix ? `${esc(story.also.prefix)} ` : "";
+    parts.push(`<p>${prefix}${extLink(story.also.href, story.also.label)}</p>`);
+  }
+  parts.push(`<p>${esc(FEED_NOTICE_21)}</p>`);
+  return {
+    title: story.headline,
+    link: `${ORIGIN}${story.path || storyPath(story)}`,
+    date: story.updated || story.date,
+    description: feedExcerpt(story.dek, story.body),
+    author: "The Stoner Post",
+    html: parts.filter(Boolean).join("\n"),
+    image,
+  };
+}
+
+function fullFeedColumn(article, notice) {
+  const image = feedLeadImage(article.image);
+  const parts = [];
+  const figure = feedFigure(image, article.title);
+  if (figure) parts.push(figure);
+  if (article.dek) parts.push(`<p><em>${esc(article.dek)}</em></p>`);
+  parts.push(article.body.map((block) => renderColumnBlock(block)).join("\n"));
+  if (article.sources && article.sources.length) {
+    parts.push(`<h3>Sources</h3><ul>${article.sources.map((source) => renderColumnSource(source)).join("")}</ul>`);
+  }
+  parts.push(`<p>${esc(notice)}</p>`);
+  return {
+    title: article.title,
+    link: `${ORIGIN}${article.path}`,
+    date: article.date,
+    description: feedExcerpt(article.dek, article.body),
+    author: article.byline,
+    html: parts.filter(Boolean).join("\n"),
+    image,
+  };
+}
+
+function fullFeedReview(review) {
+  const image = feedLeadImage(review.image);
+  const who = review.reader_review
+    ? `Reader review, edited by The Stoner Post${review.byline ? `. ${review.byline}` : ""}`
+    : (review.byline || "Sean Burns, Publisher");
+  const parts = [];
+  const figure = feedFigure(image, review.title);
+  if (figure) parts.push(figure);
+  if (review.dek) parts.push(`<p><em>${esc(review.dek)}</em></p>`);
+  if (review.disclosure) parts.push(`<p>${esc(review.disclosure)}</p>`);
+  parts.push(`<p>${esc(review.notice_21 || REVIEW_NOTICE)}</p>`);
+  if (review.product) parts.push(renderFacts(review.product));
+  parts.push(review.body.map((block) => renderColumnBlock(block)).join("\n"));
+  parts.push(renderRating(review.rating));
+  parts.push(renderReviewPhotos(review.photos, `${ORIGIN}/`));
+  if (review.sources && review.sources.length) {
+    parts.push(`<h3>Sources</h3><ul>${review.sources.map((source) => renderColumnSource(source)).join("")}</ul>`);
+  }
+  return {
+    title: review.title,
+    link: `${ORIGIN}${review.path}`,
+    date: review.date,
+    description: feedExcerpt(review.dek, review.body),
+    author: who,
+    html: parts.filter(Boolean).join("\n"),
+    image,
+  };
+}
+
+function fullFeedItems(stories, culture, grow, reviews = []) {
+  const items = [];
+  stories.forEach((story) => items.push(fullFeedStory(story)));
+  for (const review of reviews) items.push(fullFeedReview(review));
+  for (const article of culture) items.push(fullFeedColumn(article, FEED_NOTICE_21));
+  for (const article of grow) items.push(fullFeedColumn(article, GROW_NOTICE_21));
+  items.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  return items;
+}
+
+function renderFullFeed(items) {
+  const rows = items.map((item) => {
+    const thumbUrl = item.image ? (item.image.heroUrl || item.image.url) : "";
+    const media = item.image ? `
+      <enclosure url="${xmlEscape(item.image.url)}" length="${item.image.length || 0}" type="${xmlEscape(item.image.type)}"/>
+      <media:thumbnail url="${xmlEscape(thumbUrl)}"${item.image.width ? ` width="${item.image.width}"` : ""}${item.image.height ? ` height="${item.image.height}"` : ""}/>
+      <media:content url="${xmlEscape(item.image.url)}" type="${xmlEscape(item.image.type)}" medium="image" width="1200" height="630"${item.image.length ? ` fileSize="${item.image.length}"` : ""}>${item.image.creditText ? `
+        <media:credit>${xmlEscape(item.image.creditText)}</media:credit>` : ""}
+        <media:description>${xmlEscape(item.image.alt || item.image.caption || "")}</media:description>
+      </media:content>` : "";
+    return `    <item>
+      <title>${xmlEscape(item.title)}</title>
+      <link>${xmlEscape(item.link)}</link>
+      <guid isPermaLink="true">${xmlEscape(item.link)}</guid>
+      <pubDate>${rfc822(item.date)}</pubDate>
+      <description>${xmlEscape(plain(item.description))}</description>
+      <dc:creator>${xmlEscape(item.author)}</dc:creator>
+      <content:encoded><![CDATA[${cdata(item.html)}]]></content:encoded>${media}
+    </item>`;
+  }).join("\n");
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>The Stoner Post</title>
+    <link>${ORIGIN}/</link>
+    <atom:link href="${ORIGIN}/feed-full.xml" rel="self" type="application/rss+xml"/>
+    <image>
+      <url>${ORIGIN}/icon-512.png</url>
+      <title>The Stoner Post</title>
+      <link>${ORIGIN}/</link>
+    </image>
+    <description>${xmlEscape(SITE.meta)}</description>
+    <language>en-us</language>
+    <pubDate>${rfc822(items[0] ? items[0].date : "2026-12-02")}</pubDate>
+    <lastBuildDate>${rfc822(items[0] ? items[0].date : "2026-12-02")}</lastBuildDate>
+${rows}
+  </channel>
+</rss>
+`;
+}
+
 function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], strain, recipe, potw, showArchive }) {
   const latest = editions[0].date;
   const columnDate = (articles) => (articles[0] ? articles[0].date : latest);
@@ -2353,6 +2565,7 @@ function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], s
     ["/about/", latest],
     ["/media-kit/", latest],
     ["/privacy/", latest],
+    ["/guide/", latest],
   ];
   for (const edition of editions) entries.push([`/editions/${edition.date}/`, edition.date]);
   for (const article of culture) entries.push([article.path, article.date]);
@@ -2493,6 +2706,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   writeSection("about", "About The Stoner Post", "The Stoner Post is a daily 21+ cannabis magazine from BurnsChronik Studios in Temecula, California. Sean Burns is editor-in-chief.", renderAbout(sectionPrefix));
   writeSection("media-kit", "The Stoner Post Media Kit", "For event organizers, PR teams, and brands. Audience stats available on request.", renderMediaKit(sectionPrefix));
   writeSection("privacy", "The Stoner Post Privacy", "How The Stoner Post handles visits, photo and grow submissions, a future newsletter, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
+  writeSection("guide", "Licensed shops near Temecula", "A free guide to 31 state-licensed cannabis shops near Temecula. Licenses checked December 4, 2026. Adults 21+.", renderGuide(sectionPrefix));
   for (const article of [...culture, ...grow]) {
     const folder = article.path.startsWith("/grow/") ? "grow" : "culture";
     const sectionName = folder === "grow" ? "The Stoner Post Grow" : "The Stoner Post Lifestyle & Culture";
@@ -2557,6 +2771,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   fs.writeFileSync(path.join(outDir, "sitemap.xml"), renderSitemap(entries));
   fs.writeFileSync(path.join(outDir, "news-sitemap.xml"), renderNewsSitemap(stories.length ? stories : [], editions[0].date));
   fs.writeFileSync(path.join(outDir, "feed.xml"), renderFeed(feedItems(stories.length ? stories : catalog, culture, grow, reviews)));
+  fs.writeFileSync(path.join(outDir, "feed-full.xml"), renderFullFeed(fullFeedItems(stories.length ? stories : catalog, culture, grow, reviews)));
   fs.writeFileSync(path.join(outDir, "404.html"), renderDocument({
     title: "Page not found — The Stoner Post",
     description: "That page is not on The Stoner Post.",
@@ -2619,7 +2834,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
 
   const sitemap = fs.readFileSync(path.join(outDir, "sitemap.xml"), "utf8");
   if (!sitemap.includes("<lastmod>")) fail("sitemap.xml is missing lastmod");
-  for (const loc of ["/about/", "/privacy/", "/recipes/", "/strains/", "/news/", `/editions/${editions[0].date}/`]) {
+  for (const loc of ["/about/", "/privacy/", "/guide/", "/recipes/", "/strains/", "/news/", `/editions/${editions[0].date}/`]) {
     if (!sitemap.includes(`${ORIGIN}${loc}`)) fail(`sitemap.xml is missing ${loc}`);
   }
   const newsMap = fs.readFileSync(path.join(outDir, "news-sitemap.xml"), "utf8");
@@ -2629,6 +2844,25 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   const feed = fs.readFileSync(path.join(outDir, "feed.xml"), "utf8");
   if (!feed.includes("<item>") || !feed.includes(editions[0].topStories.lead.headline)) fail("feed.xml is missing the latest story");
   if (feed.includes("PLACEHOLDER")) fail("feed.xml includes an unpublished placeholder");
+  const fullFeed = fs.readFileSync(path.join(outDir, "feed-full.xml"), "utf8");
+  if (!fullFeed.includes("<item>") || !fullFeed.includes("<content:encoded>")) fail("feed-full.xml is missing full-text items");
+  if (!fullFeed.includes("<dc:creator>") || !fullFeed.includes("<pubDate>") || !fullFeed.includes("<guid")) fail("feed-full.xml is missing byline, date, or guid");
+  if (!fullFeed.includes("media:content") || !fullFeed.includes("<enclosure ") || !fullFeed.includes("<media:thumbnail")) fail("feed-full.xml is missing lead-image enclosure, media:content, or media:thumbnail");
+  if (!/<channel>[\s\S]*?<pubDate>/.test(fullFeed)) fail("feed-full.xml is missing a channel pubDate");
+  if (!fullFeed.includes("Adults 21+")) fail("feed-full.xml is missing the 21+ line");
+  if (fullFeed.includes("PLACEHOLDER") || /\bSNN\b/.test(fullFeed) || fullFeed.includes("Stoner News Network")) {
+    fail("feed-full.xml includes unpublished copy or retired branding");
+  }
+  const expectedFull = stories.length + culture.length + grow.length + reviews.length;
+  const fullCount = (fullFeed.match(/<item>/g) || []).length;
+  if (stories.length && fullCount !== expectedFull) fail(`feed-full.xml has ${fullCount} items, expected ${expectedFull}`);
+  const hempFeature = culture.find((article) => article.slug === "hemp-cliff-dec-11-guide");
+  if (hempFeature && !fullFeed.includes("How we got to a one-week fuse")) fail("feed-full.xml is missing the hemp feature's full text");
+  const reviewSource = reviews[0] && reviews[0].sources && reviews[0].sources[0];
+  const reviewSourceUrl = reviewSource && (reviewSource.url || reviewSource.href);
+  if (reviewSourceUrl && !fullFeed.includes(typeof reviewSourceUrl === "string" ? reviewSourceUrl : reviewSourceUrl.href)) {
+    fail("feed-full.xml is missing review source links");
+  }
   const home = fs.readFileSync(path.join(outDir, "index.html"), "utf8");
   if (!home.includes(esc(editions[0].topStories.lead.headline))) fail("Homepage is not the latest edition");
   if (!home.includes(`rel="canonical" href="${ORIGIN}/"`)) fail("Homepage canonical is not /");
@@ -2676,16 +2910,23 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
       fail(`Published site is missing house-ad art for ${item.id}`);
     }
   }
-  if ((home.match(/stoner-news-network\.kit\.com\/c23446c882\/index\.js/g) || []).length < 2) {
+  if ((home.match(/thestonerpost\.kit\.com\/c23446c882\/index\.js/g) || []).length < 2) {
     fail("Homepage is missing the larger signup and the footer signup");
   }
+  if ((home.match(/thestonerpost\.kit\.com\/fade8d8d9a/g) || []).length < 2) {
+    fail("Homepage is missing the shop guide CTA on the larger signup and the footer signup");
+  }
+  const guide = fs.readFileSync(path.join(outDir, "guide", "index.html"), "utf8");
+  if (!guide.includes(SHOP_GUIDE_URL)) fail("Guide page is missing the Kit download link");
+  if (!guide.includes("Adults 21+ only")) fail("Guide page is missing the 21+ line");
+  if (!guide.includes("not sponsored")) fail("Guide page is missing the not-sponsored disclosure");
+  if (/http-equiv=["']refresh/i.test(guide) || /location\.(href|replace)\s*[=(][^;]*fade8d8d9a/.test(guide)) fail("Guide page must not auto-redirect to Kit");
   if (!home.includes('href="privacy/"')) fail("Homepage footer is missing the privacy link");
   if (!home.includes("https://x.com/TheStonerPost")) fail("Homepage footer is missing the X follow link");
   if (!home.includes("https://www.facebook.com/profile.php?id=61597035548644")) fail("Homepage footer is missing the Facebook follow link");
   const footerFollow = (home.match(/<nav class="follow"[\s\S]*?<\/nav>/) || [])[0] || "";
   const followVisible = footerFollow.replace(/<!--[\s\S]*?-->/g, "");
-  if (/instagram\.com/i.test(followVisible)) fail("Homepage footer should hide the Instagram follow link until the account is live");
-  if (!footerFollow.includes("https://www.instagram.com/thestonerpostmag/")) fail("Homepage footer is missing the commented Instagram follow placeholder");
+  if (!followVisible.includes("https://www.instagram.com/thestonerpostmag/")) fail("Homepage footer is missing the Instagram follow link");
   if (!home.includes("Share on X") || !home.includes("https://www.facebook.com/sharer/sharer.php?u=")) fail("Homepage is missing the X and Facebook share links");
   if (!home.includes("Share on Instagram") || !home.includes('class="share-instagram"')) fail("Homepage is missing the Instagram share button");
   if (!home.includes('class="share-copy"')) fail("Homepage is missing the copy-link button");
