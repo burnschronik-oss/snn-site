@@ -123,17 +123,26 @@ function renderPhotoCredit(credit) {
   return `<span class="photo-credit">Photo${list.length > 1 ? "s" : ""}: ${list.map(one).join("; ")}</span>`;
 }
 
-function renderHero(image, prefix, { eager = false } = {}) {
+function renderHero(image, prefix, { eager = false, banner = false } = {}) {
   if (!image) return "";
   const load = eager ? ' fetchpriority="high"' : ' loading="lazy"';
   const caption = image.caption || (image.credit ? "" : ILLUSTRATION_CAPTION);
   const credit = image.credit ? renderPhotoCredit(image.credit) : "";
-  return `<figure class="hero"><img src="${esc((prefix || "") + image.image)}" alt="${esc(image.alt)}" width="${image.width}" height="${image.height}"${load} decoding="async"><figcaption>${esc(caption)}${credit}</figcaption></figure>`;
+  const cls = banner ? "hero hero-banner" : "hero";
+  return `<figure class="${cls}"><img src="${esc((prefix || "") + image.image)}" alt="${esc(image.alt)}" width="${image.width}" height="${image.height}"${load} decoding="async"><figcaption>${esc(caption)}${credit}</figcaption></figure>`;
+}
+
+function thumbSrc(imagePath) {
+  if (!imagePath) return "";
+  return imagePath.replace(/-hero\.(webp|jpe?g)$/i, "-thumb.webp");
 }
 
 function renderThumb(image, prefix) {
   if (!image) return "";
-  return `<img class="river-thumb" src="${esc((prefix || "") + image.image)}" alt="" width="${image.width}" height="${image.height}" loading="lazy" decoding="async">`;
+  const thumb = thumbSrc(image.image);
+  const useThumb = thumb !== image.image && fs.existsSync(path.join(ROOT, "assets", thumb));
+  const src = (prefix || "") + (useThumb ? thumb : image.image);
+  return `<img class="river-thumb" src="${esc(src)}" alt="" width="640" height="360" loading="lazy" decoding="async">`;
 }
 
 function defaultOgImage() {
@@ -1057,13 +1066,15 @@ function renderStory(storyItem, isLead, desk) {
     ? `<p class="byline">By ${esc(desk.name)} · <time datetime="${esc(desk.date)}">${esc(desk.dateDisplay || formatLong(desk.date))}</time>${updated}</p>`
     : "";
   const hero = storyItem.image && storyItem.imgPrefix !== undefined ? renderHero(storyItem.image, storyItem.imgPrefix, { eager: isLead }) : "";
-  return `<article class="${isLead ? "story big" : "card story"}"${idAttr}>
-        ${hero}
-        <span class="cat ${esc(storyItem.categoryClass)}">${esc(storyItem.category)}</span>
-        <p class="meta"><b>${esc(storyItem.source)}</b> · ${esc(storyItem.published)}</p>
-        ${byline}
+  const credit = byline
+    ? byline
+    : `<p class="meta"><b>${esc(storyItem.source)}</b> · ${esc(storyItem.published)}</p>`;
+  const head = `<span class="cat ${esc(storyItem.categoryClass)}">${esc(storyItem.category)}</span>
+        ${credit}
         <h3>${headline}</h3>
-        ${!isLead && storyItem.dek && storyItem.dek !== storyItem.body ? `<p class="dek">${inline(storyItem.dek)}</p>` : ""}
+        ${!isLead && storyItem.dek && storyItem.dek !== storyItem.body ? `<p class="dek">${inline(storyItem.dek)}</p>` : ""}`;
+  return `<article class="${isLead ? "story big" : "card story"}"${idAttr}>
+        ${isLead ? `${head}${hero}` : `${hero}${head}`}
         ${paragraphs(storyItem.body)}
         ${extLink(storyItem.link.href, storyItem.link.label, "src")}
         ${extra}${clock}
@@ -1149,11 +1160,12 @@ function renderShop(shop) {
       </article>`;
 }
 
-function renderDeals(edition) {
+function renderDeals(edition, { skipHeader = false } = {}) {
   const closest = edition.deals.closest;
+  const header = skipHeader ? "" : `<div class="sec-h"><h2 id="h-deals">SoCal Deals</h2><p>${esc(edition.deals.intro)}</p></div>
+    `;
   return `<section class="sec" id="deals" aria-labelledby="h-deals">
-    <div class="sec-h"><h2 id="h-deals">SoCal Deals</h2><p>${esc(edition.deals.intro)}</p></div>
-    <div class="grid3">
+    ${header}<div class="grid3">
       ${edition.deals.items.map(renderDeal).join("\n      ")}
     </div>
     <div class="closest">
@@ -1388,7 +1400,15 @@ function renderRecipe(recipe) {
   </section>`;
 }
 
-function renderNav(prefix, { showArchive }) {
+function navCurrent(path, canonicalPath) {
+  const canon = canonicalPath || "";
+  if (!path) return canon === "/";
+  if (path === "news/") return canon === "/news/" || /^\/news\/\d{4}\//.test(canon);
+  const abs = "/" + path;
+  return canon === abs || canon.startsWith(abs);
+}
+
+function renderNav(prefix, { showArchive, currentPath }) {
   const sections = [
     ["", "Front"],
     ["news/", "News"],
@@ -1403,8 +1423,16 @@ function renderNav(prefix, { showArchive }) {
     ["photos/", "Photos"],
     ["about/", "About"],
   ];
-  const links = sections.map(([path, label]) => `<a href="${esc((prefix || "") + (path || (prefix ? "" : "./")))}">${label}</a>`);
-  if (showArchive) links.push(`<a href="${esc(prefix + "archive/")}">Archive</a>`);
+  const links = sections.map(([path, label]) => {
+    const href = (prefix || "") + (path || (prefix ? "" : "./"));
+    const current = navCurrent(path, currentPath);
+    return `<a href="${esc(href)}"${current ? ' aria-current="page"' : ""}>${label}</a>`;
+  });
+  if (showArchive) {
+    const href = prefix + "archive/";
+    const current = navCurrent("archive/", currentPath);
+    links.push(`<a href="${esc(href)}"${current ? ' aria-current="page"' : ""}>Archive</a>`);
+  }
   return `<button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-menu">Menu</button>
   <nav class="main" id="site-menu" aria-label="Sections">
     ${links.join("\n    ")}
@@ -1596,9 +1624,9 @@ function renderRollingFront(stories, edition, ctx) {
   const moreLink = more ? `<p class="more-news"><a href="${esc(prefix)}news/">More news</a></p>` : "";
   const leadStory = withHref(lead, prefix);
   return `${partial("notice.html")}
-  ${shareLink(prefix || "./", lead.path, lead.headline)}
   <section class="front-lead" aria-label="Lead story">
     ${renderStory(leadStory, true, { name: "The Stoner Post", date: lead.date, dateDisplay: formatLong(lead.date) })}
+    ${shareLink(prefix || "./", lead.path, lead.headline)}
   </section>
   <section class="hed-grid" aria-label="Secondary stories">
       ${heds}
@@ -1727,6 +1755,8 @@ ${partial("theme-head.html")}
 <meta name="twitter:image:alt" content="${esc((ogImage || defaultOgImage()).alt)}">
 <link rel="alternate" type="application/rss+xml" title="The Stoner Post" href="${esc(ORIGIN + "/feed.xml")}">
 ${jsonLd || ""}
+<link rel="preload" href="${esc(prefix)}fonts/BarlowCondensed-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${esc(prefix)}fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${esc(prefix)}css/style.css">
 </head>
 <body>
@@ -1757,7 +1787,7 @@ ${jsonLd || ""}
     <button type="button" data-theme-choice="light" aria-pressed="false">Light</button>
     <button type="button" data-theme-choice="dark" aria-pressed="true">Dark</button>
   </div>
-  ${renderNav(prefix, { showArchive, archivePage })}
+  ${renderNav(prefix, { showArchive, archivePage, currentPath: canonicalPath })}
 </div></header>
 ${main}
 ${renderHouseAd("footer", prefix)}
@@ -1874,6 +1904,15 @@ function renderArchivePage(editions, { prefix, potwIgnored }) {
     archivePage: true,
     fine: `${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. The name is set in Barlow Condensed.`,
   });
+}
+
+function copyFonts(dest) {
+  const src = path.join(ROOT, "assets", "fonts");
+  fs.mkdirSync(dest, { recursive: true });
+  for (const name of fs.readdirSync(src)) {
+    if (name.endsWith(".ttf")) continue;
+    fs.copyFileSync(path.join(src, name), path.join(dest, name));
+  }
 }
 
 function copyDir(src, dest) {
@@ -2094,15 +2133,17 @@ function renderNewsPage(stories, prefix) {
 }
 
 function renderDealsPage(editions, prefix) {
+  const latest = editions[0];
+  const intro = latest && latest.deals ? latest.deals.intro : "Licensed California retailers only.";
   const blocks = editions.map((edition, index) => index === 0
-    ? renderDeals(liveDeals(edition))
+    ? renderDeals(liveDeals(edition), { skipHeader: true })
     : `<section class="sec"><div class="sec-h"><h2>${esc(edition.dateDisplay)}</h2></div><div class="grid3">${edition.deals.items.map(renderDeal).join("")}</div></section>`).join("\n");
-  return `<main id="top" class="wrap">${shareLink(prefix, "/deals/", "The Stoner Post SoCal Deals")}${renderHero(SITE.sectionImages.deals, prefix, { eager: true })}${blocks}</main>`;
+  return `<main id="top" class="wrap"><section class="sec" id="deals-top"><div class="sec-h"><h2 id="h-deals">SoCal Deals</h2><p>${esc(intro)}</p></div></section>${shareLink(prefix, "/deals/", "The Stoner Post SoCal Deals")}${renderHero(SITE.sectionImages.deals, prefix, { eager: true, banner: true })}${blocks}</main>`;
 }
 
 function renderMunchiesPage(editions, prefix) {
   const blocks = editions.map((edition, index) => `<section class="sec"><div class="sec-h"><h2>${esc(edition.dateDisplay)}</h2></div>${renderFood(edition.foodDay, index === 0 ? "food-day" : `food-day-${edition.date}`)}${renderMunchies(edition.munchies, index === 0 ? "munchies" : `munchies-${edition.date}`)}</section>`).join("\n");
-  return `<main id="top" class="wrap"><section class="sec" id="munchies-index"><div class="sec-h"><h2>Munchies</h2><p>National Food Day and where to eat, newest edition first.</p></div></section>${shareLink(prefix, "/munchies/", "The Stoner Post Munchies")}${renderHero(SITE.sectionImages.munchies, prefix, { eager: true })}${blocks}</main>`;
+  return `<main id="top" class="wrap"><section class="sec" id="munchies-index"><div class="sec-h"><h2>Munchies</h2><p>National Food Day and where to eat, newest edition first.</p></div></section>${shareLink(prefix, "/munchies/", "The Stoner Post Munchies")}${renderHero(SITE.sectionImages.munchies, prefix, { eager: true, banner: true })}${blocks}</main>`;
 }
 
 function renderColumnIndex(articles, folder, title, intro, prefix) {
@@ -2200,10 +2241,27 @@ function renderRelated(story, all, prefix) {
 }
 
 function renderStoryArticle(story, prefix, all = []) {
+  const href = story.path || storyPath(story);
+  const updated = story.updated
+    ? ` · Updated <time datetime="${esc(story.updated)}">${esc(formatLong(story.updated))}</time>`
+    : "";
+  const hero = story.image ? renderHero(story.image, prefix, { eager: true }) : "";
+  const clock = renderClock(story.clock);
+  const extra = alsoHtml(story.also, { lead: false });
   return `<main id="top" class="wrap"><article class="column">
-    <p class="dek">${inline(story.dek)}</p>
-    ${renderStory(withHref(story, prefix), true, { name: "The Stoner Post", date: story.date, dateDisplay: formatLong(story.date) })}
-    ${shareLink(prefix, story.path || storyPath(story), story.headline)}
+    <header class="article-head">
+      <span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span>
+      <h1>${inline(story.headline)}</h1>
+      <p class="dek">${inline(story.dek)}</p>
+      <p class="byline">By The Stoner Post · ${esc(story.published)}${updated}</p>
+    </header>
+    ${hero}
+    <div class="article-body">
+      ${paragraphs(story.body)}
+      ${extLink(story.link.href, story.link.label, "src")}
+      ${extra}${clock}
+    </div>
+    ${shareLink(prefix, href, story.headline)}
     ${renderRelated(story, all, prefix)}
   </article>
   ${renderHouseAd("article", prefix)}
@@ -2225,8 +2283,7 @@ function columnArticleLd(article) {
 }
 
 function renderAbout(prefix) {
-  return `<main id="top" class="wrap"><article class="column">
-    <h2>About The Stoner Post</h2>
+  return `<main id="top" class="wrap"><section class="sec" id="about"><div class="sec-h"><h2>About The Stoner Post</h2></div></section><article class="column">
     <p class="dek">The Stoner Post is a daily cannabis magazine for adults 21 and older, from BurnsChronik Studios in Temecula, California. It launched in December 2026.</p>
     <p>The Stoner Post covers US cannabis news: policy, legalization, business, science, and culture. It also covers licensed dispensary deals in Southern California, munchies, grow tips, culture and lifestyle, and pop culture.</p>
     <h3>Masthead</h3>
@@ -2854,7 +2911,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   }
 
   copyDir(path.join(ROOT, "assets", "css"), path.join(outDir, "css"));
-  copyDir(path.join(ROOT, "assets", "fonts"), path.join(outDir, "fonts"));
+  copyFonts(path.join(outDir, "fonts"));
   const imageDest = path.join(outDir, potw.image);
   fs.mkdirSync(path.dirname(imageDest), { recursive: true });
   fs.copyFileSync(potw.src, imageDest);
@@ -3223,7 +3280,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
       if (!fs.existsSync(path.join(outDir, item.image[key]))) fail(`${item.image[key]} was not copied into the site`);
     }
     const text = fs.readFileSync(path.join(outDir, file, "index.html"), "utf8");
-    if (!text.includes(`<figure class="hero">`) || !text.includes(esc(item.image.alt))) fail(`/${file} is missing its hero image`);
+    if (!/<figure class="hero(?: hero-banner)?"/.test(text) || !text.includes(esc(item.image.alt))) fail(`/${file} is missing its hero image`);
     if (!text.includes(`<meta property="og:image" content="${ORIGIN}/${item.image.og}">`)) fail(`/${file} is missing its og:image`);
   }
 
