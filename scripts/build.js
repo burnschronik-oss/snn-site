@@ -42,6 +42,13 @@ const GIVEAWAY = {
   amoeSubject: "The Stoner Post 1,000 Club Giveaway Entry",
 };
 
+const GIVEAWAY_ART = {
+  hero1280: "images/articles/giveaway-1000-hero-1280.webp",
+  hero640: "images/articles/giveaway-1000-hero-640.webp",
+  og: "images/articles/giveaway-1000-og.jpg",
+  alt: "The 1,000 Club: three prize packs, free to enter. A starter pack of rolling papers, filter tips and a roller, shown with two Stoner Post stickers. Adults 21+.",
+};
+
 const SCHEDULES = {
   daily: {
     taglineHtml: "A new edition every day by 8 AM Pacific. <em>Mellow delivery.</em>",
@@ -2299,6 +2306,8 @@ function renderPrivacy(prefix) {
   </article></main>`;
 }
 
+const GIVEAWAY_OG = { url: `${ORIGIN}/${GIVEAWAY_ART.og}`, alt: GIVEAWAY_ART.alt, width: 1200, height: 630 };
+
 function giveawayProgressLabel() {
   const n = Number(GIVEAWAY.confirmedCount) || 0;
   const goal = GIVEAWAY.goal;
@@ -2324,6 +2333,8 @@ function renderGiveaway(prefix) {
     <p class="kicker">The 1,000 Club · Adults 21+ · No purchase necessary</p>
     <h1>The 1,000 Club</h1>
     <p class="dek">When The Stoner Post newsletter hits 1,000 confirmed subscribers — or on March 31, 2027, whichever comes first — we draw three winners. Each one gets a prize pack. You can enter by subscribing, or by email without joining the list.</p>
+    <p class="giveaway-cta"><a class="btn" href="#enter">Subscribe to enter</a> <a class="btn alt" href="${rules}">Official Rules</a></p>
+    <figure class="hero giveaway-hero"><img src="${esc((prefix || "") + GIVEAWAY_ART.hero1280)}" srcset="${esc((prefix || "") + GIVEAWAY_ART.hero640)} 640w, ${esc((prefix || "") + GIVEAWAY_ART.hero1280)} 1280w" sizes="(max-width: 760px) 100vw, 720px" alt="${esc(GIVEAWAY_ART.alt)}" width="1280" height="720" fetchpriority="high" decoding="async"></figure>
     <div class="giveaway-progress" aria-label="Newsletter progress">
       <p class="count">${count} confirmed subscribers</p>
       <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="${GIVEAWAY.goal}" aria-valuenow="${Number(GIVEAWAY.confirmedCount) || 0}" aria-label="${count} confirmed subscribers"><span style="width:${pct}%"></span></div>
@@ -2349,7 +2360,7 @@ function renderGiveaway(prefix) {
     <h2>Enter for free</h2>
     <p class="npn">No purchase or payment of any kind is necessary to enter or win this sweepstakes. A purchase will not increase your chances of winning.</p>
     <p>Legal residents of the 50 United States and the District of Columbia, 21 or older. Limit one entry per person. Void where prohibited. Odds depend on the number of eligible entries received.</p>
-    <aside class="signup signup-home" aria-label="Newsletter signup">
+    <aside class="signup signup-home" id="enter" aria-label="Newsletter signup">
       <h2>Subscribe to enter</h2>
       <p>Confirm you are 21 or older and sign up below. If we send a confirmation email, your entry is complete when you confirm it.</p>
       ${KIT_SIGNUP}
@@ -2374,6 +2385,7 @@ function renderGiveawayRules(prefix) {
   const subject = esc(GIVEAWAY.amoeSubject);
   const mailto = `mailto:${mail}?subject=${encURI(GIVEAWAY.amoeSubject)}`;
   return `<main id="top" class="wrap"><article class="column giveaway-rules">
+    <p class="rules-back"><a href="${page}">&larr; The 1,000 Club</a></p>
     <h1>Official Rules</h1>
     <p class="lede">The Stoner Post 1,000 Club Giveaway. Sponsor: BurnsChronik Studios, Temecula, California, publisher of The Stoner Post.</p>
     <p class="rules-npn">NO PURCHASE OR PAYMENT OF ANY KIND IS NECESSARY TO ENTER OR WIN THIS SWEEPSTAKES. A PURCHASE OR PAYMENT WILL NOT INCREASE YOUR CHANCES OF WINNING. VOID WHERE PROHIBITED.</p>
@@ -2426,6 +2438,7 @@ function renderGiveawayRules(prefix) {
     <p>The Sweepstakes and these Official Rules are governed by the laws of the State of California, without regard to conflict-of-law rules. Except where prohibited, disputes will be resolved in the state or federal courts located in Riverside County, California.</p>
     <h2>16. Adults 21+; no medical claims</h2>
     <p>This Sweepstakes and The Stoner Post are for adults 21 and older. Nothing here is medical advice, a medical claim, or a recommendation to use cannabis. Know the laws where you live. Never drive impaired.</p>
+    <p class="rules-back"><a href="${page}">&larr; Back to The 1,000 Club</a></p>
     ${shareLink(prefix, "/giveaway/rules/", "Official Rules · The 1,000 Club")}
   </article></main>`;
 }
@@ -2854,7 +2867,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   writeSection("media-kit", "The Stoner Post Media Kit", "For event organizers, PR teams, and brands. Audience stats available on request.", renderMediaKit(sectionPrefix));
   writeSection("privacy", "The Stoner Post Privacy", "How The Stoner Post handles visits, photo and grow submissions, a future newsletter, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
   writeSection("guide", "Licensed shops near Temecula", "A free guide to 31 state-licensed cannabis shops near Temecula. Licenses checked December 4, 2026. Adults 21+.", renderGuide(sectionPrefix));
-  writeSection("giveaway", "The 1,000 Club", "No purchase necessary. When The Stoner Post newsletter hits 1,000 confirmed subscribers, or on March 31, 2027, we draw three winners. Adults 21+.", renderGiveaway(sectionPrefix));
+  writeSection("giveaway", "The 1,000 Club", "No purchase necessary. When The Stoner Post newsletter hits 1,000 confirmed subscribers, or on March 31, 2027, we draw three winners. Adults 21+.", renderGiveaway(sectionPrefix), undefined, undefined, GIVEAWAY_OG);
   const giveawayRulesDir = path.join(outDir, "giveaway", "rules");
   fs.mkdirSync(giveawayRulesDir, { recursive: true });
   fs.writeFileSync(path.join(giveawayRulesDir, "index.html"), pageShell(
@@ -2863,7 +2876,10 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
     "/giveaway/rules/",
     "../../",
     renderGiveawayRules("../../"),
-    showArchive
+    showArchive,
+    undefined,
+    undefined,
+    GIVEAWAY_OG
   ));
   for (const article of [...culture, ...grow]) {
     const folder = article.path.startsWith("/grow/") ? "grow" : "culture";
@@ -3086,6 +3102,10 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!giveawayPage.includes("giveaway/rules/")) fail("Giveaway page is missing the Official Rules link");
   if (!giveawayPage.includes("No purchase or payment of any kind is necessary")) fail("Giveaway page is missing the no-purchase line");
   if (!giveawayPage.includes("21+")) fail("Giveaway page is missing the 21+ notice");
+  if (!giveawayPage.includes(`content="${ORIGIN}/${GIVEAWAY_ART.og}"`)) fail("Giveaway page og:image is not the giveaway art");
+  for (const rel of [GIVEAWAY_ART.hero1280, GIVEAWAY_ART.hero640, GIVEAWAY_ART.og]) {
+    if (!fs.existsSync(path.join(outDir, rel))) fail(`Giveaway art ${rel} was not copied into the site`);
+  }
   if (!giveawayPage.includes("More prizes dropping")) fail("Giveaway page is missing the prize-addition slot");
   if (!giveawayPage.includes(`${GIVEAWAY.confirmedCount}`) && GIVEAWAY.confirmedCount !== 0) fail("Giveaway page is missing the manual subscriber count");
   if (!giveawayPage.includes("of 1,000") && !giveawayPage.includes("of 1,000".replace(",", " "))) fail("Giveaway page is missing the 1,000 progress goal");

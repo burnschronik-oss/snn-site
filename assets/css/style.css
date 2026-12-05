@@ -605,3 +605,21 @@ html[data-theme="dark"] .column .hero img{background:var(--ink);box-shadow:none}
 .giveaway-rules ol.rules{margin:0 0 16px;padding-left:1.3em}
 .giveaway-rules ol.rules > li{margin:0 0 18px}
 .giveaway-rules ol.rules > li > p{margin:0 0 10px}
+
+/* 1,000 Club: design review fixes */
+.giveaway-cta{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 22px}
+.giveaway-cta .btn{display:inline-block;text-decoration:none;text-align:center}
+.giveaway-hero{margin:0 0 26px}
+.giveaway-hero img{border:3px solid var(--border);border-radius:12px;box-shadow:5px 5px 0 var(--shadow)}
+.giveaway-prizes .giveaway-slot{border-style:dashed;background:var(--card-warm);box-shadow:none}
+.giveaway .signup h2{margin:0 0 8px}
+.giveaway .signup-note{margin-top:16px}
+.giveaway #enter{scroll-margin-top:230px}
+.giveaway-rules .rules-back{margin:0 0 4px;font:800 15px/1.2 var(--disp);letter-spacing:.08em;text-transform:uppercase}
+.giveaway-rules .rules-back:last-of-type{margin:26px 0 8px}
+@media (max-width:520px){
+  .giveaway .kicker{font-size:13px;letter-spacing:.08em}
+  .giveaway-cta .btn{flex:1 1 100%}
+  .giveaway-progress .count{font-size:24px}
+}
+.giveaway-rules h1,.giveaway-rules h2{text-transform:uppercase;letter-spacing:.02em}
