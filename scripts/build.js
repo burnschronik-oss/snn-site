@@ -1438,7 +1438,7 @@ function moduleCards(edition, { prefix, potw, strain, recipe, culture, grow, sto
   const cards = [
     [CULTURE_LIFESTYLE_NAME, latestMerged ? latestMerged.title : "The section starts when the desk files", latestMerged ? latestMerged.dek : "Culture columns, plus apparel, gear, munchies, energy drinks, games, and events. Nothing is up yet.", `${prefix}culture/`],
     ["Pop Culture", latestPop ? latestPop.headline : "Shows, movies, music", latestPop ? latestPop.dek : "Cannabis in the mainstream, with the source attached.", `${prefix}pop-culture/`],
-    ["The Weekly Burn", latestReview ? latestReview.title : "Reviews by Sean Burns", latestReview ? latestReview.dek : "First-hand notes on brands, strains, seeds, and home-grow plants. Nothing filed yet.", `${prefix}reviews/`],
+    ["The Weekly Burn", latestReview ? latestReview.title : "Reviews by Sean", latestReview ? latestReview.dek : "First-hand notes on brands, strains, seeds, and home-grow plants. Nothing filed yet.", `${prefix}reviews/`],
     ["Deals", "SoCal deals, closest to Temecula", edition.deals.intro, `${prefix}deals/`],
     ["Strain", strain.strain, strain.blurb, `${prefix}strains/`],
     ["Recipe", recipe.title, recipe.intro, `${prefix}recipes/`],
@@ -2008,7 +2008,7 @@ function renderReviewsIndex(reviews, prefix) {
       const score = review.rating && review.rating.overall !== null && review.rating.overall !== undefined && review.rating.overall !== ""
         ? `<span class="when">${esc(String(review.rating.overall))}/5</span>`
         : "";
-      const who = review.reader_review ? "Reader review" : "Sean Burns";
+      const who = review.reader_review ? "Reader review" : "Sean";
       const text = `<span class="cat life">${esc(REVIEW_CATEGORY_LABEL[review.category] || review.category)}</span><strong>${esc(review.title)}</strong><span class="river-dek">${esc(review.dek)}</span><span class="when">${esc(who)} · <time datetime="${esc(review.date)}">${esc(formatLong(review.date))}</time> ${score}</span>`;
       const href = esc((prefix || "") + review.path.replace(/^\//, ""));
       if (review.image) return `<a class="river-item has-thumb" href="${href}">${renderThumb(review.image, prefix)}<span class="river-text">${text}</span></a>`;
@@ -2018,7 +2018,7 @@ function renderReviewsIndex(reviews, prefix) {
   return `<main id="top" class="wrap">
     <section class="sec" id="reviews">
       <p class="week">The Weekly Burn · 21+</p>
-      <div class="sec-h"><h2>The Weekly Burn</h2><p>Weekly first-hand reviews by Publisher Sean Burns.</p></div>
+      <div class="sec-h"><h2>The Weekly Burn</h2><p>Weekly first-hand reviews by Sean, our Publisher &amp; Editor.</p></div>
       <p>Brands, strains, seeds, and home-grow plants. Readers and brands can send something in. We do not promise a review or a score. We don't sell cannabis. This is not medical advice.</p>
       <p class="strain-law">Purchased by The Stoner Post or legally grown. Disclosure every time. Licensed California retail only when a shop is involved. Sean has the final say. ${esc(REVIEW_NOTICE)}</p>
       ${shareLink(prefix, "/reviews/", "The Weekly Burn")}
@@ -2400,7 +2400,7 @@ function feedItems(stories, culture, grow, reviews = []) {
       link: `${ORIGIN}${review.path}`,
       date: review.date,
       description: review.dek,
-      author: review.reader_review ? "Reader review, edited by The Stoner Post" : "Sean Burns, Publisher",
+      author: review.reader_review ? "Reader review, edited by The Stoner Post" : "Sean, Publisher & Editor",
     });
   }
   for (const article of [...culture, ...grow]) {
@@ -2566,7 +2566,7 @@ function fullFeedReview(review) {
   const image = feedLeadImage(review.image);
   const who = review.reader_review
     ? `Reader review, edited by The Stoner Post${review.byline ? `. ${review.byline}` : ""}`
-    : (review.byline || "Sean Burns, Publisher");
+    : (review.byline || "Sean, Publisher & Editor");
   const parts = [];
   const figure = feedFigure(image, review.title);
   if (figure) parts.push(figure);
@@ -2758,7 +2758,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
     undefined,
     "../culture/",
   ));
-  writeSection("reviews", "The Weekly Burn", reviews[0] ? clip(reviews[0].dek) : "Weekly first-hand reviews by Publisher Sean Burns. Nothing filed yet.", renderReviewsIndex(reviews, sectionPrefix));
+  writeSection("reviews", "The Weekly Burn", reviews[0] ? clip(reviews[0].dek) : "Weekly first-hand reviews by Sean, our Publisher & Editor. Nothing filed yet.", renderReviewsIndex(reviews, sectionPrefix));
   for (const review of reviews) {
     const rel = review.path.replace(/^\//, "").replace(/\/$/, "");
     const dir = path.join(outDir, rel);
