@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "slug": "thc-dose-five-milligrams",
+  "position": 2,
+  "category": "Science · Hemp · Feature",
+  "categoryClass": "sci",
+  "source": "The Stoner Post",
+  "published": "Original analysis, Dec. 5, 2026",
+  "headline": "Congress Keeps Writing \"5 Milligrams\" Into Hemp Bills. Here's What That Number Actually Means.",
+  "dek": "Five milligrams of THC is cannabis science's closest thing to a standard drink, and the new Senate hemp draft is built on it. We dug into where it came from and what the research says it does.",
+  "body": "The rewritten Senate hemp bill would cap most products at 5 mg of THC per serving, the same \"standard THC unit\" researchers proposed in 2020 and NIDA has required in the research it funds since 2021. A new review of 41 placebo-controlled studies found inhaling one unit raised infrequent users' feeling of being high by about 34 points on a 100-point scale, and doubling it added only about five more. Swallowed doses showed no clear dose-response in the pooled data, a wrinkle for rules aimed mostly at gummies and drinks.\n\nWhy it matters: 5 mg is a good ruler and a fuzzy promise. The full feature has the comparison against today's federal 0.4 mg cap, Maine's 3 mg and California's 10 mg edible serving, a timeline, and what to watch before Dec. 11.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/thc-dose-five-milligrams/",
+    "label": "Read the full feature →"
+  },
+  "image": {
+    "image": "images/articles/photos/thc-dose-five-milligrams-hero.webp",
+    "og": "images/articles/photos/thc-dose-five-milligrams-og.jpg",
+    "alt": "A single red square gummy resting in the palm of an open hand.",
+    "caption": "A single cannabis gummy (file photo). Not a specific product, and not a dose recommendation.",
+    "credit": {
+      "author": "Elsa Olofsson",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannabis-infused_gummies_with_CBD.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

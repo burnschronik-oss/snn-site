@@ -304,6 +304,90 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "originalDimensions": "3008x2000",
       "checked": "2026-12-04"
+    },
+    {
+      "article": "content/stories/2026-12-05-stein-adult-use.json",
+      "slug": "stein-adult-use",
+      "file": "assets/images/articles/photos/stein-adult-use-hero.webp",
+      "commonsFile": "File:ABC Store, Morganton, NC (49021743922).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ABC_Store,_Morganton,_NC_(49021743922).jpg",
+      "author": "Warren LeMay",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalDimensions": "3358x2517 (cropped to 16:9)",
+      "checked": "2026-12-04"
+    },
+    {
+      "article": "content/stories/2026-12-05-paul-comer-hemp-delay.json",
+      "slug": "paul-comer-hemp-delay",
+      "file": "assets/images/articles/photos/paul-comer-hemp-delay-hero.webp",
+      "commonsFile": "File:North Façade White House.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_Fa%C3%A7ade_White_House.JPG",
+      "author": "Nishkid64",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:North_Fa%C3%A7ade_White_House.JPG",
+      "originalDimensions": "2592x1735 (cropped to 16:9)",
+      "checked": "2026-12-05"
+    },
+    {
+      "article": "content/stories/2026-12-05-thc-dose-five-milligrams.json and content/culture/2026-12-05-thc-dose-five-milligrams.json",
+      "slug": "thc-dose-five-milligrams",
+      "file": "assets/images/articles/photos/thc-dose-five-milligrams-hero.webp",
+      "commonsFile": "File:Cannabis-infused gummies with CBD.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannabis-infused_gummies_with_CBD.jpg",
+      "author": "Elsa Olofsson",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "originalDimensions": "6000x4000 (cropped to 16:9)",
+      "checked": "2026-12-05"
+    },
+    {
+      "article": "content/stories/2026-12-05-indiana-pharmacy-medical-bill.json",
+      "slug": "indiana-pharmacy-medical-bill",
+      "file": "assets/images/articles/photos/indiana-pharmacy-medical-bill-hero.webp",
+      "commonsFile": "File:Indiana State Capitol Market St.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indiana_State_Capitol_Market_St.jpg",
+      "author": "Daniel Schwen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalDimensions": "4210x2947 (cropped to 16:9)",
+      "checked": "2026-12-05"
+    },
+    {
+      "article": "content/stories/2026-12-05-maine-hemp-pound-sand.json",
+      "slug": "maine-hemp-pound-sand",
+      "file": "assets/images/articles/photos/maine-hemp-pound-sand-hero.webp",
+      "commonsFile": "File:Maine State House exterior view (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maine_State_House_exterior_view_(cropped).jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": "6394x4450 (cropped to 16:9)",
+      "checked": "2026-12-05"
+    },
+    {
+      "article": "content/stories/2026-12-05-connecticut-cannabis-gun-jumping.json",
+      "slug": "connecticut-cannabis-gun-jumping",
+      "file": "assets/images/articles/photos/connecticut-cannabis-gun-jumping-hero.webp",
+      "commonsFile": "File:Connecticut State Capitol in Hartford CT.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connecticut_State_Capitol_in_Hartford_CT.jpg",
+      "author": "12019",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalDimensions": "2199x1474 (cropped to 16:9)",
+      "checked": "2026-12-05"
+    },
+    {
+      "article": "content/stories/2026-12-05-jesse-eisenberg-one-milligram.json",
+      "slug": "jesse-eisenberg-one-milligram",
+      "file": "assets/images/articles/photos/jesse-eisenberg-one-milligram-hero.webp",
+      "commonsFile": "File:Jesse Eisenberg-62192.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jesse_Eisenberg-62192.jpg",
+      "author": "Harald Krichel",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "originalDimensions": "4303x3227 (cropped to 16:9)",
+      "checked": "2026-12-05"
     }
   ]
 }

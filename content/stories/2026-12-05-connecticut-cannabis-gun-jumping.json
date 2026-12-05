@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-05",
+  "slug": "connecticut-cannabis-gun-jumping",
+  "position": 6,
+  "category": "Business · Connecticut",
+  "categoryClass": "biz",
+  "source": "Connecticut Attorney General",
+  "published": "Dec. 4, 2026",
+  "headline": "Connecticut Fines Cannabis Companies $656,000 for Merging Before the State Said They Could",
+  "dek": "The attorney general says seven separately licensed shops shared management and staff before the required review. Most of the penalty is suspended if they comply.",
+  "body": "Connecticut Attorney General William Tong announced a stipulated judgment against a group of affiliated companies, including Chillax LLC (The Liv), Divine 1 LLC (Clone Canabiss) and Jananii LLC (Naature), over what his office calls \"gun jumping\": transferring operational control and integrating seven separately licensed cannabis establishments before filing the state's required notice and before the AG's merger review finished. The penalty is $655,987.50, but only $109,331 is due; the rest is suspended if the companies comply for three years. They must also run an antitrust compliance program, and they admitted no wrongdoing.\n\nWhy it matters: as state cannabis markets consolidate, regulators are treating license deals like any other merger. \"These companies all but merged,\" Tong said, and he warned the industry that \"we are watching.\"",
+  "link": {
+    "href": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-judgment-on-cannabis-industry-gun-jumping-and-antitrust-violations",
+    "label": "Read the AG's release →"
+  },
+  "also": {
+    "href": "https://portal.ct.gov/-/media/ag/press_releases/2026/cannabis-antitrust-stipulated-judgement.pdf?rev=8d86cf78fbaf48f3a293fbc60e1107bf&hash=DFA8DDF028E8EA8067E968D10D93E20A",
+    "label": "the stipulated judgment (PDF)",
+    "prefix": "also:"
+  },
+  "image": {
+    "image": "images/articles/photos/connecticut-cannabis-gun-jumping-hero.webp",
+    "og": "images/articles/photos/connecticut-cannabis-gun-jumping-og.jpg",
+    "alt": "The gold-domed Connecticut State Capitol in Hartford behind trees under a deep blue sky.",
+    "caption": "The Connecticut State Capitol in Hartford (file photo).",
+    "credit": {
+      "author": "12019",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connecticut_State_Capitol_in_Hartford_CT.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

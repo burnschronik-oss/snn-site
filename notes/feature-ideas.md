@@ -12,3 +12,11 @@ Drafted Dec. 4, 2026. Every idea is a lead, not a fact: re-verify each claim aga
 8. **The money behind the lab: what Schedule III means for cannabis research.** UC San Diego's roughly $6 million NIH grant is a hook. Explain what researchers can and can't do under current scheduling, what changed in April, and what California research funding looks like. Start: NIH RePORTER, DEA researcher registration rules, UC San Diego release, FDA research guidance.
 9. **Where the $1.47 billion went: California's illicit-market enforcement, county by county.** The governor's Q3 breakdown (Alameda, Los Angeles, Mendocino, Butte) with a table, and an honest look at what "estimated value" does and doesn't mean. Start: governor and DCC releases, UCETF page, county sheriff statements.
 10. **Seeds, grow rules and 2027: what home growers in California should know.** California's six-plant rule, the federal seed change on Dec. 11 and what it does and doesn't touch, and local ordinances. For the Grow Desk, with sourcing and legal caveats up front. Do not advertise or link to sellers; no giveaways (Sean's rule from Dec. 11).
+
+## Used
+- Dec. 4: California tax/market data (biz) and the hemp cliff guide (fed). Don't repeat soon.
+- Dec. 5: "5 milligrams" standard THC unit vs. hemp bill caps (science). Follow-up if the funding bill's final hemp caps differ, or if the Goodwin/Englund team publishes the head-to-head dose trial.
+
+## Added Dec. 5
+11. **Pharmacy-only medical cannabis: does it work anywhere?** Indiana's Sen. Bohacek wants pharmacies, not dispensaries. Compare states/countries that tried pharmacy dispensing (e.g., Louisiana's original model, Germany), with primary sources. Wait for bill text.
+12. **Cannabis antitrust: when license deals count as mergers.** Connecticut's Dec. 4 "gun jumping" judgment as the hook; what California DCC requires for ownership changes. Start: CT AG judgment PDF, DCC ownership-change rules.
