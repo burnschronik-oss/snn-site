@@ -46,13 +46,13 @@ This is a new promotion. It is not the earlier, never-launched California-only "
 
 - Paraphernalia laws in states that still treat grinders or trays as drug paraphernalia are a separate risk if those items are included. Keep "may include" honest, and drop or substitute an item rather than ship into a restriction.
 
-## Lighters (important fulfillment flag)
+## Lighters (dropped from prize copy; fulfillment research only)
 
-Mystery session gear "may include … a lighter or two." Fueled lighters are hazardous materials in the U.S. mail. Under [USPS Publication 52, § 343.24](https://pe.usps.com/text/pub52/pub52c3_022.htm) and the [USPS PostalPro lighters page](https://postalpro.usps.com/product-classification/lighters), a lighter with fuel and an ignition element may be mailed **only in domestic surface mail**, and only with a DOT-approved lighter design (LAA number) **and prior written approval** from the USPS Pricing and Classification Service Center, plus special packaging and labeling. Air and international mail are prohibited. **Recommendation: drop fueled lighters from any pack that will be mailed, or substitute an empty/unfueled item only if counsel and the carrier agree it is mailable.** Do not promise a lighter to a specific winner unless fulfillment is actually arranged.
+Prize copy no longer mentions lighters or fueled items. The note below is kept only as background. Mystery session gear originally was drafted as "may include … a lighter or two." Fueled lighters are hazardous materials in the U.S. mail. Under [USPS Publication 52, § 343.24](https://pe.usps.com/text/pub52/pub52c3_022.htm) and the [USPS PostalPro lighters page](https://postalpro.usps.com/product-classification/lighters), a lighter with fuel and an ignition element may be mailed **only in domestic surface mail**, and only with a DOT-approved lighter design (LAA number) **and prior written approval** from the USPS Pricing and Classification Service Center, plus special packaging and labeling. Air and international mail are prohibited. **Recommendation: drop fueled lighters from any pack that will be mailed, or substitute an empty/unfueled item only if counsel and the carrier agree it is mailable.** Do not promise a lighter to a specific winner unless fulfillment is actually arranged.
 
 ## Alternate method of entry
 
-The public draft uses a free email AMOE (tips@thestonerpost.com, specified subject line), with equal odds and no automatic newsletter signup. That matches the requested design. Some counsel still prefer a mail-in AMOE (a 3x5 card to a published address) as the more conservative "no consideration" design. The December 2–3 draft used mail-in. If a lawyer asks for mail-in, add it before launch; a P.O. box would be enough. Do not launch without a genuine AMOE.
+Sean approved an email-only AMOE (tips@thestonerpost.com, specified subject line), with equal odds and no newsletter signup required. There is no mail-in entry and no P.O. box. Legal is reviewing the Official Rules before merge.
 
 ## FTC and social posts
 
@@ -64,7 +64,7 @@ These were open items; they are now set in the Official Rules and on the page. L
 
 | Item | Default used |
 | --- | --- |
-| Start | Launch day: the date and time the Official Rules are first posted at /giveaway/ |
+| Start | December 4, 2026, Pacific Time (update to December 5 if merge slips past midnight PT) |
 | Close | 1,000 confirmed subscribers, or March 31, 2027, 11:59 p.m. PT, whichever comes first |
 | Winners | 3, each receiving one Prize Pack |
 | ARV | Will not exceed $99 per pack ($297 combined), a conservative cap well under $600 |
@@ -77,12 +77,11 @@ These were open items; they are now set in the Official Rules and on the page. L
 
 Public copy uses honest "may include" language and does not show "[TBD]" markers. Confirm or drop each of these before entries open:
 
-1. **Exact starter-pack contents and an itemized ARV** (papers, tips, roller, sticker count). The $99 figure is a cap, not a promise that every pack is worth $99. Itemize the actual ARV on the Giveaway page before the drawing, and sooner if possible.
-2. **Mystery session gear** (trays, grinders, or a lighter or two): confirm what, if anything, will actually be in the packs, or drop the line and substitute.
-3. **Fueled lighters:** recommend dropping for mailed packs, for the USPS reason above.
-4. **Stoner Post swag** beyond the stickers already ordered: confirm what exists (the December 4, 2026 CustomStickers order of 100 three-inch matte postmark stickers is real; other merch is not a shop yet).
-5. **Surprise extras from partners:** none are confirmed. Add names, items, and a revised ARV only when something is actually in hand or contractually promised. No brands, values, or claims we cannot deliver.
-6. **Sponsor street address or P.O. box** in the Official Rules. The draft uses "BurnsChronik Studios, Temecula, California." Many rules also list a mail address. Sean should say what may be published.
+1. **Exact starter-pack contents.** Public ARV is "up to $99 per pack; $297 total." Do not promise an itemized ARV on the page. The $99 figure is a cap, not a promise that every pack is worth $99.
+2. **Mystery session gear** (trays or grinders only; non-fueled items). Confirm what, if anything, will actually be in the packs, or drop the line and substitute. Fueled items were dropped from prize copy.
+3. **Stoner Post stickers and other swag:** stickers are being designed; nothing has been ordered for this giveaway. Confirm what will actually ship before the drawing.
+4. **Surprise extras from partners:** none are confirmed. Add names, items, and an Official Rules update only when something is actually in hand or contractually promised. No brands, values, or claims we cannot deliver.
+5. **Sponsor address.** Sean confirmed the published sponsor line is "BurnsChronik Studios, Temecula, California," with no street address.
 7. **U.S. territories:** currently excluded. Say if they should be added.
 8. **Footer or nav link** to /giveaway/: left off existing pages on purpose so the preview does not change the live site's chrome if the branch is only for review. Add the link when design and marketing are ready to launch.
 9. **Manual subscriber count** in `scripts/build.js` (`GIVEAWAY.confirmedCount`). Starts at 0. Update by hand; no tracking scripts. Set the real confirmed count at launch, then as needed.

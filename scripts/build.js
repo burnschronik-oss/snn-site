@@ -23,20 +23,26 @@ const BUSINESS_EMAIL = "sean@thestonerpost.com";
 const VISIT_NOTE = "We count visits with Cloudflare Web Analytics, which uses no cookies and doesn't track you across sites.";
 const BEACON = "<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"74684c2eb9364857877c68a96a18c7e2\"}'></script><!-- End Cloudflare Web Analytics -->";
 const KIT_SIGNUP = `<script async data-uid="c23446c882" src="https://thestonerpost.kit.com/c23446c882/index.js"></script>`;
+const GIVEAWAY_KIT_SIGNUP = `<script async data-uid="f1bf8a9143" src="https://thestonerpost.kit.com/f1bf8a9143/index.js"></script>`;
 const ALLOWED_SCRIPTS = new Set([
   "https://static.cloudflareinsights.com/beacon.min.js",
   "https://thestonerpost.kit.com/c23446c882/index.js",
+  "https://thestonerpost.kit.com/f1bf8a9143/index.js",
 ]);
 const SHOP_GUIDE_URL = "https://thestonerpost.kit.com/fade8d8d9a";
 
 // Manual subscriber count for the 1,000 Club giveaway progress line.
-// Update confirmedCount by hand when the published number should change.
-// Do not add a live counter or any tracking scripts.
+// Keep countKnown false and the numeric counter hidden until there is a real
+// confirmed-subscriber figure to show. Do not publish "0 of 1,000." No live
+// counter or tracking scripts. The dedicated giveaway Kit form is GIVEAWAY_KIT_SIGNUP
+// (uid f1bf8a9143, form 10287349). The site footer keeps KIT_SIGNUP.
 const GIVEAWAY = {
+  countKnown: false,
   confirmedCount: 0,
   goal: 1000,
   winners: 3,
   arvCapUsd: 99,
+  startDateDisplay: "December 4, 2026",
   closeDeadlineDisplay: "March 31, 2027, 11:59 p.m. Pacific Time",
   amoeEmail: "tips@thestonerpost.com",
   amoeSubject: "The Stoner Post 1,000 Club Giveaway Entry",
@@ -1764,7 +1770,7 @@ ${main}
 ${renderHouseAd("footer", prefix)}
 <footer>
   <div class="wrap">
-    ${partial("footer-cols.html").replace("{{LOGO_DARK}}", logoDark).replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/")).replaceAll("{{CULTURE_LINK}}", esc((prefix || "") + "culture/")).replaceAll("{{REVIEWS_LINK}}", esc((prefix || "") + "reviews/")).replaceAll("{{REVIEWS_SUBMIT_LINK}}", esc((prefix || "") + "reviews/#submit"))}
+    ${partial("footer-cols.html").replace("{{LOGO_DARK}}", logoDark).replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/")).replaceAll("{{GIVEAWAY_LINK}}", esc((prefix || "") + "giveaway/")).replaceAll("{{CULTURE_LINK}}", esc((prefix || "") + "culture/")).replaceAll("{{REVIEWS_LINK}}", esc((prefix || "") + "reviews/")).replaceAll("{{REVIEWS_SUBMIT_LINK}}", esc((prefix || "") + "reviews/#submit"))}
     ${renderSignup(prefix, "footer")}
     <p class="fine">${esc(fine)}</p>
   </div>
@@ -2321,27 +2327,39 @@ function giveawayProgressPct() {
   return Math.max(0, Math.min(100, Math.round((n / goal) * 1000) / 10));
 }
 
+function renderGiveawayProgress() {
+  const close = esc(GIVEAWAY.closeDeadlineDisplay);
+  if (!GIVEAWAY.countKnown) {
+    return `<div class="giveaway-progress" aria-label="Giveaway milestone">
+      <p class="count">Unlocks at 1,000 confirmed subscribers</p>
+      <p class="note">Entries close when we hit 1,000 confirmed subscribers or on ${close}, whichever comes first.</p>
+    </div>`;
+  }
+  const pct = giveawayProgressPct();
+  const count = esc(giveawayProgressLabel());
+  const n = Number(GIVEAWAY.confirmedCount) || 0;
+  return `<div class="giveaway-progress" aria-label="Newsletter progress">
+      <p class="count">${count} confirmed subscribers</p>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="${GIVEAWAY.goal}" aria-valuenow="${n}" aria-label="${count} confirmed subscribers"><span style="width:${pct}%"></span></div>
+      <p class="note">This count is updated by hand. Entries close when we hit 1,000 confirmed subscribers or on ${close}, whichever comes first.</p>
+    </div>`;
+}
+
 function renderGiveaway(prefix) {
   const rules = esc((prefix || "") + "giveaway/rules/");
   const privacy = esc((prefix || "") + "privacy/");
   const mail = esc(GIVEAWAY.amoeEmail);
   const subject = encURI(GIVEAWAY.amoeSubject);
   const mailto = `mailto:${mail}?subject=${subject}`;
-  const pct = giveawayProgressPct();
-  const count = esc(giveawayProgressLabel());
   return `<main id="top" class="wrap giveaway">
     <p class="kicker">The 1,000 Club · Adults 21+ · No purchase necessary</p>
     <h1>The 1,000 Club</h1>
     <p class="dek">When The Stoner Post newsletter hits 1,000 confirmed subscribers — or on March 31, 2027, whichever comes first — we draw three winners. Each one gets a prize pack. You can enter by subscribing, or by email without joining the list.</p>
     <p class="giveaway-cta"><a class="btn" href="#enter">Subscribe to enter</a> <a class="btn alt" href="${rules}">Official Rules</a></p>
     <figure class="hero giveaway-hero"><img src="${esc((prefix || "") + GIVEAWAY_ART.hero1280)}" srcset="${esc((prefix || "") + GIVEAWAY_ART.hero640)} 640w, ${esc((prefix || "") + GIVEAWAY_ART.hero1280)} 1280w" sizes="(max-width: 760px) 100vw, 720px" alt="${esc(GIVEAWAY_ART.alt)}" width="1280" height="720" fetchpriority="high" decoding="async"></figure>
-    <div class="giveaway-progress" aria-label="Newsletter progress">
-      <p class="count">${count} confirmed subscribers</p>
-      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="${GIVEAWAY.goal}" aria-valuenow="${Number(GIVEAWAY.confirmedCount) || 0}" aria-label="${count} confirmed subscribers"><span style="width:${pct}%"></span></div>
-      <p class="note">This count is updated by hand. Entries close when we hit 1,000 confirmed subscribers or on ${esc(GIVEAWAY.closeDeadlineDisplay)}, whichever comes first.</p>
-    </div>
+    ${renderGiveawayProgress()}
     <h2>What's in a pack</h2>
-    <p>Three winners. Each winner receives one prize pack. Approximate retail value will not exceed $99 a pack.</p>
+    <p>Three winners. Each winner receives one prize pack. Approximate retail value is up to $99 a pack; $297 total.</p>
     <div class="giveaway-prizes">
       <article>
         <h3>The starter pack</h3>
@@ -2349,7 +2367,7 @@ function renderGiveaway(prefix) {
       </article>
       <article>
         <h3>What a pack may also include</h3>
-        <p>A pack may also include mystery session gear (think trays, grinders, or a lighter or two), Stoner Post swag, and surprise extras from our partners. We will announce anything we add before the drawing.</p>
+        <p>A pack may also include mystery session gear (think trays or grinders), Stoner Post swag, and surprise extras from our partners. We will announce anything we add before the drawing. Prize packs include non-fueled items only.</p>
       </article>
       <article class="giveaway-slot">
         <h3>More prizes dropping</h3>
@@ -2362,9 +2380,9 @@ function renderGiveaway(prefix) {
     <p>Legal residents of the 50 United States and the District of Columbia, 21 or older. Limit one entry per person. Void where prohibited. Odds depend on the number of eligible entries received.</p>
     <aside class="signup signup-home" id="enter" aria-label="Newsletter signup">
       <h2>Subscribe to enter</h2>
-      <p>Confirm you are 21 or older and sign up below. If we send a confirmation email, your entry is complete when you confirm it.</p>
-      ${KIT_SIGNUP}
-      <p class="signup-note">21+ only. Unsubscribe anytime. <a href="${privacy}">See our Privacy page.</a> Already subscribed? You're in, as long as you meet the eligibility rules.</p>
+      <p>Confirm you are 21 or older and enter your email below. This form is for the 1,000 Club only. If we send a confirmation email, your entry is complete when you confirm it.</p>
+      ${GIVEAWAY_KIT_SIGNUP}
+      <p class="signup-note">By subscribing you confirm you are 21+. Unsubscribe anytime. <a href="${privacy}">See our Privacy page.</a></p>
     </aside>
     <h2>Or enter without the newsletter</h2>
     <p>Email <a href="${esc(mailto)}">${mail}</a> with the subject line “${esc(GIVEAWAY.amoeSubject)}” and your full name, email, mailing address, and date of birth. That is a complete entry if we receive it before entries close. We will not add you to the newsletter unless you also subscribe.</p>
@@ -2395,25 +2413,25 @@ function renderGiveawayRules(prefix) {
     <h2>2. Eligibility</h2>
     <p>The Sweepstakes is open only to legal residents of the 50 United States and the District of Columbia who are 21 years of age or older at the time of entry. Void where prohibited or restricted by law. Employees, officers, and contractors of Sponsor, and members of their immediate families (spouse, parents, children, and siblings) and household members, are not eligible. The Sweepstakes is not open to residents of U.S. territories or of any jurisdiction where a prize in this Sweepstakes cannot lawfully be awarded or delivered.</p>
     <h2>3. Entry Period</h2>
-    <p>The Entry Period opens on the date and time these Official Rules are first posted at <a href="${page}">https://thestonerpost.com/giveaway/</a> (the “Start Date,” also called launch day).</p>
+    <p>The Entry Period opens on ${esc(GIVEAWAY.startDateDisplay)}, Pacific Time (the “Start Date”), when these Official Rules are first posted at <a href="${page}">https://thestonerpost.com/giveaway/</a>.</p>
     <p>The Entry Period closes at the earlier of: (a) the date and time The Stoner Post newsletter reaches 1,000 confirmed subscribers, as determined by Sponsor from its newsletter provider (Kit); or (b) ${esc(GIVEAWAY.closeDeadlineDisplay)}. Sponsor will post the actual close date and time on the <a href="${page}">Giveaway page</a> when the Entry Period ends. Entries received after the close are void. All times are America/Los_Angeles (Pacific Time).</p>
     <h2>4. How to Enter</h2>
     <p>There are two ways to enter. Both have equal odds. Limit one (1) entry per person, regardless of method. Duplicate entries will be disqualified or reduced to a single entry, at Sponsor's discretion. Use of multiple emails, aliases, or automated systems to obtain more than one entry is prohibited.</p>
-    <p><strong>Method A — Newsletter signup (free).</strong> During the Entry Period, visit the <a href="${page}">Giveaway page</a>, confirm you are 21 or older, and complete the free newsletter signup with a valid email address. If the form uses email confirmation, your entry is not complete until you confirm. A confirmed newsletter subscription submitted during the Entry Period counts as one entry. The newsletter is free. You may unsubscribe at any time, and unsubscribing after a confirmed entry does not void that entry.</p>
+    <p><strong>Method A — Giveaway signup (free).</strong> During the Entry Period, visit the <a href="${page}">Giveaway page</a>, confirm you are 21 or older, and complete the free 1,000 Club signup form with a valid email address. If the form uses email confirmation, your entry is not complete until you confirm. A confirmed signup through that Giveaway page form during the Entry Period counts as one entry. The signup is free. You may unsubscribe at any time, and unsubscribing after a confirmed entry does not void that entry.</p>
     <p><strong>Method B — Alternate method of entry (free; no newsletter).</strong> You do not have to subscribe. During the Entry Period, send an email to <a href="${esc(mailto)}">${mail}</a> with the subject line “${subject}”. In the body, include your full legal name, a valid email address, mailing address (city, state, and ZIP), and date of birth (to confirm you are 21 or older). The email must be received by Sponsor during the Entry Period. That is a complete entry. Sponsor will not add Method B entrants to the newsletter unless they also subscribe under Method A.</p>
     <p>No purchase, payment, store visit, social follow, like, or repost is required to enter or to win.</p>
     <h2>5. Prizes</h2>
     <p>Three (3) winners will be selected. Each winner will receive one (1) prize pack (a “Prize Pack”).</p>
     <p>Each Prize Pack includes a starter set of new, unopened rolling accessories from the Publisher's own stock: rolling papers, filters or tips, and a roller, plus The Stoner Post stickers.</p>
-    <p>A Prize Pack may also include one or more of the following, if Sponsor has them on hand or later announces them on the Giveaway page before the drawing: mystery session gear, which may include trays, grinders, or a lighter or two; Stoner Post swag; and surprise extras from our partners.</p>
+    <p>A Prize Pack may also include one or more of the following, if Sponsor has them on hand or later announces them on the Giveaway page before the drawing: mystery session gear, which may include trays or grinders; Stoner Post swag; and surprise extras from our partners. Prize Packs include non-fueled items only.</p>
     <p>Sponsor may add partner or other items and will announce any addition on the Giveaway page and, if the addition changes the prize description or approximate retail value, will update these Official Rules before that item is included in a Prize Pack.</p>
     <p>Prize Packs will not include cannabis, THC, hemp-derived intoxicants, cannabis seeds, or any other controlled substance. The Stoner Post does not sell cannabis. Nothing in this Sweepstakes is medical advice or a claim about any health effect.</p>
-    <p>Prize items are subject to availability and to shipping and legal restrictions at the winner's address. If an item cannot be awarded or lawfully or safely delivered (including, without limitation, fueled lighters, which are restricted in the U.S. mail, or rolling papers or other accessories that cannot be shipped to a particular address), Sponsor may substitute an item of equal or greater value, or omit that item and substitute another item so the Prize Pack as awarded remains within the approximate retail value described below. Colors, brands, and exact product sizes may vary. No brand is promised unless it is later named on the Giveaway page and in an Official Rules update.</p>
+    <p>Prize items are subject to availability and to shipping and legal restrictions at the winner's address. If an item cannot be awarded or lawfully or safely delivered (including, without limitation, rolling papers or other accessories that cannot be shipped to a particular address), Sponsor may substitute an item of equal or greater value, or omit that item and substitute another item so the Prize Pack as awarded remains within the approximate retail value described below. Colors, brands, and exact product sizes may vary. No brand is promised unless it is later named on the Giveaway page and in an Official Rules update.</p>
     <p>Prizes are not transferable, except at Sponsor's sole discretion. No cash alternative is offered, except that Sponsor may substitute a prize of equal or greater value if a listed or announced item becomes unavailable.</p>
     <h2>6. Approximate Retail Value</h2>
-    <p>The approximate retail value (“ARV”) of each Prize Pack will not exceed $${GIVEAWAY.arvCapUsd} USD. The combined ARV of all three Prize Packs will not exceed $${GIVEAWAY.arvCapUsd * GIVEAWAY.winners} USD.</p>
-    <p>That figure is a conservative cap, well under $600 per winner. The starter accessories and stickers alone typically retail for less. If session gear, swag, or partner extras are included, they remain inside this cap. Sponsor will post an itemized ARV for the then-current Prize Pack contents on the Giveaway page before the drawing. If items are added after the Start Date, Sponsor will update the Giveaway page and these Official Rules with a revised ARV (still not to exceed $${GIVEAWAY.arvCapUsd} per Prize Pack) before those items are included.</p>
-    <p>Winners are solely responsible for any taxes or other costs not expressly included, including any shipping arranged by Sponsor inside the United States. Sponsor will ship each Prize Pack to a street address in the 50 United States or the District of Columbia.</p>
+    <p>The approximate retail value (“ARV”) of each Prize Pack is up to $${GIVEAWAY.arvCapUsd} USD. The combined ARV of all three Prize Packs is up to $297 USD.</p>
+    <p>Each Prize Pack is under the $600 federal tax-reporting threshold. If items are added after the Start Date, Sponsor will update the Giveaway page and these Official Rules, and the ARV will remain up to $${GIVEAWAY.arvCapUsd} per Prize Pack ($297 total).</p>
+    <p>Sponsor will pay shipping for each Prize Pack to a street address in the 50 United States or the District of Columbia. Winners are solely responsible for any taxes.</p>
     <h2>7. Drawing</h2>
     <p>Within seven (7) days after the Entry Period ends, Sponsor will select three (3) potential winners in a random drawing from all eligible entries received during the Entry Period, using a computerized random number generator. Each potential winner may win only one Prize Pack. If fewer than three eligible entries are received, Sponsor will award only as many Prize Packs as there are eligible entries.</p>
     <h2>8. Winner Notification, Verification, and Forfeiture</h2>
@@ -3098,7 +3116,8 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
 
   const giveawayPage = fs.readFileSync(path.join(outDir, "giveaway", "index.html"), "utf8");
   const giveawayRulesPage = fs.readFileSync(path.join(outDir, "giveaway", "rules", "index.html"), "utf8");
-  if (!giveawayPage.includes("thestonerpost.kit.com/c23446c882/index.js")) fail("Giveaway page is missing the Kit signup embed");
+  if (!giveawayPage.includes("thestonerpost.kit.com/f1bf8a9143/index.js")) fail("Giveaway page is missing the dedicated Kit giveaway form");
+  if (!giveawayPage.includes("thestonerpost.kit.com/c23446c882/index.js")) fail("Giveaway page footer is missing the standard Kit signup");
   if (!giveawayPage.includes("giveaway/rules/")) fail("Giveaway page is missing the Official Rules link");
   if (!giveawayPage.includes("No purchase or payment of any kind is necessary")) fail("Giveaway page is missing the no-purchase line");
   if (!giveawayPage.includes("21+")) fail("Giveaway page is missing the 21+ notice");
@@ -3107,8 +3126,22 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     if (!fs.existsSync(path.join(outDir, rel))) fail(`Giveaway art ${rel} was not copied into the site`);
   }
   if (!giveawayPage.includes("More prizes dropping")) fail("Giveaway page is missing the prize-addition slot");
-  if (!giveawayPage.includes(`${GIVEAWAY.confirmedCount}`) && GIVEAWAY.confirmedCount !== 0) fail("Giveaway page is missing the manual subscriber count");
-  if (!giveawayPage.includes("of 1,000") && !giveawayPage.includes("of 1,000".replace(",", " "))) fail("Giveaway page is missing the 1,000 progress goal");
+  if (GIVEAWAY.countKnown) {
+    if (!giveawayPage.includes("of 1,000") && !giveawayPage.includes("of 1,000".replace(",", "\u00a0"))) fail("Giveaway page is missing the 1,000 progress goal");
+    if (GIVEAWAY.confirmedCount !== 0 && !giveawayPage.includes(`${GIVEAWAY.confirmedCount}`)) fail("Giveaway page is missing the manual subscriber count");
+  } else {
+    if (!giveawayPage.includes("Unlocks at 1,000 confirmed subscribers")) fail("Giveaway page is missing the unlock milestone line");
+    if (giveawayPage.includes("0 of 1,000")) fail("Giveaway page must not show 0 of 1,000");
+  }
+  if (giveawayPage.includes("You're in, as long as") || giveawayPage.includes("You're not entered automatically") || giveawayPage.includes("Already get the newsletter")) fail("Giveaway page should not discuss existing subscribers");
+  if (!giveawayPage.includes("By subscribing you confirm you are 21+")) fail("Giveaway page is missing the 21+ confirmation line");
+  if (/lighter/i.test(giveawayPage) || /lighter/i.test(giveawayRulesPage)) fail("Giveaway public pages must not mention lighters");
+  if (!giveawayRulesPage.includes(GIVEAWAY.startDateDisplay)) fail("Official Rules are missing the Start Date");
+  if (!giveawayPage.includes("up to $99 a pack; $297 total")) fail("Giveaway page is missing the up to $99 / $297 ARV");
+  if (!giveawayRulesPage.includes("up to $") || !giveawayRulesPage.includes("$297")) fail("Official Rules are missing the up to $99 / $297 ARV");
+  if (!giveawayRulesPage.includes("Sponsor will pay shipping")) fail("Official Rules must say Sponsor pays shipping");
+  if (/winners are solely responsible[\s\S]{0,80}shipping/i.test(giveawayRulesPage)) fail("Official Rules must not say winners pay shipping");
+  if (!home.includes("giveaway/") || !home.includes("The 1,000 Club")) fail("Homepage footer is missing the giveaway link");
   if (!giveawayRulesPage.includes("NO PURCHASE OR PAYMENT OF ANY KIND IS NECESSARY") && !giveawayRulesPage.includes("No purchase or payment of any kind is necessary to enter or win this sweepstakes")) fail("Official Rules are missing the no-purchase message");
   if (!giveawayRulesPage.includes(GIVEAWAY.amoeEmail) || !giveawayRulesPage.includes(GIVEAWAY.amoeSubject)) fail("Official Rules are missing the alternate method of entry");
   if (!giveawayRulesPage.includes("March 31, 2027")) fail("Official Rules are missing the close deadline");

@@ -1,9 +1,9 @@
 # Official Rules
 ## The Stoner Post 1,000 Club Giveaway
 
-**These Official Rules are a launch-ready draft.** They are not live until they are posted at https://thestonerpost.com/giveaway/rules/ and entries are opened with Sean's OK, after design and marketing review. This document is not legal advice. Have a California attorney review it before launch.
+Launch draft, not live until posted at https://thestonerpost.com/giveaway/rules/ and merged to main after Legal review and Sean's OK. This document is not legal advice.
 
-Sponsor: BurnsChronik Studios, Temecula, California, publisher of The Stoner Post. Sean Burns is the Publisher.
+Sponsor: BurnsChronik Studios, Temecula, California, publisher of The Stoner Post. Sean Burns is the Publisher. No street address is published.
 
 # THE STONER POST 1,000 CLUB GIVEAWAY
 ## Official Rules
@@ -28,7 +28,7 @@ The Sweepstakes is not open to residents of U.S. territories or of any jurisdict
 
 ### 3. Entry Period
 
-The Entry Period opens on the date and time these Official Rules are first posted at https://thestonerpost.com/giveaway/ (the "Start Date," also called launch day).
+The Entry Period opens on December 4, 2026, Pacific Time (the "Start Date"), when these Official Rules are first posted at https://thestonerpost.com/giveaway/.
 
 The Entry Period closes at the earlier of:
 
@@ -37,11 +37,13 @@ The Entry Period closes at the earlier of:
 
 Sponsor will post the actual close date and time on https://thestonerpost.com/giveaway/ when the Entry Period ends. Entries received after the close are void. All times are America/Los_Angeles (Pacific Time).
 
+If launch slips past midnight Pacific Time on December 4, 2026, update the Start Date to December 5, 2026 before merge.
+
 ### 4. How to Enter
 
 There are two ways to enter. Both have equal odds. Limit one (1) entry per person, regardless of method. Duplicate entries will be disqualified or reduced to a single entry, at Sponsor's discretion. Use of multiple emails, aliases, or automated systems to obtain more than one entry is prohibited.
 
-**Method A — Newsletter signup (free).** During the Entry Period, visit https://thestonerpost.com/giveaway/, confirm you are 21 or older, and complete the free newsletter signup with a valid email address. If the form uses email confirmation, your entry is not complete until you confirm. A confirmed newsletter subscription submitted during the Entry Period counts as one entry. The newsletter is free. You may unsubscribe at any time, and unsubscribing after a confirmed entry does not void that entry.
+**Method A — Giveaway signup (free).** During the Entry Period, visit https://thestonerpost.com/giveaway/, confirm you are 21 or older, and complete the free 1,000 Club signup form with a valid email address. If the form uses email confirmation, your entry is not complete until you confirm. A confirmed signup through that Giveaway page form during the Entry Period counts as one entry. The signup is free. You may unsubscribe at any time, and unsubscribing after a confirmed entry does not void that entry.
 
 **Method B — Alternate method of entry (free; no newsletter).** You do not have to subscribe. During the Entry Period, send an email to tips@thestonerpost.com with the subject line:
 
@@ -49,7 +51,7 @@ There are two ways to enter. Both have equal odds. Limit one (1) entry per perso
 
 In the body, include your full legal name, a valid email address, mailing address (city, state, and ZIP), and date of birth (to confirm you are 21 or older). The email must be received by Sponsor during the Entry Period. That is a complete entry. Sponsor will not add Method B entrants to the newsletter unless they also subscribe under Method A.
 
-No purchase, payment, store visit, social follow, like, or repost is required to enter or to win.
+There is no mail-in entry and no P.O. box. No purchase, payment, store visit, social follow, like, or repost is required to enter or to win.
 
 ### 5. Prizes
 
@@ -59,25 +61,27 @@ Each Prize Pack includes a starter set of new, unopened rolling accessories from
 
 A Prize Pack may also include one or more of the following, if Sponsor has them on hand or later announces them on the Giveaway page before the drawing:
 
-- mystery session gear, which may include trays, grinders, or a lighter or two;
+- mystery session gear, which may include trays or grinders;
 - Stoner Post swag; and
 - surprise extras from our partners.
+
+Prize Packs include non-fueled items only.
 
 Sponsor may add partner or other items and will announce any addition on https://thestonerpost.com/giveaway/ and, if the addition changes the prize description or approximate retail value, will update these Official Rules before that item is included in a Prize Pack.
 
 Prize Packs will not include cannabis, THC, hemp-derived intoxicants, cannabis seeds, or any other controlled substance. The Stoner Post does not sell cannabis. Nothing in this Sweepstakes is medical advice or a claim about any health effect.
 
-Prize items are subject to availability and to shipping and legal restrictions at the winner's address. If an item cannot be awarded or lawfully or safely delivered (including, without limitation, fueled lighters, which are restricted in the U.S. mail, or rolling papers or other accessories that cannot be shipped to a particular address), Sponsor may substitute an item of equal or greater value, or omit that item and substitute another item so the Prize Pack as awarded remains within the approximate retail value described below. Colors, brands, and exact product sizes may vary. No brand is promised unless it is later named on the Giveaway page and in an Official Rules update.
+Prize items are subject to availability and to shipping and legal restrictions at the winner's address. If an item cannot be awarded or lawfully or safely delivered (including, without limitation, rolling papers or other accessories that cannot be shipped to a particular address), Sponsor may substitute an item of equal or greater value, or omit that item and substitute another item so the Prize Pack as awarded remains within the approximate retail value described below. Colors, brands, and exact product sizes may vary. No brand is promised unless it is later named on the Giveaway page and in an Official Rules update.
 
 Prizes are not transferable, except at Sponsor's sole discretion. No cash alternative is offered, except that Sponsor may substitute a prize of equal or greater value if a listed or announced item becomes unavailable.
 
 ### 6. Approximate Retail Value
 
-The approximate retail value ("ARV") of each Prize Pack will not exceed $99 USD. The combined ARV of all three Prize Packs will not exceed $297 USD.
+The approximate retail value ("ARV") of each Prize Pack is up to $99 USD. The combined ARV of all three Prize Packs is up to $297 USD.
 
-That figure is a conservative cap, well under $600 per winner. The starter accessories and stickers alone typically retail for less. If session gear, swag, or partner extras are included, they remain inside this cap. Sponsor will post an itemized ARV for the then-current Prize Pack contents on https://thestonerpost.com/giveaway/ before the drawing. If items are added after the Start Date, Sponsor will update the Giveaway page and these Official Rules with a revised ARV (still not to exceed $99 per Prize Pack) before those items are included.
+Each Prize Pack is under the $600 federal tax-reporting threshold. If items are added after the Start Date, Sponsor will update the Giveaway page and these Official Rules, and the ARV will remain up to $99 per Prize Pack ($297 total).
 
-Winners are solely responsible for any taxes or other costs not expressly included, including any shipping arranged by Sponsor inside the United States. Sponsor will ship each Prize Pack to a street address in the 50 United States or the District of Columbia.
+Sponsor will pay shipping for each Prize Pack to a street address in the 50 United States or the District of Columbia. Winners are solely responsible for any taxes.
 
 ### 7. Drawing
 
