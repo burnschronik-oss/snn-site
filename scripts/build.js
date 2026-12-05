@@ -104,13 +104,21 @@ function validatePhotoCredit(credit, where) {
   });
 }
 
+function licenseNeedsCropNote(license) {
+  return /\bCC BY(?:-SA)?\b/i.test(String(license || ""));
+}
+
+function cropNote(license) {
+  return licenseNeedsCropNote(license) ? " (cropped)" : "";
+}
+
 function renderPhotoCredit(credit) {
   const list = Array.isArray(credit) ? credit : [credit];
   const one = (c) => {
     const author = c.authorUrl ? `<a href="${esc(c.authorUrl)}" rel="noopener">${esc(c.author)}</a>` : esc(c.author);
     const source = `<a href="${esc(c.sourceUrl)}" rel="noopener">${esc(c.source)}</a>`;
     const license = c.licenseUrl ? `<a href="${esc(c.licenseUrl)}" rel="noopener">${esc(c.license)}</a>` : esc(c.license);
-    return `${c.subject ? `${esc(c.subject)}: ` : ""}${author} / ${source}, ${license}`;
+    return `${c.subject ? `${esc(c.subject)}: ` : ""}${author} / ${source}, ${license}${cropNote(c.license)}`;
   };
   return `<span class="photo-credit">Photo${list.length > 1 ? "s" : ""}: ${list.map(one).join("; ")}</span>`;
 }
@@ -716,14 +724,14 @@ function validateStrainPhoto(photo, at, { restrictKeys } = {}) {
 function loadStrain() {
   const where = "content/strain-of-the-month.json";
   const strain = readJson(path.join(ROOT, where));
-  only(strain, ["month", "strain", "breeder", "lineage", "type", "flowering", "yield", "terpenes", "effect", "blurb", "ownerNote", "buy", "source", "image", "alt", "width", "height", "photos", "photoCredit", "og"], where);
+  only(strain, ["month", "strain", "breeder", "lineage", "type", "flowering", "yield", "terpenes", "effect", "blurb", "ownerNote", "source", "image", "alt", "width", "height", "photos", "photoCredit", "og"], where);
   formatMonth(strain.month, `${where}.month`);
   ["strain", "breeder", "lineage", "type", "flowering", "yield", "terpenes", "effect", "blurb"].forEach((key) => str(strain, key, where));
   only(strain.ownerNote, ["attribution", "text"], `${where}.ownerNote`);
   str(strain.ownerNote, "attribution", `${where}.ownerNote`);
   str(strain.ownerNote, "text", `${where}.ownerNote`);
-  link(strain.buy, `${where}.buy`);
-  link(strain.source, `${where}.source`);
+  only(strain.source, ["label"], `${where}.source`);
+  str(strain.source, "label", `${where}.source`);
   if (strain.image) validateStrainPhoto(strain, where);
   if (strain.photos !== undefined) {
     if (!Array.isArray(strain.photos) || !strain.photos.length) fail(`${where}.photos must be a non-empty array`);
@@ -732,7 +740,7 @@ function loadStrain() {
   if (strain.photoCredit !== undefined) {
     only(strain.photoCredit, ["text", "href"], `${where}.photoCredit`);
     str(strain.photoCredit, "text", `${where}.photoCredit`);
-    if (!/^https:\/\//.test(strain.photoCredit.href)) fail(`${where}.photoCredit.href must be an https link`);
+    if (strain.photoCredit.href !== undefined) fail(`${where}.photoCredit.href is not allowed; keep the credit as plain text`);
   }
   if (strain.og !== undefined) {
     const at = `${where}.og`;
@@ -910,9 +918,11 @@ function validateColumnSource(source, where) {
     return;
   }
   only(source, ["title", "outlet", "url", "date"], where);
-  httpsUrl(str(source, "url", where), `${where}.url`);
   str(source, "title", where);
   str(source, "outlet", where);
+  if (source.url !== undefined && source.url !== "") {
+    httpsUrl(str(source, "url", where), `${where}.url`);
+  }
   if (source.date === undefined || source.date === "") return;
   parseIso(source.date, `${where}.date`);
 }
@@ -928,7 +938,8 @@ function renderColumnBlock(block) {
 function renderColumnSource(source) {
   if (source.href) return `<li>${extLink(source.href, source.label)}</li>`;
   const when = source.date ? ` · <time datetime="${esc(source.date)}">${esc(formatLong(source.date))}</time>` : "";
-  return `<li>${extLink(source.url, source.title)} — ${esc(source.outlet)}${when}</li>`;
+  const title = source.url ? extLink(source.url, source.title) : esc(source.title);
+  return `<li>${title} — ${esc(source.outlet)}${when}</li>`;
 }
 
 function loadRecipe() {
@@ -1226,7 +1237,7 @@ function renderPicture(potw, prefix) {
   const who = potw.photographerUrl
     ? extLink(potw.photographerUrl, potw.photographer)
     : esc(potw.photographer);
-  const credit = `Photo by ${who} · ${extLink(potw.sourceUrl, potw.sourceName)} · ${extLink(potw.licenseUrl, potw.license)}`;
+  const credit = `Photo by ${who} · ${extLink(potw.sourceUrl, potw.sourceName)} · ${extLink(potw.licenseUrl, potw.license)}${cropNote(potw.license)}`;
   return `<section class="sec" id="picture" aria-labelledby="h-pic">
     <div class="sec-h"><h2 id="h-pic">Picture of the Week</h2><p>A photograph for the week, shown on every edition until the next one. Not a paid placement.</p></div>
     <div class="potw">
@@ -1291,7 +1302,7 @@ function renderStrainPhotos(strain, prefix) {
     : (strain.image ? [{ image: strain.image, alt: strain.alt, width: strain.width, height: strain.height }] : []);
   if (!photos.length) return "";
   const credit = strain.photoCredit
-    ? `<p class="strain-photo-credit"><a href="${esc(strain.photoCredit.href)}" rel="noopener" target="_blank">${esc(strain.photoCredit.text)}</a></p>`
+    ? `<p class="strain-photo-credit">${esc(strain.photoCredit.text)}</p>`
     : "";
   const fig = (photo, extraClass, eager) => {
     const load = eager ? ' fetchpriority="high"' : ' loading="lazy"';
@@ -1315,7 +1326,7 @@ function renderStrain(strain, prefix) {
     ["Effect", strain.effect],
   ].map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${inline(value)}</dd></div>`).join("\n          ");
   return `<section class="sec" id="strain" aria-labelledby="h-strain">
-    <div class="sec-h"><h2 id="h-strain">Strain of the Month</h2><p>Buyable genetics, one pick for the month, kept on every edition until the next one. Not a paid placement.</p></div>
+    <div class="sec-h"><h2 id="h-strain">Strain of the Month</h2><p>Strain of the Month: one pick for the month, kept on every edition until the next one. Not a paid placement. We don't link to places that sell seeds.</p></div>
     <article class="strain">
       <header class="strain-head">
         <p class="week">${esc(formatMonth(strain.month, "strain.month"))}</p>
@@ -1329,9 +1340,8 @@ function renderStrain(strain, prefix) {
           <p class="who">${esc(strain.ownerNote.attribution)}</p>
           <p>${inline(strain.ownerNote.text)}</p>
         </aside>
-        <a class="strain-buy" href="${esc(strain.buy.href)}" rel="noopener" target="_blank">${esc(strain.buy.label)}</a>
-        <p class="strain-source">Source: ${extLink(strain.source.href, strain.source.label)}</p>
-        <p class="strain-law">For adults 21+. Check your state and local laws before buying seeds. California allows adults 21+ to grow up to six plants at home.</p>
+        <p class="strain-source">Source: ${esc(strain.source.label)}</p>
+        <p class="strain-law">For adults 21+. Federal rules on cannabis seeds change on Dec. 11, 2026. This is a profile, not an offer to sell seeds or a link to a seller. California allows adults 21+ to grow up to six plants at home.</p>
       </div>
       <dl class="strain-specs">
           ${rows}
@@ -1718,9 +1728,9 @@ ${partial("theme-head.html")}
 <link rel="alternate" type="application/rss+xml" title="The Stoner Post" href="${esc(ORIGIN + "/feed.xml")}">
 ${jsonLd || ""}
 <link rel="stylesheet" href="${esc(prefix)}css/style.css">
-<noscript><style>#gate{display:none}</style></noscript>
 </head>
 <body>
+<noscript><p class="notice" role="note"><strong>The Stoner Post is for adults 21 and older.</strong> By reading on you confirm you are 21 or older. Turn on JavaScript to see the age check.</p></noscript>
 <div id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-h">
   <div class="box">
     ${logo}
@@ -1753,7 +1763,7 @@ ${main}
 ${renderHouseAd("footer", prefix)}
 <footer>
   <div class="wrap">
-    ${partial("footer-cols.html").replace("{{LOGO_DARK}}", logoDark).replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/")).replaceAll("{{POLICY_LINK}}", esc((prefix || "") + "editorial-policy/")).replaceAll("{{CULTURE_LINK}}", esc((prefix || "") + "culture/")).replaceAll("{{REVIEWS_LINK}}", esc((prefix || "") + "reviews/")).replaceAll("{{REVIEWS_SUBMIT_LINK}}", esc((prefix || "") + "reviews/#submit"))}
+    ${partial("footer-cols.html").replace("{{LOGO_DARK}}", logoDark).replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{CONTACT_LINK}}", esc((prefix || "") + "contact/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/")).replaceAll("{{POLICY_LINK}}", esc((prefix || "") + "editorial-policy/")).replaceAll("{{CULTURE_LINK}}", esc((prefix || "") + "culture/")).replaceAll("{{REVIEWS_LINK}}", esc((prefix || "") + "reviews/")).replaceAll("{{REVIEWS_SUBMIT_LINK}}", esc((prefix || "") + "reviews/#submit"))}
     ${renderSignup(prefix, "footer")}
     <p class="fine">${esc(fine)}</p>
   </div>
@@ -1973,7 +1983,6 @@ function renderReviewForm() {
             <option value="">Choose one</option>
             <option value="brand">Brand</option>
             <option value="strain">Strain</option>
-            <option value="seed">Seed</option>
             <option value="home-grow">Home grow</option>
           </select>
         </label>
@@ -2019,7 +2028,7 @@ function renderReviewsIndex(reviews, prefix) {
     <section class="sec" id="reviews">
       <p class="week">The Weekly Burn · 21+</p>
       <div class="sec-h"><h2>The Weekly Burn</h2><p>Weekly first-hand reviews by Sean, our Publisher &amp; Editor.</p></div>
-      <p>Brands, strains, seeds, and home-grow plants. Readers and brands can send something in. We do not promise a review or a score. We don't sell cannabis. This is not medical advice.</p>
+      <p>Brands, strains, and home-grow plants. Readers and brands can send something in. We do not promise a review or a score. We don't sell cannabis. This is not medical advice.</p>
       <p class="strain-law">Purchased by The Stoner Post or legally grown. Disclosure every time. Licensed California retail only when a shop is involved. Sean has the final say. ${esc(REVIEW_NOTICE)}</p>
       ${shareLink(prefix, "/reviews/", "The Weekly Burn")}
       <section class="river" aria-label="Reviews">${list}</section>
@@ -2363,21 +2372,44 @@ function renderPrivacy(prefix) {
   return `<main id="top" class="wrap"><article class="column">
     <h2>Privacy</h2>
     <p class="dek">What this site collects, and what it does not. The Stoner Post is for adults 21 and older.</p>
+    <p>Effective December 4, 2026. We will post any change on this page and update this date.</p>
     <p>The Stoner Post is published by BurnsChronik Studios. You do not need an account to read it. We do not sell cannabis, and we do not sell anything else here.</p>
+    <h3>What we collect and who handles it</h3>
+    <p>Newsletter: your email address, handled by Kit (kit.com). Photos, grows and review pitches: your name or credit, email, city, caption and any photo you attach, sent by our form to The Stoner Post's email inbox (processed by Cloudflare and our email provider). Visits: Cloudflare Web Analytics, no cookies. We do not sell your information. We do not share it except with these providers to run the site.</p>
+    <h3>Giveaway entries</h3>
+    <p>If you enter a Stoner Post giveaway, we collect your name and email. If you win, we may also collect a copy of identification to confirm you are 21 or older. We use that only to run the giveaway, choose winners, and deliver prizes. We do not sell it. Email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a> to see, correct or delete it.</p>
     <h3>Visits</h3>
-    <p>${VISIT_NOTE} That beacon is the only analytics script on these pages.</p>
+    <p>${VISIT_NOTE} That beacon is the only analytics we run. The newsletter form is provided by Kit.</p>
     <h3>Photos and grows you send</h3>
     <p>Picture of the Week and Submit your grow are forms on this site. What you type, and the photo you attach, is emailed to The Stoner Post. A person reads it. We do not put that photo or those details into an account, because there are no accounts.</p>
     <h3>Review submissions</h3>
     <p>If you send a pitch from the Reviews page, that form is emailed to The Stoner Post. A person reads it. A photo is optional. There are no accounts, and sending one is not a promise of a review or a score.</p>
     <h3>Newsletter</h3>
     <p>Signups are handled by Kit (kit.com), which stores your email to send the newsletter. Read <a href="https://kit.com/privacy" rel="noopener" target="_blank">Kit's privacy policy</a>. You can unsubscribe from any email.</p>
+    <h3>Do Not Track</h3>
+    <p>We do not use cross-site tracking, so we do not change anything when your browser sends a Do Not Track signal. The newsletter signup form is run by Kit and may load Kit's scripts when you use it; see Kit's privacy policy.</p>
+    <h3>Your choices</h3>
+    <p>Email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a> to see, correct or delete what you sent us. You can unsubscribe from the newsletter from any email.</p>
     <h3>Ads</h3>
     <p>The Stoner Post shows house ads for games and apps from BurnsChronik Studios, the publisher of this site. Those are ordinary links to the studio site or an official store page. They do not use tracking pixels, cookies, or third-party ad code.</p>
     <p>Ads may show later through the Mantis Ad Network. Mantis ads are not on the site now. This section will be updated before any Mantis ads go live.</p>
     <h3>Contact</h3>
     <p>Questions about this page, a correction, or something you sent us: email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a>.</p>
     ${shareLink(prefix, "/privacy/", "The Stoner Post Privacy")}
+  </article></main>`;
+}
+
+function renderContact(prefix) {
+  return `<main id="top" class="wrap"><article class="column">
+    <h2>Contact</h2>
+    <p class="dek">How to reach The Stoner Post. The Stoner Post is for adults 21 and older.</p>
+    <p>The Stoner Post is published by BurnsChronik Studios in Temecula, California.</p>
+    <h3>News tips and corrections</h3>
+    <p>Email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a>.</p>
+    <h3>Business</h3>
+    <p>Business inquiries, events, and brands: email <a href="mailto:sean@thestonerpost.com">sean@thestonerpost.com</a>.</p>
+    <p>We don't sell cannabis. Nothing here is medical advice.</p>
+    ${shareLink(prefix, "/contact/", "Contact The Stoner Post")}
   </article></main>`;
 }
 
@@ -2459,7 +2491,7 @@ function photoCreditPlain(credit) {
   const list = Array.isArray(credit) ? credit : [credit];
   return list.map((c) => {
     const subject = c.subject ? `${c.subject}: ` : "";
-    return `${subject}${c.author} / ${c.source}, ${c.license}`;
+    return `${subject}${c.author} / ${c.source}, ${c.license}${cropNote(c.license)}`;
   }).join("; ");
 }
 
@@ -2662,6 +2694,7 @@ function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], s
     ["/media-kit/", latest],
     ["/editorial-policy/", latest],
     ["/privacy/", latest],
+    ["/contact/", latest],
     ["/guide/", latest],
   ];
   for (const edition of editions) entries.push([`/editions/${edition.date}/`, edition.date]);
@@ -2800,10 +2833,11 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   writeSection("photos", `The Stoner Post Photos · ${potw.title}`, clip(potw.caption), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/photos/", "The Stoner Post Picture of the Week")}${renderPicture(potw, sectionPrefix)}</main>`);
   const growIndex = renderColumnIndex(grow, "grow", "Grow", "Weekly home-grow notes from The Stoner Post Grow Desk. Adults 21+ only. Check your state and local law. California allows adults 21+ to grow up to six plants.", sectionPrefix);
   writeSection("grow", "The Stoner Post Grow", grow[0] ? clip(grow[0].dek) : "Weekly Grow Tips from The Stoner Post Grow Desk for adults 21+. Nothing is filed yet.", growIndex.replace("</main>", `${renderGrowForm()}</main>`));
-  writeSection("about", "About The Stoner Post", "The Stoner Post is a daily 21+ cannabis magazine from BurnsChronik Studios in Temecula, California. Sean Burns is editor-in-chief.", renderAbout(sectionPrefix));
+  writeSection("about", "About The Stoner Post", "The Stoner Post is a daily 21+ cannabis magazine from BurnsChronik Studios in Temecula, California. Sean Burns is Publisher & Editor.", renderAbout(sectionPrefix));
   writeSection("media-kit", "The Stoner Post Press Kit", "Press kit for event organizers, PR teams, and brands: outlet description, masthead, press contact, coverage areas, recent coverage, and a downloadable media one-pager.", renderMediaKit(sectionPrefix, { reviews, culture, grow, stories }));
   writeSection("editorial-policy", "The Stoner Post Editorial and Ethics Policy", "Independence, sourcing, free-product disclosure, the 21+ policy, no medical claims, and how The Stoner Post handles corrections.", renderEditorialPolicy(sectionPrefix));
-  writeSection("privacy", "The Stoner Post Privacy", "How The Stoner Post handles visits, photo and grow submissions, a future newsletter, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
+  writeSection("privacy", "The Stoner Post Privacy", "How The Stoner Post handles visits, photo and grow submissions, the newsletter, giveaway entries, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
+  writeSection("contact", "Contact The Stoner Post", "News tips and corrections go to tips@thestonerpost.com. Business inquiries go to sean@thestonerpost.com. Adults 21+.", renderContact(sectionPrefix));
   writeSection("guide", "Licensed shops near Temecula", "A free guide to 31 state-licensed cannabis shops near Temecula. Licenses checked December 4, 2026. Adults 21+.", renderGuide(sectionPrefix));
   for (const article of [...culture, ...grow]) {
     const folder = article.path.startsWith("/grow/") ? "grow" : "culture";
@@ -2934,7 +2968,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
 
   const sitemap = fs.readFileSync(path.join(outDir, "sitemap.xml"), "utf8");
   if (!sitemap.includes("<lastmod>")) fail("sitemap.xml is missing lastmod");
-  for (const loc of ["/about/", "/privacy/", "/guide/", "/recipes/", "/strains/", "/news/", `/editions/${editions[0].date}/`]) {
+  for (const loc of ["/about/", "/privacy/", "/contact/", "/guide/", "/recipes/", "/strains/", "/news/", `/editions/${editions[0].date}/`]) {
     if (!sitemap.includes(`${ORIGIN}${loc}`)) fail(`sitemap.xml is missing ${loc}`);
   }
   const newsMap = fs.readFileSync(path.join(outDir, "news-sitemap.xml"), "utf8");
@@ -3051,6 +3085,19 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!titleOf(home) || titleOf(home) === titleOf(editionHtml)) fail("Homepage and edition titles are not unique");
   const newsHtml = fs.readFileSync(path.join(outDir, "news", "index.html"), "utf8");
   if (!newsHtml.includes("By The Stoner Post")) fail("News stories are missing the Stoner Post byline");
+  const floridaStory = stories.find((story) => (story.slug || "") === "florida-ag-lawsuit" || (story.path || storyPath(story) || "").includes("florida-ag-lawsuit"));
+  const floridaRel = floridaStory ? (floridaStory.path || storyPath(floridaStory)).replace(/^\//, "") : "news/2026/12/04/florida-ag-lawsuit/";
+  const floridaHtmlPath = path.join(outDir, floridaRel, "index.html");
+  if (fs.existsSync(floridaHtmlPath)) {
+    const floridaHtml = fs.readFileSync(floridaHtmlPath, "utf8");
+    if (!floridaHtml.includes("as the Florida Phoenix notes")) fail("Florida AG story is missing the Florida Phoenix attribution");
+  } else {
+    fail("Florida AG story page was not published");
+  }
+  const hhcPage = path.join(outDir, "news", "2026", "12", "03", "hhc-court", "index.html");
+  if (fs.existsSync(hhcPage) && !fs.readFileSync(hhcPage, "utf8").includes("(cropped)")) fail("CC BY-SA photo credit is missing (cropped)");
+  const hempPage = path.join(outDir, "news", "2026", "12", "02", "hemp-deadline", "index.html");
+  if (fs.existsSync(hempPage) && fs.readFileSync(hempPage, "utf8").includes("Public domain (cropped)")) fail("Public-domain photo credit should not say (cropped)");
   if (newsHtml.includes("<em>On <em>Jimmy Kimmel")) fail("News river is nesting em tags around italic deks");
   if (!newsHtml.includes('class="river-dek"') || !newsHtml.includes("On <em>Jimmy Kimmel Live</em>, Snoop")) fail("Snoop dek should keep inline italics in one river-dek");
   const popPage = fs.readFileSync(path.join(outDir, "pop-culture", "index.html"), "utf8");
@@ -3073,7 +3120,13 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (sitemap.includes(`${ORIGIN}/lifestyle/`)) fail("sitemap.xml should not list the redirected /lifestyle/ URL");
   const reviewsPage = fs.readFileSync(path.join(outDir, "reviews", "index.html"), "utf8");
   if (!reviewsPage.includes("The Weekly Burn")) fail("Reviews page is missing the column name");
+  if (!reviewsPage.includes("Weekly first-hand reviews by Sean, our Publisher &amp; Editor")) {
+    fail("Reviews page is missing the updated Publisher &amp; Editor heading");
+  }
+  if (reviewsPage.includes("by Publisher Sean Burns")) fail("Reviews page still uses the old Publisher title");
   if (!reviewsPage.includes('name="kind" value="review"')) fail("Reviews form is missing kind=review");
+  if (reviewsPage.includes('option value="seed">Seed<')) fail("Reviews form still offers a Seed option");
+  if (!reviewsPage.includes("Brands, strains, and home-grow plants.")) fail("Reviews page is missing the updated category line");
   if (!reviewsPage.includes("The%20Stoner%20Post%20Review%20Submission")) fail("Reviews mailto subject is wrong");
   if (!reviewsPage.includes('name="company"')) fail("Reviews form is missing the honeypot");
   if (!reviewsPage.includes("SomaRosa Mimosa: Great Citrus Flavor, an Even Burn, and a Decent High")) {
@@ -3093,11 +3146,35 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     if (!strainsPage.includes(name)) fail(`Strain of the Month is missing ${name}`);
     if (!fs.existsSync(path.join(outDir, "images", name))) fail(`Strain photo ${name} was not copied into the site`);
   }
-  if (!strainsPage.includes("used with permission")) fail("Strain of the Month is missing the photo credit");
-  if (!strainsPage.includes("https://www.northatlanticseed.com/product/dirty-unicorn/")) fail("Strain of the Month credit is missing the product-page link");
+  if (strainsPage.includes("strain-placeholder") || strainsPage.includes("A house illustration is on the way.")) {
+    fail("Strain of the Month still shows the illustration placeholder");
+  }
+  if (!strainsPage.includes("North Atlantic Seed Co. / Dirty Bird Genetics, used with permission")) {
+    fail("Strain of the Month is missing the plain-text photo credit");
+  }
+  if (strainsPage.includes('class="strain-photo-credit"><a') || strainsPage.includes('class="strain-photo-credit"><a ')) {
+    fail("Strain of the Month photo credit should not be a link");
+  }
+  if (strainsPage.includes("northatlanticseed.com") || strainsPage.includes("strain-buy") || strainsPage.includes("See packs at North Atlantic Seed") || strainsPage.includes("Buyable genetics")) {
+    fail("Strain of the Month still has a seed-seller link or shopping CTA");
+  }
+  if (!strainsPage.includes("Source: North Atlantic Seed Co.")) fail("Strain of the Month is missing the plain-text source credit");
+  if (strainsPage.includes('class="strain-source">Source: <a')) fail("Strain of the Month source credit should not be a link");
+  if (!strainsPage.includes("We don't link to places that sell seeds.")) fail("Strain of the Month is missing the no-seller line");
+  if (!strainsPage.includes("not an offer to sell seeds or a link to a seller")) fail("Strain of the Month is missing the updated 21+ seed law line");
   if (!about.includes("The Weekly Burn")) fail("About page is missing the reviews link");
   const privacyPage = fs.readFileSync(path.join(outDir, "privacy", "index.html"), "utf8");
   if (!privacyPage.includes("Review submissions")) fail("Privacy page is missing review submissions");
+  if (!privacyPage.includes("Effective December 4, 2026")) fail("Privacy page is missing the effective date");
+  if (!privacyPage.includes("What we collect and who handles it")) fail("Privacy page is missing the processors section");
+  if (!privacyPage.includes("Do Not Track")) fail("Privacy page is missing the Do Not Track statement");
+  if (!privacyPage.includes("Giveaway entries")) fail("Privacy page is missing the giveaway entries section");
+  if (!privacyPage.includes("Your choices")) fail("Privacy page is missing the choices section");
+  if (privacyPage.includes("only analytics script on these pages")) fail("Privacy page still claims the beacon is the only analytics script");
+  const contactPage = fs.readFileSync(path.join(outDir, "contact", "index.html"), "utf8");
+  if (!contactPage.includes("mailto:tips@thestonerpost.com") || !contactPage.includes("mailto:sean@thestonerpost.com")) {
+    fail("Contact page is missing tips@ or sean@thestonerpost.com");
+  }
   if (!home.includes("Picture of the Week")) fail("Homepage is missing Picture of the Week");
   if (!home.includes("every day by 8 AM Pacific")) fail("Homepage is not on the daily schedule");
   const photosPage = fs.readFileSync(path.join(outDir, "photos", "index.html"), "utf8");
@@ -3112,9 +3189,11 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     fail("/strains/ is missing og:image width or height");
   }
   if (!fs.existsSync(path.join(outDir, strainsOg))) fail("Strain OG image was not copied into the site");
+  const seedShop = /northatlanticseed\.com|dutch-passion\.(?:us|com)|seedsman\.com|ilovegrowingmarijuana\.com|trueleafmarket\.com|multiversebeans\.com/i;
   for (const file of walk(outDir).filter((item) => item.endsWith(".html") || item.endsWith(".xml"))) {
     const published = fs.readFileSync(file, "utf8");
     if (published.includes("Stoner News Network")) fail(`${path.relative(outDir, file)} still contains Stoner News Network`);
+    if (seedShop.test(published)) fail(`${path.relative(outDir, file)} still links to a seed shop`);
   }
   for (const name of ["favicon.svg", "favicon.ico", "apple-touch-icon.png", "site.webmanifest", "images/wordmark-compact-on-dark.svg", "images/wordmark-compact-on-light.svg"]) {
     if (!fs.existsSync(path.join(outDir, name))) fail(`${name} was not published`);
@@ -3122,6 +3201,11 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!home.includes('rel="icon"') || !home.includes("apple-touch-icon") || !home.includes("site.webmanifest")) fail("Homepage is missing favicon, apple-touch-icon or manifest links");
   if (!home.includes("wordmark-compact-on-dark.svg") || !home.includes('alt="The Stoner Post"')) fail("Homepage is missing the compact wordmark");
   if (!home.includes("stoner-post-theme") || !home.includes("stoner-post-21-ok")) fail("Homepage is missing the renamed theme or age-gate keys");
+  if (home.includes("snn-theme") || home.includes("snn-21-ok")) fail("Homepage still contains legacy SNN localStorage keys");
+  if (home.includes("#gate{display:none}")) fail("Homepage still hides the 21+ gate when JavaScript is off");
+  if (!home.includes("The Stoner Post is for adults 21 and older.") || !home.includes("Turn on JavaScript to see the age check.")) {
+    fail("Homepage is missing the noscript 21+ notice");
+  }
   if (!photosPage.includes(esc(potw.photographer)) || !photosPage.includes(esc(potw.license))) fail("Photo credit is missing");
   if (!fs.existsSync(path.join(outDir, potw.image))) fail("Picture of the Week image was not published");
 
