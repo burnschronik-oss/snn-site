@@ -27,6 +27,7 @@ const ALLOWED_SCRIPTS = new Set([
   "https://static.cloudflareinsights.com/beacon.min.js",
   "https://thestonerpost.kit.com/c23446c882/index.js",
 ]);
+const SHOP_GUIDE_URL = "https://thestonerpost.kit.com/fade8d8d9a";
 const SCHEDULES = {
   daily: {
     taglineHtml: "A new edition every day by 8 AM Pacific. <em>Mellow delivery.</em>",
@@ -1637,6 +1638,7 @@ function renderSignup(prefix, size) {
     <h2>${title}</h2>
     <p>${size === "home" ? "The day's stories, when there's something worth opening." : "One email. No account."}</p>
     ${KIT_SIGNUP}
+    <p class="signup-guide">New: <a href="${esc(SHOP_GUIDE_URL)}" rel="noopener" target="_blank">free guide to 31 licensed shops near Temecula</a></p>
     <p class="signup-note">21+ only. Unsubscribe anytime. <a href="${privacy}">See our Privacy page.</a></p>
   </aside>`;
 }
@@ -2247,6 +2249,20 @@ function renderMediaKit(prefix) {
   </article></main>`;
 }
 
+function renderGuide(prefix) {
+  const url = esc(SHOP_GUIDE_URL);
+  return `<main id="top" class="wrap"><article class="column">
+    <h2>Licensed shops near Temecula</h2>
+    <p class="dek">A free guide from The Stoner Post. Adults 21+ only.</p>
+    <p>Temecula does not have a licensed cannabis retail shop of its own. This free PDF lists 31 state-licensed shops in nearby cities, with addresses, websites, and California license numbers. Licenses were checked on the <a href="https://search.cannabis.ca.gov/" rel="noopener" target="_blank">California DCC License Search</a> on December 4, 2026. Re-check before you go.</p>
+    <p>The shops are in Wildomar, Lake Elsinore, Canyon Lake, Winchester, Hemet, San Jacinto, Vista, Moreno Valley, and Riverside.</p>
+    <p>The guide is not sponsored. The Stoner Post buys at licensed shops. It does not list hours, deals, or prices, and it is not medical advice.</p>
+    <p>Confirm you are 21 or older and sign up for the newsletter to download the PDF.</p>
+    <p><a class="btn" href="${url}" rel="noopener" target="_blank">Get the free guide</a></p>
+    ${shareLink(prefix, "/guide/", "Licensed shops near Temecula")}
+  </article></main>`;
+}
+
 function renderPrivacy(prefix) {
   return `<main id="top" class="wrap"><article class="column">
     <h2>Privacy</h2>
@@ -2549,6 +2565,7 @@ function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], s
     ["/about/", latest],
     ["/media-kit/", latest],
     ["/privacy/", latest],
+    ["/guide/", latest],
   ];
   for (const edition of editions) entries.push([`/editions/${edition.date}/`, edition.date]);
   for (const article of culture) entries.push([article.path, article.date]);
@@ -2689,6 +2706,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   writeSection("about", "About The Stoner Post", "The Stoner Post is a daily 21+ cannabis magazine from BurnsChronik Studios in Temecula, California. Sean Burns is editor-in-chief.", renderAbout(sectionPrefix));
   writeSection("media-kit", "The Stoner Post Media Kit", "For event organizers, PR teams, and brands. Audience stats available on request.", renderMediaKit(sectionPrefix));
   writeSection("privacy", "The Stoner Post Privacy", "How The Stoner Post handles visits, photo and grow submissions, a future newsletter, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
+  writeSection("guide", "Licensed shops near Temecula", "A free guide to 31 state-licensed cannabis shops near Temecula. Licenses checked December 4, 2026. Adults 21+.", renderGuide(sectionPrefix));
   for (const article of [...culture, ...grow]) {
     const folder = article.path.startsWith("/grow/") ? "grow" : "culture";
     const sectionName = folder === "grow" ? "The Stoner Post Grow" : "The Stoner Post Lifestyle & Culture";
@@ -2816,7 +2834,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
 
   const sitemap = fs.readFileSync(path.join(outDir, "sitemap.xml"), "utf8");
   if (!sitemap.includes("<lastmod>")) fail("sitemap.xml is missing lastmod");
-  for (const loc of ["/about/", "/privacy/", "/recipes/", "/strains/", "/news/", `/editions/${editions[0].date}/`]) {
+  for (const loc of ["/about/", "/privacy/", "/guide/", "/recipes/", "/strains/", "/news/", `/editions/${editions[0].date}/`]) {
     if (!sitemap.includes(`${ORIGIN}${loc}`)) fail(`sitemap.xml is missing ${loc}`);
   }
   const newsMap = fs.readFileSync(path.join(outDir, "news-sitemap.xml"), "utf8");
@@ -2895,6 +2913,14 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if ((home.match(/thestonerpost\.kit\.com\/c23446c882\/index\.js/g) || []).length < 2) {
     fail("Homepage is missing the larger signup and the footer signup");
   }
+  if ((home.match(/thestonerpost\.kit\.com\/fade8d8d9a/g) || []).length < 2) {
+    fail("Homepage is missing the shop guide CTA on the larger signup and the footer signup");
+  }
+  const guide = fs.readFileSync(path.join(outDir, "guide", "index.html"), "utf8");
+  if (!guide.includes(SHOP_GUIDE_URL)) fail("Guide page is missing the Kit download link");
+  if (!guide.includes("Adults 21+ only")) fail("Guide page is missing the 21+ line");
+  if (!guide.includes("not sponsored")) fail("Guide page is missing the not-sponsored disclosure");
+  if (/http-equiv=["']refresh/i.test(guide) || /location\.(href|replace)\s*[=(][^;]*fade8d8d9a/.test(guide)) fail("Guide page must not auto-redirect to Kit");
   if (!home.includes('href="privacy/"')) fail("Homepage footer is missing the privacy link");
   if (!home.includes("https://x.com/TheStonerPost")) fail("Homepage footer is missing the X follow link");
   if (!home.includes("https://www.facebook.com/profile.php?id=61597035548644")) fail("Homepage footer is missing the Facebook follow link");
