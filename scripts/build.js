@@ -1286,22 +1286,11 @@ function renderPicture(potw, prefix) {
   </section>`;
 }
 
-function renderStrainPlaceholder(strain) {
-  const name = esc(strain.strain);
-  const breeder = esc(strain.breeder);
-  return `<div class="strain-photos"><div class="strain-placeholder" role="img" aria-label="${name}. ${breeder}. A Stoner Post illustration is on the way.">
-      <p class="strain-placeholder-kicker">Strain of the Month</p>
-      <p class="strain-placeholder-name">${name}</p>
-      <p class="strain-placeholder-by">${breeder}</p>
-      <p class="strain-placeholder-note">A house illustration is on the way.</p>
-    </div></div>`;
-}
-
 function renderStrainPhotos(strain, prefix) {
   const photos = Array.isArray(strain.photos) && strain.photos.length
     ? strain.photos
     : (strain.image ? [{ image: strain.image, alt: strain.alt, width: strain.width, height: strain.height }] : []);
-  if (!photos.length) return renderStrainPlaceholder(strain);
+  if (!photos.length) return "";
   const credit = strain.photoCredit
     ? `<p class="strain-photo-credit">${esc(strain.photoCredit.text)}</p>`
     : "";
@@ -3034,14 +3023,19 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!fs.existsSync(path.join(outDir, "images", "somarosa-mimosa-bag.webp"))) fail("SomaRosa bag photo was not copied into the site");
   if (!fs.existsSync(path.join(outDir, "images", "somarosa-mimosa-label.webp"))) fail("SomaRosa label photo was not copied into the site");
   const strainsPage = fs.readFileSync(path.join(outDir, "strains", "index.html"), "utf8");
-  for (const name of ["dirty-unicorn-buds.webp", "dirty-unicorn-cola.webp", "dirty-unicorn-trichomes.webp", "og-strains-dirty-unicorn.jpg"]) {
-    if (strainsPage.includes(name)) fail(`Strain of the Month still publishes pulled photo ${name}`);
-    if (fs.existsSync(path.join(outDir, "images", name))) fail(`Pulled strain photo ${name} was copied into the site`);
+  for (const name of ["dirty-unicorn-buds.webp", "dirty-unicorn-cola.webp", "dirty-unicorn-trichomes.webp"]) {
+    if (!strainsPage.includes(name)) fail(`Strain of the Month is missing ${name}`);
+    if (!fs.existsSync(path.join(outDir, "images", name))) fail(`Strain photo ${name} was not copied into the site`);
   }
-  if (!strainsPage.includes("strain-placeholder") || !strainsPage.includes("A house illustration is on the way.")) {
-    fail("Strain of the Month is missing the illustration placeholder");
+  if (strainsPage.includes("strain-placeholder") || strainsPage.includes("A house illustration is on the way.")) {
+    fail("Strain of the Month still shows the illustration placeholder");
   }
-  if (strainsPage.includes("used with permission")) fail("Strain of the Month still shows the pulled-photo credit");
+  if (!strainsPage.includes("North Atlantic Seed Co. / Dirty Bird Genetics, used with permission")) {
+    fail("Strain of the Month is missing the plain-text photo credit");
+  }
+  if (strainsPage.includes('class="strain-photo-credit"><a') || strainsPage.includes('class="strain-photo-credit"><a ')) {
+    fail("Strain of the Month photo credit should not be a link");
+  }
   if (strainsPage.includes("northatlanticseed.com") || strainsPage.includes("strain-buy") || strainsPage.includes("See packs at North Atlantic Seed") || strainsPage.includes("Buyable genetics")) {
     fail("Strain of the Month still has a seed-seller link or shopping CTA");
   }
@@ -3070,13 +3064,12 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!fs.existsSync(path.join(outDir, DEFAULT_OG))) fail("Cache-busted default OG image was not published");
   if (!home.includes(`content="${ORIGIN}/${DEFAULT_OG}"`)) fail("Homepage still points og:image at the old default URL");
   if (home.includes(`content="${ORIGIN}/images/og.png"`)) fail("Homepage og:image should use the cache-busted default, not images/og.png");
-  if (strainsPage.includes("og-strains-dirty-unicorn.jpg") || strainsPage.includes(`content="${ORIGIN}/images/og-strains-dirty-unicorn.jpg"`)) {
-    fail("/strains/ still uses the pulled Dirty Unicorn og:image");
-  }
-  if (!strainsPage.includes(`content="${ORIGIN}/${DEFAULT_OG}"`)) fail("/strains/ should fall back to the default og:image");
+  const strainsOg = "images/og-strains-dirty-unicorn.jpg";
+  if (!strainsPage.includes(`content="${ORIGIN}/${strainsOg}"`)) fail("/strains/ is missing its Dirty Unicorn og:image");
   if (!strainsPage.includes('<meta property="og:image:width" content="1200">') || !strainsPage.includes('<meta property="og:image:height" content="630">')) {
     fail("/strains/ is missing og:image width or height");
   }
+  if (!fs.existsSync(path.join(outDir, strainsOg))) fail("Strain OG image was not copied into the site");
   const seedShop = /northatlanticseed\.com|dutch-passion\.(?:us|com)|seedsman\.com|ilovegrowingmarijuana\.com|trueleafmarket\.com|multiversebeans\.com/i;
   for (const file of walk(outDir).filter((item) => item.endsWith(".html") || item.endsWith(".xml"))) {
     const published = fs.readFileSync(file, "utf8");
