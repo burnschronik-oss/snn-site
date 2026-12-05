@@ -2011,7 +2011,7 @@ function renderReviewsIndex(reviews, prefix) {
   return `<main id="top" class="wrap">
     <section class="sec" id="reviews">
       <p class="week">The Weekly Burn · 21+</p>
-      <div class="sec-h"><h2>The Weekly Burn</h2><p>Weekly first-hand reviews by Publisher Sean Burns.</p></div>
+      <div class="sec-h"><h2>The Weekly Burn</h2><p>Weekly first-hand reviews by Publisher &amp; Editor Sean Burns.</p></div>
       <p>Brands, strains, and home-grow plants. Readers and brands can send something in. We do not promise a review or a score. We don't sell cannabis. This is not medical advice.</p>
       <p class="strain-law">Purchased by The Stoner Post or legally grown. Disclosure every time. Licensed California retail only when a shop is involved. Sean has the final say. ${esc(REVIEW_NOTICE)}</p>
       ${shareLink(prefix, "/reviews/", "The Weekly Burn")}
@@ -2214,9 +2214,9 @@ function renderAbout(prefix) {
     <p class="dek">The Stoner Post is a daily cannabis magazine for adults 21 and older, from BurnsChronik Studios in Temecula, California. It launched in December 2026.</p>
     <p>The Stoner Post covers US cannabis news: policy, legalization, business, science, and culture. It also covers licensed dispensary deals in Southern California, munchies, grow tips, culture and lifestyle, and pop culture.</p>
     <h3>Masthead</h3>
-    <p>Sean Burns, Publisher.</p>
+    <p>Sean Burns, Publisher &amp; Editor.</p>
     <h3>On the ground</h3>
-    <p>The Stoner Post shows up. We go to Southern California cannabis events and write about them firsthand: live coverage, interviews with growers, brands, and personalities, taste tests, and hands-on reviews by Publisher Sean Burns. If it is worth the drive, we are there with a notebook, not a press release.</p>
+    <p>The Stoner Post shows up. We go to Southern California cannabis events and write about them firsthand: live coverage, interviews with growers, brands, and personalities, taste tests, and hands-on reviews by Publisher &amp; Editor Sean Burns. If it is worth the drive, we are there with a notebook, not a press release.</p>
     <p>The weekly column is <a href="${esc((prefix || "") + "reviews/")}">The Weekly Burn</a>.</p>
     <h3>Editorial standards</h3>
     <ul>
@@ -2241,7 +2241,7 @@ function renderMediaKit(prefix) {
       <div><dt>Outlet</dt><dd>The Stoner Post</dd></div>
       <div><dt>URL</dt><dd><a href="https://thestonerpost.com">thestonerpost.com</a></dd></div>
       <div><dt>Publisher</dt><dd>BurnsChronik Studios</dd></div>
-      <div><dt>Publisher</dt><dd>Sean Burns, Publisher</dd></div>
+      <div><dt>Publisher &amp; Editor</dt><dd>Sean Burns, Publisher &amp; Editor</dd></div>
       <div><dt>Contact</dt><dd><a href="mailto:sean@thestonerpost.com">sean@thestonerpost.com</a></dd></div>
       <div><dt>Founded</dt><dd>December 2026</dd></div>
       <div><dt>Location</dt><dd>Temecula, CA. Covers Southern California and national cannabis news.</dd></div>
@@ -2336,7 +2336,7 @@ function feedItems(stories, culture, grow, reviews = []) {
       link: `${ORIGIN}${review.path}`,
       date: review.date,
       description: review.dek,
-      author: review.reader_review ? "Reader review, edited by The Stoner Post" : "Sean Burns, Publisher",
+      author: review.reader_review ? "Reader review, edited by The Stoner Post" : "Sean Burns, Publisher & Editor",
     });
   }
   for (const article of [...culture, ...grow]) {
@@ -2502,7 +2502,7 @@ function fullFeedReview(review) {
   const image = feedLeadImage(review.image);
   const who = review.reader_review
     ? `Reader review, edited by The Stoner Post${review.byline ? `. ${review.byline}` : ""}`
-    : (review.byline || "Sean Burns, Publisher");
+    : (review.byline || "Sean Burns, Publisher & Editor");
   const parts = [];
   const figure = feedFigure(image, review.title);
   if (figure) parts.push(figure);
@@ -2694,7 +2694,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
     undefined,
     "../culture/",
   ));
-  writeSection("reviews", "The Weekly Burn", reviews[0] ? clip(reviews[0].dek) : "Weekly first-hand reviews by Publisher Sean Burns. Nothing filed yet.", renderReviewsIndex(reviews, sectionPrefix));
+  writeSection("reviews", "The Weekly Burn", reviews[0] ? clip(reviews[0].dek) : "Weekly first-hand reviews by Publisher & Editor Sean Burns. Nothing filed yet.", renderReviewsIndex(reviews, sectionPrefix));
   for (const review of reviews) {
     const rel = review.path.replace(/^\//, "").replace(/\/$/, "");
     const dir = path.join(outDir, rel);
@@ -2736,7 +2736,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   writeSection("photos", `The Stoner Post Photos · ${potw.title}`, clip(potw.caption), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/photos/", "The Stoner Post Picture of the Week")}${renderPicture(potw, sectionPrefix)}</main>`);
   const growIndex = renderColumnIndex(grow, "grow", "Grow", "Weekly home-grow notes from The Stoner Post Grow Desk. Adults 21+ only. Check your state and local law. California allows adults 21+ to grow up to six plants.", sectionPrefix);
   writeSection("grow", "The Stoner Post Grow", grow[0] ? clip(grow[0].dek) : "Weekly Grow Tips from The Stoner Post Grow Desk for adults 21+. Nothing is filed yet.", growIndex.replace("</main>", `${renderGrowForm()}</main>`));
-  writeSection("about", "About The Stoner Post", "The Stoner Post is a daily 21+ cannabis magazine from BurnsChronik Studios in Temecula, California. Sean Burns is editor-in-chief.", renderAbout(sectionPrefix));
+  writeSection("about", "About The Stoner Post", "The Stoner Post is a daily 21+ cannabis magazine from BurnsChronik Studios in Temecula, California. Sean Burns is Publisher & Editor.", renderAbout(sectionPrefix));
   writeSection("media-kit", "The Stoner Post Media Kit", "For event organizers, PR teams, and brands. Audience stats available on request.", renderMediaKit(sectionPrefix));
   writeSection("privacy", "The Stoner Post Privacy", "How The Stoner Post handles visits, photo and grow submissions, the newsletter, giveaway entries, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
   writeSection("contact", "Contact The Stoner Post", "News tips and corrections go to tips@thestonerpost.com. Business inquiries go to sean@thestonerpost.com. Adults 21+.", renderContact(sectionPrefix));
@@ -3005,6 +3005,10 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (sitemap.includes(`${ORIGIN}/lifestyle/`)) fail("sitemap.xml should not list the redirected /lifestyle/ URL");
   const reviewsPage = fs.readFileSync(path.join(outDir, "reviews", "index.html"), "utf8");
   if (!reviewsPage.includes("The Weekly Burn")) fail("Reviews page is missing the column name");
+  if (!reviewsPage.includes("Weekly first-hand reviews by Publisher &amp; Editor Sean Burns")) {
+    fail("Reviews page is missing the updated Publisher &amp; Editor heading");
+  }
+  if (reviewsPage.includes("by Publisher Sean Burns")) fail("Reviews page still uses the old Publisher title");
   if (!reviewsPage.includes('name="kind" value="review"')) fail("Reviews form is missing kind=review");
   if (reviewsPage.includes('option value="seed">Seed<')) fail("Reviews form still offers a Seed option");
   if (!reviewsPage.includes("Brands, strains, and home-grow plants.")) fail("Reviews page is missing the updated category line");
