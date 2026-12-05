@@ -2350,6 +2350,30 @@ function photoCreditPlain(credit) {
   }).join("; ");
 }
 
+function feedBodyPlain(body) {
+  if (!body) return "";
+  if (typeof body === "string") return plain(body);
+  if (!Array.isArray(body)) return "";
+  return body.map((block) => {
+    if (typeof block === "string") return plain(block);
+    if (block && typeof block.html === "string") return plain(block.html.replace(/<[^>]+>/g, " "));
+    return "";
+  }).filter(Boolean).join(" ");
+}
+
+function feedExcerpt(dek, body) {
+  const dekText = plain(dek || "");
+  const bodyText = feedBodyPlain(body);
+  let text = dekText;
+  if (text.length < 300 && bodyText) {
+    const rest = bodyText.startsWith(dekText) ? bodyText.slice(dekText.length).trim() : bodyText;
+    text = [dekText, rest].filter(Boolean).join(" ");
+  }
+  text = text.replace(/\s+/g, " ").trim();
+  if (text.length > 500) text = `${text.slice(0, 500).replace(/\s+\S*$/, "")}…`;
+  return text || dekText;
+}
+
 function feedLeadImage(image) {
   if (!image || !image.og) return null;
   let length = 0;
@@ -2396,7 +2420,7 @@ function fullFeedStory(story) {
     title: story.headline,
     link: `${ORIGIN}${story.path || storyPath(story)}`,
     date: story.updated || story.date,
-    description: story.dek || String(story.body || "").split("\n")[0],
+    description: feedExcerpt(story.dek, story.body),
     author: "The Stoner Post",
     html: parts.filter(Boolean).join("\n"),
     image,
@@ -2418,7 +2442,7 @@ function fullFeedColumn(article, notice) {
     title: article.title,
     link: `${ORIGIN}${article.path}`,
     date: article.date,
-    description: article.dek,
+    description: feedExcerpt(article.dek, article.body),
     author: article.byline,
     html: parts.filter(Boolean).join("\n"),
     image,
@@ -2447,7 +2471,7 @@ function fullFeedReview(review) {
     title: review.title,
     link: `${ORIGIN}${review.path}`,
     date: review.date,
-    description: review.dek,
+    description: feedExcerpt(review.dek, review.body),
     author: who,
     html: parts.filter(Boolean).join("\n"),
     image,
@@ -2466,8 +2490,10 @@ function fullFeedItems(stories, culture, grow, reviews = []) {
 
 function renderFullFeed(items) {
   const rows = items.map((item) => {
+    const thumbUrl = item.image ? (item.image.heroUrl || item.image.url) : "";
     const media = item.image ? `
       <enclosure url="${xmlEscape(item.image.url)}" length="${item.image.length || 0}" type="${xmlEscape(item.image.type)}"/>
+      <media:thumbnail url="${xmlEscape(thumbUrl)}"${item.image.width ? ` width="${item.image.width}"` : ""}${item.image.height ? ` height="${item.image.height}"` : ""}/>
       <media:content url="${xmlEscape(item.image.url)}" type="${xmlEscape(item.image.type)}" medium="image" width="1200" height="630"${item.image.length ? ` fileSize="${item.image.length}"` : ""}>${item.image.creditText ? `
         <media:credit>${xmlEscape(item.image.creditText)}</media:credit>` : ""}
         <media:description>${xmlEscape(item.image.alt || item.image.caption || "")}</media:description>
@@ -2495,6 +2521,7 @@ function renderFullFeed(items) {
     </image>
     <description>${xmlEscape(SITE.meta)}</description>
     <language>en-us</language>
+    <pubDate>${rfc822(items[0] ? items[0].date : "2026-12-02")}</pubDate>
     <lastBuildDate>${rfc822(items[0] ? items[0].date : "2026-12-02")}</lastBuildDate>
 ${rows}
   </channel>
@@ -2801,7 +2828,8 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   const fullFeed = fs.readFileSync(path.join(outDir, "feed-full.xml"), "utf8");
   if (!fullFeed.includes("<item>") || !fullFeed.includes("<content:encoded>")) fail("feed-full.xml is missing full-text items");
   if (!fullFeed.includes("<dc:creator>") || !fullFeed.includes("<pubDate>") || !fullFeed.includes("<guid")) fail("feed-full.xml is missing byline, date, or guid");
-  if (!fullFeed.includes("media:content") || !fullFeed.includes("<enclosure ")) fail("feed-full.xml is missing lead-image enclosure or media:content");
+  if (!fullFeed.includes("media:content") || !fullFeed.includes("<enclosure ") || !fullFeed.includes("<media:thumbnail")) fail("feed-full.xml is missing lead-image enclosure, media:content, or media:thumbnail");
+  if (!/<channel>[\s\S]*?<pubDate>/.test(fullFeed)) fail("feed-full.xml is missing a channel pubDate");
   if (!fullFeed.includes("Adults 21+")) fail("feed-full.xml is missing the 21+ line");
   if (fullFeed.includes("PLACEHOLDER") || /\bSNN\b/.test(fullFeed) || fullFeed.includes("Stoner News Network")) {
     fail("feed-full.xml includes unpublished copy or retired branding");
