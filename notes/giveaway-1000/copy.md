@@ -16,7 +16,7 @@ The Stoner Post just started a club, and the door is open.
 
 When this newsletter hits 1,000 confirmed subscribers — or on March 31, 2027, at 11:59 p.m. Pacific Time, whichever comes first — we will draw three winners. Each winner gets one prize pack.
 
-Every pack starts with new, unopened rolling accessories from the publisher's own stock: papers, filters or tips, and a roller, plus The Stoner Post stickers. A pack may also include mystery session gear (think trays, grinders, or a lighter or two), Stoner Post swag, and surprise extras from our partners. If we add something, we will say so on the giveaway page before the drawing. There is no cannabis, THC, or seeds in the prize. We don't sell cannabis, and this is not medical advice.
+Every pack starts with new, unopened rolling accessories from the Publisher's own stock: papers, filters or tips, and a roller, plus The Stoner Post stickers. A pack may also include mystery session gear (think trays, grinders, or a lighter or two), Stoner Post swag, and surprise extras from our partners. If we add something, we will say so on the giveaway page before the drawing. There is no cannabis, THC, or seeds in the prize. We don't sell cannabis, and this is not medical advice.
 
 NO PURCHASE OR PAYMENT OF ANY KIND IS NECESSARY TO ENTER OR WIN THIS SWEEPSTAKES.
 
@@ -26,20 +26,22 @@ Don't want the newsletter, or want a backup way in? Email tips@thestonerpost.com
 
 Official Rules, including how we pick winners (a random drawing within seven days of close), the seven-day claim window, and the approximate retail value cap of $99 per pack, are at:
 
-https://thestonerpost.com/giveaway/
+https://thestonerpost.com/giveaway/rules/
+
+Enter at https://thestonerpost.com/giveaway/
 
 Void where prohibited. Odds depend on the number of eligible entries received. Sponsor is BurnsChronik Studios, Temecula, California, publisher of The Stoner Post.
 
 Adults 21+ only. Unsubscribe anytime.
 
-## X post 1 — announcement (251 characters, counting the full URL)
+## X post 1 — announcement (254 characters, counting the full URL)
 
 Do not post until Sean approves and the page is live. For @TheStonerPost. Not sponsored by X.
 
 ```
 21+ US only. No purchase necessary.
 
-The 1,000 Club is open. Hit 1,000 newsletter signups (or March 31, 2027) and we draw three winners.
+The 1,000 Club is open. Hit 1,000 confirmed subscribers (or March 31, 2027) and we draw three winners.
 
 Enter or read the official rules:
 https://thestonerpost.com/giveaway/
@@ -70,7 +72,7 @@ When The Stoner Post newsletter hits 1,000 confirmed subscribers — or on March
 
 No purchase necessary. 21+ legal US residents only. Void where prohibited.
 
-Enter at the link in our bio (thestonerpost.com/giveaway), or email tips@thestonerpost.com with the subject line "The Stoner Post 1,000 Club Giveaway Entry." Official Rules are on that page. Odds depend on the number of entries. Approximate retail value will not exceed $99 a pack.
+Enter at the link in our bio (thestonerpost.com/giveaway), or email tips@thestonerpost.com with the subject line "The Stoner Post 1,000 Club Giveaway Entry." Official Rules are at thestonerpost.com/giveaway/rules. Odds depend on the number of entries. Approximate retail value will not exceed $99 a pack.
 
 We don't sell cannabis. This is not medical advice. Not sponsored by Instagram or Meta.
 

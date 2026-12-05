@@ -14,7 +14,7 @@ The Stoner Post 1,000 Club Giveaway (the "Sweepstakes") is a random-drawing swee
 
 ### 1. Sponsor
 
-The Sweepstakes is sponsored by BurnsChronik Studios, Temecula, California ("Sponsor"), publisher of The Stoner Post, a daily online cannabis magazine for adults 21 and older. The Stoner Post does not sell cannabis. This Sweepstakes is not co-sponsored by any licensed cannabis retailer, and it is not sponsored, endorsed, or administered by Kit, X (Twitter), Instagram, Facebook, Meta, or any prize maker.
+The Sweepstakes is sponsored by BurnsChronik Studios, Temecula, California ("Sponsor"), publisher of The Stoner Post, a daily online cannabis magazine for adults 21 and older. Sean Burns is the Publisher. The Stoner Post does not sell cannabis. This Sweepstakes is not co-sponsored by any licensed cannabis retailer, and it is not sponsored, endorsed, or administered by Kit, X (Twitter), Instagram, Facebook, Meta, or any prize maker.
 
 Questions about the Sweepstakes: tips@thestonerpost.com.
 

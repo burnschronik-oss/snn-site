@@ -2334,7 +2334,7 @@ function renderGiveaway(prefix) {
     <div class="giveaway-prizes">
       <article>
         <h3>The starter pack</h3>
-        <p>New, unopened rolling accessories from the publisher's own stock: rolling papers, filters or tips, and a roller, plus The Stoner Post stickers.</p>
+        <p>New, unopened rolling accessories from the Publisher's own stock: rolling papers, filters or tips, and a roller, plus The Stoner Post stickers.</p>
       </article>
       <article>
         <h3>What a pack may also include</h3>
@@ -2401,7 +2401,7 @@ function renderGiveawayRules(prefix) {
     <h2>6. Approximate Retail Value</h2>
     <p>The approximate retail value (“ARV”) of each Prize Pack will not exceed $${GIVEAWAY.arvCapUsd} USD. The combined ARV of all three Prize Packs will not exceed $${GIVEAWAY.arvCapUsd * GIVEAWAY.winners} USD.</p>
     <p>That figure is a conservative cap, well under $600 per winner. The starter accessories and stickers alone typically retail for less. If session gear, swag, or partner extras are included, they remain inside this cap. Sponsor will post an itemized ARV for the then-current Prize Pack contents on the Giveaway page before the drawing. If items are added after the Start Date, Sponsor will update the Giveaway page and these Official Rules with a revised ARV (still not to exceed $${GIVEAWAY.arvCapUsd} per Prize Pack) before those items are included.</p>
-    <p>Winners are solely responsible for any taxes or other costs not expressly included. Sponsor will ship each Prize Pack to a street address in the 50 United States or the District of Columbia.</p>
+    <p>Winners are solely responsible for any taxes or other costs not expressly included, including any shipping arranged by Sponsor inside the United States. Sponsor will ship each Prize Pack to a street address in the 50 United States or the District of Columbia.</p>
     <h2>7. Drawing</h2>
     <p>Within seven (7) days after the Entry Period ends, Sponsor will select three (3) potential winners in a random drawing from all eligible entries received during the Entry Period, using a computerized random number generator. Each potential winner may win only one Prize Pack. If fewer than three eligible entries are received, Sponsor will award only as many Prize Packs as there are eligible entries.</p>
     <h2>8. Winner Notification, Verification, and Forfeiture</h2>
