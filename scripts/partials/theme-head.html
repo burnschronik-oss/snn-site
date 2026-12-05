@@ -4,7 +4,6 @@
   var theme = "dark";
   try {
     var stored = localStorage.getItem(key);
-    if (stored !== "light" && stored !== "dark") stored = localStorage.getItem("snn-theme");
     if (stored === "light" || stored === "dark") theme = stored;
     else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) theme = "light";
   } catch (e) {}

@@ -23,5 +23,5 @@ Prefer a real, licensed photo for a story when a good one exists. Keep the illus
 "credit": { "author": "Name", "source": "Wikimedia Commons", "sourceUrl": "https://commons.wikimedia.org/wiki/File:...", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/" }
 ```
 
-   `credit` can be a list (add `subject` to each) when the picture is made from two photos. The page shows "Photo: Author / Wikimedia Commons, CC BY-SA 4.0" under the picture, each part linked.
-4. Add a row to `content/photo-credits.json` (article, file, source URL, author, license, date checked).
+   `credit` can be a list (add `subject` to each) when the picture is made from two photos. The page shows "Photo: Author / Wikimedia Commons, CC BY-SA 4.0 (cropped)" under the picture for CC BY and CC BY-SA files (the license requires a note that the photo was cropped). Public-domain and CC0 credits do not add "(cropped)." Each part is linked.
+4. Add a row to `content/photo-credits.json` (article, file, source URL, author, license, date checked). For brand or product photos, also save the written permission to `notes/photo-permissions/` (that folder is not published).

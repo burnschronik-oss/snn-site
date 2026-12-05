@@ -304,6 +304,45 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "originalDimensions": "3008x2000",
       "checked": "2026-12-04"
+    },
+    {
+      "article": "content/strain-of-the-month.json",
+      "slug": "dirty-unicorn",
+      "file": "assets/images/dirty-unicorn-buds.webp",
+      "commonsFile": null,
+      "sourceUrl": "https://www.northatlanticseed.com/product/dirty-unicorn/",
+      "author": "North Atlantic Seed Co. / Dirty Bird Genetics",
+      "license": "Used with permission",
+      "licenseUrl": null,
+      "hostedDimensions": "997x997",
+      "permission": "notes/photo-permissions/2026-12-04-north-atlantic-seed-dirty-unicorn.md",
+      "checked": "2026-12-04"
+    },
+    {
+      "article": "content/strain-of-the-month.json",
+      "slug": "dirty-unicorn",
+      "file": "assets/images/dirty-unicorn-cola.webp",
+      "commonsFile": null,
+      "sourceUrl": "https://www.northatlanticseed.com/product/dirty-unicorn/",
+      "author": "North Atlantic Seed Co. / Dirty Bird Genetics",
+      "license": "Used with permission",
+      "licenseUrl": null,
+      "hostedDimensions": "1200x1200",
+      "permission": "notes/photo-permissions/2026-12-04-north-atlantic-seed-dirty-unicorn.md",
+      "checked": "2026-12-04"
+    },
+    {
+      "article": "content/strain-of-the-month.json",
+      "slug": "dirty-unicorn",
+      "file": "assets/images/dirty-unicorn-trichomes.webp",
+      "commonsFile": null,
+      "sourceUrl": "https://www.northatlanticseed.com/product/dirty-unicorn/",
+      "author": "North Atlantic Seed Co. / Dirty Bird Genetics",
+      "license": "Used with permission",
+      "licenseUrl": null,
+      "hostedDimensions": "1000x1000",
+      "permission": "notes/photo-permissions/2026-12-04-north-atlantic-seed-dirty-unicorn.md",
+      "checked": "2026-12-04"
     }
   ]
 }
