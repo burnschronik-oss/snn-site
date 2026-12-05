@@ -304,6 +304,18 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "originalDimensions": "3008x2000",
       "checked": "2026-12-04"
+    },
+    {
+      "article": "content/stories/2026-12-05-stein-adult-use.json",
+      "slug": "stein-adult-use",
+      "file": "assets/images/articles/photos/stein-adult-use-hero.webp",
+      "commonsFile": "File:ABC Store, Morganton, NC (49021743922).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ABC_Store,_Morganton,_NC_(49021743922).jpg",
+      "author": "Warren LeMay",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalDimensions": "3358x2517 (cropped to 16:9)",
+      "checked": "2026-12-04"
     }
   ]
 }
