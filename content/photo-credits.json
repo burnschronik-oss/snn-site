@@ -316,7 +316,10 @@
       "licenseUrl": null,
       "hostedDimensions": "997x997",
       "permission": "notes/photo-permissions/2026-12-04-north-atlantic-seed-dirty-unicorn.md",
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "displayed": false,
+      "pulled": "2026-12-04",
+      "pulledReason": "Taken down Dec. 4, 2026, per Legal Review until North Atlantic Seed confirms in writing that it holds or may license the rights, or Dirty Bird Genetics or the photographer confirms directly."
     },
     {
       "article": "content/strain-of-the-month.json",
@@ -329,7 +332,10 @@
       "licenseUrl": null,
       "hostedDimensions": "1200x1200",
       "permission": "notes/photo-permissions/2026-12-04-north-atlantic-seed-dirty-unicorn.md",
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "displayed": false,
+      "pulled": "2026-12-04",
+      "pulledReason": "Taken down Dec. 4, 2026, per Legal Review until North Atlantic Seed confirms in writing that it holds or may license the rights, or Dirty Bird Genetics or the photographer confirms directly."
     },
     {
       "article": "content/strain-of-the-month.json",
@@ -342,7 +348,10 @@
       "licenseUrl": null,
       "hostedDimensions": "1000x1000",
       "permission": "notes/photo-permissions/2026-12-04-north-atlantic-seed-dirty-unicorn.md",
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "displayed": false,
+      "pulled": "2026-12-04",
+      "pulledReason": "Taken down Dec. 4, 2026, per Legal Review until North Atlantic Seed confirms in writing that it holds or may license the rights, or Dirty Bird Genetics or the photographer confirms directly."
     }
   ]
 }

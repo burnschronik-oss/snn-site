@@ -1,6 +1,13 @@
 # Photo permission: Dirty Unicorn (Strain of the Month)
 
-Saved December 4, 2026 (Pacific) from a read-only search of the publisher Gmail account (burnschronik@gmail.com). Written permission was found. These photos stay credited to North Atlantic Seed Co. / Dirty Bird Genetics and are used as a profile, not as a link to a seed seller.
+Saved December 4, 2026 (Pacific) from a read-only search of the publisher Gmail account (burnschronik@gmail.com). Written permission from North Atlantic Seed Co. was found and is quoted below.
+
+## Pulled from the site, December 4, 2026
+
+The three Dirty Unicorn product photos (and the social/OG crop made from that art) were taken down from /strains/ on December 4, 2026, Pacific, per TheStonerPost Legal Review. One of the photos carries the Dirty Bird wordmark. The photos came from North Atlantic Seed's product profile. They stay in the repo under `assets/images/` but are not copied into the published build, and the `content/photo-credits.json` rows are marked `displayed: false`.
+
+They stay down until North Atlantic Seed confirms in writing that it holds or may license the rights, or Dirty Bird Genetics or the photographer confirms directly.
+
 
 Thread subject: Dirty Unicorn Strain of the Month  
 Gmail thread id: 1a242b99696c539b

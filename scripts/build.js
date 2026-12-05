@@ -728,7 +728,8 @@ function loadStrain() {
   only(strain.ownerNote, ["attribution", "text"], `${where}.ownerNote`);
   str(strain.ownerNote, "attribution", `${where}.ownerNote`);
   str(strain.ownerNote, "text", `${where}.ownerNote`);
-  link(strain.source, `${where}.source`);
+  only(strain.source, ["label"], `${where}.source`);
+  str(strain.source, "label", `${where}.source`);
   if (strain.image) validateStrainPhoto(strain, where);
   if (strain.photos !== undefined) {
     if (!Array.isArray(strain.photos) || !strain.photos.length) fail(`${where}.photos must be a non-empty array`);
@@ -737,7 +738,7 @@ function loadStrain() {
   if (strain.photoCredit !== undefined) {
     only(strain.photoCredit, ["text", "href"], `${where}.photoCredit`);
     str(strain.photoCredit, "text", `${where}.photoCredit`);
-    if (!/^https:\/\//.test(strain.photoCredit.href)) fail(`${where}.photoCredit.href must be an https link`);
+    if (strain.photoCredit.href !== undefined) fail(`${where}.photoCredit.href is not allowed; keep the credit as plain text`);
   }
   if (strain.og !== undefined) {
     const at = `${where}.og`;
@@ -907,9 +908,11 @@ function validateColumnSource(source, where) {
     return;
   }
   only(source, ["title", "outlet", "url", "date"], where);
-  httpsUrl(str(source, "url", where), `${where}.url`);
   str(source, "title", where);
   str(source, "outlet", where);
+  if (source.url !== undefined && source.url !== "") {
+    httpsUrl(str(source, "url", where), `${where}.url`);
+  }
   if (source.date === undefined || source.date === "") return;
   parseIso(source.date, `${where}.date`);
 }
@@ -925,7 +928,8 @@ function renderColumnBlock(block) {
 function renderColumnSource(source) {
   if (source.href) return `<li>${extLink(source.href, source.label)}</li>`;
   const when = source.date ? ` · <time datetime="${esc(source.date)}">${esc(formatLong(source.date))}</time>` : "";
-  return `<li>${extLink(source.url, source.title)} — ${esc(source.outlet)}${when}</li>`;
+  const title = source.url ? extLink(source.url, source.title) : esc(source.title);
+  return `<li>${title} — ${esc(source.outlet)}${when}</li>`;
 }
 
 function loadRecipe() {
@@ -1282,13 +1286,24 @@ function renderPicture(potw, prefix) {
   </section>`;
 }
 
+function renderStrainPlaceholder(strain) {
+  const name = esc(strain.strain);
+  const breeder = esc(strain.breeder);
+  return `<div class="strain-photos"><div class="strain-placeholder" role="img" aria-label="${name}. ${breeder}. A Stoner Post illustration is on the way.">
+      <p class="strain-placeholder-kicker">Strain of the Month</p>
+      <p class="strain-placeholder-name">${name}</p>
+      <p class="strain-placeholder-by">${breeder}</p>
+      <p class="strain-placeholder-note">A house illustration is on the way.</p>
+    </div></div>`;
+}
+
 function renderStrainPhotos(strain, prefix) {
   const photos = Array.isArray(strain.photos) && strain.photos.length
     ? strain.photos
     : (strain.image ? [{ image: strain.image, alt: strain.alt, width: strain.width, height: strain.height }] : []);
-  if (!photos.length) return "";
+  if (!photos.length) return renderStrainPlaceholder(strain);
   const credit = strain.photoCredit
-    ? `<p class="strain-photo-credit"><a href="${esc(strain.photoCredit.href)}" rel="noopener" target="_blank">${esc(strain.photoCredit.text)}</a></p>`
+    ? `<p class="strain-photo-credit">${esc(strain.photoCredit.text)}</p>`
     : "";
   const fig = (photo, extraClass, eager) => {
     const load = eager ? ' fetchpriority="high"' : ' loading="lazy"';
@@ -1326,7 +1341,7 @@ function renderStrain(strain, prefix) {
           <p class="who">${esc(strain.ownerNote.attribution)}</p>
           <p>${inline(strain.ownerNote.text)}</p>
         </aside>
-        <p class="strain-source">Source: ${extLink(strain.source.href, strain.source.label)}</p>
+        <p class="strain-source">Source: ${esc(strain.source.label)}</p>
         <p class="strain-law">For adults 21+. Federal rules on cannabis seeds change on Dec. 11, 2026. This is a profile, not an offer to sell seeds or a link to a seller. California allows adults 21+ to grow up to six plants at home.</p>
       </div>
       <dl class="strain-specs">
@@ -3019,15 +3034,19 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!fs.existsSync(path.join(outDir, "images", "somarosa-mimosa-bag.webp"))) fail("SomaRosa bag photo was not copied into the site");
   if (!fs.existsSync(path.join(outDir, "images", "somarosa-mimosa-label.webp"))) fail("SomaRosa label photo was not copied into the site");
   const strainsPage = fs.readFileSync(path.join(outDir, "strains", "index.html"), "utf8");
-  for (const name of ["dirty-unicorn-buds.webp", "dirty-unicorn-cola.webp", "dirty-unicorn-trichomes.webp"]) {
-    if (!strainsPage.includes(name)) fail(`Strain of the Month is missing ${name}`);
-    if (!fs.existsSync(path.join(outDir, "images", name))) fail(`Strain photo ${name} was not copied into the site`);
+  for (const name of ["dirty-unicorn-buds.webp", "dirty-unicorn-cola.webp", "dirty-unicorn-trichomes.webp", "og-strains-dirty-unicorn.jpg"]) {
+    if (strainsPage.includes(name)) fail(`Strain of the Month still publishes pulled photo ${name}`);
+    if (fs.existsSync(path.join(outDir, "images", name))) fail(`Pulled strain photo ${name} was copied into the site`);
   }
-  if (!strainsPage.includes("used with permission")) fail("Strain of the Month is missing the photo credit");
-  if (!strainsPage.includes("https://www.northatlanticseed.com/product/dirty-unicorn/")) fail("Strain of the Month credit is missing the product-page link");
-  if (strainsPage.includes("strain-buy") || strainsPage.includes("See packs at North Atlantic Seed") || strainsPage.includes("Buyable genetics")) {
-    fail("Strain of the Month still has a seed-seller buy link or shopping CTA");
+  if (!strainsPage.includes("strain-placeholder") || !strainsPage.includes("A house illustration is on the way.")) {
+    fail("Strain of the Month is missing the illustration placeholder");
   }
+  if (strainsPage.includes("used with permission")) fail("Strain of the Month still shows the pulled-photo credit");
+  if (strainsPage.includes("northatlanticseed.com") || strainsPage.includes("strain-buy") || strainsPage.includes("See packs at North Atlantic Seed") || strainsPage.includes("Buyable genetics")) {
+    fail("Strain of the Month still has a seed-seller link or shopping CTA");
+  }
+  if (!strainsPage.includes("Source: North Atlantic Seed Co.")) fail("Strain of the Month is missing the plain-text source credit");
+  if (strainsPage.includes('class="strain-source">Source: <a')) fail("Strain of the Month source credit should not be a link");
   if (!strainsPage.includes("We don't link to places that sell seeds.")) fail("Strain of the Month is missing the no-seller line");
   if (!strainsPage.includes("not an offer to sell seeds or a link to a seller")) fail("Strain of the Month is missing the updated 21+ seed law line");
   if (!about.includes("The Weekly Burn")) fail("About page is missing the reviews link");
@@ -3051,15 +3070,18 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!fs.existsSync(path.join(outDir, DEFAULT_OG))) fail("Cache-busted default OG image was not published");
   if (!home.includes(`content="${ORIGIN}/${DEFAULT_OG}"`)) fail("Homepage still points og:image at the old default URL");
   if (home.includes(`content="${ORIGIN}/images/og.png"`)) fail("Homepage og:image should use the cache-busted default, not images/og.png");
-  const strainsOg = "images/og-strains-dirty-unicorn.jpg";
-  if (!strainsPage.includes(`content="${ORIGIN}/${strainsOg}"`)) fail("/strains/ is missing its Dirty Unicorn og:image");
+  if (strainsPage.includes("og-strains-dirty-unicorn.jpg") || strainsPage.includes(`content="${ORIGIN}/images/og-strains-dirty-unicorn.jpg"`)) {
+    fail("/strains/ still uses the pulled Dirty Unicorn og:image");
+  }
+  if (!strainsPage.includes(`content="${ORIGIN}/${DEFAULT_OG}"`)) fail("/strains/ should fall back to the default og:image");
   if (!strainsPage.includes('<meta property="og:image:width" content="1200">') || !strainsPage.includes('<meta property="og:image:height" content="630">')) {
     fail("/strains/ is missing og:image width or height");
   }
-  if (!fs.existsSync(path.join(outDir, strainsOg))) fail("Strain OG image was not copied into the site");
+  const seedShop = /northatlanticseed\.com|dutch-passion\.(?:us|com)|seedsman\.com|ilovegrowingmarijuana\.com|trueleafmarket\.com|multiversebeans\.com/i;
   for (const file of walk(outDir).filter((item) => item.endsWith(".html") || item.endsWith(".xml"))) {
     const published = fs.readFileSync(file, "utf8");
     if (published.includes("Stoner News Network")) fail(`${path.relative(outDir, file)} still contains Stoner News Network`);
+    if (seedShop.test(published)) fail(`${path.relative(outDir, file)} still links to a seed shop`);
   }
   for (const name of ["favicon.svg", "favicon.ico", "apple-touch-icon.png", "site.webmanifest", "images/wordmark-compact-on-dark.svg", "images/wordmark-compact-on-light.svg"]) {
     if (!fs.existsSync(path.join(outDir, name))) fail(`${name} was not published`);
