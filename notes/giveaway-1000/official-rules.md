@@ -1,7 +1,7 @@
 # Official Rules
 ## The Stoner Post 1,000 Club Giveaway
 
-Launch draft, not live until posted at https://thestonerpost.com/giveaway/rules/ and merged to main after Legal review and Sean's OK. This document is not legal advice.
+Launch draft. Legal must-fixes from the Dec 4, 2026 review are in. Pack contents and ARV, and the Start Date and time, are still placeholders: do not merge to main until those are filled with real values and a California attorney has reviewed the final rules. This document is not legal advice.
 
 Sponsor: BurnsChronik Studios, Temecula, California, publisher of The Stoner Post. Sean Burns is the Publisher. No street address is published.
 
@@ -14,7 +14,7 @@ The Stoner Post 1,000 Club Giveaway (the "Sweepstakes") is a random-drawing swee
 
 ### 1. Sponsor
 
-The Sweepstakes is sponsored by BurnsChronik Studios, Temecula, California ("Sponsor"), publisher of The Stoner Post, a daily online cannabis magazine for adults 21 and older. Sean Burns is the Publisher. The Stoner Post does not sell cannabis. This Sweepstakes is not co-sponsored by any licensed cannabis retailer, and it is not sponsored, endorsed, or administered by Kit, X (Twitter), Instagram, Facebook, Meta, or any prize maker.
+The Sweepstakes is sponsored by BurnsChronik Studios, Temecula, California ("Sponsor"), publisher of The Stoner Post, a daily online cannabis magazine for adults 21 and older. Sean Burns is the Publisher. The Stoner Post does not sell cannabis. This Sweepstakes is not co-sponsored by any licensed cannabis retailer, and it is not sponsored, endorsed, or administered by Kit, X (Twitter), Instagram, Facebook, Meta, or any prize maker. No prize or prize item is provided or sponsored by a licensed cannabis business.
 
 Questions about the Sweepstakes: tips@thestonerpost.com.
 
@@ -28,48 +28,40 @@ The Sweepstakes is not open to residents of U.S. territories or of any jurisdict
 
 ### 3. Entry Period
 
-The Entry Period opens on December 4, 2026, Pacific Time (the "Start Date"), when these Official Rules are first posted at https://thestonerpost.com/giveaway/.
+The Entry Period begins on [DATE] at [TIME] a.m./p.m. Pacific Time, when these Official Rules are posted at https://thestonerpost.com/giveaway/.
 
 The Entry Period closes at the earlier of:
 
-1. the date and time The Stoner Post newsletter reaches 1,000 confirmed subscribers, as determined by Sponsor from its newsletter provider (Kit); or
+1. the moment the number of confirmed subscribers of The Stoner Post newsletter in Kit first reaches 1,000 (the "Milestone"). A "confirmed subscriber" is a person who has completed Kit's email confirmation (double opt-in). The count includes all confirmed subscribers, whether or not they entered, and is not reduced by later unsubscribes. Sponsor's Kit records are final; or
 2. March 31, 2027, at 11:59 p.m. Pacific Time.
 
-Sponsor will post the actual close date and time on https://thestonerpost.com/giveaway/ when the Entry Period ends. Entries received after the close are void. All times are America/Los_Angeles (Pacific Time).
+Sponsor will post the actual close date and time on the Giveaway page within 24 hours. Entries emailed under Method B count as received if the time stamp on Sponsor's email system is before the close.
 
-If launch slips past midnight Pacific Time on December 4, 2026, update the Start Date to December 5, 2026 before merge.
+Method B entries do not count toward the 1,000 confirmed subscribers.
+
+Entries received after the close are void. All times are America/Los_Angeles (Pacific Time).
 
 ### 4. How to Enter
 
-There are two ways to enter. Both have equal odds. Limit one (1) entry per person, regardless of method. Duplicate entries will be disqualified or reduced to a single entry, at Sponsor's discretion. Use of multiple emails, aliases, or automated systems to obtain more than one entry is prohibited.
+There are two ways to enter. Both have equal odds.
 
-**Method A — Giveaway signup (free).** During the Entry Period, visit https://thestonerpost.com/giveaway/, confirm you are 21 or older, and complete the free 1,000 Club signup form with a valid email address. If the form uses email confirmation, your entry is not complete until you confirm. A confirmed signup through that Giveaway page form during the Entry Period counts as one entry. The signup is free. You may unsubscribe at any time, and unsubscribing after a confirmed entry does not void that entry.
+**Method A — Newsletter signup (free).** During the Entry Period, go to https://thestonerpost.com/giveaway/, enter a valid email address in the entry form, and confirm your subscription to The Stoner Post newsletter by clicking the link in the confirmation email. By submitting the form you represent that you are 21 or older and a legal resident of the 50 United States or D.C. Your entry is complete when you confirm. Existing subscribers who want to enter must submit the entry form and confirm. Subscribing without using the entry form is not an entry. Unsubscribing after a confirmed entry does not void that entry.
 
-**Method B — Alternate method of entry (free; no newsletter).** You do not have to subscribe. During the Entry Period, send an email to tips@thestonerpost.com with the subject line:
+**Method B — Alternate method of entry (free; no newsletter).** You do not have to subscribe. During the Entry Period, send one email to tips@thestonerpost.com with the subject line "The Stoner Post 1,000 Club Giveaway Entry". In the body, state your full name and the email address you are sending from, and say "I am 21 or older and a legal resident of the 50 United States or D.C." That is a complete entry. A missing or slightly different subject line does not disqualify an entry. An entry counts as received when it reaches Sponsor's email system before the close. Method B entries have exactly the same chance of winning as Method A entries and go into the same drawing. Sponsor will not add you to the newsletter unless you also subscribe under Method A. Sponsor will ask a winner for a mailing address and proof of age, as described in Section 8.
 
-`The Stoner Post 1,000 Club Giveaway Entry`
+Limit one entry per person, regardless of method. If you submit under both methods you are entered once. Use of multiple emails, aliases, or automated systems to obtain more than one entry is prohibited.
 
-In the body, include your full legal name, a valid email address, mailing address (city, state, and ZIP), and date of birth (to confirm you are 21 or older). The email must be received by Sponsor during the Entry Period. That is a complete entry. Sponsor will not add Method B entrants to the newsletter unless they also subscribe under Method A.
-
-There is no mail-in entry and no P.O. box. No purchase, payment, store visit, social follow, like, or repost is required to enter or to win.
+No purchase, payment, store visit, social follow, like, or repost is required to enter or to win. There is no mail-in entry and no P.O. box.
 
 ### 5. Prizes
 
 Three (3) winners will be selected. Each winner will receive one (1) prize pack (a "Prize Pack").
 
-Each Prize Pack includes a starter set of new, unopened rolling accessories from the Publisher's own stock: rolling papers, filters or tips, and a roller, plus The Stoner Post stickers.
+[PACK CONTENTS + ARV PENDING]
 
-A Prize Pack may also include one or more of the following, if Sponsor has them on hand or later announces them on the Giveaway page before the drawing:
+The Prize Pack will contain only rolling papers, filter tips or filters, one (1) rolling machine, and The Stoner Post stickers, in quantities and at an approximate retail value to be stated in these Official Rules before entries open. Total approximate retail value of all prizes will not be more than $297. Sponsor pays shipping to the winner.
 
-- mystery session gear, which may include trays or grinders;
-- Stoner Post swag; and
-- surprise extras from our partners.
-
-Prize Packs include non-fueled items only.
-
-Sponsor may add partner or other items and will announce any addition on https://thestonerpost.com/giveaway/ and, if the addition changes the prize description or approximate retail value, will update these Official Rules before that item is included in a Prize Pack.
-
-Prize Packs will not include cannabis, THC, hemp-derived intoxicants, cannabis seeds, or any other controlled substance. The Stoner Post does not sell cannabis. Nothing in this Sweepstakes is medical advice or a claim about any health effect.
+Prize Packs will not include cannabis, THC, hemp-derived intoxicants, cannabis seeds, or any other controlled substance. The Stoner Post does not sell cannabis. Nothing in this Sweepstakes is medical advice or a claim about any health effect. Prize Packs include non-fueled items only.
 
 Prize items are subject to availability and to shipping and legal restrictions at the winner's address. If an item cannot be awarded or lawfully or safely delivered (including, without limitation, rolling papers or other accessories that cannot be shipped to a particular address), Sponsor may substitute an item of equal or greater value, or omit that item and substitute another item so the Prize Pack as awarded remains within the approximate retail value described below. Colors, brands, and exact product sizes may vary. No brand is promised unless it is later named on the Giveaway page and in an Official Rules update.
 
@@ -77,19 +69,17 @@ Prizes are not transferable, except at Sponsor's sole discretion. No cash altern
 
 ### 6. Approximate Retail Value
 
-The approximate retail value ("ARV") of each Prize Pack is up to $99 USD. The combined ARV of all three Prize Packs is up to $297 USD.
-
-Each Prize Pack is under the $600 federal tax-reporting threshold. If items are added after the Start Date, Sponsor will update the Giveaway page and these Official Rules, and the ARV will remain up to $99 per Prize Pack ($297 total).
+[PACK CONTENTS + ARV PENDING]
 
 Sponsor will pay shipping for each Prize Pack to a street address in the 50 United States or the District of Columbia. Winners are solely responsible for any taxes.
 
 ### 7. Drawing
 
-Within seven (7) days after the Entry Period ends, Sponsor will select three (3) potential winners in a random drawing from all eligible entries received during the Entry Period, using a computerized random number generator. Each potential winner may win only one Prize Pack. If fewer than three eligible entries are received, Sponsor will award only as many Prize Packs as there are eligible entries.
+Within seven (7) days after the Entry Period ends, Sponsor will select three (3) potential winners in a random drawing from all eligible entries received during the Entry Period, using a computerized random number generator. In all cases the drawing will take place no later than April 7, 2027. Sponsor will list the eligible entries, assign each a number, select the winners with a computerized random number generator, and keep the list and the generator output. Each potential winner may win only one Prize Pack. If fewer than three eligible entries are received, Sponsor will award only as many Prize Packs as there are eligible entries.
 
 ### 8. Winner Notification, Verification, and Forfeiture
 
-Sponsor will notify each potential winner by email at the address on the entry, within three (3) days after the drawing. The potential winner must respond within seven (7) days of the notification, complete any affidavit of eligibility and liability/publicity release Sponsor reasonably requires (except where prohibited), and provide a government-issued photo ID showing that the potential winner is 21 or older, plus a shipping address in the 50 United States or the District of Columbia.
+Sponsor will notify each potential winner by email at the address on the entry, within three (3) days after the drawing. The potential winner must respond within seven (7) days of the notification, complete any affidavit of eligibility and liability/publicity release Sponsor reasonably requires (except where prohibited), and provide a government-issued photo ID showing that the potential winner is 21 or older, plus a shipping address in the 50 United States or the District of Columbia. A winner who is not 21 or older, or who cannot show it, forfeits the prize.
 
 If a potential winner cannot be contacted, fails to respond within seven (7) days, fails age or eligibility verification, declines the prize, or is otherwise disqualified, the prize is forfeited and Sponsor may draw an alternate from the remaining eligible entries, following the same process. Sponsor is not responsible for entries or notification emails that are lost, late, misdirected, filtered, or not received.
 
@@ -102,6 +92,8 @@ Odds of winning depend on the number of eligible entries received. Sponsor does 
 Information collected from Method A entrants is used to administer the Sweepstakes and to send The Stoner Post newsletter, as described in The Stoner Post Privacy page at https://thestonerpost.com/privacy/. Kit (kit.com) processes newsletter signups; see Kit's privacy policy at https://kit.com/privacy. You may unsubscribe from the newsletter at any time.
 
 Information collected from Method B entrants is used only to administer the Sweepstakes (including eligibility, the drawing, winner notification, and prize delivery), unless the person also subscribes under Method A. Sponsor does not sell the list and does not buy or scrape lists.
+
+Sponsor keeps entry information until the winners' prizes are delivered and for 12 months after the Entry Period ends, then deletes it, except newsletter subscribers' emails, which are kept until they unsubscribe. A winner's government-issued ID is viewed to confirm age and is not kept after verification. Sponsor does not sell or share entrants' personal information.
 
 ### 11. Publicity
 
@@ -118,6 +110,8 @@ Sponsor is not responsible for typographical or other errors in these Official R
 ### 13. Limitation of Liability
 
 By entering, each entrant agrees, to the fullest extent permitted by law, to release and hold harmless Sponsor, The Stoner Post, their owners, and their contractors from any claim or damages arising out of participation in the Sweepstakes or the acceptance, use, or misuse of a prize. Some jurisdictions do not allow certain limitations, so some of the above may not apply. This release does not waive claims that cannot be waived under applicable law, including liability for gross negligence or willful misconduct where that waiver is prohibited.
+
+Each entrant also releases Instagram, Facebook, Meta, X and Kit, and their affiliates, from any claim arising out of this Sweepstakes.
 
 ### 14. Winner List
 

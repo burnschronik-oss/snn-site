@@ -601,7 +601,7 @@ html[data-theme="dark"] .column .hero img{background:var(--ink);box-shadow:none}
 .giveaway-rules h1{font:800 clamp(36px,5vw,58px)/0.95 var(--disp);margin:8px 0 10px}
 .giveaway-rules h2{font:800 26px/1.1 var(--disp);margin:28px 0 8px}
 .giveaway-rules .lede{font-size:18px}
-.giveaway-rules .rules-npn{font:800 26px/1.35 var(--disp);text-transform:uppercase;color:var(--red-text);letter-spacing:.03em;margin:18px 0}
+.giveaway-rules .rules-npn{font:800 clamp(36px,5vw,58px)/1.15 var(--disp);text-transform:uppercase;color:var(--red-text);letter-spacing:.03em;margin:18px 0}
 .giveaway-rules ol.rules{margin:0 0 16px;padding-left:1.3em}
 .giveaway-rules ol.rules > li{margin:0 0 18px}
 .giveaway-rules ol.rules > li > p{margin:0 0 10px}

@@ -42,8 +42,9 @@ const GIVEAWAY = {
   goal: 1000,
   winners: 3,
   arvCapUsd: 99,
-  startDateDisplay: "December 4, 2026",
+  startDateDisplay: "[DATE] at [TIME] a.m./p.m. Pacific Time",
   closeDeadlineDisplay: "March 31, 2027, 11:59 p.m. Pacific Time",
+  drawingDeadlineDisplay: "April 7, 2027",
   amoeEmail: "tips@thestonerpost.com",
   amoeSubject: "The Stoner Post 1,000 Club Giveaway Entry",
 };
@@ -2303,6 +2304,7 @@ function renderPrivacy(prefix) {
     <p>If you send a pitch from the Reviews page, that form is emailed to The Stoner Post. A person reads it. A photo is optional. There are no accounts, and sending one is not a promise of a review or a score.</p>
     <h3>Newsletter</h3>
     <p>Signups are handled by Kit (kit.com), which stores your email to send the newsletter. Read <a href="https://kit.com/privacy" rel="noopener" target="_blank">Kit's privacy policy</a>. You can unsubscribe from any email.</p>
+    <p>Sponsor keeps entry information until the winners' prizes are delivered and for 12 months after the Entry Period ends, then deletes it, except newsletter subscribers' emails, which are kept until they unsubscribe. A winner's government-issued ID is viewed to confirm age and is not kept after verification. Sponsor does not sell or share entrants' personal information.</p>
     <h3>Ads</h3>
     <p>The Stoner Post shows house ads for games and apps from BurnsChronik Studios, the publisher of this site. Those are ordinary links to the studio site or an official store page. They do not use tracking pixels, cookies, or third-party ad code.</p>
     <p>Ads may show later through the Mantis Ad Network. Mantis ads are not on the site now. This section will be updated before any Mantis ads go live.</p>
@@ -2332,7 +2334,7 @@ function renderGiveawayProgress() {
   if (!GIVEAWAY.countKnown) {
     return `<div class="giveaway-progress" aria-label="Giveaway milestone">
       <p class="count">Unlocks at 1,000 confirmed subscribers</p>
-      <p class="note">Entries close when we hit 1,000 confirmed subscribers or on ${close}, whichever comes first.</p>
+      <p class="note">A confirmed subscriber is a person who has completed Kit's email confirmation (double opt-in). The count includes all confirmed subscribers, whether or not they entered, and is not reduced by later unsubscribes. Entries close at that milestone or on ${close}, whichever comes first. We will post the actual close date and time here within 24 hours.</p>
     </div>`;
   }
   const pct = giveawayProgressPct();
@@ -2354,24 +2356,17 @@ function renderGiveaway(prefix) {
   return `<main id="top" class="wrap giveaway">
     <p class="kicker">The 1,000 Club · Adults 21+ · No purchase necessary</p>
     <h1>The 1,000 Club</h1>
-    <p class="dek">When The Stoner Post newsletter hits 1,000 confirmed subscribers — or on March 31, 2027, whichever comes first — we draw three winners. Each one gets a prize pack. You can enter by subscribing, or by email without joining the list.</p>
+    <p class="dek">When The Stoner Post newsletter first reaches 1,000 confirmed subscribers — or on March 31, 2027, whichever comes first — we draw three winners, no later than April 7, 2027. Each one gets a prize pack. You can enter by confirming a newsletter signup on this page, or by email without joining the list.</p>
     <p class="giveaway-cta"><a class="btn" href="#enter">Subscribe to enter</a> <a class="btn alt" href="${rules}">Official Rules</a></p>
     <figure class="hero giveaway-hero"><img src="${esc((prefix || "") + GIVEAWAY_ART.hero1280)}" srcset="${esc((prefix || "") + GIVEAWAY_ART.hero640)} 640w, ${esc((prefix || "") + GIVEAWAY_ART.hero1280)} 1280w" sizes="(max-width: 760px) 100vw, 720px" alt="${esc(GIVEAWAY_ART.alt)}" width="1280" height="720" fetchpriority="high" decoding="async"></figure>
     ${renderGiveawayProgress()}
     <h2>What's in a pack</h2>
-    <p>Three winners. Each winner receives one prize pack. Approximate retail value is up to $99 a pack; $297 total.</p>
+    <p><strong>[PACK CONTENTS + ARV PENDING]</strong></p>
+    <p>Three winners. Each winner receives one prize pack. A pack will contain only rolling papers, filter tips or filters, one rolling machine, and The Stoner Post stickers, in quantities and at an approximate retail value to be posted here and in the Official Rules before entries open. Total approximate retail value of all prizes will not be more than $297. Sponsor pays shipping to the winner.</p>
     <div class="giveaway-prizes">
-      <article>
-        <h3>The starter pack</h3>
-        <p>New, unopened rolling accessories from the Publisher's own stock: rolling papers, filters or tips, and a roller, plus The Stoner Post stickers.</p>
-      </article>
-      <article>
-        <h3>What a pack may also include</h3>
-        <p>A pack may also include mystery session gear (think trays or grinders), Stoner Post swag, and surprise extras from our partners. We will announce anything we add before the drawing. Prize packs include non-fueled items only.</p>
-      </article>
       <article class="giveaway-slot">
-        <h3>More prizes dropping</h3>
-        <p>If a partner chips in, or we add an item from our own stock, we will name it here and update the Official Rules and the approximate retail value before it goes in a pack. Nothing is listed in this slot yet.</p>
+        <h3>Pack contents and value</h3>
+        <p>The exact items, counts, and approximate retail value are not final. They will be listed here before the giveaway opens. Only rolling papers, filter tips or filters, a rolling machine, and stickers will be in a pack.</p>
       </article>
     </div>
     <p>There is no cannabis, THC, hemp-derived intoxicant, or seed in the prize. The Stoner Post does not sell cannabis. This is not medical advice.</p>
@@ -2380,13 +2375,13 @@ function renderGiveaway(prefix) {
     <p>Legal residents of the 50 United States and the District of Columbia, 21 or older. Limit one entry per person. Void where prohibited. Odds depend on the number of eligible entries received.</p>
     <aside class="signup signup-home" id="enter" aria-label="Newsletter signup">
       <h2>Subscribe to enter</h2>
-      <p>Confirm you are 21 or older and enter your email below. This form is for the 1,000 Club only. If we send a confirmation email, your entry is complete when you confirm it.</p>
+      <p>Enter a valid email below and confirm your subscription by clicking the link in the confirmation email. This form is for the 1,000 Club. Your entry is complete when you confirm. By submitting the form you represent that you are 21 or older and a legal resident of the 50 United States or D.C.</p>
       ${GIVEAWAY_KIT_SIGNUP}
       <p class="signup-note">By subscribing you confirm you are 21+. Unsubscribe anytime. <a href="${privacy}">See our Privacy page.</a></p>
     </aside>
     <h2>Or enter without the newsletter</h2>
-    <p>Email <a href="${esc(mailto)}">${mail}</a> with the subject line “${esc(GIVEAWAY.amoeSubject)}” and your full name, email, mailing address, and date of birth. That is a complete entry if we receive it before entries close. We will not add you to the newsletter unless you also subscribe.</p>
-    <p><a href="${rules}">Read the Official Rules</a> for the drawing (within seven days of close), the seven-day claim window, and how we verify age.</p>
+    <p>You do not have to subscribe. Send one email to <a href="${esc(mailto)}">${mail}</a> with the subject line “${esc(GIVEAWAY.amoeSubject)}”. In the body, state your full name and the email address you are sending from, and say “I am 21 or older and a legal resident of the 50 United States or D.C.” That is a complete entry. A missing or slightly different subject line does not disqualify an entry. We will not add you to the newsletter unless you also subscribe.</p>
+    <p><a href="${rules}">Read the Official Rules</a> for the drawing (within seven days of close, and no later than April 7, 2027), the seven-day claim window, and how we verify age.</p>
     <p class="fineprint">Sponsor: BurnsChronik Studios, Temecula, California, publisher of The Stoner Post. Sean Burns is the Publisher. Not sponsored by Kit, X, Instagram, Facebook, or Meta. Official Rules apply.</p>
     ${shareLink(prefix, "/giveaway/", "The 1,000 Club")}
   </main>`;
@@ -2409,39 +2404,46 @@ function renderGiveawayRules(prefix) {
     <p class="rules-npn">NO PURCHASE OR PAYMENT OF ANY KIND IS NECESSARY TO ENTER OR WIN THIS SWEEPSTAKES. A PURCHASE OR PAYMENT WILL NOT INCREASE YOUR CHANCES OF WINNING. VOID WHERE PROHIBITED.</p>
     <p>The Stoner Post 1,000 Club Giveaway (the “Sweepstakes”) is a random-drawing sweepstakes. It is not a lottery, raffle, or contest of skill. A short summary on the <a href="${page}">Giveaway page</a> does not replace these Official Rules.</p>
     <h2>1. Sponsor</h2>
-    <p>The Sweepstakes is sponsored by BurnsChronik Studios, Temecula, California (“Sponsor”), publisher of The Stoner Post, a daily online cannabis magazine for adults 21 and older. Sean Burns is the Publisher. The Stoner Post does not sell cannabis. This Sweepstakes is not co-sponsored by any licensed cannabis retailer, and it is not sponsored, endorsed, or administered by Kit, X (Twitter), Instagram, Facebook, Meta, or any prize maker. Questions: <a href="mailto:${mail}">${mail}</a>.</p>
+    <p>The Sweepstakes is sponsored by BurnsChronik Studios, Temecula, California (“Sponsor”), publisher of The Stoner Post, a daily online cannabis magazine for adults 21 and older. Sean Burns is the Publisher. The Stoner Post does not sell cannabis. This Sweepstakes is not co-sponsored by any licensed cannabis retailer, and it is not sponsored, endorsed, or administered by Kit, X (Twitter), Instagram, Facebook, Meta, or any prize maker. No prize or prize item is provided or sponsored by a licensed cannabis business. Questions: <a href="mailto:${mail}">${mail}</a>.</p>
     <h2>2. Eligibility</h2>
     <p>The Sweepstakes is open only to legal residents of the 50 United States and the District of Columbia who are 21 years of age or older at the time of entry. Void where prohibited or restricted by law. Employees, officers, and contractors of Sponsor, and members of their immediate families (spouse, parents, children, and siblings) and household members, are not eligible. The Sweepstakes is not open to residents of U.S. territories or of any jurisdiction where a prize in this Sweepstakes cannot lawfully be awarded or delivered.</p>
     <h2>3. Entry Period</h2>
-    <p>The Entry Period opens on ${esc(GIVEAWAY.startDateDisplay)}, Pacific Time (the “Start Date”), when these Official Rules are first posted at <a href="${page}">https://thestonerpost.com/giveaway/</a>.</p>
-    <p>The Entry Period closes at the earlier of: (a) the date and time The Stoner Post newsletter reaches 1,000 confirmed subscribers, as determined by Sponsor from its newsletter provider (Kit); or (b) ${esc(GIVEAWAY.closeDeadlineDisplay)}. Sponsor will post the actual close date and time on the <a href="${page}">Giveaway page</a> when the Entry Period ends. Entries received after the close are void. All times are America/Los_Angeles (Pacific Time).</p>
+    <p>The Entry Period begins on ${esc(GIVEAWAY.startDateDisplay)}, when these Official Rules are posted at <a href="${page}">https://thestonerpost.com/giveaway/</a>.</p>
+    <p>The Entry Period closes at the earlier of:</p>
+    <ol>
+      <li>the moment the number of confirmed subscribers of The Stoner Post newsletter in Kit first reaches 1,000 (the “Milestone”). A “confirmed subscriber” is a person who has completed Kit's email confirmation (double opt-in). The count includes all confirmed subscribers, whether or not they entered, and is not reduced by later unsubscribes. Sponsor's Kit records are final; or</li>
+      <li>${esc(GIVEAWAY.closeDeadlineDisplay)}.</li>
+    </ol>
+    <p>Sponsor will post the actual close date and time on the Giveaway page within 24 hours. Entries emailed under Method B count as received if the time stamp on Sponsor's email system is before the close.</p>
+    <p>Method B entries do not count toward the 1,000 confirmed subscribers.</p>
+    <p>Entries received after the close are void. All times are America/Los_Angeles (Pacific Time).</p>
     <h2>4. How to Enter</h2>
-    <p>There are two ways to enter. Both have equal odds. Limit one (1) entry per person, regardless of method. Duplicate entries will be disqualified or reduced to a single entry, at Sponsor's discretion. Use of multiple emails, aliases, or automated systems to obtain more than one entry is prohibited.</p>
-    <p><strong>Method A — Giveaway signup (free).</strong> During the Entry Period, visit the <a href="${page}">Giveaway page</a>, confirm you are 21 or older, and complete the free 1,000 Club signup form with a valid email address. If the form uses email confirmation, your entry is not complete until you confirm. A confirmed signup through that Giveaway page form during the Entry Period counts as one entry. The signup is free. You may unsubscribe at any time, and unsubscribing after a confirmed entry does not void that entry.</p>
-    <p><strong>Method B — Alternate method of entry (free; no newsletter).</strong> You do not have to subscribe. During the Entry Period, send an email to <a href="${esc(mailto)}">${mail}</a> with the subject line “${subject}”. In the body, include your full legal name, a valid email address, mailing address (city, state, and ZIP), and date of birth (to confirm you are 21 or older). The email must be received by Sponsor during the Entry Period. That is a complete entry. Sponsor will not add Method B entrants to the newsletter unless they also subscribe under Method A.</p>
-    <p>No purchase, payment, store visit, social follow, like, or repost is required to enter or to win.</p>
+    <p>There are two ways to enter. Both have equal odds.</p>
+    <p><strong>Method A — Newsletter signup (free).</strong> During the Entry Period, go to <a href="${page}">https://thestonerpost.com/giveaway/</a>, enter a valid email address in the entry form, and confirm your subscription to The Stoner Post newsletter by clicking the link in the confirmation email. By submitting the form you represent that you are 21 or older and a legal resident of the 50 United States or D.C. Your entry is complete when you confirm. Existing subscribers who want to enter must submit the entry form and confirm. Subscribing without using the entry form is not an entry. Unsubscribing after a confirmed entry does not void that entry.</p>
+    <p><strong>Method B — Alternate method of entry (free; no newsletter).</strong> You do not have to subscribe. During the Entry Period, send one email to <a href="${esc(mailto)}">${mail}</a> with the subject line “${subject}”. In the body, state your full name and the email address you are sending from, and say “I am 21 or older and a legal resident of the 50 United States or D.C.” That is a complete entry. A missing or slightly different subject line does not disqualify an entry. An entry counts as received when it reaches Sponsor's email system before the close. Method B entries have exactly the same chance of winning as Method A entries and go into the same drawing. Sponsor will not add you to the newsletter unless you also subscribe under Method A. Sponsor will ask a winner for a mailing address and proof of age, as described in Section 8.</p>
+    <p>Limit one entry per person, regardless of method. If you submit under both methods you are entered once. Use of multiple emails, aliases, or automated systems to obtain more than one entry is prohibited.</p>
+    <p>No purchase, payment, store visit, social follow, like, or repost is required to enter or to win. There is no mail-in entry and no P.O. box.</p>
     <h2>5. Prizes</h2>
     <p>Three (3) winners will be selected. Each winner will receive one (1) prize pack (a “Prize Pack”).</p>
-    <p>Each Prize Pack includes a starter set of new, unopened rolling accessories from the Publisher's own stock: rolling papers, filters or tips, and a roller, plus The Stoner Post stickers.</p>
-    <p>A Prize Pack may also include one or more of the following, if Sponsor has them on hand or later announces them on the Giveaway page before the drawing: mystery session gear, which may include trays or grinders; Stoner Post swag; and surprise extras from our partners. Prize Packs include non-fueled items only.</p>
-    <p>Sponsor may add partner or other items and will announce any addition on the Giveaway page and, if the addition changes the prize description or approximate retail value, will update these Official Rules before that item is included in a Prize Pack.</p>
-    <p>Prize Packs will not include cannabis, THC, hemp-derived intoxicants, cannabis seeds, or any other controlled substance. The Stoner Post does not sell cannabis. Nothing in this Sweepstakes is medical advice or a claim about any health effect.</p>
+    <p><strong>[PACK CONTENTS + ARV PENDING]</strong></p>
+    <p>The Prize Pack will contain only rolling papers, filter tips or filters, one (1) rolling machine, and The Stoner Post stickers, in quantities and at an approximate retail value to be stated in these Official Rules before entries open. Total approximate retail value of all prizes will not be more than $297. Sponsor pays shipping to the winner.</p>
+    <p>Prize Packs will not include cannabis, THC, hemp-derived intoxicants, cannabis seeds, or any other controlled substance. The Stoner Post does not sell cannabis. Nothing in this Sweepstakes is medical advice or a claim about any health effect. Prize Packs include non-fueled items only.</p>
     <p>Prize items are subject to availability and to shipping and legal restrictions at the winner's address. If an item cannot be awarded or lawfully or safely delivered (including, without limitation, rolling papers or other accessories that cannot be shipped to a particular address), Sponsor may substitute an item of equal or greater value, or omit that item and substitute another item so the Prize Pack as awarded remains within the approximate retail value described below. Colors, brands, and exact product sizes may vary. No brand is promised unless it is later named on the Giveaway page and in an Official Rules update.</p>
     <p>Prizes are not transferable, except at Sponsor's sole discretion. No cash alternative is offered, except that Sponsor may substitute a prize of equal or greater value if a listed or announced item becomes unavailable.</p>
     <h2>6. Approximate Retail Value</h2>
-    <p>The approximate retail value (“ARV”) of each Prize Pack is up to $${GIVEAWAY.arvCapUsd} USD. The combined ARV of all three Prize Packs is up to $297 USD.</p>
-    <p>Each Prize Pack is under the $600 federal tax-reporting threshold. If items are added after the Start Date, Sponsor will update the Giveaway page and these Official Rules, and the ARV will remain up to $${GIVEAWAY.arvCapUsd} per Prize Pack ($297 total).</p>
+    <p><strong>[PACK CONTENTS + ARV PENDING]</strong></p>
     <p>Sponsor will pay shipping for each Prize Pack to a street address in the 50 United States or the District of Columbia. Winners are solely responsible for any taxes.</p>
     <h2>7. Drawing</h2>
-    <p>Within seven (7) days after the Entry Period ends, Sponsor will select three (3) potential winners in a random drawing from all eligible entries received during the Entry Period, using a computerized random number generator. Each potential winner may win only one Prize Pack. If fewer than three eligible entries are received, Sponsor will award only as many Prize Packs as there are eligible entries.</p>
+    <p>Within seven (7) days after the Entry Period ends, Sponsor will select three (3) potential winners in a random drawing from all eligible entries received during the Entry Period, using a computerized random number generator. In all cases the drawing will take place no later than ${esc(GIVEAWAY.drawingDeadlineDisplay)}. Sponsor will list the eligible entries, assign each a number, select the winners with a computerized random number generator, and keep the list and the generator output. Each potential winner may win only one Prize Pack. If fewer than three eligible entries are received, Sponsor will award only as many Prize Packs as there are eligible entries.</p>
     <h2>8. Winner Notification, Verification, and Forfeiture</h2>
-    <p>Sponsor will notify each potential winner by email at the address on the entry, within three (3) days after the drawing. The potential winner must respond within seven (7) days of the notification, complete any affidavit of eligibility and liability/publicity release Sponsor reasonably requires (except where prohibited), and provide a government-issued photo ID showing that the potential winner is 21 or older, plus a shipping address in the 50 United States or the District of Columbia.</p>
+    <p>Sponsor will notify each potential winner by email at the address on the entry, within three (3) days after the drawing. The potential winner must respond within seven (7) days of the notification, complete any affidavit of eligibility and liability/publicity release Sponsor reasonably requires (except where prohibited), and provide a government-issued photo ID showing that the potential winner is 21 or older, plus a shipping address in the 50 United States or the District of Columbia. A winner who is not 21 or older, or who cannot show it, forfeits the prize.</p>
     <p>If a potential winner cannot be contacted, fails to respond within seven (7) days, fails age or eligibility verification, declines the prize, or is otherwise disqualified, the prize is forfeited and Sponsor may draw an alternate from the remaining eligible entries, following the same process. Sponsor is not responsible for entries or notification emails that are lost, late, misdirected, filtered, or not received.</p>
     <h2>9. Odds</h2>
     <p>Odds of winning depend on the number of eligible entries received. Sponsor does not control how many people will enter.</p>
     <h2>10. Privacy</h2>
     <p>Information collected from Method A entrants is used to administer the Sweepstakes and to send The Stoner Post newsletter, as described on the <a href="${privacy}">Privacy page</a>. Kit (kit.com) processes newsletter signups; see <a href="https://kit.com/privacy" rel="noopener" target="_blank">Kit's privacy policy</a>. You may unsubscribe from the newsletter at any time.</p>
     <p>Information collected from Method B entrants is used only to administer the Sweepstakes (including eligibility, the drawing, winner notification, and prize delivery), unless the person also subscribes under Method A. Sponsor does not sell the list and does not buy or scrape lists.</p>
+    <p>Sponsor keeps entry information until the winners' prizes are delivered and for 12 months after the Entry Period ends, then deletes it, except newsletter subscribers' emails, which are kept until they unsubscribe. A winner's government-issued ID is viewed to confirm age and is not kept after verification. Sponsor does not sell or share entrants' personal information.</p>
     <h2>11. Publicity</h2>
     <p>Except where prohibited, acceptance of a prize constitutes permission for Sponsor to use the winner's first name, last initial, city, and state, in connection with this Sweepstakes, in any media, without further compensation.</p>
     <h2>12. General Conditions</h2>
@@ -2450,6 +2452,7 @@ function renderGiveawayRules(prefix) {
     <p>Sponsor is not responsible for typographical or other errors in these Official Rules, the Giveaway page, or promotional materials, except that Sponsor will correct material errors openly when it learns of them.</p>
     <h2>13. Limitation of Liability</h2>
     <p>By entering, each entrant agrees, to the fullest extent permitted by law, to release and hold harmless Sponsor, The Stoner Post, their owners, and their contractors from any claim or damages arising out of participation in the Sweepstakes or the acceptance, use, or misuse of a prize. Some jurisdictions do not allow certain limitations, so some of the above may not apply. This release does not waive claims that cannot be waived under applicable law, including liability for gross negligence or willful misconduct where that waiver is prohibited.</p>
+    <p>Each entrant also releases Instagram, Facebook, Meta, X and Kit, and their affiliates, from any claim arising out of this Sweepstakes.</p>
     <h2>14. Winner List</h2>
     <p>To request the winners' first names, last initials, cities, and states, email <a href="mailto:${mail}?subject=${encURI("1,000 Club Giveaway Winner List")}">${mail}</a> with the subject line “1,000 Club Giveaway Winner List” within 60 days after the drawing. Sponsor may also post that information on the <a href="${page}">Giveaway page</a>.</p>
     <h2>15. Governing Law</h2>
@@ -3125,7 +3128,6 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   for (const rel of [GIVEAWAY_ART.hero1280, GIVEAWAY_ART.hero640, GIVEAWAY_ART.og]) {
     if (!fs.existsSync(path.join(outDir, rel))) fail(`Giveaway art ${rel} was not copied into the site`);
   }
-  if (!giveawayPage.includes("More prizes dropping")) fail("Giveaway page is missing the prize-addition slot");
   if (GIVEAWAY.countKnown) {
     if (!giveawayPage.includes("of 1,000") && !giveawayPage.includes("of 1,000".replace(",", "\u00a0"))) fail("Giveaway page is missing the 1,000 progress goal");
     if (GIVEAWAY.confirmedCount !== 0 && !giveawayPage.includes(`${GIVEAWAY.confirmedCount}`)) fail("Giveaway page is missing the manual subscriber count");
@@ -3137,15 +3139,25 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!giveawayPage.includes("By subscribing you confirm you are 21+")) fail("Giveaway page is missing the 21+ confirmation line");
   if (/lighter/i.test(giveawayPage) || /lighter/i.test(giveawayRulesPage)) fail("Giveaway public pages must not mention lighters");
   if (!giveawayRulesPage.includes(GIVEAWAY.startDateDisplay)) fail("Official Rules are missing the Start Date");
-  if (!giveawayPage.includes("up to $99 a pack; $297 total")) fail("Giveaway page is missing the up to $99 / $297 ARV");
-  if (!giveawayRulesPage.includes("up to $") || !giveawayRulesPage.includes("$297")) fail("Official Rules are missing the up to $99 / $297 ARV");
-  if (!giveawayRulesPage.includes("Sponsor will pay shipping")) fail("Official Rules must say Sponsor pays shipping");
+  if (!giveawayRulesPage.includes("[DATE]") || !giveawayRulesPage.includes("[TIME]")) fail("Official Rules must keep the Start Date placeholders until launch time is set");
+  if (!giveawayPage.includes("[PACK CONTENTS + ARV PENDING]") || !giveawayRulesPage.includes("[PACK CONTENTS + ARV PENDING]")) fail("Giveaway pages must keep the pack contents and ARV placeholder until Sean fills them");
+  if (/mystery session gear|trays or grinders|surprise extras/i.test(giveawayPage) || /mystery session gear|trays or grinders|surprise extras/i.test(giveawayRulesPage)) fail("Giveaway pages still mention mystery, trays, grinders, or surprise extras");
+  if (/\$600 federal tax-reporting/.test(giveawayPage) || /\$600 federal tax-reporting/.test(giveawayRulesPage)) fail("Giveaway pages must not include the $600 tax-reporting sentence");
+  if (!giveawayRulesPage.includes("No prize or prize item is provided or sponsored by a licensed cannabis business")) fail("Official Rules are missing the licensee prize line");
+  if (!giveawayRulesPage.includes("A winner who is not 21 or older, or who cannot show it, forfeits the prize.")) fail("Official Rules are missing the age-forfeiture line");
+  if (!giveawayRulesPage.includes("Method B entries do not count toward the 1,000 confirmed subscribers")) fail("Official Rules are missing the Method B count line");
+  if (!giveawayRulesPage.includes("In all cases the drawing will take place no later than April 7, 2027")) fail("Official Rules are missing the April 7, 2027 drawing deadline");
+  if (!giveawayRulesPage.includes("keep the list and the generator output")) fail("Official Rules are missing the documented drawing method");
+  if (!giveawayRulesPage.includes("Each entrant also releases Instagram, Facebook, Meta, X and Kit")) fail("Official Rules are missing the platform release");
+  if (!giveawayRulesPage.includes("Sponsor keeps entry information until the winners' prizes are delivered")) fail("Official Rules are missing the entry-data retention line");
+  if (!privacy.includes("Sponsor keeps entry information until the winners' prizes are delivered")) fail("Privacy page is missing the giveaway data-retention paragraph");
+  if (!giveawayRulesPage.includes("Sponsor will pay shipping") && !giveawayRulesPage.includes("Sponsor pays shipping")) fail("Official Rules must say Sponsor pays shipping");
+  if (!giveawayPage.includes("rolling machine")) fail("Giveaway page should describe a rolling machine, not a tray or grinder");
   if (/winners are solely responsible[\s\S]{0,80}shipping/i.test(giveawayRulesPage)) fail("Official Rules must not say winners pay shipping");
   if (!home.includes("giveaway/") || !home.includes("The 1,000 Club")) fail("Homepage footer is missing the giveaway link");
   if (!giveawayRulesPage.includes("NO PURCHASE OR PAYMENT OF ANY KIND IS NECESSARY") && !giveawayRulesPage.includes("No purchase or payment of any kind is necessary to enter or win this sweepstakes")) fail("Official Rules are missing the no-purchase message");
   if (!giveawayRulesPage.includes(GIVEAWAY.amoeEmail) || !giveawayRulesPage.includes(GIVEAWAY.amoeSubject)) fail("Official Rules are missing the alternate method of entry");
   if (!giveawayRulesPage.includes("March 31, 2027")) fail("Official Rules are missing the close deadline");
-  if (!giveawayRulesPage.includes(`$${GIVEAWAY.arvCapUsd}`)) fail("Official Rules are missing the ARV cap");
   if (!giveawayRulesPage.includes("Three (3) winners") && !giveawayRulesPage.includes("three (3) potential winners")) fail("Official Rules are missing the three-winner drawing");
   if (!giveawayRulesPage.includes("Within seven (7) days after the Entry Period ends")) fail("Official Rules are missing the drawing window");
   for (const [name, html] of [["Giveaway page", giveawayPage], ["Official Rules", giveawayRulesPage]]) {

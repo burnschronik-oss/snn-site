@@ -16,3 +16,5 @@ In `scripts/build.js`, keep `GIVEAWAY.countKnown` false so the page says "Unlock
 ## Confirm-or-drop list (internal)
 
 See `legal-notes.md`. In short, still confirm before launch: exact pack contents; session gear (trays or grinders; non-fueled only); stickers (being designed, not yet ordered); partner extras once they exist; whether to include U.S. territories; Legal review; the Start Date if merge slips to December 5; Sean's publish OK.
+
+This branch is not ready to merge. [PACK CONTENTS + ARV PENDING] and the Start Date [DATE] at [TIME] a.m./p.m. Pacific Time must be filled with real values first.
