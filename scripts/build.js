@@ -20,6 +20,8 @@ const DEFAULT_OG_ALT = "The Stoner Post, a daily 21+ cannabis magazine";
 const TIPS_EMAIL = "tips@thestonerpost.com";
 const INDEXNOW_KEY = "45287135bbe3ad724112e96c57324ee1";
 const BUSINESS_EMAIL = "sean@thestonerpost.com";
+const BUSINESS_PHONE = "(619) 719-1276";
+const BUSINESS_PHONE_TEL = "+16197191276";
 const VISIT_NOTE = "We count visits with Cloudflare Web Analytics, which uses no cookies and doesn't track you across sites.";
 const BEACON = "<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"74684c2eb9364857877c68a96a18c7e2\"}'></script><!-- End Cloudflare Web Analytics -->";
 const KIT_SIGNUP = `<script async data-uid="c23446c882" src="https://thestonerpost.kit.com/c23446c882/index.js"></script>`;
@@ -805,6 +807,14 @@ function xmlEscape(value) {
 
 function jsonLdScript(data) {
   return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>`;
+}
+
+function pressPhoneLink() {
+  return `<a href="tel:${BUSINESS_PHONE_TEL}">${esc(BUSINESS_PHONE)}</a>`;
+}
+
+function businessEmailLink() {
+  return `<a href="mailto:${BUSINESS_EMAIL}">${esc(BUSINESS_EMAIL)}</a>`;
 }
 
 function newsArticleLd({ headline, description, url, date, modified, author, image }) {
@@ -1782,6 +1792,12 @@ function renderEditionPage(edition, ctx) {
           name: "BurnsChronik Studios",
           url: `${ORIGIN}/`,
           email: TIPS_EMAIL,
+          contactPoint: {
+            "@type": "ContactPoint",
+            contactType: "press",
+            email: BUSINESS_EMAIL,
+            telephone: BUSINESS_PHONE_TEL,
+          },
           logo: { "@type": "ImageObject", url: `${ORIGIN}/${DEFAULT_OG}` },
         },
         {
@@ -2219,7 +2235,7 @@ function renderAbout(prefix) {
     <p>Read the full <a href="${esc((prefix || "") + "editorial-policy/")}">Editorial and Ethics Policy</a>. Event organizers and PR teams: see the <a href="${esc((prefix || "") + "media-kit/")}">Press Kit</a>.</p>
     <h3>Contact</h3>
     <p>News tips and corrections: <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a></p>
-    <p>Business and brands: <a href="mailto:sean@thestonerpost.com">sean@thestonerpost.com</a></p>
+    <p>Business and brands: ${businessEmailLink()}. Press line: ${pressPhoneLink()}</p>
     ${shareLink(prefix, "/about/", "About The Stoner Post")}
   </article></main>`;
 }
@@ -2244,7 +2260,7 @@ function renderMediaKit(prefix, data = {}) {
       <div><dt>Outlet</dt><dd>The Stoner Post, <a href="https://thestonerpost.com">thestonerpost.com</a></dd></div>
       <div><dt>Published by</dt><dd>BurnsChronik Studios, Temecula, CA</dd></div>
       <div><dt>Publisher &amp; Editor</dt><dd>Sean Burns</dd></div>
-      <div><dt>Press contact</dt><dd>Sean Burns, <a href="mailto:sean@thestonerpost.com">sean@thestonerpost.com</a></dd></div>
+      <div><dt>Press contact</dt><dd>Sean Burns, ${businessEmailLink()} · Press line: ${pressPhoneLink()}</dd></div>
       <div><dt>Tips and corrections</dt><dd><a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a></dd></div>
       <div><dt>Launched</dt><dd>December 2026</dd></div>
       <div><dt>Frequency</dt><dd>A new edition every day by 8 AM Pacific</dd></div>
@@ -2323,7 +2339,7 @@ function renderEditorialPolicy(prefix) {
       <li>We update stories when the facts change, and we show the date they were updated.</li>
     </ul>
     <h3>Questions</h3>
-    <p>Press and brand questions: <a href="mailto:sean@thestonerpost.com">sean@thestonerpost.com</a>. Tips and corrections: <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a>. See also the <a href="${esc(p + "about/")}">About page</a> and the <a href="${esc(p + "media-kit/")}">Press Kit</a>.</p>
+    <p>Press and brand questions: ${businessEmailLink()}. Press line: ${pressPhoneLink()}. Tips and corrections: <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a>. See also the <a href="${esc(p + "about/")}">About page</a> and the <a href="${esc(p + "media-kit/")}">Press Kit</a>.</p>
     <p class="muted">Last updated December 2026.</p>
     ${shareLink(prefix, "/editorial-policy/", "The Stoner Post Editorial and Ethics Policy")}
   </article></main>`;
@@ -2960,6 +2976,10 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!mediaKit.includes("in person")) fail("Media kit does not say The Stoner Post attends events in person");
   if (!mediaKit.includes("Sean Burns</strong>, Publisher &amp; Editor")) fail("Media kit masthead is missing the Publisher & Editor title");
   if (!mediaKit.includes("mailto:sean@thestonerpost.com") || !mediaKit.includes("mailto:tips@thestonerpost.com")) fail("Media kit is missing the press or tips contact");
+  if (!mediaKit.includes(`tel:${BUSINESS_PHONE_TEL}`) || !mediaKit.includes(BUSINESS_PHONE)) fail("Media kit is missing the press phone number");
+  if (!about.includes(`tel:${BUSINESS_PHONE_TEL}`) || !about.includes(BUSINESS_PHONE)) fail("About page is missing the press phone number");
+  if (!about.includes(`mailto:${BUSINESS_EMAIL}`)) fail("About page is missing the business email");
+  if (!home.includes(BUSINESS_PHONE_TEL) || (!home.includes('"contactType":"press"') && !home.includes('"contactType": "press"'))) fail("Homepage Organization JSON-LD is missing the press contactPoint telephone");
   if (!mediaKit.includes("press/the-stoner-post-media-one-pager.pdf")) fail("Media kit is missing the one-pager link");
   if (!fs.existsSync(path.join(outDir, "press", "the-stoner-post-media-one-pager.pdf"))) fail("Media one-pager PDF was not copied into the build");
   if (!mediaKit.includes("Recent coverage")) fail("Media kit is missing recent coverage");
@@ -2967,6 +2987,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   for (const needle of ["Independence", "16 CFR 255.5", "Corrections", "No medical claims", "buy cannabis products at licensed California shops"]) {
     if (!policyPage.includes(needle)) fail(`Editorial policy page is missing: ${needle}`);
   }
+  if (!policyPage.includes(`tel:${BUSINESS_PHONE_TEL}`) || !policyPage.includes(BUSINESS_PHONE)) fail("Editorial policy is missing the press phone number");
   if (/\bSNN\b|Stoner News Network/.test(mediaKit + policyPage)) fail("Press kit pages must not use the old brand name");
   const privacy = fs.readFileSync(path.join(outDir, "privacy", "index.html"), "utf8");
   if (!privacy.includes("https://kit.com/privacy")) fail("Privacy page is missing Kit's privacy policy");
@@ -3150,7 +3171,7 @@ function assertLocalRefs(outDir, file, text) {
   const refs = [];
   for (const match of text.matchAll(/(?:src|href)="([^"]+)"/g)) refs.push(match[1]);
   for (const ref of refs) {
-    if (/^(https?:|mailto:|#)/.test(ref)) continue;
+    if (/^(https?:|mailto:|tel:|#)/.test(ref)) continue;
     const clean = ref.split("#")[0].split("?")[0];
     if (!clean) continue;
     if (clean.startsWith("/")) {
