@@ -22,10 +22,10 @@ const INDEXNOW_KEY = "45287135bbe3ad724112e96c57324ee1";
 const BUSINESS_EMAIL = "sean@thestonerpost.com";
 const VISIT_NOTE = "We count visits with Cloudflare Web Analytics, which uses no cookies and doesn't track you across sites.";
 const BEACON = "<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"74684c2eb9364857877c68a96a18c7e2\"}'></script><!-- End Cloudflare Web Analytics -->";
-const KIT_SIGNUP = `<script async data-uid="c23446c882" src="https://stoner-news-network.kit.com/c23446c882/index.js"></script>`;
+const KIT_SIGNUP = `<script async data-uid="c23446c882" src="https://thestonerpost.kit.com/c23446c882/index.js"></script>`;
 const ALLOWED_SCRIPTS = new Set([
   "https://static.cloudflareinsights.com/beacon.min.js",
-  "https://stoner-news-network.kit.com/c23446c882/index.js",
+  "https://thestonerpost.kit.com/c23446c882/index.js",
 ]);
 const SCHEDULES = {
   daily: {
@@ -2892,7 +2892,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
       fail(`Published site is missing house-ad art for ${item.id}`);
     }
   }
-  if ((home.match(/stoner-news-network\.kit\.com\/c23446c882\/index\.js/g) || []).length < 2) {
+  if ((home.match(/thestonerpost\.kit\.com\/c23446c882\/index\.js/g) || []).length < 2) {
     fail("Homepage is missing the larger signup and the footer signup");
   }
   if (!home.includes('href="privacy/"')) fail("Homepage footer is missing the privacy link");
