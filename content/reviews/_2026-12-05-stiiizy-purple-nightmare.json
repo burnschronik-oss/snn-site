@@ -3,7 +3,7 @@
   "title": "STIIIZY Purple Nightmare: Not Purple, Not Quite Premium, Still Gets You Stoned",
   "dek": "Publisher Sean Burns tries STIIIZY's black-bag Purple Nightmare from STIIIZY Wildomar. It's fresh and tastes fine, but it isn't purple, it looks kiefed to him, and it didn't hit like its label. His call: only on a killer deal.",
   "byline": "Sean Burns, Publisher",
-  "date": "2026-12-07",
+  "date": "2026-12-05",
   "slug": "stiiizy-purple-nightmare",
   "section": "reviews",
   "column": "The Weekly Burn",
@@ -23,6 +23,7 @@
   },
   "body": [
     "I picked up STIIIZY's black-bag Purple Nightmare, a 3.5-gram hybrid sold as \"Premium Cannabis,\" at [STIIIZY Wildomar](https://www.stiiizy.com/pages/wildomar-dispensary). Black bag, premium label, a name with \"purple\" in it. I walked out expecting a show. Here's what I actually got.",
+    "The bag lists 25.86% total THC (packaged Nov 19, 2026).",
     "Start with the name: the flower isn't purple. Not a streak of it. The buds also look to me like they've been kiefed, because there are hardly any crystals on the outside, and crystals are supposed to be the sparkle. I know some brands, and some people, tend to kief their commercial flower before it's packaged. I don't agree with that. To be clear, that's my read of what's in my hand and my opinion of the practice, not a finding about how STIIIZY handles its flower.",
     "The label lists Total Cannabinoids at 25.98 percent and Total THC at 25.86 percent. As I understand it, kiefing cuts potency, and this one didn't hit like 25 percent to me. That's one person's session, not a lab result, but a number on a bag only means something if the smoke agrees with it, and here it didn't.",
     "The terpenes are okay, even without the crystals. There's a slight fruity flavor. My guess is that comes from the purple side of the family, probably Granddaddy Purple, and I'd guess there's a little myrcene in there. Those are guesses, not label facts. It tastes good, not the best, but it isn't crap and it isn't stale. It's actually somewhat fresh, which you don't always get from prepackaged flower.",
@@ -52,9 +53,25 @@
   "image": {
     "image": "images/articles/stiiizy-purple-nightmare-hero.webp",
     "og": "images/articles/stiiizy-purple-nightmare-og.jpg",
-    "alt": "Illustration of a plain black mylar pouch beside a pile of green cannabis buds and a brass magnifying glass, with violet light and smoke behind them.",
-    "caption": "Illustration by The Stoner Post.",
+    "alt": "Frosty green and orange-haired cannabis buds in an open palm.",
+    "caption": "Photo: The Stoner Post",
     "width": 1600,
     "height": 900
-  }
+  },
+  "photos": [
+    {
+      "image": "images/stiiizy-purple-nightmare-bag.webp",
+      "alt": "Black STIIIZY bag labeled Purple Nightmare, Hybrid, 3.5 grams.",
+      "caption": "Photo: The Stoner Post",
+      "width": 1170,
+      "height": 1600
+    },
+    {
+      "image": "images/stiiizy-purple-nightmare-label.webp",
+      "alt": "STIIIZY Purple Nightmare bag label listing 25.86% total THC and 25.98% total cannabinoids.",
+      "caption": "Photo: The Stoner Post",
+      "width": 1600,
+      "height": 529
+    }
+  ]
 }
