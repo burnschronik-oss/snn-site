@@ -22,12 +22,13 @@ const INDEXNOW_KEY = "45287135bbe3ad724112e96c57324ee1";
 const BUSINESS_EMAIL = "sean@thestonerpost.com";
 const BUSINESS_PHONE = "(619) 719-1276";
 const BUSINESS_PHONE_TEL = "+16197191276";
-const VISIT_NOTE = "We count visits with Cloudflare Web Analytics, which uses no cookies and doesn't track you across sites.";
+const VISIT_NOTE = "We count visits with Cloudflare Web Analytics, which uses no cookies. After the 21+ check we also load an X advertising pixel that may set cookies and track you across sites; see Privacy.";
 const BEACON = "<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"74684c2eb9364857877c68a96a18c7e2\"}'></script><!-- End Cloudflare Web Analytics -->";
 const KIT_SIGNUP = `<script async data-uid="c23446c882" src="https://thestonerpost.kit.com/c23446c882/index.js"></script>`;
 const ALLOWED_SCRIPTS = new Set([
   "https://static.cloudflareinsights.com/beacon.min.js",
   "https://thestonerpost.kit.com/c23446c882/index.js",
+  // https://static.ads-twitter.com/uwt.js is injected at runtime by loadXPixel after the 21+ check, not as a script src in the HTML.
 ]);
 const SHOP_GUIDE_URL = "https://thestonerpost.kit.com/fade8d8d9a";
 const SCHEDULES = {
@@ -1265,7 +1266,7 @@ function renderPicture(potw, prefix) {
       <aside class="submit-shot">
         <div class="submit-copy">
           <h3 id="submit-h">Submit your shot</h3>
-          <p>Send a photo for a future Picture of the Week. A person reads it. No account, no tracker.</p>
+          <p>Send a photo for a future Picture of the Week. A person reads it. No account.</p>
           <ul>
             <li>You must be 21 or older.</li>
             <li>The photo must be your own.</li>
@@ -2178,7 +2179,7 @@ function renderArticle(article, prefix) {
 
 function renderGrowForm() {
   return `<section class="sec" id="submit-grow">
-    <div class="sec-h"><h2>Submit your grow</h2><p>Adults 21+ only. A person reads this. No account and no tracker.</p></div>
+    <div class="sec-h"><h2>Submit your grow</h2><p>Adults 21+ only. A person reads this. No account.</p></div>
     <form id="grow-form" class="upload-form grow-form" data-endpoint="${esc(SITE.submitEndpoint)}" method="post" action="#grow-form">
       <input type="hidden" name="kind" value="grow">
       <div class="shot-fields">
@@ -2433,24 +2434,24 @@ function renderPrivacy(prefix) {
     <p>Effective December 5, 2026. We will post any change on this page and update this date.</p>
     <p>The Stoner Post is published by BurnsChronik Studios. You do not need an account to read it. We do not sell cannabis, and we do not sell anything else here.</p>
     <h3>What we collect and who handles it</h3>
-    <p>Newsletter: your email address, handled by Kit (kit.com). Photos, grows and review pitches: your name or credit, email, city, caption and any photo you attach, sent by our form to The Stoner Post's email inbox (processed by Cloudflare and our email provider). Visits: Cloudflare Web Analytics, no cookies; and an X (X Corp.) advertising pixel used to measure ad conversions. We do not sell your information. We do not share it except with these providers to run the site and measure our advertising.</p>
+    <p>Newsletter: your email address, handled by Kit (kit.com). Photos, grows and review pitches: your name or credit, email, city, caption and any photo you attach, sent by our form to The Stoner Post's email inbox (processed by Cloudflare and our email provider). Visits: Cloudflare Web Analytics, which uses no cookies; and, after you confirm you are 21 or older, an X (X Corp.) advertising pixel that measures whether ads on X led you here. Like any web request, the pixel tells X your IP address and browser and device details, which pages you view on this site, and cookie or similar identifiers; X may match that to your X account and may use it for its own advertising and to improve its ad systems, under X's privacy policy. We do not sell your information for money. We send visit data to Cloudflare to count visits and to X to measure our advertising.</p>
     <h3>Giveaway entries</h3>
     <p>If you enter a Stoner Post giveaway, we collect your name and email. If you win, we may also collect a copy of identification to confirm you are 21 or older. We use that only to run the giveaway, choose winners, and deliver prizes. We do not sell it. Email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a> to see, correct or delete it.</p>
     <h3>Visits</h3>
-    <p>${VISIT_NOTE} We also load an X (X Corp.) advertising pixel on every page to measure whether ads on X led people here. That pixel may set cookies or use similar identifiers. Read <a href="https://x.com/en/privacy" rel="noopener" target="_blank">X's privacy policy</a>. The newsletter form is provided by Kit.</p>
+    <p>${VISIT_NOTE} The X (X Corp.) advertising pixel loads only after you pass the 21+ check, and not at all if your browser sends a Global Privacy Control or Do Not Track signal. It may set cookies or use similar identifiers, and X may collect information about your online activities over time and across different websites. Read <a href="https://x.com/en/privacy" rel="noopener" target="_blank">X's privacy policy</a>. The newsletter form is provided by Kit.</p>
     <h3>Photos and grows you send</h3>
     <p>Picture of the Week and Submit your grow are forms on this site. What you type, and the photo you attach, is emailed to The Stoner Post. A person reads it. We do not put that photo or those details into an account, because there are no accounts.</p>
     <h3>Review submissions</h3>
     <p>If you send a pitch from the Reviews page, that form is emailed to The Stoner Post. A person reads it. A photo is optional. There are no accounts, and sending one is not a promise of a review or a score.</p>
     <h3>Newsletter</h3>
     <p>Signups are handled by Kit (kit.com), which stores your email to send the newsletter. Read <a href="https://kit.com/privacy" rel="noopener" target="_blank">Kit's privacy policy</a>. You can unsubscribe from any email.</p>
-    <h3>Do Not Track</h3>
-    <p>We do not change the Cloudflare analytics beacon or the X advertising pixel when your browser sends a Do Not Track signal. The X pixel may be used for advertising measurement across sites. The newsletter signup form is run by Kit and may load Kit's scripts when you use it; see Kit's privacy policy.</p>
+    <h3>Do Not Track and Global Privacy Control</h3>
+    <p>We honor both for advertising: if your browser sends a Do Not Track or Global Privacy Control signal, we do not load the X advertising pixel. Cloudflare Web Analytics does not use cookies and is not changed by those signals. Other parties may collect information about your online activities over time and across different websites when you use this site: X, through its pixel, and Kit, if you use the signup form, which may load Kit's scripts. See Kit's privacy policy.</p>
     <h3>Your choices</h3>
-    <p>You can limit or turn off X's personalized advertising in <a href="https://x.com/settings/account/personalization" rel="noopener" target="_blank">X's personalization settings</a> (you may need an X account). You can also block or clear cookies and third-party scripts in your browser. Email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a> to see, correct or delete what you sent us. You can unsubscribe from the newsletter from any email.</p>
+    <p>You can turn off X's personalized (tailored) advertising by following <a href="https://help.x.com/safety-and-security/privacy-controls-for-tailored-ads" rel="noopener" target="_blank">X's instructions</a> or in <a href="https://x.com/settings/account/personalization" rel="noopener" target="_blank">X's personalization settings</a> (you may need an X account). You can also turn on Global Privacy Control, or block or clear cookies and third-party scripts, in your browser. Email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a> to see, correct or delete what you sent us. You can unsubscribe from the newsletter from any email.</p>
     <h3>Ads</h3>
-    <p>The Stoner Post shows house ads for games and apps from BurnsChronik Studios, the publisher of this site. Those are ordinary links to the studio site or an official store page. They do not use tracking pixels, cookies, or third-party ad code.</p>
-    <p>We may also run ads for The Stoner Post on X. Those ads are measured with the X pixel described under Visits.</p>
+    <p>The Stoner Post shows house ads for games and apps from BurnsChronik Studios, the publisher of this site. The house-ad links are ordinary links to the studio site or an official store page, and they do not use tracking pixels, cookies, or third-party ad code of their own. The X advertising pixel described under Visits loads on every page after the 21+ check, including pages that show these ads.</p>
+    <p>We may also run ads for The Stoner Post on X. If we do, those ads are measured with the X pixel.</p>
     <p>Ads may show later through the Mantis Ad Network. Mantis ads are not on the site now. This section will be updated before any Mantis ads go live.</p>
     <h3>Contact</h3>
     <p>Questions about this page, a correction, or something you sent us: email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a>.</p>
@@ -3001,8 +3002,10 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     const pixelHits = text.match(/twq\('config','rllyd'\)/g) || [];
     if (pixelHits.length !== 1) fail(`${name} should contain twq('config','rllyd') exactly once`);
     const headEnd = text.indexOf("</head>");
-    const pixelPos = text.indexOf("twq('config','rllyd')");
-    if (headEnd < 0 || pixelPos > headEnd) fail(`${name} is missing the X pixel before </head>`);
+    const loaderPos = text.indexOf("window.loadXPixel=function");
+    if (headEnd < 0 || loaderPos < 0 || loaderPos > headEnd) fail(`${name} is missing the X pixel loader before </head>`);
+    if (!text.includes("if(window.loadXPixel) window.loadXPixel()")) fail(`${name} is missing the gate's loadXPixel() call`);
+    if (text.includes("No account, no tracker") || text.includes("No account and no tracker")) fail(`${name} still says no tracker`);
     if (!text.includes(KIT_SIGNUP)) fail(`${name} is missing the Kit signup`);
     for (const match of text.matchAll(/<script\b[^>]*\bsrc=['"]([^'"]+)['"]/gi)) {
       if (!ALLOWED_SCRIPTS.has(match[1])) fail(`${name} loads an external script: ${match[1]}`);
@@ -3239,6 +3242,9 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (privacyPage.includes("We do not use cross-site tracking")) fail("Privacy page still claims we do not use cross-site tracking");
   if (!privacyPage.includes("https://x.com/en/privacy")) fail("Privacy page is missing X's privacy policy");
   if (!privacyPage.includes("X (X Corp.) advertising pixel")) fail("Privacy page is missing the X pixel disclosure");
+  if (!privacyPage.includes("Do Not Track and Global Privacy Control")) fail("Privacy page is missing the DNT and GPC heading");
+  if (!privacyPage.includes("https://help.x.com/safety-and-security/privacy-controls-for-tailored-ads")) fail("Privacy page is missing X's tailored-ads opt-out help link");
+  if (privacyPage.includes("We do not share it except")) fail("Privacy page still has the old we-do-not-share line");
   const contactPage = fs.readFileSync(path.join(outDir, "contact", "index.html"), "utf8");
   if (!contactPage.includes("mailto:tips@thestonerpost.com") || !contactPage.includes("mailto:sean@thestonerpost.com")) {
     fail("Contact page is missing tips@ or sean@thestonerpost.com");

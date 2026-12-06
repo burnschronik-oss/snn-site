@@ -1,8 +1,13 @@
-<!-- X conversion tracking base code -->
+<!-- X conversion tracking base code. Loaded only after the 21+ check, and not when GPC or Do Not Track is on. -->
 <script>
-!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
-},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
-a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
-twq('config','rllyd');
+window.loadXPixel=function(){
+  if(window.__xpx) return;
+  try{ if(navigator.globalPrivacyControl===true||navigator.doNotTrack==='1'||window.doNotTrack==='1') return; }catch(e){}
+  window.__xpx=1;
+  !function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+  },s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+  a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+  twq('config','rllyd');
+};
 </script>
 <!-- End X conversion tracking base code -->

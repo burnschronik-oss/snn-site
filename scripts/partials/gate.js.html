@@ -1,7 +1,7 @@
 <script>
 (function(){
   var KEY='stoner-post-21-ok', root=document.documentElement, gate=document.getElementById('gate');
-  function open(){ root.classList.add('is-open'); }
+  function open(){ root.classList.add('is-open'); if(window.loadXPixel) window.loadXPixel(); }
   try{
     if(localStorage.getItem(KEY)==='1') open();
   }catch(e){}
