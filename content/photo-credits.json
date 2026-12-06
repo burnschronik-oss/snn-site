@@ -378,16 +378,6 @@
       "checked": "2026-12-05"
     },
     {
-      "article": "content/stories/2026-12-05-jesse-eisenberg-one-milligram.json",
-      "slug": "jesse-eisenberg-one-milligram",
-      "file": "assets/images/articles/photos/jesse-eisenberg-one-milligram-hero.webp",
-      "commonsFile": "File:Jesse Eisenberg-62192.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jesse_Eisenberg-62192.jpg",
-      "author": "Harald Krichel",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "originalDimensions": "4303x3227 (cropped to 16:9)",
-      "checked": "2026-12-05",
       "article": "content/strain-of-the-month.json",
       "slug": "dirty-unicorn",
       "file": "assets/images/dirty-unicorn-buds.webp",
@@ -396,9 +386,10 @@
       "author": "North Atlantic Seed Co. / Dirty Bird Genetics",
       "license": "Used with permission",
       "licenseUrl": null,
+      "originalDimensions": "4303x3227 (cropped to 16:9)",
+      "checked": "2026-12-04",
       "hostedDimensions": "997x997",
       "permission": "notes/photo-permissions/2026-12-04-north-atlantic-seed-dirty-unicorn.md",
-      "checked": "2026-12-04",
       "displayed": true
     },
     {
@@ -428,6 +419,66 @@
       "permission": "notes/photo-permissions/2026-12-04-north-atlantic-seed-dirty-unicorn.md",
       "checked": "2026-12-04",
       "displayed": true
+    },
+    {
+      "article": "content/stories/2026-12-06-our-take-hemp-cliff-five-days.json",
+      "slug": "our-take-hemp-cliff-five-days",
+      "file": "assets/images/articles/photos/our-take-hemp-cliff-five-days-hero.webp",
+      "commonsFile": "File:United States Capitol - west front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg",
+      "author": "Architect of the Capitol",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "originalDimensions": "3000x1556",
+      "checked": "2026-12-06"
+    },
+    {
+      "article": "content/stories/2026-12-06-gop-trump-hemp-shutdown.json",
+      "slug": "gop-trump-hemp-shutdown",
+      "file": "assets/images/articles/photos/gop-trump-hemp-shutdown-hero.webp",
+      "commonsFile": "File:2018-03-25 – United States Capitol West Front, viewed from the Newseum terrace – Washington, D.C., United States.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018-03-25_%E2%80%93_United_States_Capitol_West_Front,_viewed_from_the_Newseum_terrace_%E2%80%93_Washington,_D.C.,_United_States.jpg",
+      "author": "Beethoven",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalDimensions": "3930x2615",
+      "checked": "2026-12-06"
+    },
+    {
+      "article": "content/stories/2026-12-06-iarc-cannabis-smoking.json",
+      "slug": "iarc-cannabis-smoking",
+      "file": "assets/images/articles/photos/iarc-cannabis-smoking-hero.webp",
+      "commonsFile": "File:Cannabis sativa Koehler drawing.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannabis_sativa_Koehler_drawing.jpg",
+      "author": "Walther Otto Müller",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "originalDimensions": "1816x2177",
+      "checked": "2026-12-06"
+    },
+    {
+      "article": "content/stories/2026-12-06-florida-hemp-stop-sale.json",
+      "slug": "florida-hemp-stop-sale",
+      "file": "assets/images/articles/photos/florida-hemp-stop-sale-hero.webp",
+      "commonsFile": "File:Old Florida State Capitol, Tallahassee, East view 20160711 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Florida_State_Capitol,_Tallahassee,_East_view_20160711_1.jpg",
+      "author": "DXR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalDimensions": "5953x4656",
+      "checked": "2026-12-06"
+    },
+    {
+      "article": "content/stories/2026-12-06-rhode-island-cannabis-dashboard.json",
+      "slug": "rhode-island-cannabis-dashboard",
+      "file": "assets/images/articles/photos/rhode-island-cannabis-dashboard-hero.webp",
+      "commonsFile": "File:Rhode Island State House (2026)-L1001135.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhode_Island_State_House_(2026)-L1001135.jpg",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalDimensions": "8491x5639",
+      "checked": "2026-12-06"
     }
   ]
 }

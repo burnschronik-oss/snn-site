@@ -1,0 +1,479 @@
+{
+  "date": "2026-12-06",
+  "issue": 5,
+  "weekday": "Sunday",
+  "dateDisplay": "December 6, 2026",
+  "dateShort": "Sun., Dec. 6, 2026",
+  "location": "Temecula, CA",
+  "ticker": [
+    {
+      "text": "New: Our take — five days from the hemp cliff, \"stock up\" is not a policy",
+      "link": "https://thestonerpost.com/culture/our-take-hemp-cliff-five-days/"
+    },
+    {
+      "text": "New: GOP senators say the hemp fight could help tip a shutdown",
+      "link": "#gop-trump-hemp-shutdown"
+    },
+    {
+      "text": "New: WHO's cancer agency classifies cannabis smoking as \"probably carcinogenic\"",
+      "link": "#iarc-cannabis-smoking"
+    },
+    {
+      "text": "New: Florida says it will pull noncompliant hemp products starting Dec. 11",
+      "link": "#florida-hemp-stop-sale"
+    },
+    {
+      "text": "New: Rhode Island posts a public cannabis dashboard, and $112 million in 2026 sales so far",
+      "link": "#rhode-island-cannabis-dashboard"
+    },
+    {
+      "text": "Dec. 9: Senate Intelligence hearing on China-linked crime and the illicit market",
+      "link": "https://www.intelligence.senate.gov/2026/12/03/open-hearing-how-china-linked-transnational-criminal-organizations-threaten-the-american-people/"
+    },
+    {
+      "text": "Dec. 11: federal hemp redefinition takes effect for most products",
+      "link": "https://www.congress.gov/119/plaws/publ103/PLAW-119publ103.htm"
+    }
+  ],
+  "topStories": {
+    "intro": "US cannabis news: policy, law, business, science and culture. Our summaries are original; every story links to its source.",
+    "lead": {
+      "id": "our-take-hemp-cliff-five-days",
+      "category": "Opinion · Our Take · Hemp",
+      "categoryClass": "fed",
+      "source": "The Stoner Post",
+      "published": "Opinion / Our Take, Dec. 6, 2026",
+      "headline": "Five Days From the Hemp Cliff, \"Stock Up\" Is Not a Policy",
+      "body": "The Dec. 11 hemp rewrite is now tied to the same funding bill that expires late Friday, Politico reported. Republican senators who were promised no more delays say another punt could threaten the package, while the White House is asking to keep some products on shelves and other lawmakers are split between a one-year pause and a 21+ rulebook. Brewers want hemp drinks gone; alcohol retailers, led by Total Wine, want a delay.\n\nWhy it matters: stocking up is not a policy. The 0.4 mg per-container cap is a ban with a decimal point, and California's licensed dispensaries already sit on a different shelf. The full piece walks through the fight, the lobbying and what actually changes here.",
+      "link": {
+        "href": "https://thestonerpost.com/culture/our-take-hemp-cliff-five-days/",
+        "label": "Read the opinion →"
+      }
+    },
+    "secondary": [
+      {
+        "id": "gop-trump-hemp-shutdown",
+        "category": "Federal law · Hemp",
+        "categoryClass": "fed",
+        "source": "Politico",
+        "published": "Dec. 6, 2026",
+        "headline": "GOP Senators Say the Hemp Ban Fight Could Help Tip a Shutdown",
+        "body": "With days left to avert a government shutdown, a group of congressional Republicans is fighting the White House over intoxicating hemp products, Politico reported Sunday. The current short-term funding bill expires late Friday, and with it the provision that delayed a nationwide hemp restriction. Sen. Pete Ricketts of Nebraska said, \"The White House assured us there'd be no more delays.\" Sen. Tom Cotton said the administration's request to keep some products on shelves \"will threaten the entire bill.\" Sen. John Kennedy of Louisiana called hemp \"a major sticking point\" and one of the last unsettled items in the year-end package. Politico said the White House is pushing to allow certain hemp products to remain if they are marketed for conditions such as chronic pain and anxiety, and that the White House did not respond to a request for comment.\n\nWhy it matters: Friday is now a double deadline. Sens. Rand Paul and James Comer want a one-year pause; Sens. Tim Sheehy and Amy Klobuchar are circulating a 21+ rulebook that, in the latest draft, would also ban intoxicating hemp vapes and some topicals. Sen. Katie Britt said that bill has the most momentum, and that she is unsure how it hits before Dec. 11.",
+        "link": {
+          "href": "https://www.politico.com/news/2026/12/06/hemp-products-ban-shutdown-01194783",
+          "label": "Read Politico's report →"
+        },
+        "also": {
+          "href": "https://www.paul.senate.gov/senator-paul-congressman-comer-urge-president-trump-to-support-one-year-reprieve-from-hemp-ban/",
+          "label": "Paul and Comer's Dec. 4 letter",
+          "prefix": "also:"
+        }
+      },
+      {
+        "id": "iarc-cannabis-smoking",
+        "category": "Science · WHO",
+        "categoryClass": "sci",
+        "source": "IARC / WHO",
+        "published": "Dec. 4, 2026",
+        "headline": "WHO's Cancer Agency Classifies Cannabis Smoking as \"Probably Carcinogenic\"",
+        "body": "The International Agency for Research on Cancer, the World Health Organization's cancer research agency, has classified cannabis smoking as \"probably carcinogenic to humans\" (Group 2A). A working group of 20 experts from 10 countries met in Lyon, France, in November. In a Dec. 4 press release, IARC said the finding rests on limited evidence in people for testicular germ cell tumors and strong mechanistic evidence; evidence in experimental animals was inadequate. The assessment covers smoked herbal cannabis and resin, including joints, pipes and water pipes. It does not cover edibles, vaping, oils, extracts or synthetic cannabinoids. IARC also said cannabis smoked with tobacco must be considered carcinogenic to humans (Group 1), because tobacco smoking in any form is already in that group. The agency was careful about what the label means: IARC classifications judge whether something can cause cancer, not how likely cancer is at a particular level of use. A summary appeared in The Lancet Oncology; the full monograph is expected in 12 to 16 months.\n\nWhy it matters: this is IARC's first formal look at cannabis smoking, and most people who use cannabis still smoke it, the agency said. It is a scientific hazard classification, not a new U.S. law, and it is not medical advice. We are not going to tell anyone what to consume.",
+        "link": {
+          "href": "https://www.iarc.who.int/wp-content/uploads/2026/11/pr390_E.pdf",
+          "label": "Read IARC's press release (PDF) →"
+        },
+        "also": {
+          "href": "https://www.iarc.who.int/news-events/iarc-monographs-evaluation-of-cannabis-smoking/",
+          "label": "IARC's news note and Lancet Oncology summary",
+          "prefix": "also:"
+        }
+      }
+    ],
+    "more": [
+      {
+        "id": "florida-hemp-stop-sale",
+        "category": "State law · Florida · Hemp",
+        "categoryClass": "state",
+        "source": "Florida Dept. of Agriculture",
+        "published": "Notice dated Dec. 4, 2026",
+        "headline": "Florida Says It Will Pull Noncompliant Hemp Products Starting Dec. 11",
+        "body": "The Florida Department of Agriculture and Consumer Services, Division of Food Safety, issued a Dec. 4 notice to food establishments about the federal hemp changes scheduled for Dec. 11. The Marijuana Herald, which reported the notice on Dec. 5, said the department will treat products that become federally controlled under the new hemp definition as adulterated under Florida law. The notice, as quoted by the Herald, says, \"Administrative action will be taken to place non-compliant products under stop sale order and administrative fines may be issued.\" The department directed businesses to review inventories, formulations, labeling and suppliers before the deadline. The Herald also reported that under existing Florida rules, violations involving hemp products intended for human consumption can bring fines of up to $5,000 per violation, as well as permit suspensions or revocations.\n\nWhy it matters: while Congress argues over another delay, at least one large state has already told retailers how it plans to enforce the change. The federal 0.4 mg per-container cap would knock out most hemp THC drinks and gummies unless lawmakers act first.",
+        "link": {
+          "href": "https://foodpermit.fdacs.gov/Documents/Notice-December-2026.pdf",
+          "label": "Read the FDACS notice (PDF) →"
+        },
+        "also": {
+          "href": "https://themarijuanaherald.com/2026/12/florida-announces-it-will-issue-stop-sale-orders-and-potential-fines-for-hemp-products-starting-december-11/",
+          "label": "The Marijuana Herald, Dec. 5",
+          "prefix": "also:"
+        }
+      },
+      {
+        "id": "rhode-island-cannabis-dashboard",
+        "category": "State · Business · Rhode Island",
+        "categoryClass": "biz",
+        "source": "The Marijuana Herald",
+        "published": "Dec. 5, 2026",
+        "headline": "Rhode Island Posts a Public Cannabis Dashboard, and $112 Million in 2026 Sales So Far",
+        "body": "Rhode Island has launched a new public \"Cannabis Market Landscape\" dashboard, developed by the state Cannabis Control Commission with Metrc, the company that runs the state's seed-to-sale tracking system, The Marijuana Herald reported Friday. The Herald said the new page replaces the state's previous Industry Data Dashboard and was announced in a Metrc bulletin. According to the Herald's reading of the dashboard, licensed businesses have recorded $112.23 million in retail sales so far in 2026, counting adult-use and medical purchases, with 67 active marijuana business licenses, 11,758 unique medical patients and a product-testing pass rate of 96.44%. The Herald said the dashboard starts with Jan. 1, 2026, data, lets users filter by date and license type, and does not include the current month or confidential business or personal information. The commission's industry-data page also warns licensees that the federal 0.4 mg hemp THC cap is scheduled for Dec. 11.\n\nWhy it matters: it is a rare, official, public look at a small adult-use market's sales, testing and patient counts, posted in the same week Congress is fighting over hemp. We were not able to re-read the live dashboard figures ourselves, so the numbers above are the Herald's.",
+        "link": {
+          "href": "https://themarijuanaherald.com/2026/12/rhode-island-launches-new-public-marijuana-data-dashboard-revealing-112-million-in-sales-so-far-in-2026/",
+          "label": "Read The Marijuana Herald →"
+        },
+        "also": {
+          "href": "https://ccc.ri.gov/cannabis-industry-data?language=en",
+          "label": "Rhode Island CCC industry data page",
+          "prefix": "also:"
+        }
+      },
+      {
+        "id": "paul-comer-hemp-delay",
+        "category": "Federal law · Hemp",
+        "categoryClass": "fed",
+        "source": "Office of Sen. Rand Paul",
+        "published": "Dec. 4, 2026",
+        "headline": "Six Days From the Hemp Cliff, Rand Paul and James Comer Ask Trump for a One-Year Pause",
+        "body": "Sen. Rand Paul and Rep. James Comer, both Kentucky Republicans, sent President Trump a letter Friday asking him to call on House and Senate leaders to \"expeditiously pass a one-year delay\" of the federal hemp redefinition that starts applying Dec. 11. Paul's office says the new 0.4 mg total-THC-per-container limit is so low it would wipe out most hemp products on the market, including non-intoxicating CBD. The letter warns that the \"$38 billion hemp industry will be destroyed on December 11.\"\n\nWhy it matters: this is the clearest sign yet that hemp's defenders in Congress aren't on one plan. Paul and Comer want a clean pause; Sens. Tim Sheehy and Amy Klobuchar are pushing a rewritten rulebook with 21+ sales and THC caps; and Sens. Ted Budd and Pete Ricketts have said they won't back a funding bill that reverses the ban. The Hill reports Trump officials told lawmakers after the last one-month delay that they wouldn't ask for another. Whatever happens has to ride on the spending bill due by next Friday, the same day the change kicks in. For what 5 mg caps would actually mean, see today's feature.",
+        "link": {
+          "href": "https://www.paul.senate.gov/senator-paul-congressman-comer-urge-president-trump-to-support-one-year-reprieve-from-hemp-ban/",
+          "label": "Read Sen. Paul's release →"
+        },
+        "also": {
+          "href": "https://thehill.com/policy/healthcare/6260696-paul-comer-hemp-ban-delay/",
+          "label": "The Hill, Dec. 4",
+          "prefix": "also:"
+        }
+      },
+      {
+        "id": "stein-adult-use",
+        "category": "State legalization · NC",
+        "categoryClass": "state",
+        "source": "WLOS News 13",
+        "published": "Published Dec. 3, 2026",
+        "headline": "North Carolina's Governor Wants Legal Weed for Adults. Now He Needs the Legislature.",
+        "body": "Gov. Josh Stein says he wants North Carolina to allow regulated cannabis sales to adults 21 and older. In a year-end interview with WLOS News 13, published Dec. 3, he put it plainly: \"I want to have adult use, but we have to have 21.\" He added that \"adults who want to purchase these products should be able to do so without fearing criminal sanction,\" and tied it to testing, accurate labels and keeping products away from kids.\n\nWhat this is, and what it isn't: a stated goal, not a bill, an executive order or a council vote. Marijuana remains illegal in North Carolina for both medical and recreational use, except on Eastern Band of Cherokee Indians land, according to the Raleigh News & Observer. Hemp-derived THC, meanwhile, is legal and unregulated, with no age limit for buyers.\n\nIt also isn't a flip. Stein told WRAL in June 2025 that \"adults should be able to use cannabis with intoxicating THC if they want,\" and signed the order that created the North Carolina Advisory Council on Cannabis. On Dec. 1, he told NC Newsline that an ABC-style system of state-controlled stores, like the one the state uses for liquor, \"really has appeal.\" The council's draft framework calls for 21+ sales from state-controlled stores, licensed private growers and expungement of some past possession convictions.\n\nWhat happens next: the council votes on its final recommendations Dec. 15, and its report is due Dec. 31. Stein said he will take them to the General Assembly, where Republicans still hold the Senate and Democrats take over the House in January. NC Newsline reports incoming House Speaker Robert Reives has said House Democrats want to explore medical marijuana in 2027, which is not the same as adult use. And the clock on hemp is ticking: most of the new federal hemp definition kicks in Dec. 11, while a North Carolina hemp-regulation bill sits in a House committee, per WLOS.\n\nWhy it matters: North Carolina has a governor on record for legal adult-use cannabis, a council about to hand him a blueprint, and a legislature that has not yet agreed to touch it. The next step is theirs.\n\nSources: WLOS News 13 (Dec. 3), NC Newsline (Dec. 1), Raleigh News & Observer (Nov. 19), WRAL (June 3, 2025).",
+        "link": {
+          "href": "https://wlos.com/news/local/governor-josh-stein-north-carolina-2027-data-centers-duke-energy-helene-cannabis-hemp-community-western-wnc-congress",
+          "label": "Read at WLOS News 13 →"
+        },
+        "also": {
+          "href": "https://ncnewsline.com/2026/12/01/north-carolina-governor-favors-abc-model-for-cannabis-legalization/",
+          "label": "NC Newsline, Dec. 1",
+          "prefix": "also:"
+        }
+      }
+    ],
+    "calendar": [
+      {
+        "datetime": "2026-12-08",
+        "label": "Dec. 8",
+        "text": "California DCC Cannabis Advisory Committee subcommittee on supply-chain payment issues, 10 a.m.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/posts/cannabis-advisory-committee-12-08-2026/",
+          "label": "DCC"
+        }
+      },
+      {
+        "datetime": "2026-12-09",
+        "label": "Dec. 9",
+        "text": "DCC advisory subcommittee on youth access, 10 a.m.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/posts/cannabis-advisory-committee-12-09-2026/",
+          "label": "DCC"
+        }
+      },
+      {
+        "datetime": "2026-12-09",
+        "label": "Dec. 9",
+        "text": "Senate Intelligence Committee open hearing on China-linked crime groups, including the illicit marijuana market, 3 p.m. Eastern.",
+        "link": {
+          "href": "https://www.intelligence.senate.gov/2026/12/03/open-hearing-how-china-linked-transnational-criminal-organizations-threaten-the-american-people/",
+          "label": "Committee"
+        }
+      },
+      {
+        "datetime": "2026-12-11",
+        "label": "Dec. 11",
+        "text": "Federal hemp redefinition takes effect for most products unless Congress acts.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/hemp-farmers-plead-with-congress-to-delay-thc-product-ban-scheduled-for-next-week-and-enact-regulations-instead/",
+          "label": "Marijuana Moment"
+        }
+      },
+      {
+        "datetime": "2026-12-14",
+        "label": "Dec. 14–15",
+        "text": "DCC public comment closes Dec. 14; virtual hearing Dec. 15 on a rule letting dual-designation retailers hold separate A and M licenses.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-04-r/notice/",
+          "label": "DCC notice"
+        }
+      },
+      {
+        "datetime": "2026-12-15",
+        "label": "Dec. 15",
+        "text": "North Carolina Advisory Council on Cannabis final vote on recommendations.",
+        "link": {
+          "href": "https://ncnewsline.com/2026/12/01/north-carolina-governor-favors-abc-model-for-cannabis-legalization/",
+          "label": "NC Newsline"
+        }
+      }
+    ]
+  },
+  "deals": {
+    "intro": "Licensed California retailers only. Temecula does not allow storefront dispensaries, so the closest shops are in Vista and Wildomar, under the other SoCal deals. A deal is shown only when the shop's own page listed one. Checked Dec. 5, 2026, except where noted. Confirm with the retailer.",
+    "items": [
+      {
+        "region": "San Diego · Old Town",
+        "name": "KLOVER",
+        "where": "3500 Estudillo St, San Diego 92110",
+        "what": "30% off everything, every day",
+        "details": "Plus 50% off select items that rotate weekly, 5% back for loyalty members, and a posted price-match promise vs. licensed San Diego shops. Deals apply while supplies last.",
+        "expires": "No end date listed (everyday pricing).",
+        "license": "C10-0000174-LIC (Adult-Use & Medicinal), exp. 6/11/2027",
+        "checked": "checked Dec. 5, 2026",
+        "link": {
+          "href": "https://kloverup.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      },
+      {
+        "region": "Riverside County · Lake Elsinore",
+        "name": "Gelato",
+        "where": "31875 Corydon Rd, Ste 140, Lake Elsinore 92530",
+        "what": "\"Happy hour\" 30% off the entire store",
+        "details": "6:00–8:30 a.m., 4:20–5:20 p.m. and 8:30–9:30 p.m. The page says pricing is out-the-door, taxes included.",
+        "caveat": "The page says \"all month long\" but doesn't name the month. Confirm it's still running.",
+        "license": "C10-0000920-LIC (Adult-Use & Medicinal), exp. 12/21/2026",
+        "checked": "checked Dec. 5, 2026",
+        "link": {
+          "href": "https://gelatoretail.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      }
+    ],
+    "closest": {
+      "title": "Closest to Temecula",
+      "intro": "Temecula bans storefront dispensaries, so there is no licensed shop in the city. These are active DCC retail licenses in Vista (San Diego County) and Wildomar (Riverside County) whose own websites loaded on Dec. 5, 2026. Not an endorsement. The Stoner Post doesn't sell cannabis. 21+.",
+      "shops": [
+        {
+          "name": "The Cake House",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "1275 S Santa Fe Ave #103, Vista 92083",
+          "license": "C10-0000769-LIC (Adult-Use and Medicinal), exp. 12/29/2026",
+          "checked": "license checked Dec. 5, 2026",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/vista/",
+            "label": "The Cake House →"
+          },
+          "deal": {
+            "what": "50% off a first visit",
+            "details": "Listed on the Vista store page (\"50% Off First Visit\").",
+            "expires": "No end date listed.",
+            "checked": "checked Dec. 5, 2026",
+            "link": {
+              "href": "https://cakehousecannabis.com/location/vista/",
+              "label": "See it on their page →"
+            }
+          }
+        },
+        {
+          "name": "March and Ash",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "2465 Dogwood Way, Suite 100, Vista 92081",
+          "license": "C10-0000636-LIC (Adult-Use and Medicinal), exp. 10/14/2027",
+          "checked": "license checked Dec. 5, 2026",
+          "link": {
+            "href": "https://marchandash.com/",
+            "label": "March and Ash →"
+          }
+        },
+        {
+          "name": "STIIIZY Vista",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "415 La Tortuga Dr, Vista 92081",
+          "license": "C10-0000780-LIC (Adult-Use and Medicinal), exp. 2/2/2027",
+          "checked": "license checked Dec. 5, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/vista-dispensary",
+            "label": "STIIIZY Vista →"
+          }
+        },
+        {
+          "name": "Urbn Leaf",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "909 Vista Way W, Vista 92083",
+          "license": "C10-0000776-LIC (Adult-Use and Medicinal), exp. 1/15/2027",
+          "checked": "license checked Dec. 5, 2026",
+          "link": {
+            "href": "https://www.urbnleaf.com/vista",
+            "label": "Urbn Leaf Vista →"
+          }
+        },
+        {
+          "name": "BUZZ Cannabis",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "22812 Palomar St, Ste 100, Wildomar 92595",
+          "license": "C10-0001371-LIC (Adult-Use and Medicinal), exp. 7/30/2027",
+          "checked": "license checked Dec. 5, 2026",
+          "link": {
+            "href": "https://buzzcannabis.com/about/wildomar-palomar",
+            "label": "BUZZ Cannabis →"
+          }
+        },
+        {
+          "name": "The Cake House",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "32475 Clinton Keith Rd, Wildomar 92595",
+          "license": "C10-0000859-LIC (Adult-Use and Medicinal), exp. 8/11/2027",
+          "checked": "license checked Dec. 5, 2026",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/wildomar/",
+            "label": "The Cake House →"
+          }
+        },
+        {
+          "name": "STIIIZY Wildomar",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "36330 Hidden Springs Rd, Suite B–C, Wildomar 92595",
+          "license": "C10-0001252-LIC (Adult-Use), exp. 4/6/2027",
+          "checked": "license checked Dec. 5, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/wildomar-dispensary",
+            "label": "STIIIZY Wildomar →"
+          }
+        },
+        {
+          "name": "STIIIZY Mission Trail",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "33980 Mission Trail, Unit A & B, Wildomar 92592",
+          "license": "C10-0001667-LIC (Adult-Use and Medicinal), exp. 1/28/2027",
+          "checked": "license checked Dec. 5, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/lake-elsinore-dispensary",
+            "label": "STIIIZY Mission Trail →"
+          }
+        }
+      ]
+    }
+  },
+  "foodDay": {
+    "intro": "The unofficial food holiday on today's calendar, plus a verified SoCal spot when we can find one.",
+    "datetime": "2026-12-06",
+    "dateLabel": "Dec 6",
+    "weekday": "Sunday",
+    "category": "Today's food holiday",
+    "categoryClass": "cult",
+    "title": "National Gazpacho Day",
+    "body": "December 6 is National Gazpacho Day, per National Day Calendar, which marks the chilled Andalusian soup of tomatoes, cucumber, peppers, garlic, olive oil and vinegar. It is a cold soup on a short December day, which is either a joke or a very good idea, depending on how sunny your kitchen is.",
+    "source": {
+      "href": "https://www.nationaldaycalendar.com/national-day/national-gazpacho-day-december-6",
+      "label": "National Day Calendar →"
+    },
+    "place": {
+      "area": "San Diego · Gaslamp · SoCal pick",
+      "name": "Cafe Sevilla",
+      "address": "353 Fifth Ave, San Diego, CA 92101",
+      "hours": "Check the restaurant's site or call for hours",
+      "note": "It's a Spanish kitchen in the Gaslamp. We checked the restaurant's posted dinner menu on Dec. 6 and did not see gazpacho listed, so ask before you go, or make a pot at home.",
+      "link": {
+        "href": "https://www.cafesevilla.com/menu/dinner/",
+        "label": "See the posted dinner menu →"
+      }
+    }
+  },
+  "munchies": {
+    "intro": "Where to refuel in SoCal when the snack voice gets loud. Sites checked Dec. 5, 2026. Hours change, so confirm before you go.",
+    "places": [
+      {
+        "area": "Temecula",
+        "name": "Old Town Pub & Grub",
+        "address": "28677 Old Town Front St, Temecula",
+        "hours": "Check current hours before you go",
+        "body": "The menu is basically a love letter to fried things: beer-battered fries and onion rings, pickle chips, cheese curds and a big Bavarian pretzel with jalapeño cheese sauce. Porch seating over Old Town Front Street.",
+        "link": {
+          "href": "https://www.oldtownpubtemecula.com/menu.html",
+          "label": "See the menu →"
+        }
+      },
+      {
+        "area": "Los Angeles · Chinatown",
+        "name": "Philippe the Original",
+        "address": "1001 N. Alameda St, Los Angeles",
+        "hours": "Breakfast served daily 6–10:30 a.m., per its site; check current hours for the rest of the day",
+        "body": "The downtown deli that has been dipping sandwiches since 1908, per its own history. The menu runs from French dips to soups, chili and desserts, and breakfast starts at 6 a.m. for the early-wake-and-bake crowd.",
+        "link": {
+          "href": "https://www.philippes.com/",
+          "label": "philippes.com →"
+        }
+      },
+      {
+        "area": "Los Angeles",
+        "name": "Pink's Hot Dogs",
+        "address": "709 N La Brea Ave, Los Angeles",
+        "hours": "Check current hours before you go",
+        "body": "A family-owned La Brea hot dog stand with a menu built for the munchies: 9-inch stretch dogs, chili cheese dogs, the Brando, a Philly cheesesteak dog and a spicy Ozzy dog with nacho cheese and guacamole.",
+        "link": {
+          "href": "https://www.pinkshollywood.com/",
+          "label": "pinkshollywood.com →"
+        }
+      },
+      {
+        "area": "San Diego County",
+        "name": "Tacos El Gordo (Chula Vista)",
+        "address": "556 Broadway, Chula Vista",
+        "hours": "Check current hours before you go",
+        "body": "A taco stop on Broadway in Chula Vista from a family business that opened its first San Diego location in 1998. Check the site for the current menu.",
+        "link": {
+          "href": "https://tacoselgordobc.com/",
+          "label": "tacoselgordobc.com →"
+        }
+      }
+    ],
+    "driveLead": "Don't drive high.",
+    "driveRest": "Get the snacks delivered, take a rideshare, or hand the keys to a sober friend."
+  },
+  "picks": {
+    "intro": "Shows, events and tools worth your attention this week. Not paid placements.",
+    "items": [
+      {
+        "kind": "Show · Streaming now",
+        "title": "Actors on Actors: Amanda Seyfried & Seth Rogen",
+        "body": "Variety and CNN's *Actors on Actors* opened its new season Friday, Dec. 4, pairing Amanda Seyfried with Seth Rogen (*The Invite*). New conversations roll out daily for 12 days on CNN's streaming app, then on Variety's YouTube channel, per CNN.",
+        "link": {
+          "href": "https://www.cnn.com/pressroom/cnn-originals/2026/12/02/cnn-and-variety-unveil-the-star-studded-lineup-for-new-season-of-variety-cnn-actors-on-actors-premiering-friday-december-4",
+          "label": "Lineup and schedule (CNN) →"
+        }
+      },
+      {
+        "kind": "Watch · Dec. 9",
+        "title": "Senate Intelligence hearing on China-linked crime",
+        "body": "The committee's open, unclassified hearing on China-linked criminal organizations, which Chairman Tom Cotton says will include the illicit marijuana market, is set for Wednesday, Dec. 9 at 3 p.m. Eastern (noon Pacific) in Hart 216. Witnesses weren't listed when we checked. Our Dec. 4 story is on the News page.",
+        "link": {
+          "href": "https://www.intelligence.senate.gov/2026/12/03/open-hearing-how-china-linked-transnational-criminal-organizations-threaten-the-american-people/",
+          "label": "Hearing page →"
+        }
+      },
+      {
+        "kind": "Tool · Free",
+        "title": "Real CA Cannabis: Find Legal Retailers",
+        "body": "The California Department of Cannabis Control runs a free retailer finder, and the DCC license search lists license status and expiration. It's the quickest way to check that a shop or delivery service is licensed before you buy. We used the DCC license search for every deal above.",
+        "link": {
+          "href": "https://real.cannabis.ca.gov/licensed-retailers/",
+          "label": "Find legal retailers →"
+        },
+        "also": {
+          "href": "https://search.cannabis.ca.gov/",
+          "label": "License search"
+        }
+      }
+    ]
+  }
+}

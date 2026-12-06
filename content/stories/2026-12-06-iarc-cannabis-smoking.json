@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-06",
+  "slug": "iarc-cannabis-smoking",
+  "position": 3,
+  "category": "Science · WHO",
+  "categoryClass": "sci",
+  "source": "IARC / WHO",
+  "published": "Dec. 4, 2026",
+  "headline": "WHO's Cancer Agency Classifies Cannabis Smoking as \"Probably Carcinogenic\"",
+  "dek": "The first IARC assessment of cannabis smoking is a Group 2A hazard finding. It does not measure risk at a given level of use, and it does not cover edibles or vapes.",
+  "body": "The International Agency for Research on Cancer, the World Health Organization's cancer research agency, has classified cannabis smoking as \"probably carcinogenic to humans\" (Group 2A). A working group of 20 experts from 10 countries met in Lyon, France, in November. In a Dec. 4 press release, IARC said the finding rests on limited evidence in people for testicular germ cell tumors and strong mechanistic evidence; evidence in experimental animals was inadequate. The assessment covers smoked herbal cannabis and resin, including joints, pipes and water pipes. It does not cover edibles, vaping, oils, extracts or synthetic cannabinoids. IARC also said cannabis smoked with tobacco must be considered carcinogenic to humans (Group 1), because tobacco smoking in any form is already in that group. The agency was careful about what the label means: IARC classifications judge whether something can cause cancer, not how likely cancer is at a particular level of use. A summary appeared in The Lancet Oncology; the full monograph is expected in 12 to 16 months.\n\nWhy it matters: this is IARC's first formal look at cannabis smoking, and most people who use cannabis still smoke it, the agency said. It is a scientific hazard classification, not a new U.S. law, and it is not medical advice. We are not going to tell anyone what to consume.",
+  "link": {
+    "href": "https://www.iarc.who.int/wp-content/uploads/2026/11/pr390_E.pdf",
+    "label": "Read IARC's press release (PDF) →"
+  },
+  "also": {
+    "href": "https://www.iarc.who.int/news-events/iarc-monographs-evaluation-of-cannabis-smoking/",
+    "label": "IARC's news note and Lancet Oncology summary",
+    "prefix": "also:"
+  },
+  "image": {
+    "image": "images/articles/photos/iarc-cannabis-smoking-hero.webp",
+    "og": "images/articles/photos/iarc-cannabis-smoking-og.jpg",
+    "alt": "A 19th-century botanical illustration of a cannabis plant, with leaves, flowers and small seed details on a white page.",
+    "caption": "A public-domain botanical plate of Cannabis sativa, not a product photo and not a health claim.",
+    "credit": {
+      "author": "Walther Otto Müller",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannabis_sativa_Koehler_drawing.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Cannabis_sativa_Koehler_drawing.jpg"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

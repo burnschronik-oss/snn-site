@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-06",
+  "slug": "florida-hemp-stop-sale",
+  "position": 4,
+  "category": "State law · Florida · Hemp",
+  "categoryClass": "state",
+  "source": "Florida Dept. of Agriculture",
+  "published": "Notice dated Dec. 4, 2026",
+  "headline": "Florida Says It Will Pull Noncompliant Hemp Products Starting Dec. 11",
+  "dek": "The state's food-safety division told food establishments that hemp products which lose federal status will be treated as adulterated, with stop-sale orders and possible fines.",
+  "body": "The Florida Department of Agriculture and Consumer Services, Division of Food Safety, issued a Dec. 4 notice to food establishments about the federal hemp changes scheduled for Dec. 11. The Marijuana Herald, which reported the notice on Dec. 5, said the department will treat products that become federally controlled under the new hemp definition as adulterated under Florida law. The notice, as quoted by the Herald, says, \"Administrative action will be taken to place non-compliant products under stop sale order and administrative fines may be issued.\" The department directed businesses to review inventories, formulations, labeling and suppliers before the deadline. The Herald also reported that under existing Florida rules, violations involving hemp products intended for human consumption can bring fines of up to $5,000 per violation, as well as permit suspensions or revocations.\n\nWhy it matters: while Congress argues over another delay, at least one large state has already told retailers how it plans to enforce the change. The federal 0.4 mg per-container cap would knock out most hemp THC drinks and gummies unless lawmakers act first.",
+  "link": {
+    "href": "https://foodpermit.fdacs.gov/Documents/Notice-December-2026.pdf",
+    "label": "Read the FDACS notice (PDF) →"
+  },
+  "also": {
+    "href": "https://themarijuanaherald.com/2026/12/florida-announces-it-will-issue-stop-sale-orders-and-potential-fines-for-hemp-products-starting-december-11/",
+    "label": "The Marijuana Herald, Dec. 5",
+    "prefix": "also:"
+  },
+  "image": {
+    "image": "images/articles/photos/florida-hemp-stop-sale-hero.webp",
+    "og": "images/articles/photos/florida-hemp-stop-sale-og.jpg",
+    "alt": "The columned facade and striped awnings of Florida's Historic Capitol in Tallahassee, with state flags in front.",
+    "caption": "Florida's Historic Capitol in Tallahassee (file photo). The agriculture department's notice covers food establishments statewide.",
+    "credit": {
+      "author": "DXR",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Florida_State_Capitol,_Tallahassee,_East_view_20160711_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

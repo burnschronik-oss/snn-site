@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-06",
+  "slug": "rhode-island-cannabis-dashboard",
+  "position": 5,
+  "category": "State · Business · Rhode Island",
+  "categoryClass": "biz",
+  "source": "The Marijuana Herald",
+  "published": "Dec. 5, 2026",
+  "headline": "Rhode Island Posts a Public Cannabis Dashboard, and $112 Million in 2026 Sales So Far",
+  "dek": "The state's Cannabis Control Commission, with Metrc, replaced its old industry dashboard. The Marijuana Herald read the new figures Friday.",
+  "body": "Rhode Island has launched a new public \"Cannabis Market Landscape\" dashboard, developed by the state Cannabis Control Commission with Metrc, the company that runs the state's seed-to-sale tracking system, The Marijuana Herald reported Friday. The Herald said the new page replaces the state's previous Industry Data Dashboard and was announced in a Metrc bulletin. According to the Herald's reading of the dashboard, licensed businesses have recorded $112.23 million in retail sales so far in 2026, counting adult-use and medical purchases, with 67 active marijuana business licenses, 11,758 unique medical patients and a product-testing pass rate of 96.44%. The Herald said the dashboard starts with Jan. 1, 2026, data, lets users filter by date and license type, and does not include the current month or confidential business or personal information. The commission's industry-data page also warns licensees that the federal 0.4 mg hemp THC cap is scheduled for Dec. 11.\n\nWhy it matters: it is a rare, official, public look at a small adult-use market's sales, testing and patient counts, posted in the same week Congress is fighting over hemp. We were not able to re-read the live dashboard figures ourselves, so the numbers above are the Herald's.",
+  "link": {
+    "href": "https://themarijuanaherald.com/2026/12/rhode-island-launches-new-public-marijuana-data-dashboard-revealing-112-million-in-sales-so-far-in-2026/",
+    "label": "Read The Marijuana Herald →"
+  },
+  "also": {
+    "href": "https://ccc.ri.gov/cannabis-industry-data?language=en",
+    "label": "Rhode Island CCC industry data page",
+    "prefix": "also:"
+  },
+  "image": {
+    "image": "images/articles/photos/rhode-island-cannabis-dashboard-hero.webp",
+    "og": "images/articles/photos/rhode-island-cannabis-dashboard-og.jpg",
+    "alt": "The marble front and central dome of the Rhode Island State House in Providence against a deep blue sky.",
+    "caption": "The Rhode Island State House in Providence (file photo, September 2026). The new dashboard is published by the state's Cannabis Control Commission.",
+    "credit": {
+      "author": "Frank Schulenburg",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhode_Island_State_House_(2026)-L1001135.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

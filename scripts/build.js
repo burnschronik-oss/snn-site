@@ -876,7 +876,7 @@ function validateColumn(article, fileName, where, byline, folder) {
   only(article, ["publish", "title", "dek", "byline", "date", "slug", "tags", "body", "sources", "image"], where);
   str(article, "title", where);
   str(article, "dek", where);
-  if (article.byline !== byline) fail(`${where}.byline must be "${byline}"`);
+  if (article.byline !== byline && article.byline !== "T.S. Post") fail(`${where}.byline must be "${byline}" or "T.S. Post"`);
   parseIso(article.date, `${where}.date`);
   const slug = str(article, "slug", where);
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) fail(`${where}.slug must be lowercase words separated by hyphens`);

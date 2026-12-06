@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-06",
+  "slug": "gop-trump-hemp-shutdown",
+  "position": 2,
+  "category": "Federal law · Hemp",
+  "categoryClass": "fed",
+  "source": "Politico",
+  "published": "Dec. 6, 2026",
+  "headline": "GOP Senators Say the Hemp Ban Fight Could Help Tip a Shutdown",
+  "dek": "The short-term funding bill and the hemp delay both run out late Friday. Politico reports some Republicans say another delay would break a White House promise.",
+  "body": "With days left to avert a government shutdown, a group of congressional Republicans is fighting the White House over intoxicating hemp products, Politico reported Sunday. The current short-term funding bill expires late Friday, and with it the provision that delayed a nationwide hemp restriction. Sen. Pete Ricketts of Nebraska said, \"The White House assured us there'd be no more delays.\" Sen. Tom Cotton said the administration's request to keep some products on shelves \"will threaten the entire bill.\" Sen. John Kennedy of Louisiana called hemp \"a major sticking point\" and one of the last unsettled items in the year-end package. Politico said the White House is pushing to allow certain hemp products to remain if they are marketed for conditions such as chronic pain and anxiety, and that the White House did not respond to a request for comment.\n\nWhy it matters: Friday is now a double deadline. Sens. Rand Paul and James Comer want a one-year pause; Sens. Tim Sheehy and Amy Klobuchar are circulating a 21+ rulebook that, in the latest draft, would also ban intoxicating hemp vapes and some topicals. Sen. Katie Britt said that bill has the most momentum, and that she is unsure how it hits before Dec. 11.",
+  "link": {
+    "href": "https://www.politico.com/news/2026/12/06/hemp-products-ban-shutdown-01194783",
+    "label": "Read Politico's report →"
+  },
+  "also": {
+    "href": "https://www.paul.senate.gov/senator-paul-congressman-comer-urge-president-trump-to-support-one-year-reprieve-from-hemp-ban/",
+    "label": "Paul and Comer's Dec. 4 letter",
+    "prefix": "also:"
+  },
+  "image": {
+    "image": "images/articles/photos/gop-trump-hemp-shutdown-hero.webp",
+    "og": "images/articles/photos/gop-trump-hemp-shutdown-og.jpg",
+    "alt": "The west front of the United States Capitol, photographed from a terrace across the National Mall under a clear sky.",
+    "caption": "The west front of the U.S. Capitol, seen from a terrace across the Mall (file photo).",
+    "credit": {
+      "author": "Beethoven",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018-03-25_%E2%80%93_United_States_Capitol_West_Front,_viewed_from_the_Newseum_terrace_%E2%80%93_Washington,_D.C.,_United_States.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}
