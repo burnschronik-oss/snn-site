@@ -3065,7 +3065,8 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     fail("feed-full.xml is missing review source links");
   }
   const home = fs.readFileSync(path.join(outDir, "index.html"), "utf8");
-  if (!home.includes(esc(editions[0].topStories.lead.headline))) fail("Homepage is not the latest edition");
+  const frontLead = stories.length ? pickLead(stories).headline : editions[0].topStories.lead.headline;
+  if (!home.includes(esc(frontLead))) fail("Homepage is not the latest edition");
   if (!home.includes(`rel="canonical" href="${ORIGIN}/"`)) fail("Homepage canonical is not /");
   if (!home.includes('"@type":"WebSite"') && !home.includes('"@type": "WebSite"')) fail("Homepage is missing WebSite JSON-LD");
   if (!home.includes("application/rss+xml")) fail("Homepage is missing the feed link");
