@@ -237,7 +237,7 @@ The "Submit your shot" box is part of the page template, not the weekly file. Th
 
 ## What stays on every page
 
-The 21+ gate, the disclaimer at the top, and the footer are in `scripts/build.js` and `scripts/partials/`. They are not fields in the edition file, so an edition edit cannot drop them. The footer mail link is tips@thestonerpost.com. Pages do not load remote fonts or remote images. Source links are ordinary links a reader chooses to open. Every page, including future editions, loads one script just before `</body>`: Cloudflare Web Analytics, the free cookieless beacon. The footer and the About page say so. There is no content-security-policy meta tag. This repo does not change burnschronikstudios.com or `app-ads.txt`.
+The 21+ gate, the disclaimer at the top, and the footer are in `scripts/build.js` and `scripts/partials/`. They are not fields in the edition file, so an edition edit cannot drop them. The footer mail link is tips@thestonerpost.com. Pages do not load remote fonts or remote images. Source links are ordinary links a reader chooses to open. Every page, including future editions, loads two third-party scripts: the X conversion tracking pixel (pixel ID `rllyd`) just before `</head>`, and Cloudflare Web Analytics, the free cookieless beacon, just before `</body>`. The footer names the Cloudflare beacon. The Privacy page describes both. There is no content-security-policy meta tag. This repo does not change burnschronikstudios.com or `app-ads.txt`.
 
 ## House ads
 

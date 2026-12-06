@@ -1758,6 +1758,7 @@ ${jsonLd || ""}
 <link rel="preload" href="${esc(prefix)}fonts/BarlowCondensed-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${esc(prefix)}fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${esc(prefix)}css/style.css">
+${partial("x-pixel.html")}
 </head>
 <body>
 <noscript><p class="notice" role="note"><strong>The Stoner Post is for adults 21 and older.</strong> By reading on you confirm you are 21 or older. Turn on JavaScript to see the age check.</p></noscript>
@@ -2429,14 +2430,14 @@ function renderPrivacy(prefix) {
   return `<main id="top" class="wrap"><article class="column">
     <h2>Privacy</h2>
     <p class="dek">What this site collects, and what it does not. The Stoner Post is for adults 21 and older.</p>
-    <p>Effective December 4, 2026. We will post any change on this page and update this date.</p>
+    <p>Effective December 5, 2026. We will post any change on this page and update this date.</p>
     <p>The Stoner Post is published by BurnsChronik Studios. You do not need an account to read it. We do not sell cannabis, and we do not sell anything else here.</p>
     <h3>What we collect and who handles it</h3>
-    <p>Newsletter: your email address, handled by Kit (kit.com). Photos, grows and review pitches: your name or credit, email, city, caption and any photo you attach, sent by our form to The Stoner Post's email inbox (processed by Cloudflare and our email provider). Visits: Cloudflare Web Analytics, no cookies. We do not sell your information. We do not share it except with these providers to run the site.</p>
+    <p>Newsletter: your email address, handled by Kit (kit.com). Photos, grows and review pitches: your name or credit, email, city, caption and any photo you attach, sent by our form to The Stoner Post's email inbox (processed by Cloudflare and our email provider). Visits: Cloudflare Web Analytics, no cookies; and an X (X Corp.) advertising pixel used to measure ad conversions. We do not sell your information. We do not share it except with these providers to run the site and measure our advertising.</p>
     <h3>Giveaway entries</h3>
     <p>If you enter a Stoner Post giveaway, we collect your name and email. If you win, we may also collect a copy of identification to confirm you are 21 or older. We use that only to run the giveaway, choose winners, and deliver prizes. We do not sell it. Email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a> to see, correct or delete it.</p>
     <h3>Visits</h3>
-    <p>${VISIT_NOTE} That beacon is the only analytics we run. The newsletter form is provided by Kit.</p>
+    <p>${VISIT_NOTE} We also load an X (X Corp.) advertising pixel on every page to measure whether ads on X led people here. That pixel may set cookies or use similar identifiers. Read <a href="https://x.com/en/privacy" rel="noopener" target="_blank">X's privacy policy</a>. The newsletter form is provided by Kit.</p>
     <h3>Photos and grows you send</h3>
     <p>Picture of the Week and Submit your grow are forms on this site. What you type, and the photo you attach, is emailed to The Stoner Post. A person reads it. We do not put that photo or those details into an account, because there are no accounts.</p>
     <h3>Review submissions</h3>
@@ -2444,11 +2445,12 @@ function renderPrivacy(prefix) {
     <h3>Newsletter</h3>
     <p>Signups are handled by Kit (kit.com), which stores your email to send the newsletter. Read <a href="https://kit.com/privacy" rel="noopener" target="_blank">Kit's privacy policy</a>. You can unsubscribe from any email.</p>
     <h3>Do Not Track</h3>
-    <p>We do not use cross-site tracking, so we do not change anything when your browser sends a Do Not Track signal. The newsletter signup form is run by Kit and may load Kit's scripts when you use it; see Kit's privacy policy.</p>
+    <p>We do not change the Cloudflare analytics beacon or the X advertising pixel when your browser sends a Do Not Track signal. The X pixel may be used for advertising measurement across sites. The newsletter signup form is run by Kit and may load Kit's scripts when you use it; see Kit's privacy policy.</p>
     <h3>Your choices</h3>
-    <p>Email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a> to see, correct or delete what you sent us. You can unsubscribe from the newsletter from any email.</p>
+    <p>You can limit or turn off X's personalized advertising in <a href="https://x.com/settings/account/personalization" rel="noopener" target="_blank">X's personalization settings</a> (you may need an X account). You can also block or clear cookies and third-party scripts in your browser. Email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a> to see, correct or delete what you sent us. You can unsubscribe from the newsletter from any email.</p>
     <h3>Ads</h3>
     <p>The Stoner Post shows house ads for games and apps from BurnsChronik Studios, the publisher of this site. Those are ordinary links to the studio site or an official store page. They do not use tracking pixels, cookies, or third-party ad code.</p>
+    <p>We may also run ads for The Stoner Post on X. Those ads are measured with the X pixel described under Visits.</p>
     <p>Ads may show later through the Mantis Ad Network. Mantis ads are not on the site now. This section will be updated before any Mantis ads go live.</p>
     <h3>Contact</h3>
     <p>Questions about this page, a correction, or something you sent us: email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a>.</p>
@@ -2996,6 +2998,11 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     if (/preview-bar|>PREVIEW</.test(text)) fail(`${name} still contains the preview banner`);
     if (!text.includes(BEACON)) fail(`${name} is missing the Cloudflare Web Analytics beacon`);
     if (!text.includes(VISIT_NOTE)) fail(`${name} is missing the analytics disclosure`);
+    const pixelHits = text.match(/twq\('config','rllyd'\)/g) || [];
+    if (pixelHits.length !== 1) fail(`${name} should contain twq('config','rllyd') exactly once`);
+    const headEnd = text.indexOf("</head>");
+    const pixelPos = text.indexOf("twq('config','rllyd')");
+    if (headEnd < 0 || pixelPos > headEnd) fail(`${name} is missing the X pixel before </head>`);
     if (!text.includes(KIT_SIGNUP)) fail(`${name} is missing the Kit signup`);
     for (const match of text.matchAll(/<script\b[^>]*\bsrc=['"]([^'"]+)['"]/gi)) {
       if (!ALLOWED_SCRIPTS.has(match[1])) fail(`${name} loads an external script: ${match[1]}`);
@@ -3222,12 +3229,16 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!about.includes("The Weekly Burn")) fail("About page is missing the reviews link");
   const privacyPage = fs.readFileSync(path.join(outDir, "privacy", "index.html"), "utf8");
   if (!privacyPage.includes("Review submissions")) fail("Privacy page is missing review submissions");
-  if (!privacyPage.includes("Effective December 4, 2026")) fail("Privacy page is missing the effective date");
+  if (!privacyPage.includes("Effective December 5, 2026")) fail("Privacy page is missing the effective date");
   if (!privacyPage.includes("What we collect and who handles it")) fail("Privacy page is missing the processors section");
   if (!privacyPage.includes("Do Not Track")) fail("Privacy page is missing the Do Not Track statement");
   if (!privacyPage.includes("Giveaway entries")) fail("Privacy page is missing the giveaway entries section");
   if (!privacyPage.includes("Your choices")) fail("Privacy page is missing the choices section");
   if (privacyPage.includes("only analytics script on these pages")) fail("Privacy page still claims the beacon is the only analytics script");
+  if (privacyPage.includes("That beacon is the only analytics we run")) fail("Privacy page still claims the beacon is the only analytics we run");
+  if (privacyPage.includes("We do not use cross-site tracking")) fail("Privacy page still claims we do not use cross-site tracking");
+  if (!privacyPage.includes("https://x.com/en/privacy")) fail("Privacy page is missing X's privacy policy");
+  if (!privacyPage.includes("X (X Corp.) advertising pixel")) fail("Privacy page is missing the X pixel disclosure");
   const contactPage = fs.readFileSync(path.join(outDir, "contact", "index.html"), "utf8");
   if (!contactPage.includes("mailto:tips@thestonerpost.com") || !contactPage.includes("mailto:sean@thestonerpost.com")) {
     fail("Contact page is missing tips@ or sean@thestonerpost.com");
