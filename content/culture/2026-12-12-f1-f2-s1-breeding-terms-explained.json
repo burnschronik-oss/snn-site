@@ -1,0 +1,193 @@
+{
+  "title": "F1, F2, S1, BX: The Letters on a Seed Pack, Decoded",
+  "dek": "Breeding labels look like a secret handshake, but they're family-tree shorthand. Learn to read them and you'll know why one pack grows up alike and another is a box of surprises.",
+  "byline": "Sean",
+  "date": "2026-12-12",
+  "slug": "f1-f2-s1-breeding-terms-explained",
+  "tags": [
+    "feature",
+    "explainer",
+    "genetics",
+    "breeding",
+    "F1",
+    "F2",
+    "S1",
+    "backcross",
+    "IBL",
+    "phenotype",
+    "culture"
+  ],
+  "body": [
+    "When I look at a seed pack, or at a cross listed on a jar, the letters are the part most people skim. They shouldn't. They're the family tree in shorthand. Dutch Passion's published listing for its Fruit Bomb Punch (viewed Dec. 8, 2026) gives the cross as “Erdbeer IBL x (Tangie x Cherry Pie) BX1 x Sugar Bomb Punch.” One line, two breeding labels: IBL and BX1. By the end of this piece you'll be able to read it.",
+    "House rules first. This is for adults 21+, it's about genetics and labels, not a grow guide, and we don't link to places that sell seeds. Federal rules on cannabis seeds are in motion this month, so check current law before you do anything with a seed ([our earlier coverage is here](https://thestonerpost.com/news/2026/12/04/cannabis-seeds-dec-11/)). The Stoner Post™ is here to help you read the label, not sell you the pack.",
+    {
+      "type": "h2",
+      "html": "Start with the family tree: P, F1, F2"
+    },
+    "P is the parents. The F stands for “filial,” as in offspring, and F1 is the [“first filial generation,”](https://scholar.lib.vt.edu/ejournals/JARS/v59n4/v59n4-hyatt1.htm) the first batch of kids from that cross. Cross two F1 plants, or let one self-pollinate, and you get F2. Cross F2s and you get F3. Same letter, one more step down the tree.",
+    "Here's why people care. If the parents are true-breeding, meaning each carries two identical copies of the genes in question, every F1 plant gets one copy from each side and ends up with the same combination. South Dakota State's extension service says the first generation from two inbred lines will be [“more or less identical,”](https://extension.sdstate.edu/saving-seed-will-seed-produce-plants-similar-plant-it-was-collected) and the next generation gets a random mixture, with “a whole range” of results. That's why gardeners are told not to save seed from F1 plants.",
+    "Cannabis has a textbook case. In a [2003 study in the journal Genetics](https://academic.oup.com/genetics/article/163/1/335/6050142), researchers crossed inbred plants that made pure CBD with inbred plants that made pure THC. Every F1 plant came out mixed. When they self-fertilized F1s, the F2 offspring split into pure CBD, mixed and pure THC in a 1:2:1 ratio. Uniform kids, then a reshuffled grandkid generation.",
+    {
+      "type": "figure",
+      "image": "images/articles/f1-f2-s1-breeding-terms-explained-diagram-p-f1-f2.webp",
+      "alt": "Two-panel diagram. Left: true-breeding parents AA and aa make four identical Aa F1 plants, and F1 plants cross to give F2 plants in a 1 AA, 2 Aa, 1 aa mix. Right: mixed parents Aa and Aa make an F1 that already varies.",
+      "caption": "Illustration by The Stoner Post.",
+      "width": 1600,
+      "height": 1100
+    },
+    {
+      "type": "h2",
+      "html": "The catch: most cannabis parents aren't pure"
+    },
+    "Textbook F1 uniformity assumes true-breeding parents. Most cannabis parents aren't. Cannabis is mostly dioecious (separate male and female plants) and wind-pollinated, so it naturally outcrosses and holds a lot of genetic variation. A [Nature pangenome paper](https://www.nature.com/articles/s41586-025-09065-0) put SNP-based heterozygosity at 1% to 2.5%, “consistent with a predominantly outcrossing behaviour.” A [2025 genome study](https://doi.org/10.3390/ijms26031165) adds that dioecious, outcrossing cannabis keeps high heterozygosity and genetic load, so selfing it can cause inbreeding depression.",
+    "Translation: cross two mixed-gene hybrids and the pack can say F1 while the seeds already vary like an F2. That's the mixed-parents panel above. Crosses of hybrid parents get a name, polyhybrid. One community breeding guide says [most cannabis seed sold today is that kind, labeled F1 anyway](https://www.thcfarmer.com/learn/what-are-the-different-types-of-crosses.326/). We couldn't verify that share, but the biology explains why it would be common.",
+    "Real F1 hybrids take work. A Southern Cross University team ran up to six rounds of single-seed descent in about 18 months to build inbred parents, then made five F1 hybrids. They were [more uniform than the original or inbred lines](https://www.eurekalert.org/news-releases/1133535) and more vigorous than their inbred parents, with seed yield up 3.9% to 155% over the parents' average. That's hybrid vigor, or heterosis. The authors call it a proof of concept, not a finished product.",
+    "So read “F1” carefully. It tells you where a plant sits in a cross's family tree. It doesn't tell you how alike the plants will be. For that, ask what the parents were.",
+    {
+      "type": "h2",
+      "html": "IBL: a line, not a number"
+    },
+    "IBL is an inbred line: a family bred among close relatives, or by selfing, with selection every round, until it grows out uniform for the traits the breeder picked. The label carries no generation count. “Stable” just means it breeds close to true for those traits. One community guide says members [most often call a sibling line stable around F5](https://www.thcfarmer.com/learn/cannabis-breeding-what-is-an-f1-f2-and-ibl.319/), with answers from F3 to F8, and that a grow-out of 30 plants with no off-types beats any number. In other words, stable is a practical claim, not a certification.",
+    "Inbreeding has a price. In a [2024 University of Connecticut study](https://journals.ashs.org/view/journals/hortsci/59/12/article-p1795.xml), plants from one cultivar's fourth selfed generation came out uniformly diminutive, likely from inbreeding depression. Inbreed too long and plants can suffer, which is why the F1 of two unrelated inbred lines is such a prize.",
+    {
+      "type": "h2",
+      "html": "S1: one plant selfed, and where feminized seed fits"
+    },
+    "S1 is the first selfed generation: both sets of genes come from the same plant. Cannabis usually comes in two sexes, females (XX) and males (XY), so a female can't self on her own. Breeders get her to make pollen with a silver-based treatment such as silver thiosulfate, which researchers have shown [produces male flowers on genetically female hemp plants, and female seed](https://journals.ashs.org/downloadpdf/view/journals/horttech/28/6/article-p743.pdf). That's all I'll say about the how. This isn't a manual.",
+    "Feminized seed is made when that pollen goes onto a female. [Put it on a different female](https://doi.org/10.3390/horticulturae11111286) and you get a feminized cross. Put it on the same plant and you get an S1. So S1 is one route to feminized seed, not a synonym for it.",
+    "Is S1 seed a clone of mom? No. Every gene comes from her, but they get reshuffled. If she's mixed for a trait, her S1s can split. The same community guide lists selfing as a cross that [splits where the parent is mixed](https://www.thcfarmer.com/learn/what-are-the-different-types-of-crosses.326/).",
+    {
+      "type": "h2",
+      "html": "BX: back toward a parent"
+    },
+    "BX is backcross: offspring crossed back to one of its parents, called the recurrent parent. Breeders use it to keep most of one parent's character while carrying over a trait from the other. An Ohio State extension page explains that [each generation of backcrossing cuts the donor parent's share in half](https://plant-breeding-genomics.extension.org/backcrossing-backcross-bc-populations-and-backcross-breeding/). An F1 is 50/50. On average, BX1 is 75% recurrent parent, BX2 is 87.5%, and BX3 is about 93.75%. Those are averages, and real plants vary. The BX number counts trips back to a parent. It isn't a quality score.",
+    {
+      "type": "figure",
+      "image": "images/articles/f1-f2-s1-breeding-terms-explained-diagram-s1-backcross.webp",
+      "alt": "Two-panel diagram. Left: one Aa plant pollinates itself, and its S1 seeds are a mix of AA, Aa and aa. Right: bars show the recurrent parent's average share of genes rising from 50 percent at F1 to 75 percent at BX1, 87.5 percent at BX2 and 93.75 percent at BX3.",
+      "caption": "Illustration by The Stoner Post.",
+      "width": 1600,
+      "height": 1100
+    },
+    "Back to our hook. Dutch Passion's listing says the line began with a Swiss Erdbeer inbred line, that an Erdbeer plant was accidentally pollinated by a nearby Tangie x Cherry Pie clone, and that a standout offspring was backcrossed to the original Erdbeer IBL before the final cross to the breeder's Sugar Bomb Punch. That appears to be what the BX1 in the label points to. It's the breeder's account, and we can't verify the breeding history ourselves.",
+    {
+      "type": "h2",
+      "html": "Genotype, phenotype and the pheno hunt"
+    },
+    "Genotype is the genes a plant carries. Phenotype is what you can observe: height, structure, smell, color. The [National Human Genome Research Institute](https://www.genome.gov/genetics-glossary/Phenotype) says phenotype comes from genotype plus the environment. In cannabis, [clones grown under three different light sources](https://researchportal.helsinki.fi/en/publications/the-effect-of-light-spectrum-on-the-morphology-and-cannabinoid-co/) differed in plant shape and cannabinoid content. Same genes, different light, different plant.",
+    "Seeds from one pack carry different genotypes, so they can show different phenotypes. Growers shorten it to “pheno” for one distinct type in a seed lot, and a pheno hunt is the search for the standout. Even Dutch Passion's listing says the aroma has different background notes “depending on the phenotype.” Seed gives you a range. The pack can't promise which plant you'll get.",
+    {
+      "type": "h2",
+      "html": "What the letters can't tell you"
+    },
+    "None of these labels says anything about potency, flavor or quality. They're pedigree. If a number on a jar is the least interesting thing about it, as we argued in [Stop Shopping by the Number](https://thestonerpost.com/culture/thc-number-isnt-the-whole-story/), the letters are the next most overrated. Use them to understand how a cross was built, and treat them like any other claim on a label: it's the breeder's word until someone checks.",
+    {
+      "type": "box",
+      "title": "Quick-reference glossary",
+      "html": "<li><em>P:</em> the parents of a cross.</li><li><em>F1, F2, F3:</em> first, second and third generations of that cross. F1 comes from the two parents, F2 from crossing F1s, and so on.</li><li><em>Inbred line (IBL):</em> a line bred close for generations until it grows out uniform for chosen traits.</li><li><em>Stable:</em> breeds close to true for the traits the breeder cares about. No official cutoff.</li><li><em>Polyhybrid:</em> a cross whose parents are themselves hybrids. Seeds can vary even if the pack says F1.</li><li><em>Hybrid vigor (heterosis):</em> an F1 of unrelated inbred parents can outperform both. It fades in later generations.</li><li><em>S1:</em> first selfed generation, from one plant's own pollen. Siblings, not clones.</li><li><em>Feminized seed:</em> seed that grows female plants. S1 is one way to get it.</li><li><em>BX1, BX2, BX3:</em> first, second and third backcrosses to a parent. Averages: 75%, 87.5% and about 93.75% recurrent parent.</li><li><em>Genotype / phenotype:</em> the genes a plant carries / what you can observe. Phenotype is genotype plus environment.</li><li><em>Pheno hunt:</em> growing out a seed lot to find the standout type.</li>"
+    },
+    "*For adults 21+. Educational only: not a grow guide, legal advice, medical advice or an offer to sell seeds.*"
+  ],
+  "sources": [
+    {
+      "title": "Fruit Bomb Punch listing, as viewed Dec. 8, 2026 (breeder's published cross and breeding history; not linked, per our no-seed-seller-links rule)",
+      "outlet": "Dutch Passion",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "What's the Difference Between F1 and F2?",
+      "outlet": "Journal of the American Rose Society, v59 n4",
+      "url": "https://scholar.lib.vt.edu/ejournals/JARS/v59n4/v59n4-hyatt1.htm"
+    },
+    {
+      "title": "Saving Seed: Will the seed produce plants similar to the plant it was collected from?",
+      "outlet": "South Dakota State University Extension",
+      "url": "https://extension.sdstate.edu/saving-seed-will-seed-produce-plants-similar-plant-it-was-collected",
+      "date": "2024-09-16"
+    },
+    {
+      "title": "The Inheritance of Chemical Phenotype in Cannabis sativa L.",
+      "outlet": "Genetics (de Meijer et al.)",
+      "url": "https://academic.oup.com/genetics/article/163/1/335/6050142",
+      "date": "2003-01-01"
+    },
+    {
+      "title": "Domesticated cannabinoid synthases amid a wild mosaic cannabis pangenome",
+      "outlet": "Nature",
+      "url": "https://www.nature.com/articles/s41586-025-09065-0",
+      "date": "2025-05-28"
+    },
+    {
+      "title": "Comparison of Recombination Rate, Reference Bias, and Unique Pangenomic Haplotypes in Cannabis sativa Using Seven De Novo Genome Assemblies",
+      "outlet": "International Journal of Molecular Sciences",
+      "url": "https://doi.org/10.3390/ijms26031165",
+      "date": "2025-01-29"
+    },
+    {
+      "title": "Hybrid seeds could stabilize cannabis crops (on Garcia-de Heer et al., Horticulture Research, published Feb. 19, 2026)",
+      "outlet": "EurekAlert",
+      "url": "https://www.eurekalert.org/news-releases/1133535",
+      "date": "2026-06-25"
+    },
+    {
+      "title": "F1 Hybrid Seed Can Enhance Cannabis Crop Uniformity and Yield",
+      "outlet": "HortScience (McDonald and Lubell-Brand)",
+      "url": "https://journals.ashs.org/view/journals/hortsci/59/12/article-p1795.xml",
+      "date": "2024-11-15"
+    },
+    {
+      "title": "Foliar Sprays of Silver Thiosulfate Produce Male Flowers on Female Hemp Plants (December 2018)",
+      "outlet": "HortTechnology (Lubell and Brand)",
+      "url": "https://journals.ashs.org/downloadpdf/view/journals/horttech/28/6/article-p743.pdf"
+    },
+    {
+      "title": "Chemical Masculinization of Female Cannabis sativa L.: Impacts on Pollen Viability and Feminized Seed Production",
+      "outlet": "Horticulturae (Fitzgerald et al.)",
+      "url": "https://doi.org/10.3390/horticulturae11111286",
+      "date": "2025-10-25"
+    },
+    {
+      "title": "Backcrossing, Backcross (BC) Populations, and Backcross Breeding",
+      "outlet": "Plant Breeding and Genomics, Ohio State University (eXtension)",
+      "url": "https://plant-breeding-genomics.extension.org/backcrossing-backcross-bc-populations-and-backcross-breeding/",
+      "date": "2019-11-14"
+    },
+    {
+      "title": "Phenotype",
+      "outlet": "National Human Genome Research Institute",
+      "url": "https://www.genome.gov/genetics-glossary/Phenotype",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "The Effect of Light Spectrum on the Morphology and Cannabinoid Content of Cannabis sativa L. (2018)",
+      "outlet": "Medical Cannabis and Cannabinoids, via University of Helsinki Research Portal",
+      "url": "https://researchportal.helsinki.fi/en/publications/the-effect-of-light-spectrum-on-the-morphology-and-cannabinoid-co/"
+    },
+    {
+      "title": "Cannabis Breeding - What is an F1, F2, and IBL? (community guide, updated Nov. 5, 2026)",
+      "outlet": "THCFarmer",
+      "url": "https://www.thcfarmer.com/learn/cannabis-breeding-what-is-an-f1-f2-and-ibl.319/",
+      "date": "2026-11-05"
+    },
+    {
+      "title": "What are the different types of crosses? (community guide, updated Nov. 5, 2026)",
+      "outlet": "THCFarmer",
+      "url": "https://www.thcfarmer.com/learn/what-are-the-different-types-of-crosses.326/",
+      "date": "2026-11-05"
+    },
+    {
+      "title": "Cannabis Seeds Aren't Banned on Dec. 11. Most High-THC Ones Just Stop Counting as Hemp.",
+      "outlet": "The Stoner Post",
+      "url": "https://thestonerpost.com/news/2026/12/04/cannabis-seeds-dec-11/",
+      "date": "2026-12-04"
+    }
+  ],
+  "image": {
+    "image": "images/articles/f1-f2-s1-breeding-terms-explained-hero.webp",
+    "og": "images/articles/f1-f2-s1-breeding-terms-explained-og.jpg",
+    "alt": "A pedigree of cannabis plants in pots: a green parent and a purple parent at the top, a row of matching green-and-purple plants below them, and a bottom row of varied green, purple and mixed plants joined by gold lines.",
+    "caption": "Illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
+  }
+}
