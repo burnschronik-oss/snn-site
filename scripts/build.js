@@ -22,6 +22,10 @@ const INDEXNOW_KEY = "45287135bbe3ad724112e96c57324ee1";
 const BUSINESS_EMAIL = "sean@thestonerpost.com";
 const BUSINESS_PHONE = "(619) 719-1276";
 const BUSINESS_PHONE_TEL = "+16197191276";
+// Brand marks (Sean, Dec. 8, 2026): "The Stoner Post™" on prominent and first uses, slogan "Top Shelf News™". See "Brand" in README.md.
+const BRAND_TM = "The Stoner Post™";
+const SLOGAN_TM = "Top Shelf News™";
+const TRADEMARK_LINE = "The Stoner Post and Top Shelf News are trademarks of BurnsChronik Studios.";
 const VISIT_NOTE = "We count visits with Cloudflare Web Analytics, which uses no cookies. After the 21+ check we also load an X advertising pixel that may set cookies and track you across sites; see Privacy.";
 const BEACON = "<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"74684c2eb9364857877c68a96a18c7e2\"}'></script><!-- End Cloudflare Web Analytics -->";
 const KIT_SIGNUP = `<script async data-uid="c23446c882" src="https://thestonerpost.kit.com/c23446c882/index.js"></script>`;
@@ -33,20 +37,20 @@ const ALLOWED_SCRIPTS = new Set([
 const SHOP_GUIDE_URL = "https://thestonerpost.kit.com/fade8d8d9a";
 const SCHEDULES = {
   daily: {
-    taglineHtml: "A new edition every day by 8 AM Pacific. <em>Mellow delivery.</em>",
-    meta: "The Stoner Post: a cannabis magazine for adults 21+. A new edition every day by 8 AM Pacific. Top stories, SoCal deals, munchies and picks.",
+    taglineHtml: "A new edition every day by 8 AM Pacific. <em>Top Shelf News™</em>",
+    meta: "The Stoner Post: Top Shelf News™. A cannabis magazine for adults 21+. A new edition every day by 8 AM Pacific. Top stories, SoCal deals, munchies and picks.",
     aboutHtml: "The Stoner Post is an online cannabis magazine for adults 21+, with a new edition every day by 8 AM Pacific, published by <strong>BurnsChronik Studios</strong>, Temecula, CA.",
     archive: "Past editions of The Stoner Post, a cannabis magazine for adults 21+ from BurnsChronik Studios. A new edition every day by 8 AM Pacific.",
   },
   mwf: {
-    taglineHtml: "New editions every Monday, Wednesday &amp; Friday. <em>Mellow delivery.</em>",
-    meta: "The Stoner Post: a cannabis magazine for adults 21+. New editions every Monday, Wednesday, and Friday. Top stories, SoCal deals, munchies and picks.",
+    taglineHtml: "New editions every Monday, Wednesday &amp; Friday. <em>Top Shelf News™</em>",
+    meta: "The Stoner Post: Top Shelf News™. A cannabis magazine for adults 21+. New editions every Monday, Wednesday, and Friday. Top stories, SoCal deals, munchies and picks.",
     aboutHtml: "The Stoner Post is an online cannabis magazine for adults 21+, with new editions every Monday, Wednesday, and Friday, published by <strong>BurnsChronik Studios</strong>, Temecula, CA.",
     archive: "Past editions of The Stoner Post, a cannabis magazine for adults 21+ from BurnsChronik Studios. New editions every Monday, Wednesday, and Friday.",
   },
   weekly: {
-    taglineHtml: "New editions every Monday. <em>Mellow delivery.</em>",
-    meta: "The Stoner Post: a cannabis magazine for adults 21+. New editions every Monday. Top stories, SoCal deals, munchies and picks.",
+    taglineHtml: "New editions every Monday. <em>Top Shelf News™</em>",
+    meta: "The Stoner Post: Top Shelf News™. A cannabis magazine for adults 21+. New editions every Monday. Top stories, SoCal deals, munchies and picks.",
     aboutHtml: "The Stoner Post is an online cannabis magazine for adults 21+, with a new edition every Monday, published by <strong>BurnsChronik Studios</strong>, Temecula, CA.",
     archive: "Past editions of The Stoner Post, a cannabis magazine for adults 21+ from BurnsChronik Studios. New editions every Monday.",
   },
@@ -1969,7 +1973,7 @@ function renderSignup(prefix, size) {
   const id = size === "home" ? ` id="newsletter"` : "";
   return `<aside class="signup signup-${size}"${id} aria-label="Newsletter signup">
     <h2>${title}</h2>
-    <p>${size === "home" ? "The day's stories, when there's something worth opening." : "One email. No account."}</p>
+    <p>${size === "home" ? `${esc(SLOGAN_TM)}. The day's stories, when there's something worth opening.` : `${esc(SLOGAN_TM)}. One email. No account.`}</p>
     ${KIT_SIGNUP}
     <p class="signup-guide">New: <a href="${esc(SHOP_GUIDE_URL)}" rel="noopener" target="_blank">free guide to 31 licensed shops near Temecula</a></p>
     <p class="signup-note">21+ only. Unsubscribe anytime. <a href="${privacy}">See our Privacy page.</a></p>
@@ -2034,6 +2038,7 @@ ${partial("notice-dismiss.js.html")}
 <meta property="og:image:height" content="${(ogImage || defaultOgImage()).height}">
 <meta property="og:image:alt" content="${esc((ogImage || defaultOgImage()).alt)}">
 <meta property="og:type" content="${esc(ogType || "website")}">
+<meta property="og:site_name" content="${esc(BRAND_TM)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(clip(description, 200))}">
@@ -2152,7 +2157,7 @@ function renderEditionPage(edition, ctx) {
 <main id="top" class="wrap">
   ${body}
 </main>`;
-  const fine = `Issue No. ${number} · ${edition.dateDisplay}. ${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. The name is set in Barlow Condensed.`;
+  const fine = `Issue No. ${number} · ${edition.dateDisplay}. ${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. The name is set in Barlow Condensed. ${TRADEMARK_LINE}`;
   return renderDocument({
     title,
     description,
@@ -2194,7 +2199,7 @@ function renderArchivePage(editions, { prefix, potwIgnored }) {
     main,
     showArchive: true,
     archivePage: true,
-    fine: `${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. The name is set in Barlow Condensed.`,
+    fine: `${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. The name is set in Barlow Condensed. ${TRADEMARK_LINE}`,
   });
 }
 
@@ -2231,7 +2236,7 @@ function pageShell(title, description, canonicalPath, prefix, body, showArchive,
     main: `${body}`,
     showArchive,
     archivePage: false,
-    fine: `${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. The name is set in Barlow Condensed.`,
+    fine: `${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. The name is set in Barlow Condensed. ${TRADEMARK_LINE}`,
     jsonLd,
     ogType,
     ogImage,
@@ -2575,8 +2580,8 @@ function columnArticleLd(article) {
 }
 
 function renderAbout(prefix) {
-  return `<main id="top" class="wrap"><section class="sec" id="about"><div class="sec-h"><h2>About The Stoner Post</h2></div></section><article class="column">
-    <p class="dek">The Stoner Post is a daily cannabis magazine for adults 21 and older, from BurnsChronik Studios in Temecula, California. It launched in December 2026.</p>
+  return `<main id="top" class="wrap"><section class="sec" id="about"><div class="sec-h"><h2>About The Stoner Post™</h2></div></section><article class="column">
+    <p class="dek">The Stoner Post is a daily cannabis magazine for adults 21 and older, from BurnsChronik Studios in Temecula, California. Our slogan is Top Shelf News™. It launched in December 2026.</p>
     <p>The Stoner Post covers US cannabis news: policy, legalization, business, science, and culture. It also covers licensed dispensary deals in Southern California, munchies, grow tips, culture and lifestyle, and pop culture.</p>
     <h3>Masthead</h3>
     <p>Sean Burns, Publisher &amp; Editor.</p>
@@ -2662,7 +2667,7 @@ function renderEditorialPolicy(prefix) {
   const p = prefix || "";
   return `<main id="top" class="wrap"><article class="column">
     <h2>Editorial and Ethics Policy</h2>
-    <p class="dek">How The Stoner Post decides what to publish, how we handle free products, and what we do when we get something wrong. Adults 21 and older.</p>
+    <p class="dek">How The Stoner Post™ decides what to publish, how we handle free products, and what we do when we get something wrong. Adults 21 and older.</p>
     <h3>Independence</h3>
     <ul>
       <li>Brands, retailers, and sponsors cannot buy, approve, or preview our coverage. A review is never promised to anyone.</li>
@@ -3266,7 +3271,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
     topLeft: `<span><strong>404</strong> · Page not found</span>`,
     main: `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>Page not found</h2><p>That link does not match a page on The Stoner Post.</p></div><p><a class="src" href="/">Back to the front page</a></p></section></main>`,
     showArchive,
-    fine: `${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. The name is set in Barlow Condensed.`,
+    fine: `${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. The name is set in Barlow Condensed. ${TRADEMARK_LINE}`,
   }));
 
   assertOutput(outDir, editions, potw, { stories, reviews, culture, grow });
@@ -3590,6 +3595,9 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   }
   if (!home.includes('rel="icon"') || !home.includes("apple-touch-icon") || !home.includes("site.webmanifest")) fail("Homepage is missing favicon, apple-touch-icon or manifest links");
   if (!home.includes("wordmark-compact-on-dark.svg") || !home.includes('alt="The Stoner Post"')) fail("Homepage is missing the compact wordmark");
+  if (/mellow delivery/i.test(home)) fail("Homepage still shows the old slogan (Mellow delivery)");
+  if (!home.includes(`<em>${SLOGAN_TM}</em>`) || !home.includes(`<span>${BRAND_TM}</span> · <span>${SLOGAN_TM}</span>`)) fail("Homepage masthead tagline or footer brand line is missing the slogan");
+  if (!home.includes(TRADEMARK_LINE)) fail("Homepage footer is missing the trademark line");
   if (!home.includes("stoner-post-theme") || !home.includes("stoner-post-21-ok")) fail("Homepage is missing the renamed theme or age-gate keys");
   if (home.includes("snn-theme") || home.includes("snn-21-ok")) fail("Homepage still contains legacy SNN localStorage keys");
   if (home.includes("#gate{display:none}")) fail("Homepage still hides the 21+ gate when JavaScript is off");

@@ -90,6 +90,7 @@ html[data-theme="light"] header .sp-logo-light,html[data-theme="light"] #gate .s
 a:has(.wordmark-wrap){text-decoration:none}
 #gate .sp-logo{height:auto;width:230px;margin:0 auto 14px}
 footer .sp-logo{height:44px;width:auto;margin-bottom:10px}
+footer .footer-brand{font:800 17px/1.15 var(--disp);text-transform:uppercase;letter-spacing:.06em;color:var(--lime);margin:0 0 10px}
 .tag{font:700 17px/1.15 var(--disp);text-transform:uppercase;letter-spacing:.05em;color:var(--muted);flex:1;min-width:180px}
 .tag em{font-style:normal;color:var(--green)}
 nav.main{display:flex;gap:4px;flex-wrap:wrap;flex:1 0 100%;border-top:3px solid var(--border);padding-top:8px}
