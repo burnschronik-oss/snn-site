@@ -855,6 +855,7 @@ function newsArticleLd({ headline, description, url, date, modified, author, ima
     author: { "@type": "Organization", name: author },
     publisher: {
       "@type": "Organization",
+      "@id": `${ORIGIN}/#publisher`,
       name: "The Stoner Post",
       url: `${ORIGIN}/`,
       logo: { "@type": "ImageObject", url: `${ORIGIN}/icon-512.png`, width: 512, height: 512 },
@@ -2101,6 +2102,18 @@ function renderTicker(items, prefix) {
 </div>`;
 }
 
+// Invisible share/SEO meta: article:published_time and article:modified_time for article pages,
+// read from the page's own NewsArticle JSON-LD so the two never disagree.
+function articleTimeMeta(ogType, jsonLd) {
+  if (ogType !== "article" || !jsonLd) return "";
+  const pub = /"datePublished":"([^"]+)"/.exec(jsonLd);
+  const mod = /"dateModified":"([^"]+)"/.exec(jsonLd);
+  let out = "";
+  if (pub) out += `\n<meta property="article:published_time" content="${esc(pub[1])}">`;
+  if (mod) out += `\n<meta property="article:modified_time" content="${esc(mod[1])}">`;
+  return out;
+}
+
 function renderDocument({ title, description, canonicalPath, prefix, topLeft, main, showArchive, archivePage, fine, jsonLd, ogType, ogImage, redirectTo }) {
   const homeHref = prefix || "./";
   const logoDark = esc((prefix || "") + "images/wordmark-compact-on-dark.svg");
@@ -2135,7 +2148,9 @@ ${partial("notice-dismiss.js.html")}
 <meta property="og:image:alt" content="${esc((ogImage || defaultOgImage()).alt)}">
 <meta property="og:type" content="${esc(ogType || "website")}">
 <meta property="og:site_name" content="${esc(BRAND_TM)}">
+<meta property="og:locale" content="en_US">${articleTimeMeta(ogType, jsonLd)}
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@TheStonerPost">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(clip(description, 200))}">
 <meta name="twitter:image" content="${esc((ogImage || defaultOgImage()).url)}">
@@ -2220,10 +2235,13 @@ function renderEditionPage(edition, ctx) {
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "Organization",
+          "@type": "NewsMediaOrganization",
           "@id": `${ORIGIN}/#publisher`,
-          name: "BurnsChronik Studios",
+          name: "The Stoner Post",
           url: `${ORIGIN}/`,
+          parentOrganization: { "@type": "Organization", name: "BurnsChronik Studios" },
+          sameAs: ["https://x.com/TheStonerPost", "https://www.instagram.com/thestonerpostmag/"],
+          publishingPrinciples: `${ORIGIN}/editorial-policy/`,
           email: TIPS_EMAIL,
           contactPoint: {
             "@type": "ContactPoint",
@@ -2237,7 +2255,7 @@ function renderEditionPage(edition, ctx) {
           "@type": "WebSite",
           "@id": `${ORIGIN}/#website`,
           name: "The Stoner Post",
-          alternateName: "The Stoner Post",
+          alternateName: "Stoner Post",
           url: `${ORIGIN}/`,
           publisher: { "@id": `${ORIGIN}/#publisher` },
         },
