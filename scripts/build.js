@@ -2931,6 +2931,7 @@ function renderFeed(items) {
     <title>The Stoner Post</title>
     <link>${ORIGIN}/</link>
     <atom:link href="${ORIGIN}/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <image>
       <url>${ORIGIN}/icon-512.png</url>
       <title>The Stoner Post</title>
@@ -3125,6 +3126,7 @@ function renderFullFeed(items) {
     <title>The Stoner Post</title>
     <link>${ORIGIN}/</link>
     <atom:link href="${ORIGIN}/feed-full.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <image>
       <url>${ORIGIN}/icon-512.png</url>
       <title>The Stoner Post</title>
