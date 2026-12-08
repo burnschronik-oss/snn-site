@@ -479,6 +479,117 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "originalDimensions": "8491x5639",
       "checked": "2026-12-06"
+    },
+    {
+      "article": "content/stories/2026-12-08-connecticut-thc-drinks-state-law.json",
+      "slug": "connecticut-thc-drinks-state-law",
+      "file": "assets/images/articles/photos/connecticut-thc-drinks-state-law-hero.webp",
+      "commonsFile": "File:Connecticut State Capitol in Hartford CT.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connecticut_State_Capitol_in_Hartford_CT.jpg",
+      "author": "12019",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalDimensions": "2199x1474",
+      "checked": "2026-12-08"
+    },
+    {
+      "article": "content/stories/2026-12-08-dc-circuit-dea-stay-lifted.json",
+      "slug": "dc-circuit-dea-stay-lifted",
+      "file": "assets/images/articles/photos/dc-circuit-dea-stay-lifted-hero.webp",
+      "commonsFile": "File:E. Barrett Prettyman United States Court House - Federal Court.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:E._Barrett_Prettyman_United_States_Court_House_-_Federal_Court.jpg",
+      "author": "Tony Webster",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "originalDimensions": "9504x6336",
+      "note": "Same photo as dea-pause, re-exported for this story.",
+      "checked": "2026-12-08"
+    },
+    {
+      "article": "content/stories/2026-12-08-farm-bill-hemp-provisions.json",
+      "slug": "farm-bill-hemp-provisions",
+      "file": "assets/images/articles/photos/farm-bill-hemp-provisions-hero.webp",
+      "commonsFile": "File:Hemp Farm MD (20200814-AMS-RAY-0002).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hemp_Farm_MD_(20200814-AMS-RAY-0002).jpg",
+      "author": "USDA AMS",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Hemp_Farm_MD_(20200814-AMS-RAY-0002).jpg",
+      "originalDimensions": "6240x4160",
+      "checked": "2026-12-08"
+    },
+    {
+      "article": "content/stories/2026-12-08-hemp-ban-stopgap-vote-scrapped.json",
+      "slug": "hemp-ban-stopgap-vote-scrapped",
+      "file": "assets/images/articles/photos/hemp-ban-stopgap-vote-scrapped-hero.webp",
+      "commonsFile": "File:Senate Wing of the U.S. Capitol (51845062495).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senate_Wing_of_the_U.S._Capitol_(51845062495).jpg",
+      "author": "Architect of the Capitol",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Senate_Wing_of_the_U.S._Capitol_(51845062495).jpg",
+      "originalDimensions": "8640x5760",
+      "checked": "2026-12-08"
+    },
+    {
+      "article": "content/stories/2026-12-08-house-hemp-guardrails-act.json",
+      "slug": "house-hemp-guardrails-act",
+      "file": "assets/images/articles/photos/house-hemp-guardrails-act-hero.webp",
+      "commonsFile": "File:Cannon House Office Building Rotunda (32479410447).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannon_House_Office_Building_Rotunda_(32479410447).jpg",
+      "author": "Architect of the Capitol",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Cannon_House_Office_Building_Rotunda_(32479410447).jpg",
+      "originalDimensions": "2500x1663",
+      "checked": "2026-12-08"
+    },
+    {
+      "article": "content/stories/2026-12-08-pennsylvania-cannabis-committee.json",
+      "slug": "pennsylvania-cannabis-committee",
+      "file": "assets/images/articles/photos/pennsylvania-cannabis-committee-hero.webp",
+      "commonsFile": "File:Pennsylvania State Capitol East Side.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pennsylvania_State_Capitol_East_Side.jpg",
+      "author": "Kumar Appaiah",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "originalDimensions": "5038x3359",
+      "note": "Same photo as pennsylvania-2027-bills, re-exported for this story.",
+      "checked": "2026-12-08"
+    },
+    {
+      "article": "content/stories/2026-12-08-supreme-court-marijuana-odor.json",
+      "slug": "supreme-court-marijuana-odor",
+      "file": "assets/images/articles/photos/supreme-court-marijuana-odor-hero.webp",
+      "commonsFile": "File:Panorama of United States Supreme Court Building at Dusk.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
+      "author": "Joe Ravi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "originalDimensions": "3788x1952",
+      "checked": "2026-12-08"
+    },
+    {
+      "article": "content/culture/2026-12-08-thc-number-isnt-the-whole-story.json",
+      "slug": "thc-number-isnt-the-whole-story",
+      "file": "assets/images/articles/photos/thc-number-isnt-the-whole-story-hero.webp",
+      "commonsFile": "File:Complexity (255757059).jpeg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Complexity_(255757059).jpeg",
+      "author": "Robbie Lee Coyle",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalDimensions": "2048x1217",
+      "alsoUsedBy": "content/stories/2026-12-08-thc-number-isnt-the-whole-story.json",
+      "checked": "2026-12-08"
+    },
+    {
+      "article": "content/picture-of-the-week.json",
+      "slug": "picture-of-the-week",
+      "file": "assets/images/picture-of-the-week.webp",
+      "commonsFile": "File:Close-Up of Cannabis Plant in Sunlight.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Close-Up_of_Cannabis_Plant_in_Sunlight.jpg",
+      "author": "Soyamol17",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalDimensions": "4000x6000",
+      "checked": "2026-12-08"
     }
   ]
 }

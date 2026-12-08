@@ -1611,6 +1611,159 @@ function renderHouseAd(placementId, prefix) {
   </aside>`;
 }
 
+
+// ---- Daily modules kept in their own content files (added Dec. 8, 2026) ----
+// content/daily-brief.json  "What You Need to Know Today" (homepage, near the top)
+// content/events.json       Local Events (homepage + /events/); past events drop at build time
+// content/glass-deals.json  Glass & Head Shop Deals (homepage + /deals/); expiresOn drops a deal
+let EXTRAS = { brief: null, events: null, glass: null };
+
+function loadExtras() {
+  const read = (name) => {
+    const file = path.join(ROOT, "content", name);
+    return fs.existsSync(file) ? readJson(file) : null;
+  };
+  const brief = read("daily-brief.json");
+  if (brief) {
+    const where = "content/daily-brief.json";
+    only(brief, ["date", "title", "intro", "items"], where);
+    parseIso(brief.date, `${where}.date`);
+    if (!Array.isArray(brief.items) || brief.items.length < 1 || brief.items.length > 8) fail(`${where}.items must list 1 to 8 bullets`);
+    brief.items.forEach((item, index) => {
+      const at = `${where}.items[${index}]`;
+      only(item, ["text", "url", "source", "ours"], at);
+      str(item, "text", at);
+      str(item, "source", at);
+      if (!/^https:\/\//.test(item.url || "")) fail(`${at}.url must be https`);
+      if (item.ours !== undefined && !/^https:\/\/thestonerpost\.com\//.test(item.ours)) fail(`${at}.ours must be a thestonerpost.com URL`);
+      if (item.text.split(/\s+/).length > 24) fail(`${at}.text should stay under about 20 words`);
+    });
+  }
+  const events = read("events.json");
+  if (events) {
+    const where = "content/events.json";
+    only(events, ["intro", "checked", "items", "empty"], where);
+    str(events, "intro", where);
+    str(events, "checked", where);
+    if (!Array.isArray(events.items)) fail(`${where}.items must be an array`);
+    events.items.forEach((item, index) => {
+      const at = `${where}.items[${index}]`;
+      only(item, ["name", "kind", "start", "end", "when", "venue", "city", "area", "hook", "price", "link"], at);
+      ["name", "kind", "when", "venue", "city", "area", "hook"].forEach((key) => str(item, key, at));
+      parseIso(item.start, `${at}.start`);
+      if (item.end) parseIso(item.end, `${at}.end`);
+      optionalStr(item, "price", at);
+      link(item.link, `${at}.link`);
+    });
+  }
+  const glass = read("glass-deals.json");
+  if (glass) {
+    const where = "content/glass-deals.json";
+    only(glass, ["intro", "items", "empty"], where);
+    str(glass, "intro", where);
+    str(glass, "empty", where);
+    if (!Array.isArray(glass.items)) fail(`${where}.items must be an array`);
+    glass.items.forEach((item, index) => {
+      const at = `${where}.items[${index}]`;
+      only(item, ["shop", "city", "area", "where", "what", "details", "expires", "expiresOn", "checked", "link"], at);
+      ["shop", "city", "area", "what", "checked"].forEach((key) => str(item, key, at));
+      ["where", "details", "expires"].forEach((key) => optionalStr(item, key, at));
+      if (item.expiresOn) parseIso(item.expiresOn, `${at}.expiresOn`);
+      link(item.link, `${at}.link`);
+      if (/\b(thc|delta-?8|delta-?9|thca|nitrous|kratom|7-oh)\b/i.test(`${item.what} ${item.details || ""}`)) fail(`${at} must not promote THC, hemp-THC, nitrous or kratom products`);
+    });
+  }
+  EXTRAS = { brief, events, glass };
+}
+
+function upcomingEvents(today = todayIso()) {
+  if (!EXTRAS.events) return [];
+  return EXTRAS.events.items
+    .filter((item) => (item.end || item.start) >= today)
+    .sort((a, b) => (a.start < b.start ? -1 : a.start > b.start ? 1 : 0));
+}
+
+function liveGlassDeals(today = todayIso()) {
+  if (!EXTRAS.glass) return [];
+  return EXTRAS.glass.items.filter((item) => stillRunning(item, today));
+}
+
+function renderDailyBrief() {
+  const brief = EXTRAS.brief;
+  if (!brief) return "";
+  const items = brief.items.map((item) => {
+    const ours = item.ours ? ` <span class="db-ours">(<a href="${esc(item.ours)}">our story</a>)</span>` : "";
+    return `<li>${esc(item.text)} <span class="db-src">${extLink(item.url, item.source)}</span>${ours}</li>`;
+  }).join("\n      ");
+  return `<section class="daily-brief" aria-labelledby="h-brief">
+    <h2 id="h-brief">${esc(brief.title || "What You Need to Know Today")}</h2>
+    <p class="db-date"><time datetime="${esc(brief.date)}">${esc(formatLong(brief.date))}</time>${brief.intro ? ` · ${esc(brief.intro)}` : ""}</p>
+    <ul>
+      ${items}
+    </ul>
+  </section>`;
+}
+
+function renderEventCard(item) {
+  const price = item.price ? `<p class="ev-price">${esc(item.price)}</p>` : "";
+  return `<article class="card event">
+        <span class="area">${esc(item.area)} · ${esc(item.kind)}</span>
+        <h3>${esc(item.name)}</h3>
+        <p class="ev-when">${esc(item.when)}</p>
+        <p class="addr">${esc(item.venue)}, ${esc(item.city)}</p>
+        <p>${inline(item.hook)}</p>
+        ${price}${extLink(item.link.href, item.link.label, "src")}
+      </article>`;
+}
+
+function renderEvents(prefix, { limit = 0, sectionId = "events" } = {}) {
+  if (!EXTRAS.events) return "";
+  const all = upcomingEvents();
+  const list = limit ? all.slice(0, limit) : all;
+  const more = limit && all.length > limit ? `<p class="more-news"><a href="${esc(prefix)}events/">All ${all.length} events</a></p>` : (limit ? `<p class="more-news"><a href="${esc(prefix)}events/">Events page</a></p>` : "");
+  const body = list.length
+    ? `<div class="grid3">
+      ${list.map(renderEventCard).join("\n      ")}
+    </div>`
+    : `<p class="empty-note">${esc(EXTRAS.events.empty || "New events are coming soon. Send tips to tips@thestonerpost.com.")}</p>`;
+  return `<section class="sec events" id="${esc(sectionId)}" aria-labelledby="h-${esc(sectionId)}">
+    <div class="sec-h"><h2 id="h-${esc(sectionId)}">Local Events</h2><p>${esc(EXTRAS.events.intro)} ${esc(EXTRAS.events.checked)}</p></div>
+    ${body}
+    ${more}
+  </section>`;
+}
+
+function renderGlassDeal(item) {
+  const where = item.where ? `<p class="addr">${esc(item.where)}</p>` : "";
+  const details = item.details ? `<p>${inline(item.details)}</p>` : "";
+  const expires = item.expires ? `<p class="exp">${esc(item.expires)}</p>` : "";
+  return `<article class="card glass-deal">
+        <span class="area">${esc(item.area)}</span>
+        <h3>${esc(item.shop)}</h3>
+        ${where}<p class="deal-what"><b>${esc(item.what)}</b></p>
+        ${details}${expires}<p class="checked">${esc(item.checked)} · Accessories for adults 21+.</p>
+        ${extLink(item.link.href, item.link.label, "src")}
+      </article>`;
+}
+
+function renderGlassDeals(sectionId = "glass-deals") {
+  if (!EXTRAS.glass) return "";
+  const list = liveGlassDeals();
+  const body = list.length
+    ? `<div class="grid3">
+      ${list.map(renderGlassDeal).join("\n      ")}
+    </div>`
+    : `<p class="empty-note">${inline(EXTRAS.glass.empty)}</p>`;
+  return `<section class="sec glass-deals" id="${esc(sectionId)}" aria-labelledby="h-${esc(sectionId)}">
+    <div class="sec-h"><h2 id="h-${esc(sectionId)}">Glass &amp; Head Shop Deals</h2><p>${esc(EXTRAS.glass.intro)}</p></div>
+    ${body}
+  </section>`;
+}
+
+function renderEventsPage(prefix) {
+  return `<main id="top" class="wrap">${shareLink(prefix, "/events/", "The Stoner Post Local Events")}${renderEvents(prefix, { sectionId: "events" })}</main>`;
+}
+
 function renderRollingFront(stories, edition, ctx) {
   const { prefix } = ctx;
   const lead = pickLead(stories);
@@ -1629,6 +1782,7 @@ function renderRollingFront(stories, edition, ctx) {
     ${renderStory(leadStory, true, { name: "The Stoner Post", date: lead.date, dateDisplay: formatLong(lead.date) })}
     ${shareLink(prefix || "./", lead.path, lead.headline)}
   </section>
+  ${renderDailyBrief()}
   <section class="hed-grid" aria-label="Secondary stories">
       ${heds}
   </section>
@@ -1639,6 +1793,8 @@ function renderRollingFront(stories, edition, ctx) {
   ${moreLink}
   ${renderHouseAd("banner", prefix)}
   ${renderSignup(prefix, "home")}
+  ${renderEvents(prefix, { limit: 6 })}
+  ${renderGlassDeals()}
   <section class="tease-grid" aria-label="Sections">
       ${moduleCards(edition, ctx)}
   </section>`;
@@ -2140,7 +2296,7 @@ function renderDealsPage(editions, prefix) {
   const blocks = editions.map((edition, index) => index === 0
     ? renderDeals(liveDeals(edition), { skipHeader: true })
     : `<section class="sec"><div class="sec-h"><h2>${esc(edition.dateDisplay)}</h2></div><div class="grid3">${edition.deals.items.map(renderDeal).join("")}</div></section>`).join("\n");
-  return `<main id="top" class="wrap"><section class="sec" id="deals-top"><div class="sec-h"><h2 id="h-deals">SoCal Deals</h2><p>${esc(intro)}</p></div></section>${shareLink(prefix, "/deals/", "The Stoner Post SoCal Deals")}${renderHero(SITE.sectionImages.deals, prefix, { eager: true, banner: true })}${blocks}</main>`;
+  return `<main id="top" class="wrap"><section class="sec" id="deals-top"><div class="sec-h"><h2 id="h-deals">SoCal Deals</h2><p>${esc(intro)}</p></div></section>${shareLink(prefix, "/deals/", "The Stoner Post SoCal Deals")}${renderHero(SITE.sectionImages.deals, prefix, { eager: true, banner: true })}${blocks}${renderGlassDeals("glass-deals")}</main>`;
 }
 
 function renderMunchiesPage(editions, prefix) {
@@ -2745,6 +2901,7 @@ function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], s
     ["/pop-culture/", stories.some((story) => story.categoryClass === "pop") ? stories.find((story) => story.categoryClass === "pop").date : latest],
     ["/deals/", latest],
     ["/munchies/", latest],
+    ...(EXTRAS.events ? [["/events/", latest]] : []),
     ["/culture/", (latestCultureLifestyle(culture, stories) || { date: latest }).date],
     ["/grow/", columnDate(grow)],
     ["/strains/", strainDate],
@@ -2887,6 +3044,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
     ));
   }
   writeSection("deals", "The Stoner Post SoCal Deals", clip(`Licensed California retail deals checked ${latest.dateDisplay}. The closest shops to Temecula are in Vista and Wildomar.`), renderDealsPage(editions, sectionPrefix), undefined, undefined, ogImageFor(SITE.sectionImages.deals));
+  if (EXTRAS.events) writeSection("events", "The Stoner Post Local Events", clip(`SoCal music, food, culture and legal cannabis events, starting near Temecula. ${EXTRAS.events.checked}`), renderEventsPage(sectionPrefix));
   writeSection("munchies", "The Stoner Post Munchies", clip(`National Food Day and snack stops for ${latest.dateDisplay}. Adults 21+.`), renderMunchiesPage(editions, sectionPrefix), undefined, undefined, ogImageFor(SITE.sectionImages.munchies));
   writeSection("strains", `The Stoner Post Strains · ${strain.strain}`, clip(`${strain.strain} is Strain of the Month. ${strain.blurb}`), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/strains/", "The Stoner Post Strains")}${renderStrain(strain, sectionPrefix)}${editions.map((edition, index) => `<section class="sec"><div class="sec-h"><h2>Picks · ${esc(edition.dateDisplay)}</h2></div>${renderPicks(edition, index === 0 ? "picks" : `picks-${edition.date}`)}</section>`).join("")}</main>`, undefined, undefined, strain.og ? ogImageFor({ og: strain.og.image, alt: strain.og.alt }) : undefined);
   writeSection("recipes", `The Stoner Post Recipes · ${recipe.title}`, clip(recipe.intro), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/recipes/", recipe.title)}${renderRecipe(recipe)}</main>`);
@@ -3065,6 +3223,17 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     fail("feed-full.xml is missing review source links");
   }
   const home = fs.readFileSync(path.join(outDir, "index.html"), "utf8");
+  if (EXTRAS.brief && !home.includes('class="daily-brief"')) fail("homepage is missing the daily brief");
+  if (EXTRAS.events) {
+    if (!fs.existsSync(path.join(outDir, "events", "index.html"))) fail("events page is missing");
+    if (!home.includes('id="h-events"')) fail("homepage is missing Local Events");
+  }
+  if (EXTRAS.glass) {
+    if (!home.includes('id="h-glass-deals"')) fail("homepage is missing Glass & Head Shop Deals");
+    const dealsHtml = fs.readFileSync(path.join(outDir, "deals", "index.html"), "utf8");
+    if (!dealsHtml.includes('id="h-glass-deals"')) fail("deals page is missing Glass & Head Shop Deals");
+    if (!liveGlassDeals().length && !dealsHtml.includes("tips@thestonerpost.com")) fail("empty glass deals must show the tips line");
+  }
   const frontLead = stories.length ? pickLead(stories).headline : editions[0].topStories.lead.headline;
   if (!home.includes(esc(frontLead))) fail("Homepage is not the latest edition");
   if (!home.includes(`rel="canonical" href="${ORIGIN}/"`)) fail("Homepage canonical is not /");
@@ -3400,6 +3569,7 @@ function selfTest(editions, potw, strain, recipe, culture, grow, stories, review
 
 function main() {
   loadSite();
+  loadExtras();
   const editions = loadEditions();
   const potw = loadPotw();
   const strain = loadStrain();

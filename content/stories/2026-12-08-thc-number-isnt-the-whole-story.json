@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-08",
+  "slug": "thc-number-isnt-the-whole-story",
+  "position": 2,
+  "category": "Lifestyle · Feature",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Feature, Dec. 8, 2026",
+  "headline": "Stop Shopping by the Number: The THC Percentage Is the Least Interesting Thing on the Jar",
+  "dek": "Growers, judges and researchers agree: potency on the label tells you less than you think. Here's what to look at instead at a licensed California counter.",
+  "body": "A 2020 University of Colorado study found that regular users of 16% and 24% flower reported remarkably similar highs, and a 2025 audit found 44% of Colorado flower labels missed their THC number by more than the state's tolerance. California has required one standardized flower test method since 2024. Meanwhile, the breeders and judges High Times interviewed this week score flower on lineage, terpenes, growing practices and a blind test.\n\nOur feature turns that into a checklist for adults 21+: smell it, look at it, ask who grew it, and check the percentage last.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/thc-number-isnt-the-whole-story/",
+    "label": "Read the full feature →"
+  },
+  "image": {
+    "image": "images/articles/photos/thc-number-isnt-the-whole-story-hero.webp",
+    "og": "images/articles/photos/thc-number-isnt-the-whole-story-og.jpg",
+    "alt": "A macro close-up of cannabis flower covered in frosty trichomes, with orange pistils and purple-tinged leaves.",
+    "caption": "Cannabis flower up close (file photo). Not a specific product.",
+    "credit": {
+      "author": "Robbie Lee Coyle",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Complexity_(255757059).jpeg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

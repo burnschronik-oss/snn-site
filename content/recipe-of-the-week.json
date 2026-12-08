@@ -1,44 +1,42 @@
 {
-  "weekOf": "2026-12-02",
-  "title": "Classic cannabis brownies",
-  "intro": "Two jobs, one pan. Make the butter, then bake the brownies. This card will not guess how strong your batch is.",
+  "weekOf": "2026-12-07",
+  "title": "Salted maple stovetop popcorn with infused coconut oil",
+  "intro": "Movie-night snack, two steps. Make a small jar of infused coconut oil, then pop a pot of corn and toss it in a salty-sweet maple glaze. This card will not guess how strong your batch is.",
   "parts": [
     {
-      "name": "1. Cannabutter",
-      "note": "You need a finished 1/2 cup for the brownies. Start with a full stick so a little can stay in the strainer.",
+      "name": "1. Infused coconut oil",
+      "note": "Makes a little more than you need. Label the jar, keep it in the fridge, and keep it away from kids and pets.",
       "ingredients": [
-        "1/2 cup (1 stick / 113 g) unsalted butter, plus a spoonful extra",
-        "3.5 to 7 grams cannabis flower, ground",
-        "1/2 cup water"
+        "1/2 cup refined coconut oil",
+        "3.5 grams cannabis flower, ground",
+        "1/4 cup water"
       ],
       "steps": [
-        "Heat the oven to 240°F (115°C). Spread the ground flower on a parchment-lined baking sheet. Bake 40 minutes, stirring once. It should look toasted, not black. That bake is the decarb.",
-        "Put the butter and water in a small saucepan on the lowest heat. When the butter melts, stir in the toasted flower.",
-        "Keep it at a bare shimmer for 45 to 60 minutes. Stir now and then. If it boils hard, pull it off. You want a warm bath, not fried flower.",
-        "Pour it through cheesecloth or a fine strainer into a heatproof jar. Let it drip. A gentle press is enough. Don't wring so hard that grit ends up in the butter.",
-        "Cool, then chill until the fat firms. If water has settled underneath, lift the butter off and throw the water out. Measure 1/2 cup for the brownies. Short a little? Top it up with plain butter."
+        "Heat the oven to 240°F (115°C). Spread the ground flower on a parchment-lined baking sheet and bake 40 minutes, stirring once, until it looks toasted, not dark. That's the decarb.",
+        "Put the coconut oil and water in a small saucepan over the lowest heat. When the oil melts, stir in the toasted flower.",
+        "Hold it at a bare shimmer, never a boil, for 45 to 60 minutes, stirring now and then.",
+        "Strain through cheesecloth or a fine strainer into a heatproof jar. Let it drip, then give it a gentle press.",
+        "Chill until firm. If water settles at the bottom, lift the oil off and toss the water. Label the jar with the date and \"contains cannabis.\""
       ]
     },
     {
-      "name": "2. The brownies",
-      "pan": "8-inch square pan",
-      "bake": "325°F (165°C) for 25–30 minutes",
-      "yield": "16 small squares",
+      "name": "2. The popcorn",
+      "pan": "Large heavy pot with a lid",
+      "yield": "About 10 cups, for 4 to 6 people to share",
       "ingredients": [
-        "1/2 cup cannabutter, from the step above",
-        "1 cup (200 g) granulated sugar",
-        "2 large eggs",
-        "1 teaspoon vanilla extract",
-        "1/3 cup (30 g) unsweetened cocoa powder",
-        "1/2 cup (65 g) all-purpose flour",
-        "1/4 teaspoon fine salt"
+        "2 tablespoons plain refined coconut oil, for popping",
+        "1/2 cup popcorn kernels",
+        "2 tablespoons infused coconut oil, from the step above",
+        "2 tablespoons pure maple syrup",
+        "1/2 teaspoon fine salt, plus more to taste",
+        "Pinch of cinnamon (optional)"
       ],
       "steps": [
-        "Heat the oven to 325°F (165°C). Line the pan with parchment, or butter it.",
-        "Melt the cannabutter if it is solid. Whisk in the sugar, then the eggs and vanilla, until the bowl looks glossy.",
-        "Sift in the cocoa, flour, and salt. Stir just until the dry streaks disappear. The batter should be thick.",
-        "Spread it in the pan. Bake 25 to 30 minutes. The edges should be set, and a toothpick in the center should come out with a few moist crumbs, not raw batter.",
-        "Cool in the pan until the slab is firm, at least an hour, then cut 16 squares. They settle as they cool, and they take their time once you eat one."
+        "Put the plain coconut oil and three kernels in the pot over medium-high heat. When those three pop, add the rest of the kernels in one layer, cover, and take the pot off the heat for 30 seconds.",
+        "Back on the heat. Shake the pot every few seconds, with the lid slightly open to let steam out. When the pops slow to a few seconds apart, pull it off and tip the popcorn into a big bowl.",
+        "In a small pan on the lowest heat, melt the infused coconut oil with the maple syrup, salt and cinnamon. Stir just until it's smooth and warm. Don't let it bubble hard.",
+        "Drizzle the glaze over the popcorn a little at a time, tossing as you go so every handful gets some.",
+        "Taste, add a pinch more salt if you like, and serve it in one shared bowl, labeled, away from anyone under 21. Go slow. Edibles take their time."
       ]
     }
   ]

@@ -27,14 +27,15 @@ The site opens in dark mode. A Light / Dark control in the header stores the cho
 
 | Page | What it shows | File that feeds it |
 | --- | --- | --- |
-| `/` | Lead story, secondary row, Latest river, then Deals, Munchies, Food Day, Picks, Picture of the Week, Recipe, Strain, Grow, Lifestyle & Culture, and Pop Culture | `content/stories/` plus the latest edition's daily modules |
+| `/` | Lead story, What You Need to Know Today, secondary row, Latest river, Local Events, Glass & Head Shop Deals, then Deals, Munchies, Food Day, Picks, Picture of the Week, Recipe, Strain, Grow, Lifestyle & Culture, and Pop Culture | `content/stories/` plus the latest edition's daily modules |
 | `/news/YYYY/MM/DD/slug/` | One story: headline, dek, summary, source, date, section, share, and NewsArticle data | `content/stories/YYYY-MM-DD-slug.json` |
 | `/news/` | Every story, newest first | `content/stories/` |
 | `/pop-culture/` | Stories tagged Pop Culture (`categoryClass` `pop`), newest first | `content/stories/` |
 | `/lifestyle/` | Redirects to `/culture/` (GitHub Pages has no server redirects, so this is a static redirect page) | built by `scripts/build.js` |
 | `/reviews/` and `/reviews/YYYY/MM/DD/slug/` | The Weekly Burn. No review is published until Sean signs off | `content/reviews/YYYY-MM-DD-slug.json` |
 | `/editions/YYYY-MM-DD/` | That day's roundup. The URL stays up after newer stories land | `content/editions/YYYY-MM-DD.json` and the stories dated that day |
-| `/deals/` | SoCal Deals, including shops closest to Temecula | each edition's `deals` |
+| `/deals/` | SoCal Deals, including shops closest to Temecula, then Glass & Head Shop Deals | each edition's `deals` and `content/glass-deals.json` |
+| `/events/` | Local Events, soonest first; past events drop off at build time | `content/events.json` |
 | `/munchies/` | National Food Day and the munchies list | each edition's `foodDay` and `munchies` |
 | `/culture/` and `/culture/<slug>/` | Lifestyle & Culture: culture columns plus stories tagged `cult` or `life`, newest first. Column URLs stay `/culture/<slug>/` | `content/culture/YYYY-MM-DD-slug.json` and `content/stories/` |
 | `/grow/` and `/grow/<slug>/` | Grow Tips, newest first, plus Submit your grow | `content/grow/YYYY-MM-DD-slug.json` |
@@ -51,7 +52,8 @@ Add stories. Do not delete old story files. The front page puts the newest ones 
 2. To make that story the lead, set `"lead": true` on it. Take `"lead": true` off the previous lead when you want a different one on top. Leaving it set keeps that story as the lead until a newer flagged story exists.
 3. Refresh the daily modules in the latest `content/editions/YYYY-MM-DD.json`: `deals`, `foodDay`, `munchies`, and `picks`. Keep each deal's `checked` line. When an offer has a known end date, set `expiresOn` to `YYYY-MM-DD`. The current deals page drops a deal once that date is in the past. Prose in `expires` can stay for the reader. If you do not know an end date, leave `expiresOn` off and the deal stays up.
 4. On Mondays, replace `content/recipe-of-the-week.json` and `content/picture-of-the-week.json` when those change. On Wednesdays, add that week's Grow Tips file under `content/grow/`. The byline is `The Stoner Post Grow Desk`. The Weekly Burn, the reviews column, is filed under `content/reviews/` when Sean signs off a piece. Leave a weekly file alone and the current one stays on the site. Culture columns land whenever the desk files one. Strain of the Month changes in its own monthly commit.
-5. Commit. A pull request runs the same build and does not publish. Merging into `main` publishes. The new story is at `/news/YYYY/MM/DD/slug/`, in the sitemap, and in the RSS feed. Old story files stay. `/editions/YYYY-MM-DD/` keeps that day's roundup.
+5. Refresh the three daily module files (added Dec. 8, 2026; see "Daily brief, Local Events and Glass Deals" below): `content/daily-brief.json`, `content/events.json` and `content/glass-deals.json`.
+6. Commit. A pull request runs the same build and does not publish. Merging into `main` publishes. The new story is at `/news/YYYY/MM/DD/slug/`, in the sitemap, and in the RSS feed. Old story files stay. `/editions/YYYY-MM-DD/` keeps that day's roundup.
 
 ### Article images
 
@@ -149,6 +151,16 @@ A gap card, for a region you checked and could not verify, sets `"type": "gap"` 
 ### Italics and characters
 
 In prose fields (`headline`, `body`, `what`, `details`, `caveat`, `expires`, `license`, food and place notes, munchies and picks prose, and the picture caption), wrap a phrase in single asterisks for italics: `*Jimmy Kimmel Live*`. Do not put HTML in any field. Write an ampersand as `&`. The build escapes it.
+
+## Daily brief, Local Events and Glass Deals
+
+These three homepage modules live in their own files, not in the edition, so they can be refreshed on their own. `node scripts/build.js` validates all three. Delete a file and its module disappears.
+
+**What You Need to Know Today** (`content/daily-brief.json`, rendered right under the lead as `<section class="daily-brief">`). Fields: `date` (`YYYY-MM-DD`), optional `title` and `intro`, and `items` (1 to 8; aim for 5 to 7). Each item has `text` (one factual line, under about 20 words; the build fails over 24), `url` (the original source, `https`), `source` (the outlet name shown as the link), and optional `ours` (our story URL on thestonerpost.com, shown as "(our story)"). Facts only, no takes. Replace the whole file each day.
+
+**Local Events** (`content/events.json`, a homepage block of up to six plus the full `/events/` page). SoCal only, starting near Temecula and Riverside County, then San Diego, Orange County and LA, for roughly the next two weeks. Fields: `intro`, `checked` (for example "Checked Dec. 8, 2026."), `empty` (shown when nothing is upcoming) and `items`. Each item: `name`, `kind`, `start` and optional `end` (`YYYY-MM-DD`), `when` (date and time as the reader sees it), `venue`, `city`, `area`, `hook` (one line), optional `price`, and `link` (the official event or venue page). Events whose `end` (or `start`, if there's no end) is before today drop off automatically, but prune past events from the file daily too. Cannabis events only if they are DCC-licensed or at a licensed venue. Show a price only when the official page lists it, and include the date checked. Never invent times.
+
+**Glass & Head Shop Deals** (`content/glass-deals.json`, on the homepage and at the bottom of `/deals/`). Legal storefront glass and smoke shops in the same areas. Fields: `intro`, `empty` (the empty-state line: "Glass deals are coming soon. Shops can send tips to tips@thestonerpost.com.") and `items`. Each item: `shop`, `city`, `area`, optional `where`, `what`, optional `details`, optional `expires` (prose) and `expiresOn` (`YYYY-MM-DD`, which drops the deal after that date), `checked` ("checked Dec. 8, 2026"), and `link` (the shop's own site or social post). Confirm every deal on the shop's own page the day you list it. Accessories only: no THC or hemp-THC products, nitrous, kratom, or anything marketed for illegal use, and no medical claims. The build rejects deal text that names THC, delta-8/9, THCA, nitrous, kratom or 7-OH. Each card carries an "Accessories for adults 21+" line.
 
 ## Culture column
 

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-08",
+  "slug": "dc-circuit-dea-stay-lifted",
+  "position": 5,
+  "category": "Federal law · DEA · Courts",
+  "categoryClass": "fed",
+  "source": "The Marijuana Herald",
+  "published": "Dec. 8, 2026",
+  "headline": "Appeals Court Lifts Its Pause on the DEA's Medical Marijuana Supply-Chain Rules",
+  "dek": "The D.C. Circuit dissolved the Nov. 25 stay and denied emergency motions, so the DEA can enforce its trading-partner limits while the cases continue.",
+  "body": "The U.S. Court of Appeals for the D.C. Circuit has dissolved its Nov. 25 administrative stay of the DEA's medical marijuana supply-chain restrictions and denied businesses' emergency motions for a stay pending review, The Marijuana Herald reported Tuesday, citing a four-page order from Judges Neomi Rao, Justin Walker and Bradley Garcia. The DEA's Oct. 30 letter bars federally registered medical marijuana businesses, and timely applicants, from dealing with businesses that neither hold a DEA registration nor applied within the 60-day window after April's rescheduling order. The court assumed the businesses could suffer irreparable harm but found the public interest did not favor relief: \"At best, then, granting a stay would encourage transactions in which at least one party is violating federal law,\" the order said. It also pointed to the rescheduling order's direction that the DEA try to process timely applications within six months. The court let Utah, North Dakota and West Virginia join as friends of the court.\n\nWhy it matters: the underlying cases are still pending, but the DEA is no longer blocked from enforcing the rules. We covered the original pause on Dec. 2.",
+  "link": {
+    "href": "https://themarijuanaherald.com/2026/12/federal-appeals-court-lifts-stay-on-deas-medical-marijuana-restrictions-denies-emergency-motions-from-marijuana-businesses/",
+    "label": "Read The Marijuana Herald →"
+  },
+  "also": {
+    "href": "https://thestonerpost.com/news/2026/12/02/dea-pause/",
+    "label": "Our Dec. 2 story on the pause",
+    "prefix": "earlier:"
+  },
+  "image": {
+    "image": "images/articles/photos/dc-circuit-dea-stay-lifted-hero.webp",
+    "og": "images/articles/photos/dc-circuit-dea-stay-lifted-og.jpg",
+    "alt": "The entrance of the E. Barrett Prettyman United States Court House in Washington, D.C., with its engraved sign and a stone relief panel beside the doors.",
+    "caption": "The E. Barrett Prettyman U.S. Courthouse in Washington, D.C., where the D.C. Circuit sits.",
+    "credit": {
+      "author": "Tony Webster",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:E._Barrett_Prettyman_United_States_Court_House_-_Federal_Court.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

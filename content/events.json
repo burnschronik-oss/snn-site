@@ -1,0 +1,95 @@
+{
+  "intro": "Music, food, culture and legal cannabis events in SoCal over the next two weeks, starting near Temecula. Each one is confirmed on the venue's or organizer's own page. Past events drop off automatically.",
+  "checked": "Checked Dec. 8, 2026. Times and details can change, so confirm before you go.",
+  "empty": "New events are coming soon. Organizers can send tips to tips@thestonerpost.com.",
+  "items": [
+    {
+      "name": "A Christmas Carol, The Musical",
+      "kind": "Theater",
+      "start": "2026-12-09",
+      "end": "2026-12-12",
+      "when": "Wed., Dec. 9 through Sat., Dec. 12 (showtimes on the theater calendar)",
+      "venue": "Old Town Temecula Community Theater",
+      "city": "Temecula",
+      "area": "Temecula",
+      "hook": "Scrooge, songs and a hometown stage in Old Town. The coziest way to spend a December night without leaving the valley.",
+      "link": {
+        "href": "https://www.temeculatheater.org/",
+        "label": "Theater calendar and tickets →"
+      }
+    },
+    {
+      "name": "Justin Willman: One For The Ages Tour",
+      "kind": "Comedy · Magic",
+      "start": "2026-12-11",
+      "when": "Fri., Dec. 11, 8 p.m.",
+      "venue": "Pechanga Resort Casino",
+      "city": "Temecula",
+      "area": "Temecula",
+      "hook": "Magic and comedy at Pechanga, the same night the federal hemp cliff hits. Somebody make the ban disappear.",
+      "link": {
+        "href": "https://www.pechanga.com/entertain",
+        "label": "Pechanga event listing →"
+      }
+    },
+    {
+      "name": "Ruco & Elaine Christmas Live",
+      "kind": "Music · Holiday",
+      "start": "2026-12-12",
+      "when": "Sat., Dec. 12, 8 p.m.",
+      "venue": "Pechanga Resort Casino",
+      "city": "Temecula",
+      "area": "Temecula",
+      "hook": "A Christmas show on the Pechanga stage for the Saturday before the holiday crunch.",
+      "link": {
+        "href": "https://www.pechanga.com/entertain",
+        "label": "Pechanga event listing →"
+      }
+    },
+    {
+      "name": "Festival of Lights at The Mission Inn",
+      "kind": "Culture · Holiday lights",
+      "start": "2026-11-21",
+      "end": "2027-01-03",
+      "when": "Nightly, 5 to 11 p.m., through Jan. 3, 2027 (per the Mission Inn)",
+      "venue": "The Mission Inn Hotel & Spa, 3649 Mission Inn Ave.",
+      "city": "Riverside",
+      "area": "Riverside County",
+      "hook": "The 34th annual festival, with more than 10 million lights, per the inn. No reservation needed to see the lights; some experiences cost extra. Leave the car parked if you partake.",
+      "link": {
+        "href": "https://www.missioninn.com/festival-of-lights/plan-your-visit/",
+        "label": "Plan your visit (Mission Inn) →"
+      }
+    },
+    {
+      "name": "San Diego Bay Parade of Lights",
+      "kind": "Culture · Holiday",
+      "start": "2026-12-13",
+      "end": "2026-12-20",
+      "when": "Sun., Dec. 13 and Sun., Dec. 20, starts 5:30 p.m. at Shelter Island",
+      "venue": "San Diego Bay, Shelter Island to the Coronado Ferry Landing",
+      "city": "San Diego",
+      "area": "San Diego",
+      "hook": "About 80 decorated boats, per the Port-run organizer, with free viewing spots along the bay. Take the trolley and bring a blanket.",
+      "link": {
+        "href": "https://sdparadeoflights.org/parade-schedule-route/",
+        "label": "Schedule and route →"
+      }
+    },
+    {
+      "name": "Newport Beach Christmas Boat Parade",
+      "kind": "Culture · Holiday",
+      "start": "2026-12-16",
+      "end": "2026-12-20",
+      "when": "Wed., Dec. 16 through Sun., Dec. 20, about 6:30 p.m. nightly; opening-night fireworks about 6:15 p.m. off Newport Pier",
+      "venue": "Newport Harbor (free viewing at Marina Park, 1600 W. Balboa Blvd.)",
+      "city": "Newport Beach",
+      "area": "Orange County",
+      "hook": "Decorated boats loop Newport Harbor five nights running, with fireworks off the pier on opening night.",
+      "link": {
+        "href": "https://www.christmasboatparade.com/",
+        "label": "Official parade site →"
+      }
+    }
+  ]
+}

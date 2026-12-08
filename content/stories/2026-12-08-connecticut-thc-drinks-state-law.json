@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-08",
+  "slug": "connecticut-thc-drinks-state-law",
+  "position": 8,
+  "category": "State law · Connecticut · Hemp",
+  "categoryClass": "state",
+  "source": "Connecticut Dept. of Consumer Protection",
+  "published": "Notice dated Dec. 4, 2026",
+  "headline": "Connecticut Tells Package Stores Their THC Drinks Are Still Legal Under State Law",
+  "dek": "Regulators say the 5 mg infused-beverage program doesn't change on Dec. 11, but shipping those drinks across state lines will be federally barred.",
+  "body": "Connecticut's Department of Consumer Protection, Cannabis Control Division, told licensed infused-beverage makers and endorsed package stores in a Dec. 4 notice that \"there is no change to Connecticut state law\" for drinks with 5 milligrams or less of total THC. Endorsed package stores can keep selling them and licensed manufacturers can keep making them under state law. The notice also warns that federal law will prohibit interstate sale of drinks above 0.4 mg of total THC per container, so shipping or receiving them across state lines will be federally barred, and it tells businesses to weigh financing and other effects and talk to a lawyer.\n\nWhy it matters: Connecticut is one of the states drawing its own line as the federal hemp change arrives. It is guidance, not legal advice, and it does not make the products federally legal.",
+  "link": {
+    "href": "https://portal.ct.gov/cannabis/-/media/cannabis/notices/2026/12042026-federal-law-re-infused-beverages.pdf",
+    "label": "Read the DCP notice (PDF) →"
+  },
+  "also": {
+    "href": "https://themarijuanaherald.com/2026/12/connecticut-thc-beverage/",
+    "label": "The Marijuana Herald, Dec. 7",
+    "prefix": "also:"
+  },
+  "image": {
+    "image": "images/articles/photos/connecticut-thc-drinks-state-law-hero.webp",
+    "og": "images/articles/photos/connecticut-thc-drinks-state-law-og.jpg",
+    "alt": "The Connecticut State Capitol in Hartford, a white marble building with a gold dome and spires, behind trees on a sunny day.",
+    "caption": "The Connecticut State Capitol in Hartford.",
+    "credit": {
+      "author": "12019",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connecticut_State_Capitol_in_Hartford_CT.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

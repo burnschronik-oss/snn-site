@@ -1,0 +1,8 @@
+{
+  "intro": "Sales on pipes, bongs, papers and vape hardware at established SoCal glass and smoke shops, confirmed on each shop's own website. Accessories only, for adults 21+. Not paid placements, and we don't sell anything.",
+  "empty": "Glass deals are coming soon. Shops can send tips to tips@thestonerpost.com.",
+  "items": [
+    {"shop": "The Glass Warehouse", "city": "Temecula, Riverside and Anaheim", "area": "Riverside County · Orange County", "what": "Markdowns on select bongs on its website", "details": "On Dec. 8 the shop's site listed a GRAV Arcline Beaker Bong at $139.99 (was $329.99) and a Glass Distractions Dragon Beaker Bong III at $189.99 (was $399.99). The shop says it has stores in Anaheim, Temecula and Riverside; confirm in-store pricing with your location.", "expires": "No end date listed. While supplies last.", "checked": "checked Dec. 8, 2026", "link": {"href": "https://www.theglasswarehouse.com/", "label": "See it on their site →"}},
+    {"shop": "Angies Boutique", "city": "Los Angeles", "area": "Los Angeles · Chinatown", "where": "838 N Broadway, Los Angeles 90012", "what": "Sale section on glass, vaporizer parts and accessories", "details": "The shop's sale page listed hundreds of marked-down items on Dec. 8, including a Puffco Peak Pro 3D Chamber at $69.99 (was $90). The shop says sale prices end when stock runs out.", "expires": "Ends when stock runs out, per the shop.", "checked": "checked Dec. 8, 2026", "link": {"href": "https://angies.boutique/collections/sale-items", "label": "See the sale page →"}}
+  ]
+}

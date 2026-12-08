@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-08",
+  "slug": "supreme-court-marijuana-odor",
+  "position": 6,
+  "category": "Courts · Fourth Amendment",
+  "categoryClass": "fed",
+  "source": "Supreme Court docket 26-6002",
+  "published": "Order, Dec. 7, 2026",
+  "headline": "Supreme Court Passes on Whether the Smell of Weed Alone Justifies a Car Search",
+  "dek": "The justices denied review in Chapman v. United States, leaving a Third Circuit ruling in place and the question open nationally.",
+  "body": "The U.S. Supreme Court on Monday denied the petition in Randale Chapman v. United States (No. 26-6002), according to the court's docket. The case came from an April 2020 traffic stop in Pittsburgh in which officers said they smelled marijuana and searched the car without a warrant, The Marijuana Herald reported. Chapman's lawyers argued that state legalization, plus federally legal hemp that smells the same, has undercut the rule that marijuana odor alone is probable cause for a vehicle search. The Third Circuit had upheld his conviction, and the federal government waived its right to respond to the petition.\n\nWhy it matters: a denial is not a ruling on the merits. Several state high courts, including Pennsylvania's and Michigan's, have limited odor-only searches under their own law, while most federal appeals courts still allow them, so the rule a driver faces can depend on which court hears the case.",
+  "link": {
+    "href": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-6002.html",
+    "label": "See the Supreme Court docket →"
+  },
+  "also": {
+    "href": "https://themarijuanaherald.com/2026/12/u-s-supreme-court-declines-to-hear-case-challenging-warrantless-vehicle-searches-based-on-marijuana-odor/",
+    "label": "The Marijuana Herald, Dec. 7",
+    "prefix": "also:"
+  },
+  "image": {
+    "image": "images/articles/photos/supreme-court-marijuana-odor-hero.webp",
+    "og": "images/articles/photos/supreme-court-marijuana-odor-og.jpg",
+    "alt": "The west front of the U.S. Supreme Court building at dusk, its columns lit from inside under a deep blue sky.",
+    "caption": "The U.S. Supreme Court building in Washington at dusk.",
+    "credit": {
+      "author": "Joe Ravi",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

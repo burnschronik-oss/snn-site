@@ -596,3 +596,14 @@ html[data-theme="dark"] .column .hero img{background:var(--ink);box-shadow:none}
 .related{margin:28px 0 0;padding-top:14px;border-top:4px solid var(--border)}
 .related h3{font:800 24px/1.05 var(--disp);text-transform:uppercase;margin:0 0 10px}
 .related ul{margin:0;padding-left:1.2em}
+
+/* Daily brief, Local Events, Glass & Head Shop Deals (Dec. 8, 2026). Simple on purpose; the Art Director may restyle. */
+.daily-brief{border:3px solid var(--border);border-radius:8px;box-shadow:4px 4px 0 var(--shadow);padding:16px 20px;margin:22px 0 28px}
+.daily-brief h2{font:800 clamp(26px,3.6vw,36px)/1 var(--disp);text-transform:uppercase;letter-spacing:.01em;margin:0 0 4px}
+.daily-brief .db-date{margin:0 0 10px;color:var(--muted);font-size:14px}
+.daily-brief ul{margin:0;padding-left:20px}
+.daily-brief li{margin:6px 0;line-height:1.45}
+.daily-brief .db-src,.daily-brief .db-ours{font-size:13.5px;color:var(--muted)}
+.events .ev-when{font-weight:700;margin:4px 0}
+.events .ev-price,.glass-deals .checked,.glass-deals .exp{font-size:13.5px;color:var(--muted)}
+.empty-note{font-size:15px;color:var(--muted)}

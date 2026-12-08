@@ -1,0 +1,487 @@
+{
+  "date": "2026-12-08",
+  "issue": 6,
+  "weekday": "Tuesday",
+  "dateDisplay": "December 8, 2026",
+  "dateShort": "Tue., Dec. 8, 2026",
+  "location": "Temecula, CA",
+  "ticker": [
+    {
+      "text": "New: Three days from the hemp cliff, the Senate scraps its first stopgap vote",
+      "link": "#hemp-ban-stopgap-vote-scrapped"
+    },
+    {
+      "text": "Feature: Stop shopping by the number. The THC percentage is the least interesting thing on the jar",
+      "link": "https://thestonerpost.com/culture/thc-number-isnt-the-whole-story/"
+    },
+    {
+      "text": "New: The Farm Bill eases rules for hemp farmers but leaves Friday's product ban alone",
+      "link": "#farm-bill-hemp-provisions"
+    },
+    {
+      "text": "New: Appeals court lifts its pause on the DEA's medical marijuana supply-chain rules",
+      "link": "#dc-circuit-dea-stay-lifted"
+    },
+    {
+      "text": "New: Supreme Court passes on whether the smell of weed alone justifies a car search",
+      "link": "#supreme-court-marijuana-odor"
+    },
+    {
+      "text": "Dec. 9: Senate Intelligence hearing on China-linked crime and the illicit market",
+      "link": "https://www.intelligence.senate.gov/2026/12/03/open-hearing-how-china-linked-transnational-criminal-organizations-threaten-the-american-people/"
+    },
+    {
+      "text": "Dec. 11: federal hemp redefinition takes effect for most products",
+      "link": "https://www.congress.gov/119/plaws/publ103/PLAW-119publ103.htm"
+    }
+  ],
+  "topStories": {
+    "intro": "US cannabis news: policy, law, business, science and culture. Our summaries are original; every story links to its source.",
+    "lead": {
+      "id": "hemp-ban-stopgap-vote-scrapped",
+      "category": "Federal law · Hemp",
+      "categoryClass": "fed",
+      "source": "States Newsroom / Kentucky Lantern",
+      "published": "Dec. 7, 2026",
+      "headline": "Three Days From the Hemp Cliff, the Senate Scraps Its First Stopgap Vote",
+      "body": "The Senate dropped a procedural vote it had planned for Monday evening on stopgap funding legislation, States Newsroom reported, removing it in an afternoon scheduling notice. Bloomberg Government reported that Sen. Jon Husted (R-Ohio) got unanimous consent to postpone the vote on the bill Majority Leader John Thune had hoped to use as the vehicle for the stopgap, as House and Senate Republican leaders split over how to extend spending. The current stopgap expires late Friday, Dec. 11, and so does the provision that delayed the federal hemp redefinition. A hemp delay is competing for space in the package with Iran war funding limits, the annual defense bill and a new farm bill.\n\nMeanwhile in the House, 42 lawmakers led by Rep. Morgan Griffith (R-Va.) wrote to Speaker Mike Johnson and Minority Leader Hakeem Jeffries on Monday that \"meaningful relief for the industry with appropriate guardrails\" would make a funding package \"significantly more likely to earn our support,\" Marijuana Moment reported. Rep. Mary Miller (R-Ill.) is circulating a competing letter that calls any further delay or change to the hemp definition \"simply unacceptable.\"\n\nWhy it matters: unless Congress writes hemp into the must-pass bill, most intoxicating hemp products lose federal legal status at the end of the week. California's licensed dispensaries sell under state cannabis law, not the hemp rules.",
+      "link": {
+        "href": "https://www.forwardky.com/with-shutdown-deadline-approaching-funding-stopgap-may-include-fight-over-hemp-products/",
+        "label": "Read the States Newsroom report →"
+      },
+      "also": {
+        "href": "https://www.marijuanamoment.net/bipartisan-lawmakers-weigh-in-on-fridays-federal-hemp-thc-ban-with-competing-letters/",
+        "label": "Marijuana Moment on the competing House letters",
+        "prefix": "also:"
+      }
+    },
+    "secondary": [
+      {
+        "id": "thc-number-isnt-the-whole-story",
+        "category": "Lifestyle · Feature",
+        "categoryClass": "life",
+        "source": "The Stoner Post",
+        "published": "Feature, Dec. 8, 2026",
+        "headline": "Stop Shopping by the Number: The THC Percentage Is the Least Interesting Thing on the Jar",
+        "body": "A 2020 University of Colorado study found that regular users of 16% and 24% flower reported remarkably similar highs, and a 2025 audit found 44% of Colorado flower labels missed their THC number by more than the state's tolerance. California has required one standardized flower test method since 2024. Meanwhile, the breeders and judges High Times interviewed this week score flower on lineage, terpenes, growing practices and a blind test.\n\nOur feature turns that into a checklist for adults 21+: smell it, look at it, ask who grew it, and check the percentage last.",
+        "link": {
+          "href": "https://thestonerpost.com/culture/thc-number-isnt-the-whole-story/",
+          "label": "Read the full feature →"
+        }
+      },
+      {
+        "id": "farm-bill-hemp-provisions",
+        "category": "Federal law · Hemp · Farm Bill",
+        "categoryClass": "fed",
+        "source": "Cannabis Business Times",
+        "published": "Dec. 7, 2026",
+        "headline": "The New Farm Bill Eases Rules for Hemp Farmers. It Leaves Friday's Product Ban Alone.",
+        "body": "House and Senate Agriculture Committee leaders released negotiated text for the 2026 Farm Bill on Dec. 6, Cannabis Business Times reported. About 11 pages deal with hemp. Growers would self-designate as \"only industrial hemp\" (fiber or grain) or as hemp grown for other purposes, such as cannabinoids. Industrial-only growers could use visual inspections, performance-based sampling or certified seed instead of the usual testing. Farmers who accidentally grow \"hot hemp\" testing up to 1% total THC would no longer need a corrective action plan, though the crop still has to be destroyed, and up to three negligent violations in five years would not trigger a five-year growing ban. Industrial hemp growers with a past drug felony would drop the 10-year ineligibility period, and USDA could license hemp testing labs, removing the requirement that labs be DEA-registered.\n\nWhy it matters: the bill codifies the new total-THC standard for hemp plants that takes effect Dec. 11 and, as CBT notes, deals with crops, not finished goods. The fight over THC drinks and gummies is still happening in the funding bill.",
+        "link": {
+          "href": "https://www.cannabisbusinesstimes.com/hemp/news/16580485/negotiated-farm-bill-deal-includes-total-thc-hemp-definition-1-grace-limit-on-negligent-violations",
+          "label": "Read Cannabis Business Times →"
+        }
+      }
+    ],
+    "more": [
+      {
+        "id": "house-hemp-guardrails-act",
+        "category": "Federal law · Hemp · Congress",
+        "categoryClass": "fed",
+        "source": "Marijuana Moment",
+        "published": "Dec. 8, 2026",
+        "headline": "House Version of the Hemp Guardrails Act Drops, With a 21+ Rulebook and a Veterans Program",
+        "body": "Reps. Morgan Griffith (R-Va.) and Angie Craig (D-Minn.) filed the Hemp Guardrails Act in the House, Marijuana Moment reported Tuesday. Like the revised Senate bill from Sens. Tim Sheehy and Amy Klobuchar, H.R. 11240 would replace the scheduled federal ban with manufacturing, packaging and labeling rules. It would raise the hemp plant threshold from 0.3% to 1% total THC, set a 21+ age limit, require products to be grown, processed and packaged in the U.S., ban inhalable hemp products, and prohibit delta-8, delta-10 and THC-O made outside the plant. Per Marijuana Moment, single-serving drinks could hold up to 10 milligrams of intoxicating cannabinoids, and non-beverage products up to 5 mg per serving and 50 mg per container. States could still set stricter rules but could not block compliant products crossing state lines. New in the House version: a year-long VA demonstration program on cannabinoid therapies for veterans, alongside a Medicare program for seniors already in the Senate draft.\n\nWhy it matters: this is the regulatory alternative supporters want attached to the funding bill before Friday. Filing a bill is not passing one.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/new-bipartisan-hemp-bill-adds-veterans-focused-cannabinoid-therapy-program/",
+          "label": "Read Marijuana Moment →"
+        }
+      },
+      {
+        "id": "dc-circuit-dea-stay-lifted",
+        "category": "Federal law · DEA · Courts",
+        "categoryClass": "fed",
+        "source": "The Marijuana Herald",
+        "published": "Dec. 8, 2026",
+        "headline": "Appeals Court Lifts Its Pause on the DEA's Medical Marijuana Supply-Chain Rules",
+        "body": "The U.S. Court of Appeals for the D.C. Circuit has dissolved its Nov. 25 administrative stay of the DEA's medical marijuana supply-chain restrictions and denied businesses' emergency motions for a stay pending review, The Marijuana Herald reported Tuesday, citing a four-page order from Judges Neomi Rao, Justin Walker and Bradley Garcia. The DEA's Oct. 30 letter bars federally registered medical marijuana businesses, and timely applicants, from dealing with businesses that neither hold a DEA registration nor applied within the 60-day window after April's rescheduling order. The court assumed the businesses could suffer irreparable harm but found the public interest did not favor relief: \"At best, then, granting a stay would encourage transactions in which at least one party is violating federal law,\" the order said. It also pointed to the rescheduling order's direction that the DEA try to process timely applications within six months. The court let Utah, North Dakota and West Virginia join as friends of the court.\n\nWhy it matters: the underlying cases are still pending, but the DEA is no longer blocked from enforcing the rules. We covered the original pause on Dec. 2.",
+        "link": {
+          "href": "https://themarijuanaherald.com/2026/12/federal-appeals-court-lifts-stay-on-deas-medical-marijuana-restrictions-denies-emergency-motions-from-marijuana-businesses/",
+          "label": "Read The Marijuana Herald →"
+        },
+        "also": {
+          "href": "https://thestonerpost.com/news/2026/12/02/dea-pause/",
+          "label": "Our Dec. 2 story on the pause",
+          "prefix": "earlier:"
+        }
+      },
+      {
+        "id": "supreme-court-marijuana-odor",
+        "category": "Courts · Fourth Amendment",
+        "categoryClass": "fed",
+        "source": "Supreme Court docket 26-6002",
+        "published": "Order, Dec. 7, 2026",
+        "headline": "Supreme Court Passes on Whether the Smell of Weed Alone Justifies a Car Search",
+        "body": "The U.S. Supreme Court on Monday denied the petition in Randale Chapman v. United States (No. 26-6002), according to the court's docket. The case came from an April 2020 traffic stop in Pittsburgh in which officers said they smelled marijuana and searched the car without a warrant, The Marijuana Herald reported. Chapman's lawyers argued that state legalization, plus federally legal hemp that smells the same, has undercut the rule that marijuana odor alone is probable cause for a vehicle search. The Third Circuit had upheld his conviction, and the federal government waived its right to respond to the petition.\n\nWhy it matters: a denial is not a ruling on the merits. Several state high courts, including Pennsylvania's and Michigan's, have limited odor-only searches under their own law, while most federal appeals courts still allow them, so the rule a driver faces can depend on which court hears the case.",
+        "link": {
+          "href": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-6002.html",
+          "label": "See the Supreme Court docket →"
+        },
+        "also": {
+          "href": "https://themarijuanaherald.com/2026/12/u-s-supreme-court-declines-to-hear-case-challenging-warrantless-vehicle-searches-based-on-marijuana-odor/",
+          "label": "The Marijuana Herald, Dec. 7",
+          "prefix": "also:"
+        }
+      },
+      {
+        "id": "pennsylvania-cannabis-committee",
+        "category": "State law · Pennsylvania",
+        "categoryClass": "state",
+        "source": "Pennsylvania Senate Democrats",
+        "published": "Dec. 7, 2026",
+        "headline": "Pennsylvania's New Senate Majority Creates an Alcohol, Cannabis and Tobacco Committee",
+        "body": "State Sen. Marty Flynn (D-Lackawanna/Luzerne) announced Monday that he will be majority chair of the newly established Pennsylvania Senate Alcohol, Cannabis and Tobacco Committee for the 2027-28 session. The committee will handle legislative and regulatory matters for those industries, \"with consideration for their economic impact and implications for public health and safety,\" his office said. \"For the first time in decades, Senate Democrats have the ability to set the legislative agenda,\" Flynn said. Marijuana Moment reported that Flynn recently announced plans to file a legalization bill, and The Marijuana Herald reported that Sen. Nikil Saval will be vice chair.\n\nWhy it matters: Pennsylvania is one of the biggest states without adult-use sales, and a committee built around cannabis gives a legalization bill a clear first stop next year.",
+        "link": {
+          "href": "https://pasenate.com/senator-marty-flynn-appointed-majority-chair-of-senate-alcohol-cannabis-and-tobacco-committee/",
+          "label": "Read Sen. Flynn's announcement →"
+        },
+        "also": {
+          "href": "https://www.marijuanamoment.net/pennsylvania-senate-creates-new-marijuana-focused-committee-chaired-by-legalization-supporter/",
+          "label": "Marijuana Moment",
+          "prefix": "also:"
+        }
+      },
+      {
+        "id": "connecticut-thc-drinks-state-law",
+        "category": "State law · Connecticut · Hemp",
+        "categoryClass": "state",
+        "source": "Connecticut Dept. of Consumer Protection",
+        "published": "Notice dated Dec. 4, 2026",
+        "headline": "Connecticut Tells Package Stores Their THC Drinks Are Still Legal Under State Law",
+        "body": "Connecticut's Department of Consumer Protection, Cannabis Control Division, told licensed infused-beverage makers and endorsed package stores in a Dec. 4 notice that \"there is no change to Connecticut state law\" for drinks with 5 milligrams or less of total THC. Endorsed package stores can keep selling them and licensed manufacturers can keep making them under state law. The notice also warns that federal law will prohibit interstate sale of drinks above 0.4 mg of total THC per container, so shipping or receiving them across state lines will be federally barred, and it tells businesses to weigh financing and other effects and talk to a lawyer.\n\nWhy it matters: Connecticut is one of the states drawing its own line as the federal hemp change arrives. It is guidance, not legal advice, and it does not make the products federally legal.",
+        "link": {
+          "href": "https://portal.ct.gov/cannabis/-/media/cannabis/notices/2026/12042026-federal-law-re-infused-beverages.pdf",
+          "label": "Read the DCP notice (PDF) →"
+        },
+        "also": {
+          "href": "https://themarijuanaherald.com/2026/12/connecticut-thc-beverage/",
+          "label": "The Marijuana Herald, Dec. 7",
+          "prefix": "also:"
+        }
+      }
+    ],
+    "calendar": [
+      {
+        "datetime": "2026-12-08",
+        "label": "Dec. 8",
+        "text": "California DCC Cannabis Advisory Committee subcommittee on supply-chain payment issues, 10 a.m.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/posts/cannabis-advisory-committee-12-08-2026/",
+          "label": "DCC"
+        }
+      },
+      {
+        "datetime": "2026-12-09",
+        "label": "Dec. 9",
+        "text": "DCC advisory subcommittee on youth access, 10 a.m.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/posts/cannabis-advisory-committee-12-09-2026/",
+          "label": "DCC"
+        }
+      },
+      {
+        "datetime": "2026-12-09",
+        "label": "Dec. 9",
+        "text": "Senate Intelligence Committee open hearing on China-linked crime groups, including the illicit marijuana market, 3 p.m. Eastern.",
+        "link": {
+          "href": "https://www.intelligence.senate.gov/2026/12/03/open-hearing-how-china-linked-transnational-criminal-organizations-threaten-the-american-people/",
+          "label": "Committee"
+        }
+      },
+      {
+        "datetime": "2026-12-11",
+        "label": "Dec. 11",
+        "text": "Federal hemp redefinition takes effect for most products unless Congress acts.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/hemp-farmers-plead-with-congress-to-delay-thc-product-ban-scheduled-for-next-week-and-enact-regulations-instead/",
+          "label": "Marijuana Moment"
+        }
+      },
+      {
+        "datetime": "2026-12-14",
+        "label": "Dec. 14–15",
+        "text": "DCC public comment closes Dec. 14; virtual hearing Dec. 15 on a rule letting dual-designation retailers hold separate A and M licenses.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-04-r/notice/",
+          "label": "DCC notice"
+        }
+      },
+      {
+        "datetime": "2026-12-15",
+        "label": "Dec. 15",
+        "text": "North Carolina Advisory Council on Cannabis final vote on recommendations.",
+        "link": {
+          "href": "https://ncnewsline.com/2026/12/01/north-carolina-governor-favors-abc-model-for-cannabis-legalization/",
+          "label": "NC Newsline"
+        }
+      }
+    ]
+  },
+  "deals": {
+    "intro": "Licensed California retailers only. Temecula does not allow storefront dispensaries, so the closest shops are in Vista and Wildomar, under the other SoCal deals. A deal is shown only when the shop's own page listed one. Checked Dec. 8, 2026, except where noted. Confirm with the retailer.",
+    "items": [
+      {
+        "region": "San Diego · Old Town",
+        "name": "KLOVER",
+        "where": "3500 Estudillo St, San Diego 92110",
+        "what": "30% off everything, every day",
+        "details": "Plus 50% off select items that rotate weekly, 5% back for loyalty members, and a posted price-match promise vs. licensed San Diego shops. Deals apply while supplies last.",
+        "expires": "No end date listed (everyday pricing).",
+        "license": "C10-0000174-LIC (Adult-Use & Medicinal), exp. 6/11/2027",
+        "checked": "checked Dec. 8, 2026",
+        "link": {
+          "href": "https://kloverup.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      },
+      {
+        "region": "Riverside County · Lake Elsinore",
+        "name": "Gelato",
+        "where": "31875 Corydon Rd, Ste 140, Lake Elsinore 92530",
+        "what": "\"Happy hour\" 30% off the entire store",
+        "details": "6:00–8:30 a.m., 4:20–5:20 p.m. and 8:30–9:30 p.m. The same page also listed 50% off Pacific Reserve, Rype Edibles and Miss Grass products and \"Gelato 1/8ths $12.\" The page says pricing is out-the-door, taxes included.",
+        "caveat": "The page says \"all month long\" but doesn't name the month. Confirm it's still running.",
+        "license": "C10-0000920-LIC (Adult-Use & Medicinal), exp. 12/21/2026",
+        "checked": "checked Dec. 8, 2026",
+        "link": {
+          "href": "https://gelatoretail.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      }
+    ],
+    "closest": {
+      "title": "Closest to Temecula",
+      "intro": "Temecula bans storefront dispensaries, so there is no licensed shop in the city. These are active DCC retail licenses in Vista (San Diego County) and Wildomar (Riverside County) whose own websites loaded on Dec. 8, 2026. Not an endorsement. The Stoner Post doesn't sell cannabis. 21+.",
+      "shops": [
+        {
+          "name": "The Cake House",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "1275 S Santa Fe Ave #103, Vista 92083",
+          "license": "C10-0000769-LIC (Adult-Use and Medicinal), exp. 12/29/2026",
+          "checked": "license checked Dec. 8, 2026",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/vista/",
+            "label": "The Cake House →"
+          },
+          "deal": {
+            "what": "50% off a first visit",
+            "details": "Listed on the Vista store page (\"50% Off First Visit\").",
+            "expires": "No end date listed.",
+            "checked": "checked Dec. 8, 2026",
+            "link": {
+              "href": "https://cakehousecannabis.com/location/vista/",
+              "label": "See it on their page →"
+            }
+          }
+        },
+        {
+          "name": "March and Ash",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "2465 Dogwood Way, Suite 100, Vista 92081",
+          "license": "C10-0000636-LIC (Adult-Use and Medicinal), exp. 10/14/2027",
+          "checked": "license checked Dec. 8, 2026",
+          "link": {
+            "href": "https://marchandash.com/",
+            "label": "March and Ash →"
+          }
+        },
+        {
+          "name": "STIIIZY Vista",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "415 La Tortuga Dr, Vista 92081",
+          "license": "C10-0000780-LIC (Adult-Use and Medicinal), exp. 2/2/2027",
+          "checked": "license checked Dec. 8, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/vista-dispensary",
+            "label": "STIIIZY Vista →"
+          }
+        },
+        {
+          "name": "Urbn Leaf",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "909 Vista Way W, Vista 92083",
+          "license": "C10-0000776-LIC (Adult-Use and Medicinal), exp. 1/15/2027",
+          "checked": "license checked Dec. 8, 2026",
+          "link": {
+            "href": "https://www.urbnleaf.com/vista",
+            "label": "Urbn Leaf Vista →"
+          }
+        },
+        {
+          "name": "BUZZ Cannabis",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "22812 Palomar St, Ste 100, Wildomar 92595",
+          "license": "C10-0001371-LIC (Adult-Use and Medicinal), exp. 7/30/2027",
+          "checked": "license checked Dec. 8, 2026",
+          "link": {
+            "href": "https://buzzcannabis.com/about/wildomar-palomar",
+            "label": "BUZZ Cannabis →"
+          }
+        },
+        {
+          "name": "The Cake House",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "32475 Clinton Keith Rd, Wildomar 92595",
+          "license": "C10-0000859-LIC (Adult-Use and Medicinal), exp. 8/11/2027",
+          "checked": "license checked Dec. 8, 2026",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/wildomar/",
+            "label": "The Cake House →"
+          }
+        },
+        {
+          "name": "STIIIZY Wildomar",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "36330 Hidden Springs Rd, Suite B–C, Wildomar 92595",
+          "license": "C10-0001252-LIC (Adult-Use), exp. 4/6/2027",
+          "checked": "license checked Dec. 8, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/wildomar-dispensary",
+            "label": "STIIIZY Wildomar →"
+          }
+        },
+        {
+          "name": "STIIIZY Mission Trail",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "33980 Mission Trail, Unit A & B, Wildomar 92592",
+          "license": "C10-0001667-LIC (Adult-Use and Medicinal), exp. 1/28/2027",
+          "checked": "license checked Dec. 8, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/lake-elsinore-dispensary",
+            "label": "STIIIZY Mission Trail →"
+          }
+        }
+      ]
+    }
+  },
+  "foodDay": {
+    "intro": "The unofficial food holiday on today's calendar, plus a verified SoCal spot when we can find one.",
+    "datetime": "2026-12-08",
+    "dateLabel": "Dec 8",
+    "weekday": "Tuesday",
+    "category": "Today's food holiday",
+    "categoryClass": "cult",
+    "title": "National Brownie Day",
+    "body": "December 8 is National Brownie Day, per National Day Calendar. The fudgy square needs no introduction to this audience. Our recipe this week is popcorn, so consider this the dessert course.",
+    "source": {
+      "href": "https://www.nationaldaycalendar.com/national-day/national-brownie-day-december-8",
+      "label": "National Day Calendar →"
+    },
+    "place": {
+      "area": "San Diego · Hillcrest · SoCal pick",
+      "name": "Bread & Cie",
+      "address": "350 University Ave, San Diego, CA 92103",
+      "hours": "7:30 a.m.–4 p.m. daily, per its site; check holiday hours",
+      "note": "A Hillcrest bakery-café. Its online ordering menu listed a gluten-free brownie with nuts when we checked Dec. 8, but menus change, so call ahead (619-683-9322, per its site).",
+      "link": {
+        "href": "https://www.breadandcie.com/",
+        "label": "breadandcie.com →"
+      }
+    }
+  },
+  "munchies": {
+    "intro": "Where to refuel in SoCal when the snack voice gets loud. Sites checked Dec. 8, 2026. Hours change, so confirm before you go.",
+    "places": [
+      {
+        "area": "Temecula",
+        "name": "Old Town Pub & Grub",
+        "address": "28677 Old Town Front St, Temecula",
+        "hours": "Check current hours before you go",
+        "body": "The menu is basically a love letter to fried things: beer-battered fries and onion rings, pickle chips, cheese curds and a big Bavarian pretzel with jalapeño cheese sauce. Porch seating over Old Town Front Street.",
+        "link": {
+          "href": "https://www.oldtownpubtemecula.com/menu.html",
+          "label": "See the menu →"
+        }
+      },
+      {
+        "area": "Los Angeles · Chinatown",
+        "name": "Philippe the Original",
+        "address": "1001 N. Alameda St, Los Angeles",
+        "hours": "Breakfast served daily 6–10:30 a.m., per its site; check current hours for the rest of the day",
+        "body": "The downtown deli that has been dipping sandwiches since 1908, per its own history. The menu runs from French dips to soups, chili and desserts, and breakfast starts at 6 a.m. for the early-wake-and-bake crowd.",
+        "link": {
+          "href": "https://www.philippes.com/",
+          "label": "philippes.com →"
+        }
+      },
+      {
+        "area": "Los Angeles",
+        "name": "Pink's Hot Dogs",
+        "address": "709 N La Brea Ave, Los Angeles",
+        "hours": "Check current hours before you go",
+        "body": "A family-owned La Brea hot dog stand with a menu built for the munchies: 9-inch stretch dogs, chili cheese dogs, the Brando, a Philly cheesesteak dog and a spicy Ozzy dog with nacho cheese and guacamole.",
+        "link": {
+          "href": "https://www.pinkshollywood.com/",
+          "label": "pinkshollywood.com →"
+        }
+      },
+      {
+        "area": "San Diego County",
+        "name": "Tacos El Gordo (Chula Vista)",
+        "address": "556 Broadway, Chula Vista",
+        "hours": "Check current hours before you go",
+        "body": "A taco stop on Broadway in Chula Vista from a family business that opened its first San Diego location in 1998. Check the site for the current menu.",
+        "link": {
+          "href": "https://tacoselgordobc.com/",
+          "label": "tacoselgordobc.com →"
+        }
+      }
+    ],
+    "driveLead": "Don't drive high.",
+    "driveRest": "Get the snacks delivered, take a rideshare, or hand the keys to a sober friend."
+  },
+  "picks": {
+    "intro": "Shows, events and tools worth your attention this week. Not paid placements.",
+    "items": [
+      {
+        "kind": "Show · Streaming now",
+        "title": "Actors on Actors: Amanda Seyfried & Seth Rogen",
+        "body": "Variety and CNN's *Actors on Actors* opened its new season Friday, Dec. 4, pairing Amanda Seyfried with Seth Rogen (*The Invite*). New conversations roll out daily for 12 days on CNN's streaming app, then on Variety's YouTube channel, per CNN.",
+        "link": {
+          "href": "https://www.cnn.com/pressroom/cnn-originals/2026/12/02/cnn-and-variety-unveil-the-star-studded-lineup-for-new-season-of-variety-cnn-actors-on-actors-premiering-friday-december-4",
+          "label": "Lineup and schedule (CNN) →"
+        }
+      },
+      {
+        "kind": "Watch · Dec. 9",
+        "title": "Senate Intelligence hearing on China-linked crime",
+        "body": "The committee's open, unclassified hearing on China-linked criminal organizations, which Chairman Tom Cotton says will include the illicit marijuana market, is set for Wednesday, Dec. 9 at 3 p.m. Eastern (noon Pacific) in Hart 216. The hearing page now lists three witnesses: Christopher J. Urben (Urben Intelligence), Peter Mattis (Jamestown Foundation) and Jacob Sims (Inca Digital). Our Dec. 4 story is on the News page.",
+        "link": {
+          "href": "https://www.intelligence.senate.gov/2026/12/03/open-hearing-how-china-linked-transnational-criminal-organizations-threaten-the-american-people/",
+          "label": "Hearing page →"
+        }
+      },
+      {
+        "kind": "Tool · Free",
+        "title": "Real CA Cannabis: Find Legal Retailers",
+        "body": "The California Department of Cannabis Control runs a free retailer finder, and the DCC license search lists license status and expiration. It's the quickest way to check that a shop or delivery service is licensed before you buy. We used the DCC license search for every deal above.",
+        "link": {
+          "href": "https://real.cannabis.ca.gov/licensed-retailers/",
+          "label": "Find legal retailers →"
+        },
+        "also": {
+          "href": "https://search.cannabis.ca.gov/",
+          "label": "License search"
+        }
+      }
+    ]
+  }
+}

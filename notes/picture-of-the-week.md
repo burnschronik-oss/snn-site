@@ -38,3 +38,12 @@ The Wikimedia thumbnail JPEG carried leftover EXIF text: description "Widow Wrec
 ## Download
 
 Checked and downloaded 2026-12-02 from the Commons thumbnail of `File:CannabisBud.jpg` (1920×1280), then scaled to 1400px wide and encoded to WebP locally. The site build does not fetch this URL.
+
+---
+
+# Picture of the Week — week of 2026-12-07 (NOT PUBLISHED)
+
+- File: `assets/images/picture-of-the-week.webp`, 1400x1050 WebP (4:3 crop from the top of a 3840x5760 portrait), metadata stripped by re-encode.
+- Source: https://commons.wikimedia.org/wiki/File:Close-Up_of_Cannabis_Plant_in_Sunlight.jpg
+- Author field: Soyamol17. License: CC0 1.0 (checked on the Commons file page via the API, Dec. 8, 2026).
+- Shows: a single cannabis plant backlit by sun. No people, packaging, brand or logo. Not a reader submission.

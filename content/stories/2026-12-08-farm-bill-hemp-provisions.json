@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-08",
+  "slug": "farm-bill-hemp-provisions",
+  "position": 3,
+  "category": "Federal law · Hemp · Farm Bill",
+  "categoryClass": "fed",
+  "source": "Cannabis Business Times",
+  "published": "Dec. 7, 2026",
+  "headline": "The New Farm Bill Eases Rules for Hemp Farmers. It Leaves Friday's Product Ban Alone.",
+  "dek": "Negotiators released a 1,370-page farm bill on Sunday. Eleven pages cover hemp, and they help fiber and grain growers, not gummies.",
+  "body": "House and Senate Agriculture Committee leaders released negotiated text for the 2026 Farm Bill on Dec. 6, Cannabis Business Times reported. About 11 pages deal with hemp. Growers would self-designate as \"only industrial hemp\" (fiber or grain) or as hemp grown for other purposes, such as cannabinoids. Industrial-only growers could use visual inspections, performance-based sampling or certified seed instead of the usual testing. Farmers who accidentally grow \"hot hemp\" testing up to 1% total THC would no longer need a corrective action plan, though the crop still has to be destroyed, and up to three negligent violations in five years would not trigger a five-year growing ban. Industrial hemp growers with a past drug felony would drop the 10-year ineligibility period, and USDA could license hemp testing labs, removing the requirement that labs be DEA-registered.\n\nWhy it matters: the bill codifies the new total-THC standard for hemp plants that takes effect Dec. 11 and, as CBT notes, deals with crops, not finished goods. The fight over THC drinks and gummies is still happening in the funding bill.",
+  "link": {
+    "href": "https://www.cannabisbusinesstimes.com/hemp/news/16580485/negotiated-farm-bill-deal-includes-total-thc-hemp-definition-1-grace-limit-on-negligent-violations",
+    "label": "Read Cannabis Business Times →"
+  },
+  "image": {
+    "image": "images/articles/photos/farm-bill-hemp-provisions-hero.webp",
+    "og": "images/articles/photos/farm-bill-hemp-provisions-og.jpg",
+    "alt": "Rows of leafy green hemp plants growing on a Maryland farm, with trees along the edge of the field.",
+    "caption": "Hemp on a Maryland farm in 2020 (USDA photo).",
+    "credit": {
+      "author": "USDA AMS",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hemp_Farm_MD_(20200814-AMS-RAY-0002).jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Hemp_Farm_MD_(20200814-AMS-RAY-0002).jpg"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}
