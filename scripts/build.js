@@ -1527,23 +1527,32 @@ function loadHouseAds() {
   const ids = new Set();
   const items = data.items.map((item, index) => {
     const at = `${where}.items[${index}]`;
-    only(item, ["id", "name", "blurb", "brand", "pool", "href", "cta", "icon", "iconWidth", "iconHeight", "art", "artWidth", "artHeight", "artAlt", "status"], at);
+    only(item, ["id", "name", "blurb", "brand", "pool", "href", "cta", "icon", "iconWidth", "iconHeight", "art", "artWidth", "artHeight", "artAlt", "status", "rail", "altHref", "altCta"], at);
     const id = str(item, "id", at);
     if (ids.has(id)) fail(`${at}.id is duplicated`);
     ids.add(id);
     if (item.pool !== "live" && item.pool !== "coming") fail(`${at}.pool must be "live" or "coming"`);
     const href = httpsUrl(item.href, `${at}.href`);
-    const icon = str(item, "icon", at);
-    const art = str(item, "art", at);
-    for (const rel of [icon, art]) {
+    // icon and art are optional only for rail-only listings that have no public art yet (coming-soon titles).
+    const hasArt = item.icon !== undefined || item.art !== undefined;
+    if (hasArt && (item.icon === undefined || item.art === undefined)) fail(`${at} needs both icon and art, or neither`);
+    if (!hasArt && !(item.rail === true && item.pool === "coming")) fail(`${at} may skip icon and art only when it is a coming-soon rail listing`);
+    if (item.rail !== undefined && typeof item.rail !== "boolean") fail(`${at}.rail must be true or false`);
+    if ((item.altHref === undefined) !== (item.altCta === undefined)) fail(`${at} needs altHref and altCta together`);
+    const altHref = item.altHref === undefined ? "" : httpsUrl(item.altHref, `${at}.altHref`);
+    const icon = hasArt ? str(item, "icon", at) : "";
+    const art = hasArt ? str(item, "art", at) : "";
+    for (const rel of hasArt ? [icon, art] : []) {
       const abs = path.join(ROOT, "assets", rel);
       if (!fs.existsSync(abs)) fail(`${at} is missing asset ${rel}`);
     }
-    if (!Number.isInteger(item.iconWidth) || !Number.isInteger(item.iconHeight) || item.iconWidth < 1 || item.iconHeight < 1) {
-      fail(`${at} icon size must be a positive integer`);
-    }
-    if (!Number.isInteger(item.artWidth) || !Number.isInteger(item.artHeight) || item.artWidth < 1 || item.artHeight < 1) {
-      fail(`${at} art size must be a positive integer`);
+    if (hasArt) {
+      if (!Number.isInteger(item.iconWidth) || !Number.isInteger(item.iconHeight) || item.iconWidth < 1 || item.iconHeight < 1) {
+        fail(`${at} icon size must be a positive integer`);
+      }
+      if (!Number.isInteger(item.artWidth) || !Number.isInteger(item.artHeight) || item.artWidth < 1 || item.artHeight < 1) {
+        fail(`${at} art size must be a positive integer`);
+      }
     }
     return {
       id,
@@ -1559,8 +1568,11 @@ function loadHouseAds() {
       art,
       artWidth: item.artWidth,
       artHeight: item.artHeight,
-      artAlt: str(item, "artAlt", at),
+      artAlt: hasArt ? str(item, "artAlt", at) : "",
       status: item.status === undefined ? "" : str(item, "status", at),
+      rail: item.rail === true,
+      altHref,
+      altCta: altHref ? str(item, "altCta", at) : "",
     };
   });
   only(data.placements, ["feed", "banner", "article", "footer"], `${where}.placements`);
@@ -1574,6 +1586,7 @@ function loadHouseAds() {
     const pool = str(placement, "pool", at);
     const poolItems = pool === "all" ? items : items.filter((item) => item.pool === pool);
     if (!poolItems.length) fail(`${at} pool "${pool}" is empty`);
+    if (poolItems.some((item) => !item.icon)) fail(`${at} pool "${pool}" includes a listing with no art (rail-only)`);
     placements[key] = { style, pool, items: poolItems };
   }
   HOUSE_ADS = { kicker, items, placements };
@@ -1615,6 +1628,82 @@ function renderHouseAd(placementId, prefix) {
   return `<aside class="house-ad house-ad-${esc(placement.style)} house-ad-place-${esc(placementId)}" data-house-ad="${esc(placementId)}" aria-label="${esc(ads.kicker)}">
     ${inner}
   </aside>`;
+}
+
+
+// ---- Story/review right rail: "From our studio" game ads (desktop sticky rail; mobile uses the end-of-article card) ----
+function railHash(value) {
+  let h = 2166136261;
+  for (const ch of String(value)) {
+    h ^= ch.codePointAt(0);
+    h = Math.imul(h, 16777619) >>> 0;
+  }
+  return h >>> 0;
+}
+
+function renderRailIcon(item, prefix) {
+  if (!item.icon) {
+    const initials = item.name.split(/\s+/).map((word) => word[0]).join("").slice(0, 2).toUpperCase();
+    return `<span class="rail-icon rail-mono" aria-hidden="true">${esc(initials)}</span>`;
+  }
+  return `<img class="rail-icon" src="${houseAsset(prefix, item.icon)}" width="${item.iconWidth}" height="${item.iconHeight}" alt="" loading="lazy" decoding="async">`;
+}
+
+function renderRailLink(item, cls) {
+  return `<a class="${cls}" href="${esc(item.href)}" rel="noopener" target="_blank">${esc(item.cta)}<span class="sr-only"> (opens in a new tab)</span></a>`;
+}
+
+function renderHouseRail(prefix, seed) {
+  const ads = loadHouseAds();
+  const live = ads.items.filter((item) => item.rail && item.pool === "live");
+  const soon = ads.items.filter((item) => item.rail && item.pool === "coming");
+  if (!live.length) fail("The story rail needs at least one live game in content/house-ads.json (rail: true)");
+  const lead = live[railHash(seed || "/") % live.length];
+  const rest = live.filter((item) => item !== lead);
+  const alt = lead.altHref
+    ? `<a class="rail-alt" href="${esc(lead.altHref)}" rel="noopener" target="_blank">${esc(lead.altCta)}<span class="sr-only"> (opens in a new tab)</span></a>`
+    : "";
+  const feature = `<div class="rail-feature">
+      <figure class="rail-art"><img src="${houseAsset(prefix, lead.art)}" width="${lead.artWidth}" height="${lead.artHeight}" alt="${esc(lead.artAlt)}" loading="lazy" decoding="async"></figure>
+      <div class="rail-feature-body">
+        ${renderRailIcon(lead, prefix)}
+        <div class="rail-title"><p class="rail-brand">${esc(lead.brand)}</p><h3>${esc(lead.name)}</h3></div>
+        <p class="rail-blurb">${esc(lead.blurb)}</p>
+        ${renderRailLink(lead, "rail-cta")}
+        ${alt}
+      </div>
+    </div>`;
+  const row = (item, linkClass) => `<li class="rail-row">
+        ${renderRailIcon(item, prefix)}
+        <div class="rail-row-text">
+          ${item.status ? `<span class="rail-chip">${esc(item.status)}</span>` : ""}
+          <h3>${esc(item.name)}</h3>
+          <p>${esc(item.blurb)}</p>
+          ${renderRailLink(item, linkClass)}
+        </div>
+      </li>`;
+  const more = rest.length
+    ? `<ul class="rail-list" aria-label="More games from our studio">${rest.map((item) => row(item, "rail-link")).join("")}</ul>`
+    : "";
+  const coming = soon.length
+    ? `<p class="rail-soon-h">Coming soon</p>
+    <ul class="rail-list rail-soon" aria-label="Games coming soon">${soon.map((item) => row(item, "rail-link")).join("")}</ul>`
+    : "";
+  return `<aside class="house-ad game-rail" data-house-ad="rail" aria-label="${esc(ads.kicker)}">
+    <p class="house-ad-kicker">${esc(ads.kicker)}</p>
+    ${feature}
+    ${more}
+    ${coming}
+  </aside>`;
+}
+
+// Article + sticky rail at desktop widths. On phones the rail is hidden and the existing end-of-article card shows instead.
+function withGameRail(articleHtml, prefix, seed) {
+  return `<div class="page-split">
+  ${articleHtml}
+  ${renderHouseRail(prefix, seed)}
+  </div>
+  ${renderHouseAd("article", prefix)}`;
 }
 
 
@@ -2390,7 +2479,7 @@ function renderReviewArticle(review, prefix) {
   const sources = review.sources && review.sources.length
     ? `<h3>Sources</h3><ul>${review.sources.map((source) => renderColumnSource(source)).join("")}</ul>`
     : "";
-  return `<main id="top" class="wrap"><article class="column">
+  return `<main id="top" class="wrap">${withGameRail(`<article class="column">
     <p class="week">The Weekly Burn · ${esc(REVIEW_CATEGORY_LABEL[review.category] || review.category)} · 21+</p>
     <h1>${esc(review.title)}</h1>
     <p class="dek">${esc(review.dek)}</p>
@@ -2405,8 +2494,7 @@ function renderReviewArticle(review, prefix) {
     ${renderReviewPhotos(review.photos, prefix)}
     ${sources}
     ${shareLink(prefix, review.path, review.title)}
-  </article>
-  ${renderHouseAd("article", prefix)}
+  </article>`, prefix, review.path)}
   </main>`;
 }
 
@@ -2450,7 +2538,7 @@ function renderArticle(article, prefix) {
     ? `<ul>${article.sources.map((source) => renderColumnSource(source)).join("")}</ul>`
     : "";
   const tags = article.tags.map((tag) => `<span>${esc(tag)}</span>`).join(" ");
-  return `<main id="top" class="wrap"><article class="column">
+  return `<main id="top" class="wrap">${withGameRail(`<article class="column">
     <p class="week"><time datetime="${esc(article.date)}">${esc(formatLong(article.date))}</time></p>
     <h1>${esc(article.title)}</h1>
     <p class="dek">${esc(article.dek)}</p>
@@ -2461,8 +2549,7 @@ function renderArticle(article, prefix) {
     <p class="tags">${tags}</p>
     <h3>Sources</h3>
     ${sources}
-  </article>
-  ${renderHouseAd("article", prefix)}
+  </article>`, prefix, article.path)}
   </main>`;
 }
 
@@ -2539,7 +2626,7 @@ function renderStoryArticle(story, prefix, all = []) {
   const hero = story.image ? renderHero(story.image, prefix, { eager: true }) : "";
   const clock = renderClock(story.clock);
   const extra = alsoHtml(story.also, { lead: false });
-  return `<main id="top" class="wrap"><article class="column">
+  return `<main id="top" class="wrap">${withGameRail(`<article class="column">
     <header class="article-head">
       <span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span>
       <h1>${inline(story.headline)}</h1>
@@ -2554,8 +2641,7 @@ function renderStoryArticle(story, prefix, all = []) {
     </div>
     ${shareLink(prefix, href, story.headline)}
     ${renderRelated(story, all, prefix)}
-  </article>
-  ${renderHouseAd("article", prefix)}
+  </article>`, prefix, href)}
   </main>`;
 }
 
@@ -3409,6 +3495,10 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     const storyHtml = fs.readFileSync(path.join(outDir, storySample, "index.html"), "utf8");
     if (!storyHtml.includes('data-house-ad="article"')) fail("Story pages are missing the end-of-article house ad");
     if (!storyHtml.includes('data-house-ad="footer"')) fail("Story pages are missing the footer house ad");
+    if (!storyHtml.includes('data-house-ad="rail"') || !storyHtml.includes('class="page-split"')) fail("Story pages are missing the right-rail game ads");
+    if (!storyHtml.includes("com.burnschronik.neonblockblasters") || !storyHtml.includes("com.burnschronik.overland")) fail("Story rail is missing a live game link");
+    if (!/<aside class="house-ad game-rail"[\s\S]*Coming soon[\s\S]*<\/aside>/.test(storyHtml)) fail("Story rail is missing the coming-soon games");
+    if (storyHtml.indexOf('<article class="column">') > storyHtml.indexOf('<aside class="house-ad game-rail"')) fail("Story rail must come after the article in reading order");
     const canonical = ORIGIN + (stories[0].path || storyPath(stories[0]));
     if (!storyHtml.includes(`sharer.php?u=${encodeURIComponent(canonical)}`)) fail("Story page Facebook share is missing the canonical URL");
     const xHref = xIntent(canonical, stories[0].headline);
