@@ -3,7 +3,7 @@
   var key = "stoner-post-theme";
   var root = document.documentElement;
   function current(){
-    return root.getAttribute("data-theme") === "light" ? "light" : "dark";
+    return root.getAttribute("data-theme") === "dark" ? "dark" : "light";
   }
   function paint(theme){
     root.setAttribute("data-theme", theme);
@@ -27,16 +27,5 @@
     try { localStorage.setItem(key, theme); } catch (e) {}
     paint(theme);
   });
-  if (window.matchMedia) {
-    var media = window.matchMedia("(prefers-color-scheme: light)");
-    var onChange = function(){
-      var stored = null;
-      try { stored = localStorage.getItem(key); } catch (e) {}
-      if (stored === "light" || stored === "dark") return;
-      paint(media.matches ? "light" : "dark");
-    };
-    if (media.addEventListener) media.addEventListener("change", onChange);
-    else if (media.addListener) media.addListener(onChange);
-  }
 })();
 </script>
