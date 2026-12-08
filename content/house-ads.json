@@ -16,7 +16,8 @@
       "artWidth": 333,
       "artHeight": 592,
       "artAlt": "Melt Merge screenshot: a chain of ice blocks on the puzzle board",
-      "rail": true
+      "rail": true,
+      "railTier": "main"
     },
     {
       "id": "neon-cube-blasters",
@@ -35,7 +36,8 @@
       "artAlt": "Neon Cube Blasters screenshot: neon cubes breaking apart, with the line Can you clear it?",
       "rail": true,
       "altHref": "https://www.amazon.com/dp/B0HH67BRBB",
-      "altCta": "Also on Amazon Appstore"
+      "altCta": "Also on Amazon Appstore",
+      "railTier": "minor"
     },
     {
       "id": "overland",
@@ -52,7 +54,8 @@
       "artWidth": 960,
       "artHeight": 540,
       "artAlt": "OVERLAND screenshot: a buggy climbing a dune",
-      "rail": true
+      "rail": true,
+      "railTier": "main"
     }
   ],
   "placements": {

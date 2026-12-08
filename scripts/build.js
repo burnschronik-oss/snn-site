@@ -1531,7 +1531,7 @@ function loadHouseAds() {
   const ids = new Set();
   const items = data.items.map((item, index) => {
     const at = `${where}.items[${index}]`;
-    only(item, ["id", "name", "blurb", "brand", "pool", "href", "cta", "icon", "iconWidth", "iconHeight", "art", "artWidth", "artHeight", "artAlt", "status", "rail", "altHref", "altCta"], at);
+    only(item, ["id", "name", "blurb", "brand", "pool", "href", "cta", "icon", "iconWidth", "iconHeight", "art", "artWidth", "artHeight", "artAlt", "status", "rail", "railTier", "altHref", "altCta"], at);
     const id = str(item, "id", at);
     if (ids.has(id)) fail(`${at}.id is duplicated`);
     ids.add(id);
@@ -1542,6 +1542,7 @@ function loadHouseAds() {
     if (hasArt && (item.icon === undefined || item.art === undefined)) fail(`${at} needs both icon and art, or neither`);
     if (!hasArt && !(item.rail === true && item.pool === "coming")) fail(`${at} may skip icon and art only when it is a coming-soon rail listing`);
     if (item.rail !== undefined && typeof item.rail !== "boolean") fail(`${at}.rail must be true or false`);
+    if (item.railTier !== undefined && item.railTier !== "main" && item.railTier !== "minor") fail(`${at}.railTier must be "main" or "minor"`);
     if ((item.altHref === undefined) !== (item.altCta === undefined)) fail(`${at} needs altHref and altCta together`);
     const altHref = item.altHref === undefined ? "" : httpsUrl(item.altHref, `${at}.altHref`);
     const icon = hasArt ? str(item, "icon", at) : "";
@@ -1575,6 +1576,7 @@ function loadHouseAds() {
       artAlt: hasArt ? str(item, "artAlt", at) : "",
       status: item.status === undefined ? "" : str(item, "status", at),
       rail: item.rail === true,
+      railTier: item.railTier === "minor" ? "minor" : "main",
       altHref,
       altCta: altHref ? str(item, "altCta", at) : "",
     };
@@ -1662,8 +1664,13 @@ function renderHouseRail(prefix, seed) {
   const live = ads.items.filter((item) => item.rail && item.pool === "live");
   const soon = ads.items.filter((item) => item.rail && item.pool === "coming");
   if (!live.length) fail("The story rail needs at least one live game in content/house-ads.json (rail: true)");
-  const lead = live[railHash(seed || "/") % live.length];
-  const rest = live.filter((item) => item !== lead);
+  // Weighting (Sean, Dec 8, 1:18 PM): the two main slots (featured + second) alternate between the "main" games
+  // (OVERLAND, Melt Merge); "minor" games (Neon Cube Blasters) sit in the third row only. Deterministic per page path.
+  const mains = live.filter((item) => item.railTier !== "minor");
+  const minors = live.filter((item) => item.railTier === "minor");
+  const leadPool = mains.length ? mains : live;
+  const lead = leadPool[railHash(seed || "/") % leadPool.length];
+  const rest = [...leadPool.filter((item) => item !== lead), ...(mains.length ? minors : [])];
   const alt = lead.altHref
     ? `<a class="rail-alt" href="${esc(lead.altHref)}" rel="noopener" target="_blank">${esc(lead.altCta)}<span class="sr-only"> (opens in a new tab)</span></a>`
     : "";
@@ -3518,6 +3525,12 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     if (!storyHtml.includes("com.burnschronik.neonblockblasters") || !storyHtml.includes("com.burnschronik.overland")) fail("Story rail is missing a live game link");
     if (/Coming soon/.test((storyHtml.match(/<aside class="house-ad game-rail"[\s\S]*?<\/aside>/) || [""])[0])) fail("Story rail shows a coming-soon title (Sean, Dec 8: leave them off)");
     if (!/rail-feature[\s\S]*com\.burnschronik\.(latent|overland|neonblockblasters)/.test(storyHtml)) fail("Story rail feature is missing a live game link");
+    {
+      const railHtml = (storyHtml.match(/<aside class="house-ad game-rail"[\s\S]*?<\/aside>/) || [""])[0];
+      const names = [...railHtml.matchAll(/<h3>([^<]+)<\/h3>/g)].map((m) => m[1]);
+      if (names[0] === "Neon Cube Blasters" || names[1] === "Neon Cube Blasters") fail("Story rail: Neon Cube Blasters must stay in the third row (Sean, Dec 8: OVERLAND and Melt Merge lead)");
+      if (!(names.includes("OVERLAND") && names.includes("Melt Merge"))) fail("Story rail must list OVERLAND and Melt Merge in the two main slots");
+    }
     if (storyHtml.indexOf('<article class="column">') > storyHtml.indexOf('<aside class="house-ad game-rail"')) fail("Story rail must come after the article in reading order");
     const canonical = ORIGIN + (stories[0].path || storyPath(stories[0]));
     if (!storyHtml.includes(`sharer.php?u=${encodeURIComponent(canonical)}`)) fail("Story page Facebook share is missing the canonical URL");
