@@ -3515,7 +3515,8 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     if (!storyHtml.includes('data-house-ad="footer"')) fail("Story pages are missing the footer house ad");
     if (!storyHtml.includes('data-house-ad="rail"') || !storyHtml.includes('class="page-split"')) fail("Story pages are missing the right-rail game ads");
     if (!storyHtml.includes("com.burnschronik.neonblockblasters") || !storyHtml.includes("com.burnschronik.overland")) fail("Story rail is missing a live game link");
-    if (!/<aside class="house-ad game-rail"[\s\S]*Coming soon[\s\S]*<\/aside>/.test(storyHtml)) fail("Story rail is missing the coming-soon games");
+    if (/Coming soon/.test((storyHtml.match(/<aside class="house-ad game-rail"[\s\S]*?<\/aside>/) || [""])[0])) fail("Story rail shows a coming-soon title (Sean, Dec 8: leave them off)");
+    if (!/rail-feature[\s\S]*com\.burnschronik\.(latent|overland|neonblockblasters)/.test(storyHtml)) fail("Story rail feature is missing a live game link");
     if (storyHtml.indexOf('<article class="column">') > storyHtml.indexOf('<aside class="house-ad game-rail"')) fail("Story rail must come after the article in reading order");
     const canonical = ORIGIN + (stories[0].path || storyPath(stories[0]));
     if (!storyHtml.includes(`sharer.php?u=${encodeURIComponent(canonical)}`)) fail("Story page Facebook share is missing the canonical URL");

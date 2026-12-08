@@ -15,7 +15,8 @@
       "art": "images/house-ads/melt-merge-art.webp",
       "artWidth": 333,
       "artHeight": 592,
-      "artAlt": "Melt Merge screenshot: a chain of ice blocks on the puzzle board"
+      "artAlt": "Melt Merge screenshot: a chain of ice blocks on the puzzle board",
+      "rail": true
     },
     {
       "id": "neon-cube-blasters",
@@ -51,35 +52,6 @@
       "artWidth": 960,
       "artHeight": 540,
       "artAlt": "OVERLAND screenshot: a buggy climbing a dune",
-      "rail": true
-    },
-    {
-      "id": "defend-mars",
-      "name": "Defend Mars!",
-      "blurb": "Hold the Helios Core against the hive swarm in a 3D tower defense on Mars.",
-      "brand": "BurnsChronik Games",
-      "pool": "coming",
-      "status": "Coming soon",
-      "href": "https://burnschronikstudios.com/games/defend-mars/",
-      "cta": "See the game page",
-      "icon": "images/house-ads/defend-mars-icon.webp",
-      "iconWidth": 192,
-      "iconHeight": 192,
-      "art": "images/house-ads/defend-mars-art.webp",
-      "artWidth": 1024,
-      "artHeight": 500,
-      "artAlt": "Defend Mars! feature graphic",
-      "rail": true
-    },
-    {
-      "id": "civitas-mars",
-      "name": "Civitas Mars",
-      "blurb": "A Mars colony simulator for PC.",
-      "brand": "BurnsChronik Games",
-      "pool": "coming",
-      "status": "Coming soon",
-      "href": "https://burnschronikstudios.com/games/#coming-soon",
-      "cta": "See the studio's games",
       "rail": true
     }
   ],
