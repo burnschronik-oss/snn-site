@@ -1478,7 +1478,7 @@ function moduleCards(edition, { prefix, potw, strain, recipe, culture, grow, sto
     [CULTURE_LIFESTYLE_NAME, latestMerged ? latestMerged.title : "The section starts when the desk files", latestMerged ? latestMerged.dek : "Culture columns, plus apparel, gear, munchies, energy drinks, games, and events. Nothing is up yet.", `${prefix}culture/`],
     ["Pop Culture", latestPop ? latestPop.headline : "Shows, movies, music", latestPop ? latestPop.dek : "Cannabis in the mainstream, with the source attached.", `${prefix}pop-culture/`],
     ["The Weekly Burn", latestReview ? latestReview.title : "Reviews by Sean", latestReview ? latestReview.dek : "First-hand notes on brands, strains, seeds, and home-grow plants. Nothing filed yet.", `${prefix}reviews/`],
-    ["Deals", "SoCal deals, closest to Temecula", edition.deals.intro, `${prefix}deals/`],
+    ["Deals", "SoCal deals, closest to Temecula", edition.deals.intro.replace("Glass & head shop deals, below,", "Glass and head shop deals"), `${prefix}deals/`],
     ["Strain", strain.strain, strain.blurb, `${prefix}strains/`],
     ["Recipe", recipe.title, recipe.intro, `${prefix}recipes/`],
     ["Grow", latestGrow ? latestGrow.title : "Grow Tips", latestGrow ? latestGrow.dek : "Home-grow notes from The Stoner Post Grow Desk. Nothing filed yet.", `${prefix}grow/`],
@@ -1626,14 +1626,17 @@ function loadExtras() {
   const brief = read("daily-brief.json");
   if (brief) {
     const where = "content/daily-brief.json";
-    only(brief, ["date", "title", "intro", "items"], where);
+    only(brief, ["date", "updated", "title", "intro", "items"], where);
     parseIso(brief.date, `${where}.date`);
-    if (!Array.isArray(brief.items) || brief.items.length < 1 || brief.items.length > 8) fail(`${where}.items must list 1 to 8 bullets`);
+    optionalStr(brief, "updated", where);
+    if (!Array.isArray(brief.items) || brief.items.length < 1 || brief.items.length > 6) fail(`${where}.items must list 1 to 6 bullets`);
     brief.items.forEach((item, index) => {
       const at = `${where}.items[${index}]`;
-      only(item, ["text", "url", "source", "ours"], at);
+      only(item, ["text", "url", "source", "ours", "tag"], at);
       str(item, "text", at);
       str(item, "source", at);
+      optionalStr(item, "tag", at);
+      if (item.text.length > 110) fail(`${at}.text is ${item.text.length} characters; keep each bullet to one sentence of about 110 characters or less`);
       if (!/^https:\/\//.test(item.url || "")) fail(`${at}.url must be https`);
       if (item.ours !== undefined && !/^https:\/\/thestonerpost\.com\//.test(item.ours)) fail(`${at}.ours must be a thestonerpost.com URL`);
       if (item.text.split(/\s+/).length > 24) fail(`${at}.text should stay under about 20 words`);
@@ -1670,7 +1673,7 @@ function loadExtras() {
       ["where", "details", "expires"].forEach((key) => optionalStr(item, key, at));
       if (item.expiresOn) parseIso(item.expiresOn, `${at}.expiresOn`);
       link(item.link, `${at}.link`);
-      if (/\b(thc|delta-?8|delta-?9|thca|nitrous|kratom|7-oh)\b/i.test(`${item.what} ${item.details || ""}`)) fail(`${at} must not promote THC, hemp-THC, nitrous or kratom products`);
+      if (/\b(thc\w*|delta-?\d*|hhc|cbd|cbn|nitrous|n2o|whippets?|whippits?|cream chargers?|nangs?|kratom|amanita|kava|tianeptine|7-?oh|mushrooms?|psilocybin|salvia|kanna)\b/i.test(`${item.what} ${item.details || ""}`)) fail(`${at} must not promote THC, hemp-THC, nitrous, kratom, amanita or other intoxicant products`);
     });
   }
   EXTRAS = { brief, events, glass };
@@ -1741,7 +1744,7 @@ function renderGlassDeal(item) {
         <span class="area">${esc(item.area)}</span>
         <h3>${esc(item.shop)}</h3>
         ${where}<p class="deal-what"><b>${esc(item.what)}</b></p>
-        ${details}${expires}<p class="checked">${esc(item.checked)} · Accessories for adults 21+.</p>
+        ${details}${expires}<p class="checked">${esc(item.checked)} · Listed for readers 21+. The shop's own age rules apply.</p>
         ${extLink(item.link.href, item.link.label, "src")}
       </article>`;
 }
@@ -2452,7 +2455,7 @@ function renderAbout(prefix) {
     <h3>Editorial standards</h3>
     <ul>
       <li>Every story links its real source. We summarize and link. We never copy articles.</li>
-      <li>Deals come only from licensed California retailers. Each one shows the date we checked it and the expiry.</li>
+      <li>Cannabis deals come from licensed California retailers only. Glass and head shop deals list accessories only, from legal storefronts, and are not cannabis sales. Each one shows the date we checked it and the expiry.</li>
       <li>No sales. No medical claims. Adults 21 and older only.</li>
       <li>Corrections are made openly. Email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a>.</li>
     </ul>
@@ -2532,7 +2535,7 @@ function renderEditorialPolicy(prefix) {
     <h3>Independence</h3>
     <ul>
       <li>Brands, retailers, and sponsors cannot buy, approve, or preview our coverage. A review is never promised to anyone.</li>
-      <li>We do not take payment for placements in Deals. Deals come only from licensed California retailers, and each one shows the date we checked it and its expiry.</li>
+      <li>We do not take payment for placements in Deals. Cannabis deals come from licensed California retailers only. Glass and head shop deals list accessories only, from legal storefronts, and are not cannabis sales. Each one shows the date we checked it and its expiry.</li>
       <li>If we ever run sponsored content, it will be labeled as sponsored. House ads for BurnsChronik Studios games and apps are labeled as coming from our studio.</li>
       <li>Sean Burns, Publisher &amp; Editor, is responsible for everything we publish.</li>
     </ul>
@@ -3043,8 +3046,8 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
       ogImageFor(story.image),
     ));
   }
-  writeSection("deals", "The Stoner Post SoCal Deals", clip(`Licensed California retail deals checked ${latest.dateDisplay}. The closest shops to Temecula are in Vista and Wildomar.`), renderDealsPage(editions, sectionPrefix), undefined, undefined, ogImageFor(SITE.sectionImages.deals));
-  if (EXTRAS.events) writeSection("events", "The Stoner Post Local Events", clip(`SoCal music, food, culture and legal cannabis events, starting near Temecula. ${EXTRAS.events.checked}`), renderEventsPage(sectionPrefix));
+  writeSection("deals", "The Stoner Post SoCal Deals", clip(`Licensed California cannabis retail deals and glass-shop accessory deals, checked ${latest.dateDisplay}. The closest shops to Temecula are in Vista and Wildomar.`), renderDealsPage(editions, sectionPrefix), undefined, undefined, ogImageFor(SITE.sectionImages.deals));
+  if (EXTRAS.events) writeSection("events", "The Stoner Post Local Events", clip(`SoCal music, theater, culture and holiday events, starting near Temecula. ${EXTRAS.events.checked.replace(/\s*Age limits and rules are set by each venue\.$/, "")}`), renderEventsPage(sectionPrefix));
   writeSection("munchies", "The Stoner Post Munchies", clip(`National Food Day and snack stops for ${latest.dateDisplay}. Adults 21+.`), renderMunchiesPage(editions, sectionPrefix), undefined, undefined, ogImageFor(SITE.sectionImages.munchies));
   writeSection("strains", `The Stoner Post Strains · ${strain.strain}`, clip(`${strain.strain} is Strain of the Month. ${strain.blurb}`), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/strains/", "The Stoner Post Strains")}${renderStrain(strain, sectionPrefix)}${editions.map((edition, index) => `<section class="sec"><div class="sec-h"><h2>Picks · ${esc(edition.dateDisplay)}</h2></div>${renderPicks(edition, index === 0 ? "picks" : `picks-${edition.date}`)}</section>`).join("")}</main>`, undefined, undefined, strain.og ? ogImageFor({ og: strain.og.image, alt: strain.og.alt }) : undefined);
   writeSection("recipes", `The Stoner Post Recipes · ${recipe.title}`, clip(recipe.intro), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/recipes/", recipe.title)}${renderRecipe(recipe)}</main>`);
