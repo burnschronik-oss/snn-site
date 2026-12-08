@@ -229,6 +229,12 @@ function parseIso(value, where) {
   return date;
 }
 
+function formatDateline(iso) {
+  const [year, month, day] = iso.split("-").map(Number);
+  const weekday = new Date(Date.UTC(year, month - 1, day)).toLocaleDateString("en-US", { weekday: "long", timeZone: "UTC" });
+  return `${weekday}, ${MONTHS[month - 1]} ${day}, ${year}`;
+}
+
 function formatLong(iso) {
   const [year, month, day] = iso.split("-").map(Number);
   return `${MONTHS[month - 1]} ${day}, ${year}`;
@@ -1629,7 +1635,7 @@ function loadExtras() {
     only(brief, ["date", "updated", "title", "intro", "items"], where);
     parseIso(brief.date, `${where}.date`);
     optionalStr(brief, "updated", where);
-    if (!Array.isArray(brief.items) || brief.items.length < 1 || brief.items.length > 6) fail(`${where}.items must list 1 to 6 bullets`);
+    if (!Array.isArray(brief.items) || brief.items.length > 6) fail(`${where}.items must list up to 6 bullets (an empty list hides the brief)`);
     brief.items.forEach((item, index) => {
       const at = `${where}.items[${index}]`;
       only(item, ["text", "url", "source", "ours", "tag"], at);
@@ -1676,7 +1682,8 @@ function loadExtras() {
       if (/\b(thc\w*|delta-?\d*|hhc|cbd|cbn|nitrous|n2o|whippets?|whippits?|cream chargers?|nangs?|kratom|amanita|kava|tianeptine|7-?oh|mushrooms?|psilocybin|salvia|kanna)\b/i.test(`${item.what} ${item.details || ""}`)) fail(`${at} must not promote THC, hemp-THC, nitrous, kratom, amanita or other intoxicant products`);
     });
   }
-  EXTRAS = { brief, events, glass };
+  // An empty brief hides the section instead of failing the build.
+  EXTRAS = { brief: brief && brief.items.length ? brief : null, events, glass };
 }
 
 function upcomingEvents(today = todayIso()) {
@@ -1691,19 +1698,31 @@ function liveGlassDeals(today = todayIso()) {
   return EXTRAS.glass.items.filter((item) => stillRunning(item, today));
 }
 
-function renderDailyBrief() {
+function briefHref(item, prefix) {
+  // Link the line to OUR story. Absolute thestonerpost.com URLs become site-relative so previews and archives work.
+  if (!item.ours) return item.url;
+  return `${prefix || ""}${item.ours.replace(/^https:\/\/thestonerpost\.com\/?/, "")}` || (prefix || "./");
+}
+
+function renderDailyBrief(prefix = "") {
   const brief = EXTRAS.brief;
-  if (!brief) return "";
+  if (!brief || !Array.isArray(brief.items) || !brief.items.length) return "";
   const items = brief.items.map((item) => {
-    const ours = item.ours ? ` <span class="db-ours">(<a href="${esc(item.ours)}">our story</a>)</span>` : "";
-    return `<li>${esc(item.text)} <span class="db-src">${extLink(item.url, item.source)}</span>${ours}</li>`;
+    const href = briefHref(item, prefix);
+    const external = item.ours ? "" : ' rel="noopener" target="_blank"';
+    const tag = item.tag ? `<span class="db-tag">${esc(item.tag)}</span> ` : "";
+    const source = item.ours
+      ? `<span class="source">Source: ${extLink(item.url, item.source)}</span>`
+      : `<span class="source">${esc(item.source)}</span>`;
+    return `<li>${tag}<a class="db-link" href="${esc(href)}"${external}>${esc(item.text)}</a>${source}</li>`;
   }).join("\n      ");
+  const updated = brief.updated ? ` · Updated ${esc(brief.updated)}` : "";
   return `<section class="daily-brief" aria-labelledby="h-brief">
-    <h2 id="h-brief">${esc(brief.title || "What You Need to Know Today")}</h2>
-    <p class="db-date"><time datetime="${esc(brief.date)}">${esc(formatLong(brief.date))}</time>${brief.intro ? ` · ${esc(brief.intro)}` : ""}</p>
-    <ul>
+    <h2 id="h-brief"><span class="db-dot" aria-hidden="true"></span>${esc(brief.title || "What You Need to Know Today")}</h2>
+    <p class="db-date"><time datetime="${esc(brief.date)}">${esc(formatLong(brief.date))}</time>${updated}${brief.intro ? `<span class="db-intro">${esc(brief.intro)}</span>` : ""}</p>
+    <ol>
       ${items}
-    </ul>
+    </ol>
   </section>`;
 }
 
@@ -1767,34 +1786,140 @@ function renderEventsPage(prefix) {
   return `<main id="top" class="wrap">${shareLink(prefix, "/events/", "The Stoner Post Local Events")}${renderEvents(prefix, { sectionId: "events" })}</main>`;
 }
 
+function renderFrontLead(lead, prefix) {
+  const href = esc(storyHref(lead, prefix));
+  const img = lead.image
+    ? `<img src="${esc((prefix || "") + lead.image.image)}" alt="${esc(lead.image.alt)}" width="${lead.image.width}" height="${lead.image.height}" fetchpriority="high" decoding="async">`
+    : "";
+  const credit = lead.image
+    ? `<p class="lead-x-credit">${esc(lead.image.caption || (lead.image.credit ? "" : ILLUSTRATION_CAPTION))}${lead.image.credit ? ` ${renderPhotoCredit(lead.image.credit)}` : ""}</p>`
+    : "";
+  return `<article class="lead-x${img ? "" : " no-img"}">
+      <a class="lead-x-link" href="${href}">
+        ${img}
+        <span class="lead-x-copy">
+          <span class="kicker">${esc(lead.category)}</span>
+          <span class="lead-x-h">${inline(lead.headline)}</span>
+          ${lead.dek ? `<span class="lead-x-dek">${inline(lead.dek)}</span>` : ""}
+          <span class="lead-x-by">By The Stoner Post · ${storyStamp(lead)}</span>
+        </span>
+      </a>
+      ${credit}
+    </article>`;
+}
+
+function renderFrontCard(story, prefix) {
+  const img = story.image ? renderThumb(story.image, prefix).replace('class="river-thumb"', 'class="fc-img"') : "";
+  return `<a class="front-card" href="${esc(storyHref(story, prefix))}">${img ? `<span class="fc-ph">${img}</span>` : ""}<span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span><strong>${inline(story.headline)}</strong><span class="fc-dek">${inline(story.dek)}</span><span class="when">By The Stoner Post · ${storyStamp(story)}</span></a>`;
+}
+
+function renderRanked(list, prefix) {
+  if (!list.length) return "";
+  const rows = list.map((story, index) => `<li><a href="${esc(storyHref(story, prefix))}"><span class="rk-n">${index + 1}</span><span class="rk-body"><span class="rk-cat ${esc(story.categoryClass)}">${esc(String(story.category).split("·")[0].trim())}</span><strong>${inline(story.headline)}</strong><span class="when">${storyStamp(story)}</span></span>${story.image ? renderThumb(story.image, prefix).replace('class="river-thumb"', 'class="rk-img"') : ""}</a></li>`).join("\n        ");
+  return `<section class="ranked" aria-labelledby="h-ranked">
+      <div class="rail-h"><h2 id="h-ranked">The Latest</h2><p>Newest first</p></div>
+      <ol>
+        ${rows}
+      </ol>
+    </section>`;
+}
+
+function renderFrontRails(ctx) {
+  const { prefix, reviews = [], culture = [], grow = [], shownSlugs = new Set() } = ctx;
+  const out = [];
+  const burn = reviews.slice(0, 2);
+  if (burn.length) {
+    const cards = burn.map((review) => {
+      const href = esc((prefix || "") + String(review.path || reviewPath(review)).replace(/^\//, ""));
+      const r = review.rating;
+      const score = r && r.overall !== null && r.overall !== undefined && r.overall !== "" ? `<span class="fc-score"><b>${esc(String(r.overall))}</b>/5</span>` : "";
+      const img = review.image ? renderThumb(review.image, prefix).replace('class="river-thumb"', 'class="fc-img"') : "";
+      const who = String(review.byline || "Sean").replace(/,\s*Publisher.*$/, "");
+      return `<a class="front-card" href="${href}"><span class="fc-ph">${img}${score}</span><span class="cat life">${esc(review.column || "The Weekly Burn")}</span><strong>${inline(review.title)}</strong><span class="fc-dek">${inline(review.dek)}</span><span class="when">By ${esc(who)} · <time datetime="${esc(review.date)}">${esc(formatLong(review.date))}</time></span></a>`;
+    }).join("\n        ");
+    out.push(`<section class="rail" aria-labelledby="h-rail-burn">
+      <div class="rail-h"><h2 id="h-rail-burn">The Weekly Burn</h2><p>Bought at retail. Not medical advice.</p><a href="${esc(prefix)}reviews/">All reviews</a></div>
+      <div class="rail-grid rail-2">
+        ${cards}
+      </div>
+    </section>`);
+  }
+  const cols = [
+    ...culture.filter((a) => !shownSlugs.has(a.slug)).slice(0, 2).map((a) => ({ a, href: `${prefix || ""}culture/${a.slug}/`, label: CULTURE_LIFESTYLE_NAME, cls: "cult" })),
+    ...grow.slice(0, 1).map((a) => ({ a, href: `${prefix || ""}grow/${a.slug}/`, label: "Grow", cls: "sci" })),
+  ].filter((x) => !String(x.a.slug).startsWith("_") && !shownSlugs.has(x.a.slug));
+  if (cols.length) {
+    const cards = cols.map(({ a, href, label, cls }) => {
+      const img = a.image ? renderThumb(a.image, prefix).replace('class="river-thumb"', 'class="fc-img"') : "";
+      return `<a class="front-card" href="${esc(href)}">${img ? `<span class="fc-ph">${img}</span>` : ""}<span class="cat ${cls}">${esc(label)}</span><strong>${inline(a.title)}</strong><span class="fc-dek">${inline(a.dek)}</span><span class="when">By ${esc(a.byline)}</span></a>`;
+    }).join("\n        ");
+    out.push(`<section class="rail" aria-labelledby="h-rail-culture">
+      <div class="rail-h"><h2 id="h-rail-culture">Culture &amp; Grow</h2><p>Columns, features and the home grow</p><a href="${esc(prefix)}culture/">More culture</a></div>
+      <div class="rail-grid rail-3">
+        ${cards}
+      </div>
+    </section>`);
+  }
+  return out.join("\n    ");
+}
+
+function renderPotwBand(potw, prefix) {
+  if (!potw || !potw.image) return "";
+  const credit = potw.photographer ? `<span class="potw-credit">Photo: ${esc(potw.photographer)}, ${potw.sourceUrl ? `<a href="${esc(potw.sourceUrl)}" rel="noopener" target="_blank">${esc(potw.sourceName || "source")}</a>` : esc(potw.sourceName || "")}${potw.license ? ` · ${potw.licenseUrl ? `<a href="${esc(potw.licenseUrl)}" rel="noopener" target="_blank">${esc(potw.license)}</a>` : esc(potw.license)}` : ""}</span>` : "";
+  return `<section class="potw-band" aria-labelledby="h-potw-band">
+    <img src="${esc((prefix || "") + potw.image)}" alt="${esc(potw.alt || "")}" width="${potw.width || 1400}" height="${potw.height || 934}" loading="lazy" decoding="async">
+    <div class="potw-copy">
+      <span class="kicker">Picture of the Week</span>
+      <h2 id="h-potw-band"><a href="${esc(prefix)}photos/">${esc(potw.title)}</a></h2>
+      <p>${esc(potw.caption || "")}</p>
+      ${credit}
+    </div>
+  </section>`;
+}
+
 function renderRollingFront(stories, edition, ctx) {
   const { prefix } = ctx;
   const lead = pickLead(stories);
   const rest = stories.filter((story) => story.path !== lead.path);
   const secondary = rest.slice(0, 4);
-  const shown = 1 + secondary.length;
+  const ranked = rest.slice(4, 14);
+  const shown = 1 + secondary.length + ranked.length;
   const room = Math.max(0, 30 - shown);
-  const river = rest.slice(4, 4 + room);
-  const more = rest.length > 4 + river.length;
-  const heds = secondary.map((story) => `<a href="${esc(storyHref(story, prefix))}"><span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span><strong>${inline(story.headline)}</strong><span class="when">By The Stoner Post · ${storyStamp(story)}</span></a>`).join("\n      ");
+  const river = rest.slice(14, 14 + room);
+  const more = rest.length > 14 + river.length;
+  const heds = secondary.map((story) => renderFrontCard(story, prefix)).join("\n      ");
   const riverHtml = river.map((story) => renderRiverItem(story, prefix)).join("\n      ");
-  const moreLink = more ? `<p class="more-news"><a href="${esc(prefix)}news/">More news</a></p>` : "";
-  const leadStory = withHref(lead, prefix);
+  const moreLink = `<p class="more-news"><a href="${esc(prefix)}news/">${more ? "More news" : "All news"}</a></p>`;
+  const brief = renderDailyBrief(prefix);
+  const clock = lead.clock ? `<div class="front-clock">${renderClock(lead.clock)}</div>` : "";
   return `${partial("notice.html")}
+  <div class="front-hero${brief ? "" : " no-brief"}">
   <section class="front-lead" aria-label="Lead story">
-    ${renderStory(leadStory, true, { name: "The Stoner Post", date: lead.date, dateDisplay: formatLong(lead.date) })}
+    ${renderFrontLead(lead, prefix)}
     ${shareLink(prefix || "./", lead.path, lead.headline)}
   </section>
-  ${renderDailyBrief()}
+  ${brief}
+  </div>
+  ${clock}
   <section class="hed-grid" aria-label="Secondary stories">
       ${heds}
   </section>
   ${renderHouseAd("feed", prefix)}
-  <section class="river" aria-label="Latest">
+  <div class="front-cols">
+    <div class="front-main">
+    ${renderFrontRails(Object.assign({}, ctx, { shownSlugs: new Set([lead, ...secondary, ...ranked].map((story) => story.slug)) }))}
+    ${riverHtml ? `<section class="rail" aria-labelledby="h-rail-more"><div class="rail-h"><h2 id="h-rail-more">More News</h2><p>Earlier this week</p><a href="${esc(prefix)}news/">All news</a></div>
+    <div class="river" aria-label="Latest">
       ${riverHtml}
-  </section>
-  ${moreLink}
+    </div></section>` : ""}
+    ${moreLink}
+    </div>
+    <aside class="front-side" aria-label="Latest stories">
+    ${renderRanked(ranked, prefix)}
+    </aside>
+  </div>
   ${renderHouseAd("banner", prefix)}
+  ${renderPotwBand(ctx.potw, prefix)}
   ${renderSignup(prefix, "home")}
   ${renderEvents(prefix, { limit: 6 })}
   ${renderGlassDeals()}
@@ -1886,9 +2011,9 @@ function renderDocument({ title, description, canonicalPath, prefix, topLeft, ma
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="dark light">
+<meta name="color-scheme" content="light dark">
 <meta name="robots" content="max-image-preview:large">
-<meta name="theme-color" content="#0f1115">
+<meta name="theme-color" content="#fbf9f3">
 ${partial("theme-head.html")}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(clip(description, 160))}">
@@ -1941,15 +2066,20 @@ ${partial("x-pixel.html")}
   <span><span class="pill21">21+</span> Adults only · Please consume responsibly</span>
 </div></div>
 
-<header class="mast"><div class="wrap">
-  <a href="${esc(homeHref)}" aria-label="The Stoner Post home">${logo}</a>
-  <div class="tag">${SITE.taglineHtml}</div>
-  <div class="theme-toggle" role="group" aria-label="Color theme">
-    <button type="button" data-theme-choice="light" aria-pressed="false">Light</button>
-    <button type="button" data-theme-choice="dark" aria-pressed="true">Dark</button>
+<header class="mast"><div class="wrap mast-top">
+  <div class="mast-date"><time datetime="${esc(todayIso())}">${esc(formatDateline(todayIso()))}</time><div class="tag">${SITE.taglineHtml}</div></div>
+  <a class="mast-logo" href="${esc(homeHref)}" aria-label="The Stoner Post home">${logo}</a>
+  <div class="mast-actions">
+    <a class="btn mast-news" href="${esc((prefix || "") + "#newsletter")}">Get the newsletter</a>
+    <div class="theme-toggle" role="group" aria-label="Color theme">
+      <button type="button" data-theme-choice="light" aria-pressed="true">Light</button>
+      <button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button>
+    </div>
   </div>
+</div>
+<div class="navbar"><div class="wrap">
   ${renderNav(prefix, { showArchive, archivePage, currentPath: canonicalPath })}
-</div></header>
+</div></div></header>
 ${main}
 ${renderHouseAd("footer", prefix)}
 <footer>
@@ -2017,7 +2147,7 @@ function renderEditionPage(edition, ctx) {
     : `<span><strong>${esc(edition.weekday)}, ${esc(edition.dateDisplay)}</strong> · Issue No. ${number} · Reporting from ${esc(edition.location)}</span>`;
   const catalog = (ctx.stories && ctx.stories.length) ? ctx.stories : editionStories(edition, []);
   const body = isHome ? renderRollingFront(catalog, edition, ctx) : renderRoundup(edition, ctx.stories || [], ctx);
-  const main = `${renderStoryTicker(catalog, prefix)}
+  const main = `${isHome ? "" : renderStoryTicker(catalog, prefix)}
 <main id="top" class="wrap">
   ${body}
 </main>`;
