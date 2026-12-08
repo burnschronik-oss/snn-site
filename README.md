@@ -199,7 +199,7 @@ A file whose name starts with `_`, or that sets `"publish": false`, is a draft. 
 
 The pick is not part of the edition file. `content/strain-of-the-month.json` is the Strain of the Month on `/strains/`, and the front page links to it. Change it once a month, in its own commit. Each edition's Picks list is also on `/strains/`, newest edition first.
 
-Leave photos out unless the files are already in this repo under `assets/images/`. The build rejects a remote image address. Do not hotlink a shop photo. Do not put a price in any field. The page always adds this line, so you do not copy it into the file: adults 21+ should check state and local seed laws, and California allows adults 21+ to grow up to six plants at home.
+Leave photos out unless the files are already in this repo under `assets/images/`. The build rejects a remote image address. Do not hotlink a shop photo. Do not put a price in any field. The page always shows a 21+ seed-law line under the source: December 2026's wording by default, or the entry's `lawNote` (see Fields).
 
 Fields:
 
@@ -214,8 +214,11 @@ Fields:
 - `effect`: what the breeder says the smoke is like. Attribute it to the breeder. No medical claims
 - `blurb`: a short original summary of how the plant grows. Do not paste the shop's paragraph
 - `ownerNote.attribution` and `ownerNote.text`
-- `buy.href`: `https` page where an adult can buy the seeds. `buy.label`: the button text, such as `See packs at North Atlantic Seed`
-- `source.href` and `source.label`: the page the facts came from. It can be the same URL as `buy`
+- `source.label`: the plain-text credit for the page the facts came from, with the date checked, such as `Dutch Passion's published strain description, as of Dec. 8, 2026`. There is no `source.href` and no `buy` field: the build rejects them, because the site doesn't link to places that sell seeds (Legal Review, Dec. 4 baseline M1). Keep the full source URL in `notes/`, written without `https://`
+- `disclosure`: optional. Shown in a labeled "Disclosure" box at the top of the copy, above the blurb, when a brand gave us something free for review
+- `cardDisclosure`: required when `disclosure` is set. The first sentence of the Strain card on the homepage and every edition page, before the blurb, such as `Disclosure: Dutch Passion sent us seeds free for review. We weren't paid.`
+- `sectionIntro`: optional. Replaces the `/strains/` section intro. December 2026's default ends "Not a paid placement. We don't link to places that sell seeds." When `disclosure` is set, use an intro that mentions the free item instead of "Not a paid placement"
+- `lawNote`: optional. Replaces the 21+ seed-law line under the source. December 2026's default says "Federal rules on cannabis seeds change on Dec. 11, 2026." Change the field, not the template, when the federal date changes, and check congress.gov on publish day
 - `photos`: optional. An array of local images, first one the hero, the rest a small gallery. Each item is `{ "image", "alt", "width", "height" }`. `image` is a path like `images/dirty-unicorn-buds.webp`, and the file lives at `assets/images/dirty-unicorn-buds.webp`, under 300KB, about 1200px on the long side
 - `photoCredit`: optional, used with `photos`. `{ "text", "href" }`. The text is shown under the gallery and links to `href`, such as the product page the photos came from. Use this for brand photos used with written permission
 - `og`: optional share card. `{ "image", "alt", "width", "height" }`. `image` is a 1200x630 JPEG such as `images/og-strains-dirty-unicorn.jpg`, under 300KB. Credit for the photo stays on the page, not on the card

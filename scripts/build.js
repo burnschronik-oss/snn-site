@@ -744,8 +744,13 @@ function validateStrainPhoto(photo, at, { restrictKeys } = {}) {
 function loadStrain() {
   const where = "content/strain-of-the-month.json";
   const strain = readJson(path.join(ROOT, where));
-  only(strain, ["month", "strain", "breeder", "lineage", "type", "flowering", "yield", "terpenes", "effect", "blurb", "ownerNote", "disclosure", "source", "image", "alt", "width", "height", "photos", "photoCredit", "og"], where);
+  only(strain, ["month", "strain", "breeder", "lineage", "type", "flowering", "yield", "terpenes", "effect", "blurb", "ownerNote", "disclosure", "cardDisclosure", "sectionIntro", "lawNote", "source", "image", "alt", "width", "height", "photos", "photoCredit", "og"], where);
   optionalStr(strain, "disclosure", where);
+  optionalStr(strain, "cardDisclosure", where);
+  optionalStr(strain, "sectionIntro", where);
+  optionalStr(strain, "lawNote", where);
+  if (strain.cardDisclosure !== undefined && strain.disclosure === undefined) fail(`${where}.cardDisclosure needs a disclosure as well`);
+  if (strain.disclosure !== undefined && strain.cardDisclosure === undefined) fail(`${where}.disclosure is set, so cardDisclosure is required for the homepage and edition cards`);
   formatMonth(strain.month, `${where}.month`);
   ["strain", "breeder", "lineage", "type", "flowering", "yield", "terpenes", "effect", "blurb"].forEach((key) => str(strain, key, where));
   only(strain.ownerNote, ["attribution", "text"], `${where}.ownerNote`);
@@ -1348,6 +1353,14 @@ function renderStrainPhotos(strain, prefix) {
   return `<div class="strain-photos${single}">${fig(photos[0], " strain-photo-hero", true)}${gallery}${credit}</div>`;
 }
 
+// Defaults are December 2026's wording, used when the strain file leaves the field out.
+const STRAIN_DEFAULT_INTRO = "Strain of the Month: one pick for the month, kept on every edition until the next one. Not a paid placement. We don't link to places that sell seeds.";
+const STRAIN_DEFAULT_LAW = "For adults 21+. Federal rules on cannabis seeds change on Dec. 11, 2026. This is a profile, not an offer to sell seeds or a link to a seller. California allows adults 21+ to grow up to six plants at home.";
+
+function strainCardText(strain) {
+  return strain.cardDisclosure ? `${strain.cardDisclosure} ${strain.blurb}` : strain.blurb;
+}
+
 function renderStrain(strain, prefix) {
   const image = renderStrainPhotos(strain, prefix);
   const rows = [
@@ -1359,7 +1372,7 @@ function renderStrain(strain, prefix) {
     ["Effect", strain.effect],
   ].map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${inline(value)}</dd></div>`).join("\n          ");
   return `<section class="sec" id="strain" aria-labelledby="h-strain">
-    <div class="sec-h"><h2 id="h-strain">Strain of the Month</h2><p>Strain of the Month: one pick for the month, kept on every edition until the next one. Not a paid placement. We don't link to places that sell seeds.</p></div>
+    <div class="sec-h"><h2 id="h-strain">Strain of the Month</h2><p>${esc(strain.sectionIntro || STRAIN_DEFAULT_INTRO)}</p></div>
     <article class="strain">
       <header class="strain-head">
         <p class="week">${esc(formatMonth(strain.month, "strain.month"))}</p>
@@ -1375,7 +1388,7 @@ function renderStrain(strain, prefix) {
           <p>${inline(strain.ownerNote.text)}</p>
         </aside>
         <p class="strain-source">Source: ${esc(strain.source.label)}</p>
-        <p class="strain-law">For adults 21+. Federal rules on cannabis seeds change on Dec. 11, 2026. This is a profile, not an offer to sell seeds or a link to a seller. California allows adults 21+ to grow up to six plants at home.</p>
+        <p class="strain-law">${esc(strain.lawNote || STRAIN_DEFAULT_LAW)}</p>
       </div>
       <dl class="strain-specs">
           ${rows}
@@ -1500,7 +1513,7 @@ function moduleCards(edition, { prefix, potw, strain, recipe, culture, grow, sto
     ["Pop Culture", latestPop ? latestPop.headline : "Shows, movies, music", latestPop ? latestPop.dek : "Cannabis in the mainstream, with the source attached.", `${prefix}pop-culture/`],
     ["The Weekly Burn", latestReview ? latestReview.title : "Reviews by Sean", latestReview ? latestReview.dek : "First-hand notes on brands, strains, seeds, and home-grow plants. Nothing filed yet.", `${prefix}reviews/`],
     ["Deals", "SoCal deals, closest to Temecula", edition.deals.intro.replace("Glass & head shop deals, below,", "Glass and head shop deals"), `${prefix}deals/`],
-    ["Strain", strain.strain, strain.blurb, `${prefix}strains/`],
+    ["Strain", strain.strain, strainCardText(strain), `${prefix}strains/`],
     ["Recipe", recipe.title, recipe.intro, `${prefix}recipes/`],
     ["Grow", latestGrow ? latestGrow.title : "Grow Tips", latestGrow ? latestGrow.dek : "Home-grow notes from The Stoner Post Grow Desk. Nothing filed yet.", `${prefix}grow/`],
     ["Picture of the Week", potw.title, potw.caption, `${prefix}photos/`],
@@ -3696,6 +3709,22 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     if (at === -1) fail("Strain of the Month disclosure is missing from /strains/");
     const blurbAt = strainsPage.indexOf(inline(strain.blurb));
     if (blurbAt === -1 || at > blurbAt) fail("Strain of the Month disclosure must sit above the blurb, next to the feature");
+    // Legal Review, Dec. 8, 2026: the homepage and edition strain cards must lead with the short disclosure.
+    if (!strain.sectionIntro) fail("Strain of the Month has a disclosure, so sectionIntro must replace the 'Not a paid placement' intro");
+    if (!strainsPage.includes(`<p>${esc(strain.sectionIntro)}</p>`)) fail("/strains/ is missing the disclosure section intro");
+    if (strainsPage.includes("Not a paid placement")) fail("/strains/ still says 'Not a paid placement' next to a free-product disclosure");
+    const cardPages = ["index.html", ...editions.map((edition) => `editions/${edition.date}/index.html`)];
+    for (const rel of cardPages) {
+      const page = fs.readFileSync(path.join(outDir, rel), "utf8");
+      const card = page.match(/<a class="tease" href="[^"]*strains\/"><span>Strain<\/span><strong>[\s\S]*?<\/strong><span class="tease-dek">([\s\S]*?)<\/span><\/a>/);
+      if (!card) fail(`${rel} is missing the Strain card`);
+      if (!card[1].startsWith(esc(strain.cardDisclosure))) fail(`${rel}: the Strain card does not start with the disclosure`);
+    }
+  }
+  // Legal Review, Dec. 8, 2026: no (R) on the strain name.
+  const strainText = JSON.stringify(strain);
+  if (strainText.includes("\u00ae") || strainsPage.includes("\u00ae") || strainsPage.includes("&reg;")) {
+    fail("Strain of the Month still shows a registered-trademark symbol");
   }
   if (!about.includes("The Weekly Burn")) fail("About page is missing the reviews link");
   const privacyPage = fs.readFileSync(path.join(outDir, "privacy", "index.html"), "utf8");
