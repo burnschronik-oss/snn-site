@@ -31,7 +31,10 @@
       "art": "images/house-ads/neon-cube-blasters-art.webp",
       "artWidth": 960,
       "artHeight": 540,
-      "artAlt": "Neon Cube Blasters screenshot: neon cubes breaking apart, with the line Can you clear it?"
+      "artAlt": "Neon Cube Blasters screenshot: neon cubes breaking apart, with the line Can you clear it?",
+      "rail": true,
+      "altHref": "https://www.amazon.com/dp/B0HH67BRBB",
+      "altCta": "Also on Amazon Appstore"
     },
     {
       "id": "overland",
@@ -47,7 +50,37 @@
       "art": "images/house-ads/overland-art.webp",
       "artWidth": 960,
       "artHeight": 540,
-      "artAlt": "OVERLAND screenshot: a buggy climbing a dune"
+      "artAlt": "OVERLAND screenshot: a buggy climbing a dune",
+      "rail": true
+    },
+    {
+      "id": "defend-mars",
+      "name": "Defend Mars!",
+      "blurb": "Hold the Helios Core against the hive swarm in a 3D tower defense on Mars.",
+      "brand": "BurnsChronik Games",
+      "pool": "coming",
+      "status": "Coming soon",
+      "href": "https://burnschronikstudios.com/games/defend-mars/",
+      "cta": "See the game page",
+      "icon": "images/house-ads/defend-mars-icon.webp",
+      "iconWidth": 192,
+      "iconHeight": 192,
+      "art": "images/house-ads/defend-mars-art.webp",
+      "artWidth": 1024,
+      "artHeight": 500,
+      "artAlt": "Defend Mars! feature graphic",
+      "rail": true
+    },
+    {
+      "id": "civitas-mars",
+      "name": "Civitas Mars",
+      "blurb": "A Mars colony simulator for PC.",
+      "brand": "BurnsChronik Games",
+      "pool": "coming",
+      "status": "Coming soon",
+      "href": "https://burnschronikstudios.com/games/#coming-soon",
+      "cta": "See the studio's games",
+      "rail": true
     }
   ],
   "placements": {
