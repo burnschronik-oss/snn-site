@@ -446,6 +446,7 @@ footer .follow a:hover,footer .follow a:focus-visible{text-decoration:underline}
 .strain-photo-hero{margin:0}
 .strain-photo img{display:block;width:100%;height:auto;border-radius:8px;border:2px solid var(--border);background:#000}
 .strain-gallery{display:grid;grid-template-columns:1fr;gap:8px}
+.strain-photos-single{grid-template-columns:1fr}
 .strain-photo-credit{grid-column:1/-1;margin:0;font-size:13px;color:var(--muted)}
 .strain-photo-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 @media (max-width:800px){
@@ -455,6 +456,9 @@ footer .follow a:hover,footer .follow a:focus-visible{text-decoration:underline}
 .owner-note{background:var(--notice);color:var(--notice-text);border:2px solid var(--gold);border-radius:8px;padding:12px 14px;margin:0 0 14px}
 .owner-note .who{font:800 14px/1 var(--disp);letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px}
 .owner-note p{margin:0}
+.strain-disclosure{background:var(--notice);color:var(--notice-text);border:2px solid var(--gold);border-left-width:6px;border-radius:8px;padding:12px 14px;margin:0 0 14px}
+.strain-disclosure .who{font:800 14px/1 var(--disp);letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px}
+.strain-disclosure p{margin:0}
 .strain-buy{display:inline-block;background:var(--lime);color:var(--ink);border:3px solid var(--border);border-radius:10px;box-shadow:5px 5px 0 var(--shadow);padding:14px 16px;font:800 clamp(22px,3vw,28px)/1 var(--disp);letter-spacing:.02em;text-decoration:none}
 .strain-buy:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--shadow)}
 .strain-buy:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
