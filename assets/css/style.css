@@ -922,3 +922,11 @@ html[data-theme="dark"] .rail-cta{border-color:var(--lime);box-shadow:3px 3px 0 
 html[data-theme="dark"] .rail-cta:hover{box-shadow:5px 5px 0 var(--red)}
 html[data-theme="dark"] .rail-link,html[data-theme="dark"] .rail-alt{color:var(--link)}
 @media print{.game-rail{display:none !important}}
+
+/* column figures and quick-reference boxes (breeding explainer) */
+.col-fig{margin:20px 0}
+.col-fig img{display:block;width:100%;height:auto;border-radius:8px}
+.col-fig figcaption{font-size:13px;line-height:1.35;margin-top:6px}
+.col-box{margin:24px 0;padding:16px 18px 6px;border:2px solid var(--border);border-radius:10px;background:var(--input)}
+.col-box h3{font:800 26px/1.05 var(--disp);margin:0 0 10px}
+.col-box ul{margin:0 0 10px}
