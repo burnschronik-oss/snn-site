@@ -112,6 +112,17 @@ nav.main a[aria-current="page"]{background:var(--red)}
 .notice{background:var(--notice);color:var(--notice-text);border:2px solid var(--gold);border-radius:8px;padding:12px 16px;margin:22px 0 0;font-size:14.5px}
 .notice strong{text-transform:uppercase;letter-spacing:.04em}
 
+/* Dismissible "Read this first" notice (Dec. 8, 2026). The X shows only when JavaScript runs (html.tsp-js);
+   a closed notice is hidden before paint by html.tsp-notice-dismissed, set in <head> from localStorage tsp_notice_v2. */
+html.tsp-notice-dismissed [data-dismissible-notice]{display:none !important}
+.notice.notice-dismissible{position:relative}
+html.tsp-js .notice.notice-dismissible,html.tsp-js main > .notice.notice-dismissible:first-child{padding-right:48px}
+.notice-close{display:none;position:absolute;top:50%;right:4px;transform:translateY(-50%);width:40px;height:40px;align-items:center;justify-content:center;padding:0;border:0;border-radius:6px;background:transparent;color:inherit;font:700 26px/1 var(--body);cursor:pointer}
+html.tsp-js .notice-close{display:flex}
+.notice-close:hover{background:rgba(13,13,18,.08)}
+html[data-theme="dark"] .notice-close:hover{background:rgba(255,255,255,.1)}
+.notice-close:focus-visible{outline:3px solid var(--focus);outline-offset:-3px}
+
 /* ---------- sections ---------- */
 section.sec{padding:44px 0 8px}
 .sec-h{display:flex;align-items:baseline;gap:14px;border-bottom:4px solid var(--border);margin-bottom:22px;flex-wrap:wrap}

@@ -1,0 +1,39 @@
+<script>
+(function(){
+  // "Read this first" notice: a reader can close it with the X, and it stays closed on this device.
+  // One versioned localStorage flag only. No cookies, nothing is sent anywhere.
+  // Bump the key version (for example v2 to the next number) when the notice wording materially changes,
+  // so readers who closed the old wording see the notice once more. See README.
+  var NOTICE_DISMISS_KEY = "tsp_notice_v2";
+  var root = document.documentElement;
+  root.classList.add("tsp-js");
+
+  // True when the reader has closed this version of the notice.
+  // Hook for later: to re-show the notice after N days, store a timestamp as the value
+  // and compare it against N here. Not enabled now.
+  function noticeDismissed() {
+    try { return !!localStorage.getItem(NOTICE_DISMISS_KEY); } catch (e) { return false; }
+  }
+
+  // Runs in <head>, so a closed notice is hidden before the page paints (no flash).
+  if (noticeDismissed()) root.classList.add("tsp-notice-dismissed");
+
+  function rememberDismissal() {
+    try { localStorage.setItem(NOTICE_DISMISS_KEY, "1"); } catch (e) { /* storage blocked: hidden for this page only */ }
+  }
+
+  document.addEventListener("click", function(event){
+    var button = event.target && event.target.closest ? event.target.closest("[data-notice-close]") : null;
+    if (!button) return;
+    var notice = button.closest("[data-dismissible-notice]");
+    root.classList.add("tsp-notice-dismissed");
+    rememberDismissal();
+    // Move keyboard focus to the content that follows the notice instead of dropping it.
+    var next = notice && notice.nextElementSibling;
+    if (next) {
+      if (!next.hasAttribute("tabindex")) next.setAttribute("tabindex", "-1");
+      try { next.focus({ preventScroll: true }); } catch (e) { next.focus(); }
+    }
+  });
+})();
+</script>

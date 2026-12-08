@@ -2015,6 +2015,7 @@ function renderDocument({ title, description, canonicalPath, prefix, topLeft, ma
 <meta name="robots" content="max-image-preview:large">
 <meta name="theme-color" content="#fbf9f3">
 ${partial("theme-head.html")}
+${partial("notice-dismiss.js.html")}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(clip(description, 160))}">
 <link rel="canonical" href="${esc(ORIGIN + canonicalPath)}">${redirectTo ? `
@@ -3308,6 +3309,18 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     if (!text.includes('id="gate"')) fail(`${name} is missing the 21+ gate`);
     if (!text.includes('name="color-scheme"') || !text.includes('name="theme-color"')) fail(`${name} is missing the theme color tags`);
     if (!text.includes("stoner-post-theme") || !text.includes("data-theme-choice")) fail(`${name} is missing the theme toggle`);
+    // Dismissible "Read this first" notice: early head script, visible by default, one versioned localStorage flag.
+    const noticeScriptPos = text.indexOf("var NOTICE_DISMISS_KEY = \"tsp_notice_v2\";");
+    if (noticeScriptPos < 0 || noticeScriptPos > text.indexOf("</head>")) fail(`${name} is missing the notice dismiss script before </head>`);
+    if ((text.match(/tsp_notice_v\d+/g) || []).some((key) => key !== "tsp_notice_v2")) fail(`${name} uses a notice storage key other than tsp_notice_v2`);
+    const noticeDivs = text.match(/<div class="notice(?: notice-dismissible)?"[^>]*>/g) || [];
+    for (const div of noticeDivs) {
+      if (!div.includes("data-dismissible-notice") || /\shidden[\s>]/.test(div) || /display:\s*none/.test(div)) fail(`${name} has a "Read this first" notice that is not dismissible or is hidden by default`);
+    }
+    if (noticeDivs.length) {
+      const closeButtons = text.match(/<button type="button" class="notice-close" aria-label="Dismiss notice" data-notice-close>/g) || [];
+      if (closeButtons.length !== noticeDivs.length) fail(`${name} is missing the "Dismiss notice" close button`);
+    }
     if (!text.includes("mailto:tips@thestonerpost.com")) fail(`${name} is missing the studio email`);
     assertLocalRefs(outDir, file, text);
   }
