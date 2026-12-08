@@ -744,7 +744,8 @@ function validateStrainPhoto(photo, at, { restrictKeys } = {}) {
 function loadStrain() {
   const where = "content/strain-of-the-month.json";
   const strain = readJson(path.join(ROOT, where));
-  only(strain, ["month", "strain", "breeder", "lineage", "type", "flowering", "yield", "terpenes", "effect", "blurb", "ownerNote", "source", "image", "alt", "width", "height", "photos", "photoCredit", "og"], where);
+  only(strain, ["month", "strain", "breeder", "lineage", "type", "flowering", "yield", "terpenes", "effect", "blurb", "ownerNote", "disclosure", "source", "image", "alt", "width", "height", "photos", "photoCredit", "og"], where);
+  optionalStr(strain, "disclosure", where);
   formatMonth(strain.month, `${where}.month`);
   ["strain", "breeder", "lineage", "type", "flowering", "yield", "terpenes", "effect", "blurb"].forEach((key) => str(strain, key, where));
   only(strain.ownerNote, ["attribution", "text"], `${where}.ownerNote`);
@@ -1343,7 +1344,8 @@ function renderStrainPhotos(strain, prefix) {
   const gallery = rest.length
     ? `<div class="strain-gallery">${rest.map((photo) => fig(photo, "", false)).join("")}</div>`
     : "";
-  return `<div class="strain-photos">${fig(photos[0], " strain-photo-hero", true)}${gallery}${credit}</div>`;
+  const single = rest.length ? "" : " strain-photos-single";
+  return `<div class="strain-photos${single}">${fig(photos[0], " strain-photo-hero", true)}${gallery}${credit}</div>`;
 }
 
 function renderStrain(strain, prefix) {
@@ -1366,6 +1368,7 @@ function renderStrain(strain, prefix) {
       </header>
       ${image}
       <div class="strain-copy">
+        ${strain.disclosure ? `<aside class="strain-disclosure"><p class="who">Disclosure</p><p>${esc(strain.disclosure)}</p></aside>` : ""}
         <p>${inline(strain.blurb)}</p>
         <aside class="owner-note">
           <p class="who">${esc(strain.ownerNote.attribution)}</p>
@@ -3663,14 +3666,18 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!fs.existsSync(path.join(outDir, "images", "somarosa-mimosa-bag.webp"))) fail("SomaRosa bag photo was not copied into the site");
   if (!fs.existsSync(path.join(outDir, "images", "somarosa-mimosa-label.webp"))) fail("SomaRosa label photo was not copied into the site");
   const strainsPage = fs.readFileSync(path.join(outDir, "strains", "index.html"), "utf8");
-  for (const name of ["dirty-unicorn-buds.webp", "dirty-unicorn-cola.webp", "dirty-unicorn-trichomes.webp"]) {
+  const strain = loadStrain();
+  // Checks follow the current Strain of the Month entry instead of one month's files.
+  const strainPhotoNames = (strain.photos && strain.photos.length ? strain.photos : (strain.image ? [{ image: strain.image }] : [])).map((photo) => photo.image.replace(/^images\//, ""));
+  if (!strainPhotoNames.length) fail("Strain of the Month has no image");
+  for (const name of strainPhotoNames) {
     if (!strainsPage.includes(name)) fail(`Strain of the Month is missing ${name}`);
     if (!fs.existsSync(path.join(outDir, "images", name))) fail(`Strain photo ${name} was not copied into the site`);
   }
   if (strainsPage.includes("strain-placeholder") || strainsPage.includes("A house illustration is on the way.")) {
     fail("Strain of the Month still shows the illustration placeholder");
   }
-  if (!strainsPage.includes("North Atlantic Seed Co. / Dirty Bird Genetics, used with permission")) {
+  if (!strain.photoCredit || !strainsPage.includes(esc(strain.photoCredit.text))) {
     fail("Strain of the Month is missing the plain-text photo credit");
   }
   if (strainsPage.includes('class="strain-photo-credit"><a') || strainsPage.includes('class="strain-photo-credit"><a ')) {
@@ -3679,10 +3686,17 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (strainsPage.includes("northatlanticseed.com") || strainsPage.includes("strain-buy") || strainsPage.includes("See packs at North Atlantic Seed") || strainsPage.includes("Buyable genetics")) {
     fail("Strain of the Month still has a seed-seller link or shopping CTA");
   }
-  if (!strainsPage.includes("Source: North Atlantic Seed Co.")) fail("Strain of the Month is missing the plain-text source credit");
+  if (!strainsPage.includes(`Source: ${esc(strain.source.label)}`)) fail("Strain of the Month is missing the plain-text source credit");
   if (strainsPage.includes('class="strain-source">Source: <a')) fail("Strain of the Month source credit should not be a link");
   if (!strainsPage.includes("We don't link to places that sell seeds.")) fail("Strain of the Month is missing the no-seller line");
   if (!strainsPage.includes("not an offer to sell seeds or a link to a seller")) fail("Strain of the Month is missing the updated 21+ seed law line");
+  if (strain.disclosure) {
+    const disclosureHtml = `<aside class="strain-disclosure"><p class="who">Disclosure</p><p>${esc(strain.disclosure)}</p></aside>`;
+    const at = strainsPage.indexOf(disclosureHtml);
+    if (at === -1) fail("Strain of the Month disclosure is missing from /strains/");
+    const blurbAt = strainsPage.indexOf(inline(strain.blurb));
+    if (blurbAt === -1 || at > blurbAt) fail("Strain of the Month disclosure must sit above the blurb, next to the feature");
+  }
   if (!about.includes("The Weekly Burn")) fail("About page is missing the reviews link");
   const privacyPage = fs.readFileSync(path.join(outDir, "privacy", "index.html"), "utf8");
   if (!privacyPage.includes("Review submissions")) fail("Privacy page is missing review submissions");
@@ -3711,8 +3725,8 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!fs.existsSync(path.join(outDir, DEFAULT_OG))) fail("Cache-busted default OG image was not published");
   if (!home.includes(`content="${ORIGIN}/${DEFAULT_OG}"`)) fail("Homepage still points og:image at the old default URL");
   if (home.includes(`content="${ORIGIN}/images/og.png"`)) fail("Homepage og:image should use the cache-busted default, not images/og.png");
-  const strainsOg = "images/og-strains-dirty-unicorn.jpg";
-  if (!strainsPage.includes(`content="${ORIGIN}/${strainsOg}"`)) fail("/strains/ is missing its Dirty Unicorn og:image");
+  const strainsOg = strain.og ? strain.og.image : DEFAULT_OG;
+  if (!strainsPage.includes(`content="${ORIGIN}/${strainsOg}"`)) fail("/strains/ is missing its Strain of the Month og:image");
   if (!strainsPage.includes('<meta property="og:image:width" content="1200">') || !strainsPage.includes('<meta property="og:image:height" content="630">')) {
     fail("/strains/ is missing og:image width or height");
   }

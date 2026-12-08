@@ -1,47 +1,36 @@
 {
-  "month": "2026-12",
-  "strain": "Dirty Unicorn (F)",
-  "breeder": "Dirty Bird Genetics",
-  "lineage": "Unicorn Poop F1 (GMO x Sophisticated Lady) x Unicorn Poop F1",
-  "type": "Indica-dominant hybrid, feminized photoperiod, OMEGA series",
-  "flowering": "60–65 days indoors. Outdoors, it finishes in mid-October.",
-  "yield": "Medium-high",
-  "terpenes": "Earthy, funky fuel: limonene, caryophyllene, linalool, and humulene.",
-  "effect": "Dirty Bird describes a heady, relaxing stone, in the head and the body, with couch-lock. The breeder says it is not for inexperienced smokers.",
-  "blurb": "Dirty Unicorn is Dirty Bird's homage to Thug Pug's Unicorn Poop. The plants grow tall and upright, with strong branches and long spaces between nodes. Buds come in dense spears, purple and amber, with more calyx than leaf.",
+  "month": "2027-01",
+  "strain": "Fruit Bomb Punch®",
+  "breeder": "Dutch Passion",
+  "lineage": "Dutch Passion lists the cross as Erdbeer IBL x (Tangie x Cherry Pie) BX1 x Sugar Bomb Punch.",
+  "type": "Feminized photoperiod. Dutch Passion calls her a strong sativa-dominant hybrid, but says her plant structure most resembles a balanced 50/50 indica/sativa hybrid.",
+  "flowering": "Dutch Passion says she takes an average of 9 weeks to fully flower, about 60–65 days indoors from the switch to 12/12. The breeder's data sheet lists 9–10 weeks. Outdoors, the breeder says to plan on harvesting around mid-to-late October, and notes she hasn't been fully tested outdoors yet.",
+  "yield": "Dutch Passion rates the yield XXL. The breeder says she can exceed 550–600+ g/m² indoors, and outdoors up to 750–1,000 g per plant.",
+  "terpenes": "Dutch Passion lists alpha-pinene, beta-caryophyllene, humulene, limonene and linalool, and calls the taste fruity and sweet. The breeder describes an explosion of fruity, candy-like aromas, with ripe sweet fruit up front and, depending on the phenotype, subtle notes of cream, candy or slight chemical/diesel in the background.",
+  "effect": "Dutch Passion's data sheet lists the effect as head high. The breeder describes a predominantly cerebral, happy, uplifting and very social high that is more psychoactive than physical, and says it is powerful and long-lasting. THC: Dutch Passion's data sheet says extremely high (20%+), and the breeder's growing tips say 20–25%.",
+  "blurb": "Fruit Bomb Punch® is Dutch Passion's fruit-forward feminized photoperiod, built, per the breeder, on a Swiss Erdbeer inbred line known for sweet strawberry flavor and finished with the breeder's cup-winning Sugar Bomb Punch. Dutch Passion says the plants grow quite tall on average and can stretch considerably once flowering starts, and its data sheet lists plant height as tall. The breeder describes large, heavy buds under a thick layer of trichomes, with leaves and buds that can turn deep orange, red and even purple late in flower under white LED lighting. We haven't grown or smoked her yet, so our own grow report comes later.",
   "ownerNote": {
-    "attribution": "The Stoner Post Publisher & Editor Sean Burns",
-    "text": "He's growing it now and calls it a nice, strong, vigorous plant."
+    "attribution": "The Stoner Post Publisher & Editor Sean",
+    "text": "Sean picked Fruit Bomb Punch® as January's Strain of the Month."
   },
+  "disclosure": "Dutch Passion provided seeds to The Stoner Post™ free of charge for review. We weren't paid, and Dutch Passion doesn't review or approve our coverage.",
   "source": {
-    "label": "North Atlantic Seed Co."
+    "label": "Dutch Passion"
   },
   "photos": [
     {
-      "image": "images/dirty-unicorn-buds.webp",
-      "alt": "Frosted purple and amber Dirty Unicorn cannabis buds on a black background, with the Dirty Unicorn name in orange and purple lettering.",
-      "width": 997,
-      "height": 997
-    },
-    {
-      "image": "images/dirty-unicorn-cola.webp",
-      "alt": "A dense Dirty Unicorn cola with purple sugar leaves and orange pistils, heavily coated in trichomes, photographed against a black background.",
-      "width": 1200,
-      "height": 1200
-    },
-    {
-      "image": "images/dirty-unicorn-trichomes.webp",
-      "alt": "Close-up of Dirty Unicorn flower showing thick trichome coverage, orange pistils, and purple calyxes.",
-      "width": 1000,
-      "height": 1000
+      "image": "images/fruit-bomb-punch-sotm-hero.webp",
+      "alt": "Illustration of a tall, frosty cannabis plant with orange, red and purple leaves beside a glass punch bowl of strawberries, citrus and tropical fruit, with three colorful candy cubes.",
+      "width": 1600,
+      "height": 900
     }
   ],
   "photoCredit": {
-    "text": "Photos: North Atlantic Seed Co. / Dirty Bird Genetics, used with permission."
+    "text": "Illustration by The Stoner Post."
   },
   "og": {
-    "image": "images/og-strains-dirty-unicorn.jpg",
-    "alt": "Frosted purple and amber Dirty Unicorn cannabis buds on a black background, with the Dirty Unicorn name in orange and purple lettering.",
+    "image": "images/og-strains-fruit-bomb-punch.jpg",
+    "alt": "Illustration of a tall, frosty cannabis plant with orange, red and purple leaves beside a glass punch bowl of strawberries, citrus and tropical fruit, with three colorful candy cubes.",
     "width": 1200,
     "height": 630
   }
