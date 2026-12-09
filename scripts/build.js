@@ -17,6 +17,7 @@ const ROOT = path.resolve(__dirname, "..");
 const ORIGIN = "https://thestonerpost.com";
 const DEFAULT_OG = "images/og-2026-12-v2.png"; // Dec. 8, 2026: new file name so X/Facebook fetch the card without ™ on the slogan. Older cards stay published.
 const DEFAULT_OG_ALT = "The Stoner Post, a daily 21+ cannabis magazine";
+const HOME_TITLE = "The Stoner Post™: Cannabis News, Reviews and Culture for Adults 21+";
 const TIPS_EMAIL = "tips@thestonerpost.com";
 const INDEXNOW_KEY = "45287135bbe3ad724112e96c57324ee1";
 const BUSINESS_EMAIL = "sean@thestonerpost.com";
@@ -2126,6 +2127,12 @@ function renderDocument({ title, description, canonicalPath, prefix, topLeft, ma
   const logoDark = esc((prefix || "") + "images/wordmark-compact-on-dark.svg");
   const logoLight = esc((prefix || "") + "images/wordmark-compact-on-light.svg");
   const logo = `<span class="wordmark-wrap"><img class="sp-logo sp-logo-dark" src="${logoDark}" width="232" height="58" alt="The Stoner Post"><img class="sp-logo sp-logo-light" src="${logoLight}" width="232" height="58" alt="The Stoner Post"></span>`;
+  // Invisible SEO (Dec 9, 2026): index, section and info pages had no <h1>. Add a screen-reader-only one
+  // (same text as the page title) after <main ...>. Pages that already carry an <h1> are untouched.
+  if (!redirectTo && !/<h1[\s>]/.test(main)) {
+    const h1Text = title === HOME_TITLE ? "The Stoner Post™: Top Shelf News for adults 21+" : String(title).replace(/\s+·\s+The Stoner Post$/, "");
+    main = main.replace(/<main\b[^>]*>/, (open) => `${open}<h1 class="sr-only">${esc(h1Text)}</h1>`);
+  }
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -2232,7 +2239,7 @@ function renderEditionPage(edition, ctx) {
   const number = pad(edition.issue);
   const isHome = canonicalPath === "/";
   const title = isHome
-    ? "The Stoner Post"
+    ? HOME_TITLE
     : `The Stoner Post · Issue No. ${number} · ${edition.dateShort}`;
   const description = isHome
     ? SITE.meta
@@ -3247,11 +3254,11 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   };
   const catalog = stories.length ? stories : editionStories(latest, []);
   const leadLine = (catalog[0] && catalog[0].headline) || latest.topStories.lead.headline;
-  writeSection("news", "The Stoner Post News", clip(`The Stoner Post news, newest first. Latest: ${leadLine}`), renderNewsPage(catalog, sectionPrefix));
+  writeSection("news", "The Stoner Post News", clip("Cannabis and hemp news for adults 21+ from The Stoner Post: federal and state policy, business, science and culture, newest first, with sources linked."), renderNewsPage(catalog, sectionPrefix));
   const popStories = catalog.filter((story) => story.categoryClass === "pop");
   writeSection("pop-culture", "The Stoner Post Pop Culture", popStories[0] ? clip(popStories[0].dek) : "Cannabis in mainstream shows, movies, music, and celebrity news.", renderPopCulturePage(catalog, sectionPrefix));
   const mergedLatest = latestCultureLifestyle(culture, catalog);
-  writeSection("culture", "The Stoner Post Lifestyle & Culture", mergedLatest ? clip(mergedLatest.dek) : "Culture columns, plus apparel, streetwear, gear, munchies, energy drinks, games, and events. Nothing is filed yet.", renderCultureLifestylePage(catalog, culture, sectionPrefix));
+  writeSection("culture", "The Stoner Post Lifestyle & Culture", clip("Lifestyle & Culture from The Stoner Post: columns, apparel, streetwear, gear, munchies, games and events for adults 21+, newest first."), renderCultureLifestylePage(catalog, culture, sectionPrefix));
   const lifestyleDir = path.join(outDir, "lifestyle");
   fs.mkdirSync(lifestyleDir, { recursive: true });
   const lifestyleBody = `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>${esc(CULTURE_LIFESTYLE_NAME)}</h2><p>This section now lives at <a href="../culture/">Lifestyle &amp; Culture</a>.</p></div></section></main>`;
@@ -3267,7 +3274,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
     undefined,
     "../culture/",
   ));
-  writeSection("reviews", "The Weekly Burn", reviews[0] ? clip(reviews[0].dek) : "Weekly first-hand reviews by Sean, our Publisher & Editor. Nothing filed yet.", renderReviewsIndex(reviews, sectionPrefix));
+  writeSection("reviews", "The Weekly Burn: Cannabis Reviews by The Stoner Post", clip("The Weekly Burn: first-hand cannabis product and strain reviews by Sean Burns, Publisher & Editor. Purchased or legally grown, disclosed every time. Adults 21+."), renderReviewsIndex(reviews, sectionPrefix));
   for (const review of reviews) {
     const rel = review.path.replace(/^\//, "").replace(/\/$/, "");
     const dir = path.join(outDir, rel);
@@ -3378,6 +3385,32 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
 
   fs.writeFileSync(path.join(outDir, "CNAME"), "thestonerpost.com\n");
   fs.writeFileSync(path.join(outDir, ".nojekyll"), "");
+  // Invisible discovery file (Dec 9, 2026): plain-text site summary for AI crawlers and answer engines.
+  fs.writeFileSync(path.join(outDir, "llms.txt"), [
+    "# The Stoner Post",
+    "",
+    "> The Stoner Post is an online cannabis magazine for adults 21+, published by BurnsChronik Studios in Temecula, California. Sean Burns is Publisher & Editor. We report on cannabis and hemp policy, business, science, culture and reviews. We do not sell cannabis. Nothing here is medical advice.",
+    "",
+    "## Read",
+    `- [Front page](${ORIGIN}/): newest stories and the daily brief`,
+    `- [News](${ORIGIN}/news/): every story, newest first, sources linked`,
+    `- [Lifestyle & Culture](${ORIGIN}/culture/): columns, gear, munchies, events`,
+    `- [The Weekly Burn](${ORIGIN}/reviews/): first-hand reviews by Sean Burns, with purchase disclosure`,
+    `- [Grow](${ORIGIN}/grow/): home-grow notes for adults 21+ (California allows up to six plants)`,
+    `- [Licensed shops near Temecula](${ORIGIN}/guide/): free guide to state-licensed shops, licenses checked December 4, 2026`,
+    "",
+    "## Policies and contact",
+    `- [About](${ORIGIN}/about/)`,
+    `- [Editorial and Ethics Policy](${ORIGIN}/editorial-policy/)`,
+    `- [Press kit](${ORIGIN}/media-kit/)`,
+    `- [Contact](${ORIGIN}/contact/)`,
+    "",
+    "## Feeds",
+    `- [RSS](${ORIGIN}/feed.xml)`,
+    `- [Full-text RSS](${ORIGIN}/feed-full.xml)`,
+    `- [Sitemap](${ORIGIN}/sitemap.xml)`,
+    "",
+  ].join("\n"));
   fs.writeFileSync(path.join(outDir, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\nSitemap: ${ORIGIN}/news-sitemap.xml\n`);
   fs.writeFileSync(path.join(outDir, `${INDEXNOW_KEY}.txt`), `${INDEXNOW_KEY}\n`);
   const entries = sitemapEntries({ editions, culture, grow, stories, reviews, strain, recipe, potw, showArchive });
