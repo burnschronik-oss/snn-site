@@ -174,7 +174,7 @@ In prose fields (`headline`, `body`, `what`, `details`, `caveat`, `expires`, `li
 
 ## House style: sound human
 
-Sean, Dec. 9, 2026: "take 'Why it matters:' phrasing out of all future articles. That is a key indicator of AI written content." / "same with anything else that indicates or points toward ai." At 1:29 PM PT the same day, Sean approved scrubbing the existing published content too. Every piece we write, daily or weekly, news or column, follows this section.
+Sean, Dec. 9, 2026: "take 'Why it matters:' phrasing out of all future articles. That is a key indicator of AI written content." / "same with anything else that indicates or points toward ai." At 1:29 PM PT the same day, Sean approved scrubbing the existing published content too. On Dec. 9, 2026 the leftover labels "What happens next:", "Here's the headline version:", "One caution:" and "Our read:" were removed and banned under the same rule. Every piece we write, daily or weekly, news or column, follows this section.
 
 Write like a person in a newsroom. Say the thing, then move on. If a sentence tells the reader how to feel about the news, or labels the paragraph for them, cut the label and let the facts carry it.
 
@@ -184,6 +184,13 @@ Write like a person in a newsroom. Say the thing, then move on. If a sentence te
 - "Key takeaways"
 - "The takeaway:"
 - "What's next:" used as a label
+- "What happens next:" used as a label
+- "Here's the headline version:"
+- "One caution:"
+- "Our read:"
+- "What's at stake:"
+- "The upshot:"
+- "Big picture:" (or "The big picture:")
 - "Here's what you need to know"
 - "TL;DR"
 

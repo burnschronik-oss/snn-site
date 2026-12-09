@@ -4129,6 +4129,14 @@ function houseStyleSelfTest() {
     expect("a file with two em dashes", true, "em dashes");
     write("2026-12-10-bottom.json", { date: "2026-12-10", body: [{ type: "h2", html: "The bottom line" }] });
     expect("a column heading 'The bottom line'", true, "Bottom line");
+    for (const label of ["What happens next:", "Here's the headline version:", "One caution:", "Our read:", "What's at stake:", "The upshot:", "Big picture:"]) {
+      write("2026-12-10-label.json", { date: "2026-12-10", body: [{ type: "p", html: `Some news first. ${label} more words follow.` }] });
+      expect(`a sentence-starting label '${label}'`, true, label.replace(/:$/, ""));
+      write("2026-12-10-label.json", { date: "2026-12-10", body: `${label} The paragraph opens with it.` });
+      expect(`a paragraph-starting label '${label}'`, true, label.replace(/:$/, ""));
+    }
+    write("2026-12-10-midlabel.json", { date: "2026-12-10", body: "Readers keep asking our read: nobody knows yet, and the big picture: still forming." });
+    expect("the same words used mid-sentence, not as a label", false);
   } finally {
     fs.rmSync(dir, { recursive: true, force: true });
   }
@@ -4231,6 +4239,14 @@ const STYLE_BANNED = [
   ["Key takeaways", /\bkey takeaways?\b/i],
   ["The takeaway:", /\bthe takeaway\s*:/i],
   ["What's next: (as a label)", /(^|[\n.!?"”])\s*what['’]s next\s*:/i],
+  // Paragraph- or sentence-starting labels (added Dec. 9, 2026, 1:35 PM PT: leftovers Sean's "anything else that points toward AI" covers).
+  ["What happens next: (as a label)", /(^|[\n.!?"”>])\s*(<(strong|b|em)>)?\s*what happens next\s*:/i],
+  ["Here's the headline version:", /(^|[\n.!?"”>])\s*(<(strong|b|em)>)?\s*here['’]s the headline version\s*:/i],
+  ["One caution:", /(^|[\n.!?"”>])\s*(<(strong|b|em)>)?\s*one caution\s*:/i],
+  ["Our read:", /(^|[\n.!?"”>])\s*(<(strong|b|em)>)?\s*our read\s*:/i],
+  ["What's at stake:", /(^|[\n.!?"”>])\s*(<(strong|b|em)>)?\s*what['’]s at stake\s*:/i],
+  ["The upshot:", /(^|[\n.!?"”>])\s*(<(strong|b|em)>)?\s*the upshot\s*:/i],
+  ["Big picture:", /(^|[\n.!?"”>])\s*(<(strong|b|em)>)?\s*(the )?big picture\s*:/i],
   ["Here's what you need to know", /\bhere['’]s what you need to know\b/i],
   ["TL;DR", /\btl;?\s?dr\b/i],
   ["It's worth noting", /\bworth noting\b/i],
