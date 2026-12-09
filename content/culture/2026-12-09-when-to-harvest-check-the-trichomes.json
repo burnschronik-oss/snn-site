@@ -1,0 +1,201 @@
+{
+  "title": "Ready to Chop? Check the Trichomes, Not the Calendar",
+  "dek": "Pistils are a rough hint and the breeder's week count is a guess. The real clue is in the frost, if you know how to read it. Here's how I check, with photos from my latest harvest.",
+  "byline": "Sean",
+  "date": "2026-12-09",
+  "slug": "when-to-harvest-check-the-trichomes",
+  "tags": [
+    "feature",
+    "grow",
+    "harvest",
+    "trichomes",
+    "homegrow",
+    "california",
+    "culture"
+  ],
+  "body": [
+    "Every grower hits the same wall at the end of flower: the buds look done, the calendar says it's go time, and you wonder if you're about to cut a week too soon. So: when do you know when to harvest? The best answer growers have is to check the trichomes, the tiny resin glands that make the frost. The photos in this story are mine, from my most recent harvest, and I'll use them to show you what I look at.",
+    "House rules first. This is for adults 21+ and it's educational only: no medical advice, no legal advice, no offer to sell anything. In California, adults 21 and older can grow up to six plants at home ([state Department of Cannabis Control](https://cannabis.ca.gov/consumers/whats-legal/); the rule is in [Health and Safety Code 11362.2](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=11362.2)). Cities and counties can set stricter rules for home grows, so check yours. Home-grown cannabis is not for sale, because only licensed businesses can sell it, and it's still illegal under federal law.",
+    {
+      "type": "h2",
+      "html": "What you're actually looking at"
+    },
+    "Those sparkly little mushrooms are glandular trichomes: a stalk with a round head on top. When researchers examined cannabis trichomes under a microscope in [a 2020 Plant Journal study](https://doi.org/10.1111/tpj.14516), they tied the stalked kind to high cannabinoid levels and a strongly monoterpene-dominant terpene profile. Frost alone doesn't mean ripe, though. To read the heads you need magnification, and you need to know the three colors.",
+    {
+      "type": "figure",
+      "image": "images/articles/harvest-trichomes-macro.webp",
+      "alt": "A close-up of mushroom-shaped trichome heads on green plant material. Most heads are glassy and translucent, and a scattering of them are amber or golden.",
+      "caption": "Trichome heads up close: clear-to-cloudy heads with a scattering of amber ones mixed in. Photo: Sean / The Stoner Post.",
+      "width": 940,
+      "height": 800
+    },
+    {
+      "type": "h2",
+      "html": "The three colors"
+    },
+    "*Clear* heads look glassy and see-through. Growers read them as not ripe yet, still filling with resin. *Cloudy* (milky) heads turn opaque, like frosted glass. That's the stage most growers aim for. *Amber* heads go golden to brown. Growers read them as past peak: a few are normal, a lot means you're running late.",
+    "Researchers have watched this play out. A team that tracked trichome heads in four strains through flowering, reported in [Smart Agricultural Technology in 2023](https://www.sciencedirect.com/science/article/pii/S2772375522000764), found clear heads were most common around day 25 of flower. Browning was basically absent until about day 50, then brown heads jumped around days 65 to 75. The day milky heads peaked ranged from day 50 to day 70, depending on the strain.",
+    "In my macro above, the heads are a mix: plenty of clear-to-cloudy ones with a scatter of amber. That's what a real bud looks like, and it's why nobody cuts at 100% of anything.",
+    {
+      "type": "h2",
+      "html": "The rules of thumb, and how far they go"
+    },
+    "Ask ten growers and you'll get ten ratios. Cannabis Training University's guide to [judging ripeness by trichomes](https://www.edrosenthal.com/ask-ed-blog/harvesting-cannabis-by-trichome-maturity) says most growers cut at 80 to 90% milky with 5 to 15% amber. [Growing Exposed](https://growingexposed.com/when-is-cannabis-ready-to-harvest/) says many cut at roughly 10 to 30% amber. Those are grower conventions, not science.",
+    "The research is humbler. In a [2026 proof-of-concept study](https://www.mdpi.com/2077-0472/16/4/460) (30 flowers, six cultivars, one greenhouse), software read clear, milky and amber heads from phone macro photos and the results were checked against lab cannabinoid tests. Neither milky nor amber thresholds beat simply guessing the average harvest day, day 65 after the flip to 12/12. The authors said trichomes are hard to classify with low-end gear and called for larger studies. NC State hemp researchers have also called the clear-to-opaque-to-amber method [“highly subjective.”](https://doi.org/10.3390/horticulturae8100959)",
+    "And there may be no single perfect day. In a [controlled-environment study](https://journals.ashs.org/view/journals/hortsci/60/4/article-p624.xml) of one high-CBD cultivar, cannabinoid concentration climbed to a maximum and then slowly declined, while flower mass kept growing, so the best week depended on what the grower wanted.",
+    {
+      "type": "h2",
+      "html": "Amber and CBN: what the research does and doesn't say"
+    },
+    "Growers say amber heads mean THC is breaking down into CBN. The chemistry is real. A [four-year storage study](https://www.sciencedirect.com/science/article/pii/S0379073818308818) of cannabis and hashish found THC fell and CBN rose over time. Heat changed the speed, and light changed both the speed and the mix. A [2024 lab study](https://link.springer.com/article/10.1007/s43630-024-00589-4) found Δ9-THC was the most light-sensitive of the three cannabinoids tested, with oxygen making the breakdown worse.",
+    "Both studies used stored plant material, not a plant still growing. Earlier work, described by the 2023 trichome-tracking team, found seized samples with browner trichomes had less THCA and more of CBN's acid form. So the idea hangs together. What I couldn't find is a study that follows individual heads on a living plant from cloudy to amber and measures what changes. Treat “amber means CBN” as reasonable grower shorthand, not a measured dial.",
+    "Plenty of growers also report that amber-heavy flower feels heavier and mostly-cloudy feels brighter. That's anecdote. None of these studies measured effects, and everybody's different, so call it preference, not a promise.",
+    {
+      "type": "h2",
+      "html": "Tools: frost looks the same ripe or not"
+    },
+    "You can't judge this by eye. A jeweler's loupe is the classic. Cannabis Training University suggests 30x to 60x, and Growing Exposed says about 60x so you can tell individual heads apart. A clip-on phone macro lens or a USB microscope works too, and has a bonus: a photo you can compare with the same spot next week. Check in white light, since colored grow lights can skew what you see.",
+    {
+      "type": "figure",
+      "image": "images/articles/harvest-trichomes-tip.webp",
+      "alt": "A leaf tip at high zoom, covered in small round trichome heads. Most are clear to cloudy and a few are amber.",
+      "caption": "A leaf tip at high zoom: clear-to-cloudy heads with a few amber ones. This one is lower resolution, and you can see how much harder the call gets. Photo: Sean / The Stoner Post.",
+      "width": 735,
+      "height": 551
+    },
+    {
+      "type": "h2",
+      "html": "Read the calyxes, not the sugar leaves"
+    },
+    "This is the classic trap. Sugar leaves are the small leaves poking out of the bud. They're frosty and easy to photograph, and their trichomes tend to go amber before the ones on the calyxes. Judge by them and you can chop early. Move the leaves aside and look at the heads sitting directly on the calyxes.",
+    {
+      "type": "figure",
+      "image": "images/articles/harvest-trichomes-sugar-leaves.webp",
+      "alt": "Sugar leaves coated in tiny trichomes, surrounded by curling orange pistils.",
+      "caption": "Sugar leaves coated in trichomes, with orange pistils. Great frost, wrong place to take your reading. Photo: Sean / The Stoner Post.",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "type": "h2",
+      "html": "Pistils are a rough clue"
+    },
+    {
+      "type": "figure",
+      "image": "images/articles/harvest-trichomes-pistils.webp",
+      "alt": "A large bud covered in frost, with mostly orange to brown pistils and a few white ones.",
+      "caption": "A large bud with mostly orange-to-brown pistils, a few white ones, and heavy frost. Photo: Sean / The Stoner Post.",
+      "width": 1400,
+      "height": 1050
+    },
+    "Look at this bud: mostly orange-brown hairs, a few white ones, frost everywhere. Pistil color tells you you're in the neighborhood. Growing Exposed says that once roughly 70 to 90% have darkened and curled in, it's time to start checking trichomes every day, and warns that heat, light stress and humidity swings can darken pistils early. Cannabis Training University says pistil color alone doesn't reliably show chemical maturity.",
+    "Researchers aren't writing pistils off, though. An Australian [study of 25 genotypes](https://www.mdpi.com/2223-7747/14/10/1532) found cannabinoids peaked at the mostly-amber or fully-amber pistil stages for 22 of them, with a few peaking earlier. In the 2026 smartphone study, the share of orange pistils was the best single visual predictor, though it beat guessing the average day only after four problem plants were set aside. Pistils tell you when to grab the loupe, not when to grab the scissors.",
+    {
+      "type": "h2",
+      "html": "Check more than one bud"
+    },
+    {
+      "type": "figure",
+      "image": "images/articles/harvest-trichomes-frosty.webp",
+      "alt": "A frosty bud with orange pistils and a purple tinge in some of the leaves.",
+      "caption": "A frosty bud with orange pistils and a purple tinge. Photo: Sean / The Stoner Post.",
+      "width": 1000,
+      "height": 1290
+    },
+    "Growers say top colas usually finish before lower buds, so sample the top, the middle and the bottom, and look at several spots on each bud instead of trusting one lucky patch. Once you're close, look every day or two, because the window can move fast.",
+    {
+      "type": "h2",
+      "html": "The breeder's flowering time is a guide, not a date"
+    },
+    "Breeders publish flowering windows, like “8 to 9 weeks.” Growing Exposed puts it well: the number gets you into the right week, not the right day, because light, temperature, feed and genetics all shift the finish. The 2023 trichome-tracking study saw the milky peak land anywhere from day 50 to day 70 across just four strains. Use the breeder's window as your start-checking date, then let the trichomes make the call.",
+    {
+      "type": "box",
+      "title": "Common mistakes",
+      "html": "<li>Reading the sugar leaves instead of the calyxes.</li><li>Cutting on pistil color alone.</li><li>Trusting one bud or one spot.</li><li>Judging color under a colored grow light.</li><li>Treating the breeder's week count like a deadline.</li><li>Chasing an exact amber percentage. None has been validated.</li><li>Waiting for 100% of anything.</li><li>Calling clear versus cloudy from a blurry photo.</li>"
+    },
+    "So when do I know? When the heads on the calyxes tell the same story across more than one bud, in good light, under real magnification. No calendar, no hairs-only vibes.",
+    "When do you pull yours? Tell us on X [@TheStonerPost](https://x.com/TheStonerPost).",
+    "*For adults 21+. Educational only: not a grow guide, legal advice or medical advice, and not an offer to sell anything.*"
+  ],
+  "sources": [
+    {
+      "title": "What's legal (home grow: up to 6 plants at 21+; local rules; licensed retailers; federal law). Page undated; viewed Dec. 8, 2026",
+      "outlet": "California Department of Cannabis Control",
+      "url": "https://cannabis.ca.gov/consumers/whats-legal/"
+    },
+    {
+      "title": "Health and Safety Code section 11362.2 (personal cultivation; six-plant limit; local rules). Text read Dec. 8, 2026 via california.public.law (updated Jun. 27, 2017)",
+      "outlet": "California Legislative Information",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=11362.2",
+      "date": "2017-06-27"
+    },
+    {
+      "title": "Cannabis glandular trichomes alter morphology and metabolite content during flower maturation (Livingston et al.)",
+      "outlet": "The Plant Journal 101(1):37-56",
+      "url": "https://doi.org/10.1111/tpj.14516",
+      "date": "2020-01-01"
+    },
+    {
+      "title": "Characterization of trichome phenotypes to assess maturation and flower development in Cannabis sativa L. by automatic trichome gland analysis (Sutton et al.)",
+      "outlet": "Smart Agricultural Technology 3:100111",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2772375522000764",
+      "date": "2023-02-01"
+    },
+    {
+      "title": "Estimating Cannabis Flower Maturity in Greenhouse Conditions Using Computer Vision (Lorberboym et al.)",
+      "outlet": "Agriculture 16(4):460 (MDPI)",
+      "url": "https://www.mdpi.com/2077-0472/16/4/460",
+      "date": "2026-02-16"
+    },
+    {
+      "title": "Determination of Optimal Harvest Time in Cannabis sativa L. Based upon Stigma Color Transition (Tran et al.)",
+      "outlet": "Plants 14(10):1532 (MDPI)",
+      "url": "https://www.mdpi.com/2223-7747/14/10/1532",
+      "date": "2025-05-20"
+    },
+    {
+      "title": "Optimal Harvest Timing: Quantifying Temporal Changes in Dry Mass and Tissue Cannabinoids for High-CBD Cannabis sativa Grown in Controlled Environments (Alden and Faust)",
+      "outlet": "HortScience 60(4):624-630",
+      "url": "https://journals.ashs.org/view/journals/hortsci/60/4/article-p624.xml",
+      "date": "2025-04-01"
+    },
+    {
+      "title": "The Effect of Harvest Date on Temporal Cannabinoid and Biomass Production in the Floral Hemp Cultivars BaOx and Cherry Wine",
+      "outlet": "Horticulturae 8(10):959 (MDPI)",
+      "url": "https://doi.org/10.3390/horticulturae8100959",
+      "date": "2022-10-17"
+    },
+    {
+      "title": "The role of time and storage conditions on the composition of hashish and marijuana samples: A four-year study (Zamengo et al.)",
+      "outlet": "Forensic Science International 298:131-137",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0379073818308818",
+      "date": "2019-05-01"
+    },
+    {
+      "title": "Photodegradation of cannabidiol (CBD) and Δ9-THC in cannabis plant material (Bini et al.)",
+      "outlet": "Photochemical & Photobiological Sciences",
+      "url": "https://link.springer.com/article/10.1007/s43630-024-00589-4",
+      "date": "2024-05-13"
+    },
+    {
+      "title": "Judging Cannabis Ripeness by Trichomes: The Professional Grower's Method (Cannabis Training University guest blog; grower guide)",
+      "outlet": "Ed Rosenthal's Ask Ed blog",
+      "url": "https://www.edrosenthal.com/ask-ed-blog/harvesting-cannabis-by-trichome-maturity",
+      "date": "2025-12-09"
+    },
+    {
+      "title": "When Is Cannabis Ready to Harvest? How to Read Trichomes and Pistils (grower guide)",
+      "outlet": "Growing Exposed",
+      "url": "https://growingexposed.com/when-is-cannabis-ready-to-harvest/",
+      "date": "2024-07-24"
+    }
+  ],
+  "image": {
+    "image": "images/articles/harvest-trichomes-hero.webp",
+    "og": "images/articles/harvest-trichomes-og.jpg",
+    "alt": "A macro photo of mushroom-shaped trichome heads on a cannabis leaf, mostly glassy and translucent with several amber heads, and an orange pistil curling past.",
+    "caption": "Trichome heads up close, from my latest harvest. Photo: Sean / The Stoner Post.",
+    "width": 1200,
+    "height": 675
+  }
+}
