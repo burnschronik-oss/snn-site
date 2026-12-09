@@ -323,4 +323,6 @@ Local Vibe (formerly Local Events) is refreshed once a week. The only file to ed
 3. Run `node scripts/build.js --self-test`, then `node scripts/build.js`. The page groups events itself: "This week" runs through the coming Sunday (Pacific), "Coming up" is everything later. Past events drop out at build time.
 4. Commit and push `content/local-vibe.json`. A push to `main` publishes. The build does not run on a timer, so the refresh only goes live when you push.
 
+Hooks must never suggest consuming cannabis at events or venues, and must never joke about time-sensitive news.
+
 The old `/events/` URL is a redirect stub to `/local-vibe/`. `content/events.json` no longer exists; the build fails with a clear message if it comes back.

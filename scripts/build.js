@@ -1942,7 +1942,7 @@ function renderVibePage(prefix) {
   </section>${shareLink(prefix, "/local-vibe/", "The Stoner Post Local Vibe")}${renderHero(SITE.sectionImages["local-vibe"], prefix, { eager: true, banner: true })}
   <p class="vibe-updated"><time datetime="${esc(vibe.updated)}">Updated ${esc(formatLong(vibe.updated))}</time> · Refreshed every week · ${esc(vibe.checked)}</p>
   ${body}
-  <aside class="vibe-rules"><p><strong>Adults 21+.</strong> The Stoner Post lists only lawful events and does not sell anything. We list a cannabis event only when it has a current state temporary event license or is at a licensed retailer that its city or county allows to host it. Have an event for the list? Email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a>.</p></aside>
+  <aside class="vibe-rules"><p><strong>Adults 21+.</strong> The Stoner Post lists only lawful events and does not sell anything. Listings are independent editorial picks. The Stoner Post isn't affiliated with, sponsored by or endorsed by these venues or organizers. Follow each venue's rules, and don't consume cannabis at an event unless the venue allows it and the law permits it. We list a cannabis event only when it has a current state temporary event license or is at a licensed retailer that its city or county allows to host it. Have an event for the list? Email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a>.</p></aside>
   </main>`;
 }
 

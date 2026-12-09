@@ -1,5 +1,5 @@
 {
-  "intro": "Music, theater, holiday and culture events across SoCal, starting near Temecula, then Riverside County, San Diego, Orange County and LA. We refresh the list every week. Each event is confirmed on the venue's or organizer's own page. Past events drop off automatically.",
+  "intro": "Music, theater, holiday and culture events across SoCal. We refresh the list every week. Each event is confirmed on the venue's or organizer's own page. Past events drop off automatically.",
   "checked": "Checked Dec. 9, 2026. Times and details can change, so confirm before you go. Age limits and rules are set by each venue.",
   "updated": "2026-12-09",
   "empty": "New events are coming soon. Organizers can send tips to tips@thestonerpost.com.",
@@ -8,14 +8,14 @@
       "name": "A Christmas Carol, The Musical",
       "kind": "Theater",
       "start": "2026-12-09",
-      "end": "2026-12-12",
-      "when": "Wed., Dec. 9 through Sat., Dec. 12 (showtimes on the theater calendar)",
+      "end": "2026-12-13",
+      "when": "Wed., Dec. 9 through Sun., Dec. 13 (showtimes on the theater calendar)",
       "venue": "Old Town Temecula Community Theater",
       "city": "Temecula",
       "area": "Temecula",
       "hook": "Scrooge, songs and a hometown stage in Old Town. The coziest way to spend a December night without leaving the valley.",
       "link": {
-        "href": "https://www.temeculatheater.org/",
+        "href": "https://temeculaca.gov/theater",
         "label": "Theater calendar and tickets →"
       },
       "checked": "2026-12-09"
@@ -28,7 +28,7 @@
       "venue": "Pechanga Resort Casino",
       "city": "Temecula",
       "area": "Temecula",
-      "hook": "Magic and comedy at Pechanga, the same night the federal hemp cliff hits. Somebody make the ban disappear.",
+      "hook": "Justin Willman's magic and comedy show at Pechanga.",
       "link": {
         "href": "https://www.pechanga.com/entertain",
         "label": "Pechanga event listing →"
@@ -59,7 +59,7 @@
       "venue": "The Mission Inn Hotel & Spa, 3649 Mission Inn Ave.",
       "city": "Riverside",
       "area": "Riverside County",
-      "hook": "The 34th annual festival, with more than 10 million lights, per the inn. No reservation needed to see the lights; some experiences cost extra. Leave the car parked if you partake.",
+      "hook": "The 34th annual festival, with more than 10 million lights, per the inn. No reservation needed to see the lights; some experiences cost extra.",
       "link": {
         "href": "https://www.missioninn.com/festival-of-lights/plan-your-visit/",
         "label": "Plan your visit (Mission Inn) →"
@@ -107,11 +107,11 @@
       "venue": "Descanso Gardens, 1418 Descanso Dr.",
       "city": "La Cañada Flintridge",
       "area": "Los Angeles",
-      "hook": "The tenth season of the glowing-garden walk, with a new laser show that ends in a \"snowfall\" finale, per Descanso. Tickets are bought in advance, so plan your ride home before you go.",
-      "price": "Adult tickets $29 to $52 (non-members), children 2 to 12 $19 to $37, per Descanso.",
+      "hook": "The tenth season of the glowing-garden walk, with a new laser show that ends in a \"snowfall\" finale, per Descanso. Tickets are timed-entry and bought in advance.",
+      "price": "Tickets as listed by Descanso on Dec. 9, 2026: adults $29 to $52 (non-members), children 2 to 12 $19 to $37. Prices can change, so check before you go.",
       "checked": "2026-12-09",
       "link": {
-        "href": "https://www.descansogardens.org/programs-events/enchanted/",
+        "href": "https://www.descansogardens.org/enchanted/",
         "label": "Descanso event page and tickets →"
       }
     }
