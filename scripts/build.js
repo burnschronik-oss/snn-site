@@ -143,6 +143,11 @@ function thumbSrc(imagePath) {
   return imagePath.replace(/-hero\.(webp|jpe?g)$/i, "-thumb.webp");
 }
 
+// Branded placeholder for story cards with no hero image (Dec. 9, 2026): ink background, the site's on-dark wordmark.
+function renderThumbPlaceholder(prefix) {
+  return `<span class="river-thumb thumb-placeholder" aria-hidden="true"><img src="${esc((prefix || "") + "images/wordmark-compact-on-dark.svg")}" alt="" width="1120" height="280" loading="lazy" decoding="async"></span>`;
+}
+
 function renderThumb(image, prefix) {
   if (!image) return "";
   const thumb = thumbSrc(image.image);
@@ -419,9 +424,43 @@ function validateFood(food, where) {
   link(food.source, `${where}.source`);
   alsoLink(food.also, `${where}.also`);
   const place = food.place;
-  only(place, ["area", "name", "address", "hours", "note", "link"], `${where}.place`);
+  only(place, ["area", "name", "address", "hours", "note", "link", "image"], `${where}.place`);
   ["area", "name", "address", "hours", "note"].forEach((key) => str(place, key, `${where}.place`));
   link(place.link, `${where}.place.link`);
+  if (place.image !== undefined) validatePlaceImage(place.image, `${where}.place.image`, "munchies");
+}
+
+// Licensed photo on a Munchies pick, a Food Day place or the Recipe of the Week (added Dec. 9, 2026).
+// { image, alt, width, height, credit, caption?, representative? }. `credit` uses the same shape and rules as article photos.
+// A photo that is not from the venue (or not of this exact dish) sets representative: true and a caption that starts "Representative photo, not from ".
+const PLACE_IMAGE_RE = /^images\/(munchies|recipes)\/[A-Za-z0-9][A-Za-z0-9._-]*\.webp$/;
+function validatePlaceImage(image, where, folder) {
+  if (!image || typeof image !== "object" || Array.isArray(image)) fail(`${where} must be an object`);
+  only(image, ["image", "alt", "width", "height", "caption", "representative", "credit"], where);
+  const rel = str(image, "image", where);
+  const m = PLACE_IMAGE_RE.exec(rel);
+  if (!m || m[1] !== folder) fail(`${where}.image must look like images/${folder}/name.webp`);
+  const src = path.join(ROOT, "assets", rel);
+  if (!fs.existsSync(src)) fail(`${where}.image does not match a file at assets/${rel}`);
+  const bytes = fs.statSync(src).size;
+  if (bytes > 250 * 1024) fail(`${where}.image is ${bytes} bytes. Keep it under 250KB.`);
+  str(image, "alt", where);
+  if (!Number.isInteger(image.width) || image.width < 1) fail(`${where}.width must be a positive integer`);
+  if (!Number.isInteger(image.height) || image.height < 1) fail(`${where}.height must be a positive integer`);
+  if (image.credit === undefined) fail(`${where}.credit is required: every photo needs a photographer, source and license`);
+  validatePhotoCredit(image.credit, `${where}.credit`);
+  if (image.caption !== undefined) str(image, "caption", where);
+  if (image.representative !== undefined && typeof image.representative !== "boolean") fail(`${where}.representative must be true or false`);
+  if (image.representative) {
+    if (!image.caption || !/^Representative photo, not (from|of) /.test(image.caption)) fail(`${where}.caption must start "Representative photo, not from ..." when representative is true`);
+  }
+}
+
+function renderPlaceFigure(image, prefix, extraClass = "") {
+  if (!image) return "";
+  const credit = renderPhotoCredit(image.credit);
+  const caption = image.caption ? `${esc(image.caption)} ` : "";
+  return `<figure class="photo-card${extraClass ? ` ${extraClass}` : ""}"><img src="${esc((prefix || "") + image.image)}" alt="${esc(image.alt)}" width="${image.width}" height="${image.height}" loading="lazy" decoding="async"><figcaption>${caption}${credit}</figcaption></figure>`;
 }
 
 function validateMunchies(mun, where) {
@@ -432,9 +471,10 @@ function validateMunchies(mun, where) {
   if (!Array.isArray(mun.places) || mun.places.length < 1) fail(`${where}.places must list at least one place`);
   mun.places.forEach((place, index) => {
     const at = `${where}.places[${index}]`;
-    only(place, ["area", "name", "address", "hours", "body", "link"], at);
+    only(place, ["area", "name", "address", "hours", "body", "link", "image"], at);
     ["area", "name", "address", "hours", "body"].forEach((key) => str(place, key, at));
     link(place.link, `${at}.link`);
+    if (place.image !== undefined) validatePlaceImage(place.image, `${at}.image`, "munchies");
   });
 }
 
@@ -992,7 +1032,7 @@ function renderColumnSource(source) {
 function loadRecipe() {
   const where = "content/recipe-of-the-week.json";
   const recipe = readJson(path.join(ROOT, where));
-  only(recipe, ["weekOf", "title", "intro", "parts", "adaptedFrom"], where);
+  only(recipe, ["weekOf", "title", "intro", "parts", "adaptedFrom", "image"], where);
   parseIso(recipe.weekOf, `${where}.weekOf`);
   str(recipe, "title", where);
   str(recipe, "intro", where);
@@ -1012,6 +1052,7 @@ function loadRecipe() {
     });
   });
   if (recipe.adaptedFrom) link(recipe.adaptedFrom, `${where}.adaptedFrom`);
+  if (recipe.image !== undefined) validatePlaceImage(recipe.image, `${where}.image`, "recipes");
   const flat = JSON.stringify(recipe);
   if (/\$\s*\d/.test(flat)) fail(`${where} must not include a price`);
   if (/\d+\s*mg\b/i.test(flat)) fail(`${where} must not invent a milligram dose`);
@@ -1223,7 +1264,7 @@ function renderDeals(edition, { skipHeader = false } = {}) {
   </section>`;
 }
 
-function renderFood(food, sectionId) {
+function renderFood(food, sectionId, prefix) {
   const extra = food.also ? ` ${alsoHtml(food.also)}` : "";
   const id = sectionId || "food-day";
   return `<section class="sec" id="${esc(id)}" aria-labelledby="h-${esc(id)}">
@@ -1240,6 +1281,7 @@ function renderFood(food, sectionId) {
         <p class="meta"><b>Source:</b> ${extLink(food.source.href, food.source.label, "src")}${extra}</p>
       </div>
       <div class="foodday-place">
+        ${renderPlaceFigure(food.place.image, prefix)}
         <span class="area">${esc(food.place.area)}</span>
         <h3>${esc(food.place.name)}</h3>
         <p class="addr">${esc(food.place.address)}</p>
@@ -1251,9 +1293,10 @@ function renderFood(food, sectionId) {
   </section>`;
 }
 
-function renderMunchies(mun, sectionId) {
+function renderMunchies(mun, sectionId, prefix) {
   const id = sectionId || "munchies";
-  const cards = mun.places.map((place) => `<article class="card">
+  const cards = mun.places.map((place) => `<article class="card${place.image ? " has-photo" : ""}">
+        ${renderPlaceFigure(place.image, prefix)}
         <span class="area">${esc(place.area)}</span>
         <h3>${esc(place.name)}</h3>
         <p class="addr">${esc(place.address)}</p>
@@ -1407,7 +1450,7 @@ function renderStrain(strain, prefix) {
   </section>`;
 }
 
-function renderRecipe(recipe) {
+function renderRecipe(recipe, prefix) {
   const parts = recipe.parts.map((part) => {
     const facts = ["pan", "bake", "yield"].filter((key) => part[key]).map((key) => `<span><b>${esc(key === "yield" ? "Yield" : key === "bake" ? "Bake" : "Pan")}</b> ${esc(part[key])}</span>`).join("");
     const ingredients = part.ingredients.map((item) => `<li>${inline(item)}</li>`).join("");
@@ -1429,6 +1472,7 @@ function renderRecipe(recipe) {
   return `<section class="sec" id="recipe" aria-labelledby="h-recipe">
     <div class="sec-h"><h2 id="h-recipe">Infused Recipe of the Week</h2><p>One kitchen project for the week, kept on every edition until the next Monday. Not a paid placement.</p></div>
     <article class="recipe">
+      ${renderPlaceFigure(recipe.image, prefix, "recipe-photo")}
       <p class="week">Week of ${esc(formatLong(recipe.weekOf))}</p>
       <h3 class="recipe-title">${esc(recipe.title)}</h3>
       <p>${inline(recipe.intro)}</p>
@@ -1525,14 +1569,19 @@ function moduleCards(edition, { prefix, potw, strain, recipe, culture, grow, sto
     ["The Weekly Burn", latestReview ? latestReview.title : "Reviews by Sean", latestReview ? latestReview.dek : "First-hand notes on brands, strains, seeds, and home-grow plants. Nothing filed yet.", `${prefix}reviews/`],
     ["Deals", "SoCal deals, closest to Temecula", edition.deals.intro.replace("Glass & head shop deals, below,", "Glass and head shop deals"), `${prefix}deals/`],
     ["Strain", strain.strain, strain.blurb, `${prefix}strains/`],
-    ["Recipe", recipe.title, recipe.intro, `${prefix}recipes/`],
+    ["Recipe", recipe.title, recipe.intro, `${prefix}recipes/`, recipe.image],
     ["Grow", latestGrow ? latestGrow.title : "Grow Tips", latestGrow ? latestGrow.dek : "Home-grow notes from The Stoner Post Grow Desk. Nothing filed yet.", `${prefix}grow/`],
     ["Picture of the Week", potw.title, potw.caption, `${prefix}photos/`],
     ["Picks", "From the latest edition", edition.picks.intro, `${prefix}strains/#picks`],
-    ["Munchies", edition.munchies.places[0] ? edition.munchies.places[0].name : "Snack stops", edition.munchies.intro, `${prefix}munchies/`],
+    ["Munchies", edition.munchies.places[0] ? edition.munchies.places[0].name : "Snack stops", edition.munchies.intro, `${prefix}munchies/`, edition.munchies.places[0] ? edition.munchies.places[0].image : undefined],
     ["Food day", edition.foodDay.title, edition.foodDay.intro, `${prefix}munchies/#food-day`],
   ];
-  return cards.map(([kicker, title, dek, href]) => `<a class="tease" href="${esc(href)}"><span>${esc(kicker)}</span><strong>${inline(title)}</strong><span class="tease-dek">${inline(dek)}</span></a>`).join("\n      ");
+  return cards.map(([kicker, title, dek, href, photo]) => {
+    // Optional licensed photo (Recipe, Munchies). The card is one link, so the credit is plain text here; the full linked credit is on the section page.
+    const pic = photo ? `<img class="tease-thumb" src="${esc(prefix + photo.image)}" alt="${esc(photo.alt)}" width="${photo.width}" height="${photo.height}" loading="lazy" decoding="async">` : "";
+    const picCredit = photo ? `<span class="tease-credit">${photo.representative ? "Representative photo. " : ""}Photo: ${esc(photoCreditPlain(photo.credit))}</span>` : "";
+    return `<a class="tease${photo ? " has-photo" : ""}" href="${esc(href)}">${pic}<span>${esc(kicker)}</span><strong>${inline(title)}</strong><span class="tease-dek">${inline(dek)}</span>${picCredit}</a>`;
+  }).join("\n      ");
 }
 
 function withHref(story, prefix) {
@@ -1548,8 +1597,8 @@ function storyStamp(story) {
 
 function renderRiverItem(story, prefix) {
   const text = `<span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span><strong>${inline(story.headline)}</strong><span class="river-dek">${inline(story.dek)}</span><span class="when">By The Stoner Post · ${storyStamp(story)}</span>`;
-  if (story.image) return `<a class="river-item has-thumb" href="${esc(storyHref(story, prefix))}">${renderThumb(story.image, prefix)}<span class="river-text">${text}</span></a>`;
-  return `<a class="river-item" href="${esc(storyHref(story, prefix))}">${text}</a>`;
+  const thumb = story.image ? renderThumb(story.image, prefix) : renderThumbPlaceholder(prefix);
+  return `<a class="river-item has-thumb" href="${esc(storyHref(story, prefix))}">${thumb}<span class="river-text">${text}</span></a>`;
 }
 
 
@@ -2455,22 +2504,31 @@ function renderEditionPage(edition, ctx) {
   });
 }
 
-function renderArchivePage(editions, { prefix, potwIgnored }) {
+function renderArchivePage(editions, { prefix, potwIgnored, catalog = [], culture = [] }) {
   void potwIgnored;
   const latest = editions[0];
-  const items = editions.map((edition) => `<li><a href="${prefix}editions/${edition.date}/">
-        <time datetime="${esc(edition.date)}">${esc(edition.weekday)}, ${esc(edition.dateDisplay)}</time>
-        <span class="issue">Issue No. ${pad(edition.issue)}</span>
-        <span class="hed">${esc(edition.topStories.lead.headline)}</span>
-      </a></li>`).join("\n      ");
+  // Same picture-card river as the section index pages (Dec. 9, 2026). The thumbnail is the edition's lead story image.
+  const leadImage = (edition) => {
+    const id = edition.topStories.lead.id;
+    const story = catalog.find((item) => item.slug === id && item.date === edition.date) || catalog.find((item) => item.slug === id);
+    if (story && story.image) return story.image;
+    const column = culture.find((item) => item.slug === id);
+    return column && column.image ? column.image : null;
+  };
+  const items = editions.map((edition) => {
+    const image = leadImage(edition);
+    const thumb = image ? renderThumb(image, prefix) : renderThumbPlaceholder(prefix);
+    const text = `<span class="cat">Issue No. ${pad(edition.issue)}</span><strong>${inline(edition.topStories.lead.headline)}</strong><span class="when"><time datetime="${esc(edition.date)}">${esc(edition.weekday)}, ${esc(edition.dateDisplay)}</time></span>`;
+    return `<a class="river-item has-thumb" href="${prefix}editions/${edition.date}/">${thumb}<span class="river-text">${text}</span></a>`;
+  }).join("\n      ");
   const main = `${renderTicker(latest.ticker, prefix)}
 <main id="top" class="wrap">
   ${partial("notice.html")}
   <section class="sec" aria-labelledby="h-arch">
     <div class="sec-h"><h2 id="h-arch">Archive</h2><p>Every edition of The Stoner Post, newest first.</p></div>
-    <ul class="archive-list">
+    <section class="river" aria-label="Archive">
       ${items}
-    </ul>
+    </section>
   </section>
 </main>`;
   return renderDocument({
@@ -2528,10 +2586,11 @@ function pageShell(title, description, canonicalPath, prefix, body, showArchive,
 }
 
 function renderColumnRiverItem(article, prefix) {
-  const href = `${prefix || ""}culture/${article.slug}/`;
-  const text = `<span class="cat cult">${esc(CULTURE_LIFESTYLE_NAME)}</span><strong>${inline(article.title)}</strong><span class="river-dek">${inline(article.dek)}</span><span class="when">By ${esc(article.byline)} · <time datetime="${esc(article.date)}">${esc(formatLong(article.date))}</time></span>`;
-  if (article.image) return `<a class="river-item has-thumb" href="${esc(href)}">${renderThumb(article.image, prefix)}<span class="river-text">${text}</span></a>`;
-  return `<a class="river-item" href="${esc(href)}">${text}</a>`;
+  const href = `${prefix || ""}${String(article.path).replace(/^\//, "")}`;
+  const isGrow = String(article.path).startsWith("/grow/");
+  const text = `<span class="cat${isGrow ? "" : " cult"}">${isGrow ? "Grow" : esc(CULTURE_LIFESTYLE_NAME)}</span><strong>${inline(article.title)}</strong><span class="river-dek">${inline(article.dek)}</span><span class="when">By ${esc(article.byline)} · <time datetime="${esc(article.date)}">${esc(formatLong(article.date))}</time></span>`;
+  const thumb = article.image ? renderThumb(article.image, prefix) : renderThumbPlaceholder(prefix);
+  return `<a class="river-item has-thumb" href="${esc(href)}">${thumb}<span class="river-text">${text}</span></a>`;
 }
 
 function renderCultureLifestylePage(stories, culture, prefix) {
@@ -2639,8 +2698,8 @@ function renderReviewsIndex(reviews, prefix) {
       const who = review.reader_review ? "Reader review" : "Sean";
       const text = `<span class="cat life">${esc(REVIEW_CATEGORY_LABEL[review.category] || review.category)}</span><strong>${esc(review.title)}</strong><span class="river-dek">${esc(review.dek)}</span><span class="when">${esc(who)} · <time datetime="${esc(review.date)}">${esc(formatLong(review.date))}</time> ${score}</span>`;
       const href = esc((prefix || "") + review.path.replace(/^\//, ""));
-      if (review.image) return `<a class="river-item has-thumb" href="${href}">${renderThumb(review.image, prefix)}<span class="river-text">${text}</span></a>`;
-      return `<a class="river-item" href="${href}">${text}</a>`;
+      const thumb = review.image ? renderThumb(review.image, prefix) : renderThumbPlaceholder(prefix);
+      return `<a class="river-item has-thumb" href="${href}">${thumb}<span class="river-text">${text}</span></a>`;
     }).join("\n")
     : `<p class="empty-col">Nothing filed in The Weekly Burn yet. The first review lands when Sean signs off.</p>`;
   return `<main id="top" class="wrap">
@@ -2721,15 +2780,18 @@ function renderDealsPage(editions, prefix) {
 }
 
 function renderMunchiesPage(editions, prefix) {
-  const blocks = editions.map((edition, index) => `<section class="sec"><div class="sec-h"><h2>${esc(edition.dateDisplay)}</h2></div>${renderFood(edition.foodDay, index === 0 ? "food-day" : `food-day-${edition.date}`)}${renderMunchies(edition.munchies, index === 0 ? "munchies" : `munchies-${edition.date}`)}</section>`).join("\n");
+  const blocks = editions.map((edition, index) => `<section class="sec"><div class="sec-h"><h2>${esc(edition.dateDisplay)}</h2></div>${renderFood(edition.foodDay, index === 0 ? "food-day" : `food-day-${edition.date}`, prefix)}${renderMunchies(edition.munchies, index === 0 ? "munchies" : `munchies-${edition.date}`, prefix)}</section>`).join("\n");
   return `<main id="top" class="wrap"><section class="sec" id="munchies-index"><div class="sec-h"><h2>Munchies</h2><p>National Food Day and where to eat, newest edition first.</p></div></section>${shareLink(prefix, "/munchies/", "The Stoner Post Munchies")}${renderHero(SITE.sectionImages.munchies, prefix, { eager: true, banner: true })}${blocks}</main>`;
 }
 
 function renderColumnIndex(articles, folder, title, intro, prefix) {
+  // Same picture-card river as News, Lifestyle & Culture, Pop Culture and Reviews (Dec. 9, 2026).
   const list = articles.length
-    ? `<ul class="archive-list">${articles.map((article) => `<li><a href="${prefix}${folder}/${article.slug}/"><time datetime="${esc(article.date)}">${esc(formatLong(article.date))}</time><span class="hed">${esc(article.title)}</span><span class="issue">${esc(article.dek)}</span></a></li>`).join("")}</ul>`
+    ? `<section class="river" aria-label="${esc(title)}">
+    ${articles.map((article) => renderColumnRiverItem(article, prefix)).join("\n    ")}
+    </section>`
     : `<p class="empty-col">Nothing filed yet. The ${esc(title)} writes under the house name, not a made-up person.</p>`;
-  return `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>${esc(title)}</h2><p>${esc(intro)}</p></div>${shareLink(prefix, `/${folder}/`, `The Stoner Post ${title}`)}${list}</section></main>`;
+  return `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>${esc(title)}</h2><p>${esc(intro)}</p></div></section>${shareLink(prefix, `/${folder}/`, `The Stoner Post ${title}`)}${list}</main>`;
 }
 
 function renderArticle(article, prefix) {
@@ -3485,7 +3547,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   }
   writeSection("munchies", "The Stoner Post Munchies", clip(`National Food Day and snack stops for ${latest.dateDisplay}. Adults 21+.`), renderMunchiesPage(editions, sectionPrefix), undefined, undefined, ogImageFor(SITE.sectionImages.munchies));
   writeSection("strains", `The Stoner Post Strains · ${strain.strain}`, clip(`${strain.strain} is Strain of the Month. ${strain.blurb}`), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/strains/", "The Stoner Post Strains")}${renderStrain(strain, sectionPrefix)}${editions.map((edition, index) => `<section class="sec"><div class="sec-h"><h2>Picks · ${esc(edition.dateDisplay)}</h2></div>${renderPicks(edition, index === 0 ? "picks" : `picks-${edition.date}`)}</section>`).join("")}</main>`, undefined, undefined, strain.og ? ogImageFor({ og: strain.og.image, alt: strain.og.alt }) : undefined);
-  writeSection("recipes", `The Stoner Post Recipes · ${recipe.title}`, clip(recipe.intro), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/recipes/", recipe.title)}${renderRecipe(recipe)}</main>`);
+  writeSection("recipes", `The Stoner Post Recipes · ${recipe.title}`, clip(recipe.intro), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/recipes/", recipe.title)}${renderRecipe(recipe, sectionPrefix)}</main>`);
   writeSection("photos", `The Stoner Post Photos · ${potw.title}`, clip(potw.caption), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/photos/", "The Stoner Post Picture of the Week")}${renderPicture(potw, sectionPrefix)}</main>`);
   const growIndex = renderColumnIndex(grow, "grow", "Grow", "Weekly home-grow notes from The Stoner Post Grow Desk. Adults 21+ only. Check your state and local law. California allows adults 21+ to grow up to six plants.", sectionPrefix);
   writeSection("grow", "The Stoner Post Grow", grow[0] ? clip(grow[0].dek) : "Weekly Grow Tips from The Stoner Post Grow Desk for adults 21+. Nothing is filed yet.", growIndex.replace("</main>", `${renderGrowForm()}</main>`));
@@ -3506,7 +3568,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   if (showArchive) {
     const dir = path.join(outDir, "archive");
     fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join(dir, "index.html"), renderArchivePage(editions, { prefix: "../" }));
+    fs.writeFileSync(path.join(dir, "index.html"), renderArchivePage(editions, { prefix: "../", catalog, culture }));
   }
 
   writeRedirectStubs(outDir, showArchive);
@@ -3526,6 +3588,10 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   if (fs.existsSync(pressAssets)) copyDir(pressAssets, path.join(outDir, "press"));
   const vibeImages = path.join(ROOT, "assets", "images", "local-vibe");
   if (fs.existsSync(vibeImages)) copyDir(vibeImages, path.join(outDir, "images", "local-vibe"));
+  for (const folder of ["munchies", "recipes"]) {
+    const photoDir = path.join(ROOT, "assets", "images", folder);
+    if (fs.existsSync(photoDir)) copyDir(photoDir, path.join(outDir, "images", folder));
+  }
   const houseAdsImages = path.join(ROOT, "assets", "images", "house-ads");
   if (fs.existsSync(houseAdsImages)) copyDir(houseAdsImages, path.join(outDir, "images", "house-ads"));
   for (const name of ["og.svg", "wordmark-compact-on-dark.svg", "wordmark-compact-on-light.svg"]) {

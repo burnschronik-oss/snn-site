@@ -39,5 +39,20 @@
         "Taste, add a pinch more salt if you like, and serve it in one shared bowl, labeled, away from anyone under 21. Go slow. Edibles take their time."
       ]
     }
-  ]
+  ],
+  "image": {
+    "image": "images/recipes/salted-maple-popcorn.webp",
+    "alt": "A close-up of glossy caramel-coated popcorn in a pile.",
+    "width": 1600,
+    "height": 900,
+    "caption": "Representative photo, not from this recipe: caramel popcorn, close up.",
+    "representative": true,
+    "credit": {
+      "author": "Capvideo",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Popcorn_Confection.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  }
 }

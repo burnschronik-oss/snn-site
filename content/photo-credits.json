@@ -698,6 +698,84 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
       "originalDimensions": "3388x2268",
       "checked": "2026-12-09"
+    },
+    {
+      "article": "content/editions/*.json (munchies place: Pink's Hot Dogs)",
+      "slug": "pinks-hot-dogs",
+      "file": "assets/images/munchies/pinks-hot-dogs.webp",
+      "commonsFile": "File:Pink's Hot Dogs (Los Angeles) July 2023.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pink's_Hot_Dogs_(Los_Angeles)_July_2023.jpg",
+      "author": "Benoît Prieur",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalDimensions": "2062x1848",
+      "checked": "2026-12-09",
+      "kind": "venue exterior (real venue)"
+    },
+    {
+      "article": "content/editions/*.json (munchies place: Philippe the Original)",
+      "slug": "philippe-the-original",
+      "file": "assets/images/munchies/philippe-the-original.webp",
+      "commonsFile": "File:120207-LA-Philippes.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:120207-LA-Philippes.jpg",
+      "author": "Bobak Ha'Eri",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "originalDimensions": "2224x2332",
+      "checked": "2026-12-09",
+      "kind": "venue exterior (real venue)"
+    },
+    {
+      "article": "content/editions/*.json (munchies place: Randy's Donuts)",
+      "slug": "randys-donuts",
+      "file": "assets/images/munchies/randys-donuts.webp",
+      "commonsFile": "File:Randy's donuts1 edit1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Randy's_donuts1_edit1.jpg",
+      "author": "Carol M. Highsmith",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "originalDimensions": "3503x4330",
+      "checked": "2026-12-09",
+      "kind": "venue exterior (real venue, Inglewood)"
+    },
+    {
+      "article": "content/editions/*.json (munchies place: Tacos El Gordo, Chula Vista)",
+      "slug": "tacos-el-gordo-chula-vista",
+      "file": "assets/images/munchies/tacos-el-gordo-chula-vista.webp",
+      "commonsFile": "File:Tacos El Gordo Broadway.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tacos_El_Gordo_Broadway.jpg",
+      "author": "RightCowLeftCoast",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalDimensions": "5312x2988",
+      "checked": "2026-12-09",
+      "kind": "venue exterior (real venue, Broadway location)"
+    },
+    {
+      "article": "content/editions/*.json (munchies place: Old Town Pub & Grub)",
+      "slug": "old-town-pub-grub-onion-rings",
+      "file": "assets/images/munchies/old-town-pub-grub-onion-rings.webp",
+      "commonsFile": "File:Onion Rings in a glass bowl.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onion_Rings_in_a_glass_bowl.jpg",
+      "author": "Revital Salomon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalDimensions": "1500x1894",
+      "checked": "2026-12-09",
+      "kind": "representative (not from the venue)"
+    },
+    {
+      "article": "content/recipe-of-the-week.json",
+      "slug": "salted-maple-popcorn",
+      "file": "assets/images/recipes/salted-maple-popcorn.webp",
+      "commonsFile": "File:Popcorn Confection.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Popcorn_Confection.jpg",
+      "author": "Capvideo",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": "4032x3024",
+      "checked": "2026-12-09",
+      "kind": "representative (caramel popcorn, not this recipe)"
     }
   ]
 }

@@ -438,6 +438,21 @@
         "link": {
           "href": "https://www.oldtownpubtemecula.com/menu.html",
           "label": "See the menu \u2192"
+        },
+        "image": {
+          "image": "images/munchies/old-town-pub-grub-onion-rings.webp",
+          "alt": "A pile of golden beer-battered onion rings in a glass bowl lined with paper.",
+          "width": 1500,
+          "height": 1125,
+          "caption": "Representative photo, not from Old Town Pub & Grub: onion rings, one of the fried things on its menu.",
+          "representative": true,
+          "credit": {
+            "author": "Revital Salomon",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onion_Rings_in_a_glass_bowl.jpg",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
         }
       },
       {
@@ -449,6 +464,20 @@
         "link": {
           "href": "https://www.philippes.com/",
           "label": "philippes.com \u2192"
+        },
+        "image": {
+          "image": "images/munchies/philippe-the-original.webp",
+          "alt": "The cream-colored corner building of Philippe the Original in Chinatown, with its striped awning and blue-and-orange French Dipped Sandwiches signs under a clear sky.",
+          "width": 1600,
+          "height": 1200,
+          "caption": "Philippe the Original in Chinatown, photographed in December 2007.",
+          "credit": {
+            "author": "Bobak Ha'Eri",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:120207-LA-Philippes.jpg",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+          }
         }
       },
       {
@@ -460,6 +489,20 @@
         "link": {
           "href": "https://www.pinkshollywood.com/",
           "label": "pinkshollywood.com \u2192"
+        },
+        "image": {
+          "image": "images/munchies/pinks-hot-dogs.webp",
+          "alt": "The Pink's Hot Dogs stand on La Brea Avenue, with its hand-lettered Hot Dogs, Chili Dogs and Burgers signs above a red walk-up counter.",
+          "width": 1600,
+          "height": 1200,
+          "caption": "Pink's Hot Dogs on La Brea, photographed in July 2023.",
+          "credit": {
+            "author": "Beno\u00eet Prieur",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pink%27s_Hot_Dogs_(Los_Angeles)_July_2023.jpg",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
         }
       },
       {
@@ -471,6 +514,20 @@
         "link": {
           "href": "https://tacoselgordobc.com/",
           "label": "tacoselgordobc.com \u2192"
+        },
+        "image": {
+          "image": "images/munchies/tacos-el-gordo-chula-vista.webp",
+          "alt": "The lit Tacos El Gordo sign and red neon storefront lettering on Broadway in Chula Vista at night.",
+          "width": 1600,
+          "height": 1200,
+          "caption": "Tacos El Gordo on Broadway in Chula Vista, photographed in March 2018.",
+          "credit": {
+            "author": "RightCowLeftCoast",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tacos_El_Gordo_Broadway.jpg",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
         }
       }
     ],

@@ -230,7 +230,7 @@ December 2026 is Dirty Unicorn (F) by Dirty Bird Genetics, from the North Atlant
 
 The safety box is part of the template, not the file. Every recipe page says: adults 21+ only, where legal; potency varies and The Stoner Post can't tell you the dose; start with a small piece and wait at least 2 hours; label them and keep them from kids and pets; don't drive. Do not add a milligram dose or a medical claim. The build rejects a field that contains a dollar price or a milligram amount.
 
-Write the method in your own words. If you follow one published recipe closely, set `adaptedFrom` to `{ "href", "label" }` with a real `https` page. Leave `adaptedFrom` out when the recipe is not tied to one source. No image field. Do not hotlink a photo.
+Write the method in your own words. If you follow one published recipe closely, set `adaptedFrom` to `{ "href", "label" }` with a real `https` page. Leave `adaptedFrom` out when the recipe is not tied to one source. Add a licensed hero photo with the `image` field (see "Photos on the recipe and Munchies" below). Do not hotlink a photo.
 
 Fields:
 
@@ -244,10 +244,35 @@ Fields:
 - `parts[].ingredients`: list of strings, each with an amount
 - `parts[].steps`: list of strings, shown as a numbered list
 - `adaptedFrom.href` and `adaptedFrom.label`: optional
+- `image`: the hero photo. Every new recipe gets one. See "Photos on the recipe and Munchies"
 
 The first recipe is classic cannabis brownies: a cannabutter (decarb, gentle butter infuse, strain) and an 8-inch pan of brownies baked at 325°F.
 
 A **Print recipe** button on the card calls `window.print` after adding `is-printing-recipe` to the body. Print CSS then shows only that card: the title, each part's ingredients and steps, pan, bake time, and yield, the 21+ safety note, and the line "The Stoner Post, thestonerpost.com". The masthead, ticker, other sections, and the button itself stay off the paper. The class comes off after printing. The button is in the template, so it stays when the weekly JSON changes.
+
+### Photos on the recipe and Munchies
+
+Every new Recipe of the Week and every Munchies pick (`munchies.places[]`, and the Food Day `place` when we have a photo) gets a licensed photo with a credit. The `image` field is optional in the build, so a pick with no licensed photo still renders cleanly (no picture, just the text). Never fill the slot with a photo we don't have rights to.
+
+```json
+"image": {
+  "image": "images/munchies/<venue-slug>.webp",
+  "alt": "One plain sentence saying what the picture shows.",
+  "width": 1600,
+  "height": 1200,
+  "caption": "Pink's Hot Dogs on La Brea, photographed in July 2023.",
+  "representative": false,
+  "credit": { "author": "Name", "source": "Wikimedia Commons", "sourceUrl": "https://commons.wikimedia.org/wiki/File:...", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/" }
+}
+```
+
+- Sources: Wikimedia Commons (CC0, CC BY, CC BY-SA, public domain), Unsplash and Pexels under their licenses. Check the license on the file's own page the day you use it. Never use photos from a restaurant's site, Google Maps, Yelp, Instagram or a news outlet.
+- Prefer a Commons photo of the exact venue (exterior or interior). If there isn't one, use a licensed stock photo of the venue's signature food and set `"representative": true` with a caption that starts `Representative photo, not from <venue>`. The build fails if a representative photo has no such caption. A recipe photo that isn't of the exact dish does the same: `Representative photo, not from this recipe: ...`.
+- No cannabis-consumption or sales imagery, no identifiable people in focus, and no visible logos or brands except a venue's own exterior.
+- Munchies photos go in `assets/images/munchies/` (4:3, 1600x1200). Recipe photos go in `assets/images/recipes/` (16:9, 1600x900). WebP, under 250 KB, EXIF stripped. Keep the originals outside the repo (`/workspace/snn/photos-src/`). The build fails on a wrong path, a missing file, a file over 250 KB, empty alt text, or a missing credit.
+- The credit shows under the picture on the Munchies and Recipes pages as "Photo: author / source, license" with links (and "(cropped)" for CC BY and CC BY-SA). The home page teaser shows the same credit as plain text, since the whole card is one link.
+- Add a row to `content/photo-credits.json` for each new photo, the same as for article photos.
+- A venue appears in many edition files, so copy the same `image` block into each edition where the venue is listed (copying a prior edition file carries it along).
 
 ## Update Picture of the Week
 
