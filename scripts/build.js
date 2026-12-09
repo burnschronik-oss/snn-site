@@ -1758,6 +1758,7 @@ function withGameRail(articleHtml, prefix, seed) {
 // content/local-vibe.json   Local Vibe (homepage block + /local-vibe/); refreshed weekly; past events drop at build time
 //                           (the old /events/ URL is a redirect stub to /local-vibe/)
 // content/glass-deals.json  Glass & Head Shop Deals (homepage + /deals/); expiresOn drops a deal
+const VIBE_CATEGORIES = ["concert", "cannabis"];
 const VIBE_AREAS = ["Temecula", "Riverside County", "San Diego", "Orange County", "Los Angeles"];
 let EXTRAS = { brief: null, events: null, glass: null };
 
@@ -1800,7 +1801,9 @@ function loadExtras() {
     if (!Array.isArray(events.items)) fail(`${where}.items must be an array`);
     events.items.forEach((item, index) => {
       const at = `${where}.items[${index}]`;
-      only(item, ["name", "kind", "start", "end", "when", "venue", "city", "area", "hook", "price", "checked", "link"], at);
+      only(item, ["name", "kind", "category", "start", "end", "when", "venue", "city", "area", "hook", "price", "checked", "license", "link"], at);
+      if (item.category !== undefined && !VIBE_CATEGORIES.includes(item.category)) fail(`${at}.category must be one of: ${VIBE_CATEGORIES.join(", ")}`);
+      optionalStr(item, "license", at);
       ["name", "kind", "when", "venue", "city", "area", "hook"].forEach((key) => str(item, key, at));
       if (!VIBE_AREAS.includes(item.area)) fail(`${at}.area must be one of: ${VIBE_AREAS.join(", ")} (Local Vibe is SoCal only)`);
       parseIso(item.start, `${at}.start`);
@@ -1889,21 +1892,45 @@ function renderEventCard(item, fallbackChecked) {
   const price = item.price ? `<p class="ev-price">${esc(item.price)}</p>` : "";
   const checked = item.checked || fallbackChecked;
   const checkedLine = checked ? `<p class="ev-checked">Checked ${esc(formatLong(checked))}</p>` : "";
+  const categoryTag = item.category ? `<span class="vibe-cat vibe-cat-${esc(item.category)}">${item.category === "concert" ? "Concert" : "Cannabis event · 21+"}</span>` : "";
+  const licenseLine = item.license ? `<p class="ev-license">${esc(item.license)}</p>` : "";
   return `<article class="card event">
-        <span class="area">${esc(item.area)} · ${esc(item.kind)}</span>
+        ${categoryTag}<span class="area">${esc(item.area)} · ${esc(item.kind)}</span>
         <h3>${esc(item.name)}</h3>
         <p class="ev-when">${esc(item.when)}</p>
         <p class="addr">${esc(item.venue)}, ${esc(item.city)}</p>
         <p>${inline(item.hook)}</p>
-        ${price}${checkedLine}${extLink(item.link.href, item.link.label, "src")}
+        ${price}${licenseLine}${checkedLine}${extLink(item.link.href, item.link.label, "src")}
       </article>`;
+}
+
+// Homepage block: soonest first, but if the cap would hide a category (concert / cannabis), swap one of each in
+// for the last non-category picks, so the block always shows a mix when those events exist (Dec. 9, 2026).
+function homepageVibe(all, limit) {
+  const picked = all.slice(0, limit);
+  if (all.length <= limit) return picked;
+  for (const category of VIBE_CATEGORIES) {
+    if (!all.some((item) => item.category === category)) continue;
+    if (picked.some((item) => item.category === category)) continue;
+    const candidate = all.find((item) => item.category === category);
+    let dropAt = -1;
+    for (let i = picked.length - 1; i >= 0; i--) {
+      const c = picked[i].category;
+      // Don't drop the only representative of another category.
+      if (c && VIBE_CATEGORIES.includes(c) && picked.filter((item) => item.category === c).length === 1) continue;
+      dropAt = i;
+      break;
+    }
+    if (dropAt >= 0) picked[dropAt] = candidate;
+  }
+  return picked.sort((a, b) => (a.start < b.start ? -1 : a.start > b.start ? 1 : 0));
 }
 
 // Homepage block (limit) and the /local-vibe/ page (grouped, no limit). Same data: content/local-vibe.json.
 function renderEvents(prefix, { limit = 0, sectionId = "local-vibe" } = {}) {
   if (!EXTRAS.events) return "";
   const all = upcomingEvents();
-  const list = limit ? all.slice(0, limit) : all;
+  const list = limit ? homepageVibe(all, limit) : all;
   const updated = EXTRAS.events.updated;
   const seeAll = `<a class="see-all" href="${esc(prefix)}local-vibe/">See all ${all.length ? `${all.length} ` : ""}Local Vibe events</a>`;
   const body = list.length
@@ -1920,7 +1947,7 @@ function renderEvents(prefix, { limit = 0, sectionId = "local-vibe" } = {}) {
 
 function renderVibeGroup(id, heading, note, list, updated) {
   if (!list.length) return "";
-  return `<section class="vibe-group" aria-labelledby="h-${id}">
+  return `<section class="events vibe-group" aria-labelledby="h-${id}">
     <h3 id="h-${id}" class="vibe-h">${esc(heading)}</h3>
     <p class="vibe-note">${esc(note)}</p>
     <div class="grid3">

@@ -1,5 +1,5 @@
 {
-  "intro": "Music, theater, holiday and culture events across SoCal. We refresh the list every week. Each event is confirmed on the venue's or organizer's own page. Past events drop off automatically.",
+  "intro": "Concerts, music nights, cannabis events, theater, holiday and culture events across SoCal. We refresh the list every week. Each event is confirmed on the venue's or organizer's own page. Past events drop off automatically.",
   "checked": "Checked Dec. 9, 2026. Times and details can change, so confirm before you go. Age limits and rules are set by each venue.",
   "updated": "2026-12-09",
   "empty": "New events are coming soon. Organizers can send tips to tips@thestonerpost.com.",
@@ -48,7 +48,8 @@
         "href": "https://www.pechanga.com/entertain",
         "label": "Pechanga event listing →"
       },
-      "checked": "2026-12-09"
+      "checked": "2026-12-09",
+      "category": "concert"
     },
     {
       "name": "Festival of Lights at The Mission Inn",
@@ -114,6 +115,190 @@
         "href": "https://www.descansogardens.org/enchanted/",
         "label": "Descanso event page and tickets →"
       }
+    },
+    {
+      "name": "The String Cheese Incident: Just Keep Spinning Tour",
+      "kind": "Jam band",
+      "category": "concert",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "when": "Fri., Dec. 11 and Sat., Dec. 12, 7:15 p.m. (doors 6 p.m.)",
+      "venue": "The Sound, 2260 Jimmy Durante Blvd.",
+      "city": "Del Mar",
+      "area": "San Diego",
+      "hook": "Two nights of jam-band sprawl at the Del Mar Fairgrounds venue. The venue lists this show as all ages.",
+      "price": "General admission $60.50, reserved seating $126, per The Sound's event page.",
+      "link": {
+        "href": "https://bellyup.com/calendar/15018633/the-string-cheese-incident-just-keep-spinning-tour",
+        "label": "The Sound event page →"
+      },
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "KROQ Almost Acoustic Christmas",
+      "kind": "Rock",
+      "category": "concert",
+      "start": "2026-12-12",
+      "when": "Sat., Dec. 12, 4:30 p.m.",
+      "venue": "Kia Forum",
+      "city": "Inglewood",
+      "area": "Los Angeles",
+      "hook": "The 35th year of KROQ's holiday show, with Foo Fighters, Weezer, Sublime, Interpol and more on the bill, per KROQ.",
+      "link": {
+        "href": "https://thekiaforum.com/event/kroq-almost-acoustic-christmas-5/",
+        "label": "Kia Forum event page →"
+      },
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Pentatonix: Christmas in the City Tour",
+      "kind": "Holiday concert",
+      "category": "concert",
+      "start": "2026-12-22",
+      "when": "Tue., Dec. 22",
+      "venue": "Kia Forum",
+      "city": "Inglewood",
+      "area": "Los Angeles",
+      "hook": "The a cappella group's holiday tour stops in Inglewood three days before Christmas.",
+      "link": {
+        "href": "https://thekiaforum.com/event/pentatonix/",
+        "label": "Kia Forum event page →"
+      },
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Freestyle x Gigi De Lana",
+      "kind": "Music",
+      "category": "concert",
+      "start": "2026-12-19",
+      "when": "Sat., Dec. 19, 8 p.m.",
+      "venue": "Pechanga Theater, Pechanga Resort Casino",
+      "city": "Temecula",
+      "area": "Temecula",
+      "hook": "A Filipino music night close to home on the Pechanga Theater stage.",
+      "link": {
+        "href": "https://www.pechanga.com/entertain/freestyle-x-gigi-de-lana",
+        "label": "Pechanga event page →"
+      },
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Friday Night Live Music: Robert Rauch Band",
+      "kind": "Winery live music",
+      "category": "concert",
+      "start": "2026-12-11",
+      "when": "Fri., Dec. 11, 6 to 9 p.m.",
+      "venue": "Miramonte Winery",
+      "city": "Temecula",
+      "area": "Temecula",
+      "hook": "Free live music in Temecula wine country on a Friday night, per the Temecula Valley Winegrowers Association calendar.",
+      "price": "Free entry, per the Temecula Valley Winegrowers Association listing.",
+      "link": {
+        "href": "https://www.temeculawines.org/event/11/friday-night-live-music-12-11-2026/",
+        "label": "Temecula Valley Winegrowers event page →"
+      },
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "New Year's Eve Party: The Floozies",
+      "kind": "Funk",
+      "category": "concert",
+      "start": "2026-12-31",
+      "when": "Thu., Dec. 31, 9:30 p.m. (doors 8:30 p.m.)",
+      "venue": "Belly Up",
+      "city": "Solana Beach",
+      "area": "San Diego",
+      "hook": "A funk party to count down to 2027, with Kaipora and Bray Radbury opening, per Belly Up.",
+      "link": {
+        "href": "https://bellyup.com/nye-the-floozies/",
+        "label": "Belly Up event page →"
+      },
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Totally Tubular Festival",
+      "kind": "'80s new wave",
+      "category": "concert",
+      "start": "2027-01-02",
+      "when": "Sat., Jan. 2, 2027, 6 p.m.",
+      "venue": "Pala Events Center, Pala Casino Spa Resort",
+      "city": "Pala",
+      "area": "San Diego",
+      "hook": "An '80s new wave lineup: A Flock of Seagulls, Men Without Hats, The Motels, Bow Wow Wow, Animotion and Tommy Tutone, per Pala.",
+      "price": "Tickets $58 to $98, per Pala's event page.",
+      "link": {
+        "href": "https://www.palacasino.com/concert/totally-tubular-festival/",
+        "label": "Pala event page →"
+      },
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Artist Meet & Greet",
+      "kind": "Cannabis lounge · Art",
+      "category": "cannabis",
+      "start": "2026-12-11",
+      "when": "Fri., Dec. 11, 6 to 9 p.m.",
+      "venue": "The Artist Tree, Cannabis Lounge, 8625 Santa Monica Blvd.",
+      "city": "West Hollywood",
+      "area": "Los Angeles",
+      "hook": "Meet local artists and see their work at The Artist Tree's West Hollywood lounge. The event is free and 21+.",
+      "license": "Hosted at a DCC-licensed retailer (C10-0000643-LIC, Active) listed as a consumption lounge.",
+      "link": {
+        "href": "https://www.theartisttree.com/event/artist-meet-greet/",
+        "label": "The Artist Tree event page →"
+      },
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Frosted & Toasted: Gingerbread Decorating Party",
+      "kind": "Cannabis lounge · Holiday",
+      "category": "cannabis",
+      "start": "2026-12-12",
+      "when": "Sat., Dec. 12, 4 to 6 p.m.",
+      "venue": "The Artist Tree Hawthorne Lounge, 4756 W. Imperial Hwy.",
+      "city": "Hawthorne",
+      "area": "Los Angeles",
+      "hook": "A gingerbread decorating party hosted by Amber Dorsey at The Artist Tree's Hawthorne lounge. 21+, and space is limited.",
+      "license": "Hosted at a DCC-licensed retailer (C10-0001469-LIC, Active) listed as a consumption lounge.",
+      "link": {
+        "href": "https://www.theartisttree.com/event/frosted-toasted-gingerbread-decorating-party-with-amber-dorsey/",
+        "label": "The Artist Tree event page →"
+      },
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Fireside Sessions: Live Tribute to The Miseducation of Lauryn Hill",
+      "kind": "Cannabis lounge · Live music",
+      "category": "cannabis",
+      "start": "2026-12-11",
+      "when": "Fri., Dec. 11, 8 p.m.",
+      "venue": "Sessions by the Bay, 700 Bay Marina Dr.",
+      "city": "National City",
+      "area": "San Diego",
+      "hook": "Solo Pearl performs a live tribute to Lauryn Hill's album at Sessions by the Bay, a 21+ consumption lounge in the South Bay.",
+      "license": "Hosted at a DCC-licensed retailer (C10-0001553-LIC, Active) listed as a consumption lounge.",
+      "link": {
+        "href": "https://sessionsbythebay.com/events",
+        "label": "Sessions by the Bay events calendar →"
+      },
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Holiday Slow Jams Live: Divina",
+      "kind": "Cannabis lounge · Live music",
+      "category": "cannabis",
+      "start": "2026-12-17",
+      "when": "Thu., Dec. 17, 7 p.m.",
+      "venue": "Sessions by the Bay, 700 Bay Marina Dr.",
+      "city": "National City",
+      "area": "San Diego",
+      "hook": "Divina plays holiday slow jams live at Sessions by the Bay, a 21+ consumption lounge in the South Bay.",
+      "license": "Hosted at a DCC-licensed retailer (C10-0001553-LIC, Active) listed as a consumption lounge.",
+      "link": {
+        "href": "https://sessionsbythebay.com/events",
+        "label": "Sessions by the Bay events calendar →"
+      },
+      "checked": "2026-12-09"
     }
   ]
 }
