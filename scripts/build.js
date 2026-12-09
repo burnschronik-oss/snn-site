@@ -4101,6 +4101,39 @@ function assertLocalRefs(outDir, file, text) {
   }
 }
 
+// House style self-test: proves the lint fails a file with a banned phrase and passes a clean one, whatever the
+// date, and that one em dash is allowed while two are not. Uses temp folders only; content/ is not touched.
+function houseStyleSelfTest() {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "sp-style-"));
+  const write = (name, obj) => {
+    fs.mkdirSync(path.join(dir, "stories"), { recursive: true });
+    fs.writeFileSync(path.join(dir, "stories", name), JSON.stringify(obj, null, 2));
+  };
+  const expect = (label, shouldFail, needle) => {
+    const problems = houseStyleProblems(dir);
+    if (shouldFail && !problems.length) fail(`self-test: house style lint passed ${label}, which should fail`);
+    if (shouldFail && needle && !problems.some((p) => p.includes(needle))) {
+      fail(`self-test: house style lint failed ${label} but did not name "${needle}": ${problems.join("; ")}`);
+    }
+    if (!shouldFail && problems.length) fail(`self-test: house style lint failed ${label}, which should pass: ${problems.join("; ")}`);
+    fs.rmSync(path.join(dir, "stories"), { recursive: true, force: true });
+  };
+  try {
+    write("2026-12-10-new.json", { date: "2026-12-10", body: "A new story.\n\nWhy it matters: readers want context." });
+    expect("a new file (Dec. 10) with 'Why it matters:'", true, "Why it matters");
+    write("2026-12-03-old.json", { date: "2026-12-03", body: "An older story.\n\nWhy it matters: readers want context." });
+    expect("an older file (Dec. 3) with 'Why it matters:'", true, "Why it matters");
+    write("2026-12-10-clean.json", { date: "2026-12-10", title: "What You Need to Know Today", body: "Clean copy, one aside \u2014 only one." });
+    expect("a clean file with the brief's title and one em dash", false);
+    write("2026-12-10-dashes.json", { date: "2026-12-10", body: ["First \u2014 aside.", "Second \u2014 aside."] });
+    expect("a file with two em dashes", true, "em dashes");
+    write("2026-12-10-bottom.json", { date: "2026-12-10", body: [{ type: "h2", html: "The bottom line" }] });
+    expect("a column heading 'The bottom line'", true, "Bottom line");
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+}
+
 function selfTest(editions, potw, strain, recipe, culture, grow, stories, reviews = []) {
   // The fixture is issue 1 (2026-12-02); later editions must not replace it.
   const base = editions.find((e) => e.date === "2026-12-02") || editions[editions.length - 1];
@@ -4138,6 +4171,7 @@ function selfTest(editions, potw, strain, recipe, culture, grow, stories, review
     if (!home.includes("Self-test headline for December 3")) fail("self-test: homepage was not the newer edition");
     const archive = fs.readFileSync(path.join(out, "archive", "index.html"), "utf8");
     if (!archive.includes("2026-12-03") || !archive.includes("2026-12-02")) fail("self-test: archive list is incomplete");
+    houseStyleSelfTest();
     const older = fs.readFileSync(path.join(out, "editions", "2026-12-02", "index.html"), "utf8");
     if (!older.includes(">Archive<")) fail("self-test: older edition is missing Archive");
     if (!older.includes("Hemp Farmers to Congress")) fail("self-test: older edition lost its story");
@@ -4187,7 +4221,94 @@ function writeRedirectStubs(outDir, showArchive) {
   }
 }
 
+// House style lint (Sean, Dec. 9, 2026): "take 'Why it matters:' phrasing out of all future articles. That is a key
+// indicator of AI written content." / "same with anything else that indicates or points toward ai." Sean approved
+// scrubbing the existing published content at 1:29 PM PT on Dec. 9, 2026, so the lint covers every content file,
+// whatever its date. See "House style: sound human" in README.md.
+const STYLE_BANNED = [
+  ["Why it matters", /\bwhy it matters\b/i],
+  ["Bottom line", /\bbottom line\b/i],
+  ["Key takeaways", /\bkey takeaways?\b/i],
+  ["The takeaway:", /\bthe takeaway\s*:/i],
+  ["What's next: (as a label)", /(^|[\n.!?"”])\s*what['’]s next\s*:/i],
+  ["Here's what you need to know", /\bhere['’]s what you need to know\b/i],
+  ["TL;DR", /\btl;?\s?dr\b/i],
+  ["It's worth noting", /\bworth noting\b/i],
+  ["It's important to note", /\bimportant to note\b/i],
+  ["delve", /\bdelv(e|es|ed|ing)\b/i],
+  ["dive in / dive into", /\bdiv(e|es|ed|ing) in(to)?\b/i],
+  ["let's unpack", /\blet['’]?s unpack\b/i],
+  ["navigate the (complex) landscape", /\bnavigat\w*\s+(through\s+)?the\s+(\w+\s+)?landscape\b/i],
+  ["in today's fast-paced", /\bin today['’]s fast[- ]paced\b/i],
+  ["in a world where", /\bin a world where\b/i],
+  ["ever-evolving", /\bever[- ]evolving\b/i],
+  ["game-changer", /\bgame[- ]?changer\b/i],
+  ["a testament to", /\btestament to\b/i],
+  ["tapestry", /\btapestr(y|ies)\b/i],
+  ["plays a pivotal role", /\bpivotal role\b/i],
+  ["underscores the importance", /\bunderscor\w*\s+the importance\b/i],
+  ["at the end of the day", /\bat the end of the day\b/i],
+  ["in conclusion", /\bin conclusion\b/i],
+  ["only time will tell", /\bonly time will tell\b/i],
+  ["buckle up", /\bbuckle up\b/i],
+  ["stay tuned", /\bstay tuned\b/i],
+  ["It's not just X, it's Y", /\bnot just\b[^.!?\n]{0,120}?,\s*(it['’]s|it is|they['’]re|they are)\b/i],
+  ["not only X but also Y", /\bnot only\b[^.!?\n]{0,120}?\bbut (also\b)?/i],
+];
+const STYLE_EM_DASH_LIMIT = 1;
+
+function styleStrings(value, out) {
+  if (typeof value === "string") out.push(value);
+  else if (Array.isArray(value)) value.forEach((v) => styleStrings(v, out));
+  else if (value && typeof value === "object") Object.values(value).forEach((v) => styleStrings(v, out));
+  return out;
+}
+
+function styleContentFiles(contentDir) {
+  const files = [];
+  const walk = (dir) => {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) walk(full);
+      else if (entry.isFile() && entry.name.endsWith(".json")) files.push(full);
+    }
+  };
+  if (fs.existsSync(contentDir)) walk(contentDir);
+  return files;
+}
+
+// Returns a list of problems (empty when the content passes). Pure, so the self-test can point it at a temp folder.
+function houseStyleProblems(contentDir) {
+  const problems = [];
+  for (const file of styleContentFiles(contentDir)) {
+    const rel = (file.startsWith(ROOT + path.sep) ? path.relative(ROOT, file) : path.relative(contentDir, file)).split(path.sep).join("/");
+    let data;
+    try {
+      data = JSON.parse(fs.readFileSync(file, "utf8"));
+    } catch (err) {
+      continue; // the normal loaders report invalid JSON
+    }
+    const strings = styleStrings(data, []);
+    for (const s of strings) {
+      for (const [name, re] of STYLE_BANNED) {
+        if (re.test(s)) problems.push(`${rel}: banned phrase "${name}" (house style: sound human, see README)`);
+      }
+    }
+    const dashes = strings.reduce((n, s) => n + (s.match(/\u2014|&mdash;|&#8212;|&#x2014;/gi) || []).length, 0);
+    if (dashes > STYLE_EM_DASH_LIMIT) {
+      problems.push(`${rel}: ${dashes} em dashes; house style allows at most ${STYLE_EM_DASH_LIMIT} per piece`);
+    }
+  }
+  return problems;
+}
+
+function lintHouseStyle(contentDir = path.join(ROOT, "content")) {
+  const problems = houseStyleProblems(contentDir);
+  if (problems.length) fail(`House style lint failed:\n  ${problems.join("\n  ")}`);
+}
+
 function main() {
+  lintHouseStyle();
   loadSite();
   loadExtras();
   const editions = loadEditions();

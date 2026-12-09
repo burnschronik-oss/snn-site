@@ -172,6 +172,35 @@ A gap card, for a region you checked and could not verify, sets `"type": "gap"` 
 
 In prose fields (`headline`, `body`, `what`, `details`, `caveat`, `expires`, `license`, food and place notes, munchies and picks prose, and the picture caption), wrap a phrase in single asterisks for italics: `*Jimmy Kimmel Live*`. Do not put HTML in any field. Write an ampersand as `&`. The build escapes it.
 
+## House style: sound human
+
+Sean, Dec. 9, 2026: "take 'Why it matters:' phrasing out of all future articles. That is a key indicator of AI written content." / "same with anything else that indicates or points toward ai." At 1:29 PM PT the same day, Sean approved scrubbing the existing published content too. Every piece we write, daily or weekly, news or column, follows this section.
+
+Write like a person in a newsroom. Say the thing, then move on. If a sentence tells the reader how to feel about the news, or labels the paragraph for them, cut the label and let the facts carry it.
+
+**Banned labeled lead-ins** (never start a paragraph or heading with these):
+- "Why it matters:" (and variants such as "Why it matters (lightly):")
+- "The bottom line:" / "Bottom line:"
+- "Key takeaways"
+- "The takeaway:"
+- "What's next:" used as a label
+- "Here's what you need to know"
+- "TL;DR"
+
+**Banned stock phrases:** "It's worth noting", "It's important to note", "delve", "dive in" / "dive into", "let's unpack", "navigate the (complex) landscape", "in today's fast-paced", "in a world where", "ever-evolving", "game-changer", "a testament to", "tapestry" / "rich tapestry", "plays a pivotal role", "underscores the importance", "at the end of the day", "in conclusion", "only time will tell", "buckle up", "stay tuned".
+
+**Structure to avoid:**
+- "It's not just X, it's Y" and "not only X but also Y" constructions.
+- Tidy three-item lists everywhere.
+- Heavy em-dash use. Prefer commas or periods, and use at most one em dash per piece.
+- Closing moral summaries that wrap the story up with a lesson.
+
+**Not banned:** the daily brief's section title "What You Need to Know Today" (Sean named it). A proper name that happens to contain a listed word, such as Rhode Island's "Cannabis Market Landscape" dashboard, is fine; quote it as the name.
+
+**Instead:** fold the context into the story as a normal sentence or paragraph. For example, "Why it matters: New York's market has passed $4 billion in legal sales" becomes "New York's market has passed $4 billion in legal sales".
+
+**Build lint:** `node scripts/build.js` and `--self-test` scan every JSON file under `content/` (stories, editions, culture, grow, reviews and the daily modules, drafts included), whatever its date. The build fails if a file contains one of the banned phrases above (case-insensitive) or has more than one em dash. The self-test proves a file with "Why it matters:" fails and a clean file passes. Rewrite the copy; don't work around the lint.
+
 ## Daily brief, Local Vibe and Glass Deals
 
 These three homepage modules live in their own files, not in the edition, so they can be refreshed on their own. `node scripts/build.js` validates all three. Delete a file and its module disappears.
