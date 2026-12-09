@@ -3775,7 +3775,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     fail("/strains/ is missing og:image width or height");
   }
   if (!fs.existsSync(path.join(outDir, strainsOg))) fail("Strain OG image was not copied into the site");
-  const seedShop = /northatlanticseed\.com|dutch-passion\.(?:us|com)|seedsman\.com|ilovegrowingmarijuana\.com|trueleafmarket\.com|multiversebeans\.com|thcfarmer\.com/i;
+  const seedShop = /northatlanticseed\.com|dutch-passion\.(?:us|com)|seedsman\.com|ilovegrowingmarijuana\.com|trueleafmarket\.com|multiversebeans\.com|thcfarmer\.com|XgrowweedeasyX|edrosenthal\.com/i;
   for (const file of walk(outDir).filter((item) => item.endsWith(".html") || item.endsWith(".xml"))) {
     const published = fs.readFileSync(file, "utf8");
     if (published.includes("Stoner News Network")) fail(`${path.relative(outDir, file)} still contains Stoner News Network`);
