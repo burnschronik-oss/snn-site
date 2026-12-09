@@ -19,7 +19,8 @@
   ],
   "body": [
     "When I look at a seed pack, or at a cross listed on a jar, the letters are the part most people skim. They shouldn't. They're the family tree in shorthand. Dutch Passion's published listing for its Fruit Bomb Punch (viewed Dec. 8, 2026) gives the cross as “Erdbeer IBL x (Tangie x Cherry Pie) BX1 x Sugar Bomb Punch.” One line, two breeding labels: IBL and BX1. By the end of this piece you'll be able to read it.",
-    "House rules first. This is for adults 21+, it's about genetics and labels, not a grow guide, and we don't link to places that sell seeds. Federal rules on cannabis seeds are in motion this month, so check current law before you do anything with a seed ([our earlier coverage is here](https://thestonerpost.com/news/2026/12/04/cannabis-seeds-dec-11/)). The Stoner Post™ is here to help you read the label, not sell you the pack.",
+    "House rules first. This is for adults 21+, it's about genetics and labels, not a grow guide, and we don't link to places that sell seeds. Since Dec. 11, 2026, federal law no longer treats viable seeds from cannabis plants above 0.3% total THC as hemp, so they may be treated as marijuana under federal law ([our Dec. 4 story explains the change](https://thestonerpost.com/news/2026/12/04/cannabis-seeds-dec-11/)). The Stoner Post™ is here to help you read the label, not sell you the pack.",
+    "Note: Dutch Passion sent The Stoner Post™ seeds free for review for a separate feature, our January 2027 Strain of the Month. We weren't paid, and this explainer uses their published cross only as a labeling example.",
     {
       "type": "h2",
       "html": "Start with the family tree: P, F1, F2"
@@ -40,22 +41,22 @@
       "html": "The catch: most cannabis parents aren't pure"
     },
     "Textbook F1 uniformity assumes true-breeding parents. Most cannabis parents aren't. Cannabis is mostly dioecious (separate male and female plants) and wind-pollinated, so it naturally outcrosses and holds a lot of genetic variation. A [Nature pangenome paper](https://www.nature.com/articles/s41586-025-09065-0) put SNP-based heterozygosity at 1% to 2.5%, “consistent with a predominantly outcrossing behaviour.” A [2025 genome study](https://doi.org/10.3390/ijms26031165) adds that dioecious, outcrossing cannabis keeps high heterozygosity and genetic load, so selfing it can cause inbreeding depression.",
-    "Translation: cross two mixed-gene hybrids and the pack can say F1 while the seeds already vary like an F2. That's the mixed-parents panel above. Crosses of hybrid parents get a name, polyhybrid. One community breeding guide says [most cannabis seed sold today is that kind, labeled F1 anyway](https://www.thcfarmer.com/learn/what-are-the-different-types-of-crosses.326/). We couldn't verify that share, but the biology explains why it would be common.",
+    "Translation: cross two mixed-gene hybrids and the pack can say F1 while the seeds already vary like an F2. That's the mixed-parents panel above. Crosses of hybrid parents get a name, polyhybrid. A pack like that can say F1 even though the seeds already vary.",
     "Real F1 hybrids take work. A Southern Cross University team ran up to six rounds of single-seed descent in about 18 months to build inbred parents, then made five F1 hybrids. They were [more uniform than the original or inbred lines](https://www.eurekalert.org/news-releases/1133535) and more vigorous than their inbred parents, with seed yield up 3.9% to 155% over the parents' average. That's hybrid vigor, or heterosis. The authors call it a proof of concept, not a finished product.",
     "So read “F1” carefully. It tells you where a plant sits in a cross's family tree. It doesn't tell you how alike the plants will be. For that, ask what the parents were.",
     {
       "type": "h2",
       "html": "IBL: a line, not a number"
     },
-    "IBL is an inbred line: a family bred among close relatives, or by selfing, with selection every round, until it grows out uniform for the traits the breeder picked. The label carries no generation count. “Stable” just means it breeds close to true for those traits. One community guide says members [most often call a sibling line stable around F5](https://www.thcfarmer.com/learn/cannabis-breeding-what-is-an-f1-f2-and-ibl.319/), with answers from F3 to F8, and that a grow-out of 30 plants with no off-types beats any number. In other words, stable is a practical claim, not a certification.",
+    "IBL is an inbred line: a family bred among close relatives, or by selfing, with selection every round, until it grows out uniform for the traits the breeder picked. The label carries no generation count. “Stable” just means it breeds close to true for those traits. Growers in the THCFarmer community guide (updated Nov. 5, 2026) most often call a sibling line stable around F5, with answers from F3 to F8, and say a grow-out of 30 plants with no off-types beats any number. In other words, stable is a practical claim, not a certification.",
     "Inbreeding has a price. In a [2024 University of Connecticut study](https://journals.ashs.org/view/journals/hortsci/59/12/article-p1795.xml), plants from one cultivar's fourth selfed generation came out uniformly diminutive, likely from inbreeding depression. Inbreed too long and plants can suffer, which is why the F1 of two unrelated inbred lines is such a prize.",
     {
       "type": "h2",
       "html": "S1: one plant selfed, and where feminized seed fits"
     },
-    "S1 is the first selfed generation: both sets of genes come from the same plant. Cannabis usually comes in two sexes, females (XX) and males (XY), so a female can't self on her own. Breeders get her to make pollen with a silver-based treatment such as silver thiosulfate, which researchers have shown [produces male flowers on genetically female hemp plants, and female seed](https://journals.ashs.org/downloadpdf/view/journals/horttech/28/6/article-p743.pdf). That's all I'll say about the how. This isn't a manual.",
+    "S1 is the first selfed generation: both sets of genes come from the same plant. Cannabis usually comes in two sexes, females (XX) and males (XY), so a female can't self on her own. Breeders get her to make pollen with a silver-based treatment such as silver thiosulfate, which researchers have shown [produces male flowers on female hemp plants](https://journals.ashs.org/downloadpdf/view/journals/horttech/28/6/article-p743.pdf). That's all I'll say about the how. This isn't a manual.",
     "Feminized seed is made when that pollen goes onto a female. [Put it on a different female](https://doi.org/10.3390/horticulturae11111286) and you get a feminized cross. Put it on the same plant and you get an S1. So S1 is one route to feminized seed, not a synonym for it.",
-    "Is S1 seed a clone of mom? No. Every gene comes from her, but they get reshuffled. If she's mixed for a trait, her S1s can split. The same community guide lists selfing as a cross that [splits where the parent is mixed](https://www.thcfarmer.com/learn/what-are-the-different-types-of-crosses.326/).",
+    "Is S1 seed a clone of mom? No. Every gene comes from her, but they get reshuffled. If she's mixed for a trait, her S1s can split. The same guide lists selfing as a cross that splits where the parent is mixed.",
     {
       "type": "h2",
       "html": "BX: back toward a parent"
@@ -69,7 +70,7 @@
       "width": 1600,
       "height": 1100
     },
-    "Back to our hook. Dutch Passion's listing says the line began with a Swiss Erdbeer inbred line, that an Erdbeer plant was accidentally pollinated by a nearby Tangie x Cherry Pie clone, and that a standout offspring was backcrossed to the original Erdbeer IBL before the final cross to the breeder's Sugar Bomb Punch. That appears to be what the BX1 in the label points to. It's the breeder's account, and we can't verify the breeding history ourselves.",
+    "Back to our hook. Dutch Passion's listing says the Fruit Bomb line began with a Swiss Erdbeer inbred line, and that an Erdbeer plant was accidentally pollinated by a nearby Tangie x Cherry Pie clone. It says that discovery was then crossed with a fruity \"headbanger\" phenotype, and that one standout plant from that cross, \"the first true Fruit Bomb,\" was backcrossed to the original Erdbeer IBL before the final cross to the breeder's Sugar Bomb Punch. The BX1 in the label appears to point to that backcross, though the label itself doesn't say. It's the breeder's account, and we can't verify the breeding history ourselves.",
     {
       "type": "h2",
       "html": "Genotype, phenotype and the pheno hunt"
@@ -164,15 +165,8 @@
       "url": "https://researchportal.helsinki.fi/en/publications/the-effect-of-light-spectrum-on-the-morphology-and-cannabinoid-co/"
     },
     {
-      "title": "Cannabis Breeding - What is an F1, F2, and IBL? (community guide, updated Nov. 5, 2026)",
+      "title": "Cannabis Breeding - What is an F1, F2, and IBL? (community guide; not linked, per our no-seed-seller-links rule)",
       "outlet": "THCFarmer",
-      "url": "https://www.thcfarmer.com/learn/cannabis-breeding-what-is-an-f1-f2-and-ibl.319/",
-      "date": "2026-11-05"
-    },
-    {
-      "title": "What are the different types of crosses? (community guide, updated Nov. 5, 2026)",
-      "outlet": "THCFarmer",
-      "url": "https://www.thcfarmer.com/learn/what-are-the-different-types-of-crosses.326/",
       "date": "2026-11-05"
     },
     {
