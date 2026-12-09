@@ -1,4 +1,4 @@
-# Source notes: "Ready to Chop? Check the Trichomes, Not the Calendar" (culture column, dated Wed. Dec. 9, 2026)
+# Source notes: "Ready to Chop? Check the Trichomes, Not the Calendar" (Grow column, moved from Culture Dec. 9, 2026; dated Wed. Dec. 9, 2026)
 
 Researched Dec. 8, 2026 with live web search and page fetches. Dates are the source's own publish, online or issue date unless noted. Branch: preview/harvest-trichomes. Not merged (Legal review first). Byline "Sean". Photos by Sean (own work, credited "Photo: Sean / The Stoner Post"); originals in /workspace/snn/harvest-photos/.
 

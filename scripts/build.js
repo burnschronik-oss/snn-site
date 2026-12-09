@@ -3509,6 +3509,8 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
     fs.writeFileSync(path.join(dir, "index.html"), renderArchivePage(editions, { prefix: "../" }));
   }
 
+  writeRedirectStubs(outDir, showArchive);
+
   copyDir(path.join(ROOT, "assets", "css"), path.join(outDir, "css"));
   copyFonts(path.join(outDir, "fonts"));
   const imageDest = path.join(outDir, potw.image);
@@ -3720,6 +3722,13 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     if (!eventsStub.includes(`rel="canonical" href="${ORIGIN}/local-vibe/"`) || !eventsStub.includes('http-equiv="refresh"') || !eventsStub.includes("../local-vibe/") || !eventsStub.includes("location.replace")) fail("/events/ redirect stub to /local-vibe/ is incomplete");
     if (!sitemap.includes(`${ORIGIN}/local-vibe/`)) fail("sitemap.xml is missing /local-vibe/");
     if (sitemap.includes(`${ORIGIN}/events/`)) fail("sitemap.xml should not list the redirected /events/ URL");
+    for (const r of REDIRECTS) {
+      const stubPath = path.join(outDir, r.from.replace(/^\/|\/$/g, ""), "index.html");
+      const stub = fs.existsSync(stubPath) ? fs.readFileSync(stubPath, "utf8") : "";
+      if (!stub.includes(`rel="canonical" href="${ORIGIN}${r.to}"`) || !stub.includes('http-equiv="refresh"') || !stub.includes("location.replace")) fail(`Redirect stub ${r.from} -> ${r.to} is incomplete`);
+      if (sitemap.includes(`${ORIGIN}${r.from}`)) fail(`sitemap.xml should not list the redirected URL ${r.from}`);
+      if (!sitemap.includes(`${ORIGIN}${r.to}`)) fail(`sitemap.xml is missing ${r.to}`);
+    }
   }
   if (EXTRAS.glass) {
     if (!home.includes('id="h-glass-deals"')) fail("homepage is missing Glass & Head Shop Deals");
@@ -4071,6 +4080,44 @@ function selfTest(editions, potw, strain, recipe, culture, grow, stories, review
   } finally {
     fs.rmSync(out, { recursive: true, force: true });
     fs.rmSync(outOne, { recursive: true, force: true });
+  }
+}
+
+// Moved pages (Dec. 9, 2026). Each old URL gets a redirect stub, generated on every build: a canonical link to the
+// new URL, a meta refresh and a JavaScript location.replace (same pattern as /events/ and /lifestyle/). GitHub Pages
+// cannot send server 301s. No noindex: the self-test forbids noindex on every page, and Google treats a refresh of
+// 0 seconds plus a canonical to the new URL as a permanent redirect.
+const REDIRECTS = [
+  {
+    from: "/culture/when-to-harvest-check-the-trichomes/",
+    to: "/grow/when-to-harvest-check-the-trichomes/",
+    title: "Ready to Chop? Check the Trichomes, Not the Calendar · The Stoner Post Grow",
+    label: "This article",
+    section: "Grow",
+  },
+];
+
+function writeRedirectStubs(outDir, showArchive) {
+  for (const r of REDIRECTS) {
+    const fromDir = path.join(outDir, r.from.replace(/^\/|\/$/g, ""));
+    if (fs.existsSync(path.join(fromDir, "index.html"))) fail(`Redirect stub ${r.from} would overwrite an existing page`);
+    const target = path.join(outDir, r.to.replace(/^\/|\/$/g, ""), "index.html");
+    if (!fs.existsSync(target)) fail(`Redirect ${r.from} points to ${r.to}, which the build did not write`);
+    const depth = r.from.split("/").filter(Boolean).length;
+    const rel = "../".repeat(depth) + r.to.replace(/^\//, "");
+    fs.mkdirSync(fromDir, { recursive: true });
+    fs.writeFileSync(path.join(fromDir, "index.html"), pageShell(
+      r.title,
+      `${r.label} now lives in ${r.section} at ${r.to}.`,
+      r.to,
+      "../".repeat(depth),
+      `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>${esc(r.section)}</h2><p>${esc(r.label)} now lives in ${esc(r.section)}. It moved to <a href="${esc(rel)}">${esc(r.to)}</a>.</p></div></section></main>`,
+      showArchive,
+      undefined,
+      undefined,
+      undefined,
+      rel,
+    ));
   }
 }
 
