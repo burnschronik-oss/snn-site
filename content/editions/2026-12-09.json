@@ -1,0 +1,477 @@
+{
+  "date": "2026-12-09",
+  "issue": 7,
+  "weekday": "Wednesday",
+  "dateDisplay": "December 9, 2026",
+  "dateShort": "Wed., Dec. 9, 2026",
+  "location": "Temecula, CA",
+  "ticker": [
+    {
+      "text": "New: Both chambers' funding bills skip hemp. Friday's ban is now the default",
+      "link": "#hemp-delay-left-out-of-both-funding-bills"
+    },
+    {
+      "text": "Feature: What California's illegal-weed seizure numbers really tell you",
+      "link": "https://thestonerpost.com/culture/california-illegal-cannabis-seizures-by-the-numbers/"
+    },
+    {
+      "text": "Our Take: Texas wants counties to vote on weed shops. California shows what comes next",
+      "link": "https://thestonerpost.com/culture/our-take-texas-county-vote-local-control/"
+    },
+    {
+      "text": "New: DoorDash pulls hemp gummies and drinks off its app",
+      "link": "#doordash-drops-hemp-products"
+    },
+    {
+      "text": "New: New York's governor wants to cut 43 cannabis license fees",
+      "link": "#new-york-cannabis-fee-cuts"
+    },
+    {
+      "text": "Grow Tips: Winter bug patrol for spider mites and fungus gnats",
+      "link": "https://thestonerpost.com/grow/winter-bug-patrol-spider-mites-fungus-gnats/"
+    },
+    {
+      "text": "Dec. 11: federal hemp redefinition takes effect for most products unless Congress acts",
+      "link": "https://www.congress.gov/119/plaws/publ103/PLAW-119publ103.htm"
+    }
+  ],
+  "topStories": {
+    "intro": "US cannabis news: policy, law, business, science and culture. Our summaries are original; every story links to its source.",
+    "lead": {
+      "id": "hemp-delay-left-out-of-both-funding-bills",
+      "category": "Federal law · Hemp",
+      "categoryClass": "fed",
+      "source": "The Hill / Marijuana Moment",
+      "published": "Dec. 8-9, 2026",
+      "headline": "Both Chambers' Funding Bills Skip Hemp. Friday's Ban Is Now the Default.",
+      "body": "House appropriators on Tuesday released a funding bill that would keep agencies open into March without any provision to delay or replace the federal hemp redefinition set to take effect Friday, Marijuana Moment reported. Stateline noted the 205-page House text makes no mention of hemp. Late Tuesday, Senate leaders released their own short-term funding text, and The Hill reported it also does not contain the hemp delay the White House had requested, over objections from several Republican senators and conservative groups. The Senate scheduled a first procedural vote for Wednesday morning, and the House was expected to take up its version Wednesday as well.\n\nWhy it matters: this is the first time both chambers' must-pass vehicles are on paper, and neither carries the hemp language that the industry, DoorDash and 42 House members asked for. Lawmakers can still amend a bill, so it isn't final until it passes. But the default has flipped: if nothing is added, most intoxicating hemp products lose federal legal status at the end of the week. California's licensed dispensaries sell under state cannabis law and are not part of this change.",
+      "link": {
+        "href": "https://thehill.com/homenews/senate/6267781-senate-releases-funding-cr/",
+        "label": "Read The Hill on the Senate bill →"
+      },
+      "also": {
+        "href": "https://www.marijuanamoment.net/house-funding-bill-would-not-delay-this-weeks-hemp-thc-product-ban-leaving-industrys-fate-to-senate/",
+        "label": "Marijuana Moment on the House bill",
+        "prefix": "also:"
+      }
+    },
+    "secondary": [
+      {
+        "id": "ca-illegal-cannabis-seizures",
+        "category": "California · Enforcement · Feature",
+        "categoryClass": "state",
+        "source": "The Stoner Post",
+        "published": "Feature, Dec. 9, 2026",
+        "headline": "Seized, Destroyed, \"Estimated\": What California's Illegal-Weed Numbers Really Tell You",
+        "body": "California's enforcement task force says it has seized or destroyed more than 896,000 pounds of illegal cannabis since 2022, valued at more than $1.47 billion. We ran the state's own quarterly numbers and found the dollar value works out to roughly $1,650 a pound, quarter after quarter and county after county. The Brea Police Department's estimate for this week's raid works out to nearly three times that.\n\nOur feature lays out the numbers in a table, shows which counties top the list, compares them with the legal market's tax receipts, and explains what to watch next.",
+        "link": {
+          "href": "https://thestonerpost.com/culture/california-illegal-cannabis-seizures-by-the-numbers/",
+          "label": "Read the full feature →"
+        }
+      },
+      {
+        "id": "our-take-texas-county-vote-local-control",
+        "category": "Opinion · Our Take · Legalization",
+        "categoryClass": "state",
+        "source": "The Stoner Post",
+        "published": "Opinion / Our Take, Dec. 9, 2026",
+        "headline": "Texas Wants to Let Counties Vote on Weed Shops. California Shows What Comes Next.",
+        "body": "Texas Sen. Carol Alvarado's SB 237 would let adults 21 and older possess up to 2.5 ounces and grow up to 12 plants, but licensed cannabis businesses could open only in counties whose voters approve them. Alvarado told KHOU she thinks the county vote could help win bipartisan support in a Senate that still has a Republican majority.\n\nOur take: it's a smart way to get a bill passed and a recipe for California's patchwork, where 56% of cities and counties allow no cannabis retail at all. Texas should write in what California didn't: a real path to legal access where local voters say no.",
+        "link": {
+          "href": "https://thestonerpost.com/culture/our-take-texas-county-vote-local-control/",
+          "label": "Read the opinion →"
+        }
+      }
+    ],
+    "more": [
+      {
+        "id": "doordash-drops-hemp-products",
+        "category": "Business · Hemp · Delivery",
+        "categoryClass": "biz",
+        "source": "Marijuana Moment",
+        "published": "Dec. 8, 2026",
+        "headline": "DoorDash Pulls Hemp Gummies and Drinks Off Its App Ahead of Friday",
+        "body": "DoorDash told retailers that as of Tuesday it \"can no longer support the category\" of consumable hemp-derived products, citing the federal ban scheduled for Friday, Marijuana Moment reported. Stores that sell only hemp products will have their accounts deactivated; others will have the items pulled from their menus. DoorDash said it can't review individual products, so even some items that stay federally legal will be removed, and that accounts \"will not be reactivated automatically\" if the rules change. Last month the company's policy arm flew hemp operators to Capitol Hill to lobby for regulation instead of a ban.\n\nWhy it matters: when a national platform with lawyers and lobbyists exits before the deadline, smaller retailers read it as a sign of how enforcement risk is being priced. Licensed California cannabis delivery is a separate, state-licensed system and is not covered by this decision.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/doordash-will-no-longer-allow-hemp-product-deliveries-through-its-platform-due-to-federal-ban/",
+          "label": "Read at Marijuana Moment →"
+        }
+      },
+      {
+        "id": "new-york-cannabis-fee-cuts",
+        "category": "State policy · New York",
+        "categoryClass": "state",
+        "source": "Marijuana Moment",
+        "published": "Dec. 9, 2026",
+        "headline": "New York's Governor Wants to Cut 43 Cannabis License Fees, Most of Them in Half",
+        "body": "Gov. Kathy Hochul (D) is proposing to cut 43 separate cannabis licensing fees for cultivators, processors, distributors and social and economic equity applicants, most by 50%, as part of a broader regulatory package, Marijuana Moment reported Wednesday. The plan would also let medical dispensary landlords notify the state by email instead of certified mail, allow online payment of renewal fees, replace notarized owner-removal letters with self-attestation or e-notarization, and permit electronic visitor logs. The Cannabis Farmers Alliance's president called halving cultivation fees \"real, practical relief.\"\n\nWhy it matters: New York's market has passed $4 billion in legal sales, and states are starting to compete on the cost of being licensed. California operators have pushed for fee and tax relief of their own.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/new-york-governor-proposes-cutting-marijuana-business-fees-and-easing-industry-regulations/",
+          "label": "Read at Marijuana Moment →"
+        }
+      },
+      {
+        "id": "dea-hhc-ninth-circuit-letter",
+        "category": "Federal law · Courts · HHC",
+        "categoryClass": "fed",
+        "source": "Marijuana Moment",
+        "published": "Dec. 8, 2026",
+        "headline": "DEA Tells a Second Appeals Court the First One Got HHC Wrong",
+        "body": "The Drug Enforcement Administration told the U.S. Court of Appeals for the Ninth Circuit in a letter that the Fourth Circuit \"mistakenly\" overturned its rule giving hexahydrocannabinol (HHC) its own Schedule I drug code, Marijuana Moment reported. The Fourth Circuit held last week that HHC made from hemp-derived CBD or THC is a hemp \"derivative\" under the 2018 Farm Bill. DEA argues the rule didn't change HHC's status and so doesn't injure the hemp company challenging it in the Ninth Circuit, IHC Investments. We covered the Fourth Circuit ruling on Dec. 3.\n\nWhy it matters: if the two circuits disagree, the question of whether converted hemp cannabinoids are legal could land at the Supreme Court. It may also matter less after Friday, when the new federal hemp definition takes effect unless Congress delays it.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/dea-says-federal-court-mistakenly-overturned-its-stance-that-the-synthetic-cannabis-compound-hhc-is-illegal/",
+          "label": "Read at Marijuana Moment →"
+        },
+        "also": {
+          "href": "https://thestonerpost.com/news/2026/12/03/hhc-court/",
+          "label": "Our Dec. 3 story on the Fourth Circuit ruling",
+          "prefix": "background:"
+        }
+      },
+      {
+        "id": "texas-sb-237-county-vote",
+        "category": "State policy · Texas · Legalization",
+        "categoryClass": "state",
+        "source": "KHOU / Texas Legislature Online",
+        "published": "Dec. 8, 2026",
+        "headline": "A Texas Legalization Bill Would Let Each County Vote on Weed Businesses",
+        "body": "Texas Sen. Carol Alvarado (D-Houston) told KHOU this week that she is \"a lot more optimistic this time around\" about SB 237, her bill to legalize cannabis for adults 21 and older. As filed Nov. 9, it would allow possession of up to 2.5 ounces, including up to 15 grams of concentrate, and home growing of up to 12 plants kept locked and out of public view. Licensed growers, stores and testing labs could operate only in counties whose voters approve them in a local election. Two House bills, HB 362 and HB 369, take a different approach. The 90th Legislature convenes Jan. 12, 2027, and the state Senate still has a Republican majority.\n\nWhy it matters: after November's elections reshaped Texas politics, the biggest state without legal adult-use cannabis is getting a real debate. We wrote an opinion on the county-vote model today.",
+        "link": {
+          "href": "https://www.khou.com/article/news/politics/houston-state-senators-bill-legalize-marijuana/285-c0449d53-c45d-4f46-b7a4-8f3590138cb6",
+          "label": "Read at KHOU →"
+        },
+        "also": {
+          "href": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB237",
+          "label": "SB 237 on Texas Legislature Online",
+          "prefix": "also:"
+        }
+      },
+      {
+        "id": "brea-illegal-grow-raid",
+        "category": "California · Enforcement",
+        "categoryClass": "state",
+        "source": "KTLA",
+        "published": "Dec. 8, 2026",
+        "headline": "Brea Police Say They Pulled 775 Pounds From an Illegal Indoor Grow",
+        "body": "The Brea Police Department's Crime Suppression Unit seized about 775 pounds of cannabis and 2,990 plants while serving a search warrant at a \"heavily fortified building\" in a commercial zone, KTLA reported, citing the department. Police estimated the haul's value at $3.75 million and did not say whether anyone was arrested.\n\nWhy it matters: unlicensed grows undercut the taxed, tested legal market, and the dollar figures police attach to them are estimates, not sale prices. Today's feature looks at how California's own seizure numbers are built.",
+        "link": {
+          "href": "https://ktla.com/news/orange-county/3-75-million-in-weed-seized-at-illegal-orange-county-grow-operation-police-say/",
+          "label": "Read at KTLA →"
+        }
+      }
+    ],
+    "calendar": [
+      {
+        "datetime": "2026-12-09",
+        "label": "Dec. 9",
+        "text": "DCC advisory subcommittee on youth access, 10 a.m.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/posts/cannabis-advisory-committee-12-09-2026/",
+          "label": "DCC"
+        }
+      },
+      {
+        "datetime": "2026-12-09",
+        "label": "Dec. 9",
+        "text": "Senate Intelligence Committee open hearing on China-linked crime groups, including the illicit marijuana market, 3 p.m. Eastern.",
+        "link": {
+          "href": "https://www.intelligence.senate.gov/2026/12/03/open-hearing-how-china-linked-transnational-criminal-organizations-threaten-the-american-people/",
+          "label": "Committee"
+        }
+      },
+      {
+        "datetime": "2026-12-11",
+        "label": "Dec. 11",
+        "text": "Federal hemp redefinition takes effect for most products unless Congress acts.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/hemp-farmers-plead-with-congress-to-delay-thc-product-ban-scheduled-for-next-week-and-enact-regulations-instead/",
+          "label": "Marijuana Moment"
+        }
+      },
+      {
+        "datetime": "2026-12-14",
+        "label": "Dec. 14–15",
+        "text": "DCC public comment closes Dec. 14; virtual hearing Dec. 15 on a rule letting dual-designation retailers hold separate A and M licenses.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-04-r/notice/",
+          "label": "DCC notice"
+        }
+      },
+      {
+        "datetime": "2026-12-15",
+        "label": "Dec. 15",
+        "text": "North Carolina Advisory Council on Cannabis final vote on recommendations.",
+        "link": {
+          "href": "https://ncnewsline.com/2026/12/01/north-carolina-governor-favors-abc-model-for-cannabis-legalization/",
+          "label": "NC Newsline"
+        }
+      },
+      {
+        "datetime": "2027-01-12",
+        "label": "Jan. 12",
+        "text": "Texas Legislature convenes; SB 237 and two House legalization bills await committee referral.",
+        "link": {
+          "href": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB237",
+          "label": "TLO"
+        }
+      }
+    ]
+  },
+  "deals": {
+    "intro": "Cannabis deals come from licensed California retailers only. Glass & head shop deals, below, are accessories only and come from legal storefronts. Temecula does not allow storefront dispensaries, so the closest shops are in Vista and Wildomar, under the other SoCal deals. A deal is shown only when the shop's own page listed one. Checked Dec. 9, 2026, except where noted. Confirm with the retailer.",
+    "items": [
+      {
+        "region": "San Diego · Old Town",
+        "name": "KLOVER",
+        "where": "3500 Estudillo St, San Diego 92110",
+        "what": "30% off everything, every day",
+        "details": "Plus 50% off select items that rotate weekly, 5% back for loyalty members, and a posted price-match promise vs. licensed San Diego shops. Deals apply while supplies last.",
+        "expires": "No end date listed (everyday pricing).",
+        "license": "C10-0000174-LIC (Adult-Use & Medicinal), exp. 6/11/2027",
+        "checked": "checked Dec. 9, 2026",
+        "link": {
+          "href": "https://kloverup.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      },
+      {
+        "region": "Riverside County · Lake Elsinore",
+        "name": "Gelato",
+        "where": "31875 Corydon Rd, Ste 140, Lake Elsinore 92530",
+        "what": "\"Happy hour\" 30% off the entire store",
+        "details": "6:00–8:30 a.m., 4:20–5:20 p.m. and 8:30–9:30 p.m. The same page also listed 50% off Pacific Reserve, Rype Edibles and Miss Grass products and \"Gelato 1/8ths $12.\" The page says pricing is out-the-door, taxes included.",
+        "caveat": "The page says \"all month long\" but doesn't name the month. Confirm it's still running.",
+        "license": "C10-0000920-LIC (Adult-Use & Medicinal), exp. 12/21/2026",
+        "checked": "checked Dec. 9, 2026",
+        "link": {
+          "href": "https://gelatoretail.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      }
+    ],
+    "closest": {
+      "title": "Closest to Temecula",
+      "intro": "Temecula bans storefront dispensaries, so there is no licensed shop in the city. These are active DCC retail licenses in Vista (San Diego County) and Wildomar (Riverside County) whose own websites loaded on Dec. 8, 2026. Not an endorsement. The Stoner Post doesn't sell cannabis. 21+.",
+      "shops": [
+        {
+          "name": "The Cake House",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "1275 S Santa Fe Ave #103, Vista 92083",
+          "license": "C10-0000769-LIC (Adult-Use and Medicinal), exp. 12/29/2026",
+          "checked": "checked Dec. 9, 2026",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/vista/",
+            "label": "The Cake House →"
+          },
+          "deal": {
+            "what": "50% off a first visit",
+            "details": "Listed on the Vista store page (\"50% Off First Visit\").",
+            "expires": "No end date listed.",
+            "checked": "checked Dec. 9, 2026",
+            "link": {
+              "href": "https://cakehousecannabis.com/location/vista/",
+              "label": "See it on their page →"
+            }
+          }
+        },
+        {
+          "name": "March and Ash",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "2465 Dogwood Way, Suite 100, Vista 92081",
+          "license": "C10-0000636-LIC (Adult-Use and Medicinal), exp. 10/14/2027",
+          "checked": "checked Dec. 9, 2026",
+          "link": {
+            "href": "https://marchandash.com/",
+            "label": "March and Ash →"
+          }
+        },
+        {
+          "name": "STIIIZY Vista",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "415 La Tortuga Dr, Vista 92081",
+          "license": "C10-0000780-LIC (Adult-Use and Medicinal), exp. 2/2/2027",
+          "checked": "checked Dec. 9, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/vista-dispensary",
+            "label": "STIIIZY Vista →"
+          }
+        },
+        {
+          "name": "Urbn Leaf",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "909 Vista Way W, Vista 92083",
+          "license": "C10-0000776-LIC (Adult-Use and Medicinal), exp. 1/15/2027",
+          "checked": "checked Dec. 9, 2026",
+          "link": {
+            "href": "https://www.urbnleaf.com/vista",
+            "label": "Urbn Leaf Vista →"
+          }
+        },
+        {
+          "name": "BUZZ Cannabis",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "22812 Palomar St, Ste 100, Wildomar 92595",
+          "license": "C10-0001371-LIC (Adult-Use and Medicinal), exp. 7/30/2027",
+          "checked": "checked Dec. 9, 2026",
+          "link": {
+            "href": "https://buzzcannabis.com/about/wildomar-palomar",
+            "label": "BUZZ Cannabis →"
+          }
+        },
+        {
+          "name": "The Cake House",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "32475 Clinton Keith Rd, Wildomar 92595",
+          "license": "C10-0000859-LIC (Adult-Use and Medicinal), exp. 8/11/2027",
+          "checked": "checked Dec. 9, 2026",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/wildomar/",
+            "label": "The Cake House →"
+          }
+        },
+        {
+          "name": "STIIIZY Wildomar",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "36330 Hidden Springs Rd, Suite B–C, Wildomar 92595",
+          "license": "C10-0001252-LIC (Adult-Use), exp. 4/6/2027",
+          "checked": "checked Dec. 9, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/wildomar-dispensary",
+            "label": "STIIIZY Wildomar →"
+          }
+        },
+        {
+          "name": "STIIIZY Mission Trail",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "33980 Mission Trail, Unit A & B, Wildomar 92592",
+          "license": "C10-0001667-LIC (Adult-Use and Medicinal), exp. 1/28/2027",
+          "checked": "checked Dec. 9, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/lake-elsinore-dispensary",
+            "label": "STIIIZY Mission Trail →"
+          }
+        }
+      ]
+    }
+  },
+  "foodDay": {
+    "intro": "The unofficial food holiday on today's calendar, plus a verified SoCal spot when we can find one.",
+    "datetime": "2026-12-09",
+    "dateLabel": "Dec 9",
+    "weekday": "Wednesday",
+    "category": "Today's food holiday",
+    "categoryClass": "cult",
+    "title": "National Pastry Day",
+    "body": "December 9 is National Pastry Day, per National Day Calendar. Flaky, buttery, and best eaten standing over the box. No recipe needed, just a bakery.",
+    "source": {
+      "href": "https://www.nationaldaycalendar.com/national-day/national-pastry-day-december-9",
+      "label": "National Day Calendar →"
+    },
+    "place": {
+      "area": "Orange County · Buena Park · SoCal pick",
+      "name": "Porto's Bakery & Cafe (Buena Park)",
+      "address": "7640 Beach Blvd, Buena Park",
+      "hours": "Check current hours before you go",
+      "note": "The Cuban bakery, baking since 1960 per its site, lists Buena Park among its six locations and offers online pickup orders. Lines can be long, so order ahead.",
+      "link": {
+        "href": "https://www.portosbakery.com/",
+        "label": "portosbakery.com →"
+      }
+    }
+  },
+  "munchies": {
+    "intro": "Where to refuel in SoCal when the snack voice gets loud. Sites checked Dec. 9, 2026. Hours change, so confirm before you go.",
+    "places": [
+      {
+        "area": "Temecula",
+        "name": "Old Town Pub & Grub",
+        "address": "28677 Old Town Front St, Temecula",
+        "hours": "Check current hours before you go",
+        "body": "The menu is basically a love letter to fried things: beer-battered fries and onion rings, pickle chips, cheese curds and a big Bavarian pretzel with jalapeño cheese sauce. Porch seating over Old Town Front Street.",
+        "link": {
+          "href": "https://www.oldtownpubtemecula.com/menu.html",
+          "label": "See the menu →"
+        }
+      },
+      {
+        "area": "Los Angeles · Chinatown",
+        "name": "Philippe the Original",
+        "address": "1001 N. Alameda St, Los Angeles",
+        "hours": "Breakfast served daily 6–10:30 a.m., per its site; check current hours for the rest of the day",
+        "body": "The downtown deli that has been dipping sandwiches since 1908, per its own history. The menu runs from French dips to soups, chili and desserts, and breakfast starts at 6 a.m. for the early-wake-and-bake crowd.",
+        "link": {
+          "href": "https://www.philippes.com/",
+          "label": "philippes.com →"
+        }
+      },
+      {
+        "area": "Los Angeles",
+        "name": "Pink's Hot Dogs",
+        "address": "709 N La Brea Ave, Los Angeles",
+        "hours": "Check current hours before you go",
+        "body": "A family-owned La Brea hot dog stand with a menu built for the munchies: 9-inch stretch dogs, chili cheese dogs, the Brando, a Philly cheesesteak dog and a spicy Ozzy dog with nacho cheese and guacamole.",
+        "link": {
+          "href": "https://www.pinkshollywood.com/",
+          "label": "pinkshollywood.com →"
+        }
+      },
+      {
+        "area": "San Diego County",
+        "name": "Tacos El Gordo (Chula Vista)",
+        "address": "556 Broadway, Chula Vista",
+        "hours": "Check current hours before you go",
+        "body": "A taco stop on Broadway in Chula Vista from a family business that opened its first San Diego location in 1998. Check the site for the current menu.",
+        "link": {
+          "href": "https://tacoselgordobc.com/",
+          "label": "tacoselgordobc.com →"
+        }
+      }
+    ],
+    "driveLead": "Don't drive high.",
+    "driveRest": "Get the snacks delivered, take a rideshare, or hand the keys to a sober friend."
+  },
+  "picks": {
+    "intro": "Shows, events and tools worth your attention this week. Not paid placements.",
+    "items": [
+      {
+        "kind": "Show · Streaming now",
+        "title": "Actors on Actors: Amanda Seyfried & Seth Rogen",
+        "body": "Variety and CNN's *Actors on Actors* opened its new season Friday, Dec. 4, pairing Amanda Seyfried with Seth Rogen (*The Invite*). New conversations roll out daily for 12 days on CNN's streaming app, then on Variety's YouTube channel, per CNN.",
+        "link": {
+          "href": "https://www.cnn.com/pressroom/cnn-originals/2026/12/02/cnn-and-variety-unveil-the-star-studded-lineup-for-new-season-of-variety-cnn-actors-on-actors-premiering-friday-december-4",
+          "label": "Lineup and schedule (CNN) →"
+        }
+      },
+      {
+        "kind": "Watch · Today",
+        "title": "Senate Intelligence hearing on China-linked crime",
+        "body": "The committee's open, unclassified hearing on China-linked criminal organizations, which Chairman Tom Cotton says will include the illicit marijuana market, is today, Wednesday, Dec. 9, at 3 p.m. Eastern (noon Pacific) in Hart 216. Witnesses listed on the hearing page: Christopher J. Urben (Urben Intelligence), Peter Mattis (Jamestown Foundation) and Jacob Sims (Inca Digital).",
+        "link": {
+          "href": "https://www.intelligence.senate.gov/2026/12/03/open-hearing-how-china-linked-transnational-criminal-organizations-threaten-the-american-people/",
+          "label": "Hearing page →"
+        }
+      },
+      {
+        "kind": "Tool · Free",
+        "title": "Real CA Cannabis: Find Legal Retailers",
+        "body": "The California Department of Cannabis Control runs a free retailer finder, and the DCC license search lists license status and expiration. It's the quickest way to check that a shop or delivery service is licensed before you buy. We used the DCC license search for every deal above.",
+        "link": {
+          "href": "https://real.cannabis.ca.gov/licensed-retailers/",
+          "label": "Find legal retailers →"
+        },
+        "also": {
+          "href": "https://search.cannabis.ca.gov/",
+          "label": "License search"
+        }
+      }
+    ]
+  }
+}

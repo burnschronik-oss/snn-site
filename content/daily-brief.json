@@ -1,49 +1,49 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "title": "What You Need to Know Today",
   "intro": "The day's biggest US cannabis news in one line each. Sources linked.",
   "items": [
     {
-      "text": "The Senate scrapped Monday's test vote on a stopgap; hemp's federal reprieve expires Friday.",
-      "url": "https://www.forwardky.com/with-shutdown-deadline-approaching-funding-stopgap-may-include-fight-over-hemp-products/",
-      "source": "States Newsroom",
-      "ours": "https://thestonerpost.com/news/2026/12/08/hemp-ban-stopgap-vote-scrapped/",
+      "text": "The Senate's stopgap text, out Tuesday night, leaves out the hemp delay; a first vote is set for Wednesday.",
+      "url": "https://thehill.com/homenews/senate/6267781-senate-releases-funding-cr/",
+      "source": "The Hill",
+      "ours": "https://thestonerpost.com/news/2026/12/09/hemp-delay-left-out-of-both-funding-bills/",
       "tag": "Federal"
     },
     {
-      "text": "42 House members urged hemp relief in the funding bill, while Rep. Mary Miller's rival letter opposes it.",
-      "url": "https://www.marijuanamoment.net/bipartisan-lawmakers-weigh-in-on-fridays-federal-hemp-thc-ban-with-competing-letters/",
+      "text": "The House funding bill also omits hemp, leaving Friday's federal hemp THC ban in place.",
+      "url": "https://www.marijuanamoment.net/house-funding-bill-would-not-delay-this-weeks-hemp-thc-product-ban-leaving-industrys-fate-to-senate/",
       "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/08/hemp-ban-stopgap-vote-scrapped/",
+      "ours": "https://thestonerpost.com/news/2026/12/09/hemp-delay-left-out-of-both-funding-bills/",
       "tag": "Federal"
     },
     {
-      "text": "Reps. Griffith and Craig filed a House Hemp Guardrails Act with 21+ sales, potency caps and no inhalables.",
-      "url": "https://www.marijuanamoment.net/new-bipartisan-hemp-bill-adds-veterans-focused-cannabinoid-therapy-program/",
+      "text": "DoorDash stopped allowing consumable hemp-derived product deliveries, citing the federal ban.",
+      "url": "https://www.marijuanamoment.net/doordash-will-no-longer-allow-hemp-product-deliveries-through-its-platform-due-to-federal-ban/",
       "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/08/house-hemp-guardrails-act/",
-      "tag": "Federal"
+      "ours": "https://thestonerpost.com/news/2026/12/09/doordash-drops-hemp-products/",
+      "tag": "Business"
     },
     {
-      "text": "The 2026 Farm Bill eases rules for industrial hemp growers but leaves Friday's product ban untouched.",
-      "url": "https://www.cannabisbusinesstimes.com/hemp/news/16580485/negotiated-farm-bill-deal-includes-total-thc-hemp-definition-1-grace-limit-on-negligent-violations",
-      "source": "Cannabis Business Times",
-      "ours": "https://thestonerpost.com/news/2026/12/08/farm-bill-hemp-provisions/",
-      "tag": "Federal"
+      "text": "New York Gov. Kathy Hochul proposed cutting 43 cannabis licensing fees, most by 50%.",
+      "url": "https://www.marijuanamoment.net/new-york-governor-proposes-cutting-marijuana-business-fees-and-easing-industry-regulations/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/09/new-york-cannabis-fee-cuts/",
+      "tag": "State"
     },
     {
-      "text": "The D.C. Circuit lifted its stay, letting the DEA enforce medical marijuana supply-chain limits.",
-      "url": "https://themarijuanaherald.com/2026/12/federal-appeals-court-lifts-stay-on-deas-medical-marijuana-restrictions-denies-emergency-motions-from-marijuana-businesses/",
-      "source": "The Marijuana Herald",
-      "ours": "https://thestonerpost.com/news/2026/12/08/dc-circuit-dea-stay-lifted/",
-      "tag": "Federal"
-    },
-    {
-      "text": "The Supreme Court declined Chapman v. United States, leaving odor-only car searches unsettled.",
-      "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-6002.html",
-      "source": "Supreme Court docket",
-      "ours": "https://thestonerpost.com/news/2026/12/08/supreme-court-marijuana-odor/",
+      "text": "DEA told the Ninth Circuit the Fourth Circuit \"mistakenly\" struck down its HHC rule.",
+      "url": "https://www.marijuanamoment.net/dea-says-federal-court-mistakenly-overturned-its-stance-that-the-synthetic-cannabis-compound-hhc-is-illegal/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/09/dea-hhc-ninth-circuit-letter/",
       "tag": "Courts"
+    },
+    {
+      "text": "Brea police say they seized about 775 pounds and 2,990 plants at an illegal indoor grow.",
+      "url": "https://ktla.com/news/orange-county/3-75-million-in-weed-seized-at-illegal-orange-county-grow-operation-police-say/",
+      "source": "KTLA",
+      "ours": "https://thestonerpost.com/news/2026/12/09/brea-illegal-grow-raid/",
+      "tag": "California"
     }
   ]
 }

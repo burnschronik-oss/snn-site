@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-09",
+  "slug": "california-illegal-cannabis-seizures-by-the-numbers",
+  "position": 2,
+  "category": "California · Enforcement · Feature",
+  "categoryClass": "state",
+  "source": "The Stoner Post",
+  "published": "Feature, Dec. 9, 2026",
+  "headline": "Seized, Destroyed, \"Estimated\": What California's Illegal-Weed Numbers Really Tell You",
+  "dek": "A Brea raid put 775 pounds and a $3.75 million price tag in this week's headlines. The state's own task-force reports show where the busts happen, how the dollar figures are built, and what they can't tell you.",
+  "body": "California's enforcement task force says it has seized or destroyed more than 896,000 pounds of illegal cannabis since 2022, valued at more than $1.47 billion. We ran the state's own quarterly numbers and found the dollar value works out to roughly $1,650 a pound, quarter after quarter and county after county. The Brea Police Department's estimate for this week's raid works out to nearly three times that.\n\nOur feature lays out the numbers in a table, shows which counties top the list, compares them with the legal market's tax receipts, and explains what to watch next.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/california-illegal-cannabis-seizures-by-the-numbers/",
+    "label": "Read the full feature →"
+  },
+  "image": {
+    "image": "images/articles/photos/california-illegal-cannabis-seizures-by-the-numbers-hero.webp",
+    "og": "images/articles/photos/california-illegal-cannabis-seizures-by-the-numbers-og.jpg",
+    "alt": "Two officers in camouflage stand among illegally planted cannabis plants on a wooded hillside in a national forest.",
+    "caption": "A 2007 eradication operation at an illegal grow site on the Shasta-Trinity National Forest (U.S. Forest Service file photo).",
+    "credit": {
+      "author": "U.S. Forest Service, Pacific Southwest Region",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illegal_Marijuana_Grow_Site_on_Shasta-Trinity_National_Forest_(4546852942).jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Illegal_Marijuana_Grow_Site_on_Shasta-Trinity_National_Forest_(4546852942).jpg"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}
