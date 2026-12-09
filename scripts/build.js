@@ -15,7 +15,7 @@ const path = require("path");
 
 const ROOT = path.resolve(__dirname, "..");
 const ORIGIN = "https://thestonerpost.com";
-const DEFAULT_OG = "images/og-2026-12-tm.png";
+const DEFAULT_OG = "images/og-2026-12-v2.png"; // Dec. 8, 2026: new file name so X/Facebook fetch the card without ™ on the slogan. Older cards stay published.
 const DEFAULT_OG_ALT = "The Stoner Post, a daily 21+ cannabis magazine";
 const TIPS_EMAIL = "tips@thestonerpost.com";
 const INDEXNOW_KEY = "45287135bbe3ad724112e96c57324ee1";
@@ -3331,6 +3331,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   fs.copyFileSync(path.join(ROOT, "assets", "images", "og.png"), path.join(outDir, "images", "og.png"));
   fs.copyFileSync(path.join(ROOT, "assets", DEFAULT_OG), path.join(outDir, DEFAULT_OG));
   fs.copyFileSync(path.join(ROOT, "assets", "images", "og-2026-12.png"), path.join(outDir, "images", "og-2026-12.png")); // previous default card (no ™); kept published so already-shared links keep working
+  fs.copyFileSync(path.join(ROOT, "assets", "images", "og-2026-12-tm.png"), path.join(outDir, "images", "og-2026-12-tm.png")); // earlier ™ card; kept published so already-shared links keep working
   const articleImages = path.join(ROOT, "assets", "images", "articles");
   if (fs.existsSync(articleImages)) copyDir(articleImages, path.join(outDir, "images", "articles"));
   const pressAssets = path.join(ROOT, "assets", "press");
