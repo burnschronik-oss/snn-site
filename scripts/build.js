@@ -1792,7 +1792,7 @@ function loadExtras() {
   const events = read("local-vibe.json");
   if (events) {
     const where = "content/local-vibe.json";
-    only(events, ["intro", "checked", "updated", "items", "empty"], where);
+    only(events, ["intro", "checked", "updated", "items", "empty", "sections"], where);
     str(events, "intro", where);
     str(events, "checked", where);
     parseIso(events.updated, `${where}.updated`);
@@ -1813,6 +1813,7 @@ function loadExtras() {
       optionalStr(item, "price", at);
       link(item.link, `${at}.link`);
     });
+    if (events.sections !== undefined) validateVibeSections(events.sections, `${where}.sections`);
   }
   const glass = read("glass-deals.json");
   if (glass) {
@@ -1934,10 +1935,72 @@ function renderEvents(prefix, { limit = 0, sectionId = "local-vibe" } = {}) {
   </section>`;
 }
 
-function renderVibeGroup(id, heading, list, updated) {
+// Optional section banners on /local-vibe/ (Art Director, Dec. 9, 2026). content/local-vibe.json:
+//   "sections": { "cannabis": { "title": "Cannabis Events", "image": "images/local-vibe/section-cannabis.webp", "alt": "..." },
+//                 "concerts": { ... "image": "images/local-vibe/section-concerts.webp" ... },
+//                 "more":     { ... "image": "images/local-vibe/section-more.webp" ... } }
+// image is relative to assets/. A missing file, or no sections block, renders the section with its heading only (no <img>).
+const VIBE_SECTION_KEYS = { cannabis: "cannabis", concert: "concerts", other: "more" };
+const VIBE_SECTION_BANNER = { width: 1600, height: 500, maxBytes: 250 * 1024 };
+
+function webpSize(buf) {
+  if (buf.length < 30 || buf.toString("ascii", 0, 4) !== "RIFF" || buf.toString("ascii", 8, 12) !== "WEBP") return null;
+  const chunk = buf.toString("ascii", 12, 16);
+  if (chunk === "VP8X") return { width: 1 + buf.readUIntLE(24, 3), height: 1 + buf.readUIntLE(27, 3) };
+  if (chunk === "VP8 ") return { width: buf.readUInt16LE(26) & 0x3fff, height: buf.readUInt16LE(28) & 0x3fff };
+  if (chunk === "VP8L") {
+    const b = buf.readUInt32LE(21);
+    return { width: (b & 0x3fff) + 1, height: ((b >> 14) & 0x3fff) + 1 };
+  }
+  return null;
+}
+
+function validateVibeSections(sections, where) {
+  if (!sections || typeof sections !== "object" || Array.isArray(sections)) fail(`${where} must be an object`);
+  only(sections, Object.values(VIBE_SECTION_KEYS), where);
+  for (const [key, section] of Object.entries(sections)) {
+    const at = `${where}.${key}`;
+    if (!section || typeof section !== "object" || Array.isArray(section)) fail(`${at} must be an object`);
+    only(section, ["title", "image", "alt"], at);
+    optionalStr(section, "title", at);
+    optionalStr(section, "alt", at);
+    if (section.image === undefined) continue;
+    const rel = str(section, "image", at);
+    if (!/^images\/local-vibe\/[a-z0-9-]+\.webp$/.test(rel)) fail(`${at}.image must look like images/local-vibe/section-${key}.webp (relative to assets/)`);
+    if (!section.alt) fail(`${at}.alt is required when ${at}.image is set`);
+    const src = path.join(ROOT, "assets", rel);
+    if (!fs.existsSync(src)) {
+      console.warn(`WARNING: ${at}.image assets/${rel} does not exist yet; the section shows its heading only.`);
+      continue;
+    }
+    const bytes = fs.statSync(src).size;
+    if (bytes > VIBE_SECTION_BANNER.maxBytes) fail(`${at}.image is ${bytes} bytes. Keep section banners under 250 KB.`);
+    const size = webpSize(fs.readFileSync(src));
+    if (!size) fail(`${at}.image is not a readable WebP file`);
+    if (size.width !== VIBE_SECTION_BANNER.width || size.height !== VIBE_SECTION_BANNER.height) {
+      fail(`${at}.image is ${size.width}x${size.height}. Section banners must be 1600x500.`);
+    }
+  }
+}
+
+function vibeSectionBanner(group, prefix) {
+  const section = EXTRAS.events && EXTRAS.events.sections && EXTRAS.events.sections[VIBE_SECTION_KEYS[group.key]];
+  if (!section || !section.image) return "";
+  const src = path.join(ROOT, "assets", section.image);
+  if (!fs.existsSync(src)) return "";
+  return `<figure class="vibe-section-banner"><img src="${esc((prefix || "") + section.image)}" alt="${esc(section.alt)}" width="${VIBE_SECTION_BANNER.width}" height="${VIBE_SECTION_BANNER.height}" loading="lazy" decoding="async"></figure>`;
+}
+
+function vibeSectionTitle(group) {
+  const section = EXTRAS.events && EXTRAS.events.sections && EXTRAS.events.sections[VIBE_SECTION_KEYS[group.key]];
+  return (section && section.title) || group.heading;
+}
+
+function renderVibeGroup(group, list, updated, prefix) {
   if (!list.length) return "";
+  const { id } = group;
   return `<section class="events vibe-group" aria-labelledby="h-${id}">
-    <h3 id="h-${id}" class="vibe-h">${esc(heading)}</h3>
+    <h3 id="h-${id}" class="vibe-h">${esc(vibeSectionTitle(group))}</h3>${vibeSectionBanner(group, prefix)}
     <div class="grid3">
       ${list.map((item) => renderEventCard(item, updated)).join("\n      ")}
     </div>
@@ -1949,7 +2012,7 @@ function renderVibePage(prefix) {
   const groups = vibeCategoryGroups();
   const total = groups.reduce((sum, group) => sum + group.list.length, 0);
   const body = total
-    ? groups.map((group) => renderVibeGroup(group.id, group.heading, group.list, vibe.updated)).join("\n  ")
+    ? groups.map((group) => renderVibeGroup(group, group.list, vibe.updated, prefix)).join("\n  ")
     : `<p class="empty-note">${esc(vibe.empty || "New events are coming soon. Send tips to tips@thestonerpost.com.")}</p>`;
   return `<main id="top" class="wrap"><section class="sec events vibe-page" id="local-vibe" aria-labelledby="h-local-vibe">
     <div class="sec-h"><h2 id="h-local-vibe">Local Vibe</h2><p>${esc(vibe.intro)}</p></div>
@@ -3459,6 +3522,8 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   if (fs.existsSync(articleImages)) copyDir(articleImages, path.join(outDir, "images", "articles"));
   const pressAssets = path.join(ROOT, "assets", "press");
   if (fs.existsSync(pressAssets)) copyDir(pressAssets, path.join(outDir, "press"));
+  const vibeImages = path.join(ROOT, "assets", "images", "local-vibe");
+  if (fs.existsSync(vibeImages)) copyDir(vibeImages, path.join(outDir, "images", "local-vibe"));
   const houseAdsImages = path.join(ROOT, "assets", "images", "house-ads");
   if (fs.existsSync(houseAdsImages)) copyDir(houseAdsImages, path.join(outDir, "images", "house-ads"));
   for (const name of ["og.svg", "wordmark-compact-on-dark.svg", "wordmark-compact-on-light.svg"]) {

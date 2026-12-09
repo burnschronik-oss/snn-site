@@ -329,4 +329,6 @@ Cannabis events: list only events at a DCC-licensed retailer that its city or co
 
 Hooks must never suggest consuming cannabis at events or venues, and must never joke about time-sensitive news.
 
+Section banners (optional, Art Director, Dec. 9, 2026): each of the three category sections on `/local-vibe/` can show a banner under its heading. Add a top-level `sections` object to `content/local-vibe.json` with the keys `cannabis`, `concerts` and `more`. Each holds optional `title` (overrides the heading), `image` and `alt` (`alt` is required when `image` is set). `image` is relative to `assets/`. The expected files are `assets/images/local-vibe/section-cannabis.webp`, `assets/images/local-vibe/section-concerts.webp` and `assets/images/local-vibe/section-more.webp`, each 1600x500 and under 250 KB. If a file isn't there yet, or `sections` is missing, the section shows its heading only, with no broken image. The build fails if a banner that exists is the wrong size or over 250 KB.
+
 The old `/events/` URL is a redirect stub to `/local-vibe/`. `content/events.json` no longer exists; the build fails with a clear message if it comes back.
