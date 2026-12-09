@@ -17,6 +17,14 @@
       "caption": "Illustration by The Stoner Post.",
       "width": 1600,
       "height": 900
+    },
+    "local-vibe": {
+      "image": "images/articles/local-vibe-hero.webp",
+      "og": "images/articles/local-vibe-og.jpg",
+      "alt": "Illustration of a Southern California night: a big lime-green map pin over a palm-lined bay with a lit-up sailboat, a ferris wheel, an outdoor stage with string lights, a mission-style bell tower, a city skyline and fireworks.",
+      "caption": "Illustration by The Stoner Post.",
+      "width": 1600,
+      "height": 900
     }
   }
 }

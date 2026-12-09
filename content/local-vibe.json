@@ -1,6 +1,7 @@
 {
-  "intro": "Music, theater, holiday and culture events in SoCal over the next two weeks, starting near Temecula. Cannabis events appear here only when they meet our licensing rule. Each one is confirmed on the venue's or organizer's own page. Past events drop off automatically.",
+  "intro": "Music, theater, holiday and culture events across SoCal, starting near Temecula, then Riverside County, San Diego, Orange County and LA. We refresh the list every week. Each event is confirmed on the venue's or organizer's own page. Past events drop off automatically.",
   "checked": "Checked Dec. 9, 2026. Times and details can change, so confirm before you go. Age limits and rules are set by each venue.",
+  "updated": "2026-12-09",
   "empty": "New events are coming soon. Organizers can send tips to tips@thestonerpost.com.",
   "items": [
     {
@@ -16,7 +17,8 @@
       "link": {
         "href": "https://www.temeculatheater.org/",
         "label": "Theater calendar and tickets →"
-      }
+      },
+      "checked": "2026-12-09"
     },
     {
       "name": "Justin Willman: One For The Ages Tour",
@@ -30,7 +32,8 @@
       "link": {
         "href": "https://www.pechanga.com/entertain",
         "label": "Pechanga event listing →"
-      }
+      },
+      "checked": "2026-12-09"
     },
     {
       "name": "Ruco & Elaine Christmas Live",
@@ -44,7 +47,8 @@
       "link": {
         "href": "https://www.pechanga.com/entertain",
         "label": "Pechanga event listing →"
-      }
+      },
+      "checked": "2026-12-09"
     },
     {
       "name": "Festival of Lights at The Mission Inn",
@@ -59,7 +63,8 @@
       "link": {
         "href": "https://www.missioninn.com/festival-of-lights/plan-your-visit/",
         "label": "Plan your visit (Mission Inn) →"
-      }
+      },
+      "checked": "2026-12-09"
     },
     {
       "name": "San Diego Bay Parade of Lights",
@@ -74,7 +79,8 @@
       "link": {
         "href": "https://sdparadeoflights.org/parade-schedule-route/",
         "label": "Schedule and route →"
-      }
+      },
+      "checked": "2026-12-09"
     },
     {
       "name": "Newport Beach Christmas Boat Parade",
@@ -89,6 +95,24 @@
       "link": {
         "href": "https://www.christmasboatparade.com/",
         "label": "Official parade site →"
+      },
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Enchanted Forest of Light",
+      "kind": "Culture · Holiday lights",
+      "start": "2026-11-22",
+      "end": "2027-01-09",
+      "when": "Nightly through Jan. 9, 2027 (timed-entry tickets; pick your night on the Descanso calendar)",
+      "venue": "Descanso Gardens, 1418 Descanso Dr.",
+      "city": "La Cañada Flintridge",
+      "area": "Los Angeles",
+      "hook": "The tenth season of the glowing-garden walk, with a new laser show that ends in a \"snowfall\" finale, per Descanso. Tickets are bought in advance, so plan your ride home before you go.",
+      "price": "Adult tickets $29 to $52 (non-members), children 2 to 12 $19 to $37, per Descanso.",
+      "checked": "2026-12-09",
+      "link": {
+        "href": "https://www.descansogardens.org/programs-events/enchanted/",
+        "label": "Descanso event page and tickets →"
       }
     }
   ]

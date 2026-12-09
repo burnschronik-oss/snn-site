@@ -173,7 +173,7 @@ function loadSite() {
   }
   const sectionImages = {};
   if (site.sectionImages !== undefined) {
-    only(site.sectionImages, ["deals", "munchies"], "content/site.json sectionImages");
+    only(site.sectionImages, ["deals", "munchies", "local-vibe"], "content/site.json sectionImages");
     for (const key of Object.keys(site.sectionImages)) {
       validateArticleImage(site.sectionImages[key], `content/site.json sectionImages.${key}`);
       sectionImages[key] = site.sectionImages[key];
@@ -1459,6 +1459,7 @@ function renderNav(prefix, { showArchive, currentPath }) {
     ["news/", "News"],
     ["deals/", "Deals"],
     ["munchies/", "Munchies"],
+    ["local-vibe/", "Local Vibe"],
     ["culture/", CULTURE_LIFESTYLE_NAME],
     ["pop-culture/", "Pop Culture"],
     ["grow/", "Grow"],
@@ -1754,8 +1755,10 @@ function withGameRail(articleHtml, prefix, seed) {
 
 // ---- Daily modules kept in their own content files (added Dec. 8, 2026) ----
 // content/daily-brief.json  "What You Need to Know Today" (homepage, near the top)
-// content/events.json       Local Events (homepage + /events/); past events drop at build time
+// content/local-vibe.json   Local Vibe (homepage block + /local-vibe/); refreshed weekly; past events drop at build time
+//                           (the old /events/ URL is a redirect stub to /local-vibe/)
 // content/glass-deals.json  Glass & Head Shop Deals (homepage + /deals/); expiresOn drops a deal
+const VIBE_AREAS = ["Temecula", "Riverside County", "San Diego", "Orange County", "Los Angeles"];
 let EXTRAS = { brief: null, events: null, glass: null };
 
 function loadExtras() {
@@ -1782,19 +1785,28 @@ function loadExtras() {
       if (item.text.split(/\s+/).length > 24) fail(`${at}.text should stay under about 20 words`);
     });
   }
-  const events = read("events.json");
+  if (fs.existsSync(path.join(ROOT, "content", "events.json"))) {
+    fail("content/events.json was renamed to content/local-vibe.json (Local Events is now Local Vibe). Move your edits into content/local-vibe.json and delete content/events.json.");
+  }
+  const events = read("local-vibe.json");
   if (events) {
-    const where = "content/events.json";
-    only(events, ["intro", "checked", "items", "empty"], where);
+    const where = "content/local-vibe.json";
+    only(events, ["intro", "checked", "updated", "items", "empty"], where);
     str(events, "intro", where);
     str(events, "checked", where);
+    parseIso(events.updated, `${where}.updated`);
+    const age = Math.round((parseIso(todayIso(), "today") - parseIso(events.updated, where)) / 86400000);
+    if (age > 8) console.warn(`WARNING: ${where} was last updated ${events.updated} (${age} days ago). Local Vibe is meant to be refreshed weekly.`);
     if (!Array.isArray(events.items)) fail(`${where}.items must be an array`);
     events.items.forEach((item, index) => {
       const at = `${where}.items[${index}]`;
-      only(item, ["name", "kind", "start", "end", "when", "venue", "city", "area", "hook", "price", "link"], at);
+      only(item, ["name", "kind", "start", "end", "when", "venue", "city", "area", "hook", "price", "checked", "link"], at);
       ["name", "kind", "when", "venue", "city", "area", "hook"].forEach((key) => str(item, key, at));
+      if (!VIBE_AREAS.includes(item.area)) fail(`${at}.area must be one of: ${VIBE_AREAS.join(", ")} (Local Vibe is SoCal only)`);
       parseIso(item.start, `${at}.start`);
       if (item.end) parseIso(item.end, `${at}.end`);
+      if (item.checked) parseIso(item.checked, `${at}.checked`);
+      if (!/^https:\/\//.test(item.link && item.link.href || "")) fail(`${at}.link.href must be an https source link`);
       optionalStr(item, "price", at);
       link(item.link, `${at}.link`);
     });
@@ -1825,6 +1837,19 @@ function upcomingEvents(today = todayIso()) {
   return EXTRAS.events.items
     .filter((item) => (item.end || item.start) >= today)
     .sort((a, b) => (a.start < b.start ? -1 : a.start > b.start ? 1 : 0));
+}
+
+// Local Vibe groups: "This week" = running now through the coming Sunday (Pacific), "Coming up" = starts after that.
+function vibeWeekEnd(today = todayIso()) {
+  const date = parseIso(today, "today");
+  date.setUTCDate(date.getUTCDate() + ((7 - date.getUTCDay()) % 7));
+  return date.toISOString().slice(0, 10);
+}
+
+function vibeGroups(today = todayIso()) {
+  const all = upcomingEvents(today);
+  const weekEnd = vibeWeekEnd(today);
+  return { today, weekEnd, thisWeek: all.filter((item) => item.start <= weekEnd), comingUp: all.filter((item) => item.start > weekEnd), all };
 }
 
 function liveGlassDeals(today = todayIso()) {
@@ -1860,33 +1885,65 @@ function renderDailyBrief(prefix = "") {
   </section>`;
 }
 
-function renderEventCard(item) {
+function renderEventCard(item, fallbackChecked) {
   const price = item.price ? `<p class="ev-price">${esc(item.price)}</p>` : "";
+  const checked = item.checked || fallbackChecked;
+  const checkedLine = checked ? `<p class="ev-checked">Checked ${esc(formatLong(checked))}</p>` : "";
   return `<article class="card event">
         <span class="area">${esc(item.area)} · ${esc(item.kind)}</span>
         <h3>${esc(item.name)}</h3>
         <p class="ev-when">${esc(item.when)}</p>
         <p class="addr">${esc(item.venue)}, ${esc(item.city)}</p>
         <p>${inline(item.hook)}</p>
-        ${price}${extLink(item.link.href, item.link.label, "src")}
+        ${price}${checkedLine}${extLink(item.link.href, item.link.label, "src")}
       </article>`;
 }
 
-function renderEvents(prefix, { limit = 0, sectionId = "events" } = {}) {
+// Homepage block (limit) and the /local-vibe/ page (grouped, no limit). Same data: content/local-vibe.json.
+function renderEvents(prefix, { limit = 0, sectionId = "local-vibe" } = {}) {
   if (!EXTRAS.events) return "";
   const all = upcomingEvents();
   const list = limit ? all.slice(0, limit) : all;
-  const more = limit && all.length > limit ? `<p class="more-news"><a href="${esc(prefix)}events/">All ${all.length} events</a></p>` : (limit ? `<p class="more-news"><a href="${esc(prefix)}events/">Events page</a></p>` : "");
+  const updated = EXTRAS.events.updated;
+  const seeAll = `<a class="see-all" href="${esc(prefix)}local-vibe/">See all ${all.length ? `${all.length} ` : ""}Local Vibe events</a>`;
   const body = list.length
     ? `<div class="grid3">
-      ${list.map(renderEventCard).join("\n      ")}
+      ${list.map((item) => renderEventCard(item, updated)).join("\n      ")}
     </div>`
     : `<p class="empty-note">${esc(EXTRAS.events.empty || "New events are coming soon. Send tips to tips@thestonerpost.com.")}</p>`;
   return `<section class="sec events" id="${esc(sectionId)}" aria-labelledby="h-${esc(sectionId)}">
-    <div class="sec-h"><h2 id="h-${esc(sectionId)}">Local Events</h2><p>${esc(EXTRAS.events.intro)} ${esc(EXTRAS.events.checked)}</p></div>
+    <div class="sec-h"><h2 id="h-${esc(sectionId)}">Local Vibe</h2><p>${esc(EXTRAS.events.intro)} ${esc(EXTRAS.events.checked)}</p></div>
     ${body}
-    ${more}
+    <p class="more-news">${seeAll}</p>
   </section>`;
+}
+
+function renderVibeGroup(id, heading, note, list, updated) {
+  if (!list.length) return "";
+  return `<section class="vibe-group" aria-labelledby="h-${id}">
+    <h3 id="h-${id}" class="vibe-h">${esc(heading)}</h3>
+    <p class="vibe-note">${esc(note)}</p>
+    <div class="grid3">
+      ${list.map((item) => renderEventCard(item, updated)).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderVibePage(prefix) {
+  const vibe = EXTRAS.events;
+  const groups = vibeGroups();
+  const weekEndLong = formatLong(groups.weekEnd);
+  const body = groups.all.length
+    ? renderVibeGroup("vibe-this-week", "This week", `Happening now through Sunday, ${weekEndLong}.`, groups.thisWeek, vibe.updated)
+      + renderVibeGroup("vibe-coming-up", "Coming up", `Starting after ${weekEndLong}.`, groups.comingUp, vibe.updated)
+    : `<p class="empty-note">${esc(vibe.empty || "New events are coming soon. Send tips to tips@thestonerpost.com.")}</p>`;
+  return `<main id="top" class="wrap"><section class="sec events vibe-page" id="local-vibe" aria-labelledby="h-local-vibe">
+    <div class="sec-h"><h2 id="h-local-vibe">Local Vibe</h2><p>${esc(vibe.intro)}</p></div>
+  </section>${shareLink(prefix, "/local-vibe/", "The Stoner Post Local Vibe")}${renderHero(SITE.sectionImages["local-vibe"], prefix, { eager: true, banner: true })}
+  <p class="vibe-updated"><time datetime="${esc(vibe.updated)}">Updated ${esc(formatLong(vibe.updated))}</time> · Refreshed every week · ${esc(vibe.checked)}</p>
+  ${body}
+  <aside class="vibe-rules"><p><strong>Adults 21+.</strong> The Stoner Post lists only lawful events and does not sell anything. We list a cannabis event only when it has a current state temporary event license or is at a licensed retailer that its city or county allows to host it. Have an event for the list? Email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a>.</p></aside>
+  </main>`;
 }
 
 function renderGlassDeal(item) {
@@ -1914,10 +1971,6 @@ function renderGlassDeals(sectionId = "glass-deals") {
     <div class="sec-h"><h2 id="h-${esc(sectionId)}">Glass &amp; Head Shop Deals</h2><p>${esc(EXTRAS.glass.intro)}</p></div>
     ${body}
   </section>`;
-}
-
-function renderEventsPage(prefix) {
-  return `<main id="top" class="wrap">${shareLink(prefix, "/events/", "The Stoner Post Local Events")}${renderEvents(prefix, { sectionId: "events" })}</main>`;
 }
 
 function renderFrontLead(lead, prefix) {
@@ -3192,7 +3245,7 @@ function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], s
     ["/pop-culture/", stories.some((story) => story.categoryClass === "pop") ? stories.find((story) => story.categoryClass === "pop").date : latest],
     ["/deals/", latest],
     ["/munchies/", latest],
-    ...(EXTRAS.events ? [["/events/", latest]] : []),
+    ...(EXTRAS.events ? [["/local-vibe/", (EXTRAS.events.updated > latest ? EXTRAS.events.updated : latest)]] : []),
     ["/culture/", (latestCultureLifestyle(culture, stories) || { date: latest }).date],
     ["/grow/", columnDate(grow)],
     ["/strains/", strainDate],
@@ -3335,7 +3388,24 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
     ));
   }
   writeSection("deals", "The Stoner Post SoCal Deals", clip(`Licensed California cannabis retail deals and glass-shop accessory deals, checked ${latest.dateDisplay}. The closest shops to Temecula are in Vista and Wildomar.`), renderDealsPage(editions, sectionPrefix), undefined, undefined, ogImageFor(SITE.sectionImages.deals));
-  if (EXTRAS.events) writeSection("events", "The Stoner Post Local Events", clip(`SoCal music, theater, culture and holiday events, starting near Temecula. ${EXTRAS.events.checked.replace(/\s*Age limits and rules are set by each venue\.$/, "")}`), renderEventsPage(sectionPrefix));
+  if (EXTRAS.events) {
+    writeSection("local-vibe", "Local Vibe: SoCal Events | The Stoner Post", clip(`Local Vibe: SoCal music, theater, culture and holiday events from Temecula to LA, refreshed weekly. Updated ${formatLong(EXTRAS.events.updated)}. Adults 21+.`), renderVibePage(sectionPrefix), undefined, undefined, SITE.sectionImages["local-vibe"] ? ogImageFor(SITE.sectionImages["local-vibe"]) : undefined);
+    // Old URL: Local Events lived at /events/ until Dec. 9, 2026. Keep a redirect stub so no link breaks.
+    const eventsDir = path.join(outDir, "events");
+    fs.mkdirSync(eventsDir, { recursive: true });
+    fs.writeFileSync(path.join(eventsDir, "index.html"), pageShell(
+      "Local Vibe: SoCal Events | The Stoner Post",
+      "Local Events is now Local Vibe. This page now lives at /local-vibe/.",
+      "/local-vibe/",
+      sectionPrefix,
+      `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>Local Vibe</h2><p>Local Events is now Local Vibe. It now lives at <a href="../local-vibe/">Local Vibe</a>.</p></div></section></main>`,
+      showArchive,
+      undefined,
+      undefined,
+      undefined,
+      "../local-vibe/",
+    ));
+  }
   writeSection("munchies", "The Stoner Post Munchies", clip(`National Food Day and snack stops for ${latest.dateDisplay}. Adults 21+.`), renderMunchiesPage(editions, sectionPrefix), undefined, undefined, ogImageFor(SITE.sectionImages.munchies));
   writeSection("strains", `The Stoner Post Strains · ${strain.strain}`, clip(`${strain.strain} is Strain of the Month. ${strain.blurb}`), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/strains/", "The Stoner Post Strains")}${renderStrain(strain, sectionPrefix)}${editions.map((edition, index) => `<section class="sec"><div class="sec-h"><h2>Picks · ${esc(edition.dateDisplay)}</h2></div>${renderPicks(edition, index === 0 ? "picks" : `picks-${edition.date}`)}</section>`).join("")}</main>`, undefined, undefined, strain.og ? ogImageFor({ og: strain.og.image, alt: strain.og.alt }) : undefined);
   writeSection("recipes", `The Stoner Post Recipes · ${recipe.title}`, clip(recipe.intro), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/recipes/", recipe.title)}${renderRecipe(recipe)}</main>`);
@@ -3419,6 +3489,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
     "## Read",
     `- [Front page](${ORIGIN}/): newest stories and the daily brief`,
     `- [News](${ORIGIN}/news/): every story, newest first, sources linked`,
+    `- [Local Vibe](${ORIGIN}/local-vibe/): SoCal events from Temecula to LA, refreshed weekly`,
     `- [Lifestyle & Culture](${ORIGIN}/culture/): columns, gear, munchies, events`,
     `- [The Weekly Burn](${ORIGIN}/reviews/): first-hand reviews by Sean Burns, with purchase disclosure`,
     `- [Grow](${ORIGIN}/grow/): home-grow notes for adults 21+ (California allows up to six plants)`,
@@ -3556,8 +3627,20 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   const home = fs.readFileSync(path.join(outDir, "index.html"), "utf8");
   if (EXTRAS.brief && !home.includes('class="daily-brief"')) fail("homepage is missing the daily brief");
   if (EXTRAS.events) {
-    if (!fs.existsSync(path.join(outDir, "events", "index.html"))) fail("events page is missing");
-    if (!home.includes('id="h-events"')) fail("homepage is missing Local Events");
+    const vibePath = path.join(outDir, "local-vibe", "index.html");
+    if (!fs.existsSync(vibePath)) fail("Local Vibe page is missing");
+    if (!home.includes('id="h-local-vibe"')) fail("homepage is missing the Local Vibe block");
+    if (!home.includes('href="local-vibe/"')) fail("homepage Local Vibe block is missing its See all link");
+    if (!/<nav class="main"[\s\S]*?href="local-vibe\/"[\s\S]*?<\/nav>/.test(home)) fail("main nav is missing the Local Vibe tab");
+    const vibeHtml = fs.readFileSync(vibePath, "utf8");
+    for (const needle of ["<title>Local Vibe", 'name="description"', "Adults 21+", "Checked ", 'rel="canonical" href="' + ORIGIN + '/local-vibe/"']) {
+      if (!vibeHtml.includes(needle)) fail(`Local Vibe page is missing: ${needle}`);
+    }
+    if (/Local Events/.test(vibeHtml) || /Local Events/.test(home)) fail("The public label is Local Vibe, not Local Events");
+    const eventsStub = fs.readFileSync(path.join(outDir, "events", "index.html"), "utf8");
+    if (!eventsStub.includes(`rel="canonical" href="${ORIGIN}/local-vibe/"`) || !eventsStub.includes('http-equiv="refresh"') || !eventsStub.includes("../local-vibe/") || !eventsStub.includes("location.replace")) fail("/events/ redirect stub to /local-vibe/ is incomplete");
+    if (!sitemap.includes(`${ORIGIN}/local-vibe/`)) fail("sitemap.xml is missing /local-vibe/");
+    if (sitemap.includes(`${ORIGIN}/events/`)) fail("sitemap.xml should not list the redirected /events/ URL");
   }
   if (EXTRAS.glass) {
     if (!home.includes('id="h-glass-deals"')) fail("homepage is missing Glass & Head Shop Deals");
@@ -3804,7 +3887,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     ...culture.map((item) => ({ item, file: item.path.replace(/^\//, "") })),
     ...grow.map((item) => ({ item, file: item.path.replace(/^\//, "") })),
   ].filter(({ item }) => item.image);
-  for (const section of ["deals", "munchies"]) {
+  for (const section of ["deals", "munchies", "local-vibe"]) {
     if (SITE.sectionImages[section]) withImages.push({ item: { image: SITE.sectionImages[section] }, file: `${section}/` });
   }
   for (const { item, file } of withImages) {

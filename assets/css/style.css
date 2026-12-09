@@ -618,6 +618,16 @@ html[data-theme="dark"] .column .hero img{background:var(--ink);box-shadow:none}
 
 /* Daily brief, Local Events, Glass & Head Shop Deals (Dec. 8, 2026). Simple on purpose; the Art Director may restyle. */
 .events .ev-when{font-weight:700;margin:4px 0}
+/* Local Vibe (renamed from Local Events, Dec. 9, 2026): page, groups, see-all link */
+.events .ev-checked{font-size:13px;color:var(--muted);margin:6px 0}
+.vibe-updated{font-size:14px;color:var(--muted);margin:6px 0 24px}
+.vibe-group{margin:0 0 34px}
+.vibe-h{font:800 clamp(26px,3.4vw,36px)/1 var(--disp);text-transform:uppercase;letter-spacing:.02em;margin:0 0 4px;padding-left:14px;border-left:7px solid var(--red)}
+.vibe-note{margin:0 0 14px;padding-left:21px;font-size:14.5px;color:var(--muted)}
+.vibe-rules{margin:8px 0 40px;padding:14px 18px;border:2px solid var(--line);border-radius:10px;background:var(--card);font-size:14.5px}
+.vibe-rules p{margin:0}
+.more-news a.see-all{font-size:22px}
+
 .events .ev-price,.glass-deals .checked,.glass-deals .exp{font-size:13.5px;color:var(--muted)}
 .empty-note{font-size:15px;color:var(--muted)}
 
@@ -640,10 +650,10 @@ html[data-theme="dark"] .navbar{border-top-color:#2a303c}
 .navbar .wrap{display:block;padding-top:0;padding-bottom:0}
 .navbar nav.main{display:flex;flex-wrap:nowrap;gap:2px;border-top:0;padding-top:0;overflow-x:auto;scrollbar-width:none;justify-content:center}
 .navbar nav.main::-webkit-scrollbar{display:none}
-.navbar nav.main a{background:transparent;border-radius:0;color:#f1eee3;padding:14px 11px 13px;white-space:nowrap;position:relative;box-shadow:none}
+.navbar nav.main a{background:transparent;border-radius:0;color:#f1eee3;padding:14px 9px 13px;white-space:nowrap;position:relative;box-shadow:none}
 .navbar nav.main a:hover,.navbar nav.main a:focus-visible{background:transparent;color:var(--lime)}
 .navbar nav.main a[aria-current="page"]{background:transparent;color:#fff}
-.navbar nav.main a[aria-current="page"]::after{content:"";position:absolute;left:11px;right:11px;bottom:0;height:4px;background:var(--lime)}
+.navbar nav.main a[aria-current="page"]::after{content:"";position:absolute;left:9px;right:9px;bottom:0;height:4px;background:var(--lime)}
 .navbar .nav-toggle{display:none !important}
 html[data-theme="dark"] .navbar nav.main a{box-shadow:none}
 
