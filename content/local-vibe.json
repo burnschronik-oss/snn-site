@@ -126,8 +126,8 @@
       "venue": "The Sound, 2260 Jimmy Durante Blvd.",
       "city": "Del Mar",
       "area": "San Diego",
-      "hook": "Two nights of jam-band sprawl at the Del Mar Fairgrounds venue. The venue lists this show as all ages.",
-      "price": "General admission $60.50, reserved seating $126, per The Sound's event page.",
+      "hook": "Two nights of jam-band sprawl at the Del Mar Fairgrounds venue. The venue sets its own age policy; this site is 21+.",
+      "price": "General admission $60.50, reserved seating $126, per The Sound's event page, as listed Dec. 9, 2026.",
       "link": {
         "href": "https://bellyup.com/calendar/15018633/the-string-cheese-incident-just-keep-spinning-tour",
         "label": "The Sound event page →"
@@ -148,7 +148,8 @@
         "href": "https://thekiaforum.com/event/kroq-almost-acoustic-christmas-5/",
         "label": "Kia Forum event page →"
       },
-      "checked": "2026-12-09"
+      "checked": "2026-12-09",
+      "price": "Sold out, per KROQ's event page on Dec. 9, 2026."
     },
     {
       "name": "Pentatonix: Christmas in the City Tour",
@@ -225,7 +226,7 @@
       "city": "Pala",
       "area": "San Diego",
       "hook": "An '80s new wave lineup: A Flock of Seagulls, Men Without Hats, The Motels, Bow Wow Wow, Animotion and Tommy Tutone, per Pala.",
-      "price": "Tickets $58 to $98, per Pala's event page.",
+      "price": "Tickets $58 to $98, per Pala's event page, as listed Dec. 9, 2026.",
       "link": {
         "href": "https://www.palacasino.com/concert/totally-tubular-festival/",
         "label": "Pala event page →"
@@ -242,7 +243,7 @@
       "city": "West Hollywood",
       "area": "Los Angeles",
       "hook": "Meet local artists and see their work at The Artist Tree's West Hollywood lounge. The event is free and 21+.",
-      "license": "Hosted at a DCC-licensed retailer (C10-0000643-LIC, Active) listed as a consumption lounge.",
+      "license": "State license: DCC retailer C10-0000643-LIC, Active as of Dec. 9, 2026. The venue describes itself as a consumption lounge; we haven't confirmed city on-site consumption authorization.",
       "link": {
         "href": "https://www.theartisttree.com/event/artist-meet-greet/",
         "label": "The Artist Tree event page →"
@@ -258,8 +259,8 @@
       "venue": "The Artist Tree Hawthorne Lounge, 4756 W. Imperial Hwy.",
       "city": "Hawthorne",
       "area": "Los Angeles",
-      "hook": "A gingerbread decorating party hosted by Amber Dorsey at The Artist Tree's Hawthorne lounge. 21+, and space is limited.",
-      "license": "Hosted at a DCC-licensed retailer (C10-0001469-LIC, Active) listed as a consumption lounge.",
+      "hook": "A gingerbread decorating party hosted by Amber Dorsey at The Artist Tree's Hawthorne lounge. Space is limited. 21+ only, per the lounge's ID rule.",
+      "license": "State license: DCC retailer C10-0001469-LIC, Active as of Dec. 9, 2026. The venue describes itself as a consumption lounge; we haven't confirmed city on-site consumption authorization.",
       "link": {
         "href": "https://www.theartisttree.com/event/frosted-toasted-gingerbread-decorating-party-with-amber-dorsey/",
         "label": "The Artist Tree event page →"
@@ -275,8 +276,8 @@
       "venue": "Sessions by the Bay, 700 Bay Marina Dr.",
       "city": "National City",
       "area": "San Diego",
-      "hook": "Solo Pearl performs a live tribute to Lauryn Hill's album at Sessions by the Bay, a 21+ consumption lounge in the South Bay.",
-      "license": "Hosted at a DCC-licensed retailer (C10-0001553-LIC, Active) listed as a consumption lounge.",
+      "hook": "Solo Pearl performs a live tribute to Lauryn Hill's album at Sessions by the Bay, a 21+ cannabis lounge in the South Bay, per the venue.",
+      "license": "State license: DCC retailer C10-0001553-LIC, Active as of Dec. 9, 2026. The venue describes itself as a consumption lounge; we haven't confirmed city on-site consumption authorization.",
       "link": {
         "href": "https://sessionsbythebay.com/events",
         "label": "Sessions by the Bay events calendar →"
@@ -292,8 +293,8 @@
       "venue": "Sessions by the Bay, 700 Bay Marina Dr.",
       "city": "National City",
       "area": "San Diego",
-      "hook": "Divina plays holiday slow jams live at Sessions by the Bay, a 21+ consumption lounge in the South Bay.",
-      "license": "Hosted at a DCC-licensed retailer (C10-0001553-LIC, Active) listed as a consumption lounge.",
+      "hook": "Divina plays holiday slow jams live at Sessions by the Bay, a 21+ cannabis lounge in the South Bay, per the venue.",
+      "license": "State license: DCC retailer C10-0001553-LIC, Active as of Dec. 9, 2026. The venue describes itself as a consumption lounge; we haven't confirmed city on-site consumption authorization.",
       "link": {
         "href": "https://sessionsbythebay.com/events",
         "label": "Sessions by the Bay events calendar →"
