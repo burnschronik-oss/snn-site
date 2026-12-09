@@ -644,6 +644,8 @@ html[data-theme="dark"] .navbar nav.main a{box-shadow:none}
 body:has(.front-hero) .wrap{max-width:1300px}
 /* compact 21+ notice on the front */
 .front-hero{margin-top:0}
+/* small gap between the section nav and the homepage hero when the "Read this first" notice is closed (Dec. 8, 2026) */
+html.tsp-notice-dismissed .notice-dismissible + .front-hero{margin-top:14px}
 main > .notice:first-child{margin:14px 0 16px;padding:7px 14px;font-size:12.5px;line-height:1.45;text-align:center}
 
 /* hero: tabloid lead + daily brief */
