@@ -1842,17 +1842,21 @@ function upcomingEvents(today = todayIso()) {
     .sort((a, b) => (a.start < b.start ? -1 : a.start > b.start ? 1 : 0));
 }
 
-// Local Vibe groups: "This week" = running now through the coming Sunday (Pacific), "Coming up" = starts after that.
-function vibeWeekEnd(today = todayIso()) {
-  const date = parseIso(today, "today");
-  date.setUTCDate(date.getUTCDate() + ((7 - date.getUTCDay()) % 7));
-  return date.toISOString().slice(0, 10);
+// Local Vibe order (Sean, Dec. 9, 2026): cannabis events first, then concerts, then everything else.
+// Within each group, soonest first (upcomingEvents is already sorted by start, and the sort is stable).
+const VIBE_GROUP_ORDER = [
+  { key: "cannabis", id: "vibe-cannabis", heading: "Cannabis Events" },
+  { key: "concert", id: "vibe-concerts", heading: "Concerts" },
+  { key: "other", id: "vibe-more", heading: "More Local Vibe" },
+];
+
+function vibeGroupKey(item) {
+  return item.category === "cannabis" ? "cannabis" : item.category === "concert" ? "concert" : "other";
 }
 
-function vibeGroups(today = todayIso()) {
+function vibeCategoryGroups(today = todayIso()) {
   const all = upcomingEvents(today);
-  const weekEnd = vibeWeekEnd(today);
-  return { today, weekEnd, thisWeek: all.filter((item) => item.start <= weekEnd), comingUp: all.filter((item) => item.start > weekEnd), all };
+  return VIBE_GROUP_ORDER.map((group) => ({ ...group, list: all.filter((item) => vibeGroupKey(item) === group.key) }));
 }
 
 function liveGlassDeals(today = todayIso()) {
@@ -1904,26 +1908,11 @@ function renderEventCard(item, fallbackChecked) {
       </article>`;
 }
 
-// Homepage block: soonest first, but if the cap would hide a category (concert / cannabis), swap one of each in
-// for the last non-category picks, so the block always shows a mix when those events exist (Dec. 9, 2026).
+// Homepage block: same priority as /local-vibe/ (cannabis, then concerts, then the rest; soonest first in each),
+// cut to the limit. No slot is reserved for the third group: if cannabis and concerts fill every slot, it is left out.
 function homepageVibe(all, limit) {
-  const picked = all.slice(0, limit);
-  if (all.length <= limit) return picked;
-  for (const category of VIBE_CATEGORIES) {
-    if (!all.some((item) => item.category === category)) continue;
-    if (picked.some((item) => item.category === category)) continue;
-    const candidate = all.find((item) => item.category === category);
-    let dropAt = -1;
-    for (let i = picked.length - 1; i >= 0; i--) {
-      const c = picked[i].category;
-      // Don't drop the only representative of another category.
-      if (c && VIBE_CATEGORIES.includes(c) && picked.filter((item) => item.category === c).length === 1) continue;
-      dropAt = i;
-      break;
-    }
-    if (dropAt >= 0) picked[dropAt] = candidate;
-  }
-  return picked.sort((a, b) => (a.start < b.start ? -1 : a.start > b.start ? 1 : 0));
+  const ordered = VIBE_GROUP_ORDER.flatMap((group) => all.filter((item) => vibeGroupKey(item) === group.key));
+  return limit ? ordered.slice(0, limit) : ordered;
 }
 
 // Homepage block (limit) and the /local-vibe/ page (grouped, no limit). Same data: content/local-vibe.json.
@@ -1945,11 +1934,10 @@ function renderEvents(prefix, { limit = 0, sectionId = "local-vibe" } = {}) {
   </section>`;
 }
 
-function renderVibeGroup(id, heading, note, list, updated) {
+function renderVibeGroup(id, heading, list, updated) {
   if (!list.length) return "";
   return `<section class="events vibe-group" aria-labelledby="h-${id}">
     <h3 id="h-${id}" class="vibe-h">${esc(heading)}</h3>
-    <p class="vibe-note">${esc(note)}</p>
     <div class="grid3">
       ${list.map((item) => renderEventCard(item, updated)).join("\n      ")}
     </div>
@@ -1958,11 +1946,10 @@ function renderVibeGroup(id, heading, note, list, updated) {
 
 function renderVibePage(prefix) {
   const vibe = EXTRAS.events;
-  const groups = vibeGroups();
-  const weekEndLong = formatLong(groups.weekEnd);
-  const body = groups.all.length
-    ? renderVibeGroup("vibe-this-week", "This week", `Happening now through Sunday, ${weekEndLong}.`, groups.thisWeek, vibe.updated)
-      + renderVibeGroup("vibe-coming-up", "Coming up", `Starting after ${weekEndLong}.`, groups.comingUp, vibe.updated)
+  const groups = vibeCategoryGroups();
+  const total = groups.reduce((sum, group) => sum + group.list.length, 0);
+  const body = total
+    ? groups.map((group) => renderVibeGroup(group.id, group.heading, group.list, vibe.updated)).join("\n  ")
     : `<p class="empty-note">${esc(vibe.empty || "New events are coming soon. Send tips to tips@thestonerpost.com.")}</p>`;
   return `<main id="top" class="wrap"><section class="sec events vibe-page" id="local-vibe" aria-labelledby="h-local-vibe">
     <div class="sec-h"><h2 id="h-local-vibe">Local Vibe</h2><p>${esc(vibe.intro)}</p></div>
