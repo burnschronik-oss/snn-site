@@ -780,7 +780,7 @@ html[data-theme="dark"] .rk-cat.biz{color:var(--gold)}html[data-theme="dark"] .r
 
 @media (max-width:1100px){
   .front-hero{grid-template-columns:1fr}
-  .front-hero .daily-brief{order:-1}
+  /* Dec. 8, 2026 (Sean): stacked layouts show the day's lead story first, then the daily brief (DOM order). Removed .daily-brief{order:-1}. */
   .front-cols{grid-template-columns:1fr;gap:0}
   .front-side{position:static}
   .hed-grid{grid-template-columns:repeat(2,1fr)}
