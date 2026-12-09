@@ -853,7 +853,7 @@ function newsArticleLd({ headline, description, url, date, modified, author, ima
     description: clip(description),
     datePublished: publishedStamp(date),
     dateModified: publishedStamp(modified || date),
-    author: { "@type": "Organization", name: author },
+    author: { "@type": author === "Sean" ? "Person" : "Organization", name: author },
     publisher: {
       "@type": "Organization",
       "@id": `${ORIGIN}/#publisher`,
@@ -888,7 +888,7 @@ function validateColumn(article, fileName, where, byline, folder) {
   only(article, ["publish", "title", "dek", "byline", "date", "slug", "tags", "body", "sources", "image"], where);
   str(article, "title", where);
   str(article, "dek", where);
-  if (article.byline !== byline && article.byline !== "T.S. Post") fail(`${where}.byline must be "${byline}" or "T.S. Post"`);
+  if (article.byline !== byline && article.byline !== "T.S. Post" && article.byline !== "Sean") fail(`${where}.byline must be "${byline}", "T.S. Post" or "Sean"`);
   parseIso(article.date, `${where}.date`);
   const slug = str(article, "slug", where);
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) fail(`${where}.slug must be lowercase words separated by hyphens`);
@@ -914,9 +914,30 @@ function validateColumnBlock(block, where) {
     if (!block.trim()) fail(`${where} must be a non-empty string`);
     return;
   }
+  const kind = block && block.type;
+  if (kind === "figure") {
+    only(block, ["type", "image", "alt", "caption", "width", "height"], where);
+    const rel = str(block, "image", where);
+    if (!/^images\/articles\/[A-Za-z0-9][A-Za-z0-9._-]*\.(webp|jpe?g|png)$/.test(rel)) fail(`${where}.image must look like images/articles/name.webp`);
+    const src = path.join(ROOT, "assets", rel);
+    if (!fs.existsSync(src)) fail(`${where}.image does not match a file at assets/${rel}`);
+    const bytes = fs.statSync(src).size;
+    if (bytes > 300 * 1024) fail(`${where}.image is ${bytes} bytes. Keep it under 300KB.`);
+    str(block, "alt", where);
+    str(block, "caption", where);
+    if (!Number.isInteger(block.width) || block.width < 1) fail(`${where}.width must be a positive integer`);
+    if (!Number.isInteger(block.height) || block.height < 1) fail(`${where}.height must be a positive integer`);
+    return;
+  }
+  if (kind === "box") {
+    only(block, ["type", "title", "html"], where);
+    str(block, "title", where);
+    assertColumnHtml(str(block, "html", where), where);
+    return;
+  }
   only(block, ["type", "html"], where);
   const type = str(block, "type", where);
-  if (!["p", "h2", "h3", "ul"].includes(type)) fail(`${where}.type must be p, h2, h3, or ul`);
+  if (!["p", "h2", "h3", "ul"].includes(type)) fail(`${where}.type must be p, h2, h3, ul, figure, or box`);
   assertColumnHtml(str(block, "html", where), where);
 }
 
@@ -949,8 +970,12 @@ function validateColumnSource(source, where) {
   parseIso(source.date, `${where}.date`);
 }
 
-function renderColumnBlock(block) {
+function renderColumnBlock(block, prefix = "") {
   if (typeof block === "string") return `<p>${richText(block)}</p>`;
+  if (block.type === "figure") {
+    return `<figure class="col-fig"><img src="${esc(prefix + block.image)}" alt="${esc(block.alt)}" width="${block.width}" height="${block.height}" loading="lazy" decoding="async"><figcaption>${esc(block.caption)}</figcaption></figure>`;
+  }
+  if (block.type === "box") return `<aside class="col-box"><h3>${esc(block.title)}</h3><ul>${block.html}</ul></aside>`;
   const html = block.html;
   if (block.type === "ul") return `<ul>${html}</ul>`;
   if (block.type === "h2" || block.type === "h3") return `<${block.type}>${html}</${block.type}>`;
@@ -2578,7 +2603,7 @@ function renderColumnIndex(articles, folder, title, intro, prefix) {
 }
 
 function renderArticle(article, prefix) {
-  const paragraphs = article.body.map((block) => renderColumnBlock(block)).join("\n");
+  const paragraphs = article.body.map((block) => renderColumnBlock(block, prefix)).join("\n");
   const sources = article.sources.length
     ? `<ul>${article.sources.map((source) => renderColumnSource(source)).join("")}</ul>`
     : "";
@@ -3059,7 +3084,7 @@ function fullFeedColumn(article, notice) {
   const figure = feedFigure(image, article.title);
   if (figure) parts.push(figure);
   if (article.dek) parts.push(`<p><em>${esc(article.dek)}</em></p>`);
-  parts.push(article.body.map((block) => renderColumnBlock(block)).join("\n"));
+  parts.push(article.body.map((block) => renderColumnBlock(block, `${ORIGIN}/`)).join("\n"));
   if (article.sources && article.sources.length) {
     parts.push(`<h3>Sources</h3><ul>${article.sources.map((source) => renderColumnSource(source)).join("")}</ul>`);
   }
@@ -3750,7 +3775,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     fail("/strains/ is missing og:image width or height");
   }
   if (!fs.existsSync(path.join(outDir, strainsOg))) fail("Strain OG image was not copied into the site");
-  const seedShop = /northatlanticseed\.com|dutch-passion\.(?:us|com)|seedsman\.com|ilovegrowingmarijuana\.com|trueleafmarket\.com|multiversebeans\.com/i;
+  const seedShop = /northatlanticseed\.com|dutch-passion\.(?:us|com)|seedsman\.com|ilovegrowingmarijuana\.com|trueleafmarket\.com|multiversebeans\.com|thcfarmer\.com/i;
   for (const file of walk(outDir).filter((item) => item.endsWith(".html") || item.endsWith(".xml"))) {
     const published = fs.readFileSync(file, "utf8");
     if (published.includes("Stoner News Network")) fail(`${path.relative(outDir, file)} still contains Stoner News Network`);
