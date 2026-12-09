@@ -22,9 +22,9 @@ const INDEXNOW_KEY = "45287135bbe3ad724112e96c57324ee1";
 const BUSINESS_EMAIL = "sean@thestonerpost.com";
 const BUSINESS_PHONE = "(619) 719-1276";
 const BUSINESS_PHONE_TEL = "+16197191276";
-// Brand marks (Sean, Dec. 8, 2026): "The Stoner Post™" on prominent and first uses, slogan "Top Shelf News™". See "Brand" in README.md.
+// Brand marks (Sean, Dec. 8, 2026): "The Stoner Post™" on prominent and first uses, slogan "Top Shelf News" (no ™ on the slogan, Sean Dec 8, 2026 11:11 PM). See "Brand" in README.md.
 const BRAND_TM = "The Stoner Post™";
-const SLOGAN_TM = "Top Shelf News™";
+const SLOGAN = "Top Shelf News"; // slogan without ™ (Sean, Dec 8, 2026: "remove the trademarks on News, leave on the post")
 const TRADEMARK_LINE = "The Stoner Post and Top Shelf News are trademarks of BurnsChronik Studios.";
 const VISIT_NOTE = "We count visits with Cloudflare Web Analytics, which uses no cookies. After the 21+ check we also load an X advertising pixel that may set cookies and track you across sites; see Privacy.";
 const BEACON = "<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"74684c2eb9364857877c68a96a18c7e2\"}'></script><!-- End Cloudflare Web Analytics -->";
@@ -37,20 +37,20 @@ const ALLOWED_SCRIPTS = new Set([
 const SHOP_GUIDE_URL = "https://thestonerpost.kit.com/fade8d8d9a";
 const SCHEDULES = {
   daily: {
-    taglineHtml: "A new edition every day by 8 AM Pacific. <em>Top Shelf News™</em>",
-    meta: "The Stoner Post: Top Shelf News™. A cannabis magazine for adults 21+. A new edition every day by 8 AM Pacific. Top stories, SoCal deals, munchies and picks.",
+    taglineHtml: "A new edition every day by 8 AM Pacific. <em>Top Shelf News</em>",
+    meta: "The Stoner Post: Top Shelf News. A cannabis magazine for adults 21+. A new edition every day by 8 AM Pacific. Top stories, SoCal deals, munchies and picks.",
     aboutHtml: "The Stoner Post is an online cannabis magazine for adults 21+, with a new edition every day by 8 AM Pacific, published by <strong>BurnsChronik Studios</strong>, Temecula, CA.",
     archive: "Past editions of The Stoner Post, a cannabis magazine for adults 21+ from BurnsChronik Studios. A new edition every day by 8 AM Pacific.",
   },
   mwf: {
-    taglineHtml: "New editions every Monday, Wednesday &amp; Friday. <em>Top Shelf News™</em>",
-    meta: "The Stoner Post: Top Shelf News™. A cannabis magazine for adults 21+. New editions every Monday, Wednesday, and Friday. Top stories, SoCal deals, munchies and picks.",
+    taglineHtml: "New editions every Monday, Wednesday &amp; Friday. <em>Top Shelf News</em>",
+    meta: "The Stoner Post: Top Shelf News. A cannabis magazine for adults 21+. New editions every Monday, Wednesday, and Friday. Top stories, SoCal deals, munchies and picks.",
     aboutHtml: "The Stoner Post is an online cannabis magazine for adults 21+, with new editions every Monday, Wednesday, and Friday, published by <strong>BurnsChronik Studios</strong>, Temecula, CA.",
     archive: "Past editions of The Stoner Post, a cannabis magazine for adults 21+ from BurnsChronik Studios. New editions every Monday, Wednesday, and Friday.",
   },
   weekly: {
-    taglineHtml: "New editions every Monday. <em>Top Shelf News™</em>",
-    meta: "The Stoner Post: Top Shelf News™. A cannabis magazine for adults 21+. New editions every Monday. Top stories, SoCal deals, munchies and picks.",
+    taglineHtml: "New editions every Monday. <em>Top Shelf News</em>",
+    meta: "The Stoner Post: Top Shelf News. A cannabis magazine for adults 21+. New editions every Monday. Top stories, SoCal deals, munchies and picks.",
     aboutHtml: "The Stoner Post is an online cannabis magazine for adults 21+, with a new edition every Monday, published by <strong>BurnsChronik Studios</strong>, Temecula, CA.",
     archive: "Past editions of The Stoner Post, a cannabis magazine for adults 21+ from BurnsChronik Studios. New editions every Monday.",
   },
@@ -2070,7 +2070,7 @@ function renderSignup(prefix, size) {
   const id = size === "home" ? ` id="newsletter"` : "";
   return `<aside class="signup signup-${size}"${id} aria-label="Newsletter signup">
     <h2>${title}</h2>
-    <p>${size === "home" ? `${esc(SLOGAN_TM)}. The day's stories, when there's something worth opening.` : `${esc(SLOGAN_TM)}. One email. No account.`}</p>
+    <p>${size === "home" ? `${esc(SLOGAN)}. The day's stories, when there's something worth opening.` : `${esc(SLOGAN)}. One email. No account.`}</p>
     ${KIT_SIGNUP}
     <p class="signup-guide">New: <a href="${esc(SHOP_GUIDE_URL)}" rel="noopener" target="_blank">free guide to 31 licensed shops near Temecula</a></p>
     <p class="signup-note">21+ only. Unsubscribe anytime. <a href="${privacy}">See our Privacy page.</a></p>
@@ -2692,7 +2692,7 @@ function columnArticleLd(article) {
 
 function renderAbout(prefix) {
   return `<main id="top" class="wrap"><section class="sec" id="about"><div class="sec-h"><h2>About The Stoner Post™</h2></div></section><article class="column">
-    <p class="dek">The Stoner Post is a daily cannabis magazine for adults 21 and older, from BurnsChronik Studios in Temecula, California. Our slogan is Top Shelf News™. It launched in December 2026.</p>
+    <p class="dek">The Stoner Post is a daily cannabis magazine for adults 21 and older, from BurnsChronik Studios in Temecula, California. Our slogan is Top Shelf News. It launched in December 2026.</p>
     <p>The Stoner Post covers US cannabis news: policy, legalization, business, science, and culture. It also covers licensed dispensary deals in Southern California, munchies, grow tips, culture and lifestyle, and pop culture.</p>
     <h3>Masthead</h3>
     <p>Sean Burns, Publisher &amp; Editor.</p>
@@ -3721,7 +3721,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!home.includes('rel="icon"') || !home.includes("apple-touch-icon") || !home.includes("site.webmanifest")) fail("Homepage is missing favicon, apple-touch-icon or manifest links");
   if (!home.includes("wordmark-compact-on-dark.svg") || !home.includes('alt="The Stoner Post"')) fail("Homepage is missing the compact wordmark");
   if (/mellow delivery/i.test(home)) fail("Homepage still shows the old slogan (Mellow delivery)");
-  if (!home.includes(`<em>${SLOGAN_TM}</em>`) || !home.includes(`<span>${BRAND_TM}</span> · <span>${SLOGAN_TM}</span>`)) fail("Homepage masthead tagline or footer brand line is missing the slogan");
+  if (!home.includes(`<em>${SLOGAN}</em>`) || !home.includes(`<span>${BRAND_TM}</span> · <span>${SLOGAN}</span>`)) fail("Homepage masthead tagline or footer brand line is missing the slogan");
   if (!home.includes(TRADEMARK_LINE)) fail("Homepage footer is missing the trademark line");
   if (!home.includes("stoner-post-theme") || !home.includes("stoner-post-21-ok")) fail("Homepage is missing the renamed theme or age-gate keys");
   if (home.includes("snn-theme") || home.includes("snn-21-ok")) fail("Homepage still contains legacy SNN localStorage keys");

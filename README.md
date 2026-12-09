@@ -11,19 +11,19 @@ The live site is static HTML. A push to `main` runs `node scripts/build.js` in G
 
 ## Brand
 
-Set by Sean on Dec. 8, 2026, after Legal cleared the marks. The official slogan is **Top Shelf News™**. It replaces the old slogan "Top Shelf News. Mellow Delivery."
+Set by Sean on Dec. 8, 2026, after Legal cleared the marks. The official slogan is **Top Shelf News**. It replaces the old slogan "Top Shelf News. Mellow Delivery."
 
 - **Name:** write **The Stoner Post™** on the first mention and on prominent uses. In new features and opinion pieces, that means the first mention only. Later mentions in the same piece are plain "The Stoner Post".
-- **Slogan:** write **Top Shelf News™** when the slogan is shown. The ™ stays on the slogan wherever it appears as the slogan.
+- **Slogan:** write **Top Shelf News** when the slogan is shown, **without** a ™. Sean, Dec. 8, 2026 (11:11 PM): "remove the trademarks on News, leave on the post." / "Do that site wide." The ™ stays on **The Stoner Post™**.
 - Don't put ™ on every prose mention, and don't add it to per-article `<title>` tags.
 - Never write "SNN" or "Stoner News Network" in public copy.
-- Where the marks sit on the site (all built in `scripts/build.js` and `scripts/partials/footer-cols.html`, from the `BRAND_TM`, `SLOGAN_TM` and `TRADEMARK_LINE` constants):
-  - Masthead: the left-hand tagline slot under the date ends with "Top Shelf News™". On screens 1100px wide or less that slot is hidden.
-  - Footer: a brand line "The Stoner Post™ · Top Shelf News™" under the footer logo, and the line "The Stoner Post and Top Shelf News are trademarks of BurnsChronik Studios." at the end of the bottom fine print, on every page.
-  - About page: the heading is "About The Stoner Post™", and the dek says "Our slogan is Top Shelf News™."
+- Where the marks sit on the site (all built in `scripts/build.js` and `scripts/partials/footer-cols.html`, from the `BRAND_TM`, `SLOGAN` and `TRADEMARK_LINE` constants):
+  - Masthead: the left-hand tagline slot under the date ends with "Top Shelf News". On screens 1100px wide or less that slot is hidden.
+  - Footer: a brand line "The Stoner Post™ · Top Shelf News" under the footer logo, and the line "The Stoner Post and Top Shelf News are trademarks of BurnsChronik Studios." at the end of the bottom fine print, on every page.
+  - About page: the heading is "About The Stoner Post™", and the dek says "Our slogan is Top Shelf News."
   - Editorial Policy: the first mention in the dek is "The Stoner Post™".
-  - Meta: `og:site_name` is "The Stoner Post™". The homepage and feed default description starts "The Stoner Post: Top Shelf News™."
-  - Newsletter signup blurbs (homepage and footer) start with "Top Shelf News™."
+  - Meta: `og:site_name` is "The Stoner Post™". The homepage and feed default description starts "The Stoner Post: Top Shelf News."
+  - Newsletter signup blurbs (homepage and footer) start with "Top Shelf News."
   - The RSS feeds `feed.xml` and `feed-full.xml` use that default description as the channel description.
 - The logo images (the compact wordmark SVGs, the OG share image, the press-kit logo and PDF) belong to the Art Director. Don't edit them for the marks.
 - The build fails if the homepage shows the old slogan or loses the slogan or trademark line.
