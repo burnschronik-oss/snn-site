@@ -31,3 +31,11 @@ Caveat for Legal: DCC issues retailer licenses, not a separate "lounge" license.
 - The Artist Tree "Puff, Puff, Paint" (Dec 12, West Hollywood): left out; the copy leans on consumption ("elevated painting experience") and it duplicates the same lounge on the same day as Frosted & Toasted.
 - The Jayhawks (Dec 11, Belly Up): sold out on the venue page.
 - Gracie Abrams (Kia Forum, Dec 14-20) and Pechanga NYE: not added, to keep the concert count in the 5-8 range.
+
+## Section banners (shipped Dec. 9, 2026)
+
+Files: `assets/images/local-vibe/section-cannabis.webp`, `section-concerts.webp`, `section-more.webp`, each 1600x500 WebP, under 250 KB (174.6 KB, 217.7 KB, 239.8 KB), no EXIF/XMP metadata. Wired in through the top-level `sections` object in `content/local-vibe.json`.
+
+Credit: Original art made for The Stoner Post by the TheStonerPost Art Director, Dec 9, 2026. Generated with the GenerateImage tool, using the existing Local Vibe hero (`assets/images/articles/local-vibe-hero.webp`) as the style reference; each 16:9 source was cropped to a horizontal band and upscaled to 1600x500 with Pillow, then encoded as WebP at quality 90. Source files: `/workspace/snn/art/local-vibe/`.
+
+Content check (Editor-in-Chief, Dec. 9, 2026): no text, letters or numbers, and no logos. No consumption or sales imagery. The concerts banner shows an anonymous silhouetted crowd and band with no faces or identifying detail; the parent confirmed at 11:17 AM PT that anonymous silhouettes are fine under the "no people" spec.

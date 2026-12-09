@@ -301,5 +301,22 @@
       },
       "checked": "2026-12-09"
     }
-  ]
+  ],
+  "sections": {
+    "cannabis": {
+      "title": "Cannabis Events",
+      "image": "images/local-vibe/section-cannabis.webp",
+      "alt": "Illustrated lounge at night with a glowing lime neon cannabis leaf above low sofas, potted plants and warm string lights, with a palm-lined bay and city lights seen through open windows."
+    },
+    "concerts": {
+      "title": "Concerts",
+      "image": "images/local-vibe/section-concerts.webp",
+      "alt": "Illustrated outdoor amphitheater concert at night, with lime and violet stage lights, palm trees on both sides, string lights and a silhouetted crowd."
+    },
+    "more": {
+      "title": "More Local Vibe",
+      "image": "images/local-vibe/section-more.webp",
+      "alt": "Illustrated harbor at night during a holiday boat parade, with sailboats outlined in lights, fireworks in the sky, string lights along the shore, palm trees and a bell tower."
+    }
+  }
 }
