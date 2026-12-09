@@ -196,6 +196,34 @@ Write like a person in a newsroom. Say the thing, then move on. If a sentence te
 - "Here's what you need to know"
 - "TL;DR"
 
+**Colon lead-in labels** (banned anywhere in body copy, not only at the start of a paragraph; final pass, Dec. 9, 2026, 1:42 PM PT):
+- "Translation:"
+- "Zoom out:"
+- "The short version:" / "Short version:"
+- "Quick note for the record:"
+- "One wrinkle:"
+- "House rules first:"
+- "Our math:"
+- "What survives:"
+- "The twist:"
+- "We'll say this:"
+- "What to do:"
+- "Start with the name:"
+- "Our take:" when it's inside body copy
+- "The catch:"
+- "The kicker:"
+- "Here's the thing:"
+- "The good news:"
+- "The bad news:"
+- "Spoiler:" (or "Spoiler alert:")
+- "Plot twist:"
+- "New in the House version:"
+- "The lesson for readers is simple:"
+
+Exempt: the "Our Take:" section tag at the start of a ticker item, and a "Sources:" line that lists sources. Both stay as they are.
+
+Other short colon lead-ins left as they are because they aren't rhetorical labels: colon-style headlines, deks and real headings; list-item labels in data lists, timelines and checklists; quote introductions such as "As he put it:" or "Iowa State is blunt:"; photo captions ("Photo:"); license lines ("State license:"); and legal disclaimers ("Educational only:").
+
 **Banned stock phrases:** "It's worth noting", "It's important to note", "delve", "dive in" / "dive into", "let's unpack", "navigate the (complex) landscape", "in today's fast-paced", "in a world where", "ever-evolving", "game-changer", "a testament to", "tapestry" / "rich tapestry", "plays a pivotal role", "underscores the importance", "at the end of the day", "in conclusion", "only time will tell", "buckle up", "stay tuned".
 
 **Structure to avoid:**

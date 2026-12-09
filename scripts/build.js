@@ -4137,6 +4137,14 @@ function houseStyleSelfTest() {
     }
     write("2026-12-10-midlabel.json", { date: "2026-12-10", body: "Readers keep asking our read: nobody knows yet, and the big picture: still forming." });
     expect("the same words used mid-sentence, not as a label", false);
+    // Colon lead-in labels are banned anywhere in body copy (Dec. 9, 2026, 1:42 PM PT).
+    const colonLabels = ["Translation:", "Zoom out:", "The short version:", "Short version:", "Quick note for the record:", "One wrinkle:", "House rules first:", "Our math:", "What survives:", "The twist:", "We'll say this:", "What to do:", "Start with the name:", "Our take:", "The catch:", "The kicker:", "Here's the thing:", "The good news:", "The bad news:", "Spoiler:", "Plot twist:", "New in the House version:", "The lesson for readers is simple:"];
+    for (const label of colonLabels) {
+      write("2026-12-10-colon.json", { date: "2026-12-10", body: [{ type: "p", html: `The bill moved on Tuesday, and <em>${label}</em> more words follow here.` }] });
+      expect(`a mid-paragraph colon label '${label}'`, true, label.replace(/:$/, ""));
+    }
+    write("2026-12-10-exempt.json", { date: "2026-12-10", ticker: [{ text: "Our Take: Texas wants counties to vote", link: "#x" }, { text: "New: Our take: five days from the hemp cliff", link: "#y" }], body: "The story itself.\n\nSources: WLOS News 13 (Dec. 3), WRAL (June 3, 2025)." });
+    expect("the 'Our Take:' ticker section tag and a 'Sources:' line", false);
   } finally {
     fs.rmSync(dir, { recursive: true, force: true });
   }
@@ -4250,6 +4258,30 @@ const STYLE_BANNED = [
   ["What this is, and what it isn't:", /(^|[\n.!?"”>])\s*(<(strong|b|em)>)?\s*what this is,? and what it isn['’]t\s*:/i],
   ["What it is and what it isn't:", /(^|[\n.!?"”>])\s*(<(strong|b|em)>)?\s*what it is,? and what it isn['’]t\s*:/i],
   ["The long game:", /(^|[\n.!?"”>])\s*(<(strong|b|em)>)?\s*the long game\s*:/i],
+  // Colon lead-in labels, matched anywhere in the copy (final pass, Dec. 9, 2026, 1:42 PM PT). The "Our Take:" section tag
+  // in the ticker and the "Sources:" list line are exempt (see houseStyleProblems).
+  ["Translation: (as a label)", /\btranslation\s*:/i],
+  ["Zoom out:", /\bzoom out\s*:/i],
+  ["The short version: / Short version:", /\b(the )?short version\s*:/i],
+  ["Quick note for the record:", /\bquick note for the record\s*:/i],
+  ["One wrinkle:", /(^|[\s>"”(])one wrinkle\s*:/i],
+  ["House rules first:", /\bhouse rules first\s*:/i],
+  ["Our math:", /(^|[\s>"”(])our math\s*:/i],
+  ["What survives:", /\bwhat survives\s*:/i],
+  ["The twist:", /\bthe twist\s*:/i],
+  ["We'll say this:", /\bwe['’]?ll say this\s*:/i],
+  ["What to do:", /\bwhat to do\s*:/i],
+  ["Start with the name:", /\bstart with the name\s*:/i],
+  ["Our take: (in body copy)", /\bour take\s*:/i],
+  ["The catch:", /\bthe catch\s*:/i],
+  ["The kicker:", /\bthe kicker\s*:/i],
+  ["Here's the thing:", /\bhere['’]s the thing\s*:/i],
+  ["The good news:", /\bthe good news\s*:/i],
+  ["The bad news:", /\bthe bad news\s*:/i],
+  ["Spoiler:", /\bspoiler( alert)?\s*:/i],
+  ["Plot twist:", /\bplot twist\s*:/i],
+  ["New in the House version:", /\bnew in the house version\s*:/i],
+  ["The lesson for readers is simple:", /\bthe lesson for readers is simple\s*:/i],
   ["Here's what you need to know", /\bhere['’]s what you need to know\b/i],
   ["TL;DR", /\btl;?\s?dr\b/i],
   ["It's worth noting", /\bworth noting\b/i],
@@ -4276,12 +4308,17 @@ const STYLE_BANNED = [
 ];
 const STYLE_EM_DASH_LIMIT = 1;
 
-function styleStrings(value, out) {
-  if (typeof value === "string") out.push(value);
-  else if (Array.isArray(value)) value.forEach((v) => styleStrings(v, out));
-  else if (value && typeof value === "object") Object.values(value).forEach((v) => styleStrings(v, out));
+function styleStrings(value, out, keyPath = []) {
+  if (typeof value === "string") out.push({ text: value, keyPath });
+  else if (Array.isArray(value)) value.forEach((v, i) => styleStrings(v, out, keyPath.concat(String(i))));
+  else if (value && typeof value === "object") Object.entries(value).forEach(([k, v]) => styleStrings(v, out, keyPath.concat(k)));
   return out;
 }
+
+// Exempt uses of colon labels: the "Our Take:" section tag that opens a ticker item, and a "Sources:" list line.
+const STYLE_EXEMPT = [
+  { name: "Our take: (in body copy)", test: (entry) => entry.keyPath[0] === "ticker" && /^\s*(new:\s*)?our take\s*:/i.test(entry.text) },
+];
 
 function styleContentFiles(contentDir) {
   const files = [];
@@ -4308,12 +4345,14 @@ function houseStyleProblems(contentDir) {
       continue; // the normal loaders report invalid JSON
     }
     const strings = styleStrings(data, []);
-    for (const s of strings) {
+    for (const entry of strings) {
       for (const [name, re] of STYLE_BANNED) {
-        if (re.test(s)) problems.push(`${rel}: banned phrase "${name}" (house style: sound human, see README)`);
+        if (!re.test(entry.text)) continue;
+        if (STYLE_EXEMPT.some((x) => x.name === name && x.test(entry))) continue;
+        problems.push(`${rel}: banned phrase "${name}" (house style: sound human, see README)`);
       }
     }
-    const dashes = strings.reduce((n, s) => n + (s.match(/\u2014|&mdash;|&#8212;|&#x2014;/gi) || []).length, 0);
+    const dashes = strings.reduce((n, entry) => n + (entry.text.match(/\u2014|&mdash;|&#8212;|&#x2014;/gi) || []).length, 0);
     if (dashes > STYLE_EM_DASH_LIMIT) {
       problems.push(`${rel}: ${dashes} em dashes; house style allows at most ${STYLE_EM_DASH_LIMIT} per piece`);
     }
