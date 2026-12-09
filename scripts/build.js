@@ -1024,6 +1024,13 @@ function paragraphs(value) {
     .join("\n        ");
 }
 
+// "Read the full feature →" (a link to one of our own features) renders as a button (Dec. 8, 2026).
+// Same <a>, same href, rel and target; only the class changes. Every other source link keeps class "src".
+function storyLinkHtml(link) {
+  const isFeatureCta = /^\s*read the full feature\b/i.test(plain(link.label || ""));
+  return extLink(link.href, link.label, isFeatureCta ? "src feature-cta" : "src");
+}
+
 function extLink(href, label, className) {
   const cls = className ? ` class="${className}"` : "";
   return `<a${cls} href="${esc(href)}" rel="noopener" target="_blank">${esc(label)}</a>`;
@@ -1088,7 +1095,7 @@ function renderStory(storyItem, isLead, desk) {
   return `<article class="${isLead ? "story big" : "card story"}"${idAttr}>
         ${isLead ? `${head}${hero}` : `${hero}${head}`}
         ${paragraphs(storyItem.body)}
-        ${extLink(storyItem.link.href, storyItem.link.label, "src")}
+        ${storyLinkHtml(storyItem.link)}
         ${extra}${clock}
       </article>`;
 }
@@ -2667,7 +2674,7 @@ function renderStoryArticle(story, prefix, all = []) {
     ${hero}
     <div class="article-body">
       ${paragraphs(story.body)}
-      ${extLink(story.link.href, story.link.label, "src")}
+      ${storyLinkHtml(story.link)}
       ${extra}${clock}
     </div>
     ${shareLink(prefix, href, story.headline)}

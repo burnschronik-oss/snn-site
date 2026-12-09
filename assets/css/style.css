@@ -139,6 +139,13 @@ section.sec{padding:44px 0 8px}
 .story p{margin:0 0 10px}
 .src{font-weight:700;text-decoration:none;border-bottom:3px solid var(--lime);padding-bottom:1px}
 .src:hover{background:var(--lime);color:var(--ink)}
+/* "Read the full feature →" as a button (Dec. 8, 2026): same look as the header "Get the newsletter" button. */
+a.src.feature-cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;margin:6px 0 8px;padding:12px 26px;font:800 21px/1 var(--disp);letter-spacing:.06em;text-transform:uppercase;text-align:center;text-decoration:none;color:var(--ink);background:var(--lime);border:3px solid var(--border);border-bottom:3px solid var(--border);border-radius:8px;box-shadow:4px 4px 0 var(--shadow);transition:transform .12s ease,box-shadow .12s ease,background-color .12s ease}
+a.src.feature-cta:hover{color:var(--ink);background:#c6ff63;transform:translate(-1px,-1px);box-shadow:6px 6px 0 var(--shadow)}
+a.src.feature-cta:active{color:var(--ink);background:var(--lime);transform:translate(3px,3px);box-shadow:1px 1px 0 var(--shadow)}
+a.src.feature-cta:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+@media (max-width:640px){a.src.feature-cta{display:flex;width:100%;font-size:22px;padding:12px 18px}}
+@media (prefers-reduced-motion:reduce){a.src.feature-cta{transition:none}}
 .src2{font-size:13px;color:var(--muted)}
 
 .lead{display:grid;grid-template-columns:1.35fr 1fr;gap:26px;margin-bottom:26px;align-items:start}
