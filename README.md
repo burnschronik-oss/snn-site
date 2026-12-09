@@ -191,6 +191,8 @@ Write like a person in a newsroom. Say the thing, then move on. If a sentence te
 - "What's at stake:"
 - "The upshot:"
 - "Big picture:" (or "The big picture:")
+- "What this is, and what it isn't:" / "What it is and what it isn't:"
+- "The long game:"
 - "Here's what you need to know"
 - "TL;DR"
 

@@ -4129,7 +4129,7 @@ function houseStyleSelfTest() {
     expect("a file with two em dashes", true, "em dashes");
     write("2026-12-10-bottom.json", { date: "2026-12-10", body: [{ type: "h2", html: "The bottom line" }] });
     expect("a column heading 'The bottom line'", true, "Bottom line");
-    for (const label of ["What happens next:", "Here's the headline version:", "One caution:", "Our read:", "What's at stake:", "The upshot:", "Big picture:"]) {
+    for (const label of ["What happens next:", "Here's the headline version:", "One caution:", "Our read:", "What's at stake:", "The upshot:", "Big picture:", "What this is, and what it isn't:", "What it is and what it isn't:", "The long game:"]) {
       write("2026-12-10-label.json", { date: "2026-12-10", body: [{ type: "p", html: `Some news first. ${label} more words follow.` }] });
       expect(`a sentence-starting label '${label}'`, true, label.replace(/:$/, ""));
       write("2026-12-10-label.json", { date: "2026-12-10", body: `${label} The paragraph opens with it.` });
@@ -4247,6 +4247,9 @@ const STYLE_BANNED = [
   ["What's at stake:", /(^|[\n.!?"”>])\s*(<(strong|b|em)>)?\s*what['’]s at stake\s*:/i],
   ["The upshot:", /(^|[\n.!?"”>])\s*(<(strong|b|em)>)?\s*the upshot\s*:/i],
   ["Big picture:", /(^|[\n.!?"”>])\s*(<(strong|b|em)>)?\s*(the )?big picture\s*:/i],
+  ["What this is, and what it isn't:", /(^|[\n.!?"”>])\s*(<(strong|b|em)>)?\s*what this is,? and what it isn['’]t\s*:/i],
+  ["What it is and what it isn't:", /(^|[\n.!?"”>])\s*(<(strong|b|em)>)?\s*what it is,? and what it isn['’]t\s*:/i],
+  ["The long game:", /(^|[\n.!?"”>])\s*(<(strong|b|em)>)?\s*the long game\s*:/i],
   ["Here's what you need to know", /\bhere['’]s what you need to know\b/i],
   ["TL;DR", /\btl;?\s?dr\b/i],
   ["It's worth noting", /\bworth noting\b/i],
