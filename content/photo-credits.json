@@ -776,6 +776,57 @@
       "originalDimensions": "4032x3024",
       "checked": "2026-12-09",
       "kind": "representative (caramel popcorn, not this recipe)"
+    },
+    {
+      "article": "content/culture/2026-12-10-top-gifts-for-stoners.json",
+      "slug": "gift-guide-papers",
+      "file": "assets/images/articles/gift-guide-papers.webp",
+      "commonsFile": "File:Cigarette rolling papers (10).JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cigarette_rolling_papers_(10).JPG",
+      "author": "Chmee2",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "originalDimensions": "3456x2304",
+      "checked": "2026-12-09",
+      "kind": "representative (assorted rolling papers, not RAW)"
+    },
+    {
+      "article": "content/culture/2026-12-10-top-gifts-for-stoners.json",
+      "slug": "gift-guide-lighter",
+      "file": "assets/images/articles/gift-guide-lighter.webp",
+      "commonsFile": "File:Disposable lighter with piezo ignition.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Disposable_lighter_with_piezo_ignition.JPG",
+      "author": "Dmitry G",
+      "license": "Public domain",
+      "originalDimensions": "3648x2736",
+      "checked": "2026-12-09",
+      "kind": "representative (a disposable lighter, no visible brand)"
+    },
+    {
+      "article": "content/culture/2026-12-10-top-gifts-for-stoners.json",
+      "slug": "gift-guide-peanut-butter-cups",
+      "file": "assets/images/articles/gift-guide-peanut-butter-cups.webp",
+      "commonsFile": "File:Chocolate peanut butter cups-2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chocolate_peanut_butter_cups-2.jpg",
+      "author": "jules",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "originalDimensions": "4256x2832",
+      "checked": "2026-12-09",
+      "kind": "representative (peanut butter cups, not Trader Joe's)"
+    },
+    {
+      "article": "content/culture/2026-12-10-top-gifts-for-stoners.json",
+      "slug": "gift-guide-tree",
+      "file": "assets/images/articles/gift-guide-tree.webp",
+      "commonsFile": "File:Small indoor Christmas Tree in home with presents.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Small_indoor_Christmas_Tree_in_home_with_presents.jpg",
+      "author": "Ken Mayer",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "originalDimensions": "3240x4320",
+      "checked": "2026-12-09",
+      "kind": "representative (a Christmas tree, not the High Times tree)"
     }
   ]
 }
