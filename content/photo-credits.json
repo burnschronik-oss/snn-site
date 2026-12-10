@@ -792,6 +792,18 @@
     },
     {
       "article": "content/culture/2026-12-10-top-gifts-for-stoners.json",
+      "slug": "gift-guide-lighter",
+      "file": "assets/images/articles/gift-guide-lighter.webp",
+      "commonsFile": "File:Disposable lighter with piezo ignition.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Disposable_lighter_with_piezo_ignition.JPG",
+      "author": "Dmitry G",
+      "license": "Public domain",
+      "originalDimensions": "3648x2736",
+      "checked": "2026-12-09",
+      "kind": "representative (a disposable lighter, no visible brand)"
+    },
+    {
+      "article": "content/culture/2026-12-10-top-gifts-for-stoners.json",
       "slug": "gift-guide-peanut-butter-cups",
       "file": "assets/images/articles/gift-guide-peanut-butter-cups.webp",
       "commonsFile": "File:Chocolate peanut butter cups-2.jpg",
