@@ -1,0 +1,112 @@
+<script>
+(function(){
+  function pacificToday(){
+    return new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+  }
+  // Pinned items hide on their "expires" date (Pacific), even if the site hasn't been rebuilt.
+  var today = pacificToday();
+  var pins = document.querySelectorAll("[data-pin-expires]");
+  for (var i = 0; i < pins.length; i++) {
+    if (today >= pins[i].getAttribute("data-pin-expires")) pins[i].hidden = true;
+  }
+
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)");
+  var sliders = document.querySelectorAll("[data-hero-slider]");
+  for (var s = 0; s < sliders.length; s++) setup(sliders[s]);
+
+  function setup(root){
+    var track = root.querySelector(".hs-track");
+    var slides = Array.prototype.slice.call(root.querySelectorAll(".hs-slide")).filter(function(el){ return !el.hidden; });
+    var dots = Array.prototype.slice.call(root.querySelectorAll(".hs-dot"));
+    var prev = root.querySelector(".hs-prev");
+    var next = root.querySelector(".hs-next");
+    var pause = root.querySelector(".hs-pause");
+    var live = root.querySelector(".hs-live");
+    // Drop dots that belong to an expired pinned slide.
+    var allSlides = Array.prototype.slice.call(root.querySelectorAll(".hs-slide"));
+    dots.forEach(function(dot, i){ if (allSlides[i] && allSlides[i].hidden) dot.hidden = true; });
+    dots = dots.filter(function(d){ return !d.hidden; });
+    var n = slides.length;
+    if (n < 2) { var c = root.querySelector(".hs-controls"); if (c) c.hidden = true; return; }
+    slides.forEach(function(el, i){ el.setAttribute("aria-label", (i + 1) + " of " + n); });
+    var interval = parseInt(root.getAttribute("data-interval") || "6000", 10);
+    var index = Math.max(0, slides.findIndex(function(el){ return el.classList.contains("is-active"); }));
+    var timer = null, hovering = false, focused = false, userPaused = false, announced = false;
+
+    function show(to, userAction){
+      index = (to + n) % n;
+      slides.forEach(function(el, i){
+        var on = i === index;
+        el.classList.toggle("is-active", on);
+        if (on) el.removeAttribute("aria-hidden"); else el.setAttribute("aria-hidden", "true");
+        var links = el.querySelectorAll("a,button");
+        for (var k = 0; k < links.length; k++) { if (on) links[k].removeAttribute("tabindex"); else links[k].setAttribute("tabindex", "-1"); }
+      });
+      placeControls();
+      dots.forEach(function(d, i){ d.classList.toggle("is-active", i === index); if (i === index) d.setAttribute("aria-current", "true"); else d.removeAttribute("aria-current"); });
+      if (live) {
+        if (userAction || !autoAllowed()) { var h = slides[index].querySelector(".lead-x-h"); live.textContent = "Slide " + (index + 1) + " of " + n + (h ? ": " + h.textContent : ""); }
+        else live.textContent = "";
+      }
+    }
+    function autoAllowed(){ return !(reduce && reduce.matches) && !userPaused; }
+    function start(){
+      stop();
+      if (!autoAllowed() || hovering || focused) return;
+      timer = setInterval(function(){ show(index + 1, false); }, interval);
+    }
+    function stop(){ if (timer) { clearInterval(timer); timer = null; } }
+    function syncPause(){
+      if (!pause) return;
+      if (reduce && reduce.matches) { pause.hidden = true; return; }
+      pause.hidden = false;
+      pause.setAttribute("aria-pressed", userPaused ? "true" : "false");
+      pause.setAttribute("aria-label", userPaused ? "Start automatic slide rotation" : "Pause automatic slide rotation");
+    }
+
+    prev.addEventListener("click", function(){ show(index - 1, true); start(); });
+    next.addEventListener("click", function(){ show(index + 1, true); start(); });
+    dots.forEach(function(d, i){ d.addEventListener("click", function(){ show(i, true); start(); }); });
+    if (pause) pause.addEventListener("click", function(){ userPaused = !userPaused; syncPause(); start(); });
+
+    root.addEventListener("mouseenter", function(){ hovering = true; stop(); });
+    root.addEventListener("mouseleave", function(){ hovering = false; start(); });
+    root.addEventListener("focusin", function(){ focused = true; stop(); });
+    root.addEventListener("focusout", function(e){ if (!root.contains(e.relatedTarget)) { focused = false; start(); } });
+    root.addEventListener("keydown", function(e){
+      if (e.key === "ArrowLeft") { e.preventDefault(); show(index - 1, true); start(); }
+      else if (e.key === "ArrowRight") { e.preventDefault(); show(index + 1, true); start(); }
+    });
+    document.addEventListener("visibilitychange", function(){ if (document.hidden) stop(); else start(); });
+
+    // Swipe on touch screens.
+    var x0 = null, y0 = null;
+    track.addEventListener("touchstart", function(e){ if (e.touches.length !== 1) return; x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; stop(); }, {passive:true});
+    track.addEventListener("touchend", function(e){
+      if (x0 === null) return;
+      var t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0;
+      x0 = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.2) show(index + (dx < 0 ? 1 : -1), true);
+      start();
+    }, {passive:true});
+    if (reduce && reduce.addEventListener) reduce.addEventListener("change", function(){ syncPause(); start(); });
+
+    // Keep the controls at the bottom-left of the image, just above each slide's photo credit.
+    function placeControls(){
+      const slide = slides[index];
+      const link = slide.querySelector(".lead-x-link");
+      const credit = slide.querySelector(".lead-x-credit");
+      if (!link) return;
+      const gap = credit ? Math.max(0, slide.getBoundingClientRect().bottom - link.getBoundingClientRect().bottom) : 0;
+      root.style.setProperty("--hs-credit", Math.round(gap + 12) + "px");
+    }
+    window.addEventListener("resize", function(){ setTimeout(placeControls, 50); });
+    slides.forEach(function(el){ el.querySelectorAll("img").forEach(function(img){ if (!img.complete) img.addEventListener("load", placeControls); }); });
+
+    show(index, false);
+    placeControls();
+    syncPause();
+    start();
+  }
+})();
+</script>

@@ -168,7 +168,7 @@ function ogImageFor(image) {
 function loadSite() {
   const file = path.join(ROOT, "content", "site.json");
   const site = readJson(file);
-  only(site, ["schedule", "submitEndpoint", "sectionImages"], "content/site.json");
+  only(site, ["schedule", "submitEndpoint", "sectionImages", "pinned"], "content/site.json");
   const schedule = str(site, "schedule", "content/site.json");
   if (!SCHEDULES[schedule]) fail('content/site.json schedule must be "daily", "mwf", or "weekly"');
   const submitEndpoint = site.submitEndpoint === undefined ? "" : site.submitEndpoint;
@@ -184,7 +184,8 @@ function loadSite() {
       sectionImages[key] = site.sectionImages[key];
     }
   }
-  SITE = { schedule, submitEndpoint, sectionImages, ...SCHEDULES[schedule] };
+  const pinned = validatePinned(site.pinned);
+  SITE = { schedule, submitEndpoint, sectionImages, pinned, ...SCHEDULES[schedule] };
   return SITE;
 }
 
@@ -1523,6 +1524,8 @@ function renderNav(prefix, { showArchive, currentPath }) {
     const current = navCurrent("archive/", currentPath);
     links.push(`<a href="${esc(href)}"${current ? ' aria-current="page"' : ""}>Archive</a>`);
   }
+  const pinNav = renderPinnedNavItem(prefix, currentPath);
+  if (pinNav) links.splice(1, 0, pinNav); // right after Front, so it shows on mobile without scrolling the nav
   return `<button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-menu">Menu</button>
   <nav class="main" id="site-menu" aria-label="Sections">
     ${links.join("\n    ")}
@@ -1802,6 +1805,167 @@ function withGameRail(articleHtml, prefix, seed) {
 }
 
 
+// ---- Pinned feature (mockups, Dec. 9, 2026): gift guide placements A (header nav), B (card atop the daily brief), C (hero slider) ----
+// content/site.json "pinned". Each placement has its own on/off flag. "expires" is the first Pacific date the pinned
+// item is gone: expires 2027-01-02 means it shows through Jan. 1 and is hidden from Jan. 2 (build time, plus a small
+// client script for pages that aren't rebuilt).
+function validatePinned(pinned) {
+  if (pinned === undefined) return null;
+  const where = "content/site.json pinned";
+  only(pinned, ["header", "brief", "slider", "url", "navLabel", "badge", "headline", "cta", "kicker", "story", "image", "imageAlt", "expires", "sliderStories"], where);
+  for (const key of ["header", "brief", "slider"]) {
+    if (pinned[key] !== undefined && typeof pinned[key] !== "boolean") fail(`${where}.${key} must be true or false`);
+  }
+  const url = str(pinned, "url", where);
+  if (!/^\/[a-z0-9\-\/]*\/$/.test(url)) fail(`${where}.url must be a site path like /culture/top-gifts-for-stoners/`);
+  for (const key of ["navLabel", "badge", "headline", "cta", "kicker"]) optionalStr(pinned, key, where);
+  if (pinned.expires !== undefined) parseIso(pinned.expires, `${where}.expires`);
+  const image = str(pinned, "image", where);
+  if (!ARTICLE_IMAGE_RE.test(image)) fail(`${where}.image must look like images/articles/name.webp`);
+  const src = path.join(ROOT, "assets", image);
+  if (!fs.existsSync(src)) fail(`${where}.image does not match a file at assets/${image}`);
+  if (fs.statSync(src).size > 300 * 1024) fail(`${where}.image is over 300KB`);
+  str(pinned, "imageAlt", where);
+  if (pinned.sliderStories !== undefined && (!Number.isInteger(pinned.sliderStories) || pinned.sliderStories < 2 || pinned.sliderStories > 4)) {
+    fail(`${where}.sliderStories must be 2, 3 or 4`);
+  }
+  let story = null;
+  if (pinned.story !== undefined) {
+    const rel = str(pinned, "story", where);
+    if (!/^culture\/[a-z0-9\-]+\.json$/.test(rel)) fail(`${where}.story must look like culture/2026-12-10-slug.json`);
+    const file = path.join(ROOT, "content", rel);
+    if (!fs.existsSync(file)) fail(`${where}.story does not match a file at content/${rel}`);
+    story = readJson(file);
+  }
+  return { ...pinned, storyData: story };
+}
+
+function pinnedLive(today = todayIso()) {
+  const pin = SITE && SITE.pinned;
+  if (!pin) return null;
+  if (pin.expires && today >= pin.expires) return null;
+  return pin;
+}
+
+function pinHref(pin, prefix) {
+  return `${prefix || ""}${pin.url.replace(/^\//, "")}`;
+}
+
+function pinExpiresAttr(pin) {
+  return pin.expires ? ` data-pin-expires="${esc(pin.expires)}"` : "";
+}
+
+// Option C: hero story slider in the lead spot. Slides are the top stories from the front page, with the pinned
+// gift guide as slide 2 while it is live. After it expires the slider shows the top stories only.
+function heroSliderOn() {
+  return !!(SITE && SITE.pinned && SITE.pinned.slider);
+}
+
+function heroStorySlide(story, prefix, { eager = false } = {}) {
+  return {
+    href: storyHref(story, prefix),
+    path: story.path || storyPath(story),
+    headline: story.headline,
+    dek: story.dek,
+    kicker: story.category,
+    by: `By The Stoner Post · ${storyStamp(story)}`,
+    image: story.image ? { src: story.image.image, alt: story.image.alt, width: story.image.width, height: story.image.height } : null,
+    credit: story.image ? `${esc(story.image.caption || (story.image.credit ? "" : ILLUSTRATION_CAPTION))}${story.image.credit ? ` ${renderPhotoCredit(story.image.credit)}` : ""}` : "",
+    eager,
+  };
+}
+
+function heroPinnedSlide(pin, prefix) {
+  const data = pin.storyData || {};
+  const byline = data.byline ? `By ${esc(data.byline)}` : "";
+  const date = data.date ? `<time datetime="${esc(data.date)}">${esc(formatLong(data.date))}</time>` : "";
+  return {
+    href: pinHref(pin, prefix),
+    path: pin.url,
+    headline: data.title || pin.headline,
+    dek: data.dek || "",
+    kicker: pin.kicker || "Lifestyle & Culture",
+    badge: pin.badge || "Holiday Pick",
+    by: [byline, date].filter(Boolean).join(" · "),
+    image: { src: pin.image, alt: pin.imageAlt, width: 1200, height: 900 },
+    credit: ILLUSTRATION_CAPTION,
+    pinned: true,
+  };
+}
+
+// The news stories in the slider: the lead first, then the next stories in front-page order.
+function heroSliderStories(stories, lead) {
+  const count = (SITE.pinned && SITE.pinned.sliderStories) || 3;
+  return [lead, ...stories.filter((story) => story.path !== lead.path)].slice(0, count);
+}
+
+function renderHeroSlider(stories, lead, prefix) {
+  const ordered = heroSliderStories(stories, lead);
+  const slides = ordered.map((story, index) => heroStorySlide(story, prefix, { eager: index === 0 }));
+  const gift = pinnedLive();
+  if (gift) slides.splice(Math.min(1, slides.length), 0, heroPinnedSlide(gift, prefix));
+  if (slides.length < 2) return `${renderFrontLead(lead, prefix)}\n    ${shareLink(prefix || "./", lead.path, lead.headline)}`;
+  const total = slides.length;
+  const items = slides.map((slide, index) => {
+    const img = slide.image
+      ? `<img src="${esc((prefix || "") + slide.image.src)}" alt="${esc(slide.image.alt)}" width="${slide.image.width}" height="${slide.image.height}"${slide.eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`
+      : "";
+    const badge = slide.badge ? `<span class="hs-badge">${esc(slide.badge)}</span>` : "";
+    return `<div class="hs-slide${index === 0 ? " is-active" : ""}" role="group" aria-roledescription="slide" aria-label="${index + 1} of ${total}"${index === 0 ? "" : ' aria-hidden="true"'}${slide.pinned && gift ? pinExpiresAttr(gift) : ""}>
+        <article class="lead-x${img ? "" : " no-img"}">
+          <a class="lead-x-link" href="${esc(slide.href)}"${index === 0 ? "" : ' tabindex="-1"'}>
+            ${img}
+            <span class="lead-x-copy">
+              <span class="hs-kickers">${badge}<span class="kicker">${esc(slide.kicker)}</span></span>
+              <span class="lead-x-h">${inline(slide.headline)}</span>
+              ${slide.dek ? `<span class="lead-x-dek">${inline(slide.dek)}</span>` : ""}
+              <span class="lead-x-by">${slide.by}</span>
+            </span>
+          </a>
+          ${slide.credit ? `<p class="lead-x-credit">${slide.credit}</p>` : ""}
+        </article>
+      </div>`;
+  }).join("\n      ");
+  const dots = slides.map((slide, index) => `<button type="button" class="hs-dot${index === 0 ? " is-active" : ""}" aria-label="Slide ${index + 1}: ${esc(plain(slide.headline))}"${index === 0 ? ' aria-current="true"' : ""}></button>`).join("");
+  return `<div class="hero-slider" data-hero-slider data-interval="6000" role="region" aria-roledescription="carousel" aria-label="Top stories">
+      <div class="hs-track">
+      ${items}
+      </div>
+      <div class="hs-controls" role="group" aria-label="Slide controls">
+        <button type="button" class="hs-arrow hs-prev" aria-label="Previous slide"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M10.5 2.5 5 8l5.5 5.5 1.4-1.4L7.8 8l4.1-4.1z"/></svg></button>
+        <div class="hs-dots">${dots}</div>
+        <button type="button" class="hs-arrow hs-next" aria-label="Next slide"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="m5.5 2.5 5.5 5.5-5.5 5.5-1.4-1.4L8.2 8 4.1 3.9z"/></svg></button>
+        <button type="button" class="hs-pause" aria-label="Pause automatic slide rotation"><svg class="hs-ico-pause" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M4 2h3v12H4zm5 0h3v12H9z"/></svg><svg class="hs-ico-play" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M4 2l10 6-10 6z"/></svg></button>
+      </div>
+      <p class="sr hs-live" aria-live="polite"></p>
+    </div>
+    ${shareLink(prefix || "./", lead.path, lead.headline)}`;
+}
+
+// Option A: plain "Gifts" nav item with a small red dot.
+function renderPinnedNavItem(prefix, currentPath) {
+  const pin = pinnedLive();
+  if (!pin || !pin.header) return "";
+  const current = ("/" + pin.url.replace(/^\//, "")) === currentPath;
+  return `<a class="nav-pin" href="${esc(pinHref(pin, prefix))}"${current ? ' aria-current="page"' : ""}${pinExpiresAttr(pin)}><span class="nav-pin-dot" aria-hidden="true"></span>${esc(pin.navLabel || "Gifts")}<span class="sr">: holiday gift guide</span></a>`;
+}
+
+// Option B: compact card at the top of "What You Need to Know Today".
+function renderPinnedCard(prefix) {
+  const pin = pinnedLive();
+  if (!pin || !pin.brief) return "";
+  return `<aside class="pin-card" aria-label="Holiday gift guide"${pinExpiresAttr(pin)}>
+      <a class="pin-card-link" href="${esc(pinHref(pin, prefix))}">
+        <img class="pin-card-img" src="${esc((prefix || "") + pin.image)}" alt="${esc(pin.imageAlt)}" width="240" height="240" loading="lazy" decoding="async">
+        <span class="pin-card-copy">
+          <span class="pin-card-badge">${esc(pin.badge || "Holiday Pick")}</span>
+          <span class="pin-card-h">${esc(pin.headline || "")}</span>
+          <span class="pin-card-cta">${esc(pin.cta || "See the picks")}</span>
+        </span>
+      </a>
+    </aside>`;
+}
+
 // ---- Daily modules kept in their own content files (added Dec. 8, 2026) ----
 // content/daily-brief.json  "What You Need to Know Today" (homepage, near the top)
 // content/local-vibe.json   Local Vibe (homepage block + /local-vibe/); refreshed weekly; past events drop at build time
@@ -1922,7 +2086,10 @@ function briefHref(item, prefix) {
 
 function renderDailyBrief(prefix = "") {
   const brief = EXTRAS.brief;
-  if (!brief || !Array.isArray(brief.items) || !brief.items.length) return "";
+  if (!brief || !Array.isArray(brief.items) || !brief.items.length) {
+    const card = renderPinnedCard(prefix);
+    return card ? `<section class="daily-brief daily-brief-pin-only" aria-label="Holiday gift guide">${card}</section>` : "";
+  }
   const items = brief.items.map((item) => {
     const href = briefHref(item, prefix);
     const external = item.ours ? "" : ' rel="noopener" target="_blank"';
@@ -1934,6 +2101,7 @@ function renderDailyBrief(prefix = "") {
   }).join("\n      ");
   const updated = brief.updated ? ` · Updated ${esc(brief.updated)}` : "";
   return `<section class="daily-brief" aria-labelledby="h-brief">
+    ${renderPinnedCard(prefix)}
     <h2 id="h-brief"><span class="db-dot" aria-hidden="true"></span>${esc(brief.title || "What You Need to Know Today")}</h2>
     <p class="db-date"><time datetime="${esc(brief.date)}">${esc(formatLong(brief.date))}</time>${updated}${brief.intro ? `<span class="db-intro">${esc(brief.intro)}</span>` : ""}</p>
     <ol>
@@ -2193,7 +2361,10 @@ function renderPotwBand(potw, prefix) {
 function renderRollingFront(stories, edition, ctx) {
   const { prefix } = ctx;
   const lead = pickLead(stories);
-  const rest = stories.filter((story) => story.path !== lead.path);
+  // Dec. 10, 2026 (Sean picked the hero slider): stories shown in the slider, the lead included, don't repeat in the
+  // story card row below it. The row keeps 4 cards by pulling up the next stories.
+  const sliderPaths = new Set(heroSliderOn() ? heroSliderStories(stories, lead).map((story) => story.path) : []);
+  const rest = stories.filter((story) => story.path !== lead.path && !sliderPaths.has(story.path));
   const secondary = rest.slice(0, 4);
   const ranked = rest.slice(4, 14);
   const shown = 1 + secondary.length + ranked.length;
@@ -2208,8 +2379,8 @@ function renderRollingFront(stories, edition, ctx) {
   return `${partial("notice.html")}
   <div class="front-hero${brief ? "" : " no-brief"}">
   <section class="front-lead" aria-label="Lead story">
-    ${renderFrontLead(lead, prefix)}
-    ${shareLink(prefix || "./", lead.path, lead.headline)}
+    ${heroSliderOn() ? renderHeroSlider(stories, lead, prefix) : `${renderFrontLead(lead, prefix)}
+    ${shareLink(prefix || "./", lead.path, lead.headline)}`}
   </section>
   ${brief}
   </div>
@@ -2429,6 +2600,7 @@ ${partial("countdown.js.html")}
 ${partial("submit.js.html")}
 ${partial("print-recipe.js.html")}
 ${partial("nav.js.html")}
+${SITE.pinned && (SITE.pinned.header || SITE.pinned.brief || SITE.pinned.slider) ? partial("pinned.js.html") : ""}
 ${partial("theme.js.html")}
 ${partial("house-ads.js.html")}
 ${partial("share.js.html")}

@@ -26,5 +26,21 @@
       "width": 1600,
       "height": 900
     }
+  },
+  "pinned": {
+    "header": false,
+    "brief": false,
+    "slider": true,
+    "url": "/culture/top-gifts-for-stoners/",
+    "navLabel": "Gifts",
+    "badge": "Holiday Pick",
+    "headline": "Top Gifts for Stoners",
+    "cta": "See the picks",
+    "kicker": "Lifestyle & Culture",
+    "story": "culture/2026-12-10-top-gifts-for-stoners.json",
+    "image": "images/articles/gift-guide-tree.webp",
+    "imageAlt": "A Christmas tree made of cannabis-shaped leaves, strung with warm white lights and topped with a glowing round ornament with a leaf silhouette, with wrapped presents around its base in a cozy living room.",
+    "expires": "2027-01-02",
+    "sliderStories": 3
   }
 }
