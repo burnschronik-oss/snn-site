@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-10",
+  "issue": 8,
+  "weekday": "Thursday",
+  "dateDisplay": "December 10, 2026",
+  "dateShort": "Thu., Dec. 10, 2026",
+  "location": "Temecula, CA",
+  "ticker": [
+    {
+      "text": "New: The hemp ban starts Friday. The Senate votes after it",
+      "link": "#hemp-ban-takes-effect-senate-vote-friday"
+    },
+    {
+      "text": "Feature: California wants 2,000 mg concentrate packages and legal gift-box variety packs",
+      "link": "https://thestonerpost.com/culture/california-2000-mg-concentrates-variety-packs/"
+    },
+    {
+      "text": "Our Take: \"Imminent\" rescheduling is a weak reason to duck the license residency fight",
+      "link": "https://thestonerpost.com/culture/our-take-rescheduling-imminent-residency-case/"
+    },
+    {
+      "text": "Culture: Last call for the corner-store high",
+      "link": "https://thestonerpost.com/culture/last-call-for-the-corner-store-high/"
+    },
+    {
+      "text": "New: Hemp businesses sue in Texas to stop Friday's ban",
+      "link": "#hemp-groups-sue-to-block-ban"
+    },
+    {
+      "text": "New: Iowa's next governor says the votes are there to legalize",
+      "link": "#iowa-sand-legalization-votes"
+    },
+    {
+      "text": "New: Funding deal asks the VA to study medical cannabis and opioid use",
+      "link": "#va-medical-marijuana-study-funding-bill"
+    },
+    {
+      "text": "Dec. 11: federal hemp redefinition takes effect for most products unless Congress acts",
+      "link": "https://www.congress.gov/119/plaws/publ103/PLAW-119publ103.htm"
+    }
+  ],
+  "topStories": {
+    "intro": "US cannabis news: policy, law, business, science and culture. Our summaries are original; every story links to its source.",
+    "lead": {
+      "id": "hemp-ban-takes-effect-senate-vote-friday",
+      "category": "Federal law · Hemp",
+      "categoryClass": "fed",
+      "source": "The Marijuana Herald / Marijuana Moment",
+      "published": "Dec. 9, 2026",
+      "headline": "The Hemp Ban Starts Friday. The Senate Votes After It.",
+      "body": "Senate Majority Leader John Thune filed cloture Wednesday evening on the House-passed government funding package, H.R. 1520, which sets up a 60-vote test that would normally fall on Friday, Dec. 11, The Marijuana Herald reported. That is after the new federal hemp definition takes effect at the start of the day. Thune also filled the amendment tree, a move that keeps senators from offering changes, hemp relief included, unless leaders make room. The House passed the package 344-74 on Wednesday with nothing on hemp in it, and it would keep the government open through March 19, 2027.\n\nOnce the new definition is live, finished hemp products with more than 0.4 milligrams of total THC per container fall outside federal law. That covers most hemp gummies and drinks and plenty of CBD products. A fix could still ride on a separate bill: Politico reported Wednesday that hemp language was \"still to come\" in a possible larger package, according to Marijuana Moment. California's licensed dispensaries sell under state cannabis law and aren't part of this change.",
+      "link": {
+        "href": "https://themarijuanaherald.com/2026/12/u-s-senate-sets-up-friday-vote-on-funding-bill-without-hemp-relief-after-federal-ban-is-set-to-take-effect/",
+        "label": "Read The Marijuana Herald on the Senate vote →"
+      },
+      "also": {
+        "href": "https://www.marijuanamoment.net/hemp-thc-product-ban-remains-on-track-for-friday-under-senate-and-house-funding-bills/",
+        "label": "Marijuana Moment on both bills",
+        "prefix": "also:"
+      }
+    },
+    "secondary": [
+      {
+        "id": "california-2000-mg-concentrates-variety-packs",
+        "category": "California · Regulation · Feature",
+        "categoryClass": "state",
+        "source": "The Stoner Post",
+        "published": "Feature, Dec. 10, 2026",
+        "headline": "California Wants to Double the THC Cap on Concentrate Packages and Legalize Gift-Box Variety Packs",
+        "body": "California's Department of Cannabis Control posted revised regulations Dec. 9 that would raise the adult-use THC limit for concentrate and topical packages from 1,000 to 2,000 milligrams, matching medical products, and create two new legal products: multipacks that mix batches and gift-basket-style variety packs of finished goods. Edibles stay at 10 milligrams a serving and 100 a package, and the 8-gram daily concentrate limit doesn't change.\n\nOur feature breaks down what would be legal, the state's own cost and sales estimates, the timeline, and why it's the opposite of what Congress is doing to hemp this week.",
+        "link": {
+          "href": "https://thestonerpost.com/culture/california-2000-mg-concentrates-variety-packs/",
+          "label": "Read the full feature →"
+        },
+        "also": {
+          "href": "https://cdn.cannabis.ca.gov/wp-content/uploads/sites/2/2026/12/2026-01-r-20261209-modified-notice.pdf",
+          "label": "DCC notice (PDF)",
+          "prefix": "source:"
+        }
+      },
+      {
+        "id": "our-take-rescheduling-imminent-residency-case",
+        "category": "Opinion · Our Take · Courts",
+        "categoryClass": "fed",
+        "source": "The Stoner Post",
+        "published": "Opinion / Our Take, Dec. 10, 2026",
+        "headline": "\"Imminent\" Rescheduling Is a Weak Reason to Duck the Weed-License Residency Fight",
+        "body": "In a joint brief in Peridot Tree WA v. Washington State Liquor and Cannabis Board, Washington and Sacramento argued that a federal rescheduling decision is \"imminent\" and could make the dispute over residency rules for cannabis licenses irrelevant. The petitioners want the case at the justices' Jan. 8 conference.\n\nWe think the Court should take it. Federal appeals courts are split, and moving cannabis to Schedule III wouldn't make a state adult-use store legal under federal law.",
+        "link": {
+          "href": "https://thestonerpost.com/culture/our-take-rescheduling-imminent-residency-case/",
+          "label": "Read the opinion →"
+        }
+      }
+    ],
+    "more": [
+      {
+        "id": "hemp-groups-sue-to-block-ban",
+        "category": "Courts · Hemp",
+        "categoryClass": "fed",
+        "source": "Marijuana Moment / The Marijuana Herald",
+        "published": "Dec. 9, 2026",
+        "headline": "Hemp Businesses Sue in Texas to Stop Friday's Ban",
+        "body": "A coalition of hemp farmers, manufacturers, retailers and advocacy groups filed suit Wednesday in federal court in the Northern District of Texas, asking for emergency relief to keep the federal hemp ban from taking effect Friday, Marijuana Moment reported. The 118-page complaint names the United States, Health and Human Services Secretary Robert F. Kennedy Jr., acting FDA Commissioner Sara Brenner and DEA Administrator Terrence Cole. It challenges Section 781 of the spending law signed in November 2025, arguing that Congress handed agencies the job of deciding which cannabinoids count as THC-like without clear standards, and that the FDA missed a Feb. 10 deadline to publish the cannabinoid lists the law required, according to The Marijuana Herald.\n\n\"Congress cannot use the coercion of a federal government shutdown to rewrite federal criminal law behind closed doors,\" lead litigation counsel David Sergi said, as quoted by The Marijuana Herald. For a judge to stop the Dec. 11 date, a ruling would have to come within roughly a day. We found no ruling reported as of Thursday morning.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/hemp-businesses-sue-to-block-federal-thc-product-ban-scheduled-to-take-effect-on-friday/",
+          "label": "Read at Marijuana Moment →"
+        },
+        "also": {
+          "href": "https://www.documentcloud.org/documents/28977030-hemp-lawsuit/",
+          "label": "The complaint (DocumentCloud)",
+          "prefix": "also:"
+        }
+      },
+      {
+        "id": "last-call-for-the-corner-store-high",
+        "category": "Lifestyle & Culture · Column",
+        "categoryClass": "cult",
+        "source": "The Stoner Post",
+        "published": "Culture column, Dec. 10, 2026",
+        "headline": "Last Call for the Corner-Store High",
+        "body": "NielsenIQ counted $262 million in THC drink sales in a year, breweries put them on tap lists, and this week shoppers have been clearing shelves before the federal cap hits Friday. California pushed intoxicating hemp out of stores in 2024 and wrote it into law with AB 8 this year, so here a THC drink has been a dispensary product for a while.\n\nOur Thursday culture column looks at what the corner-store can meant and where it's headed.",
+        "link": {
+          "href": "https://thestonerpost.com/culture/last-call-for-the-corner-store-high/",
+          "label": "Read the column →"
+        }
+      },
+      {
+        "id": "iowa-sand-legalization-votes",
+        "category": "State policy · Legalization",
+        "categoryClass": "state",
+        "source": "Marijuana Moment / The Marijuana Herald",
+        "published": "Dec. 9-10, 2026",
+        "headline": "Iowa's Next Governor Says the Votes Are There to Legalize",
+        "body": "Iowa Gov.-elect Rob Sand (D) told Iowa Public Radio this week that he will introduce a bill to legalize cannabis for adults after he takes office, and that he believes the Republican-controlled legislature has the votes. \"I think the votes are there in the legislature. I might be proven wrong,\" Sand said, as quoted by Marijuana Moment. If a full bill stalls, he said, he and lawmakers would look for narrower steps that can pass.\n\nRepublicans will hold 56 of 100 House seats and 32 of 50 Senate seats when the session opens Jan. 11, The Marijuana Herald reported. Sand's plan would regulate cannabis like alcohol for adults 21 and older, cap edibles at 10 milligrams a serving and 100 a package, and move THC drinks and other consumable hemp products into licensed stores. He has estimated legal sales would bring in about $50 million in the first year and more than $100 million a year after that.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/iowa-legislature-has-enough-support-to-pass-a-marijuana-legalization-bill-new-governor-says/",
+          "label": "Read at Marijuana Moment →"
+        },
+        "also": {
+          "href": "https://themarijuanaherald.com/2026/12/iowa-governor-marijuana-2027/",
+          "label": "The Marijuana Herald on Sand's plan",
+          "prefix": "also:"
+        }
+      },
+      {
+        "id": "va-medical-marijuana-study-funding-bill",
+        "category": "Federal · Veterans",
+        "categoryClass": "fed",
+        "source": "The Marijuana Herald",
+        "published": "Dec. 9, 2026",
+        "headline": "Funding Deal Asks the VA to Study Medical Cannabis and Opioid Use",
+        "body": "The negotiated fiscal 2027 veterans spending bill carries report language that \"encourages the Department to consider clinical research on medical marijuana\" and recommends that the VA look at whether veterans' access to state medical programs tracks with less opioid use and misuse, The Marijuana Herald reported. The text is on pages 42 and 43 of the joint explanatory statement the Senate Appropriations Committee released Tuesday. The VA bill is part of H.R. 1520, the package the House passed 344-74 on Wednesday.\n\nReport language is guidance to the agency, not a mandate, and the statement names no dollar amount or deadline for the study. The agreement provides $925 million for VA medical and prosthetic research, plus an expected $57 million from the Toxic Exposures Fund. Veterans in state medical programs keep their VA benefits under current policy, but VA providers still can't recommend cannabis.",
+        "link": {
+          "href": "https://themarijuanaherald.com/2026/12/congressional-funding-agreement-calls-for-va-to-study-whether-medical-marijuana-reduces-opioid-use-among-veterans/",
+          "label": "Read at The Marijuana Herald →"
+        }
+      },
+      {
+        "id": "georgia-medical-dispensary-licenses-34",
+        "category": "State policy · Medical",
+        "categoryClass": "state",
+        "source": "The Marijuana Herald",
+        "published": "Dec. 9, 2026",
+        "headline": "Georgia Approves Six More Medical Cannabis Dispensaries, Reaching 34",
+        "body": "Georgia's Access to Medical Cannabis Commission voted unanimously Wednesday to award six new dispensing licenses, bringing the state's active total to 34, The Marijuana Herald reported. The approvals followed a special application window Nov. 16-20 that regulators opened as the patient registry neared 65,000. Under state law, each of Georgia's six licensed producers starts with five dispensaries and earns more as the registry grows.\n\nThe commission issued six other licenses on Nov. 4. Georgia's program has grown quickly since Senate Bill 220 took effect July 1, adding qualifying conditions and product types. The next regular application window runs Jan. 25-29, 2027. Georgia has no adult-use market, so these shops serve registered patients only.",
+        "link": {
+          "href": "https://themarijuanaherald.com/2026/12/georgia-regulators-approve-new-medical-marijuana-dispensary-licenses-bringing-statewide-total-to-34/",
+          "label": "Read at The Marijuana Herald →"
+        }
+      }
+    ],
+    "calendar": [
+      {
+        "datetime": "2026-12-10",
+        "label": "Dec. 10",
+        "text": "New Jersey Senate and Assembly committees hear bills revising cannabis industry rules, 10 a.m. Eastern.",
+        "link": {
+          "href": "https://themarijuanaherald.com/2026/12/new-jersey-lawmakers-introduce-bills-to-revise-marijuana-industry-regulations-hearings-set-for-thursday/",
+          "label": "Marijuana Herald"
+        }
+      },
+      {
+        "datetime": "2026-12-11",
+        "label": "Dec. 11",
+        "text": "Federal hemp redefinition takes effect for most products; Senate cloture vote on the House-passed funding bill expected the same day.",
+        "link": {
+          "href": "https://themarijuanaherald.com/2026/12/u-s-senate-sets-up-friday-vote-on-funding-bill-without-hemp-relief-after-federal-ban-is-set-to-take-effect/",
+          "label": "Marijuana Herald"
+        }
+      },
+      {
+        "datetime": "2026-12-14",
+        "label": "Dec. 14–15",
+        "text": "DCC public comment closes Dec. 14; virtual hearing Dec. 15 on a rule letting dual-designation retailers hold separate A and M licenses.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-04-r/notice/",
+          "label": "DCC notice"
+        }
+      },
+      {
+        "datetime": "2026-12-15",
+        "label": "Dec. 15",
+        "text": "North Carolina Advisory Council on Cannabis final vote on recommendations.",
+        "link": {
+          "href": "https://ncnewsline.com/2026/12/01/north-carolina-governor-favors-abc-model-for-cannabis-legalization/",
+          "label": "NC Newsline"
+        }
+      },
+      {
+        "datetime": "2026-12-24",
+        "label": "Dec. 24",
+        "text": "Comments close on the DCC's revised multipack rule: variety packs and a 2,000 mg limit for adult-use concentrates and topicals.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-01-r-multipack-cannabis-goods/",
+          "label": "DCC"
+        }
+      },
+      {
+        "datetime": "2027-01-08",
+        "label": "Jan. 8",
+        "text": "Supreme Court conference the petitioners requested for Peridot Tree v. Washington, the cannabis license residency case.",
+        "link": {
+          "href": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-343.html",
+          "label": "Docket"
+        }
+      },
+      {
+        "datetime": "2027-01-12",
+        "label": "Jan. 12",
+        "text": "Texas Legislature convenes; SB 237 and two House legalization bills await committee referral.",
+        "link": {
+          "href": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB237",
+          "label": "TLO"
+        }
+      }
+    ]
+  },
+  "deals": {
+    "intro": "Cannabis deals come from licensed California retailers only. Glass & head shop deals, below, are accessories only and come from legal storefronts. Temecula does not allow storefront dispensaries, so the closest shops are in Vista and Wildomar, under the other SoCal deals. A deal is shown only when the shop's own page listed one. Checked Dec. 10, 2026, except where noted. Confirm with the retailer.",
+    "items": [
+      {
+        "region": "San Diego · Old Town",
+        "name": "KLOVER",
+        "where": "3500 Estudillo St, San Diego 92110",
+        "what": "30% off everything, every day",
+        "details": "Plus 50% off select items that rotate weekly, 5% back for loyalty members, and a posted price-match promise vs. licensed San Diego shops. Deals apply while supplies last.",
+        "expires": "No end date listed (everyday pricing).",
+        "license": "C10-0000174-LIC (Adult-Use & Medicinal), exp. 6/11/2027",
+        "checked": "checked Dec. 10, 2026",
+        "link": {
+          "href": "https://kloverup.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      },
+      {
+        "region": "Riverside County · Lake Elsinore",
+        "name": "Gelato",
+        "where": "31875 Corydon Rd, Ste 140, Lake Elsinore 92530",
+        "what": "\"Happy hour\" 30% off the entire store",
+        "details": "Listed hours: 6:00–8:00 a.m., 4:20–5:20 p.m. and 8:30–9:30 p.m.",
+        "caveat": "The page says \"all month long\" but doesn't name the month. Confirm it's still running.",
+        "license": "C10-0000920-LIC (Adult-Use & Medicinal), exp. 12/21/2026",
+        "checked": "checked Dec. 10, 2026",
+        "link": {
+          "href": "https://gelatoretail.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      }
+    ],
+    "closest": {
+      "title": "Closest to Temecula",
+      "intro": "Temecula bans storefront dispensaries, so there is no licensed shop in the city. These are active DCC retail licenses in Vista (San Diego County) and Wildomar (Riverside County) whose own websites loaded on Dec. 10, 2026. Not an endorsement. The Stoner Post doesn't sell cannabis. 21+.",
+      "shops": [
+        {
+          "name": "The Cake House",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "1275 S Santa Fe Ave #103, Vista 92083",
+          "license": "C10-0000769-LIC (Adult-Use and Medicinal), exp. 12/29/2026",
+          "checked": "checked Dec. 10, 2026",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/vista/",
+            "label": "The Cake House →"
+          },
+          "deal": {
+            "what": "50% off a first visit",
+            "details": "Listed on the Vista store page (\"50% Off First Visit\").",
+            "expires": "No end date listed.",
+            "checked": "checked Dec. 10, 2026",
+            "link": {
+              "href": "https://cakehousecannabis.com/location/vista/",
+              "label": "See it on their page →"
+            }
+          }
+        },
+        {
+          "name": "March and Ash",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "2465 Dogwood Way, Suite 100, Vista 92081",
+          "license": "C10-0000636-LIC (Adult-Use and Medicinal), exp. 10/14/2027",
+          "checked": "checked Dec. 10, 2026",
+          "link": {
+            "href": "https://marchandash.com/",
+            "label": "March and Ash →"
+          }
+        },
+        {
+          "name": "STIIIZY Vista",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "415 La Tortuga Dr, Vista 92081",
+          "license": "C10-0000780-LIC (Adult-Use and Medicinal), exp. 2/2/2027",
+          "checked": "checked Dec. 10, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/vista-dispensary",
+            "label": "STIIIZY Vista →"
+          }
+        },
+        {
+          "name": "Urbn Leaf",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "909 Vista Way W, Vista 92083",
+          "license": "C10-0000776-LIC (Adult-Use and Medicinal), exp. 1/15/2027",
+          "checked": "checked Dec. 10, 2026",
+          "link": {
+            "href": "https://www.urbnleaf.com/vista",
+            "label": "Urbn Leaf Vista →"
+          }
+        },
+        {
+          "name": "BUZZ Cannabis",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "22812 Palomar St, Ste 100, Wildomar 92595",
+          "license": "C10-0001371-LIC (Adult-Use and Medicinal), exp. 7/30/2027",
+          "checked": "checked Dec. 10, 2026",
+          "link": {
+            "href": "https://buzzcannabis.com/about/wildomar-palomar",
+            "label": "BUZZ Cannabis →"
+          }
+        },
+        {
+          "name": "The Cake House",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "32475 Clinton Keith Rd, Wildomar 92595",
+          "license": "C10-0000859-LIC (Adult-Use and Medicinal), exp. 8/11/2027",
+          "checked": "checked Dec. 10, 2026",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/wildomar/",
+            "label": "The Cake House →"
+          }
+        },
+        {
+          "name": "STIIIZY Wildomar",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "36330 Hidden Springs Rd, Suite B–C, Wildomar 92595",
+          "license": "C10-0001252-LIC (Adult-Use), exp. 4/6/2027",
+          "checked": "checked Dec. 10, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/wildomar-dispensary",
+            "label": "STIIIZY Wildomar →"
+          }
+        },
+        {
+          "name": "STIIIZY Mission Trail",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "33980 Mission Trail, Unit A & B, Wildomar 92592",
+          "license": "C10-0001667-LIC (Adult-Use and Medicinal), exp. 1/28/2027",
+          "checked": "checked Dec. 10, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/lake-elsinore-dispensary",
+            "label": "STIIIZY Mission Trail →"
+          }
+        }
+      ]
+    }
+  },
+  "foodDay": {
+    "intro": "The unofficial food holiday on today's calendar, plus a verified SoCal spot when we can find one.",
+    "datetime": "2026-12-10",
+    "dateLabel": "Dec 10",
+    "weekday": "Thursday",
+    "category": "Today's food holiday",
+    "categoryClass": "cult",
+    "title": "National Lager Day",
+    "body": "December 10 is National Lager Day, per National Today, a nod to the cold-fermented beer style that gave the world the pilsner. If you're celebrating, pick one buzz at a time, eat something, and don't drive.",
+    "source": {
+      "href": "https://nationaltoday.com/national-lager-day/",
+      "label": "National Today →"
+    },
+    "also": {
+      "href": "https://nationaltoday.com/december-10-holidays/",
+      "label": "Dec. 10 holidays"
+    },
+    "place": {
+      "area": "San Diego County · Carlsbad · SoCal pick",
+      "name": "Pizza Port (Carlsbad Village)",
+      "address": "571 Carlsbad Village Drive, Carlsbad",
+      "hours": "Check current hours before you go",
+      "note": "The San Diego brewpub chain lists its own Amigo Lager (5% ABV) on its beer page, and the menu runs to pizza, which covers the food part. 21+ for the beer.",
+      "link": {
+        "href": "https://www.pizzaport.com/beer/",
+        "label": "pizzaport.com →"
+      }
+    }
+  },
+  "munchies": {
+    "intro": "Where to refuel in SoCal when the snack voice gets loud. Sites checked Dec. 10, 2026. Hours change, so confirm before you go.",
+    "places": [
+      {
+        "area": "Temecula",
+        "name": "Old Town Pub & Grub",
+        "address": "28677 Old Town Front St, Temecula",
+        "hours": "Check current hours before you go",
+        "body": "The menu is basically a love letter to fried things: beer-battered fries and onion rings, pickle chips, cheese curds and a big Bavarian pretzel with jalapeño cheese sauce. Porch seating over Old Town Front Street.",
+        "link": {
+          "href": "https://www.oldtownpubtemecula.com/menu.html",
+          "label": "See the menu →"
+        },
+        "image": {
+          "image": "images/munchies/old-town-pub-grub-onion-rings.webp",
+          "alt": "A pile of golden beer-battered onion rings in a glass bowl lined with paper.",
+          "width": 1500,
+          "height": 1125,
+          "caption": "Representative photo, not from Old Town Pub & Grub: onion rings, one of the fried things on its menu.",
+          "representative": true,
+          "credit": {
+            "author": "Revital Salomon",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onion_Rings_in_a_glass_bowl.jpg",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        }
+      },
+      {
+        "area": "Los Angeles · Chinatown",
+        "name": "Philippe the Original",
+        "address": "1001 N. Alameda St, Los Angeles",
+        "hours": "Breakfast served daily 6–10:30 a.m., per its site; check current hours for the rest of the day",
+        "body": "The downtown deli that has been dipping sandwiches since 1908, per its own history. The menu runs from French dips to soups, chili and desserts, and breakfast starts at 6 a.m. for the early-wake-and-bake crowd.",
+        "link": {
+          "href": "https://www.philippes.com/",
+          "label": "philippes.com →"
+        },
+        "image": {
+          "image": "images/munchies/philippe-the-original.webp",
+          "alt": "The cream-colored corner building of Philippe the Original in Chinatown, with its striped awning and blue-and-orange French Dipped Sandwiches signs under a clear sky.",
+          "width": 1600,
+          "height": 1200,
+          "caption": "Philippe the Original in Chinatown, photographed in December 2007.",
+          "credit": {
+            "author": "Bobak Ha'Eri",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:120207-LA-Philippes.jpg",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+          }
+        }
+      },
+      {
+        "area": "Los Angeles",
+        "name": "Pink's Hot Dogs",
+        "address": "709 N La Brea Ave, Los Angeles",
+        "hours": "Check current hours before you go",
+        "body": "A family-owned La Brea hot dog stand with a menu built for the munchies: 9-inch stretch dogs, chili cheese dogs, the Brando, a Philly cheesesteak dog and a spicy Ozzy dog with nacho cheese and guacamole.",
+        "link": {
+          "href": "https://www.pinkshollywood.com/",
+          "label": "pinkshollywood.com →"
+        },
+        "image": {
+          "image": "images/munchies/pinks-hot-dogs.webp",
+          "alt": "The Pink's Hot Dogs stand on La Brea Avenue, with its hand-lettered Hot Dogs, Chili Dogs and Burgers signs above a red walk-up counter.",
+          "width": 1600,
+          "height": 1200,
+          "caption": "Pink's Hot Dogs on La Brea, photographed in July 2023.",
+          "credit": {
+            "author": "Benoît Prieur",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pink%27s_Hot_Dogs_(Los_Angeles)_July_2023.jpg",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        }
+      },
+      {
+        "area": "San Diego County",
+        "name": "Tacos El Gordo (Chula Vista)",
+        "address": "556 Broadway, Chula Vista",
+        "hours": "Check current hours before you go",
+        "body": "A taco stop on Broadway in Chula Vista from a family business that opened its first San Diego location in 1998. Check the site for the current menu.",
+        "link": {
+          "href": "https://tacoselgordobc.com/",
+          "label": "tacoselgordobc.com →"
+        },
+        "image": {
+          "image": "images/munchies/tacos-el-gordo-chula-vista.webp",
+          "alt": "The lit Tacos El Gordo sign and red neon storefront lettering on Broadway in Chula Vista at night.",
+          "width": 1600,
+          "height": 1200,
+          "caption": "Tacos El Gordo on Broadway in Chula Vista, photographed in March 2018.",
+          "credit": {
+            "author": "RightCowLeftCoast",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tacos_El_Gordo_Broadway.jpg",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        }
+      }
+    ],
+    "driveLead": "Don't drive high.",
+    "driveRest": "Get the snacks delivered, take a rideshare, or hand the keys to a sober friend."
+  },
+  "picks": {
+    "intro": "Shows, events and tools worth your attention this week. Not paid placements.",
+    "items": [
+      {
+        "kind": "Have your say · Through Dec. 24",
+        "title": "Comment on California's variety-pack rule",
+        "body": "The DCC is taking written comments through Dec. 24 on revised rules that would allow multipacks and gift-basket variety packs and raise the adult-use limit for concentrate and topical packages to 2,000 mg. The notice lists the email address and mailing address. Our feature explains what's in it.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-01-r-multipack-cannabis-goods/",
+          "label": "DCC rulemaking page →"
+        },
+        "also": {
+          "href": "https://thestonerpost.com/culture/california-2000-mg-concentrates-variety-packs/",
+          "label": "Our feature"
+        }
+      },
+      {
+        "kind": "Show · Streaming now",
+        "title": "Actors on Actors: Amanda Seyfried & Seth Rogen",
+        "body": "Variety and CNN's *Actors on Actors* opened its new season Friday, Dec. 4, pairing Amanda Seyfried with Seth Rogen (*The Invite*). New conversations roll out daily for 12 days on CNN's streaming app, then on Variety's YouTube channel, per CNN.",
+        "link": {
+          "href": "https://www.cnn.com/pressroom/cnn-originals/2026/12/02/cnn-and-variety-unveil-the-star-studded-lineup-for-new-season-of-variety-cnn-actors-on-actors-premiering-friday-december-4",
+          "label": "Lineup and schedule (CNN) →"
+        }
+      },
+      {
+        "kind": "Tool · Free",
+        "title": "Real CA Cannabis: Find Legal Retailers",
+        "body": "The California Department of Cannabis Control runs a free retailer finder, and the DCC license search lists license status and expiration. It's the quickest way to check that a shop or delivery service is licensed before you buy. We used the DCC license search for every deal above.",
+        "link": {
+          "href": "https://real.cannabis.ca.gov/licensed-retailers/",
+          "label": "Find legal retailers →"
+        },
+        "also": {
+          "href": "https://search.cannabis.ca.gov/",
+          "label": "License search"
+        }
+      }
+    ]
+  }
+}

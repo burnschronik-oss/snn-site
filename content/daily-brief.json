@@ -1,49 +1,49 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "title": "What You Need to Know Today",
   "intro": "The day's biggest US cannabis news in one line each. Sources linked.",
   "items": [
     {
-      "text": "The Senate's stopgap text, out Tuesday night, leaves out the hemp delay; a first vote is set for Wednesday.",
-      "url": "https://thehill.com/homenews/senate/6267781-senate-releases-funding-cr/",
-      "source": "The Hill",
-      "ours": "https://thestonerpost.com/news/2026/12/09/hemp-delay-left-out-of-both-funding-bills/",
+      "text": "A Senate cloture vote on a funding bill with no hemp delay is set for Friday, after the ban starts.",
+      "url": "https://themarijuanaherald.com/2026/12/u-s-senate-sets-up-friday-vote-on-funding-bill-without-hemp-relief-after-federal-ban-is-set-to-take-effect/",
+      "source": "The Marijuana Herald",
+      "ours": "https://thestonerpost.com/news/2026/12/10/hemp-ban-takes-effect-senate-vote-friday/",
       "tag": "Federal"
     },
     {
-      "text": "The House funding bill also omits hemp, leaving Friday's federal hemp THC ban in place.",
-      "url": "https://www.marijuanamoment.net/house-funding-bill-would-not-delay-this-weeks-hemp-thc-product-ban-leaving-industrys-fate-to-senate/",
+      "text": "Hemp businesses sued in federal court in Texas, seeking emergency relief from the Dec. 11 ban.",
+      "url": "https://www.marijuanamoment.net/hemp-businesses-sue-to-block-federal-thc-product-ban-scheduled-to-take-effect-on-friday/",
       "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/09/hemp-delay-left-out-of-both-funding-bills/",
-      "tag": "Federal"
-    },
-    {
-      "text": "DoorDash stopped allowing consumable hemp-derived product deliveries, citing the federal ban.",
-      "url": "https://www.marijuanamoment.net/doordash-will-no-longer-allow-hemp-product-deliveries-through-its-platform-due-to-federal-ban/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/09/doordash-drops-hemp-products/",
-      "tag": "Business"
-    },
-    {
-      "text": "New York Gov. Kathy Hochul proposed cutting 43 cannabis licensing fees, most by 50%.",
-      "url": "https://www.marijuanamoment.net/new-york-governor-proposes-cutting-marijuana-business-fees-and-easing-industry-regulations/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/09/new-york-cannabis-fee-cuts/",
-      "tag": "State"
-    },
-    {
-      "text": "DEA told the Ninth Circuit the Fourth Circuit \"mistakenly\" struck down its HHC rule.",
-      "url": "https://www.marijuanamoment.net/dea-says-federal-court-mistakenly-overturned-its-stance-that-the-synthetic-cannabis-compound-hhc-is-illegal/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/09/dea-hhc-ninth-circuit-letter/",
+      "ours": "https://thestonerpost.com/news/2026/12/10/hemp-groups-sue-to-block-ban/",
       "tag": "Courts"
     },
     {
-      "text": "Brea police say they seized about 775 pounds and 2,990 plants at an illegal indoor grow.",
-      "url": "https://ktla.com/news/orange-county/3-75-million-in-weed-seized-at-illegal-orange-county-grow-operation-police-say/",
-      "source": "KTLA",
-      "ours": "https://thestonerpost.com/news/2026/12/09/brea-illegal-grow-raid/",
-      "tag": "California"
+      "text": "California's DCC proposed 2,000 mg adult-use concentrate packages and variety packs; comments due Dec. 24.",
+      "url": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-01-r-multipack-cannabis-goods/",
+      "source": "DCC",
+      "ours": "https://thestonerpost.com/news/2026/12/10/california-2000-mg-concentrates-variety-packs/",
+      "tag": "State"
+    },
+    {
+      "text": "Iowa Gov.-elect Rob Sand says he will file a legalization bill and thinks the votes are there.",
+      "url": "https://www.marijuanamoment.net/iowa-legislature-has-enough-support-to-pass-a-marijuana-legalization-bill-new-governor-says/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/10/iowa-sand-legalization-votes/",
+      "tag": "State"
+    },
+    {
+      "text": "The VA funding deal encourages medical cannabis research, including a study on veterans' opioid use.",
+      "url": "https://themarijuanaherald.com/2026/12/congressional-funding-agreement-calls-for-va-to-study-whether-medical-marijuana-reduces-opioid-use-among-veterans/",
+      "source": "The Marijuana Herald",
+      "ours": "https://thestonerpost.com/news/2026/12/10/va-medical-marijuana-study-funding-bill/",
+      "tag": "Federal"
+    },
+    {
+      "text": "Washington and Sacramento urged the Supreme Court to skip a license residency case, citing rescheduling.",
+      "url": "https://themarijuanaherald.com/2026/12/washington-tells-u-s-supreme-court-marijuana-rescheduling-decision-is-imminent-urges-rejection-of-business-residency-challenge/",
+      "source": "The Marijuana Herald",
+      "ours": "https://thestonerpost.com/news/2026/12/10/our-take-rescheduling-imminent-residency-case/",
+      "tag": "Courts"
     }
   ]
 }

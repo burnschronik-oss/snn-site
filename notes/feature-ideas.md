@@ -14,6 +14,7 @@ Drafted Dec. 4, 2026. Every idea is a lead, not a fact: re-verify each claim aga
 10. **Seeds, grow rules and 2027: what home growers in California should know.** California's six-plant rule, the federal seed change on Dec. 11 and what it does and doesn't touch, and local ordinances. For the Grow Desk, with sourcing and legal caveats up front. Do not advertise or link to sellers; no giveaways (Sean's rule from Dec. 11).
 
 ## Used
+- Dec. 10: California DCC multipack/variety-pack rule and 2,000 mg adult-use concentrate cap (state/regulation, primary: DCC notice, modified text, ISOR). Opinion on Peridot Tree residency case (courts). Thursday culture column on the end of corner-store THC drinks, with AB 8 as the California angle (overlaps idea 6; don't repeat THC drinks soon). Follow-up: DCC final text after the Dec. 24 comment close; Supreme Court action on No. 26-343 after the Jan. 8 conference.
 - Dec. 9: California illegal-market enforcement numbers (idea 9; state/enforcement), with the Brea raid as hook; opinion on Texas SB 237's county-vote model vs. California local control. Follow-up: Q4 UCETF release (likely late Jan. 2027); ask whether the state publishes its "estimated value" method.
 - Dec. 4: California tax/market data (biz) and the hemp cliff guide (fed). Don't repeat soon.
 - Dec. 5: "5 milligrams" standard THC unit vs. hemp bill caps (science). Follow-up if the funding bill's final hemp caps differ, or if the Goodwin/Englund team publishes the head-to-head dose trial.
