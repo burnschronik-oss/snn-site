@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-11",
+  "slug": "treasury-marijuana-banking-guidance-explained",
+  "position": 2,
+  "category": "Banking · Federal · Feature",
+  "categoryClass": "biz",
+  "source": "The Stoner Post",
+  "published": "Feature, Dec. 11, 2026",
+  "headline": "Treasury Rewrote the Weed Banking Memo. Medical Gets a Shield, Adult-Use Gets Paperwork.",
+  "dek": "FinCEN replaced its 2014 marijuana banking guidance and promised banks three years without penalties for serving DEA-registered medical operators. Adult-use shops still get reported.",
+  "body": "The Treasury Department's Financial Crimes Enforcement Network on Thursday replaced its 2014 marijuana banking guidance and issued a separate pledge not to penalize banks, for three years, solely for serving businesses with a DEA registration for FDA-approved marijuana drugs or state-licensed medical marijuana. Adult-use businesses stay on the federally illegal side, so banks still file suspicious activity reports on them, now with a shorter script.\n\nOur feature walks through the three buckets banks now use, the fine print on the three-year promise, the numbers from GAO's banking report, a timeline back to 2014, and what it means for California shops.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/treasury-marijuana-banking-guidance-explained/",
+    "label": "Read the full feature →"
+  },
+  "also": {
+    "href": "https://www.fincen.gov/sites/default/files/100/FinCEN-Guidance-FIN-2026-G001.pdf",
+    "label": "FinCEN guidance (PDF)",
+    "prefix": "source:"
+  },
+  "image": {
+    "image": "images/articles/photos/treasury-marijuana-banking-guidance-explained-hero.webp",
+    "og": "images/articles/photos/treasury-marijuana-banking-guidance-explained-og.jpg",
+    "alt": "The columned U.S. Treasury Building in Washington seen from above, with American flags in front and the Washington Monument behind it.",
+    "caption": "The U.S. Treasury Building in Washington (file photo).",
+    "credit": {
+      "author": "MeanieHyaena",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Us-treasury-building.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

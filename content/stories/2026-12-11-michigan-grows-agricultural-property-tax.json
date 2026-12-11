@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-11",
+  "slug": "michigan-grows-agricultural-property-tax",
+  "position": 6,
+  "category": "Courts · Business",
+  "categoryClass": "biz",
+  "source": "Bridge Michigan",
+  "published": "Dec. 9, 2026",
+  "headline": "Michigan Court: Weed Grows Are Farms, at Least for Property Taxes",
+  "dek": "A unanimous appeals panel put cultivation sites in the agricultural class, which can mean a break on local school taxes. Towns aren't thrilled.",
+  "body": "A three-judge Michigan Court of Appeals panel ruled Dec. 8 that properties used mainly to grow marijuana should be classified as agricultural rather than commercial for property taxes, Bridge Michigan reported. The published opinion sided with growers in Warren and Harrison Township against the State Tax Commission. The court found Michigan's definition of agricultural operations covers marijuana cultivation even though the plant isn't named, and that packaging a harvest for distribution is ordinary farm work, The Marijuana Herald reported.\n\nAgricultural property can be exempt from local school operating millages, typically up to $18 per $1,000 of assessed value. Harrison Township's supervisor estimated the township would have lost more than $100,000 in 2024 tax revenue had the grows been exempt, and local schools more than $250,000. A state Treasury spokesperson said the tax commission is reviewing the ruling.",
+  "link": {
+    "href": "https://bridgemi.com/michigan-politics/michigan-marijuana-farms-can-qualify-for-tax-breaks-under-court-ruling/",
+    "label": "Read at Bridge Michigan →"
+  },
+  "also": {
+    "href": "https://www.courts.michigan.gov/4ae51f/siteassets/case-documents/uploads/opinions/final/coa/20261208_c372157_53_372157.opn.pdf",
+    "label": "The opinion (PDF)",
+    "prefix": "also:"
+  },
+  "image": {
+    "image": "images/articles/photos/michigan-grows-agricultural-property-tax-hero.webp",
+    "og": "images/articles/photos/michigan-grows-agricultural-property-tax-og.jpg",
+    "alt": "The white stone Michigan Hall of Justice in Lansing lit up at night, with a curved plaza in front.",
+    "caption": "The Michigan Hall of Justice in Lansing (file photo).",
+    "credit": {
+      "author": "WMrapids",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michigan_Hall_of_Justice.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

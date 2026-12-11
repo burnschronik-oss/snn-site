@@ -1,0 +1,140 @@
+{
+  "title": "Treasury Rewrote the Weed Banking Memo. Medical Gets a Shield, Adult-Use Gets Paperwork.",
+  "dek": "Feature. FinCEN threw out its 2014 marijuana banking guidance Thursday and promised banks three years without penalties for serving DEA-registered medical operators. Adult-use shops still get written up. We read both documents.",
+  "byline": "T.S. Post",
+  "date": "2026-12-11",
+  "slug": "treasury-marijuana-banking-guidance-explained",
+  "tags": [
+    "feature",
+    "banking",
+    "FinCEN",
+    "Treasury",
+    "Schedule III",
+    "federal law",
+    "california",
+    "data"
+  ],
+  "body": [
+    "If you run a medical cannabis business with a DEA registration, your bank just got a federal promise: no penalties from the Treasury's financial crimes bureau for serving you, for three years. If you run an adult-use dispensary, your bank still files a suspicious activity report about you. The form just got shorter.",
+    "That's the short read of two documents the Treasury Department's Financial Crimes Enforcement Network, or FinCEN, [released Thursday, Dec. 10](https://www.fincen.gov/news/news-releases/fincen-issues-guidance-statement-enforcement-policy-concerning-bsa-obligations-financial-institutions-serving-marijuana-related-businesses): new [guidance on Bank Secrecy Act duties](https://www.fincen.gov/sites/default/files/100/FinCEN-Guidance-FIN-2026-G001.pdf) for banks and credit unions that serve marijuana businesses, and a separate [statement of enforcement policy](https://www.fincen.gov/sites/default/files/100/Statement-of-Enforcement-FinCEN.pdf). The guidance \"supersedes and replaces\" FinCEN's [February 2014 memo](https://www.fincen.gov/system/files/guidance/FIN-2014-G001.pdf), the document banks have leaned on for almost 13 years.",
+    {
+      "type": "h2",
+      "html": "What changed on paper"
+    },
+    "The 2014 memo was built around the Obama-era Cole memo and its list of federal enforcement priorities. Then-Attorney General Jeff Sessions rescinded the Cole memo in 2018, yet FinCEN's guidance stayed on the books anyway, [Marijuana Moment noted](https://www.marijuanamoment.net/feds-issue-new-marijuana-banking-guidance-pledging-not-to-penalize-institutions-serving-dea-registered-businesses/). The new version doesn't mention those priorities at all.",
+    "What replaces them is a sorting exercise. Banks are told to tell apart marijuana activity that federal law allows from activity it still bans, and the guidance says plainly that \"a customer is engaging in marijuana-related activity does not, alone, establish that the activity is illegal.\" It sets up three buckets for suspicious activity reports, or SARs:",
+    {
+      "type": "ul",
+      "html": "<li><em>Legal under federal and state law:</em> qualifying Schedule III marijuana handled under a DEA registration. The bank \"need not file a SAR solely\" because of the marijuana business if its due diligence shows the activity is authorized. Anything outside the registration or license still gets reported.</li><li><em>Banned federally, allowed by the state:</em> adult-use sales, and medical activity without DEA cover. The bank still files a SAR, but if nothing else looks off, the report needs four things: who the customer and related parties are, their addresses, a line saying the activity is believed to be federally prohibited but state-legal, and a line saying no other suspicious activity was found.</li><li><em>Illegal under both:</em> a full SAR when the usual rules are met.</li>"
+    },
+    "Bank compliance staff will recognize the middle bucket. It works much like the \"Marijuana Limited\" reports filed under the 2014 memo, Marijuana Moment reported, minus the label. The \"Marijuana Priority\" and \"Marijuana Termination\" tags are gone too.",
+    "The cleanest win goes to the businesses around the plant. Landlords, equipment suppliers, accountants and lawyers with cannabis clients don't have to be treated as marijuana businesses, and the bank doesn't have to vet the cannabis company behind them or file a SAR just because of that relationship, [the guidance says](https://www.fincen.gov/sites/default/files/100/FinCEN-Guidance-FIN-2026-G001.pdf).",
+    {
+      "type": "h2",
+      "html": "The three-year promise, and its fine print"
+    },
+    "The bigger news is in the [enforcement statement](https://www.fincen.gov/sites/default/files/100/Statement-of-Enforcement-FinCEN.pdf). Written in consultation with staff at the Federal Reserve, the FDIC, the NCUA and the OCC, it says FinCEN \"commits to not take any supervisory action\" or civil enforcement against a bank solely because it serves an entity with an appropriate DEA registration covering FDA-approved marijuana drugs and state-licensed medical marijuana, or takes bona fide fees from one. The promise covers the three years after publication, which puts the end around December 2029.",
+    "There are strings. A bank has to be in compliance with its anti-money-laundering program and keep filing SARs and doing customer due diligence. Any bank hit with a final Bank Secrecy Act enforcement action by FinCEN or its main regulator in the prior 24 months can't use it. And it speaks only for FinCEN. It doesn't bind other agencies, and it doesn't touch criminal cases.",
+    "FinCEN also says the guidance \"neither alters existing BSA legal or regulatory requirements nor establishes supervisory expectations,\" and a footnote leaves the call to each bank. Nobody is being told to open accounts. Banks are being told they won't get dinged for it, if the customer is on the medical side of the line.",
+    {
+      "type": "h2",
+      "html": "By the numbers"
+    },
+    {
+      "type": "ul",
+      "html": "<li><em>Almost 13 years:</em> how long the 2014 memo lasted, from Feb. 14, 2014 to Dec. 10, 2026.</li><li><em>About 1,000:</em> banks and credit unions that filed marijuana-related SARs in 2024, per FinCEN data in a <a href=\"https://www.gao.gov/products/gao-26-107498\" rel=\"noopener\" target=\"_blank\">Government Accountability Office report</a> released Sept. 8. That's roughly 11% of the nation's approximately 9,000 federally insured institutions, <a href=\"https://themarijuanaherald.com/2026/09/federal-report-finds-marijuana-businesses-still-face-major-banking-barriers-as-most-financial-institutions-stay-away/\" rel=\"noopener\" target=\"_blank\">The Marijuana Herald</a> reported. GAO cautions the number doesn't show how many keep cannabis companies as regular customers.</li><li><em>0:</em> cases GAO found of a bank penalized solely for serving a cannabis business. Regulators told GAO the same.</li><li><em>More than 15%:</em> loan interest rates that cannabis business owners in seven of GAO's eight focus groups said they'd been offered, against a median of 7.42% to 7.91% for comparable small-business loans in early 2025.</li><li><em>3 years and 24 months:</em> the length of FinCEN's no-penalty pledge, and the look-back on enforcement actions that disqualifies a bank.</li><li><em>About 24 states, three territories and D.C.:</em> places that allow non-medical use, according to the guidance. Its footnotes put medical-use states at 41 as of June 2025.</li>"
+    },
+    {
+      "type": "h2",
+      "html": "How we got here"
+    },
+    {
+      "type": "ul",
+      "html": "<li><em>Feb. 14, 2014:</em> FinCEN issues <a href=\"https://www.fincen.gov/system/files/guidance/FIN-2014-G001.pdf\" rel=\"noopener\" target=\"_blank\">FIN-2014-G001</a>, its first marijuana banking guidance.</li><li><em>2018:</em> Sessions rescinds the Cole memo. The FinCEN guidance stays.</li><li><em>May 21, 2024:</em> the DEA proposes moving all marijuana to Schedule III, a rule still before an administrative law judge.</li><li><em>April 23, 2026:</em> the Justice Department <a href=\"https://www.justice.gov/opa/pr/justice-department-places-fda-approved-marijuana-products-and-products-containing-marijuana\" rel=\"noopener\" target=\"_blank\">places FDA-approved marijuana products and state-licensed medical marijuana in Schedule III</a> for DEA registrants.</li><li><em>Sept. 8, 2026:</em> <a href=\"https://www.gao.gov/products/gao-26-107498\" rel=\"noopener\" target=\"_blank\">GAO releases</a> its report on why banks keep cannabis at arm's length.</li><li><em>Dec. 8, 2026:</em> the D.C. Circuit lets the DEA enforce limits on who registered medical businesses can trade with (<a href=\"https://thestonerpost.com/news/2026/12/08/dc-circuit-dea-stay-lifted/\" rel=\"noopener\" target=\"_blank\">our story</a>).</li><li><em>Dec. 10, 2026:</em> FinCEN issues the new guidance and the three-year enforcement statement.</li><li><em>Around December 2029:</em> the enforcement pledge runs out unless FinCEN extends or replaces it.</li>"
+    },
+    {
+      "type": "h2",
+      "html": "The California angle"
+    },
+    "California's retail licenses usually cover both sides of the counter. The DCC records we check for [our deals page](https://thestonerpost.com/deals/) list most of the shops near Temecula, in Vista and Wildomar, as \"Adult-Use and Medicinal.\" Under the new guidance, that dual license doesn't put a store in the safe bucket. The Schedule III order reaches medical activity done under a DEA registration. Sales to adults with an ID and no recommendation are still federally prohibited, so a bank serving a typical California dispensary keeps filing the federally-banned-but-state-legal report.",
+    "What does change for California is the tone and the paperwork. A bank reading this guidance is told that a state license isn't proof of a crime, that it can skip the extra digging on a dispensary's landlord or accountant, and that a routine report needs four items instead of a narrative. That could make small banks and credit unions a little less nervous. It won't fix card payments: GAO found Visa and Mastercard bar their cards for marijuana purchases, which keeps shops leaning on cash, ATMs and bank transfers.",
+    "A California operator that wants the medical shield would need a DEA registration, and the DEA's rules for registered businesses come with their own trading limits, which the D.C. Circuit let take effect this month ([our Dec. 8 story](https://thestonerpost.com/news/2026/12/08/dc-circuit-dea-stay-lifted/)).",
+    {
+      "type": "h2",
+      "html": "What comes next"
+    },
+    "The bigger switch is still the DEA's hearing on moving all marijuana to Schedule III. FinCEN wrote that if that rule is finalized as proposed, all marijuana will be listed in Schedule III, and that it will \"continue to monitor\" and amend the guidance as needed. Even then, Schedule III by itself wouldn't make an adult-use store legal under federal law, which is the point we made in [our Dec. 10 opinion](https://thestonerpost.com/culture/our-take-rescheduling-imminent-residency-case/).",
+    "Congress could change the math with a banking bill. Versions of the SAFE Banking Act have passed the House several times and never become law, and bipartisan bills were filed again in June, [Marijuana Moment reported](https://www.marijuanamoment.net/feds-issue-new-marijuana-banking-guidance-pledging-not-to-penalize-institutions-serving-dea-registered-businesses/). A new Congress gets sworn in next month. Treasury and the IRS also promised in April that new tax guidance for marijuana businesses was coming. As of Thursday, it hadn't."
+  ],
+  "sources": [
+    {
+      "title": "FinCEN Issues Guidance and Statement of Enforcement Policy Concerning BSA Obligations for Financial Institutions Serving Marijuana-Related Businesses",
+      "outlet": "FinCEN",
+      "url": "https://www.fincen.gov/news/news-releases/fincen-issues-guidance-statement-enforcement-policy-concerning-bsa-obligations-financial-institutions-serving-marijuana-related-businesses",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "FIN-2026-G001: Clarifying BSA Obligations with Respect to Businesses Associated with Marijuana-Related Activities (PDF)",
+      "outlet": "FinCEN",
+      "url": "https://www.fincen.gov/sites/default/files/100/FinCEN-Guidance-FIN-2026-G001.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Statement of Enforcement Policy Related to Schedule III Marijuana-Related Businesses (PDF)",
+      "outlet": "FinCEN",
+      "url": "https://www.fincen.gov/sites/default/files/100/Statement-of-Enforcement-FinCEN.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "FIN-2014-G001: BSA Expectations Regarding Marijuana-Related Businesses (PDF)",
+      "outlet": "FinCEN",
+      "url": "https://www.fincen.gov/system/files/guidance/FIN-2014-G001.pdf",
+      "date": "2014-02-14"
+    },
+    {
+      "title": "Feds Issue New Marijuana Banking Guidance, Pledging Not To Penalize Institutions Serving DEA-Registered Businesses",
+      "outlet": "Marijuana Moment",
+      "url": "https://www.marijuanamoment.net/feds-issue-new-marijuana-banking-guidance-pledging-not-to-penalize-institutions-serving-dea-registered-businesses/",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Banking Services: Cannabis Businesses Face Access Challenges (GAO-26-107498)",
+      "outlet": "U.S. Government Accountability Office",
+      "url": "https://www.gao.gov/products/gao-26-107498",
+      "date": "2026-09-08"
+    },
+    {
+      "title": "Federal Report Finds Marijuana Businesses Still Face Major Banking Barriers",
+      "outlet": "The Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/09/federal-report-finds-marijuana-businesses-still-face-major-banking-barriers-as-most-financial-institutions-stay-away/",
+      "date": "2026-09-08"
+    },
+    {
+      "title": "Justice Department Places FDA-Approved Marijuana Products and Products Containing Marijuana Subject to a Qualifying State-issued License in Schedule III",
+      "outlet": "U.S. Department of Justice",
+      "url": "https://www.justice.gov/opa/pr/justice-department-places-fda-approved-marijuana-products-and-products-containing-marijuana",
+      "date": "2026-04-23"
+    },
+    {
+      "title": "Appeals Court Lifts Its Pause on the DEA's Medical Marijuana Supply-Chain Rules",
+      "outlet": "The Stoner Post",
+      "url": "https://thestonerpost.com/news/2026/12/08/dc-circuit-dea-stay-lifted/",
+      "date": "2026-12-08"
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/treasury-marijuana-banking-guidance-explained-hero.webp",
+    "og": "images/articles/photos/treasury-marijuana-banking-guidance-explained-og.jpg",
+    "alt": "The columned U.S. Treasury Building in Washington seen from above, with American flags in front and the Washington Monument behind it.",
+    "caption": "The U.S. Treasury Building in Washington (file photo).",
+    "credit": {
+      "author": "MeanieHyaena",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Us-treasury-building.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

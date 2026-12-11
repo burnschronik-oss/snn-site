@@ -1,49 +1,49 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "title": "What You Need to Know Today",
   "intro": "The day's biggest US cannabis news in one line each. Sources linked.",
   "items": [
     {
-      "text": "A Senate cloture vote on a funding bill with no hemp delay is set for Friday, after the ban starts.",
-      "url": "https://themarijuanaherald.com/2026/12/u-s-senate-sets-up-friday-vote-on-funding-bill-without-hemp-relief-after-federal-ban-is-set-to-take-effect/",
-      "source": "The Marijuana Herald",
-      "ours": "https://thestonerpost.com/news/2026/12/10/hemp-ban-takes-effect-senate-vote-friday/",
+      "text": "The federal hemp cap of 0.4 mg THC per container took effect Friday after Congress passed on a fix.",
+      "url": "https://www.marijuanamoment.net/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-and-judge-rejects-industrys-last-minute-bid-to-block-it/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/11/hemp-ban-in-effect-judge-denies-bid/",
       "tag": "Federal"
     },
     {
-      "text": "Hemp businesses sued in federal court in Texas, seeking emergency relief from the Dec. 11 ban.",
-      "url": "https://www.marijuanamoment.net/hemp-businesses-sue-to-block-federal-thc-product-ban-scheduled-to-take-effect-on-friday/",
+      "text": "A federal judge in Lubbock denied hemp businesses' emergency bid to block the ban; the case continues.",
+      "url": "https://www.marijuanamoment.net/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-and-judge-rejects-industrys-last-minute-bid-to-block-it/",
       "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/10/hemp-groups-sue-to-block-ban/",
+      "ours": "https://thestonerpost.com/news/2026/12/11/hemp-ban-in-effect-judge-denies-bid/",
       "tag": "Courts"
     },
     {
-      "text": "California's DCC proposed 2,000 mg adult-use concentrate packages and variety packs; comments due Dec. 24.",
-      "url": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-01-r-multipack-cannabis-goods/",
-      "source": "DCC",
-      "ours": "https://thestonerpost.com/news/2026/12/10/california-2000-mg-concentrates-variety-packs/",
-      "tag": "State"
-    },
-    {
-      "text": "Iowa Gov.-elect Rob Sand says he will file a legalization bill and thinks the votes are there.",
-      "url": "https://www.marijuanamoment.net/iowa-legislature-has-enough-support-to-pass-a-marijuana-legalization-bill-new-governor-says/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/10/iowa-sand-legalization-votes/",
-      "tag": "State"
-    },
-    {
-      "text": "The VA funding deal encourages medical cannabis research, including a study on veterans' opioid use.",
-      "url": "https://themarijuanaherald.com/2026/12/congressional-funding-agreement-calls-for-va-to-study-whether-medical-marijuana-reduces-opioid-use-among-veterans/",
-      "source": "The Marijuana Herald",
-      "ours": "https://thestonerpost.com/news/2026/12/10/va-medical-marijuana-study-funding-bill/",
+      "text": "FinCEN replaced its 2014 marijuana banking memo and won't penalize banks serving DEA-registered medical firms.",
+      "url": "https://www.fincen.gov/news/news-releases/fincen-issues-guidance-statement-enforcement-policy-concerning-bsa-obligations-financial-institutions-serving-marijuana-related-businesses",
+      "source": "FinCEN",
+      "ours": "https://thestonerpost.com/culture/treasury-marijuana-banking-guidance-explained/",
       "tag": "Federal"
     },
     {
-      "text": "Washington and Sacramento urged the Supreme Court to skip a license residency case, citing rescheduling.",
-      "url": "https://themarijuanaherald.com/2026/12/washington-tells-u-s-supreme-court-marijuana-rescheduling-decision-is-imminent-urges-rejection-of-business-residency-challenge/",
-      "source": "The Marijuana Herald",
-      "ours": "https://thestonerpost.com/news/2026/12/10/our-take-rescheduling-imminent-residency-case/",
+      "text": "Texas regulators say they'll keep enforcing existing state hemp law despite the federal change.",
+      "url": "https://www.tabc.texas.gov/news/articles/industry-notice-federal-changes-to-the-definition-of-hemp-2026/",
+      "source": "TABC",
+      "ours": "https://thestonerpost.com/news/2026/12/11/texas-keeps-state-hemp-rules/",
+      "tag": "State"
+    },
+    {
+      "text": "A Michigan appeals court ruled marijuana grows are agricultural property for tax purposes.",
+      "url": "https://bridgemi.com/michigan-politics/michigan-marijuana-farms-can-qualify-for-tax-breaks-under-court-ruling/",
+      "source": "Bridge Michigan",
+      "ours": "https://thestonerpost.com/news/2026/12/11/michigan-grows-agricultural-property-tax/",
       "tag": "Courts"
+    },
+    {
+      "text": "Missouri sold a record $139.2 million in marijuana in November, up about 11% from a year earlier.",
+      "url": "https://themarijuanaherald.com/2026/12/missouri-marijuana-sales-reach-record-139-2-million-in-november-1-44-billion-in-2026/",
+      "source": "The Marijuana Herald",
+      "ours": "https://thestonerpost.com/news/2026/12/11/missouri-record-november-sales/",
+      "tag": "Business"
     }
   ]
 }

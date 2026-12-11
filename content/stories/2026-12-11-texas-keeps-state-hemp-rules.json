@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-11",
+  "slug": "texas-keeps-state-hemp-rules",
+  "position": 4,
+  "category": "State policy · Hemp",
+  "categoryClass": "state",
+  "source": "Texas Alcoholic Beverage Commission",
+  "published": "Industry notice, Dec. 10, 2026",
+  "headline": "Texas Says Its Own Hemp Rules Still Stand",
+  "dek": "State regulators told licensed hemp sellers they'll keep enforcing Texas law as written. The federal ban is Washington's to enforce, and the state says so.",
+  "body": "The Texas Department of State Health Services and the Texas Alcoholic Beverage Commission sent a joint notice Thursday telling licensed consumable hemp businesses that existing Texas law on making, distributing and selling those products remains in effect. The agencies said they will keep enforcing state rules \"as they currently exist\" unless the Legislature or a court tells them otherwise. They also wrote that \"implementation and enforcement of the federal law cannot be determined by the State of Texas\" and told businesses to check with their lawyers, especially about selling and shipping across state lines.\n\nThe notice doesn't tell anyone to pull products, FOX 7 Austin reported, and Texas still requires hemp buyers to be 21 with a valid ID. For shop owners, that means no new state crackdown and no promise about what federal agents do.",
+  "link": {
+    "href": "https://www.tabc.texas.gov/news/articles/industry-notice-federal-changes-to-the-definition-of-hemp-2026/",
+    "label": "Read the TABC notice →"
+  },
+  "also": {
+    "href": "https://www.fox7austin.com/news/texas-regulators-keep-enforcing-current-hemp-rules-despite-new-federal-thc-ban",
+    "label": "FOX 7 Austin",
+    "prefix": "also:"
+  },
+  "image": {
+    "image": "images/articles/photos/texas-keeps-state-hemp-rules-hero.webp",
+    "og": "images/articles/photos/texas-keeps-state-hemp-rules-og.jpg",
+    "alt": "The pink granite Texas State Capitol in Austin with its domed tower, seen from above on a sunny day.",
+    "caption": "The Texas State Capitol in Austin (file photo).",
+    "credit": {
+      "author": "LoneStarMike",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TexasStateCapitol-2010-01.JPG",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}
