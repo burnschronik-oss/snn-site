@@ -1215,3 +1215,7 @@ body.is-printing-recipe .recipe-photo{display:none !important}
 .topic-feature:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 html[data-theme="light"] .topic-feature .topic-feature-k{color:var(--green)}
 @media (min-width:700px){.column ol.tl{padding-left:30px}.tl-item{padding-left:18px}.tl-item::before{left:-43px}}
+
+/* Responsive images (Dec. 11, 2026): <picture> wrappers must not change how the <img> inside is laid out. */
+picture{display:contents}
+.potw-band>picture>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}

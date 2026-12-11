@@ -5001,7 +5001,7 @@ function lintHouseStyle(contentDir = path.join(ROOT, "content")) {
   if (problems.length) fail(`House style lint failed:\n  ${problems.join("\n  ")}`);
 }
 
-function main() {
+async function main() {
   lintHouseStyle();
   loadSite();
   loadExtras();
@@ -5020,14 +5020,13 @@ function main() {
   }
   const outDir = path.join(ROOT, "dist");
   buildSite({ editions, potw, strain, recipe, culture, grow, stories, reviews, outDir });
+  await require("./responsive-images").run(outDir, ROOT);
   const archive = editions.length > 1 ? "archive page on" : "no archive link";
   console.log(`Built ${editions.length} edition(s) → dist/ (${archive})`);
   console.log(`Latest: ${editions[0].date} · picture week of ${potw.weekOf} · ${potw.bytes} bytes`);
 }
 
-try {
-  main();
-} catch (err) {
+Promise.resolve().then(main).catch((err) => {
   console.error(err.site ? err.message : err.stack);
   process.exit(1);
-}
+});

@@ -1,2 +1,7 @@
 dist/
 .DS_Store
+.image-cache/
+node_modules/
+.image-tools/
+package.json
+package-lock.json
