@@ -900,8 +900,11 @@ function businessEmailLink() {
   return `<a href="mailto:${BUSINESS_EMAIL}">${esc(BUSINESS_EMAIL)}</a>`;
 }
 
-function newsArticleLd({ headline, description, url, date, modified, author, image }) {
+function newsArticleLd({ headline, description, url, date, modified, author, image, words, section, keywords }) {
   return {
+    ...(words ? { wordCount: words } : {}),
+    ...(section ? { articleSection: section } : {}),
+    ...(keywords && keywords.length ? { keywords: keywords.join(", ") } : {}),
     "@type": "NewsArticle",
     headline,
     description: clip(description),
@@ -1032,7 +1035,7 @@ function renderColumnBlock(block, prefix = "") {
   if (block.type === "box") return `<aside class="col-box"><h3>${esc(block.title)}</h3><ul>${block.html}</ul></aside>`;
   const html = block.html;
   if (block.type === "ul") return `<ul>${html}</ul>`;
-  if (block.type === "h2" || block.type === "h3") return `<${block.type}>${html}</${block.type}>`;
+  if (block.type === "h2" || block.type === "h3") return `<${block.type}${block.id ? ` id="${esc(block.id)}"` : ""}>${html}</${block.type}>`;
   return `<p>${html}</p>`;
 }
 
@@ -1539,10 +1542,16 @@ function renderNav(prefix, { showArchive, currentPath }) {
   }
   const pinNav = renderPinnedNavItem(prefix, currentPath);
   if (pinNav) links.splice(1, 0, pinNav); // right after Front, so it shows on mobile without scrolling the nav
-  return `<button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-menu">Menu</button>
-  <nav class="main" id="site-menu" aria-label="Sections">
+  return `<nav class="main" id="site-menu" aria-label="Sections">
     ${links.join("\n    ")}
-  </nav>`;
+  </nav>
+  <div class="menu-extras">
+    <a class="btn menu-news" href="${esc((prefix || "") + "#newsletter")}">Get the newsletter</a>
+    <div class="theme-toggle" role="group" aria-label="Color theme">
+      <button type="button" data-theme-choice="light" aria-pressed="true">Light</button>
+      <button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button>
+    </div>
+  </div>`;
 }
 
 function shareIcon(name) {
@@ -2444,6 +2453,7 @@ function renderRollingFront(stories, edition, ctx) {
   ${brief}
   </div>
   ${clock}
+  ${renderTopicStrip(prefix)}
   <section class="hed-grid" aria-label="Secondary stories">
       ${heds}
   </section>
@@ -2509,7 +2519,7 @@ function renderRoundup(edition, stories, ctx) {
 function renderSignup(prefix, size) {
   const privacy = esc((prefix || "") + "privacy/");
   const title = size === "home" ? "Get The Stoner Post in your inbox" : "Newsletter";
-  const id = size === "home" ? ` id="newsletter"` : "";
+  const id = size === "home" ? ` id="newsletter"` : size === "footer" ? ` id="subscribe"` : "";
   return `<aside class="signup signup-${size}"${id} aria-label="Newsletter signup">
     <h2>${title}</h2>
     <p>${size === "home" ? `${esc(SLOGAN)}. The day's stories, when there's something worth opening.` : `${esc(SLOGAN)}. One email. No account.`}</p>
@@ -2608,9 +2618,11 @@ ${jsonLd || ""}
 <link rel="preload" href="${esc(prefix)}fonts/BarlowCondensed-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${esc(prefix)}fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${esc(prefix)}css/style.css">
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/*.xml","/*.pdf","/*.txt","/*.json","/search/*"]}}]},"eagerness":"moderate"}]}</script>
 ${partial("x-pixel.html")}
 </head>
 <body>
+<a class="skip-link" href="#top">Skip to content</a>
 <noscript><p class="notice" role="note"><strong>The Stoner Post is for adults 21 and older.</strong> By reading on you confirm you are 21 or older. Turn on JavaScript to see the age check.</p></noscript>
 <div id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-h">
   <div class="box">
@@ -2635,11 +2647,13 @@ ${partial("x-pixel.html")}
   <div class="mast-date"><time datetime="${esc(todayIso())}">${esc(formatDateline(todayIso()))}</time><div class="tag">${SITE.taglineHtml}</div></div>
   <a class="mast-logo" href="${esc(homeHref)}" aria-label="The Stoner Post home">${logo}</a>
   <div class="mast-actions">
+    <a class="mast-search" href="${esc((prefix || "") + "search/")}" aria-label="Search The Stoner Post" title="Search (press /)"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12.6 12.6 17.5 17.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a>
     <a class="btn mast-news" href="${esc((prefix || "") + "#newsletter")}">Get the newsletter</a>
     <div class="theme-toggle" role="group" aria-label="Color theme">
       <button type="button" data-theme-choice="light" aria-pressed="true">Light</button>
       <button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button>
     </div>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-menu"><span class="menu-bars" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
   </div>
 </div>
 <div class="navbar"><div class="wrap">
@@ -2663,6 +2677,7 @@ ${SITE.pinned && (SITE.pinned.header || SITE.pinned.brief || SITE.pinned.slider)
 ${partial("theme.js.html")}
 ${partial("house-ads.js.html")}
 ${partial("share.js.html")}
+${partial("reader-tools.js.html")}
 ${partial("analytics.html")}
 </body>
 </html>
@@ -2969,7 +2984,8 @@ function renderReviewArticle(review, prefix) {
   const sources = review.sources && review.sources.length
     ? `<h3>Sources</h3><ul>${review.sources.map((source) => renderColumnSource(source)).join("")}</ul>`
     : "";
-  return `<main id="top" class="wrap">${withGameRail(`<article class="column">
+  return `<main id="top" class="wrap">${renderProgressBar()}${withGameRail(`<article class="column">
+    ${renderBreadcrumbs(articleTrail("review", review.title), prefix)}
     <p class="week">The Weekly Burn · ${esc(REVIEW_CATEGORY_LABEL[review.category] || review.category)} · 21+</p>
     <h1>${esc(review.title)}</h1>
     <p class="dek">${esc(review.dek)}</p>
@@ -2984,6 +3000,8 @@ function renderReviewArticle(review, prefix) {
     ${renderReviewPhotos(review.photos, prefix)}
     ${sources}
     ${shareLink(prefix, review.path, review.title)}
+    ${renderArticleCta()}
+    ${renderKeepReading(review.path, prefix)}
   </article>`, prefix, review.path)}
   </main>`;
 }
@@ -3026,22 +3044,29 @@ function renderColumnIndex(articles, folder, title, intro, prefix) {
 }
 
 function renderArticle(article, prefix) {
-  const paragraphs = article.body.map((block) => renderColumnBlock(block, prefix)).join("\n");
+  const withIds = withHeadingIds(article.body);
+  const paragraphs = withIds.blocks.map((block) => renderColumnBlock(block, prefix)).join("\n");
+  const kind = article.path.startsWith("/grow/") ? "grow" : "culture";
   const sources = article.sources.length
     ? `<ul>${article.sources.map((source) => renderColumnSource(source)).join("")}</ul>`
     : "";
   const tags = article.tags.map((tag) => `<span>${esc(tag)}</span>`).join(" ");
-  return `<main id="top" class="wrap">${withGameRail(`<article class="column">
+  return `<main id="top" class="wrap">${renderProgressBar()}${withGameRail(`<article class="column">
+    ${renderBreadcrumbs(articleTrail(kind, article.title), prefix)}
     <p class="week"><time datetime="${esc(article.date)}">${esc(formatLong(article.date))}</time></p>
     <h1>${esc(article.title)}</h1>
     <p class="dek">${esc(article.dek)}</p>
     <p class="byline">By ${esc(article.byline)}</p>
+    ${renderMetaRow(wordCount(`${article.title} ${article.dek} ${blocksText(article.body)}`), renderTopicChips(article.path, prefix))}
     ${renderHero(article.image, prefix, { eager: true })}
     ${shareLink(prefix, article.path, article.title)}
+    ${renderToc(withIds.toc)}
     ${paragraphs}
     <p class="tags">${tags}</p>
     <h3>Sources</h3>
     ${sources}
+    ${renderArticleCta()}
+    ${renderKeepReading(article.path, prefix)}
   </article>`, prefix, article.path)}
   </main>`;
 }
@@ -3083,18 +3108,22 @@ function newsStoryId(edition, story, storyIndex, isLatest) {
 }
 
 function storyJsonLd(story) {
+  const isReview = Boolean(story.path && story.path.startsWith("/reviews/"));
+  const title = story.headline;
   return jsonLdScript({
     "@context": "https://schema.org",
     ...newsArticleLd({
-      headline: story.headline,
+      headline: title,
       description: story.dek || story.body,
       url: `${ORIGIN}${story.path || storyPath(story)}`,
       date: story.date,
       modified: story.updated || story.date,
       author: "The Stoner Post",
       image: story.image,
+      words: wordCount(`${title} ${story.dek || ""} ${story.body || ""}`),
+      section: isReview ? "Reviews" : String(story.category).split("·")[0].trim(),
     }),
-  });
+  }) + breadcrumbLd(articleTrail(isReview ? "review" : "story", title, story.categoryClass), story.path || storyPath(story));
 }
 
 function relatedStories(story, all, limit = 3) {
@@ -3104,11 +3133,279 @@ function relatedStories(story, all, limit = 3) {
   return [...same, ...rest].slice(0, limit);
 }
 
-function renderRelated(story, all, prefix) {
-  const picks = relatedStories(story, all);
+// ---- Reader tools (preview, Dec. 11, 2026) ----
+// Read time, breadcrumbs, jump links, keep-reading cards, topic hubs and site search. All of it is built from our
+// own stories, columns and reviews at build time. No new scripts from other sites, no cookies, nothing sent anywhere.
+let SITE_POOL = [];
+let TOPIC_HUBS = new Set();
+const WORDS_PER_MINUTE = 220;
+const TOPICS = [
+  { slug: "hemp", name: "Hemp", blurb: "The federal hemp THC rules, the court fights and what the states are doing about them.", match: ["hemp", "hhc", "thc drinks", "farm bill", "december 11"] },
+  { slug: "federal-law", name: "Federal Law", blurb: "Congress, the DEA and the federal agencies, and what they decide about cannabis.", match: ["federal law", "federal", "congress", "dea", "fda", "treasury", "fincen", "rescheduling", "schedule iii", "farm bill"] },
+  { slug: "state-law", name: "State Law", blurb: "Statehouses, regulators and ballot plans, one state at a time.", match: ["state law", "state policy", "state", "state legalization", "ab 8"] },
+  { slug: "courts", name: "Courts", blurb: "Lawsuits, rulings and what the judges did to the rules.", match: ["courts", "fourth amendment", "supreme court", "residency"] },
+  { slug: "business", name: "Business and Banking", blurb: "Sales numbers, taxes, banking and the companies behind the products.", match: ["business", "banking", "sales data", "market data", "cannabis tax", "excise tax", "cdtfa", "data"] },
+  { slug: "california", name: "California", blurb: "Rules, taxes and enforcement in the state where we publish.", match: ["california", "southern california", "riverside county", "sacramento", "brea"] },
+  { slug: "science", name: "Science", blurb: "Studies and research, summarized and linked so you can read the source.", match: ["science", "ucla", "uc san diego", "who"] },
+  { slug: "legalization", name: "Legalization", blurb: "Which states are moving, which are stalled, and who is pushing.", match: ["legalization", "state legalization"] },
+  { slug: "pop-culture", name: "Pop Culture", blurb: "Weed on screen, on stage and in the feed.", match: ["pop culture"] },
+  { slug: "opinion", name: "Opinion and Our Take", blurb: "Where we say what we think. Labeled, and kept apart from the news.", match: ["opinion", "our take"] },
+  { slug: "home-grow", name: "Home Grow", blurb: "Grow notes for adults who are allowed to grow where they live.", match: ["home grow", "grow tips", "indoor growing"] },
+];
+
+function wordCount(value) {
+  return (String(value || "").replace(/<[^>]+>/g, " ").match(/[A-Za-z0-9][A-Za-z0-9'’.-]*/g) || []).length;
+}
+
+function blocksText(blocks) {
+  if (typeof blocks === "string") return blocks;
+  return (blocks || []).map((block) => (typeof block === "string" ? block : (block && (block.html || block.title || "")) || "")).join(" ");
+}
+
+function readMinutes(words) {
+  return Math.max(1, Math.round(words / WORDS_PER_MINUTE));
+}
+
+function renderMetaRow(words, extra = "") {
+  return `<p class="art-meta"><span>${readMinutes(words)} min read</span>${extra}</p>`;
+}
+
+function articleTrail(kind, title, categoryClass) {
+  let section = ["/news/", "News"];
+  if (kind === "culture") section = ["/culture/", CULTURE_LIFESTYLE_NAME];
+  else if (kind === "grow") section = ["/grow/", "Grow"];
+  else if (kind === "review") section = ["/reviews/", "Reviews"];
+  else if (categoryClass === "pop") section = ["/pop-culture/", "Pop Culture"];
+  else if (CULTURE_LIFESTYLE_CLASSES.has(categoryClass)) section = ["/culture/", CULTURE_LIFESTYLE_NAME];
+  return [{ name: "Front", path: "/" }, { name: section[1], path: section[0] }, { name: plain(title) }];
+}
+
+function trailHref(entry, prefix) {
+  return entry.path === "/" ? (prefix || "./") : (prefix || "") + entry.path.replace(/^\//, "");
+}
+
+function renderBreadcrumbs(trail, prefix) {
+  const items = trail.map((entry, index) => {
+    if (index === trail.length - 1) return `<li aria-current="page">${esc(clip(entry.name, 70))}</li>`;
+    return `<li><a href="${esc(trailHref(entry, prefix))}">${esc(entry.name)}</a></li>`;
+  }).join("");
+  return `<nav class="crumbs" aria-label="Breadcrumb"><ol>${items}</ol></nav>`;
+}
+
+function breadcrumbLd(trail, ownPath) {
+  return jsonLdScript({
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: trail.map((entry, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: clip(entry.name, 110),
+      item: ORIGIN + (entry.path || ownPath),
+    })),
+  });
+}
+
+function headingSlug(html, used) {
+  const base = plain(String(html).replace(/<[^>]+>/g, " ")).toLowerCase().replace(/&[a-z#0-9]+;/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 48) || "section";
+  let slug = base;
+  let n = 2;
+  while (used.has(slug)) slug = `${base}-${n++}`;
+  used.add(slug);
+  return slug;
+}
+
+// Gives each h2 an id and returns { blocks, toc }. The jump list only shows when a piece has three or more h2s.
+function withHeadingIds(blocks) {
+  const used = new Set();
+  const toc = [];
+  const out = blocks.map((block) => {
+    if (block && typeof block === "object" && block.type === "h2") {
+      const id = headingSlug(block.html, used);
+      toc.push({ id, text: plain(String(block.html).replace(/<[^>]+>/g, " ")) });
+      return Object.assign({}, block, { id });
+    }
+    return block;
+  });
+  return { blocks: out, toc: toc.length >= 3 ? toc : [] };
+}
+
+function renderToc(toc) {
+  if (!toc.length) return "";
+  return `<nav class="toc" aria-label="In this story"><p class="toc-h">In this story</p><ol>${toc.map((item) => `<li><a href="#${esc(item.id)}">${esc(item.text)}</a></li>`).join("")}</ol></nav>`;
+}
+
+function poolTokens(list) {
+  return new Set(list.map((item) => String(item).trim().toLowerCase()).filter(Boolean));
+}
+
+function topicsOf(item) {
+  return TOPICS.filter((topic) => topic.match.some((key) => item.tokens.has(key)));
+}
+
+function buildPool({ stories = [], culture = [], grow = [], reviews = [] }) {
+  const pool = [];
+  for (const story of stories) {
+    pool.push({
+      kind: "story", ref: story, path: story.path || storyPath(story), title: plain(story.headline), dek: plain(story.dek || ""),
+      date: story.updated || story.date, image: story.image, label: String(story.category).split("·")[0].trim(),
+      tokens: poolTokens(String(story.category).split("·")),
+    });
+  }
+  for (const [kind, list] of [["culture", culture], ["grow", grow]]) {
+    for (const article of list) {
+      pool.push({
+        kind, ref: article, path: article.path, title: plain(article.title), dek: plain(article.dek || ""), date: article.date,
+        image: article.image, label: kind === "grow" ? "Grow" : CULTURE_LIFESTYLE_NAME, tokens: poolTokens(article.tags || []),
+      });
+    }
+  }
+  for (const review of reviews) {
+    pool.push({
+      kind: "review", ref: review, path: review.path, title: plain(review.title), dek: plain(review.dek || ""), date: review.date,
+      image: review.image, label: "The Weekly Burn", tokens: poolTokens([review.category || ""]),
+    });
+  }
+  for (const item of pool) item.topics = topicsOf(item);
+  return pool;
+}
+
+function daysBetween(a, b) {
+  return Math.abs((Date.parse(`${a}T12:00:00Z`) - Date.parse(`${b}T12:00:00Z`)) / 86400000);
+}
+
+function renderTopicChips(path, prefix) {
+  const me = SITE_POOL.find((item) => item.path === path);
+  if (!me) return "";
+  const chips = me.topics.filter((topic) => TOPIC_HUBS.has(topic.slug)).slice(0, 3);
+  if (!chips.length) return "";
+  return `<span class="topic-chips" aria-label="Topics">${chips.map((topic) => `<a href="${esc((prefix || "") + "topics/" + topic.slug + "/")}">${esc(topic.name)}</a>`).join("")}</span>`;
+}
+
+function renderKeepReading(path, prefix, linkedHref = "") {
+  const me = SITE_POOL.find((item) => item.path === path);
+  if (!me) return "";
+  const meTopics = new Set(me.topics.map((topic) => topic.slug));
+  const scored = SITE_POOL
+    .filter((item) => item.path !== path && !(linkedHref && linkedHref.includes(item.path)))
+    .map((item) => {
+      const shared = item.topics.filter((topic) => meTopics.has(topic.slug)).length;
+      const fresh = Math.max(0, 6 - daysBetween(item.date, me.date)) / 3;
+      return { item, score: shared * 4 + (item.kind === me.kind ? 1 : 0) + (item.image ? 0.5 : 0) + fresh };
+    })
+    .sort((a, b) => b.score - a.score || (a.item.date < b.item.date ? 1 : -1));
+  const picks = [];
+  for (const { item } of scored) {
+    if (picks.length >= 3) break;
+    if (picks.some((pick) => pick.title === item.title)) continue;
+    picks.push(item);
+  }
   if (!picks.length) return "";
-  const items = picks.map((item) => `<li><a href="${esc(storyHref(item, prefix))}">${inline(item.headline)}</a> <span class="src2">· ${esc(item.category)}</span></li>`).join("");
-  return `<aside class="related" aria-label="More from The Stoner Post"><h3>More from The Stoner Post</h3><ul>${items}</ul></aside>`;
+  const cards = picks.map((item) => {
+    const href = (prefix || "") + item.path.replace(/^\//, "");
+    const thumb = item.image ? renderThumb(item.image, prefix) : renderThumbPlaceholder(prefix);
+    return `<a class="kr-card" href="${esc(href)}"><span class="kr-thumb">${thumb}</span><span class="kr-kind">${esc(item.label)}</span><strong>${esc(item.title)}</strong><span class="kr-when"><time datetime="${esc(item.date)}">${esc(formatLong(item.date))}</time></span></a>`;
+  }).join("");
+  return `<aside class="keep-reading" aria-label="Keep reading"><h2 class="kr-h">Keep reading</h2><div class="kr-grid">${cards}</div></aside>`;
+}
+
+function renderArticleCta() {
+  return `<aside class="art-cta" aria-label="Newsletter">
+    <div><strong>Get the next one by email.</strong><span>One email with the day's stories. No account. 21+ only.</span></div>
+    <a class="btn" href="#subscribe">Sign up</a>
+  </aside>`;
+}
+
+function renderProgressBar() {
+  return `<div class="read-progress" aria-hidden="true"><span></span></div>`;
+}
+
+function renderTopicStrip(prefix) {
+  const topics = TOPICS.filter((topic) => TOPIC_HUBS.has(topic.slug));
+  if (!topics.length) return "";
+  return `<nav class="topic-strip" aria-label="Browse by topic"><span class="topic-strip-h">Topics</span>${topics.map((topic) => `<a href="${esc((prefix || "") + "topics/" + topic.slug + "/")}">${esc(topic.name)}</a>`).join("")}</nav>`;
+}
+
+function renderTopicHub(topic, items, prefix) {
+  const list = items.map((item) => (item.kind === "story" ? renderRiverItem(item.ref, prefix) : renderColumnRiverItem(item.ref, prefix))).join("\n");
+  const others = TOPICS.filter((other) => other.slug !== topic.slug && TOPIC_HUBS.has(other.slug))
+    .map((other) => `<a href="${esc(prefix + "topics/" + other.slug + "/")}">${esc(other.name)}</a>`).join("");
+  return `<main id="top" class="wrap">${renderBreadcrumbs([{ name: "Front", path: "/" }, { name: "Topics", path: "/topics/" }, { name: topic.name }], prefix)}<section class="sec"><div class="sec-h"><h2>${esc(topic.name)}</h2><p>${esc(topic.blurb)}</p></div></section><nav class="topic-strip" aria-label="Other topics"><span class="topic-strip-h">More topics</span>${others}</nav><section class="river" aria-label="${esc(topic.name)} stories">${list}</section></main>`;
+}
+
+function renderTopicIndex(hubs, prefix) {
+  const cards = hubs.map(({ topic, items }) => `<a class="topic-card" href="${esc(prefix + "topics/" + topic.slug + "/")}"><strong>${esc(topic.name)}</strong><span>${esc(topic.blurb)}</span><em>${items.length} stories</em></a>`).join("");
+  return `<main id="top" class="wrap">${renderBreadcrumbs([{ name: "Front", path: "/" }, { name: "Topics" }], prefix)}<section class="sec"><div class="sec-h"><h2>Topics</h2><p>Every story we've filed, grouped by subject. Pick one and read back through it.</p></div></section><div class="topic-grid">${cards}</div></main>`;
+}
+
+const SEARCH_PAGES = [
+  ["SoCal Deals", "Licensed California retail deals and glass-shop accessory deals.", "/deals/"],
+  ["Munchies", "Where to eat and snack in Southern California.", "/munchies/"],
+  ["Local Vibe", "SoCal music, theater and culture events.", "/local-vibe/"],
+  ["Strain of the Month", "This month's strain pick.", "/strains/"],
+  ["Recipes", "The infused recipe of the week.", "/recipes/"],
+  ["About The Stoner Post", "Who we are and how we work.", "/about/"],
+  ["Editorial Policy", "Sourcing, disclosure and corrections.", "/editorial-policy/"],
+];
+
+function searchIndex() {
+  const rows = SITE_POOL.map((item) => ({
+    t: item.title, d: clip(item.dek, 160), u: item.path, k: item.label, w: item.date,
+    s: `${item.title} ${item.dek} ${[...item.tokens].join(" ")} ${item.topics.map((topic) => topic.name).join(" ")}`.toLowerCase(),
+  }));
+  for (const [t, d, u] of SEARCH_PAGES) rows.push({ t, d, u, k: "Page", w: "", s: `${t} ${d}`.toLowerCase() });
+  return rows;
+}
+
+function renderSearchPage(prefix) {
+  const topics = TOPICS.filter((topic) => TOPIC_HUBS.has(topic.slug))
+    .map((topic) => `<a href="${esc(prefix + "topics/" + topic.slug + "/")}">${esc(topic.name)}</a>`).join("");
+  return `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>Search</h2><p>Stories, features, reviews and sections. The search runs in your browser.</p></div></section>
+  <form class="search-form" role="search" action="${esc(prefix + "search/")}" method="get">
+    <label class="sr-only" for="q">Search The Stoner Post</label>
+    <input id="q" name="q" type="search" placeholder="Try hemp, banking, Texas or grow" autocomplete="off" autofocus>
+    <button class="btn" type="submit">Search</button>
+  </form>
+  <p class="search-status" id="search-status" aria-live="polite"></p>
+  <ol class="search-results" id="search-results"></ol>
+  <noscript><p>Search needs JavaScript. You can browse <a href="${esc(prefix + "news/")}">all news</a> instead.</p></noscript>
+  <nav class="topic-strip" aria-label="Browse by topic"><span class="topic-strip-h">Or browse</span>${topics}</nav>
+  <script>
+  (function(){
+    var input=document.getElementById('q'), out=document.getElementById('search-results'), status=document.getElementById('search-status');
+    var base=${JSON.stringify(prefix)}, rows=null;
+    function fmt(iso){ if(!iso) return ''; var d=new Date(iso+'T12:00:00'); return d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}); }
+    function run(){
+      var q=input.value.trim().toLowerCase(); out.textContent='';
+      if(!rows){ return; }
+      if(!q){ status.textContent=''; return; }
+      var words=q.split(/\\s+/).filter(Boolean), hits=[];
+      rows.forEach(function(r){
+        var ok=words.every(function(w){ return r.s.indexOf(w)>-1; });
+        if(!ok) return;
+        var score=0, tl=r.t.toLowerCase();
+        words.forEach(function(w){ if(tl.indexOf(w)>-1) score+=3; if(r.d.toLowerCase().indexOf(w)>-1) score+=1; });
+        hits.push({r:r,score:score});
+      });
+      hits.sort(function(a,b){ return b.score-a.score || (a.r.w<b.r.w?1:-1); });
+      status.textContent = hits.length ? hits.length+(hits.length===1?' result':' results')+' for "'+q+'"' : 'Nothing found for "'+q+'". Try a shorter word, or browse a topic below.';
+      hits.slice(0,40).forEach(function(h){
+        var li=document.createElement('li'), a=document.createElement('a'), k=document.createElement('span'), p=document.createElement('span');
+        a.href=base+h.r.u.replace(/^\\//,''); a.textContent=h.r.t;
+        k.className='sr-kind'; k.textContent=h.r.k+(h.r.w?' · '+fmt(h.r.w):'');
+        p.className='sr-dek'; p.textContent=h.r.d;
+        li.appendChild(k); li.appendChild(a); li.appendChild(p); out.appendChild(li);
+      });
+    }
+    fetch(base+'search-index.json').then(function(r){return r.json();}).then(function(j){
+      rows=j; var q=new URLSearchParams(location.search).get('q'); if(q){ input.value=q; } run();
+    }).catch(function(){ status.textContent='Search could not load. Browse the news page instead.'; });
+    input.addEventListener('input',run);
+  })();
+  </script></main>`;
+}
+
+function renderRelated(story, all, prefix) {
+  return renderKeepReading(story.path || storyPath(story), prefix, story.link && story.link.href ? story.link.href : "");
 }
 
 function renderStoryArticle(story, prefix, all = []) {
@@ -3119,12 +3416,15 @@ function renderStoryArticle(story, prefix, all = []) {
   const hero = story.image ? renderHero(story.image, prefix, { eager: true }) : "";
   const clock = renderClock(story.clock);
   const extra = alsoHtml(story.also, { lead: false });
-  return `<main id="top" class="wrap">${withGameRail(`<article class="column">
+  const words = wordCount(`${story.headline} ${story.dek} ${story.body}`);
+  return `<main id="top" class="wrap">${renderProgressBar()}${withGameRail(`<article class="column">
+    ${renderBreadcrumbs(articleTrail("story", story.headline, story.categoryClass), prefix)}
     <header class="article-head">
       <span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span>
       <h1>${inline(story.headline)}</h1>
       <p class="dek">${inline(story.dek)}</p>
       <p class="byline">By The Stoner Post · ${esc(story.published)}${updated}</p>
+      ${renderMetaRow(words, renderTopicChips(href, prefix))}
     </header>
     ${hero}
     <div class="article-body">
@@ -3133,6 +3433,7 @@ function renderStoryArticle(story, prefix, all = []) {
       ${extra}${clock}
     </div>
     ${shareLink(prefix, href, story.headline)}
+    ${renderArticleCta()}
     ${renderRelated(story, all, prefix)}
   </article>`, prefix, href)}
   </main>`;
@@ -3148,8 +3449,11 @@ function columnArticleLd(article) {
       date: article.date,
       author: article.byline,
       image: article.image,
+      words: wordCount(`${article.title} ${article.dek} ${blocksText(article.body)}`),
+      section: article.path.startsWith("/grow/") ? "Grow" : CULTURE_LIFESTYLE_NAME,
+      keywords: article.tags,
     }),
-  });
+  }) + breadcrumbLd(articleTrail(article.path.startsWith("/grow/") ? "grow" : "culture", article.title), article.path);
 }
 
 function renderAbout(prefix) {
@@ -3629,6 +3933,10 @@ function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], s
     ["/contact/", latest],
     ["/guide/", latest],
   ];
+  if (TOPIC_HUBS.size) {
+    entries.push(["/topics/", latest]);
+    for (const topic of TOPICS) if (TOPIC_HUBS.has(topic.slug)) entries.push([`/topics/${topic.slug}/`, latest]);
+  }
   for (const edition of editions) entries.push([`/editions/${edition.date}/`, edition.date]);
   for (const article of culture) entries.push([article.path, article.date]);
   for (const article of grow) entries.push([article.path, article.date]);
@@ -3664,6 +3972,11 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   fs.mkdirSync(outDir, { recursive: true });
   const showArchive = editions.length > 1;
   const latest = editions[0];
+  SITE_POOL = buildPool({ stories, culture, grow, reviews });
+  const topicHubs = TOPICS
+    .map((topic) => ({ topic, items: SITE_POOL.filter((item) => item.kind !== "review" && item.topics.includes(topic)).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0)) }))
+    .filter((hub) => hub.items.length >= 2);
+  TOPIC_HUBS = new Set(topicHubs.map((hub) => hub.topic.slug));
 
   fs.writeFileSync(path.join(outDir, "index.html"), renderEditionPage(latest, {
     prefix: "",
@@ -3789,6 +4102,25 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   writeSection("privacy", "The Stoner Post Privacy", "How The Stoner Post handles visits, photo and grow submissions, the newsletter, giveaway entries, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
   writeSection("contact", "Contact The Stoner Post", "News tips and corrections go to tips@thestonerpost.com. Business inquiries go to sean@thestonerpost.com. Adults 21+.", renderContact(sectionPrefix));
   writeSection("guide", "Licensed shops near Temecula", "A free guide to 31 state-licensed cannabis shops near Temecula. Licenses checked December 4, 2026. Adults 21+.", renderGuide(sectionPrefix));
+  if (topicHubs.length) {
+    writeSection("topics", "Topics · The Stoner Post", "Every Stoner Post story grouped by subject: hemp, federal law, state law, courts, business, California and more.", renderTopicIndex(topicHubs, sectionPrefix), breadcrumbLd([{ name: "Front", path: "/" }, { name: "Topics" }], "/topics/"));
+    for (const { topic, items } of topicHubs) {
+      const dir = path.join(outDir, "topics", topic.slug);
+      fs.mkdirSync(dir, { recursive: true });
+      const hubPath = `/topics/${topic.slug}/`;
+      fs.writeFileSync(path.join(dir, "index.html"), pageShell(
+        `${topic.name} · The Stoner Post`,
+        `${topic.blurb} ${items.length} stories, newest first.`,
+        hubPath,
+        "../../",
+        renderTopicHub(topic, items, "../../"),
+        showArchive,
+        jsonLdScript({ "@context": "https://schema.org", "@type": "CollectionPage", name: `${topic.name} · The Stoner Post`, description: topic.blurb, url: ORIGIN + hubPath }) + breadcrumbLd([{ name: "Front", path: "/" }, { name: "Topics", path: "/topics/" }, { name: topic.name, path: hubPath }], hubPath),
+      ));
+    }
+  }
+  writeSection("search", "Search · The Stoner Post", "Search The Stoner Post's stories, features, reviews and sections.", renderSearchPage(sectionPrefix));
+  fs.writeFileSync(path.join(outDir, "search-index.json"), JSON.stringify(searchIndex()));
   for (const article of [...culture, ...grow]) {
     const folder = article.path.startsWith("/grow/") ? "grow" : "culture";
     const sectionName = folder === "grow" ? "The Stoner Post Grow" : "The Stoner Post Lifestyle & Culture";
@@ -3886,7 +4218,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
     `- [Sitemap](${ORIGIN}/sitemap.xml)`,
     "",
   ].join("\n"));
-  fs.writeFileSync(path.join(outDir, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\nSitemap: ${ORIGIN}/news-sitemap.xml\n`);
+  fs.writeFileSync(path.join(outDir, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /search/\n\nSitemap: ${ORIGIN}/sitemap.xml\nSitemap: ${ORIGIN}/news-sitemap.xml\n`);
   fs.writeFileSync(path.join(outDir, `${INDEXNOW_KEY}.txt`), `${INDEXNOW_KEY}\n`);
   const entries = sitemapEntries({ editions, culture, grow, stories, reviews, strain, recipe, potw, showArchive });
   fs.writeFileSync(path.join(outDir, "sitemap.xml"), renderSitemap(entries));
@@ -3899,7 +4231,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
     canonicalPath: "/404.html",
     prefix: "/",
     topLeft: `<span><strong>404</strong> · Page not found</span>`,
-    main: `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>Page not found</h2><p>That link does not match a page on The Stoner Post.</p></div><p><a class="src" href="/">Back to the front page</a></p></section></main>`,
+    main: `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>Page not found</h2><p>That link does not match a page on The Stoner Post.</p></div><p><a class="src" href="/">Back to the front page</a> <a class="src" href="/search/">Search the site</a></p></section></main>`,
     showArchive,
     fine: `${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. The name is set in Barlow Condensed. ${TRADEMARK_LINE}`,
   }));

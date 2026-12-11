@@ -11,7 +11,7 @@
     setOpen(!mast.classList.contains("is-open"));
   });
   mast.addEventListener("click", function(e){
-    var link = e.target.closest && e.target.closest("nav.main a");
+    var link = e.target.closest && e.target.closest("nav.main a, .menu-news");
     if (link) setOpen(false);
   });
   document.addEventListener("keydown", function(e){
