@@ -919,6 +919,19 @@
       "originalDimensions": "5228x3442",
       "checked": "2026-12-10",
       "kind": "file photo"
+    },
+    {
+      "article": "content/culture/_2026-12-11-hemp-ban-explained-thc-alphabet.json",
+      "slug": "hemp-ban-explained-thc-alphabet",
+      "file": "assets/images/articles/photos/hemp-ban-explained-thc-alphabet-hero.webp",
+      "commonsFile": "File:Tetrahydrocannabinol-3D-balls-2.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tetrahydrocannabinol-3D-balls-2.png",
+      "author": "Jynto",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalDimensions": "2000x1331",
+      "checked": "2026-12-10",
+      "kind": "molecule model composited on an original Stoner Post background"
     }
   ]
 }
