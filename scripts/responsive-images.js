@@ -151,13 +151,16 @@ async function run(distDir, rootDir) {
     const name = `${plan.rel}-${plan.hash}-${width}.${ext}`;
     const cached = path.join(cacheDir, name);
     const dest = path.join(outRoot, name);
-    if (fs.existsSync(cached)) stats.cached++;
+    if (fs.existsSync(cached) && fs.statSync(cached).size > 0) stats.cached++;
     else {
       let img = sharp(plan.abs).rotate().resize({ width, withoutEnlargement: true });
       if (format === "avif") img = img.avif(AVIF);
       else if (format === "webp") img = img.webp(WEBP);
       else img = img.flatten({ background: "#ffffff" }).jpeg(JPEG);
-      await img.toFile(cached); // sharp writes no metadata unless asked
+      // Write to a temp name, then rename, so a stopped build never leaves a half-written file in the cache.
+      const tmp = `${cached}.tmp-${process.pid}-${Math.random().toString(36).slice(2)}`;
+      await img.toFile(tmp); // sharp writes no metadata unless asked
+      fs.renameSync(tmp, cached);
       stats.generated++;
     }
     fs.mkdirSync(outRoot, { recursive: true });
