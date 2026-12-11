@@ -26,6 +26,19 @@ const BUSINESS_PHONE_TEL = "+16197191276";
 // Brand marks (Sean, Dec. 8, 2026): "The Stoner Post™" on prominent and first uses, slogan "Top Shelf News" (no ™ on the slogan, Sean Dec 8, 2026 11:11 PM). See "Brand" in README.md.
 const BRAND_TM = "The Stoner Post™";
 const SLOGAN = "Top Shelf News"; // slogan without ™ (Sean, Dec 8, 2026: "remove the trademarks on News, leave on the post")
+// Positioning line (Sean, Dec. 10, 2026). The ONLY place this line is defined: homepage intro, About lead paragraph,
+// homepage meta / og / twitter description and the homepage NewsMediaOrganization JSON-LD description all read from it.
+// To switch the ending to "with zero paid placements in our reviews and deals.", edit this one string.
+const POSITIONING_LINE = "The Stoner Post is a daily digital cannabis magazine for adults 21+, delivering no-nonsense national policy news, honest retail reviews, and verified SoCal deals with zero paid placements.";
+// Shorter search-result version (155 characters or less), built from the same ending so a one-line change above carries through.
+const POSITIONING_META = (() => {
+  let meta = POSITIONING_LINE
+    .replace(/^The Stoner Post is a d/, "D")
+    .replace(" for adults 21+, delivering ", " for adults 21+: ");
+  // Search snippets get cut around 155 to 160 characters. If the longer ending pushes past that, trim words that don't change the meaning.
+  if (meta.length > 158) meta = meta.replace("Daily digital ", "Daily ").replace("no-nonsense ", "").replace("honest retail reviews, and", "honest retail reviews and");
+  return meta;
+})();
 const TRADEMARK_LINE = "The Stoner Post and Top Shelf News are trademarks of BurnsChronik Studios.";
 const VISIT_NOTE = "We count visits with Cloudflare Web Analytics, which uses no cookies. After the 21+ check we also load an X advertising pixel that may set cookies and track you across sites; see Privacy.";
 const BEACON = "<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"74684c2eb9364857877c68a96a18c7e2\"}'></script><!-- End Cloudflare Web Analytics -->";
@@ -2377,6 +2390,7 @@ function renderRollingFront(stories, edition, ctx) {
   const brief = renderDailyBrief(prefix);
   const clock = lead.clock ? `<div class="front-clock">${renderClock(lead.clock)}</div>` : "";
   return `${partial("notice.html")}
+  <p class="positioning">${esc(POSITIONING_LINE).replace("The Stoner Post", BRAND_TM)}</p>
   <div class="front-hero${brief ? "" : " no-brief"}">
   <section class="front-lead" aria-label="Lead story">
     ${heroSliderOn() ? renderHeroSlider(stories, lead, prefix) : `${renderFrontLead(lead, prefix)}
@@ -2618,7 +2632,7 @@ function renderEditionPage(edition, ctx) {
     ? HOME_TITLE
     : `The Stoner Post · Issue No. ${number} · ${edition.dateShort}`;
   const description = isHome
-    ? SITE.meta
+    ? POSITIONING_META
     : clip(`${edition.topStories.lead.headline}. ${edition.topStories.lead.body.split("\n")[0]}`);
   const jsonLd = isHome
     ? jsonLdScript({
@@ -2629,6 +2643,7 @@ function renderEditionPage(edition, ctx) {
           "@id": `${ORIGIN}/#publisher`,
           name: "The Stoner Post",
           url: `${ORIGIN}/`,
+          description: POSITIONING_LINE,
           parentOrganization: { "@type": "Organization", name: "BurnsChronik Studios" },
           sameAs: ["https://x.com/TheStonerPost", "https://www.instagram.com/thestonerpostmag/"],
           publishingPrinciples: `${ORIGIN}/editorial-policy/`,
@@ -3095,7 +3110,8 @@ function columnArticleLd(article) {
 
 function renderAbout(prefix) {
   return `<main id="top" class="wrap"><section class="sec" id="about"><div class="sec-h"><h2>About The Stoner Post™</h2></div></section><article class="column">
-    <p class="dek">The Stoner Post is a daily cannabis magazine for adults 21 and older, from BurnsChronik Studios in Temecula, California. Our slogan is Top Shelf News. It launched in December 2026.</p>
+    <p class="dek">${esc(POSITIONING_LINE).replace("The Stoner Post", BRAND_TM)}</p>
+    <p>The Stoner Post is published by BurnsChronik Studios in Temecula, California. Our slogan is ${esc(SLOGAN)}. It launched in December 2026.</p>
     <p>The Stoner Post covers US cannabis news: policy, legalization, business, science, and culture. It also covers licensed dispensary deals in Southern California, munchies, grow tips, culture and lifestyle, and pop culture.</p>
     <h3>Masthead</h3>
     <p>Sean Burns, Publisher &amp; Editor.</p>
@@ -3723,7 +3739,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   writeSection("photos", `The Stoner Post Photos · ${potw.title}`, clip(potw.caption), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/photos/", "The Stoner Post Picture of the Week")}${renderPicture(potw, sectionPrefix)}</main>`);
   const growIndex = renderColumnIndex(grow, "grow", "Grow", "Weekly home-grow notes from The Stoner Post Grow Desk. Adults 21+ only. Check your state and local law. California allows adults 21+ to grow up to six plants.", sectionPrefix);
   writeSection("grow", "The Stoner Post Grow", grow[0] ? clip(grow[0].dek) : "Weekly Grow Tips from The Stoner Post Grow Desk for adults 21+. Nothing is filed yet.", growIndex.replace("</main>", `${renderGrowForm()}</main>`));
-  writeSection("about", "About The Stoner Post", "The Stoner Post is a daily 21+ cannabis magazine from BurnsChronik Studios in Temecula, California. Sean Burns is Publisher & Editor.", renderAbout(sectionPrefix));
+  writeSection("about", "About The Stoner Post", POSITIONING_META, renderAbout(sectionPrefix));
   writeSection("media-kit", "The Stoner Post Press Kit", "Press kit for event organizers, PR teams, and brands: outlet description, masthead, press contact, coverage areas, recent coverage, and a downloadable media one-pager.", renderMediaKit(sectionPrefix, { reviews, culture, grow, stories }));
   writeSection("editorial-policy", "The Stoner Post Editorial and Ethics Policy", "Independence, sourcing, free-product disclosure, the 21+ policy, no medical claims, and how The Stoner Post handles corrections.", renderEditorialPolicy(sectionPrefix));
   writeSection("privacy", "The Stoner Post Privacy", "How The Stoner Post handles visits, photo and grow submissions, the newsletter, giveaway entries, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
