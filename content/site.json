@@ -41,6 +41,11 @@
     "image": "images/articles/gift-guide-tree.webp",
     "imageAlt": "A Christmas tree made of cannabis-shaped leaves, strung with warm white lights and topped with a glowing round ornament with a leaf silhouette, with wrapped presents around its base in a cozy living room.",
     "expires": "2027-01-02",
-    "sliderStories": 3
+    "sliderStories": 3,
+    "sliderSecond": {
+      "url": "/culture/hemp-ban-explained-thc-alphabet/",
+      "story": "culture/2026-12-11-hemp-ban-explained-thc-alphabet.json",
+      "kicker": "Lifestyle & Culture"
+    }
   }
 }

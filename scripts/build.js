@@ -1825,7 +1825,7 @@ function withGameRail(articleHtml, prefix, seed) {
 function validatePinned(pinned) {
   if (pinned === undefined) return null;
   const where = "content/site.json pinned";
-  only(pinned, ["header", "brief", "slider", "url", "navLabel", "badge", "headline", "cta", "kicker", "story", "image", "imageAlt", "expires", "sliderStories"], where);
+  only(pinned, ["header", "brief", "slider", "url", "navLabel", "badge", "headline", "cta", "kicker", "story", "image", "imageAlt", "expires", "sliderStories", "sliderSecond"], where);
   for (const key of ["header", "brief", "slider"]) {
     if (pinned[key] !== undefined && typeof pinned[key] !== "boolean") fail(`${where}.${key} must be true or false`);
   }
@@ -1850,7 +1850,51 @@ function validatePinned(pinned) {
     if (!fs.existsSync(file)) fail(`${where}.story does not match a file at content/${rel}`);
     story = readJson(file);
   }
-  return { ...pinned, storyData: story };
+  // Dec. 11, 2026 (Sean): an extra story pinned as slide 2 of the hero slider, ahead of the gift guide.
+  // Its headline, dek, byline, date, image and credit come from the story file.
+  let sliderSecond = null;
+  if (pinned.sliderSecond !== undefined) {
+    const sw = `${where}.sliderSecond`;
+    const cfg = pinned.sliderSecond;
+    if (!cfg || typeof cfg !== "object" || Array.isArray(cfg)) fail(`${sw} must be an object`);
+    only(cfg, ["url", "story", "kicker", "expires"], sw);
+    const surl = str(cfg, "url", sw);
+    if (!/^\/culture\/[a-z0-9\-]+\/$/.test(surl)) fail(`${sw}.url must be a culture path like /culture/some-story/`);
+    const rel = str(cfg, "story", sw);
+    if (!/^culture\/[a-z0-9\-]+\.json$/.test(rel)) fail(`${sw}.story must look like culture/2026-12-11-slug.json`);
+    const file = path.join(ROOT, "content", rel);
+    if (!fs.existsSync(file)) fail(`${sw}.story does not match a file at content/${rel}`);
+    optionalStr(cfg, "kicker", sw);
+    if (cfg.expires !== undefined) parseIso(cfg.expires, `${sw}.expires`);
+    const data = readJson(file);
+    if (!data.image || !data.image.image) fail(`${sw}.story has no hero image`);
+    sliderSecond = { ...cfg, storyData: data };
+  }
+  return { ...pinned, storyData: story, sliderSecond };
+}
+
+function sliderSecondLive(today = todayIso()) {
+  const cfg = SITE && SITE.pinned && SITE.pinned.sliderSecond;
+  if (!cfg) return null;
+  if (cfg.expires && today >= cfg.expires) return null;
+  return cfg;
+}
+
+function heroSliderSecondSlide(cfg, prefix) {
+  const data = cfg.storyData;
+  const img = data.image;
+  const byline = data.byline ? `By ${esc(data.byline)}` : "";
+  const date = data.date ? `<time datetime="${esc(data.date)}">${esc(formatLong(data.date))}</time>` : "";
+  return {
+    href: `${prefix || ""}${cfg.url.replace(/^\//, "")}`,
+    path: cfg.url,
+    headline: data.title,
+    dek: data.dek || "",
+    kicker: cfg.kicker || CULTURE_LIFESTYLE_NAME,
+    by: [byline, date].filter(Boolean).join(" · "),
+    image: { src: img.image, alt: img.alt, width: img.width, height: img.height },
+    credit: `${esc(img.caption || (img.credit ? "" : ILLUSTRATION_CAPTION))}${img.credit ? ` ${renderPhotoCredit(img.credit)}` : ""}`,
+  };
 }
 
 function pinnedLive(today = todayIso()) {
@@ -1917,6 +1961,8 @@ function renderHeroSlider(stories, lead, prefix) {
   const slides = ordered.map((story, index) => heroStorySlide(story, prefix, { eager: index === 0 }));
   const gift = pinnedLive();
   if (gift) slides.splice(Math.min(1, slides.length), 0, heroPinnedSlide(gift, prefix));
+  const second = sliderSecondLive();
+  if (second) slides.splice(Math.min(1, slides.length), 0, heroSliderSecondSlide(second, prefix));
   if (slides.length < 2) return `${renderFrontLead(lead, prefix)}\n    ${shareLink(prefix || "./", lead.path, lead.headline)}`;
   const total = slides.length;
   const items = slides.map((slide, index) => {
