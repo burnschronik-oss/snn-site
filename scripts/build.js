@@ -1621,7 +1621,7 @@ function storyStamp(story) {
 }
 
 function renderRiverItem(story, prefix) {
-  const text = `<span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span><strong>${inline(story.headline)}</strong><span class="river-dek">${inline(story.dek)}</span><span class="when">By The Stoner Post · ${storyStamp(story)}</span>`;
+  const text = `<span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span><strong>${inline(story.headline)}</strong><span class="river-dek">${inline(story.dek)}</span><span class="when">By T.S. Post · ${storyStamp(story)}</span>`;
   const thumb = story.image ? renderThumb(story.image, prefix) : renderThumbPlaceholder(prefix);
   return `<a class="river-item has-thumb" href="${esc(storyHref(story, prefix))}">${thumb}<span class="river-text">${text}</span></a>`;
 }
@@ -1934,7 +1934,7 @@ function heroStorySlide(story, prefix, { eager = false } = {}) {
     headline: story.headline,
     dek: story.dek,
     kicker: story.category,
-    by: `By The Stoner Post · ${storyStamp(story)}`,
+    by: `By T.S. Post · ${storyStamp(story)}`,
     image: story.image ? { src: story.image.image, alt: story.image.alt, width: story.image.width, height: story.image.height } : null,
     credit: story.image ? `${esc(story.image.caption || (story.image.credit ? "" : ILLUSTRATION_CAPTION))}${story.image.credit ? ` ${renderPhotoCredit(story.image.credit)}` : ""}` : "",
     eager,
@@ -2350,7 +2350,7 @@ function renderFrontLead(lead, prefix) {
           <span class="kicker">${esc(lead.category)}</span>
           <span class="lead-x-h">${inline(lead.headline)}</span>
           ${lead.dek ? `<span class="lead-x-dek">${inline(lead.dek)}</span>` : ""}
-          <span class="lead-x-by">By The Stoner Post · ${storyStamp(lead)}</span>
+          <span class="lead-x-by">By T.S. Post · ${storyStamp(lead)}</span>
         </span>
       </a>
       ${credit}
@@ -2359,7 +2359,7 @@ function renderFrontLead(lead, prefix) {
 
 function renderFrontCard(story, prefix) {
   const img = story.image ? renderThumb(story.image, prefix).replace('class="river-thumb"', 'class="fc-img"') : "";
-  return `<a class="front-card" href="${esc(storyHref(story, prefix))}">${img ? `<span class="fc-ph">${img}</span>` : ""}<span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span><strong>${inline(story.headline)}</strong><span class="fc-dek">${inline(story.dek)}</span><span class="when">By The Stoner Post · ${storyStamp(story)}</span></a>`;
+  return `<a class="front-card" href="${esc(storyHref(story, prefix))}">${img ? `<span class="fc-ph">${img}</span>` : ""}<span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span><strong>${inline(story.headline)}</strong><span class="fc-dek">${inline(story.dek)}</span><span class="when">By T.S. Post · ${storyStamp(story)}</span></a>`;
 }
 
 function renderRanked(list, prefix) {
@@ -2500,9 +2500,9 @@ function renderRoundup(edition, stories, ctx) {
   const lead = day[0];
   const rest = day.slice(1);
   const leadHtml = lead
-    ? renderStory(withHref(lead, prefix), true, { name: "The Stoner Post", date: lead.date || edition.date, dateDisplay: formatLong(lead.date || edition.date) })
+    ? renderStory(withHref(lead, prefix), true, { name: "T.S. Post", date: lead.date || edition.date, dateDisplay: formatLong(lead.date || edition.date) })
     : "";
-  const cards = rest.map((story) => renderStory(withHref(story, prefix), false, { name: "The Stoner Post", date: story.date || edition.date, dateDisplay: formatLong(story.date || edition.date) })).join("\n");
+  const cards = rest.map((story) => renderStory(withHref(story, prefix), false, { name: "T.S. Post", date: story.date || edition.date, dateDisplay: formatLong(story.date || edition.date) })).join("\n");
   return `${partial("notice.html")}
   <p class="dek">Issue No. ${pad(edition.issue)} · ${esc(edition.dateDisplay)}. The stories from this day stay here. The front page keeps adding newer ones on top.</p>
   <section class="front-lead" aria-label="Lead story">
@@ -2991,6 +2991,7 @@ function renderReviewArticle(review, prefix) {
     <p class="dek">${esc(review.dek)}</p>
     <p class="byline">${esc(who)}</p>
     <p class="byline"><time datetime="${esc(review.date)}">${esc(formatLong(review.date))}</time></p>
+    ${renderMetaRow(wordCount(`${review.title} ${review.dek} ${blocksText(review.body)}`), renderTopicChips(review.path, prefix))}
     ${renderHero(review.image, prefix, { eager: true })}
     <p>${esc(review.disclosure)}</p>
     <p class="strain-law">${esc(review.notice_21 || REVIEW_NOTICE)}</p>
@@ -3118,7 +3119,7 @@ function storyJsonLd(story) {
       url: `${ORIGIN}${story.path || storyPath(story)}`,
       date: story.date,
       modified: story.updated || story.date,
-      author: "The Stoner Post",
+      author: "T.S. Post",
       image: story.image,
       words: wordCount(`${title} ${story.dek || ""} ${story.body || ""}`),
       section: isReview ? "Reviews" : String(story.category).split("·")[0].trim(),
@@ -3138,7 +3139,7 @@ function relatedStories(story, all, limit = 3) {
 // own stories, columns and reviews at build time. No new scripts from other sites, no cookies, nothing sent anywhere.
 let SITE_POOL = [];
 let TOPIC_HUBS = new Set();
-const WORDS_PER_MINUTE = 220;
+const WORDS_PER_MINUTE = 238; // adult nonfiction reading speed (Brysbaert, 2019)
 const TOPICS = [
   { slug: "hemp", name: "Hemp", blurb: "The federal hemp THC rules, the court fights and what the states are doing about them.", match: ["hemp", "hhc", "thc drinks", "farm bill", "december 11"] },
   { slug: "federal-law", name: "Federal Law", blurb: "Congress, the DEA and the federal agencies, and what they decide about cannabis.", match: ["federal law", "federal", "congress", "dea", "fda", "treasury", "fincen", "rescheduling", "schedule iii", "farm bill"] },
@@ -3164,6 +3165,19 @@ function blocksText(blocks) {
 
 function readMinutes(words) {
   return Math.max(1, Math.round(words / WORDS_PER_MINUTE));
+}
+
+// News story pages are short summaries. When the summary links to our own full feature or column, count that piece too,
+// so the chip reflects what the reader is being sent to read (Dec. 11, 2026 fix: teasers showed "1 min read").
+function storyReadWords(story) {
+  let words = wordCount(`${story.headline} ${story.dek} ${story.body}`);
+  const href = story.link && story.link.href ? String(story.link.href) : "";
+  const m = /^https:\/\/thestonerpost\.com(\/(?:culture|grow)\/[^/]+\/)/.exec(href);
+  if (m) {
+    const target = SITE_POOL.find((item) => item.path === m[1] && (item.kind === "culture" || item.kind === "grow"));
+    if (target) words += wordCount(`${target.ref.title} ${target.ref.dek} ${blocksText(target.ref.body)}`);
+  }
+  return words;
 }
 
 function renderMetaRow(words, extra = "") {
@@ -3416,14 +3430,14 @@ function renderStoryArticle(story, prefix, all = []) {
   const hero = story.image ? renderHero(story.image, prefix, { eager: true }) : "";
   const clock = renderClock(story.clock);
   const extra = alsoHtml(story.also, { lead: false });
-  const words = wordCount(`${story.headline} ${story.dek} ${story.body}`);
+  const words = storyReadWords(story);
   return `<main id="top" class="wrap">${renderProgressBar()}${withGameRail(`<article class="column">
     ${renderBreadcrumbs(articleTrail("story", story.headline, story.categoryClass), prefix)}
     <header class="article-head">
       <span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span>
       <h1>${inline(story.headline)}</h1>
       <p class="dek">${inline(story.dek)}</p>
-      <p class="byline">By The Stoner Post · ${esc(story.published)}${updated}</p>
+      <p class="byline">By T.S. Post · ${esc(story.published)}${updated}</p>
       ${renderMetaRow(words, renderTopicChips(href, prefix))}
     </header>
     ${hero}
@@ -3490,7 +3504,7 @@ function renderMediaKit(prefix, data = {}) {
   const reviewLinks = reviews.slice(0, 3).map((r) => `<li><a href="${esc(p + String(r.path || reviewPath(r)).replace(/^\//, ""))}">${inline(r.title)}</a> <span class="muted">By ${esc(String(r.byline).replace(/,\s*Publisher.*$/, ""))} · ${esc(formatLong(r.date))}</span></li>`).join("\n      ");
   const deskLinks = [...culture, ...grow].sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 4).map((a) => `<li><a href="${esc(p + String(a.path).replace(/^\//, ""))}">${inline(a.title)}</a> <span class="muted">By ${esc(a.byline)} · ${esc(formatLong(a.date))}</span></li>`).join("\n      ");
   const deskSlugs = new Set([...culture, ...grow].map((a) => a.slug));
-  const newsLinks = stories.filter((st) => !deskSlugs.has(st.slug)).slice(0, 3).map((st) => `<li><a href="${esc(storyHref(st, p))}">${inline(st.headline)}</a> <span class="muted">By The Stoner Post · ${esc(formatLong(st.date))}</span></li>`).join("\n      ");
+  const newsLinks = stories.filter((st) => !deskSlugs.has(st.slug)).slice(0, 3).map((st) => `<li><a href="${esc(storyHref(st, p))}">${inline(st.headline)}</a> <span class="muted">By T.S. Post · ${esc(formatLong(st.date))}</span></li>`).join("\n      ");
   return `<main id="top" class="wrap"><article class="column">
     <h2>Press Kit</h2>
     <p class="dek">For event organizers, PR teams, and brands. The Stoner Post is a daily cannabis magazine for adults 21 and older.</p>
@@ -3513,7 +3527,7 @@ function renderMediaKit(prefix, data = {}) {
     <ul>
       <li><strong>Sean Burns</strong>, Publisher &amp; Editor. Writes the coverage and the reviews. <a href="mailto:sean@thestonerpost.com">sean@thestonerpost.com</a></li>
     </ul>
-    <p>Some columns carry a desk byline, such as The Stoner Post Culture Desk and The Stoner Post Grow Desk. Sean Burns is responsible for everything we publish.</p>
+    <p>Articles are bylined T.S. Post, and pieces Sean writes are bylined Sean. Sean is responsible for everything we publish.</p>
     <h3>Coverage areas</h3>
     <ul>
       <li>US cannabis policy, legalization, business, and science</li>
@@ -3654,7 +3668,7 @@ function feedItems(stories, culture, grow, reviews = []) {
       link: `${ORIGIN}${story.path || storyPath(story)}`,
       date: story.updated || story.date,
       description: story.dek || story.body.split("\n")[0],
-      author: "The Stoner Post",
+      author: "T.S. Post",
       content: String(story.body || "").split(/\n+/).map((para) => plain(para)).filter(Boolean),
       image: story.image && story.image.og ? { url: `${ORIGIN}/${story.image.og}`, type: "image/jpeg", length: (() => { try { return fs.statSync(path.join(ROOT, "assets", story.image.og)).size; } catch (e) { return 0; } })() } : null,
     });
@@ -3800,7 +3814,7 @@ function fullFeedStory(story) {
     link: `${ORIGIN}${story.path || storyPath(story)}`,
     date: story.updated || story.date,
     description: feedExcerpt(story.dek, story.body),
-    author: "The Stoner Post",
+    author: "T.S. Post",
     html: parts.filter(Boolean).join("\n"),
     image,
   };
@@ -4464,7 +4478,8 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   const titleOf = (html) => (html.match(/<title>([^<]*)<\/title>/) || [])[1];
   if (!titleOf(home) || titleOf(home) === titleOf(editionHtml)) fail("Homepage and edition titles are not unique");
   const newsHtml = fs.readFileSync(path.join(outDir, "news", "index.html"), "utf8");
-  if (!newsHtml.includes("By The Stoner Post")) fail("News stories are missing the Stoner Post byline");
+  if (!newsHtml.includes("By T.S. Post")) fail("News stories are missing the T.S. Post byline");
+  if (newsHtml.includes("By The Stoner Post")) fail("News page still shows the old By The Stoner Post byline");
   const floridaStory = stories.find((story) => (story.slug || "") === "florida-ag-lawsuit" || (story.path || storyPath(story) || "").includes("florida-ag-lawsuit"));
   const floridaRel = floridaStory ? (floridaStory.path || storyPath(floridaStory)).replace(/^\//, "") : "news/2026/12/04/florida-ag-lawsuit/";
   const floridaHtmlPath = path.join(outDir, floridaRel, "index.html");
