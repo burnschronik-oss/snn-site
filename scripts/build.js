@@ -114,7 +114,7 @@ function validatePhotoCredit(credit, where) {
   list.forEach((c, i) => {
     const at = Array.isArray(credit) ? `${where}[${i}]` : where;
     if (!c || typeof c !== "object" || Array.isArray(c)) fail(`${at} must be an object`);
-    only(c, ["author", "authorUrl", "source", "sourceUrl", "license", "licenseUrl", "subject"], at);
+    only(c, ["author", "authorUrl", "source", "sourceUrl", "license", "licenseUrl", "subject", "label"], at);
     ["author", "source", "sourceUrl", "license"].forEach((key) => str(c, key, at));
     for (const key of ["authorUrl", "sourceUrl", "licenseUrl"]) {
       if (c[key] !== undefined && !/^https:\/\//.test(c[key])) fail(`${at}.${key} must be an https link`);
@@ -139,7 +139,9 @@ function renderPhotoCredit(credit) {
     const license = c.licenseUrl ? `<a href="${esc(c.licenseUrl)}" rel="noopener">${esc(c.license)}</a>` : esc(c.license);
     return `${c.subject ? `${esc(c.subject)}: ` : ""}${author} / ${source}, ${license}${cropNote(c.license)}`;
   };
-  return `<span class="photo-credit">Photo${list.length > 1 ? "s" : ""}: ${list.map(one).join("; ")}</span>`;
+  // Art credits (for example a molecule model) can set "label" on the credit so the line doesn't say "Photo".
+  const label = list[0] && list[0].label ? esc(list[0].label) : `Photo${list.length > 1 ? "s" : ""}`;
+  return `<span class="photo-credit">${label}: ${list.map(one).join("; ")}</span>`;
 }
 
 function renderHero(image, prefix, { eager = false, banner = false } = {}) {
@@ -153,7 +155,7 @@ function renderHero(image, prefix, { eager = false, banner = false } = {}) {
 
 function thumbSrc(imagePath) {
   if (!imagePath) return "";
-  return imagePath.replace(/-hero\.(webp|jpe?g)$/i, "-thumb.webp");
+  return imagePath.replace(/-hero(-v\d+)?\.(webp|jpe?g)$/i, (m, v) => `-thumb${v || ""}.webp`);
 }
 
 // Branded placeholder for story cards with no hero image (Dec. 9, 2026): ink background, the site's on-dark wordmark.
@@ -1162,8 +1164,16 @@ function paragraphs(value) {
 
 // "Read the full feature →" (a link to one of our own features) renders as a button (Dec. 8, 2026).
 // Same <a>, same href, rel and target; only the class changes. Every other source link keeps class "src".
+function isOwnSiteUrl(href) {
+  return /^https:\/\/thestonerpost\.com(\/|$)/.test(String(href || ""));
+}
+
 function storyLinkHtml(link) {
   const isFeatureCta = /^\s*read the full feature\b/i.test(plain(link.label || ""));
+  if (isOwnSiteUrl(link.href)) {
+    // Links to our own pages are buttons, and they open in the same tab.
+    return `<a class="src feature-cta" href="${esc(link.href)}">${esc(link.label)}</a>`;
+  }
   return extLink(link.href, link.label, isFeatureCta ? "src feature-cta" : "src");
 }
 
@@ -2619,7 +2629,7 @@ function articleTimeMeta(ogType, jsonLd) {
   return out;
 }
 
-function renderDocument({ title, description, canonicalPath, prefix, topLeft, main, showArchive, archivePage, fine, jsonLd, ogType, ogImage, redirectTo }) {
+function renderDocument({ title, description, canonicalPath, prefix, topLeft, main, showArchive, archivePage, fine, jsonLd, ogType, ogImage, redirectTo, canonicalOverride }) {
   const homeHref = prefix || "./";
   const logoDark = esc((prefix || "") + "images/wordmark-compact-on-dark.svg");
   const logoLight = esc((prefix || "") + "images/wordmark-compact-on-light.svg");
@@ -2642,7 +2652,7 @@ ${partial("theme-head.html")}
 ${partial("notice-dismiss.js.html")}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(clip(description, 160))}">
-<link rel="canonical" href="${esc(ORIGIN + canonicalPath)}">${redirectTo ? `
+<link rel="canonical" href="${esc(ORIGIN + (canonicalOverride || canonicalPath))}">${redirectTo ? `
 <meta http-equiv="refresh" content="0;url=${esc(redirectTo)}">
 <script>location.replace(${JSON.stringify(redirectTo)});</script>` : ""}
 <link rel="icon" href="${esc(ORIGIN + "/favicon.svg")}" type="image/svg+xml">
@@ -2866,7 +2876,7 @@ function walk(dir) {
   return out;
 }
 
-function pageShell(title, description, canonicalPath, prefix, body, showArchive, jsonLd, ogType, ogImage, redirectTo) {
+function pageShell(title, description, canonicalPath, prefix, body, showArchive, jsonLd, ogType, ogImage, redirectTo, canonicalOverride) {
   return renderDocument({
     title,
     description,
@@ -2881,6 +2891,7 @@ function pageShell(title, description, canonicalPath, prefix, body, showArchive,
     ogType,
     ogImage,
     redirectTo,
+    canonicalOverride,
   });
 }
 
@@ -3479,6 +3490,57 @@ function renderRelated(story, all, prefix) {
   return renderKeepReading(story.path || storyPath(story), prefix, story.link && story.link.href ? story.link.href : "");
 }
 
+// ---- Keep reading in place (Sean, Dec. 11, 2026) ----
+// A news summary page that links to one of our own /culture/ or /grow/ pieces shows that full piece right below the
+// summary. With JavaScript, the rest is folded after the first couple of paragraphs behind a big "Keep reading" button.
+// Without JavaScript the whole piece is visible. The summary page's canonical points at the full piece.
+function ownPieceFor(story) {
+  const href = story.link && story.link.href ? String(story.link.href) : "";
+  const m = /^https:\/\/thestonerpost\.com(\/(?:culture|grow)\/[^/]+\/)$/.exec(href);
+  if (!m) return null;
+  const item = SITE_POOL.find((entry) => entry.path === m[1] && (entry.kind === "culture" || entry.kind === "grow"));
+  return item ? item.ref : null;
+}
+
+function renderContinuation(story, piece, prefix) {
+  const withIds = withHeadingIds(piece.body);
+  const blocks = withIds.blocks;
+  // Show the first two paragraphs of the full piece, then fold the rest.
+  let paragraphsSeen = 0;
+  let split = blocks.length;
+  for (let i = 0; i < blocks.length; i++) {
+    const b = blocks[i];
+    if (typeof b === "string" || (b && b.type === "p") || (b && !b.type && b.html)) paragraphsSeen++;
+    if (paragraphsSeen >= 2) { split = i + 1; break; }
+  }
+  const render = (list) => list.map((block) => renderColumnBlock(block, prefix)).join("\n");
+  const head = render(blocks.slice(0, split));
+  const tail = render(blocks.slice(split));
+  const sameHero = story.image && piece.image && story.image.image === piece.image.image;
+  const pieceHero = !sameHero && piece.image ? renderHero(piece.image, prefix) : "";
+  const bylineNote = piece.byline && piece.byline !== "T.S. Post" ? `<p class="cont-byline">By ${esc(piece.byline)}</p>` : "";
+  const sources = piece.sources && piece.sources.length
+    ? `<h3>Sources</h3><ul>${piece.sources.map((source) => renderColumnSource(source)).join("")}</ul>`
+    : "";
+  const id = `cont-${esc(piece.slug)}`;
+  return `<section class="cont" data-continue aria-label="The full story">
+      ${pieceHero}${bylineNote}
+      ${renderToc(withIds.toc)}
+      <div class="cont-body">
+      ${head}
+      <div class="cont-rest" id="${id}">
+      ${tail}
+      </div>
+      </div>
+      <div class="cont-actions">
+        <button type="button" class="keep-btn" aria-expanded="false" aria-controls="${id}">Keep reading</button>
+      </div>
+      <div class="cont-sources">
+      ${sources}
+      </div>
+    </section>`;
+}
+
 function renderStoryArticle(story, prefix, all = []) {
   const href = story.path || storyPath(story);
   const updated = story.updated
@@ -3488,6 +3550,7 @@ function renderStoryArticle(story, prefix, all = []) {
   const clock = renderClock(story.clock);
   const extra = alsoHtml(story.also, { lead: false });
   const words = storyReadWords(story);
+  const piece = ownPieceFor(story);
   return `<main id="top" class="wrap">${renderProgressBar()}${withGameRail(`<article class="column">
     ${renderBreadcrumbs(articleTrail("story", story.headline, story.categoryClass), prefix)}
     <header class="article-head">
@@ -3500,9 +3563,10 @@ function renderStoryArticle(story, prefix, all = []) {
     ${hero}
     <div class="article-body">
       ${paragraphs(story.body)}
-      ${storyLinkHtml(story.link)}
+      ${piece ? "" : storyLinkHtml(story.link)}
       ${extra}${clock}
     </div>
+    ${piece ? renderContinuation(story, piece, prefix) : ""}
     ${shareLink(prefix, href, story.headline)}
     ${renderArticleCta()}
     ${renderRelated(story, all, prefix)}
@@ -4011,7 +4075,10 @@ function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], s
   for (const edition of editions) entries.push([`/editions/${edition.date}/`, edition.date]);
   for (const article of culture) entries.push([article.path, article.date]);
   for (const article of grow) entries.push([article.path, article.date]);
-  for (const story of stories) entries.push([story.path || storyPath(story), story.updated || story.date]);
+  for (const story of stories) {
+    if (ownPieceFor(story)) continue; // canonical points at the full piece, which is listed on its own
+    entries.push([story.path || storyPath(story), story.updated || story.date]);
+  }
   for (const review of reviews) entries.push([review.path, review.date]);
   if (showArchive) entries.push(["/archive/", latest]);
   return entries;
@@ -4026,7 +4093,7 @@ function renderNewsSitemap(stories, latestDate) {
   const cutoff = new Date(`${latestDate}T12:00:00Z`);
   cutoff.setUTCDate(cutoff.getUTCDate() - 1);
   const cutoffIso = cutoff.toISOString().slice(0, 10);
-  const recent = stories.filter((story) => story.date >= cutoffIso);
+  const recent = stories.filter((story) => story.date >= cutoffIso && !ownPieceFor(story));
   const rows = recent.map((story) => `  <url>
     <loc>${xmlEscape(ORIGIN + (story.path || storyPath(story)))}</loc>
     <news:news>
@@ -4140,6 +4207,8 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
       storyJsonLd(story),
       "article",
       ogImageFor(story.image),
+      undefined,
+      ownPieceFor(story) ? ownPieceFor(story).path : undefined,
     ));
   }
   writeSection("deals", "The Stoner Post SoCal Deals", clip(`Licensed California cannabis retail deals and glass-shop accessory deals, checked ${latest.dateDisplay}. The closest shops to Temecula are in Vista and Wildomar.`), renderDealsPage(editions, sectionPrefix), undefined, undefined, ogImageFor(SITE.sectionImages.deals));

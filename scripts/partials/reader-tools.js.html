@@ -48,3 +48,22 @@
   });
 })();
 </script>
+<script>
+(function(){
+  var sections = document.querySelectorAll("[data-continue]");
+  for (var i = 0; i < sections.length; i++) (function(section){
+    var button = section.querySelector(".keep-btn");
+    var rest = section.querySelector(".cont-rest");
+    if (!button || !rest) return;
+    button.addEventListener("click", function(){
+      var open = section.classList.toggle("is-open");
+      button.setAttribute("aria-expanded", open ? "true" : "false");
+      button.hidden = open;
+      if (open) {
+        rest.setAttribute("tabindex", "-1");
+        try { rest.focus({ preventScroll: true }); } catch (e) { rest.focus(); }
+      }
+    });
+  })(sections[i]);
+})();
+</script>

@@ -388,16 +388,17 @@
     }
   ],
   "image": {
-    "image": "images/articles/photos/hemp-ban-explained-thc-alphabet-hero.webp",
-    "og": "images/articles/photos/hemp-ban-explained-thc-alphabet-og.jpg",
-    "alt": "A ball-and-stick model of a THC molecule, with dark carbon atoms, red oxygen atoms and white hydrogen atoms, glowing against a purple backdrop.",
-    "caption": "A ball-and-stick model of a THC molecule. Model image by Jynto (CC0), set on a Stoner Post background.",
+    "image": "images/articles/photos/hemp-ban-explained-thc-alphabet-hero-v2.webp",
+    "og": "images/articles/photos/hemp-ban-explained-thc-alphabet-og-v2.jpg",
+    "alt": "A ball-and-stick model of a THC molecule, with dark carbon, red oxygen and white hydrogen atoms, in front of two large green cannabis fan leaves on a deep purple background.",
+    "caption": "A ball-and-stick model of a THC molecule with cannabis leaves behind it. Molecule model by Jynto (CC0); leaves and background by The Stoner Post.",
     "credit": {
       "author": "Jynto",
       "source": "Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tetrahydrocannabinol-3D-balls-2.png",
       "license": "CC0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "label": "Image"
     },
     "width": 1600,
     "height": 900

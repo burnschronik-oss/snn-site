@@ -934,6 +934,19 @@
    "kind": "molecule model composited on an original Stoner Post background"
   },
   {
+   "article": "content/culture/2026-12-11-hemp-ban-explained-thc-alphabet.json (also reused by hemp-ban-timeline)",
+   "slug": "hemp-ban-explained-thc-alphabet",
+   "file": "assets/images/articles/photos/hemp-ban-explained-thc-alphabet-hero-v2.webp",
+   "commonsFile": "File:Tetrahydrocannabinol-3D-balls-2.png",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tetrahydrocannabinol-3D-balls-2.png",
+   "author": "Jynto",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "originalDimensions": "2000x1331",
+   "checked": "2026-12-11",
+   "kind": "molecule model with cannabis fan leaves, leaves and background original Stoner Post art (replaces the v1 hero, which stays in the repo for cache reasons)"
+  },
+  {
    "article": "content/stories/2026-12-11-hemp-ban-in-effect-judge-denies-bid.json",
    "slug": "hemp-ban-in-effect-judge-denies-bid",
    "file": "assets/images/articles/photos/hemp-ban-in-effect-judge-denies-bid-hero.webp",
