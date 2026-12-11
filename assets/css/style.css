@@ -1191,3 +1191,27 @@ body.is-printing-recipe .recipe-photo{display:none !important}
   .hs-dot{width:28px}
   .src2 a{display:inline-flex;align-items:center;min-height:44px}
 }
+
+/* Hemp ban timeline (Dec. 11, 2026): vertical timeline, built for a 390px phone first */
+.column ol.tl{list-style:none;margin:8px 0 22px;padding:0 0 0 22px;border-left:4px solid var(--lime)}
+.tl-item{position:relative;margin:0 0 22px;padding:0 0 0 14px}
+.tl-item::before{content:"";position:absolute;left:-35px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--lime);border:3px solid var(--paper);box-shadow:0 0 0 2px var(--border)}
+.tl-item:target{background:var(--input);border-radius:8px;outline:2px solid var(--lime)}
+.tl-date{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 4px;font:800 15px/1.1 var(--disp);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.tl-date time{color:var(--text)}
+.tl-tag{font:800 12px/1 var(--disp);letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:var(--lime);padding:4px 7px;border-radius:3px}
+.column .tl-item h3{font:800 24px/1.08 var(--disp);margin:2px 0 6px}
+.tl-item p{margin:0 0 8px}
+.column .tl-src{list-style:none;margin:2px 0 0;padding:0;display:flex;flex-direction:row;flex-wrap:wrap;gap:0 14px;font-size:13.5px}
+.column .tl-src li{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:0 6px;color:var(--muted)}
+.column .tl-src a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;padding-right:2px}
+.column .tl-src span{white-space:normal}
+.topic-feature{display:flex;flex-direction:column;gap:4px;margin:6px 0 14px;padding:14px 16px;min-height:44px;border:2px solid var(--lime);border-radius:10px;background:var(--card,var(--input));color:var(--text);text-decoration:none}
+.topic-feature strong{font:800 26px/1.05 var(--disp)}
+.topic-feature span{font-size:14.5px;line-height:1.4;color:var(--muted)}
+.topic-feature .topic-feature-k{font:800 12px/1 var(--disp);letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
+.topic-feature:hover,.topic-feature:focus-visible{background:var(--lime);color:var(--ink)}
+.topic-feature:hover span,.topic-feature:focus-visible span{color:var(--ink)}
+.topic-feature:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+html[data-theme="light"] .topic-feature .topic-feature-k{color:var(--green)}
+@media (min-width:700px){.column ol.tl{padding-left:30px}.tl-item{padding-left:18px}.tl-item::before{left:-43px}}

@@ -256,6 +256,10 @@ Long pieces live in `content/culture/YYYY-MM-DD-slug.json` and publish at `/cult
 
 A file whose name starts with `_`, or that sets `"publish": false`, is a draft. The default build skips it. `node scripts/build.js --drafts` includes drafts for a local look and is not what GitHub Actions runs. `content/culture/_2026-12-02-placeholder.json` is that draft. Copy it when you write the first real column, drop the underscore, and remove `publish` or set it to true.
 
+### Timeline blocks (added Dec. 11, 2026)
+
+A culture column's `body` can include a block `{ "type": "timeline", "items": [...] }`. It renders as a vertical, phone-first timeline (`ol.tl`). Each item has `date` (`YYYY-MM-DD`), optional `tag`, `title`, `html` (same allowed tags as other column blocks) and `sources`: a list of `{ "outlet", "url", "date" }`, or `checked` instead of `date` for a page with no date of its own. Every item needs at least one source. First use: `content/culture/2026-12-11-hemp-ban-timeline.json` at `/culture/hemp-ban-timeline/`. A story's `also` can now be a list of links, and a topic in `TOPICS` can carry a `feature` card shown at the top of its hub.
+
 ## Grow Tips
 
 `content/grow/YYYY-MM-DD-slug.json` uses the same fields as a culture column. `byline` must be exactly `The Stoner Post Grow Desk`. Publish one each Wednesday. The first column is dated 2026-12-03. Frame it for adults 21 and older, tell readers to check state and local law, and remember California allows adults 21+ to grow up to six plants at home. No medical claims. The same draft rule applies. `content/grow/_2026-12-02-placeholder.json` is the unpublished template. The first real column is not in the repo yet.

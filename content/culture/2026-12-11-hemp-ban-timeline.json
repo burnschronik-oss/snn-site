@@ -1,0 +1,405 @@
+{
+  "title": "The Hemp Ban Timeline: What Changed, and When",
+  "dek": "From the 2018 Farm Bill to the ruling in Lubbock, every date that got us to the new federal hemp rules, each one linked to its source.",
+  "byline": "T.S. Post",
+  "date": "2026-12-11",
+  "slug": "hemp-ban-timeline",
+  "tags": [
+    "timeline",
+    "explainer",
+    "hemp",
+    "federal law",
+    "state law",
+    "courts",
+    "california",
+    "texas",
+    "FDA",
+    "december 11"
+  ],
+  "body": [
+    "The new federal hemp rules are live. As of Friday, Dec. 11, a finished hemp product with more than 0.4 milligrams of total THC per container, THCA included, no longer counts as legal hemp. That reaches most hemp gummies, seltzers, vapes and THCA flower, [High Times reports](https://hightimes.com/news/hemp-thc-federally-illegal-fda-cannabinoid-lists/).",
+    "Congress let the date pass without a fix. A federal judge in Lubbock refused to block the law on Thursday, though he left the door open on one claim about the FDA. The lawsuit is still going.",
+    "Below is how we got here, one dated entry at a time. Every entry links its source and shows that source's date. For the plain-English version of what the law covers, read our [hemp ban explainer](https://thestonerpost.com/culture/hemp-ban-explained-thc-alphabet/). For adults 21 and over. News, not legal advice.",
+    {
+      "type": "h2",
+      "html": "What flipped on Friday"
+    },
+    {
+      "type": "ul",
+      "html": "<li><em>Total THC counts.</em> The 0.3% test now adds up all THC, THCA included. The old test counted only delta-9.</li><li><em>Finished products get a milligram cap.</em> No more than 0.4 milligrams per container of total THC plus other cannabinoids with similar effects, as HHS decides. A container is the innermost package, such as a jar, bottle, packet, can or cartridge.</li><li><em>Lab-made cannabinoids are out.</em> That covers ones the plant can't make and ones it can make but that were synthesized or manufactured outside it. The first group lost hemp status Nov. 12. The second group's turn came Friday.</li><li><em>Seeds follow the plant.</em> Viable seeds from a plant over 0.3% total THC no longer count as hemp.</li><li>The wording comes from <a href=\"https://www.congress.gov/119/plaws/publ37/PLAW-119publ37.htm\" rel=\"noopener\" target=\"_blank\">Section 781 of Public Law 119-37</a>, as delayed by <a href=\"https://www.congress.gov/119/plaws/publ103/PLAW-119publ103.htm\" rel=\"noopener\" target=\"_blank\">Public Law 119-103</a>.</li>"
+    },
+    {
+      "type": "h2",
+      "html": "How we got here"
+    },
+    {
+      "type": "timeline",
+      "items": [
+        {
+          "date": "2018-12-20",
+          "tag": "Law",
+          "title": "Congress legalizes hemp",
+          "html": "The 2018 Farm Bill defines hemp as the cannabis plant and its derivatives with no more than 0.3% delta-9 THC by dry weight. Delta-9 only. That left room for products high in other kinds of THC, such as delta-8, and for drinks and edibles that stayed under the percentage while still delivering an intoxicating dose, HNGN reported. Critics came to call it the \"hemp loophole,\" The Hill noted.",
+          "sources": [
+            {
+              "outlet": "Congress.gov (PL 115-334)",
+              "url": "https://www.congress.gov/115/plaws/publ334/PLAW-115publ334.htm",
+              "date": "2018-12-20"
+            },
+            {
+              "outlet": "HNGN",
+              "url": "https://www.hngn.com/articles/274102/20261210/hemp-thc-ban-takes-effect-friday-congress-skips-delay.htm",
+              "date": "2026-12-10"
+            },
+            {
+              "outlet": "The Hill",
+              "url": "https://thehill.com/policy/healthcare/6017926-senate-delays-hemp-thc-ban/",
+              "date": "2026-08-08"
+            }
+          ]
+        },
+        {
+          "date": "2025-10-02",
+          "tag": "California",
+          "title": "California signs AB 8",
+          "html": "California regulates intoxicating hemp under its cannabis rules. Hemp flower, inhalable hemp THC products and alcoholic drinks with hemp cannabinoids can't be sold in the state, and most of the law took effect Jan. 1, 2026. From Jan. 1, 2028, intoxicating hemp has to be made, tested, taxed and sold like cannabis.",
+          "sources": [
+            {
+              "outlet": "CA Governor's Office",
+              "url": "https://www.gov.ca.gov/2025/10/02/governor-newsom-announces-99-8-compliance-with-emergency-regulations-signs-bill-to-permanently-protect-children-from-hemp-products/",
+              "date": "2025-10-02"
+            },
+            {
+              "outlet": "California DCC",
+              "url": "https://www.cannabis.ca.gov/cannabis-laws/hemp/",
+              "checked": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "date": "2025-11-12",
+          "tag": "Law",
+          "title": "A funding bill redefines hemp",
+          "html": "Section 781 of Public Law 119-37 counts total THC, THCA included, caps finished products at 0.4 milligrams per container and shuts out lab-made cannabinoids. It rode in on a spending bill, the one that reopened the government after a record-long shutdown, The Hill reported. The changes were set to start 365 days later. Congress does love a rider.",
+          "sources": [
+            {
+              "outlet": "Congress.gov (PL 119-37)",
+              "url": "https://www.congress.gov/119/plaws/publ37/PLAW-119publ37.htm",
+              "date": "2025-11-12"
+            },
+            {
+              "outlet": "The Hill",
+              "url": "https://thehill.com/policy/healthcare/6017926-senate-delays-hemp-thc-ban/",
+              "date": "2026-08-08"
+            }
+          ]
+        },
+        {
+          "date": "2026-02-10",
+          "tag": "FDA",
+          "title": "The FDA's cannabinoid lists come due",
+          "html": "The same section gave the FDA 90 days to publish lists of cannabinoids the plant can make naturally, THC-type cannabinoids found in the plant, and others with THC-like effects, plus more detail on what a \"container\" is. That deadline was Feb. 10. By Nov. 16 a law-firm column called the lists nine months overdue. As of Friday, Dec. 11, they still weren't out. Homework, not turned in.",
+          "sources": [
+            {
+              "outlet": "Congress.gov (PL 119-37)",
+              "url": "https://www.congress.gov/119/plaws/publ37/PLAW-119publ37.htm",
+              "date": "2025-11-12"
+            },
+            {
+              "outlet": "National Law Review",
+              "url": "https://natlawreview.com/article/some-hemp-now-illegal-feds-just-wont-tell-us-which-hemp-new-litigation-frontier",
+              "date": "2026-11-16"
+            },
+            {
+              "outlet": "Marijuana Moment",
+              "url": "https://www.marijuanamoment.net/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-and-judge-rejects-industrys-last-minute-bid-to-block-it/",
+              "date": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-08",
+          "tag": "Senate",
+          "title": "The Senate keeps a delay alive",
+          "html": "Before its August recess, the Senate voted 61-32 to table (basically, kill) an amendment that would have stripped a delay out of a stopgap funding bill. The delay pushed most of the new hemp rules back to Dec. 11. The Senate then passed the stopgap 90-6.",
+          "sources": [
+            {
+              "outlet": "The Hill",
+              "url": "https://thehill.com/policy/healthcare/6017926-senate-delays-hemp-thc-ban/",
+              "date": "2026-08-08"
+            },
+            {
+              "outlet": "Cannabis Business Times",
+              "url": "https://www.cannabisbusinesstimes.com/hemp/news/15832009/senate-votes-to-delay-intoxicating-hemp-thc-product-ban-keep-delta8-thc-on-shelves-longer",
+              "date": "2026-08-10"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-02",
+          "tag": "Law",
+          "title": "A second funding law moves the date to Dec. 11",
+          "html": "Public Law 119-103 is signed. Its Section 2019 says that until Dec. 11, 2026, Section 781 applies only to products with cannabinoids the plant can't naturally produce. Everything else waits. Congress handled a hemp deadline the usual way: with a new date in another spending bill.",
+          "sources": [
+            {
+              "outlet": "Congress.gov (PL 119-103)",
+              "url": "https://www.congress.gov/119/plaws/publ103/PLAW-119publ103.htm",
+              "date": "2026-09-02"
+            },
+            {
+              "outlet": "Marijuana Moment",
+              "url": "https://www.marijuanamoment.net/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-and-judge-rejects-industrys-last-minute-bid-to-block-it/",
+              "date": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "tag": "Law",
+          "title": "The first slice lands",
+          "html": "The original date arrives, and products made with cannabinoids the plant can't naturally produce, such as THC-O, lose hemp status. A law-firm column noted days later that the FDA still hadn't published its list of which cannabinoids belong in that group. Shops were left to guess.",
+          "sources": [
+            {
+              "outlet": "HNGN",
+              "url": "https://www.hngn.com/articles/274102/20261210/hemp-thc-ban-takes-effect-friday-congress-skips-delay.htm",
+              "date": "2026-12-10"
+            },
+            {
+              "outlet": "National Law Review",
+              "url": "https://natlawreview.com/article/some-hemp-now-illegal-feds-just-wont-tell-us-which-hemp-new-litigation-frontier",
+              "date": "2026-11-16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "html": "This week"
+    },
+    {
+      "type": "timeline",
+      "items": [
+        {
+          "date": "2026-12-08",
+          "tag": "Congress",
+          "title": "Funding bills arrive with no hemp fix",
+          "html": "House and Senate leaders release big funding bills on Tuesday. Neither delays the hemp rules or replaces them with new regulations. The 205-page House text doesn't mention hemp, marijuana, cannabis or THC, HNGN reported. That takes discipline. Senate leaders later set aside their own bill and planned a vote on the House version.",
+          "sources": [
+            {
+              "outlet": "Marijuana Moment",
+              "url": "https://www.marijuanamoment.net/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-and-judge-rejects-industrys-last-minute-bid-to-block-it/",
+              "date": "2026-12-11"
+            },
+            {
+              "outlet": "HNGN",
+              "url": "https://www.hngn.com/articles/274102/20261210/hemp-thc-ban-takes-effect-friday-congress-skips-delay.htm",
+              "date": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "tag": "House",
+          "title": "The House passes it, 344-74",
+          "html": "The House passes the funding bill on Wednesday. It keeps most of the government funded through March 19, 2027 and leaves the Dec. 11 hemp date alone. That evening Senate leaders file to end debate and fill the amendment tree, a procedural move that blocks other senators' amendments unless leaders make room. In plain words, the easy path for a hemp fix was closed.",
+          "sources": [
+            {
+              "outlet": "HNGN",
+              "url": "https://www.hngn.com/articles/274102/20261210/hemp-thc-ban-takes-effect-friday-congress-skips-delay.htm",
+              "date": "2026-12-10"
+            },
+            {
+              "outlet": "Marijuana Moment",
+              "url": "https://www.marijuanamoment.net/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-and-judge-rejects-industrys-last-minute-bid-to-block-it/",
+              "date": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "tag": "Courts",
+          "title": "Hemp businesses sue in Texas",
+          "html": "A coalition of hemp farmers, makers, retailers, distributors and advocacy groups files suit in federal court in the Northern District of Texas, Lubbock Division. The complaint says the ban was passed in a must-pass spending bill with no committee hearings or real debate, and that it gives federal health officials undefined power to decide which cannabinoids count. It also says the FDA never published its lists. They ask for an emergency order to stop enforcement.",
+          "sources": [
+            {
+              "outlet": "Marijuana Moment",
+              "url": "https://www.marijuanamoment.net/hemp-businesses-sue-to-block-federal-thc-product-ban-scheduled-to-take-effect-on-friday/",
+              "date": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "tag": "Texas",
+          "title": "Texas keeps its own hemp rules",
+          "html": "Texas's health and alcohol agencies tell licensed hemp businesses that state rules on making, distributing and selling consumable hemp stay in effect. They say they will keep enforcing Texas law as it exists unless lawmakers or a court say otherwise, that Texas can't determine how the federal law gets enforced, and that businesses should talk to their lawyers, especially about interstate sales and shipping.",
+          "sources": [
+            {
+              "outlet": "TABC (Texas)",
+              "url": "https://www.tabc.texas.gov/news/articles/industry-notice-federal-changes-to-the-definition-of-hemp-2026/",
+              "date": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "tag": "Courts",
+          "title": "A judge says no to an emergency block",
+          "html": "Judge James Wesley Hendrix denies the temporary restraining order in a 17-page order. Congress, not the court, is likely the right place for the plaintiffs' complaints, he writes: \"Congress made that choice.\" The plaintiffs haven't shown the law is unconstitutional.<br>He does say they may win their claim that the FDA broke the law by never publishing its lists. But he won't order the FDA to publish them on an emergency basis, after less than 24 hours with the arguments. He wrote that the government \"cannot enforce this part of Section 781 until the FDA performs its duty.\" High Times notes that is his reasoning, not an order. The 0.4 mg cap and the total-THC rule stay in force.",
+          "sources": [
+            {
+              "outlet": "Marijuana Moment",
+              "url": "https://www.marijuanamoment.net/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-and-judge-rejects-industrys-last-minute-bid-to-block-it/",
+              "date": "2026-12-11"
+            },
+            {
+              "outlet": "High Times",
+              "url": "https://hightimes.com/news/hemp-thc-federally-illegal-fda-cannabinoid-lists/",
+              "date": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "tag": "Effective",
+          "title": "The new rules take effect",
+          "html": "The new federal hemp definition takes effect, and Congress did not act to stop it. The same day, the Senate advances the House funding bill 85-14 on a procedural vote, with a final vote expected later Friday. The bill has no hemp language. California already restricted most of this, so there is little immediate change there, HNGN reported.",
+          "sources": [
+            {
+              "outlet": "Marijuana Moment",
+              "url": "https://www.marijuanamoment.net/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-and-judge-rejects-industrys-last-minute-bid-to-block-it/",
+              "date": "2026-12-11"
+            },
+            {
+              "outlet": "USA Today",
+              "url": "https://www.usatoday.com/story/news/politics/2026/12/11/congress-avert-shutdown-governmetn-funding/93191093007/",
+              "date": "2026-12-11"
+            },
+            {
+              "outlet": "HNGN",
+              "url": "https://www.hngn.com/articles/274102/20261210/hemp-thc-ban-takes-effect-friday-congress-skips-delay.htm",
+              "date": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "html": "What's still open"
+    },
+    {
+      "type": "ul",
+      "html": "<li><em>The lawsuit.</em> The judge will issue a separate order setting a briefing schedule on the request for a preliminary injunction, <a href=\"https://www.marijuanamoment.net/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-and-judge-rejects-industrys-last-minute-bid-to-block-it/\" rel=\"noopener\" target=\"_blank\">Marijuana Moment reported</a>.</li><li><em>The FDA lists.</em> Still unpublished as of Friday, <a href=\"https://hightimes.com/news/hemp-thc-federally-illegal-fda-cannabinoid-lists/\" rel=\"noopener\" target=\"_blank\">High Times reported</a>.</li><li><em>The Senate vote.</em> Final passage of the funding bill is expected later Friday, <a href=\"https://www.usatoday.com/story/news/politics/2026/12/11/congress-avert-shutdown-governmetn-funding/93191093007/\" rel=\"noopener\" target=\"_blank\">USA Today reported</a>. The bill has no hemp language.</li><li><em>The next Congress.</em> A Republican senator who backs hemp regulation says supporters will <a href=\"https://www.marijuanamoment.net/congress-will-circle-back-immediately-on-hemp-ban-gop-senator-says-as-another-lawmaker-pushes-trump-for-executive-order/\" rel=\"noopener\" target=\"_blank\">\"circle back immediately\"</a> once the new Congress arrives, Marijuana Moment reported. A House Republican is also asking the president to delay the ban by executive order. Whether an executive order can move a date Congress set is an open question, High Times noted.</li><li><em>California.</em> Licensed retailers can't sell hemp products on their shelves until the state finishes its hemp rules, and intoxicating hemp joins the licensed cannabis system Jan. 1, 2028, according to the <a href=\"https://www.cannabis.ca.gov/cannabis-laws/hemp/\" rel=\"noopener\" target=\"_blank\">Department of Cannabis Control</a>.</li>"
+    },
+    "We update this page when the case, the FDA or the Senate moves. Adults 21 and older only. This timeline is news, not legal or medical advice, and The Stoner Post doesn't sell cannabis."
+  ],
+  "sources": [
+    {
+      "title": "Agriculture Improvement Act of 2018 (Public Law 115-334, H.R. 2)",
+      "outlet": "Congress.gov",
+      "url": "https://www.congress.gov/115/plaws/publ334/PLAW-115publ334.htm",
+      "date": "2018-12-20"
+    },
+    {
+      "title": "Public Law 119-37 (H.R. 5371), Section 781",
+      "outlet": "Congress.gov",
+      "url": "https://www.congress.gov/119/plaws/publ37/PLAW-119publ37.htm",
+      "date": "2025-11-12"
+    },
+    {
+      "title": "Public Law 119-103 (H.R. 6500), Section 2019",
+      "outlet": "Congress.gov",
+      "url": "https://www.congress.gov/119/plaws/publ103/PLAW-119publ103.htm",
+      "date": "2026-09-02"
+    },
+    {
+      "title": "Federal ban on hemp-derived THC products delayed by one month",
+      "outlet": "The Hill",
+      "url": "https://thehill.com/policy/healthcare/6017926-senate-delays-hemp-thc-ban/",
+      "date": "2026-08-08"
+    },
+    {
+      "title": "Senate Votes to Delay Intoxicating Hemp THC Product Ban, Keep Delta-8 THC on Shelves Longer",
+      "outlet": "Cannabis Business Times",
+      "url": "https://www.cannabisbusinesstimes.com/hemp/news/15832009/senate-votes-to-delay-intoxicating-hemp-thc-product-ban-keep-delta8-thc-on-shelves-longer",
+      "date": "2026-08-10"
+    },
+    {
+      "title": "Hemp THC Ban Takes Effect Friday as Congress Skips Delay",
+      "outlet": "HNGN",
+      "url": "https://www.hngn.com/articles/274102/20261210/hemp-thc-ban-takes-effect-friday-congress-skips-delay.htm",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Some Hemp Is Now Illegal, the Feds Just Won't Tell Us Which Hemp: A New Litigation Frontier?",
+      "outlet": "National Law Review",
+      "url": "https://natlawreview.com/article/some-hemp-now-illegal-feds-just-wont-tell-us-which-hemp-new-litigation-frontier",
+      "date": "2026-11-16"
+    },
+    {
+      "title": "Federal Hemp THC Ban Takes Effect After Congress Fails To Act And Judge Rejects Industry's Last-Minute Bid To Block It",
+      "outlet": "Marijuana Moment",
+      "url": "https://www.marijuanamoment.net/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-and-judge-rejects-industrys-last-minute-bid-to-block-it/",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Hemp Businesses Sue To Block Federal THC Product Ban Scheduled To Take Effect On Friday",
+      "outlet": "Marijuana Moment",
+      "url": "https://www.marijuanamoment.net/hemp-businesses-sue-to-block-federal-thc-product-ban-scheduled-to-take-effect-on-friday/",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Congress Will 'Circle Back Immediately' On Hemp Ban, GOP Senator Says, As Another Lawmaker Pushes Trump For Executive Order",
+      "outlet": "Marijuana Moment",
+      "url": "https://www.marijuanamoment.net/congress-will-circle-back-immediately-on-hemp-ban-gop-senator-says-as-another-lawmaker-pushes-trump-for-executive-order/",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Hemp THC Is Now Federally Illegal. The Government Still Can't Say Which Cannabinoids Count.",
+      "outlet": "High Times",
+      "url": "https://hightimes.com/news/hemp-thc-federally-illegal-fda-cannabinoid-lists/",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Industry Notice: Federal changes to the definition of hemp",
+      "outlet": "Texas Alcoholic Beverage Commission",
+      "url": "https://www.tabc.texas.gov/news/articles/industry-notice-federal-changes-to-the-definition-of-hemp-2026/",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Governor Newsom announces 99.8% compliance with emergency regulations, signs bill to permanently protect children from hemp products",
+      "outlet": "California Governor's Office",
+      "url": "https://www.gov.ca.gov/2025/10/02/governor-newsom-announces-99-8-compliance-with-emergency-regulations-signs-bill-to-permanently-protect-children-from-hemp-products/",
+      "date": "2025-10-02"
+    },
+    {
+      "title": "Hemp",
+      "outlet": "California Department of Cannabis Control",
+      "url": "https://www.cannabis.ca.gov/cannabis-laws/hemp/",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Senate poised to avert shutdown after spending bill overcomes key hurdle",
+      "outlet": "USA Today",
+      "url": "https://www.usatoday.com/story/news/politics/2026/12/11/congress-avert-shutdown-governmetn-funding/93191093007/",
+      "date": "2026-12-11"
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/hemp-ban-explained-thc-alphabet-hero.webp",
+    "og": "images/articles/photos/hemp-ban-explained-thc-alphabet-og.jpg",
+    "alt": "A ball-and-stick model of a THC molecule, with dark carbon atoms, red oxygen atoms and white hydrogen atoms, glowing against a purple backdrop.",
+    "caption": "A ball-and-stick model of a THC molecule. Model image by Jynto (CC0), set on a Stoner Post background.",
+    "credit": {
+      "author": "Jynto",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tetrahydrocannabinol-3D-balls-2.png",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

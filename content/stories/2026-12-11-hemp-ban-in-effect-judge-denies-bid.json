@@ -14,11 +14,17 @@
     "href": "https://www.marijuanamoment.net/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-and-judge-rejects-industrys-last-minute-bid-to-block-it/",
     "label": "Read at Marijuana Moment →"
   },
-  "also": {
-    "href": "https://thestonerpost.com/culture/hemp-ban-explained-thc-alphabet/",
-    "label": "Our plain-English explainer",
-    "prefix": "also:"
-  },
+  "also": [
+    {
+      "href": "https://thestonerpost.com/culture/hemp-ban-explained-thc-alphabet/",
+      "label": "Our plain-English explainer",
+      "prefix": "also:"
+    },
+    {
+      "href": "https://thestonerpost.com/culture/hemp-ban-timeline/",
+      "label": "The full hemp ban timeline"
+    }
+  ],
   "image": {
     "image": "images/articles/photos/hemp-ban-in-effect-judge-denies-bid-hero.webp",
     "og": "images/articles/photos/hemp-ban-in-effect-judge-denies-bid-og.jpg",

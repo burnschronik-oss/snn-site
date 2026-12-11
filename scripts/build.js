@@ -283,6 +283,11 @@ function link(obj, where) {
 
 function alsoLink(obj, where) {
   if (!obj) return;
+  if (Array.isArray(obj)) {
+    if (!obj.length) fail(`${where} must not be an empty list`);
+    obj.forEach((one, index) => alsoLink(one, `${where}[${index}]`));
+    return;
+  }
   only(obj, ["prefix", "href", "label"], where);
   httpsUrl(str(obj, "href", where), `${where}.href`);
   str(obj, "label", where);
@@ -992,9 +997,32 @@ function validateColumnBlock(block, where) {
     assertColumnHtml(str(block, "html", where), where);
     return;
   }
+  if (kind === "timeline") {
+    // Dated entries for a "what changed" page (Dec. 11, 2026). Every entry carries at least one source link with its date.
+    only(block, ["type", "items"], where);
+    if (!Array.isArray(block.items) || block.items.length < 1) fail(`${where}.items must list at least one entry`);
+    block.items.forEach((item, index) => {
+      const at = `${where}.items[${index}]`;
+      only(item, ["date", "tag", "title", "html", "sources"], at);
+      parseIso(item.date, `${at}.date`);
+      optionalStr(item, "tag", at);
+      str(item, "title", at);
+      assertColumnHtml(str(item, "html", at), at);
+      if (!Array.isArray(item.sources) || item.sources.length < 1) fail(`${at}.sources must list at least one source`);
+      item.sources.forEach((source, j) => {
+        const sa = `${at}.sources[${j}]`;
+        only(source, ["outlet", "url", "date", "checked"], sa);
+        str(source, "outlet", sa);
+        httpsUrl(str(source, "url", sa), `${sa}.url`);
+        if ((source.date === undefined) === (source.checked === undefined)) fail(`${sa} needs exactly one of date (the source's own date) or checked (for pages with no date)`);
+        parseIso(source.date !== undefined ? source.date : source.checked, `${sa}.${source.date !== undefined ? "date" : "checked"}`);
+      });
+    });
+    return;
+  }
   only(block, ["type", "html"], where);
   const type = str(block, "type", where);
-  if (!["p", "h2", "h3", "ul"].includes(type)) fail(`${where}.type must be p, h2, h3, ul, figure, or box`);
+  if (!["p", "h2", "h3", "ul"].includes(type)) fail(`${where}.type must be p, h2, h3, ul, figure, box, or timeline`);
   assertColumnHtml(str(block, "html", where), where);
 }
 
@@ -1027,11 +1055,35 @@ function validateColumnSource(source, where) {
   parseIso(source.date, `${where}.date`);
 }
 
+function timelineShortDate(iso) {
+  const [year, month, day] = iso.split("-").map(Number);
+  return `${MONTHS[month - 1].slice(0, 3)} ${day}, ${year}`;
+}
+
+function timelineSlug(text) {
+  return String(text).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40);
+}
+
+function renderTimeline(block) {
+  const items = block.items.map((item) => {
+    const sources = item.sources.map((source) => {
+      const when = source.date
+        ? `<time datetime="${esc(source.date)}">${esc(timelineShortDate(source.date))}</time>`
+        : `checked <time datetime="${esc(source.checked)}">${esc(timelineShortDate(source.checked))}</time>`;
+      return `<li>${extLink(source.url, source.outlet)} <span>${when}</span></li>`;
+    }).join("");
+    const tag = item.tag ? `<span class="tl-tag">${esc(item.tag)}</span>` : "";
+    return `<li class="tl-item" id="tl-${esc(item.date)}-${esc(timelineSlug(item.title))}"><p class="tl-date"><time datetime="${esc(item.date)}">${esc(formatLong(item.date))}</time>${tag}</p><h3>${esc(item.title)}</h3><p>${item.html}</p><ul class="tl-src" aria-label="Sources">${sources}</ul></li>`;
+  }).join("");
+  return `<ol class="tl">${items}</ol>`;
+}
+
 function renderColumnBlock(block, prefix = "") {
   if (typeof block === "string") return `<p>${richText(block)}</p>`;
   if (block.type === "figure") {
     return `<figure class="col-fig"><img src="${esc(prefix + block.image)}" alt="${esc(block.alt)}" width="${block.width}" height="${block.height}" loading="lazy" decoding="async"><figcaption>${esc(block.caption)}</figcaption></figure>`;
   }
+  if (block.type === "timeline") return renderTimeline(block);
   if (block.type === "box") return `<aside class="col-box"><h3>${esc(block.title)}</h3><ul>${block.html}</ul></aside>`;
   const html = block.html;
   if (block.type === "ul") return `<ul>${html}</ul>`;
@@ -1122,6 +1174,7 @@ function extLink(href, label, className) {
 
 function alsoHtml(also, { lead = false } = {}) {
   if (!also) return "";
+  if (Array.isArray(also)) return also.map((one) => alsoHtml(one, { lead })).join("");
   const prefix = also.prefix ? ` ${also.prefix}` : "";
   const style = lead ? ` style="color:#d6d2c3"` : "";
   return `<span class="src2"> ·${prefix} <a href="${esc(also.href)}" rel="noopener" target="_blank"${style}>${esc(also.label)}</a></span>`;
@@ -3141,7 +3194,8 @@ let SITE_POOL = [];
 let TOPIC_HUBS = new Set();
 const WORDS_PER_MINUTE = 238; // adult nonfiction reading speed (Brysbaert, 2019)
 const TOPICS = [
-  { slug: "hemp", name: "Hemp", blurb: "The federal hemp THC rules, the court fights and what the states are doing about them.", match: ["hemp", "hhc", "thc drinks", "farm bill", "december 11"] },
+  { slug: "hemp", name: "Hemp", blurb: "The federal hemp THC rules, the court fights and what the states are doing about them.", match: ["hemp", "hhc", "thc drinks", "farm bill", "december 11"],
+    feature: { path: "/culture/hemp-ban-timeline/", kicker: "Start here", title: "The hemp ban timeline", blurb: "Every date from the 2018 Farm Bill to the Lubbock ruling, each one linked to its source." } },
   { slug: "federal-law", name: "Federal Law", blurb: "Congress, the DEA and the federal agencies, and what they decide about cannabis.", match: ["federal law", "federal", "congress", "dea", "fda", "treasury", "fincen", "rescheduling", "schedule iii", "farm bill"] },
   { slug: "state-law", name: "State Law", blurb: "Statehouses, regulators and ballot plans, one state at a time.", match: ["state law", "state policy", "state", "state legalization", "ab 8"] },
   { slug: "courts", name: "Courts", blurb: "Lawsuits, rulings and what the judges did to the rules.", match: ["courts", "fourth amendment", "supreme court", "residency"] },
@@ -3160,7 +3214,7 @@ function wordCount(value) {
 
 function blocksText(blocks) {
   if (typeof blocks === "string") return blocks;
-  return (blocks || []).map((block) => (typeof block === "string" ? block : (block && (block.html || block.title || "")) || "")).join(" ");
+  return (blocks || []).map((block) => (typeof block === "string" ? block : block && block.type === "timeline" ? block.items.map((item) => `${item.title} ${item.html}`).join(" ") : (block && (block.html || block.title || "")) || "")).join(" ");
 }
 
 function readMinutes(words) {
@@ -3343,7 +3397,10 @@ function renderTopicHub(topic, items, prefix) {
   const list = items.map((item) => (item.kind === "story" ? renderRiverItem(item.ref, prefix) : renderColumnRiverItem(item.ref, prefix))).join("\n");
   const others = TOPICS.filter((other) => other.slug !== topic.slug && TOPIC_HUBS.has(other.slug))
     .map((other) => `<a href="${esc(prefix + "topics/" + other.slug + "/")}">${esc(other.name)}</a>`).join("");
-  return `<main id="top" class="wrap">${renderBreadcrumbs([{ name: "Front", path: "/" }, { name: "Topics", path: "/topics/" }, { name: topic.name }], prefix)}<section class="sec"><div class="sec-h"><h2>${esc(topic.name)}</h2><p>${esc(topic.blurb)}</p></div></section><nav class="topic-strip" aria-label="Other topics"><span class="topic-strip-h">More topics</span>${others}</nav><section class="river" aria-label="${esc(topic.name)} stories">${list}</section></main>`;
+  const feature = topic.feature
+    ? `<a class="topic-feature" href="${esc(prefix + topic.feature.path.replace(/^\//, ""))}"><span class="topic-feature-k">${esc(topic.feature.kicker)}</span><strong>${esc(topic.feature.title)}</strong><span>${esc(topic.feature.blurb)}</span></a>`
+    : "";
+  return `<main id="top" class="wrap">${renderBreadcrumbs([{ name: "Front", path: "/" }, { name: "Topics", path: "/topics/" }, { name: topic.name }], prefix)}<section class="sec"><div class="sec-h"><h2>${esc(topic.name)}</h2><p>${esc(topic.blurb)}</p></div></section>${feature}<nav class="topic-strip" aria-label="Other topics"><span class="topic-strip-h">More topics</span>${others}</nav><section class="river" aria-label="${esc(topic.name)} stories">${list}</section></main>`;
 }
 
 function renderTopicIndex(hubs, prefix) {
@@ -3804,9 +3861,9 @@ function fullFeedStory(story) {
   if (story.dek) parts.push(`<p><em>${inline(story.dek)}</em></p>`);
   parts.push(paragraphs(story.body));
   parts.push(`<p>${extLink(story.link.href, story.link.label)}</p>`);
-  if (story.also) {
-    const prefix = story.also.prefix ? `${esc(story.also.prefix)} ` : "";
-    parts.push(`<p>${prefix}${extLink(story.also.href, story.also.label)}</p>`);
+  for (const also of [].concat(story.also || [])) {
+    const prefix = also.prefix ? `${esc(also.prefix)} ` : "";
+    parts.push(`<p>${prefix}${extLink(also.href, also.label)}</p>`);
   }
   parts.push(`<p>${esc(FEED_NOTICE_21)}</p>`);
   return {
