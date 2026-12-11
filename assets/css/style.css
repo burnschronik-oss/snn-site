@@ -110,8 +110,6 @@ nav.main a[aria-current="page"]{background:var(--red)}
 @media (prefers-reduced-motion:reduce){.ticker .track{animation:none;overflow-x:auto}}
 
 /* ---------- notices ---------- */
-/* Positioning line on the homepage, under the "Read this first" notice (Dec. 10, 2026). */
-.positioning{margin:16px 0 0;font-size:clamp(17px,1.6vw,20px);line-height:1.45;max-width:62ch;border-left:4px solid var(--lime,#b6f23a);padding-left:14px}
 .notice{background:var(--notice);color:var(--notice-text);border:2px solid var(--gold);border-radius:8px;padding:12px 16px;margin:22px 0 0;font-size:14.5px}
 .notice strong{text-transform:uppercase;letter-spacing:.04em}
 

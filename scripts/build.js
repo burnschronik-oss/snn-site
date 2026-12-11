@@ -26,8 +26,8 @@ const BUSINESS_PHONE_TEL = "+16197191276";
 // Brand marks (Sean, Dec. 8, 2026): "The Stoner Post™" on prominent and first uses, slogan "Top Shelf News" (no ™ on the slogan, Sean Dec 8, 2026 11:11 PM). See "Brand" in README.md.
 const BRAND_TM = "The Stoner Post™";
 const SLOGAN = "Top Shelf News"; // slogan without ™ (Sean, Dec 8, 2026: "remove the trademarks on News, leave on the post")
-// Positioning line (Sean, Dec. 10, 2026). The ONLY place this line is defined: homepage intro, About lead paragraph,
-// homepage meta / og / twitter description and the homepage NewsMediaOrganization JSON-LD description all read from it.
+// Positioning line (Sean, Dec. 10, 2026). About page only (Sean, Dec. 10, 10:10 PM: "only have it on our about page").
+// The About lead paragraph and the About meta / og / twitter description read from it.
 // To switch the ending to "with zero paid placements in our reviews and deals.", edit this one string.
 const POSITIONING_LINE = "The Stoner Post is a daily digital cannabis magazine for adults 21+, delivering no-nonsense national policy news, honest retail reviews, and verified SoCal deals with zero paid placements.";
 // Shorter search-result version (155 characters or less), built from the same ending so a one-line change above carries through.
@@ -2390,7 +2390,6 @@ function renderRollingFront(stories, edition, ctx) {
   const brief = renderDailyBrief(prefix);
   const clock = lead.clock ? `<div class="front-clock">${renderClock(lead.clock)}</div>` : "";
   return `${partial("notice.html")}
-  <p class="positioning">${esc(POSITIONING_LINE).replace("The Stoner Post", BRAND_TM)}</p>
   <div class="front-hero${brief ? "" : " no-brief"}">
   <section class="front-lead" aria-label="Lead story">
     ${heroSliderOn() ? renderHeroSlider(stories, lead, prefix) : `${renderFrontLead(lead, prefix)}
@@ -2632,7 +2631,7 @@ function renderEditionPage(edition, ctx) {
     ? HOME_TITLE
     : `The Stoner Post · Issue No. ${number} · ${edition.dateShort}`;
   const description = isHome
-    ? POSITIONING_META
+    ? SITE.meta
     : clip(`${edition.topStories.lead.headline}. ${edition.topStories.lead.body.split("\n")[0]}`);
   const jsonLd = isHome
     ? jsonLdScript({
@@ -2643,7 +2642,6 @@ function renderEditionPage(edition, ctx) {
           "@id": `${ORIGIN}/#publisher`,
           name: "The Stoner Post",
           url: `${ORIGIN}/`,
-          description: POSITIONING_LINE,
           parentOrganization: { "@type": "Organization", name: "BurnsChronik Studios" },
           sameAs: ["https://x.com/TheStonerPost", "https://www.instagram.com/thestonerpostmag/"],
           publishingPrinciples: `${ORIGIN}/editorial-policy/`,
