@@ -647,7 +647,7 @@ function liveDeals(edition) {
 const REVIEW_CATEGORIES = ["brand", "strain", "seed", "home-grow"];
 const REVIEW_CATEGORY_LABEL = { brand: "Brand", strain: "Strain", seed: "Seed", "home-grow": "Home grow" };
 const REVIEW_NOTICE = "Adults 21+ only. This is one person's session, not medical advice, and not a lab result. We don't sell cannabis. Never drive impaired. Laws vary; know the rules where you are.";
-const RATING_KEYS = ["look", "nose", "flavor", "burn", "feel", "overall", "start", "vigor", "structure"];
+const RATING_KEYS = ["look", "nose", "flavor", "hydration", "burn", "feel", "high", "overall", "start", "vigor", "structure"];
 
 function loadReviews(includeDrafts) {
   const dir = path.join(ROOT, "content", "reviews");
@@ -734,7 +734,7 @@ function validateReviewPhotos(photos, where) {
 }
 
 function validateReviewRating(rating, where) {
-  only(rating, ["scale", "look", "nose", "flavor", "burn", "feel", "overall", "stage_label", "start", "vigor", "structure", "notes_to_date"], where);
+  only(rating, ["scale", "look", "nose", "flavor", "hydration", "burn", "feel", "high", "overall", "stage_label", "start", "vigor", "structure", "notes_to_date"], where);
   RATING_KEYS.forEach((key) => {
     const value = rating[key];
     if (value === undefined || value === null || value === "") return;
@@ -2954,7 +2954,7 @@ function renderRating(rating) {
     if (!stage.length) return "";
     return `<aside class="rating-card"><h3>Stage notes, no smoke score</h3><dl class="kit-facts">${stage.map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join("")}</dl></aside>`;
   }
-  const rows = [["Look", "look"], ["Nose", "nose"], ["Flavor", "flavor"], ["Burn", "burn"], ["Feel", "feel"], ["Overall", "overall"]]
+  const rows = [["Look", "look"], ["Nose", "nose"], ["Flavor", "flavor"], ["Feel/hydration", "hydration"], ["Burn", "burn"], ["Feel", "feel"], ["High", "high"], ["Overall", "overall"]]
     .filter(([, key]) => rating[key] !== null && rating[key] !== undefined && rating[key] !== "");
   return `<aside class="rating-card"><h3>The Weekly Burn</h3><p class="overall">${esc(String(rating.overall))}<span>/5</span></p><dl class="kit-facts">${rows.map(([label, key]) => `<div><dt>${esc(label)}</dt><dd>${esc(String(rating[key]))}</dd></div>`).join("")}</dl></aside>`;
 }
