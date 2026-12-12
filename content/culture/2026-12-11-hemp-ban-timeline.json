@@ -264,7 +264,7 @@
           "date": "2026-12-11",
           "tag": "Effective",
           "title": "The new rules take effect",
-          "html": "The new federal hemp definition takes effect, and Congress did not act to stop it. The same day, the Senate advances the House funding bill 85-14 on a procedural vote, with a final vote expected later Friday. The bill has no hemp language. California already restricted most of this, so there is little immediate change there, HNGN reported.",
+          "html": "The new federal hemp definition takes effect, and Congress did not act to stop it. The same day, the Senate advances the House funding bill 85-14 on a procedural vote, with the final vote still to come that night. The bill has no hemp language. California already restricted most of this, so there is little immediate change there, HNGN reported.",
           "sources": [
             {
               "outlet": "Marijuana Moment",
@@ -282,6 +282,19 @@
               "date": "2026-12-10"
             }
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "tag": "Congress",
+          "title": "The Senate passes the funding bill, no hemp fix inside",
+          "html": "Friday night the Senate gave final passage to the House funding bill, 82-14, and sent it to President Trump. The vote came after hours of delay while one senator pushed for a vote on making daylight saving time permanent. Congress found time for the clocks. No hemp change rode along: the bill does nothing about the hemp ban that took effect the same day, Roll Call reported. Sen. Tim Sheehy, who had pushed an amendment to delay the ban, said he would not hold up the spending bill and would \"circle back next Congress\" on hemp.",
+          "sources": [
+            {
+              "outlet": "Roll Call",
+              "url": "https://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown",
+              "date": "2026-12-11"
+            }
+          ]
         }
       ]
     },
@@ -291,7 +304,7 @@
     },
     {
       "type": "ul",
-      "html": "<li><em>The lawsuit.</em> The judge will issue a separate order setting a briefing schedule on the request for a preliminary injunction, <a href=\"https://www.marijuanamoment.net/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-and-judge-rejects-industrys-last-minute-bid-to-block-it/\" rel=\"noopener\" target=\"_blank\">Marijuana Moment reported</a>.</li><li><em>The FDA lists.</em> Still unpublished as of Friday, <a href=\"https://hightimes.com/news/hemp-thc-federally-illegal-fda-cannabinoid-lists/\" rel=\"noopener\" target=\"_blank\">High Times reported</a>.</li><li><em>The Senate vote.</em> Final passage of the funding bill is expected later Friday, <a href=\"https://www.usatoday.com/story/news/politics/2026/12/11/congress-avert-shutdown-governmetn-funding/93191093007/\" rel=\"noopener\" target=\"_blank\">USA Today reported</a>. The bill has no hemp language.</li><li><em>The next Congress.</em> A Republican senator who backs hemp regulation says supporters will <a href=\"https://www.marijuanamoment.net/congress-will-circle-back-immediately-on-hemp-ban-gop-senator-says-as-another-lawmaker-pushes-trump-for-executive-order/\" rel=\"noopener\" target=\"_blank\">\"circle back immediately\"</a> once the new Congress arrives, Marijuana Moment reported. A House Republican is also asking the president to delay the ban by executive order. Whether an executive order can move a date Congress set is an open question, High Times noted.</li><li><em>California.</em> Licensed retailers can't sell hemp products on their shelves until the state finishes its hemp rules, and intoxicating hemp joins the licensed cannabis system Jan. 1, 2028, according to the <a href=\"https://www.cannabis.ca.gov/cannabis-laws/hemp/\" rel=\"noopener\" target=\"_blank\">Department of Cannabis Control</a>.</li>"
+      "html": "<li><em>The lawsuit.</em> The judge will issue a separate order setting a briefing schedule on the request for a preliminary injunction, <a href=\"https://www.marijuanamoment.net/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-and-judge-rejects-industrys-last-minute-bid-to-block-it/\" rel=\"noopener\" target=\"_blank\">Marijuana Moment reported</a>.</li><li><em>The FDA lists.</em> Still unpublished as of Friday, <a href=\"https://hightimes.com/news/hemp-thc-federally-illegal-fda-cannabinoid-lists/\" rel=\"noopener\" target=\"_blank\">High Times reported</a>.</li><li><em>The Senate vote.</em> Done. The Senate passed the funding bill 82-14 on Friday night and sent it to President Trump, who was expected to sign it, <a href=\"https://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown\" rel=\"noopener\" target=\"_blank\">Roll Call reported</a>. No hemp change was included.</li><li><em>The next Congress.</em> A Republican senator who backs hemp regulation says supporters will <a href=\"https://www.marijuanamoment.net/congress-will-circle-back-immediately-on-hemp-ban-gop-senator-says-as-another-lawmaker-pushes-trump-for-executive-order/\" rel=\"noopener\" target=\"_blank\">\"circle back immediately\"</a> once the new Congress arrives, Marijuana Moment reported. A House Republican is also asking the president to delay the ban by executive order. Whether an executive order can move a date Congress set is an open question, High Times noted.</li><li><em>California.</em> Licensed retailers can't sell hemp products on their shelves until the state finishes its hemp rules, and intoxicating hemp joins the licensed cannabis system Jan. 1, 2028, according to the <a href=\"https://www.cannabis.ca.gov/cannabis-laws/hemp/\" rel=\"noopener\" target=\"_blank\">Department of Cannabis Control</a>.</li>"
     },
     "We update this page when the case, the FDA or the Senate moves. Adults 21 and older only. This timeline is news, not legal or medical advice, and The Stoner Post doesn't sell cannabis."
   ],
@@ -384,6 +397,12 @@
       "title": "Senate poised to avert shutdown after spending bill overcomes key hurdle",
       "outlet": "USA Today",
       "url": "https://www.usatoday.com/story/news/politics/2026/12/11/congress-avert-shutdown-governmetn-funding/93191093007/",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Funding extension clears Senate, avoiding risk of shutdown",
+      "outlet": "Roll Call",
+      "url": "https://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown",
       "date": "2026-12-11"
     }
   ],
