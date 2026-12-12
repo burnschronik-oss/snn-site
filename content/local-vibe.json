@@ -1,7 +1,7 @@
 {
   "intro": "Concerts, music nights, cannabis events, theater, holiday and culture events across SoCal. We refresh the list every week. Each event is confirmed on the venue's or organizer's own page. Past events drop off automatically.",
-  "checked": "Checked Dec. 9, 2026. Times and details can change, so confirm before you go. Age limits and rules are set by each venue.",
-  "updated": "2026-12-09",
+  "checked": "Checked Dec. 12, 2026. Times and details can change, so confirm before you go. Age limits and rules are set by each venue.",
+  "updated": "2026-12-12",
   "empty": "New events are coming soon. Organizers can send tips to tips@thestonerpost.com.",
   "items": [
     {
@@ -18,22 +18,7 @@
         "href": "https://temeculaca.gov/theater",
         "label": "Theater calendar and tickets →"
       },
-      "checked": "2026-12-09"
-    },
-    {
-      "name": "Justin Willman: One For The Ages Tour",
-      "kind": "Comedy · Magic",
-      "start": "2026-12-11",
-      "when": "Fri., Dec. 11, 8 p.m.",
-      "venue": "Pechanga Resort Casino",
-      "city": "Temecula",
-      "area": "Temecula",
-      "hook": "Justin Willman's magic and comedy show at Pechanga.",
-      "link": {
-        "href": "https://www.pechanga.com/entertain",
-        "label": "Pechanga event listing →"
-      },
-      "checked": "2026-12-09"
+      "checked": "2026-12-12"
     },
     {
       "name": "Ruco & Elaine Christmas Live",
@@ -48,7 +33,7 @@
         "href": "https://www.pechanga.com/entertain",
         "label": "Pechanga event listing →"
       },
-      "checked": "2026-12-09",
+      "checked": "2026-12-12",
       "category": "concert"
     },
     {
@@ -65,7 +50,7 @@
         "href": "https://www.missioninn.com/festival-of-lights/plan-your-visit/",
         "label": "Plan your visit (Mission Inn) →"
       },
-      "checked": "2026-12-09"
+      "checked": "2026-12-12"
     },
     {
       "name": "San Diego Bay Parade of Lights",
@@ -81,7 +66,7 @@
         "href": "https://sdparadeoflights.org/parade-schedule-route/",
         "label": "Schedule and route →"
       },
-      "checked": "2026-12-09"
+      "checked": "2026-12-12"
     },
     {
       "name": "Newport Beach Christmas Boat Parade",
@@ -97,7 +82,7 @@
         "href": "https://www.christmasboatparade.com/",
         "label": "Official parade site →"
       },
-      "checked": "2026-12-09"
+      "checked": "2026-12-12"
     },
     {
       "name": "Enchanted Forest of Light",
@@ -110,7 +95,7 @@
       "area": "Los Angeles",
       "hook": "The tenth season of the glowing-garden walk, with a new laser show that ends in a \"snowfall\" finale, per Descanso. Tickets are timed-entry and bought in advance.",
       "price": "Tickets as listed by Descanso on Dec. 9, 2026: adults $29 to $52 (non-members), children 2 to 12 $19 to $37. Prices can change, so check before you go.",
-      "checked": "2026-12-09",
+      "checked": "2026-12-12",
       "link": {
         "href": "https://www.descansogardens.org/enchanted/",
         "label": "Descanso event page and tickets →"
@@ -132,7 +117,7 @@
         "href": "https://bellyup.com/calendar/15018633/the-string-cheese-incident-just-keep-spinning-tour",
         "label": "The Sound event page →"
       },
-      "checked": "2026-12-09"
+      "checked": "2026-12-12"
     },
     {
       "name": "KROQ Almost Acoustic Christmas",
@@ -148,7 +133,7 @@
         "href": "https://thekiaforum.com/event/kroq-almost-acoustic-christmas-5/",
         "label": "Kia Forum event page →"
       },
-      "checked": "2026-12-09",
+      "checked": "2026-12-12",
       "price": "Sold out, per KROQ's event page on Dec. 9, 2026."
     },
     {
@@ -165,7 +150,7 @@
         "href": "https://thekiaforum.com/event/pentatonix/",
         "label": "Kia Forum event page →"
       },
-      "checked": "2026-12-09"
+      "checked": "2026-12-12"
     },
     {
       "name": "Freestyle x Gigi De Lana",
@@ -181,24 +166,7 @@
         "href": "https://www.pechanga.com/entertain/freestyle-x-gigi-de-lana",
         "label": "Pechanga event page →"
       },
-      "checked": "2026-12-09"
-    },
-    {
-      "name": "Friday Night Live Music: Robert Rauch Band",
-      "kind": "Winery live music",
-      "category": "concert",
-      "start": "2026-12-11",
-      "when": "Fri., Dec. 11, 6 to 9 p.m.",
-      "venue": "Miramonte Winery",
-      "city": "Temecula",
-      "area": "Temecula",
-      "hook": "Free live music in Temecula wine country on a Friday night, per the Temecula Valley Winegrowers Association calendar.",
-      "price": "Free entry, per the Temecula Valley Winegrowers Association listing.",
-      "link": {
-        "href": "https://www.temeculawines.org/event/11/friday-night-live-music-12-11-2026/",
-        "label": "Temecula Valley Winegrowers event page →"
-      },
-      "checked": "2026-12-09"
+      "checked": "2026-12-12"
     },
     {
       "name": "New Year's Eve Party: The Floozies",
@@ -214,7 +182,7 @@
         "href": "https://bellyup.com/nye-the-floozies/",
         "label": "Belly Up event page →"
       },
-      "checked": "2026-12-09"
+      "checked": "2026-12-12"
     },
     {
       "name": "Totally Tubular Festival",
@@ -231,24 +199,7 @@
         "href": "https://www.palacasino.com/concert/totally-tubular-festival/",
         "label": "Pala event page →"
       },
-      "checked": "2026-12-09"
-    },
-    {
-      "name": "Artist Meet & Greet",
-      "kind": "Cannabis lounge · Art",
-      "category": "cannabis",
-      "start": "2026-12-11",
-      "when": "Fri., Dec. 11, 6 to 9 p.m.",
-      "venue": "The Artist Tree, Cannabis Lounge, 8625 Santa Monica Blvd.",
-      "city": "West Hollywood",
-      "area": "Los Angeles",
-      "hook": "Meet local artists and see their work at The Artist Tree's West Hollywood lounge. The event is free and 21+.",
-      "license": "State license: DCC retailer C10-0000643-LIC, Active as of Dec. 9, 2026. The venue describes itself as a consumption lounge; we haven't confirmed city on-site consumption authorization.",
-      "link": {
-        "href": "https://www.theartisttree.com/event/artist-meet-greet/",
-        "label": "The Artist Tree event page →"
-      },
-      "checked": "2026-12-09"
+      "checked": "2026-12-12"
     },
     {
       "name": "Frosted & Toasted: Gingerbread Decorating Party",
@@ -260,29 +211,12 @@
       "city": "Hawthorne",
       "area": "Los Angeles",
       "hook": "A gingerbread decorating party hosted by Amber Dorsey at The Artist Tree's Hawthorne lounge. Space is limited. 21+ only, per the lounge's ID rule.",
-      "license": "State license: DCC retailer C10-0001469-LIC, Active as of Dec. 9, 2026. The venue describes itself as a consumption lounge; we haven't confirmed city on-site consumption authorization.",
+      "license": "State license: DCC retailer C10-0001469-LIC, Active as of Dec. 12, 2026. The venue describes itself as a consumption lounge; we haven't confirmed city on-site consumption authorization.",
       "link": {
         "href": "https://www.theartisttree.com/event/frosted-toasted-gingerbread-decorating-party-with-amber-dorsey/",
         "label": "The Artist Tree event page →"
       },
-      "checked": "2026-12-09"
-    },
-    {
-      "name": "Fireside Sessions: Live Tribute to The Miseducation of Lauryn Hill",
-      "kind": "Cannabis lounge · Live music",
-      "category": "cannabis",
-      "start": "2026-12-11",
-      "when": "Fri., Dec. 11, 8 p.m.",
-      "venue": "Sessions by the Bay, 700 Bay Marina Dr.",
-      "city": "National City",
-      "area": "San Diego",
-      "hook": "Solo Pearl performs a live tribute to Lauryn Hill's album at Sessions by the Bay, a 21+ cannabis lounge in the South Bay, per the venue.",
-      "license": "State license: DCC retailer C10-0001553-LIC, Active as of Dec. 9, 2026. The venue describes itself as a consumption lounge; we haven't confirmed city on-site consumption authorization.",
-      "link": {
-        "href": "https://sessionsbythebay.com/events",
-        "label": "Sessions by the Bay events calendar →"
-      },
-      "checked": "2026-12-09"
+      "checked": "2026-12-12"
     },
     {
       "name": "Holiday Slow Jams Live: Divina",
@@ -294,12 +228,27 @@
       "city": "National City",
       "area": "San Diego",
       "hook": "Divina plays holiday slow jams live at Sessions by the Bay, a 21+ cannabis lounge in the South Bay, per the venue.",
-      "license": "State license: DCC retailer C10-0001553-LIC, Active as of Dec. 9, 2026. The venue describes itself as a consumption lounge; we haven't confirmed city on-site consumption authorization.",
+      "license": "State license: DCC retailer C10-0001553-LIC, Active as of Dec. 12, 2026. The venue describes itself as a consumption lounge; we haven't confirmed city on-site consumption authorization.",
       "link": {
         "href": "https://sessionsbythebay.com/events",
         "label": "Sessions by the Bay events calendar →"
       },
-      "checked": "2026-12-09"
+      "checked": "2026-12-12"
+    },
+    {
+      "name": "Tyler Henry: The Hollywood Medium",
+      "kind": "Live show",
+      "start": "2026-12-17",
+      "when": "Thu., Dec. 17, 8 p.m.",
+      "venue": "Pechanga Theater, Pechanga Resort Casino",
+      "city": "Temecula",
+      "area": "Temecula",
+      "hook": "The TV medium brings his live reading show to the Pechanga Theater stage.",
+      "link": {
+        "href": "https://www.pechanga.com/entertain/tyler-henry",
+        "label": "Pechanga event page →"
+      },
+      "checked": "2026-12-12"
     }
   ],
   "sections": {

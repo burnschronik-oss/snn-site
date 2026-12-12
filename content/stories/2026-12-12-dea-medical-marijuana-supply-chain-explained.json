@@ -1,0 +1,37 @@
+{
+  "slug": "dea-medical-marijuana-supply-chain-explained",
+  "position": 1,
+  "lead": true,
+  "category": "Federal law · DEA · Feature",
+  "categoryClass": "fed",
+  "source": "The Stoner Post",
+  "published": "Feature, Dec. 12, 2026",
+  "headline": "The DEA Built a Federal Lane for Medical Weed. Now 7,000 Businesses Are Stuck in Traffic.",
+  "dek": "Rescheduling came with a catch: registered medical operators may only trade with each other, and the DEA's first wave of registrations covered about 900 dispensaries. Four companies want the full D.C. Circuit to step in by Tuesday. California's applicants have a different problem.",
+  "body": "April's rescheduling order moved state-licensed medical marijuana into Schedule III and promised a federal registration for the businesses that handle it. Eight months in, about 7,000 businesses applied on time, the DEA announced its first 900-plus dispensary registrations in seven states on Oct. 30, and a DEA rule the agency can enforce again as of this week says those in the system can't buy from or sell to anyone outside it.\n\nOn Friday four medical operators asked the full D.C. Circuit to put that rule back on hold by Dec. 15. We read the order, the DEA's guidance and the court fights, and we explain who is stuck, what the courts have and haven't decided, and why California's medical applicants are waiting on something else entirely.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/dea-medical-marijuana-supply-chain-explained/",
+    "label": "Read the full feature →"
+  },
+  "also": {
+    "href": "https://www.federalregister.gov/documents/2026/04/28/2026-08176/schedules-of-controlled-substances-rescheduling-of-food-and-drug-administration-approved-products",
+    "label": "The April 28 order (Federal Register)",
+    "prefix": "source:"
+  },
+  "image": {
+    "image": "images/articles/photos/dea-medical-marijuana-supply-chain-explained-hero.webp",
+    "og": "images/articles/photos/dea-medical-marijuana-supply-chain-explained-og.jpg",
+    "alt": "Young cannabis plants growing in hydroponic buckets inside a reflective indoor grow tent under a lamp.",
+    "caption": "Cannabis plants in an indoor grow tent (file photo; not a business in this story).",
+    "credit": {
+      "author": "Plantlady223",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indoor_cannabis_plants.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "date": "2026-12-12"
+}

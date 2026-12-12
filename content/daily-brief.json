@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "title": "What You Need to Know Today",
   "intro": "The day's biggest US cannabis news in one line each. Sources linked.",
   "items": [
     {
-      "text": "The federal hemp cap of 0.4 mg THC per container took effect Friday after Congress passed on a fix.",
-      "url": "https://www.marijuanamoment.net/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-and-judge-rejects-industrys-last-minute-bid-to-block-it/",
+      "text": "Four medical operators asked the full D.C. Circuit to pause the DEA's supply-chain rule by Dec. 15.",
+      "url": "https://www.marijuanamoment.net/medical-marijuana-companies-file-emergency-petition-urging-full-d-c-circuit-to-halt-dea-supply-chain-restrictions/",
       "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/11/hemp-ban-in-effect-judge-denies-bid/",
-      "tag": "Federal"
-    },
-    {
-      "text": "A federal judge in Lubbock denied hemp businesses' emergency bid to block the ban; the case continues.",
-      "url": "https://www.marijuanamoment.net/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-and-judge-rejects-industrys-last-minute-bid-to-block-it/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/11/hemp-ban-in-effect-judge-denies-bid/",
+      "ours": "https://thestonerpost.com/news/2026/12/12/dea-supply-chain-en-banc-petition/",
       "tag": "Courts"
     },
     {
-      "text": "FinCEN replaced its 2014 marijuana banking memo and won't penalize banks serving DEA-registered medical firms.",
-      "url": "https://www.fincen.gov/news/news-releases/fincen-issues-guidance-statement-enforcement-policy-concerning-bsa-obligations-financial-institutions-serving-marijuana-related-businesses",
-      "source": "FinCEN",
-      "ours": "https://thestonerpost.com/culture/treasury-marijuana-banking-guidance-explained/",
-      "tag": "Federal"
-    },
-    {
-      "text": "Texas regulators say they'll keep enforcing existing state hemp law despite the federal change.",
-      "url": "https://www.tabc.texas.gov/news/articles/industry-notice-federal-changes-to-the-definition-of-hemp-2026/",
-      "source": "TABC",
-      "ours": "https://thestonerpost.com/news/2026/12/11/texas-keeps-state-hemp-rules/",
+      "text": "Kentucky's governor ordered that in-state hemp businesses can keep operating under state law.",
+      "url": "https://www.marijuanamoment.net/kentucky-governor-signs-executive-order-to-keep-hemp-industry-operating-within-state-as-federal-thc-ban-takes-effect/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/12/kentucky-beshear-hemp-executive-order/",
       "tag": "State"
     },
     {
-      "text": "A Michigan appeals court ruled marijuana grows are agricultural property for tax purposes.",
-      "url": "https://bridgemi.com/michigan-politics/michigan-marijuana-farms-can-qualify-for-tax-breaks-under-court-ruling/",
-      "source": "Bridge Michigan",
-      "ours": "https://thestonerpost.com/news/2026/12/11/michigan-grows-agricultural-property-tax/",
-      "tag": "Courts"
+      "text": "Colorado will keep enforcing its own hemp law; Willie Nelson joined the governor in urging a federal fix.",
+      "url": "https://www.marijuanamoment.net/colorado-governor-and-willie-nelson-team-up-to-slam-new-federal-hemp-ban/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/12/willie-nelson-polis-hemp-ban/",
+      "tag": "State"
     },
     {
-      "text": "Missouri sold a record $139.2 million in marijuana in November, up about 11% from a year earlier.",
-      "url": "https://themarijuanaherald.com/2026/12/missouri-marijuana-sales-reach-record-139-2-million-in-november-1-44-billion-in-2026/",
+      "text": "Past-year cannabis use among 12th graders fell to 21% in the 2026 Monitoring the Future survey.",
+      "url": "https://www.nih.gov/news-events/news-releases/us-teens-continue-abstain-drug-use-historically-high-levels-annual-survey-finds",
+      "source": "NIH",
+      "ours": "https://thestonerpost.com/news/2026/12/12/teen-marijuana-use-monitoring-the-future-2026/",
+      "tag": "Science"
+    },
+    {
+      "text": "The House passed a Farm Bill 376-43 that eases hemp crop testing but leaves the THC product ban in place.",
+      "url": "https://www.marijuanamoment.net/house-passes-farm-bill-that-would-change-rules-for-hemp-crop-testing-and-industry-participation/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/12/house-passes-farm-bill-hemp-testing/",
+      "tag": "Federal"
+    },
+    {
+      "text": "US legal marijuana sales hit about $2.53 billion in November, led by California at $362.9 million.",
+      "url": "https://themarijuanaherald.com/2026/12/u-s-legal-marijuana-sales-reach-2-53-billion-in-november-bringing-2026-total-to-26-7-billion/",
       "source": "The Marijuana Herald",
-      "ours": "https://thestonerpost.com/news/2026/12/11/missouri-record-november-sales/",
+      "ours": "https://thestonerpost.com/news/2026/12/12/us-marijuana-sales-november-2026/",
       "tag": "Business"
     }
   ]
