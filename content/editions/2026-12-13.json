@@ -1,0 +1,534 @@
+{
+  "date": "2026-12-13",
+  "issue": 11,
+  "weekday": "Sunday",
+  "dateDisplay": "December 13, 2026",
+  "dateShort": "Sun., Dec. 13, 2026",
+  "location": "Temecula, CA",
+  "ticker": [
+    {
+      "text": "Feature: Newsom says he'd legalize weed as president. Here's how far a president can actually get",
+      "link": "https://thestonerpost.com/culture/newsom-president-legalize-marijuana-explained/"
+    },
+    {
+      "text": "New: Newsom says national legalization \"has to be\" on his agenda",
+      "link": "#newsom-pledges-national-legalization"
+    },
+    {
+      "text": "New: Appeals court gives the DEA until Tuesday noon in the supply-chain fight",
+      "link": "#dc-circuit-orders-dea-response-supply-chain"
+    },
+    {
+      "text": "New: States collected $884 million in marijuana excise taxes last quarter",
+      "link": "#states-marijuana-excise-taxes-q3-2026"
+    },
+    {
+      "text": "New: Pennsylvania's Dan Laughlin is bringing his legalization bill back",
+      "link": "#pennsylvania-laughlin-legalization-bill-return"
+    },
+    {
+      "text": "New: New Jersey doubles its cannabis social equity fee to $5 an ounce",
+      "link": "#new-jersey-social-equity-fee-doubles"
+    },
+    {
+      "text": "New: Federal marijuana sentences fell about 29% in fiscal 2026",
+      "link": "#federal-marijuana-sentencing-cases-fall-fy2026"
+    }
+  ],
+  "topStories": {
+    "intro": "US cannabis news: policy, law, business, science and culture. Our summaries are original; every story links to its source.",
+    "lead": {
+      "id": "newsom-president-legalize-marijuana-explained",
+      "category": "Federal law · Feature",
+      "categoryClass": "fed",
+      "source": "The Stoner Post",
+      "published": "Feature, Dec. 13, 2026",
+      "headline": "Newsom Says He'd Legalize Weed as President. Here's How Far a President Can Actually Get.",
+      "body": "California's outgoing governor called federal prohibition \"ridiculous\" on Thursday and said legalizing nationally would have to be part of his agenda if he's elected president. So what could a president actually do?\n\nWe went through the paper trail from Biden's 2022 pardons to April's partial move to Schedule III: what the White House controls, what the DEA's slow rulemaking controls, what only Congress can do, and why none of it has touched California's adult-use market yet.",
+      "link": {
+        "href": "https://thestonerpost.com/culture/newsom-president-legalize-marijuana-explained/",
+        "label": "Read the full feature →"
+      },
+      "also": {
+        "href": "https://www.congress.gov/crs-product/LSB11105",
+        "label": "CRS on rescheduling (Congress.gov)",
+        "prefix": "source:"
+      }
+    },
+    "secondary": [
+      {
+        "id": "newsom-pledges-national-legalization",
+        "category": "Politics · 2028",
+        "categoryClass": "fed",
+        "source": "Marijuana Moment",
+        "published": "Dec. 13, 2026",
+        "headline": "Newsom Says National Legalization \"Has to Be\" on His Agenda if He Wins the White House",
+        "body": "Asked Thursday night in Sacramento whether legalizing marijuana nationally would be part of his agenda if he's elected president, Gov. Gavin Newsom said \"it has to be,\" Marijuana Moment reported, citing an interview with State Affairs. \"It's ridiculous,\" he said of federal criminalization. \"Come on.\" He pointed to Proposition 64, the 2016 measure he helped lead, and the expungements that followed. Politico puts that count at more than 200,000 cannabis convictions.\n\nThe comments came at Newsom's final California Hall of Fame ceremony, where Snoop Dogg was among the inductees. Newsom credited the rapper with helping normalize cannabis culture and said Snoop had his cell number during the pandemic. Newsom hasn't announced a 2028 run, and his term ends when Xavier Becerra is sworn in Jan. 4. Our feature today looks at how far a president could actually get.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/newsom-pledges-to-legalize-marijuana-nationally-if-elected-president-crediting-snoop-dogg-with-normalizing-cannabis-culture/",
+          "label": "Read at Marijuana Moment →"
+        }
+      },
+      {
+        "id": "dc-circuit-orders-dea-response-supply-chain",
+        "category": "Courts · DEA",
+        "categoryClass": "fed",
+        "source": "The Marijuana Herald",
+        "published": "Dec. 12, 2026",
+        "headline": "Appeals Court Gives the DEA Until Tuesday Noon to Answer the Medical Marijuana Supply-Chain Challenge",
+        "body": "A three-judge D.C. Circuit panel (Judges Karen Henderson, Robert Wilkins and Florence Pan) ordered the DEA on Saturday to respond by noon Dec. 15 to four medical marijuana companies' emergency motion for expedited proceedings, The Marijuana Herald reported. The companies' reply is due at noon Dec. 16. They want opening briefs by Jan. 8 and briefing finished by Feb. 8. The government opposes speeding things up.\n\nThe fight is over the DEA's Oct. 30 directive barring timely registration applicants from trading with businesses that neither applied on time nor hold a registration. The order doesn't bring back the stay lifted Dec. 8, and the companies' separate petition asking the full court for a new pause by Dec. 15 is still pending. Our Saturday feature explains the whole traffic jam.",
+        "link": {
+          "href": "https://themarijuanaherald.com/2026/12/u-s-appeals-court-orders-dea-to-respond-by-tuesday-to-emergency-motion-in-medical-marijuana-supply-chain-lawsuit/",
+          "label": "Read at The Marijuana Herald →"
+        },
+        "also": {
+          "href": "https://thestonerpost.com/culture/dea-medical-marijuana-supply-chain-explained/",
+          "label": "Our feature on the DEA rule",
+          "prefix": "background:"
+        }
+      }
+    ],
+    "more": [
+      {
+        "id": "states-marijuana-excise-taxes-q3-2026",
+        "category": "Business · Taxes",
+        "categoryClass": "biz",
+        "source": "The Marijuana Herald",
+        "published": "Dec. 12, 2026",
+        "headline": "States Collected $884 Million in Marijuana Excise Taxes Last Quarter. California's Share Slipped.",
+        "body": "States collected $883.94 million in marijuana-specific excise taxes from July through September, up 6.9% from the same quarter in 2025 and down 8.8% from the second quarter, according to Census Bureau data released Dec. 10 and analyzed by The Marijuana Herald. That brings the 2026 total to about $2.7 billion through nine months.\n\nCalifornia collected $158.71 million, the most of any state but 4.1% less than a year earlier. Colorado slipped 5.1% to $55.44 million while Arizona rose 7.8% to $44.58 million. Newer markets grew fast from small bases: Delaware hit $2.02 million and Connecticut $6.28 million. The figures cover marijuana excise taxes only, not general sales or income taxes.",
+        "link": {
+          "href": "https://themarijuanaherald.com/2026/12/states-884-million-2026/",
+          "label": "Read at The Marijuana Herald →"
+        },
+        "also": {
+          "href": "https://www.census.gov/programs-surveys/qtax.html",
+          "label": "Census Bureau QTAX",
+          "prefix": "source:"
+        }
+      },
+      {
+        "id": "pennsylvania-laughlin-legalization-bill-return",
+        "category": "State policy · Legalization",
+        "categoryClass": "state",
+        "source": "Pennsylvania Capital-Star via Marijuana Moment",
+        "published": "Dec. 12, 2026",
+        "headline": "Pennsylvania's Most Vocal GOP Legalization Backer Is Bringing His Bill Back",
+        "body": "Republican state Sen. Dan Laughlin of Erie County says he'll reintroduce his bill to legalize adult-use cannabis for people 21 and older, the Pennsylvania Capital-Star reported. \"Pennsylvanians are already buying cannabis, and neighboring states are collecting the tax revenue from many of those sales,\" he said. His last version, written with Democratic Sen. Sharif Street, proposed a 6 percent sales tax and an 8 percent excise tax, a cannabis control board and automatic expungement of nonviolent cannabis convictions.\n\nCritics said that bill tilted toward big operators, letting existing medical dispensaries convert and their parent companies open up to 24 locations, while charging small applicants a $50,000 nonrefundable fee. A Laughlin spokesperson said the new bill would \"reduce barriers to entry,\" with details still being finalized. The old one was seen as a contender in what was then a GOP-controlled Senate. Harrisburg has been \"close\" for a while.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/pennsylvania-gop-senator-says-theres-greater-willingness-to-legalize-marijuana-now-that-democrats-have-a-majority/",
+          "label": "Read at Marijuana Moment →"
+        }
+      },
+      {
+        "id": "new-jersey-social-equity-fee-doubles",
+        "category": "State policy · Taxes",
+        "categoryClass": "biz",
+        "source": "New Jersey Monitor via Marijuana Moment",
+        "published": "Dec. 12, 2026",
+        "headline": "New Jersey Doubles Its Cannabis Social Equity Fee to $5 an Ounce",
+        "body": "The New Jersey Cannabis Regulatory Commission voted unanimously Thursday to raise the social equity excise fee cultivators pay to $5 per ounce, up from $2.50, the New Jersey Monitor reported. With the average retail ounce at $193.33, the commission could have set it as high as $60. \"What we really need to do is make sure the marketplace and the industry has some predictability,\" chair Harris Laufer said. The fee brought in a little under $11.2 million in the last fiscal year and funds equity programs and community investment.\n\nThe same day, legislative committees in both chambers unanimously advanced a bill that would allow business-to-business product samples, create a portable two-year worker credential and let consumption lounges sell some packaged food and non-alcoholic drinks. An earlier draft would have locked the fee at $2.50 in law, but that provision was dropped.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/new-jersey-regulators-double-marijuana-equity-tax-but-stop-short-of-maximum-rate/",
+          "label": "Read at Marijuana Moment →"
+        }
+      },
+      {
+        "id": "federal-marijuana-sentencing-cases-fall-fy2026",
+        "category": "Federal law · Courts",
+        "categoryClass": "fed",
+        "source": "The Marijuana Herald",
+        "published": "Dec. 12, 2026",
+        "headline": "Federal Marijuana Sentences Fell About 29% in Fiscal 2026",
+        "body": "Marijuana accounted for 1.9% of the 14,631 federal drug sentencing cases from Oct. 1, 2025, through Sept. 30, 2026, according to the U.S. Sentencing Commission's preliminary year-end report, published Dec. 10. The Marijuana Herald works that out to about 278 people, down from 389 the year before, a drop of roughly 29% while drug cases overall fell about 10%.\n\nMethamphetamine made up 47.4% of drug cases and fentanyl 22.7%. Only heroin, at 1.7%, ranked below marijuana among the listed drugs. The numbers are preliminary, and the per-drug counts are estimates from rounded percentages. Our feature today looks at what that enforcement lever means in the federal legalization debate.",
+        "link": {
+          "href": "https://themarijuanaherald.com/2026/12/federal-marijuana-sentencing-cases-fall-nearly-30-in-fiscal-year-2026/",
+          "label": "Read at The Marijuana Herald →"
+        },
+        "also": {
+          "href": "https://www.ussc.gov/research/data-reports/quarter/quarterly-sentencing-updates",
+          "label": "USSC quarterly updates",
+          "prefix": "source:"
+        }
+      }
+    ],
+    "calendar": [
+      {
+        "datetime": "2026-12-14",
+        "label": "Dec. 14–15",
+        "text": "DCC public comment closes Dec. 14; virtual hearing Dec. 15 on a rule letting dual-designation retailers hold separate A and M licenses.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-04-r/notice/",
+          "label": "DCC notice"
+        }
+      },
+      {
+        "datetime": "2026-12-15",
+        "label": "Dec. 15",
+        "text": "North Carolina Advisory Council on Cannabis final vote on recommendations.",
+        "link": {
+          "href": "https://ncnewsline.com/2026/12/01/north-carolina-governor-favors-abc-model-for-cannabis-legalization/",
+          "label": "NC Newsline"
+        }
+      },
+      {
+        "datetime": "2026-12-15",
+        "label": "Dec. 15–16",
+        "text": "DEA's response to the medical operators' motion to expedite is due at noon Dec. 15, the date they asked the full D.C. Circuit for a new stay; their reply is due noon Dec. 16.",
+        "link": {
+          "href": "https://themarijuanaherald.com/2026/12/u-s-appeals-court-orders-dea-to-respond-by-tuesday-to-emergency-motion-in-medical-marijuana-supply-chain-lawsuit/",
+          "label": "The Marijuana Herald"
+        }
+      },
+      {
+        "datetime": "2026-12-24",
+        "label": "Dec. 24",
+        "text": "Comments close on the DCC's revised multipack rule: variety packs and a 2,000 mg limit for adult-use concentrates and topicals.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-01-r-multipack-cannabis-goods/",
+          "label": "DCC"
+        }
+      },
+      {
+        "datetime": "2027-01-08",
+        "label": "Jan. 8",
+        "text": "Supreme Court conference the petitioners requested for Peridot Tree v. Washington, the cannabis license residency case.",
+        "link": {
+          "href": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-343.html",
+          "label": "Docket"
+        }
+      },
+      {
+        "datetime": "2027-01-12",
+        "label": "Jan. 12",
+        "text": "Texas Legislature convenes; SB 237 and two House legalization bills await committee referral.",
+        "link": {
+          "href": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB237",
+          "label": "TLO"
+        }
+      }
+    ]
+  },
+  "deals": {
+    "intro": "Cannabis deals come from licensed California retailers only. Glass & head shop deals, below, are accessories only and come from legal storefronts. Temecula does not allow storefront dispensaries, so the closest shops are in Vista and Wildomar, under the other SoCal deals. A deal is shown only when the shop's own page listed one. Checked Dec. 13, 2026, except where noted. Confirm with the retailer.",
+    "items": [
+      {
+        "region": "San Diego · Old Town",
+        "name": "KLOVER",
+        "where": "3500 Estudillo St, San Diego 92110",
+        "what": "30% off everything, every day",
+        "details": "Plus 50% off select items that rotate weekly, 5% back for loyalty members, and a posted price-match promise vs. licensed San Diego shops. Deals apply while supplies last.",
+        "expires": "No end date listed (everyday pricing).",
+        "license": "C10-0000174-LIC (Adult-Use & Medicinal), exp. 6/11/2027",
+        "checked": "checked Dec. 13, 2026",
+        "link": {
+          "href": "https://kloverup.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      },
+      {
+        "region": "Riverside County · Lake Elsinore",
+        "name": "Gelato",
+        "where": "31875 Corydon Rd, Ste 140, Lake Elsinore 92530",
+        "what": "\"Happy hour\" 30% off the entire store",
+        "details": "Listed hours: 6:00–8:00 a.m., 4:20–5:20 p.m. and 8:30–9:30 p.m.",
+        "caveat": "The page says \"all month long\" but doesn't name the month. Confirm it's still running.",
+        "license": "C10-0000920-LIC (Adult-Use & Medicinal), exp. 12/21/2026",
+        "checked": "checked Dec. 13, 2026",
+        "link": {
+          "href": "https://gelatoretail.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      }
+    ],
+    "closest": {
+      "title": "Closest to Temecula",
+      "intro": "Temecula bans storefront dispensaries, so there is no licensed shop in the city. These are active DCC retail licenses in Vista (San Diego County) and Wildomar (Riverside County) whose own websites loaded on Dec. 13, 2026. Not an endorsement. The Stoner Post doesn't sell cannabis. 21+.",
+      "shops": [
+        {
+          "name": "The Cake House",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "1275 S Santa Fe Ave #103, Vista 92083",
+          "license": "C10-0000769-LIC (Adult-Use and Medicinal), exp. 12/29/2026",
+          "checked": "checked Dec. 13, 2026",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/vista/",
+            "label": "The Cake House →"
+          },
+          "deal": {
+            "what": "50% off a first visit",
+            "details": "Listed on the Vista store page (\"50% Off First Visit\").",
+            "expires": "No end date listed.",
+            "checked": "checked Dec. 13, 2026",
+            "link": {
+              "href": "https://cakehousecannabis.com/location/vista/",
+              "label": "See it on their page →"
+            }
+          }
+        },
+        {
+          "name": "March and Ash",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "2465 Dogwood Way, Suite 100, Vista 92081",
+          "license": "C10-0000636-LIC (Adult-Use and Medicinal), exp. 10/14/2027",
+          "checked": "checked Dec. 13, 2026",
+          "link": {
+            "href": "https://marchandash.com/",
+            "label": "March and Ash →"
+          }
+        },
+        {
+          "name": "STIIIZY Vista",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "415 La Tortuga Dr, Vista 92081",
+          "license": "C10-0000780-LIC (Adult-Use and Medicinal), exp. 2/2/2027",
+          "checked": "checked Dec. 13, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/vista-dispensary",
+            "label": "STIIIZY Vista →"
+          }
+        },
+        {
+          "name": "Urbn Leaf",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "909 Vista Way W, Vista 92083",
+          "license": "C10-0000776-LIC (Adult-Use and Medicinal), exp. 1/15/2027",
+          "checked": "checked Dec. 13, 2026",
+          "link": {
+            "href": "https://www.urbnleaf.com/vista",
+            "label": "Urbn Leaf Vista →"
+          }
+        },
+        {
+          "name": "BUZZ Cannabis",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "22812 Palomar St, Ste 100, Wildomar 92595",
+          "license": "C10-0001371-LIC (Adult-Use and Medicinal), exp. 7/30/2027",
+          "checked": "checked Dec. 13, 2026",
+          "link": {
+            "href": "https://buzzcannabis.com/about/wildomar-palomar",
+            "label": "BUZZ Cannabis →"
+          }
+        },
+        {
+          "name": "The Cake House",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "32475 Clinton Keith Rd, Wildomar 92595",
+          "license": "C10-0000859-LIC (Adult-Use and Medicinal), exp. 8/11/2027",
+          "checked": "checked Dec. 13, 2026",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/wildomar/",
+            "label": "The Cake House →"
+          }
+        },
+        {
+          "name": "STIIIZY Wildomar",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "36330 Hidden Springs Rd, Suite B–C, Wildomar 92595",
+          "license": "C10-0001252-LIC (Adult-Use), exp. 4/6/2027",
+          "checked": "checked Dec. 13, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/wildomar-dispensary",
+            "label": "STIIIZY Wildomar →"
+          }
+        },
+        {
+          "name": "STIIIZY Mission Trail",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "33980 Mission Trail, Unit A & B, Wildomar 92592",
+          "license": "C10-0001667-LIC (Adult-Use and Medicinal), exp. 1/28/2027",
+          "checked": "checked Dec. 13, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/lake-elsinore-dispensary",
+            "label": "STIIIZY Mission Trail →"
+          }
+        }
+      ]
+    }
+  },
+  "foodDay": {
+    "intro": "The unofficial food holiday on today's calendar, plus a verified SoCal spot when we can find one.",
+    "datetime": "2026-12-13",
+    "dateLabel": "Dec 13",
+    "weekday": "Sunday",
+    "category": "Today's food holiday",
+    "categoryClass": "cult",
+    "title": "National Cocoa Day",
+    "body": "December 13 is National Cocoa Day, per National Day Calendar and National Today. It's the rare holiday that asks nothing of you beyond a mug, some milk and a little patience with the stove. Throw in a candy cane or a pinch of cinnamon and call it a night. We couldn't confirm a SoCal spot listing hot cocoa on its own menu today, so this one's a home-kitchen holiday.",
+    "source": {
+      "href": "https://nationaldaycalendar.com/celebrations/national-cocoa-day-december-13",
+      "label": "National Day Calendar →"
+    },
+    "also": {
+      "href": "https://nationaltoday.com/december-13-holidays/",
+      "label": "National Today"
+    },
+    "place": {
+      "area": "SoCal pick · none verified",
+      "name": "Your own kitchen",
+      "address": "No restaurant menu confirmed today",
+      "hours": "Whenever the fridge is stocked",
+      "note": "We could not confirm a SoCal restaurant listing hot cocoa on its own menu on Dec. 13, 2026, so we are not naming one. National Day Calendar has the backstory.",
+      "link": {
+        "href": "https://nationaldaycalendar.com/celebrations/national-cocoa-day-december-13",
+        "label": "About the day →"
+      }
+    }
+  },
+  "munchies": {
+    "intro": "Where to refuel in SoCal when the snack voice gets loud. Sites checked Dec. 12, 2026. Hours change, so confirm before you go.",
+    "places": [
+      {
+        "area": "Temecula",
+        "name": "Old Town Pub & Grub",
+        "address": "28677 Old Town Front St, Temecula",
+        "hours": "Check current hours before you go",
+        "body": "The menu is basically a love letter to fried things: beer-battered fries and onion rings, pickle chips, cheese curds and a big Bavarian pretzel with jalapeño cheese sauce. Porch seating over Old Town Front Street.",
+        "link": {
+          "href": "https://www.oldtownpubtemecula.com/menu.html",
+          "label": "See the menu →"
+        },
+        "image": {
+          "image": "images/munchies/old-town-pub-grub-onion-rings.webp",
+          "alt": "A pile of golden beer-battered onion rings in a glass bowl lined with paper.",
+          "width": 1500,
+          "height": 1125,
+          "caption": "Representative photo, not from Old Town Pub & Grub: onion rings, one of the fried things on its menu.",
+          "representative": true,
+          "credit": {
+            "author": "Revital Salomon",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onion_Rings_in_a_glass_bowl.jpg",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        }
+      },
+      {
+        "area": "Los Angeles · Chinatown",
+        "name": "Philippe the Original",
+        "address": "1001 N. Alameda St, Los Angeles",
+        "hours": "Breakfast served daily 6–10:30 a.m., per its site; check current hours for the rest of the day",
+        "body": "The downtown deli that has been dipping sandwiches since 1908, per its own history. The menu runs from French dips to soups, chili and desserts, and breakfast starts at 6 a.m. for the early-wake-and-bake crowd.",
+        "link": {
+          "href": "https://www.philippes.com/",
+          "label": "philippes.com →"
+        },
+        "image": {
+          "image": "images/munchies/philippe-the-original.webp",
+          "alt": "The cream-colored corner building of Philippe the Original in Chinatown, with its striped awning and blue-and-orange French Dipped Sandwiches signs under a clear sky.",
+          "width": 1600,
+          "height": 1200,
+          "caption": "Philippe the Original in Chinatown, photographed in December 2007.",
+          "credit": {
+            "author": "Bobak Ha'Eri",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:120207-LA-Philippes.jpg",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+          }
+        }
+      },
+      {
+        "area": "Los Angeles",
+        "name": "Pink's Hot Dogs",
+        "address": "709 N La Brea Ave, Los Angeles",
+        "hours": "Check current hours before you go",
+        "body": "A family-owned La Brea hot dog stand with a menu built for the munchies: 9-inch stretch dogs, chili cheese dogs, the Brando, a Philly cheesesteak dog and a spicy Ozzy dog with nacho cheese and guacamole.",
+        "link": {
+          "href": "https://www.pinkshollywood.com/",
+          "label": "pinkshollywood.com →"
+        },
+        "image": {
+          "image": "images/munchies/pinks-hot-dogs.webp",
+          "alt": "The Pink's Hot Dogs stand on La Brea Avenue, with its hand-lettered Hot Dogs, Chili Dogs and Burgers signs above a red walk-up counter.",
+          "width": 1600,
+          "height": 1200,
+          "caption": "Pink's Hot Dogs on La Brea, photographed in July 2023.",
+          "credit": {
+            "author": "Benoît Prieur",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pink%27s_Hot_Dogs_(Los_Angeles)_July_2023.jpg",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        }
+      },
+      {
+        "area": "San Diego County",
+        "name": "Tacos El Gordo (Chula Vista)",
+        "address": "556 Broadway, Chula Vista",
+        "hours": "Check current hours before you go",
+        "body": "A taco stop on Broadway in Chula Vista from a family business that opened its first San Diego location in 1998. Check the site for the current menu.",
+        "link": {
+          "href": "https://tacoselgordobc.com/",
+          "label": "tacoselgordobc.com →"
+        },
+        "image": {
+          "image": "images/munchies/tacos-el-gordo-chula-vista.webp",
+          "alt": "The lit Tacos El Gordo sign and red neon storefront lettering on Broadway in Chula Vista at night.",
+          "width": 1600,
+          "height": 1200,
+          "caption": "Tacos El Gordo on Broadway in Chula Vista, photographed in March 2018.",
+          "credit": {
+            "author": "RightCowLeftCoast",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tacos_El_Gordo_Broadway.jpg",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        }
+      }
+    ],
+    "driveLead": "Don't drive high.",
+    "driveRest": "Get the snacks delivered, take a rideshare, or hand the keys to a sober friend."
+  },
+  "picks": {
+    "intro": "Shows, events and tools worth your attention this week. Not paid placements.",
+    "items": [
+      {
+        "kind": "Have your say · Through Dec. 24",
+        "title": "Comment on California's variety-pack rule",
+        "body": "The DCC is taking written comments through Dec. 24 on revised rules that would allow multipacks and gift-basket variety packs and raise the adult-use limit for concentrate and topical packages to 2,000 mg. The notice lists the email address and mailing address. Our feature explains what's in it.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-01-r-multipack-cannabis-goods/",
+          "label": "DCC rulemaking page →"
+        },
+        "also": {
+          "href": "https://thestonerpost.com/culture/california-2000-mg-concentrates-variety-packs/",
+          "label": "Our feature"
+        }
+      },
+      {
+        "kind": "Show · Streaming now",
+        "title": "Actors on Actors: Amanda Seyfried & Seth Rogen",
+        "body": "Variety and CNN's *Actors on Actors* opened its new season Friday, Dec. 4, pairing Amanda Seyfried with Seth Rogen (*The Invite*). New conversations roll out daily for 12 days on CNN's streaming app, with a same-day premiere on Variety's YouTube channel, per CNN.",
+        "link": {
+          "href": "https://www.cnn.com/pressroom/cnn-originals/2026/12/02/cnn-and-variety-unveil-the-star-studded-lineup-for-new-season-of-variety-cnn-actors-on-actors-premiering-friday-december-4",
+          "label": "Lineup and schedule (CNN) →"
+        }
+      },
+      {
+        "kind": "Tool · Free",
+        "title": "Real CA Cannabis: Find Legal Retailers",
+        "body": "The California Department of Cannabis Control runs a free retailer finder, and the DCC license search lists license status and expiration. With the federal hemp change in effect, it's the quickest way to check that a shop or delivery service is state licensed before you buy. We used the DCC license search for every deal above.",
+        "link": {
+          "href": "https://real.cannabis.ca.gov/licensed-retailers/",
+          "label": "Find legal retailers →"
+        },
+        "also": {
+          "href": "https://search.cannabis.ca.gov/",
+          "label": "License search"
+        }
+      }
+    ]
+  }
+}

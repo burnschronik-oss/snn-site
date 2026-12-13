@@ -1,0 +1,36 @@
+{
+  "slug": "states-marijuana-excise-taxes-q3-2026",
+  "position": 6,
+  "category": "Business · Taxes",
+  "categoryClass": "biz",
+  "source": "The Marijuana Herald",
+  "published": "Dec. 12, 2026",
+  "headline": "States Collected $884 Million in Marijuana Excise Taxes Last Quarter. California's Share Slipped.",
+  "dek": "Census Bureau data show third-quarter collections up 6.9% from a year earlier. California still led, at $158.7 million, but was down 4.1%.",
+  "body": "States collected $883.94 million in marijuana-specific excise taxes from July through September, up 6.9% from the same quarter in 2025 and down 8.8% from the second quarter, according to Census Bureau data released Dec. 10 and analyzed by The Marijuana Herald. That brings the 2026 total to about $2.7 billion through nine months.\n\nCalifornia collected $158.71 million, the most of any state but 4.1% less than a year earlier. Colorado slipped 5.1% to $55.44 million while Arizona rose 7.8% to $44.58 million. Newer markets grew fast from small bases: Delaware hit $2.02 million and Connecticut $6.28 million. The figures cover marijuana excise taxes only, not general sales or income taxes.",
+  "link": {
+    "href": "https://themarijuanaherald.com/2026/12/states-884-million-2026/",
+    "label": "Read at The Marijuana Herald →"
+  },
+  "also": {
+    "href": "https://www.census.gov/programs-surveys/qtax.html",
+    "label": "Census Bureau QTAX",
+    "prefix": "source:"
+  },
+  "image": {
+    "image": "images/articles/photos/states-marijuana-excise-taxes-q3-2026-hero.webp",
+    "og": "images/articles/photos/states-marijuana-excise-taxes-q3-2026-og.jpg",
+    "alt": "The glass and metal-screened headquarters of the U.S. Census Bureau in Suitland, Maryland.",
+    "caption": "U.S. Census Bureau headquarters in Suitland, Maryland (file photo, 2007).",
+    "credit": {
+      "author": "United States Census Bureau",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Census_Bureau_headquarters,_Suitland,_Maryland,_2007.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Census_Bureau_headquarters,_Suitland,_Maryland,_2007.jpg"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "date": "2026-12-13"
+}

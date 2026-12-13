@@ -1,49 +1,49 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
+  "updated": "12:45 p.m. PT",
   "title": "What You Need to Know Today",
   "intro": "The day's biggest US cannabis news in one line each. Sources linked.",
   "items": [
     {
-      "text": "Four medical operators asked the full D.C. Circuit to pause the DEA's supply-chain rule by Dec. 15.",
-      "url": "https://www.marijuanamoment.net/medical-marijuana-companies-file-emergency-petition-urging-full-d-c-circuit-to-halt-dea-supply-chain-restrictions/",
+      "text": "Gov. Newsom says national legalization \"has to be\" on his agenda if he's elected president.",
+      "url": "https://www.marijuanamoment.net/newsom-pledges-to-legalize-marijuana-nationally-if-elected-president-crediting-snoop-dogg-with-normalizing-cannabis-culture/",
       "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/12/dea-supply-chain-en-banc-petition/",
-      "tag": "Courts"
-    },
-    {
-      "text": "Kentucky's governor ordered that in-state hemp businesses can keep operating under state law.",
-      "url": "https://www.marijuanamoment.net/kentucky-governor-signs-executive-order-to-keep-hemp-industry-operating-within-state-as-federal-thc-ban-takes-effect/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/12/kentucky-beshear-hemp-executive-order/",
-      "tag": "State"
-    },
-    {
-      "text": "Colorado will keep enforcing its own hemp law; Willie Nelson joined the governor in urging a federal fix.",
-      "url": "https://www.marijuanamoment.net/colorado-governor-and-willie-nelson-team-up-to-slam-new-federal-hemp-ban/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/12/willie-nelson-polis-hemp-ban/",
-      "tag": "State"
-    },
-    {
-      "text": "Past-year cannabis use among 12th graders fell to 21% in the 2026 Monitoring the Future survey.",
-      "url": "https://www.nih.gov/news-events/news-releases/us-teens-continue-abstain-drug-use-historically-high-levels-annual-survey-finds",
-      "source": "NIH",
-      "ours": "https://thestonerpost.com/news/2026/12/12/teen-marijuana-use-monitoring-the-future-2026/",
-      "tag": "Science"
-    },
-    {
-      "text": "The House passed a Farm Bill 376-43 that eases hemp crop testing but leaves the THC product ban in place.",
-      "url": "https://www.marijuanamoment.net/house-passes-farm-bill-that-would-change-rules-for-hemp-crop-testing-and-industry-participation/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/12/house-passes-farm-bill-hemp-testing/",
+      "ours": "https://thestonerpost.com/news/2026/12/13/newsom-pledges-national-legalization/",
       "tag": "Federal"
     },
     {
-      "text": "US legal marijuana sales hit about $2.53 billion in November, led by California at $362.9 million.",
-      "url": "https://themarijuanaherald.com/2026/12/u-s-legal-marijuana-sales-reach-2-53-billion-in-november-bringing-2026-total-to-26-7-billion/",
+      "text": "The D.C. Circuit ordered the DEA to answer medical operators' supply-chain motion by noon Dec. 15.",
+      "url": "https://themarijuanaherald.com/2026/12/u-s-appeals-court-orders-dea-to-respond-by-tuesday-to-emergency-motion-in-medical-marijuana-supply-chain-lawsuit/",
       "source": "The Marijuana Herald",
-      "ours": "https://thestonerpost.com/news/2026/12/12/us-marijuana-sales-november-2026/",
+      "ours": "https://thestonerpost.com/news/2026/12/13/dc-circuit-orders-dea-response-supply-chain/",
+      "tag": "Courts"
+    },
+    {
+      "text": "States collected $884 million in marijuana excise taxes in Q3 2026, up 6.9% from a year earlier.",
+      "url": "https://themarijuanaherald.com/2026/12/states-884-million-2026/",
+      "source": "The Marijuana Herald",
+      "ours": "https://thestonerpost.com/news/2026/12/13/states-marijuana-excise-taxes-q3-2026/",
       "tag": "Business"
+    },
+    {
+      "text": "Pennsylvania Sen. Dan Laughlin plans to reintroduce his adult-use legalization bill.",
+      "url": "https://www.marijuanamoment.net/pennsylvania-gop-senator-says-theres-greater-willingness-to-legalize-marijuana-now-that-democrats-have-a-majority/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/13/pennsylvania-laughlin-legalization-bill-return/",
+      "tag": "State"
+    },
+    {
+      "text": "New Jersey regulators doubled the cannabis social equity fee to $5 an ounce.",
+      "url": "https://www.marijuanamoment.net/new-jersey-regulators-double-marijuana-equity-tax-but-stop-short-of-maximum-rate/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/13/new-jersey-social-equity-fee-doubles/",
+      "tag": "State"
+    },
+    {
+      "text": "Virginia opened a screening portal for social equity applicants ahead of Feb. 1 license applications.",
+      "url": "https://www.marijuanamoment.net/virginia-launches-screening-portal-for-marijuana-social-equity-business-licenses/",
+      "source": "Marijuana Moment",
+      "tag": "State"
     }
   ]
 }

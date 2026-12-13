@@ -1,0 +1,282 @@
+{
+  "title": "Newsom Says He'd Legalize Weed as President. Here's How Far a President Can Actually Get.",
+  "dek": "Feature. California's outgoing governor says national legalization \"has to be\" on a federal agenda. A president can pardon, push and prod, but the law that keeps marijuana illegal belongs to Congress, and changing its schedule runs through a slow DEA process. We went back through what the last two presidents actually did.",
+  "byline": "T.S. Post",
+  "date": "2026-12-13",
+  "slug": "newsom-president-legalize-marijuana-explained",
+  "tags": [
+    "feature",
+    "federal law",
+    "rescheduling",
+    "Schedule III",
+    "pardons",
+    "Congress",
+    "Newsom",
+    "california"
+  ],
+  "body": [
+    "Gavin Newsom has a few weeks left as California's governor and, by wide expectation, a 2028 presidential run ahead of him. On Thursday night in Sacramento, on the red carpet at his last California Hall of Fame ceremony, he told reporters that legalizing marijuana nationally \"has to be\" part of a federal agenda if he wins. He called federal prohibition \"ridiculous.\" [Politico](https://www.politico.com/news/2026/12/11/newsom-calls-for-legalizing-cannabis-nationally-01206923) and [Marijuana Moment](https://www.marijuanamoment.net/newsom-pledges-to-legalize-marijuana-nationally-if-elected-president-crediting-snoop-dogg-with-normalizing-cannabis-culture/) have his comments.",
+    "It plays well in the state that legalized adult use a decade ago. It also raises a fair question for anyone who watched the last two presidents try: how much can a president do about weed without Congress? Less than a stump speech suggests, and a lot more than nothing.",
+    {
+      "type": "h2",
+      "html": "The law belongs to Congress. The paperwork belongs to the DEA."
+    },
+    "Marijuana is illegal federally because the Controlled Substances Act lists it in Schedule I. The statute lets the attorney general move a drug between schedules, or [remove it from the schedules entirely](https://www.law.cornell.edu/uscode/text/21/811), by rule, after asking the Health and Human Services secretary for a scientific and medical evaluation. Those rules have to be made \"on the record after opportunity for a hearing.\" In Washington, that phrase is a polite way of saying years.",
+    "A president can't sign that rule himself. He can tell his attorney general to start one, and he picks the attorney general. Congress, meanwhile, can rewrite the whole thing whenever it finds the nerve. The Congressional Research Service [put it this way](https://www.congress.gov/crs-product/LSB11105) in December 2025: if Congress wants to change marijuana's legal status, \"it has broad authority to do so before or after DEA makes any final scheduling decision.\" The same CRS report notes that loosening federal control could run into U.S. treaty obligations, one more reason full legalization keeps landing on Congress's desk.",
+    {
+      "type": "h2",
+      "html": "What the last two presidents actually did"
+    },
+    "The past four years are a decent test of how far the executive branch can go on its own. Here is the paper trail.",
+    {
+      "type": "timeline",
+      "items": [
+        {
+          "date": "2022-10-06",
+          "tag": "Pardons",
+          "title": "Biden pardons federal simple possession",
+          "html": "President Biden pardons U.S. citizens and lawful permanent residents for simple possession of marijuana under federal law and D.C. code. The Justice Department says HHS will start a scientific review of how marijuana is scheduled.",
+          "sources": [
+            {
+              "outlet": "Proclamation 10467 (American Presidency Project)",
+              "url": "https://www.presidency.ucsb.edu/documents/proclamation-10467-granting-pardon-for-the-offense-simple-possession-marijuana",
+              "date": "2022-10-06"
+            },
+            {
+              "outlet": "U.S. Department of Justice",
+              "url": "https://www.justice.gov/archives/opa/pr/justice-department-statement-president-s-announcements-regarding-simple-possession-marijuana",
+              "date": "2022-10-06"
+            }
+          ]
+        },
+        {
+          "date": "2023-12-22",
+          "tag": "Pardons",
+          "title": "The pardon grows to attempted possession and use",
+          "html": "A second proclamation extends the pardon to attempted simple possession and use of marijuana.",
+          "sources": [
+            {
+              "outlet": "Proclamation 10688 (American Presidency Project)",
+              "url": "https://www.presidency.ucsb.edu/documents/proclamation-10688-granting-pardon-for-the-offense-simple-possession-marijuana-attempted",
+              "date": "2023-12-22"
+            }
+          ]
+        },
+        {
+          "date": "2024-05-21",
+          "tag": "Rescheduling",
+          "title": "DOJ proposes moving marijuana to Schedule III",
+          "html": "The Justice Department and DEA publish a proposed rule to move marijuana from Schedule I to Schedule III.",
+          "sources": [
+            {
+              "outlet": "Federal Register",
+              "url": "https://www.federalregister.gov/documents/2024/05/21/2024-11137/schedules-of-controlled-substances-rescheduling-of-marijuana",
+              "date": "2024-05-21"
+            }
+          ]
+        },
+        {
+          "date": "2025-01-14",
+          "tag": "Hearing",
+          "title": "The DEA hearing stalls",
+          "html": "A DEA administrative law judge stays the rescheduling hearing a week before testimony was set to begin, pending an appeal to the DEA administrator.",
+          "sources": [
+            {
+              "outlet": "NORML",
+              "url": "https://norml.org/blog/2025/01/14/dea-judge-stays-marijuana-scheduling-proceedings/",
+              "date": "2025-01-14"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-18",
+          "tag": "Executive order",
+          "title": "Trump orders the process sped up",
+          "html": "Executive Order 14370 directs the attorney general to expedite rescheduling marijuana to Schedule III.",
+          "sources": [
+            {
+              "outlet": "The White House",
+              "url": "https://www.whitehouse.gov/fact-sheets/2025/12/fact-sheet-president-donald-j-trump-is-increasing-medical-marijuana-and-cannabidiol-research/",
+              "date": "2025-12-18"
+            },
+            {
+              "outlet": "Congressional Research Service",
+              "url": "https://www.congress.gov/crs-product/LSB11105",
+              "date": "2025-12-22"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-28",
+          "tag": "Rescheduling",
+          "title": "Medical marijuana moves to Schedule III",
+          "html": "A final order moves FDA-approved marijuana drugs and marijuana covered by a state medical license into Schedule III. Adult-use marijuana stays in Schedule I.",
+          "sources": [
+            {
+              "outlet": "U.S. Department of Justice",
+              "url": "https://www.justice.gov/opa/pr/justice-department-places-fda-approved-marijuana-products-and-products-containing-marijuana",
+              "date": "2026-04-23"
+            },
+            {
+              "outlet": "Federal Register",
+              "url": "https://www.federalregister.gov/documents/2026/04/28/2026-08176/schedules-of-controlled-substances-rescheduling-of-food-and-drug-administration-approved-products",
+              "date": "2026-04-28"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-29",
+          "tag": "Hearing",
+          "title": "The hearing on all marijuana begins",
+          "html": "An administrative hearing on moving the rest of marijuana to Schedule III gets underway. It is still pending.",
+          "sources": [
+            {
+              "outlet": "Ropes & Gray",
+              "url": "https://www.ropesgray.com/en/insights/alerts/2026/06/clearing-the-haze-federal-marijuana-rescheduling-heads-to-dea-hearing-as-legal-challenges-loom",
+              "date": "2026-06-29"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "tag": "Enforcement",
+          "title": "Federal marijuana sentences keep shrinking",
+          "html": "Preliminary Sentencing Commission data put marijuana at 1.9 percent of federal drug sentencing cases in fiscal 2026.",
+          "sources": [
+            {
+              "outlet": "U.S. Sentencing Commission",
+              "url": "https://www.ussc.gov/research/data-reports/quarter/quarterly-sentencing-updates",
+              "date": "2026-12-10"
+            },
+            {
+              "outlet": "The Marijuana Herald",
+              "url": "https://themarijuanaherald.com/2026/12/federal-marijuana-sentencing-cases-fall-nearly-30-in-fiscal-year-2026/",
+              "date": "2026-12-12"
+            }
+          ]
+        }
+      ]
+    },
+    "Look at who did the heavy lifting on that list. Pardons are the one tool that belongs to the president alone, and Biden's [first proclamation](https://www.presidency.ucsb.edu/documents/proclamation-10467-granting-pardon-for-the-offense-simple-possession-marijuana) says outright that it pardons only simple possession and \"not any other offenses.\" Rescheduling moved because two presidents pushed, but it still crawled through a proposed rule, a stalled hearing and an executive order before April's partial move. Even now, the version most adult shoppers buy is in Schedule I.",
+    "Enforcement is the other lever. The Justice Department decides what to prosecute, and federal marijuana cases have been shrinking for years. The U.S. Sentencing Commission's [preliminary fiscal 2026 report](https://www.ussc.gov/research/data-reports/quarter/quarterly-sentencing-updates) shows marijuana at 1.9 percent of 14,631 federal drug sentencing cases, about 278 people by [The Marijuana Herald's math](https://themarijuanaherald.com/2026/12/federal-marijuana-sentencing-cases-fall-nearly-30-in-fiscal-year-2026/), down from 389 the year before. A president can push that number lower. He can't make it legal to truck weed from Humboldt to Ohio.",
+    {
+      "type": "h2",
+      "html": "The California angle"
+    },
+    "Newsom's proudest line Thursday was about records. His administration has overseen the expungement of more than 200,000 cannabis convictions since voters passed Proposition 64 in 2016, [Politico reports](https://www.politico.com/news/2026/12/11/newsom-calls-for-legalizing-cannabis-nationally-01206923). That happened under state law. A presidential pardon covers federal offenses, so it couldn't have cleared a single one of those California records.",
+    "For shoppers here, April's order changed less than the headlines suggested. It reached state-licensed medical marijuana, not the adult-use market most Californians buy from, and California's medical side has its own snag with the DEA's registration rules, which we [walked through Saturday](https://thestonerpost.com/culture/dea-medical-marijuana-supply-chain-explained/). On paper, every adult-use sale at a licensed California shop still breaks federal law.",
+    {
+      "type": "h2",
+      "html": "What a President Newsom could and couldn't do"
+    },
+    "Assume he runs and wins, which is a lot of assuming for December 2026. He could tell his attorney general to finish moving all marijuana out of Schedule I, or to start a rule taking it off the schedules entirely, and then wait out the hearings and the lawsuits. He could issue broader pardons for federal offenses. He could set prosecution priorities that leave state-licensed businesses alone.",
+    "What he couldn't do alone is build a legal national market. Taxes, interstate sales, banking, labeling and the treaty questions CRS raised all run through Congress. The House has come close before. It [passed the MORE Act](https://www.congress.gov/bill/117th-congress/house-bill/3617/all-actions) 220-204 on April 1, 2022, a bill to take marijuana out of the Controlled Substances Act. The Senate sent it to committee and never voted on it.",
+    "So any candidate's legalization pledge is really two promises. One is about what the White House will push. The other depends on which Congress shows up, and Congress has a long record of showing up late.",
+    {
+      "type": "h2",
+      "html": "Next on the calendar"
+    },
+    "Newsom hands the governor's office to Xavier Becerra on [Jan. 4](https://www.desertsun.com/story/news/nation/california/2026/11/06/when-will-xavier-becerra-take-office-as-california-governor/92642495007/). The DEA hearing on the rest of marijuana is still open. In the D.C. Circuit, the DEA has until noon Tuesday to answer the medical operators' bid to speed up their supply-chain case, under a [Saturday order](https://themarijuanaherald.com/2026/12/u-s-appeals-court-orders-dea-to-respond-by-tuesday-to-emergency-motion-in-medical-marijuana-supply-chain-lawsuit/). The 2028 primaries are a long way off, and by then the question for anyone promising legal weed will be who writes the rules for the market that follows."
+  ],
+  "sources": [
+    {
+      "title": "Newsom calls for legalizing cannabis nationally",
+      "outlet": "Politico",
+      "url": "https://www.politico.com/news/2026/12/11/newsom-calls-for-legalizing-cannabis-nationally-01206923",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Newsom Pledges To Legalize Marijuana Nationally If Elected President",
+      "outlet": "Marijuana Moment",
+      "url": "https://www.marijuanamoment.net/newsom-pledges-to-legalize-marijuana-nationally-if-elected-president-crediting-snoop-dogg-with-normalizing-cannabis-culture/",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "21 U.S. Code § 811",
+      "outlet": "Legal Information Institute",
+      "url": "https://www.law.cornell.edu/uscode/text/21/811",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Legal Consequences of Rescheduling Marijuana (LSB11105)",
+      "outlet": "Congressional Research Service",
+      "url": "https://www.congress.gov/crs-product/LSB11105",
+      "date": "2025-12-22"
+    },
+    {
+      "title": "Proclamation 10467",
+      "outlet": "American Presidency Project",
+      "url": "https://www.presidency.ucsb.edu/documents/proclamation-10467-granting-pardon-for-the-offense-simple-possession-marijuana",
+      "date": "2022-10-06"
+    },
+    {
+      "title": "Proclamation 10688",
+      "outlet": "American Presidency Project",
+      "url": "https://www.presidency.ucsb.edu/documents/proclamation-10688-granting-pardon-for-the-offense-simple-possession-marijuana-attempted",
+      "date": "2023-12-22"
+    },
+    {
+      "title": "Schedules of Controlled Substances: Rescheduling of Marijuana (proposed rule)",
+      "outlet": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2024/05/21/2024-11137/schedules-of-controlled-substances-rescheduling-of-marijuana",
+      "date": "2024-05-21"
+    },
+    {
+      "title": "DEA Judge Stays Marijuana Scheduling Proceedings",
+      "outlet": "NORML",
+      "url": "https://norml.org/blog/2025/01/14/dea-judge-stays-marijuana-scheduling-proceedings/",
+      "date": "2025-01-14"
+    },
+    {
+      "title": "Fact Sheet: Increasing Medical Marijuana and Cannabidiol Research",
+      "outlet": "The White House",
+      "url": "https://www.whitehouse.gov/fact-sheets/2025/12/fact-sheet-president-donald-j-trump-is-increasing-medical-marijuana-and-cannabidiol-research/",
+      "date": "2025-12-18"
+    },
+    {
+      "title": "Rescheduling order",
+      "outlet": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/04/28/2026-08176/schedules-of-controlled-substances-rescheduling-of-food-and-drug-administration-approved-products",
+      "date": "2026-04-28"
+    },
+    {
+      "title": "Clearing the Haze? Federal Marijuana Rescheduling Heads to DEA Hearing",
+      "outlet": "Ropes & Gray",
+      "url": "https://www.ropesgray.com/en/insights/alerts/2026/06/clearing-the-haze-federal-marijuana-rescheduling-heads-to-dea-hearing-as-legal-challenges-loom",
+      "date": "2026-06-29"
+    },
+    {
+      "title": "Quarterly Sentencing Updates",
+      "outlet": "U.S. Sentencing Commission",
+      "url": "https://www.ussc.gov/research/data-reports/quarter/quarterly-sentencing-updates",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "H.R.3617, MORE Act, all actions",
+      "outlet": "Congress.gov",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3617/all-actions",
+      "date": "2022-04-04"
+    },
+    {
+      "title": "When will Xavier Becerra take office as California governor?",
+      "outlet": "The Desert Sun",
+      "url": "https://www.desertsun.com/story/news/nation/california/2026/11/06/when-will-xavier-becerra-take-office-as-california-governor/92642495007/",
+      "date": "2026-11-06"
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/newsom-president-legalize-marijuana-explained-hero.webp",
+    "og": "images/articles/photos/newsom-president-legalize-marijuana-explained-og.jpg",
+    "alt": "The white columns and hanging lantern of the White House North Portico, framed by tree branches.",
+    "caption": "The White House North Portico in Washington (file photo).",
+    "credit": {
+      "author": "Harrison Keely",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_White_House_North_Portico_in_Washington,_D.C.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

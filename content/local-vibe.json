@@ -1,7 +1,7 @@
 {
   "intro": "Concerts, music nights, cannabis events, theater, holiday and culture events across SoCal. We refresh the list every week. Each event is confirmed on the venue's or organizer's own page. Past events drop off automatically.",
-  "checked": "Checked Dec. 12, 2026. Times and details can change, so confirm before you go. Age limits and rules are set by each venue.",
-  "updated": "2026-12-12",
+  "checked": "Checked Dec. 13, 2026. Times and details can change, so confirm before you go. Age limits and rules are set by each venue.",
+  "updated": "2026-12-13",
   "empty": "New events are coming soon. Organizers can send tips to tips@thestonerpost.com.",
   "items": [
     {
@@ -18,23 +18,7 @@
         "href": "https://temeculaca.gov/theater",
         "label": "Theater calendar and tickets →"
       },
-      "checked": "2026-12-12"
-    },
-    {
-      "name": "Ruco & Elaine Christmas Live",
-      "kind": "Music · Holiday",
-      "start": "2026-12-12",
-      "when": "Sat., Dec. 12, 8 p.m.",
-      "venue": "Pechanga Resort Casino",
-      "city": "Temecula",
-      "area": "Temecula",
-      "hook": "A Christmas show on the Pechanga stage for the Saturday before the holiday crunch.",
-      "link": {
-        "href": "https://www.pechanga.com/entertain",
-        "label": "Pechanga event listing →"
-      },
-      "checked": "2026-12-12",
-      "category": "concert"
+      "checked": "2026-12-13"
     },
     {
       "name": "Festival of Lights at The Mission Inn",
@@ -50,7 +34,7 @@
         "href": "https://www.missioninn.com/festival-of-lights/plan-your-visit/",
         "label": "Plan your visit (Mission Inn) →"
       },
-      "checked": "2026-12-12"
+      "checked": "2026-12-13"
     },
     {
       "name": "San Diego Bay Parade of Lights",
@@ -66,7 +50,7 @@
         "href": "https://sdparadeoflights.org/parade-schedule-route/",
         "label": "Schedule and route →"
       },
-      "checked": "2026-12-12"
+      "checked": "2026-12-13"
     },
     {
       "name": "Newport Beach Christmas Boat Parade",
@@ -82,7 +66,7 @@
         "href": "https://www.christmasboatparade.com/",
         "label": "Official parade site →"
       },
-      "checked": "2026-12-12"
+      "checked": "2026-12-13"
     },
     {
       "name": "Enchanted Forest of Light",
@@ -95,46 +79,11 @@
       "area": "Los Angeles",
       "hook": "The tenth season of the glowing-garden walk, with a new laser show that ends in a \"snowfall\" finale, per Descanso. Tickets are timed-entry and bought in advance.",
       "price": "Tickets as listed by Descanso on Dec. 9, 2026: adults $29 to $52 (non-members), children 2 to 12 $19 to $37. Prices can change, so check before you go.",
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "link": {
         "href": "https://www.descansogardens.org/enchanted/",
         "label": "Descanso event page and tickets →"
       }
-    },
-    {
-      "name": "The String Cheese Incident: Just Keep Spinning Tour",
-      "kind": "Jam band",
-      "category": "concert",
-      "start": "2026-12-11",
-      "end": "2026-12-12",
-      "when": "Fri., Dec. 11 and Sat., Dec. 12, 7:15 p.m. (doors 6 p.m.)",
-      "venue": "The Sound, 2260 Jimmy Durante Blvd.",
-      "city": "Del Mar",
-      "area": "San Diego",
-      "hook": "Two nights of jam-band sprawl at the Del Mar Fairgrounds venue. The venue sets its own age policy; this site is 21+.",
-      "price": "General admission $60.50, reserved seating $126, per The Sound's event page, as listed Dec. 9, 2026.",
-      "link": {
-        "href": "https://bellyup.com/calendar/15018633/the-string-cheese-incident-just-keep-spinning-tour",
-        "label": "The Sound event page →"
-      },
-      "checked": "2026-12-12"
-    },
-    {
-      "name": "KROQ Almost Acoustic Christmas",
-      "kind": "Rock",
-      "category": "concert",
-      "start": "2026-12-12",
-      "when": "Sat., Dec. 12, 4:30 p.m.",
-      "venue": "Kia Forum",
-      "city": "Inglewood",
-      "area": "Los Angeles",
-      "hook": "The 35th year of KROQ's holiday show, with Foo Fighters, Weezer, Sublime, Interpol and more on the bill, per KROQ.",
-      "link": {
-        "href": "https://thekiaforum.com/event/kroq-almost-acoustic-christmas-5/",
-        "label": "Kia Forum event page →"
-      },
-      "checked": "2026-12-12",
-      "price": "Sold out, per KROQ's event page on Dec. 9, 2026."
     },
     {
       "name": "Pentatonix: Christmas in the City Tour",
@@ -150,7 +99,7 @@
         "href": "https://thekiaforum.com/event/pentatonix/",
         "label": "Kia Forum event page →"
       },
-      "checked": "2026-12-12"
+      "checked": "2026-12-13"
     },
     {
       "name": "Freestyle x Gigi De Lana",
@@ -166,7 +115,7 @@
         "href": "https://www.pechanga.com/entertain/freestyle-x-gigi-de-lana",
         "label": "Pechanga event page →"
       },
-      "checked": "2026-12-12"
+      "checked": "2026-12-13"
     },
     {
       "name": "New Year's Eve Party: The Floozies",
@@ -182,7 +131,7 @@
         "href": "https://bellyup.com/nye-the-floozies/",
         "label": "Belly Up event page →"
       },
-      "checked": "2026-12-12"
+      "checked": "2026-12-13"
     },
     {
       "name": "Totally Tubular Festival",
@@ -199,24 +148,7 @@
         "href": "https://www.palacasino.com/concert/totally-tubular-festival/",
         "label": "Pala event page →"
       },
-      "checked": "2026-12-12"
-    },
-    {
-      "name": "Frosted & Toasted: Gingerbread Decorating Party",
-      "kind": "Cannabis lounge · Holiday",
-      "category": "cannabis",
-      "start": "2026-12-12",
-      "when": "Sat., Dec. 12, 4 to 6 p.m.",
-      "venue": "The Artist Tree Hawthorne Lounge (DCC lists the address as Inglewood), 4756 W. Imperial Hwy.",
-      "city": "Hawthorne",
-      "area": "Los Angeles",
-      "hook": "A gingerbread decorating party hosted by Amber Dorsey at The Artist Tree's Hawthorne lounge. Space is limited. 21+ only; the lounge says everyone entering needs a valid ID and must be 21 or older.",
-      "license": "State license: DCC retailer C10-0001469-LIC, Active as of Dec. 12, 2026. The venue describes itself as a consumption lounge; we haven't confirmed city on-site consumption authorization.",
-      "link": {
-        "href": "https://www.theartisttree.com/event/frosted-toasted-gingerbread-decorating-party-with-amber-dorsey/",
-        "label": "The Artist Tree event page →"
-      },
-      "checked": "2026-12-12"
+      "checked": "2026-12-13"
     },
     {
       "name": "Holiday Slow Jams Live: Divina",
@@ -233,7 +165,7 @@
         "href": "https://sessionsbythebay.com/events",
         "label": "Sessions by the Bay events calendar →"
       },
-      "checked": "2026-12-12"
+      "checked": "2026-12-13"
     },
     {
       "name": "Tyler Henry: The Hollywood Medium",
@@ -248,7 +180,7 @@
         "href": "https://www.pechanga.com/entertain/tyler-henry",
         "label": "Pechanga event page →"
       },
-      "checked": "2026-12-12"
+      "checked": "2026-12-13"
     }
   ],
   "sections": {
