@@ -15,17 +15,13 @@
     "california"
   ],
   "body": [
-    {
-      "type": "box",
-      "title": "At a glance",
-      "html": "<li>The ban is live: since December 11, nearly any hemp product with more than 0.4 mg of THC per container is federally illegal.</li><li>Up to 225,000 jobs and $1.2–1.5 billion a year in state tax revenue are at stake, and Whitney Economics projects 68% of hemp businesses will close.</li><li>Texas is hit hardest, with 51,000 jobs and 14,000 retail licenses at risk. Florida, Georgia, North Carolina and Tennessee follow.</li><li>Adult-use states like California and Colorado protect their shoppers, but not the hemp makers who sold to the rest of the country.</li><li>Small shops can't simply pivot: banks pull out, inventory becomes contraband, and there's no dispensary license to switch into.</li>"
-    },
     "At midnight on December 11, 2026, most of the hemp-derived THC on American shelves stopped being legal hemp. The gummies, seltzers, THCA flower and delta-8 carts that turned smoke shops, liquor stores and gas stations into stand-in dispensaries are now on the wrong side of federal law.",
     "Consumers will adapt. They always do. Some will drive to a dispensary across a state line, some stocked up last week, and some will find a guy.",
     "The people who can't adapt so easily are the ones who did it by the book: licensed, tax-paying shops, beverage makers and family farms that built businesses on a federal law Congress just rewrote. Here is what the verified numbers say about who pays, and which states feel it first.",
     {
       "type": "h2",
-      "html": "What the ban actually does"
+      "html": "What the ban actually does",
+      "glance": "Since Dec. 11, nearly any hemp product with more than 0.4 mg of THC per container is federally illegal."
     },
     "The ban came from Section 781 of the November 2025 spending law that ended the 43-day government shutdown ([Public Law 119-37](https://ofwlaw.com/federal-hemp-ban/)). It rewrote the federal definition of hemp in two steps:",
     {
@@ -36,7 +32,8 @@
     "Still legal: industrial hemp (fiber, grain, seed oil) and THC-free CBD isolate. Marijuana sold in state-licensed dispensaries runs under a separate state framework and isn't the target of the hemp rules.",
     {
       "type": "h2",
-      "html": "An industry worth up to $38.7 billion"
+      "html": "An industry worth up to $38.7 billion",
+      "glance": "Up to 225,000 jobs and $1.2–1.5 billion a year in state taxes are at stake; Whitney projects 68% of hemp businesses will close."
     },
     "The most detailed national numbers come from Whitney Economics, a Portland, Oregon research firm that tracks hemp and cannabis. The hemp industry leans on its work in lobbying, so read these figures as the industry's case. They are also the only survey-based national estimates available.",
     "Whitney's [September 2026 report](https://www.denvergazette.com/?p=578948) surveyed 496 hemp businesses in 35 states. It valued the industry at $30.2 to $38.7 billion, up from $28 billion in 2023, and projected what the ban does to it.",
@@ -48,7 +45,8 @@
     "Earlier estimates landed in the same range. An October report put the hit at [$28.3 billion in retail sales, 225,000 jobs and $2.1 billion in state sales tax potential](https://pbs.org/newshour/economy/a-28-billion-hemp-thc-industry-is-fighting-to-save-itself-from-a-looming-federal-ban). Legal analysts at Vicente LLP estimated the new standard makes [about 95% of existing hemp cannabinoid products](https://vicentellp.com/insights/2026-federal-hemp-ban-what-it-means-for-the-future-of-consumable-hemp-products/) federally unlawful.",
     {
       "type": "h2",
-      "html": "Hardest hit: states with no dispensary to fall back on"
+      "html": "Hardest hit: states with no dispensary to fall back on",
+      "glance": "Texas is hit hardest, with 51,000 jobs and 14,000 retail licenses at risk. Florida, Georgia, North Carolina and Tennessee follow."
     },
     "Whitney Economics chief economist Beau Whitney named seven states with the most exposure: Texas, Florida, Georgia, North Carolina, Tennessee, New York and Illinois. What they share is a large licensed hemp retail footprint. For five of the seven, there is also no adult-use marijuana market for customers or businesses to land in.",
     {
@@ -80,7 +78,8 @@
     "New York and Illinois both have recreational dispensaries and still made the list. Their hemp sectors grew alongside licensed cannabis, selling through smoke shops, convenience stores and online. A legal weed market cushions shoppers; it does not save a hemp business.",
     {
       "type": "h2",
-      "html": "California and Colorado: shoppers covered, makers exposed"
+      "html": "California and Colorado: shoppers covered, makers exposed",
+      "glance": "Adult-use states protect their shoppers, but not the hemp makers who sold to the rest of the country."
     },
     "For consumers, the adult-use states are the soft landing. Recreational cannabis is legal in [24 states plus Washington, D.C.](https://usafacts.org/articles/how-marijuana-laws-are-different-between-states/), and dispensary products fall under state cannabis law rather than the federal hemp definition. A Denver dispensary co-founder told Axios he expects [some hemp customers to walk in](https://www.axios.com/local/denver/2026/12/10/federal-hemp-ban-colorado).",
     "But a soft landing for shoppers is only half the story. California and Colorado are hemp manufacturing hubs that ship to the rest of the country. In Whitney's survey, 19.2% of businesses named California as a top-three source state, more than any other, and 9.7% named Colorado. Those makers sold into Texas, Florida and the Southeast, the very markets that just closed. Denver manufacturer EVG Extracts says its revenue is down 50% since the ban was announced.",
@@ -88,7 +87,8 @@
     "Don't count on dispensaries soaking up the demand, either. Whitney says hemp buyers skew toward women, veterans and older adults who would never walk into a weed shop. He calls the expected dispensary sales boom [\"a false narrative\"](https://newsweek.com/federal-thc-ban-hemp-weed-map-dispensaries-12810070).",
     {
       "type": "h2",
-      "html": "Small businesses: why \"just pivot\" doesn't work"
+      "html": "Small businesses: why \"just pivot\" doesn't work",
+      "glance": "Banks pull out, inventory becomes contraband, and there's no dispensary license to switch into."
     },
     "Big chains can pull a product line and move on. A shop that sells mostly hemp THC loses its business model overnight, and the usual escape routes are blocked.",
     {

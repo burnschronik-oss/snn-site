@@ -1051,6 +1051,7 @@ body.is-printing-recipe .recipe-photo{display:none !important}
 .toc li{margin:0 0 6px}
 .column .toc a{color:var(--text);font-weight:700;text-decoration:none;border-bottom:2px solid var(--lime)}
 .column .toc a:hover{background:var(--lime);color:var(--ink)}
+.toc-note{display:block;margin:3px 0 4px;font-size:15px;line-height:1.4;color:var(--muted)}
 .column h2[id]{scroll-margin-top:84px}
 .art-cta{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;justify-content:space-between;margin:28px 0 8px;padding:16px 18px;background:var(--ink);color:#f4f1e6;border:3px solid var(--border);border-radius:12px;box-shadow:5px 5px 0 var(--red)}
 .art-cta div{display:flex;flex-direction:column;gap:2px}

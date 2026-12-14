@@ -1022,10 +1022,17 @@ function validateColumnBlock(block, where) {
     });
     return;
   }
-  only(block, ["type", "html"], where);
+  // An h2 may carry "glance": a one-line takeaway shown under that heading's link in the "In this story" box
+  // (Sean, Dec. 14, 2026: one box instead of a separate "At a glance" list plus the table of contents).
+  only(block, block && block.type === "h2" ? ["type", "html", "glance"] : ["type", "html"], where);
   const type = str(block, "type", where);
   if (!["p", "h2", "h3", "ul"].includes(type)) fail(`${where}.type must be p, h2, h3, ul, figure, box, or timeline`);
   assertColumnHtml(str(block, "html", where), where);
+  if (block.glance !== undefined) {
+    const glance = str(block, "glance", where);
+    if (/[<>]/.test(glance)) fail(`${where}.glance is plain text; no HTML`);
+    if (glance.length > 140) fail(`${where}.glance is ${glance.length} characters; keep it to one line of about 140 or less`);
+  }
 }
 
 function assertColumnHtml(html, where) {
@@ -3300,7 +3307,7 @@ function withHeadingIds(blocks) {
   const out = blocks.map((block) => {
     if (block && typeof block === "object" && block.type === "h2") {
       const id = headingSlug(block.html, used);
-      toc.push({ id, text: plain(String(block.html).replace(/<[^>]+>/g, " ")) });
+      toc.push({ id, text: plain(String(block.html).replace(/<[^>]+>/g, " ")), glance: block.glance || "" });
       return Object.assign({}, block, { id });
     }
     return block;
@@ -3310,7 +3317,8 @@ function withHeadingIds(blocks) {
 
 function renderToc(toc) {
   if (!toc.length) return "";
-  return `<nav class="toc" aria-label="In this story"><p class="toc-h">In this story</p><ol>${toc.map((item) => `<li><a href="#${esc(item.id)}">${esc(item.text)}</a></li>`).join("")}</ol></nav>`;
+  const note = (item) => (item.glance ? `<span class="toc-note">${esc(item.glance)}</span>` : "");
+  return `<nav class="toc" aria-label="In this story"><p class="toc-h">In this story</p><ol>${toc.map((item) => `<li><a href="#${esc(item.id)}">${esc(item.text)}</a>${note(item)}</li>`).join("")}</ol></nav>`;
 }
 
 function poolTokens(list) {
