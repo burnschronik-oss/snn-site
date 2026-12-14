@@ -2915,10 +2915,10 @@ function renderCultureLifestylePage(stories, culture, prefix) {
   return `<main id="top" class="wrap"><section class="sec" id="culture"><div class="sec-h"><h2>${esc(CULTURE_LIFESTYLE_NAME)}</h2><p>${esc(intro)}</p></div></section>${shareLink(prefix, "/culture/", "The Stoner Post Lifestyle & Culture")}<section class="river" aria-label="Lifestyle and culture">${list}</section></main>`;
 }
 
-function presentFacts(product) {
+function presentFacts(product, category) {
   if (!product) return [];
   const labels = {
-    name: "Name",
+    name: category === "strain" ? "Strain" : "Name",
     brand: "Brand",
     type: "Type",
     lineage: "Lineage",
@@ -2937,8 +2937,8 @@ function presentFacts(product) {
   return Object.keys(labels).filter((key) => product[key]).map((key) => [labels[key], product[key]]);
 }
 
-function renderFacts(product) {
-  const rows = presentFacts(product);
+function renderFacts(product, category) {
+  const rows = presentFacts(product, category);
   if (!rows.length) return "";
   return `<dl class="kit-facts review-facts">${rows.map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join("")}</dl>`;
 }
@@ -2954,7 +2954,7 @@ function renderRating(rating) {
     if (!stage.length) return "";
     return `<aside class="rating-card"><h3>Stage notes, no smoke score</h3><dl class="kit-facts">${stage.map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join("")}</dl></aside>`;
   }
-  const rows = [["Look", "look"], ["Nose", "nose"], ["Flavor", "flavor"], ["Feel/hydration", "hydration"], ["Burn", "burn"], ["Feel", "feel"], ["High", "high"], ["Overall", "overall"]]
+  const rows = [["Look", "look"], ["Smell", "nose"], ["Flavor", "flavor"], ["Feel/hydration", "hydration"], ["Burn", "burn"], ["Feel", "feel"], ["High", "high"], ["Overall", "overall"]]
     .filter(([, key]) => rating[key] !== null && rating[key] !== undefined && rating[key] !== "");
   return `<aside class="rating-card"><h3>The Weekly Burn</h3><p class="overall">${esc(String(rating.overall))}<span>/5</span></p><dl class="kit-facts">${rows.map(([label, key]) => `<div><dt>${esc(label)}</dt><dd>${esc(String(rating[key]))}</dd></div>`).join("")}</dl></aside>`;
 }
@@ -3059,7 +3059,7 @@ function renderReviewArticle(review, prefix) {
     ${renderHero(review.image, prefix, { eager: true })}
     <p>${esc(review.disclosure)}</p>
     <p class="strain-law">${esc(review.notice_21 || REVIEW_NOTICE)}</p>
-    ${renderFacts(review.product)}
+    ${renderFacts(review.product, review.category)}
     ${body}
     ${renderRating(review.rating)}
     ${renderReviewPhotos(review.photos, prefix)}
@@ -3974,7 +3974,7 @@ function fullFeedReview(review) {
   if (review.dek) parts.push(`<p><em>${esc(review.dek)}</em></p>`);
   if (review.disclosure) parts.push(`<p>${esc(review.disclosure)}</p>`);
   parts.push(`<p>${esc(review.notice_21 || REVIEW_NOTICE)}</p>`);
-  if (review.product) parts.push(renderFacts(review.product));
+  if (review.product) parts.push(renderFacts(review.product, review.category));
   parts.push(review.body.map((block) => renderColumnBlock(block)).join("\n"));
   parts.push(renderRating(review.rating));
   parts.push(renderReviewPhotos(review.photos, `${ORIGIN}/`));
