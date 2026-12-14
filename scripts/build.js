@@ -907,6 +907,54 @@ function businessEmailLink() {
   return `<a href="mailto:${BUSINESS_EMAIL}">${esc(BUSINESS_EMAIL)}</a>`;
 }
 
+// Structured-data author (SEO, Dec. 14, 2026). Sean's pieces credit him as a person with his title, as the About
+// masthead does. The house byline "T.S. Post" and the desk bylines are the publication, linked to the About page.
+function authorLd(byline) {
+  const name = String(byline || "T.S. Post");
+  if (/^Sean\b/.test(name)) return { "@type": "Person", name: "Sean Burns", jobTitle: "Publisher & Editor", url: `${ORIGIN}/about/` };
+  return { "@type": "Organization", name, url: `${ORIGIN}/about/` };
+}
+
+// Reviews (SEO, Dec. 14, 2026): a NewsArticle credited to the real reviewer, plus a schema.org Review of the product
+// with the overall score (1 to 5), so search engines can show it. Grow-stage notes with no overall score get no Review.
+function reviewJsonLd(review) {
+  const url = `${ORIGIN}${review.path}`;
+  const author = review.reader_review ? "Reader review, edited by The Stoner Post" : (review.byline || "Sean, Publisher & Editor");
+  const article = newsArticleLd({
+    headline: review.title,
+    description: review.dek,
+    url,
+    date: review.date,
+    author,
+    image: review.image,
+    words: wordCount(`${review.title} ${review.dek} ${blocksText(review.body)}`),
+    section: "Reviews",
+  });
+  let out = jsonLdScript({ "@context": "https://schema.org", ...article });
+  const rating = review.rating || {};
+  const product = review.product || {};
+  if (typeof rating.overall === "number" && product.name) {
+    out += jsonLdScript({
+      "@context": "https://schema.org",
+      "@type": "Review",
+      name: review.title,
+      url,
+      datePublished: publishedStamp(review.date),
+      author: authorLd(author),
+      publisher: article.publisher,
+      itemReviewed: {
+        "@type": "Product",
+        name: product.name,
+        ...(product.brand ? { brand: { "@type": "Brand", name: product.brand } } : {}),
+        ...(review.image ? { image: `${ORIGIN}/${review.image.image}` } : {}),
+      },
+      reviewRating: { "@type": "Rating", ratingValue: rating.overall, bestRating: 5, worstRating: 1 },
+      reviewBody: clip(review.dek),
+    });
+  }
+  return out + breadcrumbLd(articleTrail("review", review.title), review.path);
+}
+
 function newsArticleLd({ headline, description, url, date, modified, author, image, words, section, keywords }) {
   return {
     ...(words ? { wordCount: words } : {}),
@@ -917,7 +965,7 @@ function newsArticleLd({ headline, description, url, date, modified, author, ima
     description: clip(description),
     datePublished: publishedStamp(date),
     dateModified: publishedStamp(modified || date),
-    author: { "@type": author === "Sean" ? "Person" : "Organization", name: author },
+    author: authorLd(author),
     publisher: {
       "@type": "Organization",
       "@id": `${ORIGIN}/#publisher`,
@@ -4097,13 +4145,18 @@ function renderSitemap(entries) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rows}\n</urlset>\n`;
 }
 
-function renderNewsSitemap(stories, latestDate) {
+function renderNewsSitemap(stories, latestDate, features = []) {
   const cutoff = new Date(`${latestDate}T12:00:00Z`);
   cutoff.setUTCDate(cutoff.getUTCDate() - 1);
   const cutoffIso = cutoff.toISOString().slice(0, 10);
-  const recent = stories.filter((story) => story.date >= cutoffIso && !ownPieceFor(story));
+  // A news summary that points at our own full piece is not the canonical page, so it stays out; the full piece goes
+  // in instead (SEO, Dec. 14, 2026: features such as the day's lead were missing from Google News).
+  const recent = [
+    ...stories.filter((story) => story.date >= cutoffIso && !ownPieceFor(story)).map((story) => ({ path: story.path || storyPath(story), date: story.date, headline: story.headline })),
+    ...features.filter((piece) => piece.date >= cutoffIso).map((piece) => ({ path: piece.path, date: piece.date, headline: piece.title })),
+  ];
   const rows = recent.map((story) => `  <url>
-    <loc>${xmlEscape(ORIGIN + (story.path || storyPath(story)))}</loc>
+    <loc>${xmlEscape(ORIGIN + story.path)}</loc>
     <news:news>
       <news:publication><news:name>The Stoner Post</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>${publishedStamp(story.date)}</news:publication_date>
@@ -4189,13 +4242,13 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
     fs.mkdirSync(dir, { recursive: true });
     const prefix = "../".repeat(rel.split("/").length);
     fs.writeFileSync(path.join(dir, "index.html"), pageShell(
-      `${review.title} · The Weekly Burn`,
+      `${review.title} · The Stoner Post`,
       review.dek,
       review.path,
       prefix,
       renderReviewArticle(review, prefix),
       showArchive,
-      storyJsonLd({ headline: review.title, dek: review.dek, path: review.path, date: review.date, updated: review.date, image: review.image }),
+      reviewJsonLd(review),
       "article",
       ogImageFor(review.image),
     ));
@@ -4271,10 +4324,11 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   fs.writeFileSync(path.join(outDir, "search-index.json"), JSON.stringify(searchIndex()));
   for (const article of [...culture, ...grow]) {
     const folder = article.path.startsWith("/grow/") ? "grow" : "culture";
-    const sectionName = folder === "grow" ? "The Stoner Post Grow" : "The Stoner Post Lifestyle & Culture";
     const dir = path.join(outDir, folder, article.slug);
     fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join(dir, "index.html"), pageShell(`${sectionName} · ${article.title}`, article.dek, article.path, "../../", renderArticle(article, "../../"), showArchive, columnArticleLd(article), "article", ogImageFor(article.image)));
+    // Headline first, brand last (SEO, Dec. 14, 2026): search results cut titles near 60 characters, and the old
+    // "The Stoner Post Lifestyle & Culture · " prefix pushed every headline past the cut.
+    fs.writeFileSync(path.join(dir, "index.html"), pageShell(`${article.title} · The Stoner Post`, article.dek, article.path, "../../", renderArticle(article, "../../"), showArchive, columnArticleLd(article), "article", ogImageFor(article.image)));
   }
 
   if (showArchive) {
@@ -4370,7 +4424,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   fs.writeFileSync(path.join(outDir, `${INDEXNOW_KEY}.txt`), `${INDEXNOW_KEY}\n`);
   const entries = sitemapEntries({ editions, culture, grow, stories, reviews, strain, recipe, potw, showArchive });
   fs.writeFileSync(path.join(outDir, "sitemap.xml"), renderSitemap(entries));
-  fs.writeFileSync(path.join(outDir, "news-sitemap.xml"), renderNewsSitemap(stories.length ? stories : [], editions[0].date));
+  fs.writeFileSync(path.join(outDir, "news-sitemap.xml"), renderNewsSitemap(stories.length ? stories : [], editions[0].date, culture));
   fs.writeFileSync(path.join(outDir, "feed.xml"), renderFeed(feedItems(stories.length ? stories : catalog, culture, grow, reviews)));
   fs.writeFileSync(path.join(outDir, "feed-full.xml"), renderFullFeed(fullFeedItems(stories.length ? stories : catalog, culture, grow, reviews)));
   fs.writeFileSync(path.join(outDir, "404.html"), renderDocument({

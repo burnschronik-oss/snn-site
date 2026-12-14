@@ -44,6 +44,19 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      # IndexNow (Dec. 14, 2026): list the pages that changed today or yesterday, for the deploy job to submit.
+      - name: List changed pages for IndexNow
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        continue-on-error: true
+        run: python3 scripts/indexnow-payload.py dist > indexnow.json
+      - name: Upload IndexNow list
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: indexnow
+          path: indexnow.json
+          retention-days: 1
 
   deploy:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
@@ -56,3 +69,17 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+      # After a good deploy, tell Bing and the other IndexNow engines which pages changed. Never fails the deploy.
+      - name: Download IndexNow list
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: indexnow
+      - name: Submit changed pages to IndexNow
+        continue-on-error: true
+        run: |
+          test -s indexnow.json || { echo "No IndexNow list this run"; exit 0; }
+          code=$(curl -sS -o /dev/null -w '%{http_code}' -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' --data-binary @indexnow.json)
+          echo "IndexNow answered HTTP $code"
+          case "$code" in 200|202) ;; *) echo "::warning::IndexNow returned HTTP $code" ;; esac
