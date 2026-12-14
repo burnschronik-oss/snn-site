@@ -1,0 +1,30 @@
+{
+  "slug": "hemp-ban-who-pays",
+  "position": 1,
+  "lead": true,
+  "category": "Federal law · Feature",
+  "categoryClass": "fed",
+  "source": "The Stoner Post",
+  "published": "Feature, Dec. 14, 2026",
+  "headline": "The Hemp Hangover: Who Pays for the Federal THC Ban",
+  "dek": "Since Dec. 11, nearly any hemp product with more than 0.4 mg of THC per container is federally illegal. Whitney Economics projects 68% of hemp businesses will close, and the heaviest losses land in states with no dispensary to fall back on.",
+  "body": "At midnight on Dec. 11, most of the hemp-derived THC on American shelves stopped being legal hemp. The gummies, seltzers, THCA flower and delta-8 carts that turned smoke shops, liquor stores and gas stations into stand-in dispensaries are now on the wrong side of federal law.\n\nWe went through the numbers on who pays. Up to 225,000 jobs and $1.2 to $1.5 billion a year in state tax revenue are at stake, Texas alone has 51,000 jobs on the line, and adult-use states like California and Colorado cover their shoppers but not the hemp makers who sold to the rest of the country.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/hemp-ban-who-pays/",
+    "label": "Read the full feature →"
+  },
+  "also": {
+    "href": "https://www.denvergazette.com/?p=578948",
+    "label": "Whitney Economics report (Denver Gazette)",
+    "prefix": "source:"
+  },
+  "image": {
+    "image": "images/articles/hemp-ban-who-pays-hero.webp",
+    "og": "images/articles/hemp-ban-who-pays-og.jpg",
+    "alt": "A smoke shop wall of hemp THC pouches, vape boxes, tins and jars, every price tag reading $0.00, crossed by \"Federally Banned 12.11.26\" caution tape and a falling red line, with \"-$35B+ projected hemp industry revenue lost\" in the corner.",
+    "caption": "Illustration by The Stoner Post. Figure: Whitney Economics, September 2026.",
+    "width": 1600,
+    "height": 900
+  },
+  "date": "2026-12-14"
+}

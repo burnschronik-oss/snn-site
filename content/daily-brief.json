@@ -1,9 +1,21 @@
 {
-  "date": "2026-12-13",
-  "updated": "12:45 p.m. PT",
+  "date": "2026-12-14",
   "title": "What You Need to Know Today",
   "intro": "The day's biggest US cannabis news in one line each. Sources linked.",
   "items": [
+    {
+      "text": "Whitney Economics projects the THC ban will close 68% of hemp businesses and displace up to 225,000 workers.",
+      "url": "https://www.denvergazette.com/?p=578948",
+      "source": "Denver Gazette",
+      "ours": "https://thestonerpost.com/news/2026/12/14/hemp-ban-who-pays/",
+      "tag": "Federal"
+    },
+    {
+      "text": "This week's Weekly Burn reviews White Girl from Pop's Weed, a 4-gram hybrid bought in Vista.",
+      "url": "https://thestonerpost.com/reviews/2026/12/13/pops-weed-white-girl/",
+      "source": "The Weekly Burn",
+      "tag": "Review"
+    },
     {
       "text": "Gov. Newsom says national legalization \"has to be\" on his agenda if he's elected president.",
       "url": "https://www.marijuanamoment.net/newsom-pledges-to-legalize-marijuana-nationally-if-elected-president-crediting-snoop-dogg-with-normalizing-cannabis-culture/",
@@ -30,19 +42,6 @@
       "url": "https://www.marijuanamoment.net/pennsylvania-gop-senator-says-theres-greater-willingness-to-legalize-marijuana-now-that-democrats-have-a-majority/",
       "source": "Marijuana Moment",
       "ours": "https://thestonerpost.com/news/2026/12/13/pennsylvania-laughlin-legalization-bill-return/",
-      "tag": "State"
-    },
-    {
-      "text": "New Jersey regulators doubled the cannabis social equity fee to $5 an ounce.",
-      "url": "https://www.marijuanamoment.net/new-jersey-regulators-double-marijuana-equity-tax-but-stop-short-of-maximum-rate/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/13/new-jersey-social-equity-fee-doubles/",
-      "tag": "State"
-    },
-    {
-      "text": "Virginia opened a screening portal for social equity applicants ahead of Feb. 1 license applications.",
-      "url": "https://www.marijuanamoment.net/virginia-launches-screening-portal-for-marijuana-social-equity-business-licenses/",
-      "source": "Marijuana Moment",
       "tag": "State"
     }
   ]
