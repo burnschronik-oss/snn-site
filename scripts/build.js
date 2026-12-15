@@ -2192,6 +2192,12 @@ function renderPinnedCard(prefix) {
 }
 
 // ---- Daily modules kept in their own content files (added Dec. 8, 2026) ----
+// Every brief carries at least one non-policy line (Sean, Dec. 15, 2026).
+const NON_POLICY_BRIEF_TAGS = ["Pop Culture", "Lifestyle & Culture", "Culture", "Lifestyle", "Grow"];
+function briefHasNonPolicy(items) {
+  return Array.isArray(items) && items.some((item) => item && NON_POLICY_BRIEF_TAGS.includes(item.tag));
+}
+
 // content/daily-brief.json  "What You Need to Know Today" (homepage, near the top)
 // content/local-vibe.json   Local Vibe (homepage block + /local-vibe/); refreshed weekly; past events drop at build time
 //                           (the old /events/ URL is a redirect stub to /local-vibe/)
@@ -2211,7 +2217,8 @@ function loadExtras() {
     only(brief, ["date", "updated", "title", "intro", "items"], where);
     parseIso(brief.date, `${where}.date`);
     optionalStr(brief, "updated", where);
-    if (!Array.isArray(brief.items) || brief.items.length > 6) fail(`${where}.items must list up to 6 bullets (an empty list hides the brief)`);
+    if (!Array.isArray(brief.items) || brief.items.length > 7) fail(`${where}.items must list up to 7 bullets (an empty list hides the brief)`);
+    if (brief.items.length && !briefHasNonPolicy(brief.items)) fail(`${where}.items needs at least one non-policy line (tag one of: ${NON_POLICY_BRIEF_TAGS.join(", ")}); every brief carries a Grow, Lifestyle & Culture or Pop Culture line (Sean, Dec. 15, 2026)`);
     brief.items.forEach((item, index) => {
       const at = `${where}.items[${index}]`;
       only(item, ["text", "url", "source", "ours", "tag"], at);
@@ -5058,6 +5065,8 @@ function selfTest(editions, potw, strain, recipe, culture, grow, stories, review
   // Section check (Dec. 15, 2026): a policy story labeled Lifestyle & Culture, a grow piece filed under culture, and a
   // stub whose label disagrees with its full piece must all fail; the real content must pass.
   if (sectionProblems({ stories, culture, grow }).length) fail("self-test: the real content fails the section check");
+  if (briefHasNonPolicy([{ tag: "Federal" }, { tag: "State" }, { tag: "Courts" }])) fail("self-test: an all-policy daily brief passed the non-policy check");
+  if (!briefHasNonPolicy([{ tag: "Federal" }, { tag: "Pop Culture" }])) fail("self-test: a brief with a Pop Culture line failed the non-policy check");
   const badCult = { date: "2026-12-10", slug: "x", category: "Lifestyle & Culture · Federal law", categoryClass: "cult" };
   if (!sectionProblems({ stories: [badCult] }).some((p) => p.includes("policy label"))) fail("self-test: a federal-law story labeled Lifestyle & Culture passed the section check");
   const badFed = { date: "2026-12-10", slug: "y", category: "Lifestyle · Feature", categoryClass: "fed" };

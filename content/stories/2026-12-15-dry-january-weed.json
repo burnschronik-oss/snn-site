@@ -1,0 +1,36 @@
+{
+  "slug": "dry-january-weed",
+  "position": 7,
+  "category": "Lifestyle & Culture · Feature",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Feature, Dec. 15, 2026",
+  "headline": "Dry January Is Three Weeks Out, and Weed Already RSVP'd",
+  "dek": "Americans are drinking less than at any point in Gallup's records, and smoking weed about as much as ever. By January, the swap even has a name.",
+  "body": "Gallup says 54% of US adults drink, the lowest in its records going back to 1939, while 17% smoke weed, tying the record. Come January, a lot of people trade one for the other.\n\nWe looked at the numbers, the marketing and the holiday DUI patrols that start Dec. 16.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/dry-january-weed/",
+    "label": "Read the full feature →"
+  },
+  "also": {
+    "href": "https://news.gallup.com/poll/713534/americans-drinking-remains-record-low.aspx",
+    "label": "Gallup on drinking at a record low",
+    "prefix": "source:"
+  },
+  "image": {
+    "image": "images/articles/photos/dry-january-weed-hero.webp",
+    "og": "images/articles/photos/dry-january-weed-og.jpg",
+    "alt": "Two mocktails on a wooden restaurant table, one with mint and lime, one pink with a citrus slice.",
+    "caption": "Two mocktails (file photo).",
+    "credit": {
+      "author": "Andy Li",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mocktails_(%22Virgin_mojito%22_and_%22Fresh%22)_-_Le_Moulin_de_la_Galette,_Bayeux_2025-03-25.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "date": "2026-12-15"
+}

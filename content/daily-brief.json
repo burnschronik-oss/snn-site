@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "title": "What You Need to Know Today",
-  "intro": "The day's biggest US cannabis news in one line each. Sources linked.",
+  "intro": "The day's biggest US cannabis news, plus culture and grow, in one line each. Sources linked.",
   "items": [
     {
       "text": "The Hemp Ban Is on the Books. Who's Going to Enforce It?",
@@ -18,13 +18,6 @@
       "tag": "Courts"
     },
     {
-      "text": "More Than 5,000 Medical Marijuana Registration Applications Are Still Waiting on the DEA",
-      "url": "https://themarijuanaherald.com/2026/12/over-5000-medical-marijuana-registration-applications-remain-pending-with-dea-including-roughly-95-of-manufacturer-and-distributor-applications/",
-      "source": "The Marijuana Herald",
-      "ours": "https://thestonerpost.com/news/2026/12/15/dea-5000-medical-marijuana-applications-pending/",
-      "tag": "Federal"
-    },
-    {
       "text": "North Carolina's Cannabis Council Backs Legalization Sold Through State-Run Stores",
       "url": "https://www.marijuanamoment.net/north-carolina-governors-cannabis-council-approves-final-legalization-recommendations-including-state-run-stores/",
       "source": "Marijuana Moment",
@@ -39,11 +32,25 @@
       "tag": "State"
     },
     {
-      "text": "Georgia Says It Will Keep Enforcing Its Own Hemp Rules, Not the Federal Ban",
-      "url": "https://themarijuanaherald.com/2026/12/georgia-department-of-agriculture-announces-it-will-not-enforce-federal-hemp-ban-will-continue-enforcing-state-law/",
-      "source": "The Marijuana Herald",
-      "ours": "https://thestonerpost.com/news/2026/12/15/georgia-keeps-state-hemp-rules/",
-      "tag": "State"
+      "text": "'The Weed Eaters' Gives the Munchies a Body Count, Streaming Christmas Day",
+      "url": "https://rue-morgue.com/the-weed-eaters-get-a-nasty-case-of-the-munchies-this-christmas-see-the-trailer/",
+      "source": "Rue Morgue",
+      "ours": "https://thestonerpost.com/news/2026/12/15/the-weed-eaters-christmas-vod/",
+      "tag": "Pop Culture"
+    },
+    {
+      "text": "Dry January Is Three Weeks Out, and Weed Already RSVP'd",
+      "url": "https://news.gallup.com/poll/713534/americans-drinking-remains-record-low.aspx",
+      "source": "Gallup",
+      "ours": "https://thestonerpost.com/culture/dry-january-weed/",
+      "tag": "Lifestyle & Culture"
+    },
+    {
+      "text": "Cold House, Slow Dry: Drying and Curing a December Harvest",
+      "url": "https://openscholar.uga.edu/record/27813",
+      "source": "University of Georgia",
+      "ours": "https://thestonerpost.com/grow/dry-and-cure-in-a-cold-house/",
+      "tag": "Grow"
     }
   ]
 }

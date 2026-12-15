@@ -1277,6 +1277,42 @@
       "licenseUrl": "https://commons.wikimedia.org/wiki/File:Thurgood_Marshall_Federal_Judiciary_Building_front.JPG",
       "originalDimensions": "3072x2304",
       "checked": "2026-12-13"
+    },
+    {
+      "article": "content/grow/2026-12-15-dry-and-cure-in-a-cold-house.json",
+      "slug": "dry-and-cure-in-a-cold-house",
+      "file": "assets/images/articles/photos/dry-and-cure-in-a-cold-house-hero.webp",
+      "commonsFile": "File:Cannabis Drying out the crop (16558794823).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannabis_Drying_out_the_crop_(16558794823).jpg",
+      "author": "Cannabis Pictures",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "originalDimensions": "6016x4000",
+      "checked": "2026-12-15"
+    },
+    {
+      "article": "content/culture/2026-12-15-dry-january-weed.json",
+      "slug": "dry-january-weed",
+      "file": "assets/images/articles/photos/dry-january-weed-hero.webp",
+      "commonsFile": "File:Mocktails (\"Virgin mojito\" and \"Fresh\") - Le Moulin de la Galette, Bayeux 2025-03-25.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mocktails_(%22Virgin_mojito%22_and_%22Fresh%22)_-_Le_Moulin_de_la_Galette,_Bayeux_2025-03-25.jpg",
+      "author": "Andy Li",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalDimensions": "8160x6144",
+      "checked": "2026-12-15"
+    },
+    {
+      "article": "content/stories/2026-12-15-the-weed-eaters-christmas-vod.json",
+      "slug": "the-weed-eaters-christmas-vod",
+      "file": "assets/images/articles/photos/the-weed-eaters-christmas-vod-hero.webp",
+      "commonsFile": "File:Bowl of Popcorn (Unsplash).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bowl_of_Popcorn_(Unsplash).jpg",
+      "author": "Alex Munsell",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalDimensions": "4928x3264",
+      "checked": "2026-12-15"
     }
   ]
 }
