@@ -254,6 +254,8 @@ Deals wording elsewhere: because the glass module lists shops that are not DCC l
 
 ## Culture column
 
+"In this story" box (Sean, Dec. 15, 2026): longer stories, meaning the daily feature, opinion pieces, culture and grow columns and explainers, get the "In this story" box like the Dec. 14 hemp feature (`/culture/hemp-ban-who-pays/`). The box builds itself from the h2 headings. Give a one-line `glance` on the h2 blocks of the meatiest sections, not every section. Each glance is a plain fact from the story, 140 characters or less, with no AI phrasing.
+
 Long pieces live in `content/culture/YYYY-MM-DD-slug.json` and publish at `/culture/slug/`. The Lifestyle & Culture index is `/culture/`, and it also lists news stories tagged `cult` or `life`. Fields: `title`, `dek`, `byline`, `date`, `slug`, `tags`, `body` (paragraphs; a phrase in `[label](https://...)` becomes a link, and `*italics*` stay italics), and `sources` (`href` and `label`). `byline` must be exactly `The Stoner Post Culture Desk`. Do not invent a person's name.
 
 A file whose name starts with `_`, or that sets `"publish": false`, is a draft. The default build skips it. `node scripts/build.js --drafts` includes drafts for a local look and is not what GitHub Actions runs. `content/culture/_2026-12-02-placeholder.json` is that draft. Copy it when you write the first real column, drop the underscore, and remove `publish` or set it to true.
