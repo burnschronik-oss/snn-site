@@ -2617,6 +2617,7 @@ function renderRollingFront(stories, edition, ctx) {
     ${heroSliderOn() ? renderHeroSlider(stories, lead, prefix) : `${renderFrontLead(lead, prefix)}
     ${shareLink(prefix || "./", lead.path, lead.headline)}`}
   </section>
+  ${renderGiveawayBanner(prefix)}
   ${brief}
   </div>
   ${clock}
@@ -2837,6 +2838,7 @@ ${renderHouseAd("footer", prefix)}
 </footer>
 ${partial("gate.js.html")}
 ${partial("countdown.js.html")}
+${giveawayPromoLive() ? partial("giveaway-promo.js.html") : ""}
 ${partial("submit.js.html")}
 ${partial("print-recipe.js.html")}
 ${partial("nav.js.html")}
@@ -3172,7 +3174,7 @@ function renderReviewArticle(review, prefix) {
     ${renderReviewPhotos(review.photos, prefix)}
     ${sources}
     ${shareLink(prefix, review.path, review.title)}
-    ${renderArticleCta()}
+    ${renderArticleCta(prefix)}
     ${renderKeepReading(review.path, prefix)}
   </article>`, prefix, review.path)}
   </main>`;
@@ -3244,7 +3246,7 @@ function renderArticle(article, prefix) {
     <p class="tags">${tags}</p>
     <h3>Sources</h3>
     ${sources}
-    ${renderArticleCta()}
+    ${renderArticleCta(prefix)}
     ${renderKeepReading(article.path, prefix)}
   </article>`, prefix, article.path)}
   </main>`;
@@ -3505,8 +3507,90 @@ function renderKeepReading(path, prefix, linkedHref = "") {
   return `<aside class="keep-reading" aria-label="Keep reading"><h2 class="kr-h">Keep reading</h2><div class="kr-grid">${cards}</div></aside>`;
 }
 
-function renderArticleCta() {
-  return `<aside class="art-cta" aria-label="Newsletter">
+// Christmas giveaway promo (Dec. 15, 2026). content/giveaway-promo.json: "enabled" is the switch, "endsAt" is the
+// moment the promo hides itself (Dec. 24, 2026, 11:59 PM Pacific). Rules and landing page live at /giveaway/ and
+// /giveaway/rules/. Copy limits from Legal: the prize is only "Gallant Gravity", no cannabis or smoke imagery.
+let GIVEAWAY_PROMO = null;
+function loadGiveawayPromo() {
+  const file = path.join(ROOT, "content", "giveaway-promo.json");
+  if (!fs.existsSync(file)) { GIVEAWAY_PROMO = null; return null; }
+  const where = "content/giveaway-promo.json";
+  const raw = readJson(file);
+  only(raw, ["_readme", "enabled", "endsAt", "url", "rulesUrl", "banner", "cta"], where);
+  if (typeof raw.enabled !== "boolean") fail(where + " enabled must be true or false");
+  const endsAt = str(raw, "endsAt", where);
+  if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?[+-]\d{2}:\d{2}$/.test(endsAt) || Number.isNaN(Date.parse(endsAt))) fail(where + " endsAt must be an ISO time with an offset, like 2026-12-24T23:59:00-08:00");
+  for (const key of ["url", "rulesUrl"]) {
+    const value = str(raw, key, where);
+    if (!/^\/[a-z0-9\/-]*\/$/.test(value)) fail(where + " " + key + " must be a site path like /giveaway/");
+  }
+  for (const part of ["banner", "cta"]) {
+    if (!raw[part] || typeof raw[part] !== "object") fail(where + " " + part + " is required");
+    for (const key of ["headline", "line", "button", "small"]) str(raw[part], key, where + " " + part);
+  }
+  only(raw.banner, ["alt", "desktop", "mobile", "headline", "line", "button", "small"], where + " banner");
+  for (const size of ["desktop", "mobile"]) {
+    const img = raw.banner[size];
+    if (img === undefined) continue;
+    only(img, ["image", "image2x", "width", "height"], where + " banner." + size);
+    for (const key of ["image", "image2x"]) {
+      const rel = str(img, key, where + " banner." + size);
+      if (!/^images\/giveaway\/[A-Za-z0-9._-]+\.webp$/.test(rel)) fail(where + " banner." + size + "." + key + " must be a .webp under images/giveaway/");
+      if (!fs.existsSync(path.join(ROOT, "assets", rel))) fail(where + " banner." + size + "." + key + " points at a missing file: assets/" + rel);
+    }
+    if (!Number.isInteger(img.width) || !Number.isInteger(img.height)) fail(where + " banner." + size + " needs integer width and height");
+  }
+  if ((raw.banner.desktop === undefined) !== (raw.banner.mobile === undefined)) fail(where + " banner needs both desktop and mobile images, or neither (text banner)");
+  if (raw.banner.desktop) str(raw.banner, "alt", where + " banner");
+  GIVEAWAY_PROMO = raw;
+  return raw;
+}
+
+function giveawayPromoLive(now = Date.now()) {
+  const promo = GIVEAWAY_PROMO;
+  return !!(promo && promo.enabled && now <= Date.parse(promo.endsAt));
+}
+
+// Homepage banner. With art: a 1200x200 desktop image and a 600x300 phone image. Without art: a text banner in house style.
+function renderGiveawayBanner(prefix) {
+  if (!giveawayPromoLive()) return "";
+  const promo = GIVEAWAY_PROMO;
+  const b = promo.banner;
+  const pre = prefix || "";
+  const href = esc(pre + promo.url.replace(/^\//, ""));
+  const rules = esc(pre + promo.rulesUrl.replace(/^\//, ""));
+  let inner;
+  if (b.desktop && b.mobile) {
+    const d = b.desktop, m = b.mobile;
+    inner = `<a class="gw-banner-link" href="${href}"><picture>
+      <source media="(max-width:700px)" srcset="${esc(pre + m.image)} 1x, ${esc(pre + m.image2x)} 2x" width="${m.width}" height="${m.height}">
+      <img src="${esc(pre + d.image)}" srcset="${esc(pre + d.image)} 1x, ${esc(pre + d.image2x)} 2x" width="${d.width}" height="${d.height}" alt="${esc(b.alt)}" decoding="async">
+    </picture></a>`;
+  } else {
+    inner = `<div class="gw-text"><strong>${esc(b.headline)}</strong><span>${esc(b.line)}</span></div><a class="btn" href="${href}">${esc(b.button)}</a>`;
+  }
+  return `<aside class="gw-banner${b.desktop ? "" : " gw-banner-text"}" data-promo-end="${esc(promo.endsAt)}" aria-label="Christmas giveaway">
+  ${inner}
+  <p class="gw-small">${esc(b.small)} <a href="${rules}">Official rules</a></p>
+</aside>`;
+}
+
+// Box at the end of article pages, above the newsletter box.
+function renderGiveawayCta(prefix) {
+  if (!giveawayPromoLive()) return "";
+  const promo = GIVEAWAY_PROMO;
+  const c = promo.cta;
+  const pre = prefix || "";
+  const href = esc(pre + promo.url.replace(/^\//, ""));
+  const rules = esc(pre + promo.rulesUrl.replace(/^\//, ""));
+  return `<aside class="gw-cta" data-promo-end="${esc(promo.endsAt)}" aria-label="Christmas giveaway">
+    <div class="gw-cta-text"><strong>${esc(c.headline)}</strong><span>${esc(c.line)}</span><small>${esc(c.small)} <a href="${rules}">Official rules</a></small></div>
+    <a class="btn" href="${href}">${esc(c.button)}</a>
+  </aside>`;
+}
+
+function renderArticleCta(prefix) {
+  return `${renderGiveawayCta(prefix)}<aside class="art-cta" aria-label="Newsletter">
     <div><strong>Get the next one by email.</strong><span>One email with the day's stories. No account. 21+ only.</span></div>
     <a class="btn" href="#subscribe">Sign up</a>
   </aside>`;
@@ -3686,7 +3770,7 @@ function renderStoryArticle(story, prefix, all = []) {
     </div>
     ${piece ? renderContinuation(story, piece, prefix) : ""}
     ${shareLink(prefix, href, story.headline)}
-    ${renderArticleCta()}
+    ${renderArticleCta(prefix)}
     ${renderRelated(story, all, prefix)}
   </article>`, prefix, href)}
   </main>`;
@@ -4493,6 +4577,8 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
     const photoDir = path.join(ROOT, "assets", "images", folder);
     if (fs.existsSync(photoDir)) copyDir(photoDir, path.join(outDir, "images", folder));
   }
+  const giveawayImages = path.join(ROOT, "assets", "images", "giveaway");
+  if (fs.existsSync(giveawayImages)) copyDir(giveawayImages, path.join(outDir, "images", "giveaway"));
   const houseAdsImages = path.join(ROOT, "assets", "images", "house-ads");
   if (fs.existsSync(houseAdsImages)) copyDir(houseAdsImages, path.join(outDir, "images", "house-ads"));
   for (const name of ["og.svg", "wordmark-compact-on-dark.svg", "wordmark-compact-on-light.svg"]) {
@@ -5161,6 +5247,16 @@ function selfTest(editions, potw, strain, recipe, culture, grow, stories, review
   if (sectionProblems({ stories, culture, grow }).length) fail("self-test: the real content fails the section check");
   if (briefHasNonPolicy([{ tag: "Federal" }, { tag: "State" }, { tag: "Courts" }])) fail("self-test: an all-policy daily brief passed the non-policy check");
   if (!briefHasNonPolicy([{ tag: "Federal" }, { tag: "Pop Culture" }])) fail("self-test: a brief with a Pop Culture line failed the non-policy check");
+  {
+    // Giveaway promo: live before endsAt, off after it, off when disabled.
+    const saved = GIVEAWAY_PROMO;
+    GIVEAWAY_PROMO = { enabled: true, endsAt: "2026-12-24T23:59:00-08:00" };
+    if (!giveawayPromoLive(Date.parse("2026-12-24T23:58:00-08:00"))) fail("self-test: the giveaway promo is off before its end time");
+    if (giveawayPromoLive(Date.parse("2026-12-25T00:00:00-08:00"))) fail("self-test: the giveaway promo is still on after its end time");
+    GIVEAWAY_PROMO = { enabled: false, endsAt: "2026-12-24T23:59:00-08:00" };
+    if (giveawayPromoLive(Date.parse("2026-12-20T12:00:00-08:00"))) fail("self-test: a disabled giveaway promo is on");
+    GIVEAWAY_PROMO = saved;
+  }
   const badCult = { date: "2026-12-10", slug: "x", category: "Lifestyle & Culture · Federal law", categoryClass: "cult" };
   if (!sectionProblems({ stories: [badCult] }).some((p) => p.includes("policy label"))) fail("self-test: a federal-law story labeled Lifestyle & Culture passed the section check");
   const badFed = { date: "2026-12-10", slug: "y", category: "Lifestyle · Feature", categoryClass: "fed" };
@@ -5414,6 +5510,7 @@ function lintHouseStyle(contentDir = path.join(ROOT, "content")) {
 async function main() {
   lintHouseStyle();
   loadSite();
+  loadGiveawayPromo();
   loadExtras();
   const editions = loadEditions();
   const potw = loadPotw();

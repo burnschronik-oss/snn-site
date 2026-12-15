@@ -68,6 +68,7 @@ function skipImage(tag, src) {
   if (!src || /^(https?:|data:|\/\/)/.test(src)) return true;
   if (!/\.(webp|jpe?g|png)$/i.test(src)) return true; // svg logos
   if (/house-ads\//.test(src)) return true; // small game art and icons
+  if (/images\/giveaway\//.test(src)) return true; // promo banners are already sized, and sit inside their own <picture>
   if (/-og\.(jpe?g|png)$/i.test(src)) return true;
   if (/\sdata-preview\b/.test(tag) || /\shidden\b/.test(tag)) return true;
   return false;

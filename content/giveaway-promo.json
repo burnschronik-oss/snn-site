@@ -1,0 +1,32 @@
+{
+  "_readme": "Christmas giveaway promo (homepage banner and the box at the end of articles). Switch it off by setting enabled to false. It also switches itself off after endsAt (Dec. 24, 2026, 11:59 PM Pacific): at build time, and in the browser on pages that were built earlier. Rules and landing page: /giveaway/ and /giveaway/rules/.",
+  "enabled": true,
+  "endsAt": "2026-12-24T23:59:00-08:00",
+  "url": "/giveaway/",
+  "rulesUrl": "/giveaway/rules/",
+  "banner": {
+    "alt": "Christmas Giveaway. Help us hit 1,500 followers on X. One winner drawn Dec 28. 21+ in eligible states. No purchase necessary. Enter the Christmas Giveaway.",
+    "desktop": {
+      "image": "images/giveaway/xmas-banner-home-1200x200.webp",
+      "image2x": "images/giveaway/xmas-banner-home-2400x400.webp",
+      "width": 1200,
+      "height": 200
+    },
+    "mobile": {
+      "image": "images/giveaway/xmas-banner-mobile-600x300.webp",
+      "image2x": "images/giveaway/xmas-banner-mobile-1200x600.webp",
+      "width": 600,
+      "height": 300
+    },
+    "headline": "Christmas Giveaway",
+    "line": "Win a Gallant Gravity prize pack. Free to enter, 21+ in eligible states.",
+    "button": "Enter now",
+    "small": "No purchase necessary. Drawing Dec. 28."
+  },
+  "cta": {
+    "headline": "Christmas Giveaway",
+    "line": "Win a Gallant Gravity prize pack. Free to enter, 21+ in eligible states.",
+    "button": "Enter now",
+    "small": "No purchase necessary. Drawing Dec. 28."
+  }
+}

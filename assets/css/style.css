@@ -1276,3 +1276,35 @@ html.tsp-js .cont.is-open .cont-actions{display:none}
   .giveaway-progress .count{font-size:24px}
   .giveaway-photo-slot{min-height:200px}
 }
+/* Christmas giveaway promo (Dec. 15, 2026): homepage banner and the box at the end of articles. Hidden by [hidden] after endsAt. */
+.gw-banner,.gw-cta{margin:18px 0}
+.gw-banner[hidden],.gw-cta[hidden]{display:none}
+.gw-banner-link{display:block;border:3px solid var(--border);border-radius:12px;overflow:hidden;line-height:0;box-shadow:5px 5px 0 var(--red)}
+.gw-banner-link picture,.gw-banner-link img{display:block;width:100%;height:auto}
+.gw-small{margin:10px 0 0;font-size:13.5px;line-height:1.4;color:var(--muted)}
+.gw-small a{font-weight:800;text-decoration:underline;text-underline-offset:2px;color:var(--text);display:inline-flex;align-items:center;min-height:32px}
+.gw-banner-text{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;background:var(--ink);color:#f4f1e6;border:3px solid var(--border);border-radius:12px;box-shadow:5px 5px 0 var(--red);padding:16px 18px}
+.gw-banner-text .gw-text{display:flex;flex-direction:column;gap:2px;flex:1 1 280px}
+.gw-banner-text strong{font:800 34px/1 var(--disp);letter-spacing:.03em;text-transform:uppercase;color:var(--lime)}
+.gw-banner-text .gw-text span{font-size:15.5px;color:#e4e0d2}
+.gw-banner-text .gw-small{flex:1 0 100%;margin:0;color:#d5d1c4}
+.gw-banner-text .gw-small a{color:var(--lime)}
+.gw-cta{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;justify-content:space-between;margin:28px 0 8px;padding:16px 18px;background:var(--haze);color:#fff;border:3px solid var(--border);border-radius:12px;box-shadow:5px 5px 0 var(--lime)}
+.gw-cta-text{display:flex;flex-direction:column;gap:3px;flex:1 1 260px}
+.gw-cta strong{font:800 28px/1 var(--disp);letter-spacing:.03em;text-transform:uppercase;color:#fff}
+.gw-cta span{font-size:15px;color:#f0ecff}
+.gw-cta small{font-size:13px;color:#e6e0ff}
+.column .gw-cta small a,.gw-cta small a{color:#fff;font-weight:800;text-decoration:underline;display:inline-flex;align-items:center;min-height:32px}
+.column .gw-cta .btn,.column .gw-cta .btn:hover,.gw-banner-text .btn,.gw-banner-text .btn:hover{background:var(--lime);color:var(--ink);text-decoration:none}
+/* In the front hero the banner sits after the lead story on phones and tablets, and spans both columns above them on wide screens. */
+.front-hero .gw-banner{margin:0}
+@media (min-width:1101px){.front-hero .gw-banner{grid-column:1/-1;grid-row:1}}
+@media (max-width:640px){
+  .gw-banner{margin:14px 0}
+  .gw-banner-link{box-shadow:4px 4px 0 var(--red)}
+  .gw-banner-text strong{font-size:28px}
+  .gw-banner-text .btn,.gw-cta .btn{width:100%;text-align:center}
+  .gw-cta strong{font-size:24px}
+}
+@media print{.gw-banner,.gw-cta{display:none!important}}
+

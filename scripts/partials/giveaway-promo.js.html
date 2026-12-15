@@ -1,0 +1,10 @@
+<script>
+(function(){
+  // The giveaway promo hides itself at its end time (content/giveaway-promo.json endsAt), even on pages built earlier.
+  var els = document.querySelectorAll("[data-promo-end]");
+  for (var i = 0; i < els.length; i++) {
+    var end = Date.parse(els[i].getAttribute("data-promo-end"));
+    if (!isNaN(end) && Date.now() > end) els[i].hidden = true;
+  }
+})();
+</script>
