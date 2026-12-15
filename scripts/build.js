@@ -3428,7 +3428,13 @@ function renderToc(toc) {
   // A ranked list ("1. Die Hard", "2. ...") already gets its numbers from the <ol>, so drop the typed numeral in the box.
   const numbered = toc.filter((item) => /^\d{1,2}\.\s+\S/.test(item.text)).length >= 3;
   const label = (item) => (numbered ? item.text.replace(/^\d{1,2}\.\s+/, "") : item.text);
-  return `<nav class="toc" aria-label="In this story"><p class="toc-h">In this story</p><ol>${toc.map((item) => `<li><a href="#${esc(item.id)}">${esc(label(item))}</a>${note(item)}</li>`).join("")}</ol></nav>`;
+  // Typed numerals keep their value (so a 10-to-1 countdown reads 10, 9 ... 1); a heading with no numeral, such as an extras section, goes unnumbered.
+  const liAttr = (item) => {
+    if (!numbered) return "";
+    const m = item.text.match(/^(\d{1,2})\.\s+\S/);
+    return m ? ` value="${m[1]}"` : ' class="toc-plain"';
+  };
+  return `<nav class="toc" aria-label="In this story"><p class="toc-h">In this story</p><ol>${toc.map((item) => `<li${liAttr(item)}><a href="#${esc(item.id)}">${esc(label(item))}</a>${note(item)}</li>`).join("")}</ol></nav>`;
 }
 
 function poolTokens(list) {
