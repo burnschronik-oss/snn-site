@@ -5236,7 +5236,7 @@ const STYLE_BANNED = [
   ["Put simply", /\b(put|stated|to put it) simply\b/i],
   ["In other words,", /\bin other words,/i],
   ["Stepping back,", /\bstepping back,/i],
-  ["Formulaic section heading (What to watch, How we got here, The California angle, What comes next)", /^\s*(what to watch( next| for)?|how we got here|the california angle\b.*|what comes next|what['’]s next|the takeaway)\s*$/i],
+  ["Formulaic section heading (What to watch, How we got here, The California angle, What comes next)", /^\s*(what to watch( next| for)?|how we got here|the (southern )?california angle\b.*|what comes next|what['’]s next|the takeaway)\s*$/i],
   ["landscape", /(?<!market )\blandscapes?\b/i],
   ["navigate", /\bnavigat(e|es|ed|ing)\b/i],
   ["unpack", /\bunpack(s|ed|ing)?\b/i],
