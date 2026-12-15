@@ -3425,7 +3425,10 @@ function withHeadingIds(blocks) {
 function renderToc(toc) {
   if (!toc.length) return "";
   const note = (item) => (item.glance ? `<span class="toc-note">${esc(item.glance)}</span>` : "");
-  return `<nav class="toc" aria-label="In this story"><p class="toc-h">In this story</p><ol>${toc.map((item) => `<li><a href="#${esc(item.id)}">${esc(item.text)}</a>${note(item)}</li>`).join("")}</ol></nav>`;
+  // A ranked list ("1. Die Hard", "2. ...") already gets its numbers from the <ol>, so drop the typed numeral in the box.
+  const numbered = toc.filter((item) => /^\d{1,2}\.\s+\S/.test(item.text)).length >= 3;
+  const label = (item) => (numbered ? item.text.replace(/^\d{1,2}\.\s+/, "") : item.text);
+  return `<nav class="toc" aria-label="In this story"><p class="toc-h">In this story</p><ol>${toc.map((item) => `<li><a href="#${esc(item.id)}">${esc(label(item))}</a>${note(item)}</li>`).join("")}</ol></nav>`;
 }
 
 function poolTokens(list) {
