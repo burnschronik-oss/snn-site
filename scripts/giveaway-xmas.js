@@ -14,9 +14,10 @@ const GA = {
   email: "tips@thestonerpost.com",
   entrySubject: "Christmas Giveaway Entry",
   winnerSubject: "Christmas Giveaway Winner List",
-  start: "[START DATE] at [START TIME] Pacific Time",
+  startDisplay: "@@START@@",
+  start: "@@START@@",
   close: "Thursday, December 24, 2026, at 11:59 p.m. Pacific Time",
-  checkTime: "[TIME]",
+  checkTime: "9:00 p.m.",
 };
 
 const NPN = "No purchase or payment of any kind is necessary to enter or win. A purchase or payment will not increase your chances of winning. Void where prohibited.";
@@ -45,7 +46,7 @@ const RULES = [
   ] },
   { h: "Prize", p: [
     "One (1) winner will receive one (1) prize pack.",
-    "One prize pack: Gallant Gravity Water Pipe (provided free by Gallant; ARV $59.99 (glass bowl version; confirm)), [brand] rolling papers ($__), filter tips ($__), [model] grinder ($__), The Stoner Post sticker pack ($__). Total ARV approx. $__. Prize provided free by Gallant; The Stoner Post was not paid for this giveaway.",
+    "One prize pack: Gallant Gravity Water Pipe, Glass Signature Edition (provided free by Gallant; ARV $59.99), Royal Queen Seeds papers, filter tips and grinder, Kanha holiday stickers and The Stoner Post stickers (combined ARV under $40). Total ARV under $100. Prize provided free by Gallant; The Stoner Post was not paid for this giveaway. Prize images are illustrations; actual items may vary in appearance.",
     "The prize pack includes no cannabis, THC, seeds or other controlled substance, and no lighter or fuel. Prize ships by private carrier with adult signature required to a verified address in an eligible state. Sponsor may substitute a prize of equal or greater value if the prize cannot lawfully be delivered to the winner.",
     "Sponsor pays shipping. The prize is not transferable, and no cash alternative is offered. The winner is solely responsible for any taxes.",
   ] },

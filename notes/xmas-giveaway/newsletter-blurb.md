@@ -11,7 +11,7 @@ Christmas Giveaway: win a Gallant Gravity prize pack
 
 ## Blurb (short)
 **Christmas Giveaway**
-Win a Gallant Gravity prize pack. Free to enter, 21+ in eligible states, no purchase necessary. One winner is drawn Dec. 28. Prize provided free by Gallant; The Stoner Post was not paid.
+Win Gallant Gravity, Royal Queen Seeds papers, filter tips and grinder, plus Kanha and Stoner Post stickers. Free to enter, 21+ in eligible states, no purchase necessary. One winner is drawn Dec. 28. Prize provided free by Gallant; The Stoner Post was not paid.
 
 [Enter at thestonerpost.com/giveaway](https://thestonerpost.com/giveaway/)
 

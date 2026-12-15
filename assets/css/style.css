@@ -1308,3 +1308,7 @@ html.tsp-js .cont.is-open .cont-actions{display:none}
 }
 @media print{.gw-banner,.gw-cta{display:none!important}}
 
+
+.giveaway-hero{margin:0 0 26px}
+.giveaway-hero img{display:block;width:100%;height:auto;border:3px solid var(--border);border-radius:12px;box-shadow:5px 5px 0 var(--shadow)}
+.giveaway-hero figcaption{font-size:13px;color:var(--muted);margin:8px 2px 0}

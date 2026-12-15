@@ -45,6 +45,12 @@ const BEACON = "<!-- Cloudflare Web Analytics --><script type='module' src='http
 const KIT_SIGNUP = `<script async data-uid="c23446c882" src="https://thestonerpost.kit.com/c23446c882/index.js"></script>`;
 const GIVEAWAY_KIT_SIGNUP = `<script async data-uid="f1bf8a9143" src="https://thestonerpost.kit.com/f1bf8a9143/index.js"></script>`;
 const XMAS = require("./giveaway-xmas.js");
+const GIVEAWAY_ART = {
+  hero1200: "images/giveaway/xmas-landing-hero-1200x630.webp",
+  hero600: "images/giveaway/xmas-landing-hero-600x315.webp",
+  og: "images/giveaway/xmas-landing-og-1200x630.jpg",
+  alt: "Christmas Giveaway art for The Stoner Post. A prize pack of Gallant Gravity, rolling papers, filter tips, a grinder and stickers sits among wrapped gifts and holiday lights. Illustration. Adults 21+.",
+};
 const ALLOWED_SCRIPTS = new Set([
   "https://static.cloudflareinsights.com/beacon.min.js",
   "https://thestonerpost.kit.com/c23446c882/index.js",
@@ -3946,7 +3952,7 @@ function renderPrivacy(prefix) {
     <h3>What we collect and who handles it</h3>
     <p>Newsletter: your email address, handled by Kit (kit.com). Photos, grows and review pitches: your name or credit, email, city, caption and any photo you attach, sent by our form to The Stoner Post's email inbox (processed by Cloudflare and our email provider). Visits: Cloudflare Web Analytics, which uses no cookies; and, after you confirm you are 21 or older, an X (X Corp.) advertising pixel that measures whether ads on X led you here. Like any web request, the pixel tells X your IP address and browser and device details, which pages you view on this site, and cookie or similar identifiers; X may match that to your X account and may use it for its own advertising and to improve its ad systems, under X's privacy policy. We do not sell your information for money. We send visit data to Cloudflare to count visits and to X to measure our advertising.</p>
     <h3>Giveaway entries</h3>
-    <p>Entering through the giveaway form collects your email address. By entering, you confirm you are 21 or older and a legal resident of an eligible state. The form is run by Kit (kit.com), and entering adds you to The Stoner Post newsletter. You can unsubscribe from any email and stay entered. If you enter by email instead, we receive the name, age, state and email address you send to <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a>. Email entries are not added to the newsletter. For the optional bonus entry, we check public X activity by hand. If you win, we ask to see a government photo ID so we can confirm your age and your shipping address. We look at it and do not keep a copy. We use all of this only to run the giveaway, pick and verify the winner and ship the prize. We do not sell it. Email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a> to see, correct or delete it.</p>
+    <p>Entering through the giveaway form collects your email address and your state. By entering, you confirm you are 21 or older and a legal resident of an eligible state. The form is run by Kit (kit.com), and entering adds you to The Stoner Post newsletter. You can unsubscribe from any email and stay entered. If you enter by email instead, we receive the name, age, state and email address you send to <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a>. Email entries are not added to the newsletter. For the optional bonus entry, we check public X activity by hand. If you win, we ask to see a government photo ID so we can confirm your age and your shipping address. We look at it and do not keep a copy. We use all of this only to run the giveaway, pick and verify the winner and ship the prize. We do not sell it. Email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a> to see, correct or delete it.</p>
     <h3>Visits</h3>
     <p>${VISIT_NOTE} The X (X Corp.) advertising pixel loads only after you pass the 21+ check, and not at all if your browser sends a Global Privacy Control or Do Not Track signal. It may set cookies or use similar identifiers, and X may collect information about your online activities over time and across different websites. Read <a href="https://x.com/en/privacy" rel="noopener" target="_blank">X's privacy policy</a>. The newsletter form is provided by Kit.</p>
     <h3>Photos and grows you send</h3>
@@ -3981,20 +3987,18 @@ function renderGiveaway(prefix) {
   return `<main id="top" class="wrap giveaway">
     <p class="kicker">Christmas Giveaway · Adults 21+ · Free to enter</p>
     <h1>The Stoner Post™ Christmas Giveaway</h1>
-    <p class="dek">One winner gets a prize pack with Gallant Gravity, rolling papers, filter tips, a grinder and a Stoner Post sticker pack. Free to enter, no purchase necessary, drawn December 28.</p>
+    <p class="dek">One winner gets a prize pack: Gallant Gravity, Royal Queen Seeds papers, filter tips and grinder, plus Kanha and Stoner Post stickers. Free to enter, no purchase necessary, drawn December 28.</p>
     <p class="giveaway-cta"><a class="btn" href="#enter">Enter free</a> <a class="btn alt" href="${rules}">Official Rules</a></p>
-    <figure class="giveaway-photo" aria-label="Prize photo placeholder">
-      <div class="giveaway-photo-slot"><p><strong>[PRIZE PHOTO]</strong></p><p>Placeholder. Sean's own photo of the prize pack goes here: a clean product shot on a plain background, nothing else in frame.</p></div>
-    </figure>
+    <figure class="giveaway-hero"><img src="${esc((prefix || "") + GIVEAWAY_ART.hero1200)}" srcset="${esc((prefix || "") + GIVEAWAY_ART.hero600)} 600w, ${esc((prefix || "") + GIVEAWAY_ART.hero1200)} 1200w" sizes="(max-width: 760px) 100vw, 720px" alt="${esc(GIVEAWAY_ART.alt)}" width="1200" height="630" fetchpriority="high" decoding="async"><figcaption>Prize images are illustrations; actual items may vary in appearance.</figcaption></figure>
     <div class="giveaway-progress" aria-label="Giveaway close">
       <p class="count">Help us reach 1,500 followers on X</p>
-      <p class="note">Either way, one winner will be drawn December 28. Entries close when @TheStonerPost on X reaches 1,500 followers or on December 24, 2026 at 11:59 p.m. Pacific Time, whichever comes first. Entries open on [START DATE].</p>
+      <p class="note">Either way, one winner will be drawn December 28. Entries close when @TheStonerPost on X reaches 1,500 followers or on December 24, 2026 at 11:59 p.m. Pacific Time, whichever comes first. Entries open on ${esc(XMAS.GA.startDisplay)}.</p>
     </div>
     <h2>The prize</h2>
     <div class="giveaway-prizes">
       <article>
         <h3>One prize pack</h3>
-        <p>Gallant Gravity. Prize provided free by Gallant; The Stoner Post was not paid. Also in the pack: [brand] rolling papers, filter tips, a [model] grinder and a Stoner Post sticker pack. Approximate retail values and every detail are in the <a href="${rules}">Official Rules</a>.</p>
+        <p>Gallant Gravity, Royal Queen Seeds papers, filter tips and grinder, plus Kanha and Stoner Post stickers. Prize provided free by Gallant; The Stoner Post was not paid. Approximate retail values and every detail are in the <a href="${rules}">Official Rules</a>.</p>
       </article>
     </div>
     <p>The prize pack includes no cannabis. It ships by private carrier with adult signature required, so the winner will need photo ID that shows they are 21 or older.</p>
@@ -4005,7 +4009,7 @@ function renderGiveaway(prefix) {
       <h2>Enter free</h2>
       <p>Free to enter. Entering adds you to The Stoner Post newsletter; you can unsubscribe anytime and stay entered. Don't want the newsletter? Email <a href="${esc(mailto)}">${esc(XMAS.GA.email)}</a> with 'Christmas Giveaway Entry' and your full name, age and state. Same odds for both ways to enter. The optional X bonus can add one extra entry.</p>
       ${GIVEAWAY_KIT_SIGNUP}
-      <p class="signup-note">By entering you confirm you are 21 or older and a legal resident of an eligible state. Check the email Kit sends you to confirm. <a href="${privacy}">See our Privacy page.</a></p>
+      <p class="signup-note">Enter your state on the form. By entering you confirm you are 21 or older and a legal resident of an eligible state. Check the email Kit sends you to confirm. <a href="${privacy}">See our Privacy page.</a></p>
     </aside>
     <h2>Optional bonus entry on X</h2>
     <p>Follow @TheStonerPost on X and repost the official giveaway post during the entry period for one extra entry. The bonus is optional, one per person, and we check it by hand. It is not needed to enter or win. Likes, tags and activity on other platforms earn nothing.</p>
@@ -4508,7 +4512,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   writeSection("editorial-policy", "The Stoner Post Editorial and Ethics Policy", "Independence, sourcing, free-product disclosure, the 21+ policy, no medical claims, and how The Stoner Post handles corrections.", renderEditorialPolicy(sectionPrefix));
   writeSection("privacy", "The Stoner Post Privacy", "How The Stoner Post handles visits, photo and grow submissions, the newsletter, giveaway entries, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
   writeSection("contact", "Contact The Stoner Post", "News tips and corrections go to tips@thestonerpost.com. Business inquiries go to sean@thestonerpost.com. Adults 21+.", renderContact(sectionPrefix));
-  writeSection("giveaway", "The Stoner Post Christmas Giveaway", "Free to enter, adults 21+ in eligible states. One winner, drawn December 28, 2026. Official Rules apply.", renderGiveaway(sectionPrefix));
+  writeSection("giveaway", "The Stoner Post Christmas Giveaway", "Free to enter, adults 21+ in eligible states. One winner, drawn December 28, 2026. Official Rules apply.", renderGiveaway(sectionPrefix), undefined, undefined, { url: ORIGIN + "/" + GIVEAWAY_ART.og, alt: GIVEAWAY_ART.alt, width: 1200, height: 630 });
   const giveawayRulesDir = path.join(outDir, "giveaway", "rules");
   fs.mkdirSync(giveawayRulesDir, { recursive: true });
   fs.writeFileSync(path.join(giveawayRulesDir, "index.html"), pageShell(
