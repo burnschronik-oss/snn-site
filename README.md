@@ -48,7 +48,7 @@ The site opens in dark mode. A Light / Dark control in the header stores the cho
 | --- | --- | --- |
 | `/` | Lead story, What You Need to Know Today, secondary row, Latest river, Local Vibe, Glass & Head Shop Deals, then Deals, Munchies, Food Day, Picks, Picture of the Week, Recipe, Strain, Grow, Lifestyle & Culture, and Pop Culture | `content/stories/` plus the latest edition's daily modules |
 | `/news/YYYY/MM/DD/slug/` | One story: headline, dek, summary, source, date, section, share, and NewsArticle data | `content/stories/YYYY-MM-DD-slug.json` |
-| `/news/` | Every story, newest first | `content/stories/` |
+| `/news/` | News only: federal and state policy, courts, business and science (`categoryClass` `fed`, `state`, `biz`, `sci`), newest first, plus News-section features from `content/culture/`. Pop Culture and Lifestyle & Culture stories are not listed here (Dec. 15, 2026) | `content/stories/` and `content/culture/` |
 | `/pop-culture/` | Stories tagged Pop Culture (`categoryClass` `pop`), newest first | `content/stories/` |
 | `/lifestyle/` | Redirects to `/culture/` (GitHub Pages has no server redirects, so this is a static redirect page) | built by `scripts/build.js` |
 | `/reviews/` and `/reviews/YYYY/MM/DD/slug/` | The Weekly Burn. No review is published until Sean signs off | `content/reviews/YYYY-MM-DD-slug.json` |
@@ -57,12 +57,32 @@ The site opens in dark mode. A Light / Dark control in the header stores the cho
 | `/local-vibe/` | Local Vibe (renamed from Local Events, Dec. 9, 2026): SoCal events in three sections, Cannabis Events, then Concerts, then More Local Vibe (soonest first within each); past events drop off at build time | `content/local-vibe.json` |
 | `/events/` | Redirects to `/local-vibe/` (static redirect stub) | built by `scripts/build.js` |
 | `/munchies/` | National Food Day and the munchies list | each edition's `foodDay` and `munchies` |
-| `/culture/` and `/culture/<slug>/` | Lifestyle & Culture: culture columns plus stories tagged `cult` or `life`, newest first. Column URLs stay `/culture/<slug>/` | `content/culture/YYYY-MM-DD-slug.json` and `content/stories/` |
+| `/culture/` and `/culture/<slug>/` | Lifestyle & Culture: pieces from `content/culture/` whose `categoryClass` is `cult` or `life`, plus stories tagged `cult` or `life`, newest first. Every long piece's URL is `/culture/<slug>/`, but a policy, business or science feature there lists in News and carries a News label and breadcrumb (see "Sections and categories") | `content/culture/YYYY-MM-DD-slug.json` and `content/stories/` |
 | `/grow/` and `/grow/<slug>/` | Grow Tips, newest first, plus Submit your grow | `content/grow/YYYY-MM-DD-slug.json` |
 | `/strains/` | Strain of the Month and each edition's Picks | `content/strain-of-the-month.json` and each edition's `picks` |
 | `/recipes/` | Infused Recipe of the Week, with the print button | `content/recipe-of-the-week.json` |
 | `/photos/` | Picture of the Week and Submit your shot | `content/picture-of-the-week.json` |
 | `/archive/` | Every edition, newest first. The nav link appears only when a second edition exists | the edition files |
+
+## Sections and categories
+
+Set Dec. 15, 2026, after Sean found policy stories labeled Lifestyle & Culture and listed in two sections, and a seed-genetics explainer filed under Lifestyle. Every piece has **one** home section, and its label has to match it. `checkSections()` in `scripts/build.js` runs on every build and `--self-test`, and `assertOneSection()` checks the built section pages. Either one fails the build when a piece is filed wrong.
+
+| Section | Page | What goes there | `categoryClass` | `category` label starts with |
+| --- | --- | --- | --- | --- |
+| News | `/news/` | Federal law, Congress, courts, DEA/FDA, state law and policy, legalization, enforcement, taxes, regulation, business, banking, sales data, science and research, and opinion (Our Take) on any of those | `fed` (federal, including federal courts), `state` (state law, state courts, state regulators), `biz`, `sci` | Anything that names the beat, such as `Federal law · Hemp`, `State policy · Texas`, `Courts · DEA`, `Business · Banking`, `Science · Youth`, `Opinion · Our Take · Hemp`. Never "Lifestyle" or "Culture" |
+| Lifestyle & Culture | `/culture/` | Actual culture and lifestyle: holidays and etiquette, gift guides, shopping at the counter, gear, apparel, munchies, games, events, columns about how people live with weed | `cult` or `life` | `Lifestyle & Culture` (for example `Lifestyle & Culture · Column`). Never a policy word (federal, state law, court, Congress, legalization, enforcement, regulation, DEA, FDA, politics, opinion) |
+| Pop Culture | `/pop-culture/` | Shows, movies, music, and on-the-record celebrity news (Snoop on Kimmel, Seth Rogen's brand). A celebrity who joins a governor's or Congress's policy push is a policy story, so it goes in News | `pop` | `Pop Culture` |
+| Grow | `/grow/` | Home growing, harvest, pests, genetics, breeding, seed-pack terms, cultivation how-tos | file goes in `content/grow/` | (folder decides it) |
+| Reviews | `/reviews/` | The Weekly Burn | file goes in `content/reviews/` | (folder decides it) |
+
+Rules:
+
+- A story in `content/stories/` gets its section from `categoryClass`. Its URL stays `/news/YYYY/MM/DD/slug/` whatever its section, but it lists only on its section page (plus the homepage, edition pages, feeds, search and topic hubs, which list everything).
+- A long piece in `content/culture/` must set `category` and `categoryClass` (the build fails without them). They decide its section, its chip, its breadcrumb and its NewsArticle `articleSection`. A policy feature such as the hemp ban pieces is `fed` with a `Federal law · Feature` label. It keeps its `/culture/<slug>/` URL and lists in News.
+- A long piece's summary story in `content/stories/` (the "stub" whose `link.href` is our own `/culture/` or `/grow/` URL) must carry exactly the same `category` and `categoryClass` as the full piece. The full piece is what lists on the section page.
+- A piece tagged with grow words (`grow`, `home grow`, `genetics`, `breeding`, `cultivation`, `seeds`, `harvest` and similar) can't sit in `content/culture/`. Put it in `content/grow/`. A piece in `content/culture/` tagged with policy words (`federal law`, `state law`, `courts`, `Congress`, `legalization`, `enforcement`, `regulations`, `DEA`, `FDA`, `rescheduling`, `our take`, `opinion`) must use a News class.
+- Moving a published piece to another folder changes its URL. Add the old URL to `REDIRECTS` in `scripts/build.js` (it writes a meta refresh, a JavaScript redirect and a canonical to the new URL), and fix any internal links. Done so far: `/culture/when-to-harvest-check-the-trichomes/` and `/culture/f1-f2-s1-breeding-terms-explained/` now redirect to `/grow/`.
 
 ## Daily workflow
 
@@ -125,7 +145,7 @@ Open `http://127.0.0.1:8080/` and `http://127.0.0.1:8080/editions/YYYY-MM-DD/`.
 | Field | What it is |
 | --- | --- |
 | `category` | Chip label, such as `Federal law · Hemp` |
-| `categoryClass` | One of `fed`, `state`, `biz`, `sci`, `cult`, `pop`, `life`. Use `pop` and the category `Pop Culture` for mainstream shows, movies, music, and on-the-record celebrity news (`/pop-culture/`). Use `cult` or `life` and the category `Lifestyle & Culture` for culture and lifestyle news — apparel, streetwear, gear, munchies, energy drinks, games, and events (`/culture/`). Long culture columns still go in `content/culture/`. |
+| `categoryClass` | One of `fed`, `state`, `biz`, `sci`, `cult`, `pop`, `life`. Use `pop` and the category `Pop Culture` for mainstream shows, movies, music, and on-the-record celebrity news (`/pop-culture/`). Use `cult` or `life` and a category starting `Lifestyle & Culture` for culture and lifestyle news, such as apparel, streetwear, gear, munchies, energy drinks, games, and events (`/culture/`). Policy, courts, business and science are always `fed`, `state`, `biz` or `sci`. See "Sections and categories". |
 | `source` | Publication name, shown in bold |
 | `published` | The rest of that byline, copied from the source. Issue 1 uses `Published Dec. 1, 2026` or, for the Glass House release, `Dec. 1, 2026` |
 | `headline` | Story title |
@@ -256,7 +276,7 @@ Deals wording elsewhere: because the glass module lists shops that are not DCC l
 
 "In this story" box (Sean, Dec. 15, 2026): longer stories, meaning the daily feature, opinion pieces, culture and grow columns and explainers, get the "In this story" box like the Dec. 14 hemp feature (`/culture/hemp-ban-who-pays/`). The box builds itself from the h2 headings. Give a one-line `glance` on the h2 blocks of the meatiest sections, not every section. Each glance is a plain fact from the story, 140 characters or less, with no AI phrasing.
 
-Long pieces live in `content/culture/YYYY-MM-DD-slug.json` and publish at `/culture/slug/`. The Lifestyle & Culture index is `/culture/`, and it also lists news stories tagged `cult` or `life`. Fields: `title`, `dek`, `byline`, `date`, `slug`, `tags`, `body` (paragraphs; a phrase in `[label](https://...)` becomes a link, and `*italics*` stay italics), and `sources` (`href` and `label`). `byline` must be exactly `The Stoner Post Culture Desk`. Do not invent a person's name.
+Long pieces live in `content/culture/YYYY-MM-DD-slug.json` and publish at `/culture/slug/`. Grow, genetics and breeding pieces go in `content/grow/` instead. The Lifestyle & Culture index is `/culture/`. It lists only the pieces whose `categoryClass` is `cult` or `life`, plus news stories tagged `cult` or `life`; policy, business and science features list in News (see "Sections and categories"). Fields: `title`, `dek`, `byline`, `date`, `slug`, `category`, `categoryClass`, `tags`, `body` (paragraphs; a phrase in `[label](https://...)` becomes a link, and `*italics*` stay italics), and `sources` (`href` and `label`). `byline` must be exactly `The Stoner Post Culture Desk`. Do not invent a person's name.
 
 A file whose name starts with `_`, or that sets `"publish": false`, is a draft. The default build skips it. `node scripts/build.js --drafts` includes drafts for a local look and is not what GitHub Actions runs. `content/culture/_2026-12-02-placeholder.json` is that draft. Copy it when you write the first real column, drop the underscore, and remove `publish` or set it to true.
 

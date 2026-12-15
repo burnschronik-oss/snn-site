@@ -75,6 +75,32 @@ const MONTHS = ["January", "February", "March", "April", "May", "June", "July", 
 const CATEGORIES = ["fed", "state", "biz", "sci", "cult", "pop", "life"];
 const CULTURE_LIFESTYLE_NAME = "Lifestyle & Culture";
 const CULTURE_LIFESTYLE_CLASSES = new Set(["cult", "life"]);
+// One home section per piece (Sean, Dec. 15, 2026: policy pieces were showing up in Lifestyle & Culture as well as News).
+// A story's or column's categoryClass decides its section: fed, state, biz and sci go to News; cult and life go to
+// Lifestyle & Culture; pop goes to Pop Culture. Grow columns live in Grow because of their folder. See "Sections and
+// categories" in README.md. checkSections() fails the build when a label and a section disagree.
+const NEWS_CLASSES = new Set(["fed", "state", "biz", "sci"]);
+const SECTIONS = {
+  news: { path: "/news/", name: "News" },
+  culture: { path: "/culture/", name: CULTURE_LIFESTYLE_NAME },
+  pop: { path: "/pop-culture/", name: "Pop Culture" },
+  grow: { path: "/grow/", name: "Grow" },
+  reviews: { path: "/reviews/", name: "Reviews" },
+};
+function sectionForClass(categoryClass) {
+  if (categoryClass === "pop") return "pop";
+  if (CULTURE_LIFESTYLE_CLASSES.has(categoryClass)) return "culture";
+  return "news";
+}
+function columnSection(article) {
+  return String(article.path).startsWith("/grow/") ? "grow" : sectionForClass(article.categoryClass);
+}
+// A news summary whose link points at our own full culture or grow piece (the "stub" a feature gets on /news/).
+function ownPiecePath(story) {
+  const href = story && story.link && story.link.href ? String(story.link.href) : "";
+  const m = /^https:\/\/thestonerpost\.com(\/(?:culture|grow)\/[^/]+\/)$/.exec(href);
+  return m ? m[1] : null;
+}
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 function fail(message) {
@@ -599,12 +625,17 @@ function isCultureLifestyleStory(story) {
 }
 
 function cultureLifestyleStories(stories) {
-  return stories.filter(isCultureLifestyleStory);
+  // A stub's full piece is listed itself, so the stub stays off the section page.
+  return stories.filter((story) => isCultureLifestyleStory(story) && !ownPiecePath(story));
+}
+
+function cultureSectionColumns(culture) {
+  return culture.filter((article) => columnSection(article) === "culture");
 }
 
 function latestCultureLifestyle(culture, stories) {
   const items = [];
-  for (const article of culture) {
+  for (const article of cultureSectionColumns(culture)) {
     items.push({ date: article.date, title: article.title, dek: article.dek });
   }
   for (const story of cultureLifestyleStories(stories)) {
@@ -997,7 +1028,7 @@ function loadColumns(folder, byline, includeDrafts) {
 }
 
 function validateColumn(article, fileName, where, byline, folder) {
-  only(article, ["publish", "title", "dek", "byline", "date", "slug", "tags", "body", "sources", "image"], where);
+  only(article, ["publish", "title", "dek", "byline", "date", "slug", "category", "categoryClass", "tags", "body", "sources", "image"], where);
   str(article, "title", where);
   str(article, "dek", where);
   if (article.byline !== byline && article.byline !== "T.S. Post" && article.byline !== "Sean") fail(`${where}.byline must be "${byline}", "T.S. Post" or "Sean"`);
@@ -1018,6 +1049,14 @@ function validateColumn(article, fileName, where, byline, folder) {
   if (!Array.isArray(article.sources)) fail(`${where}.sources must be an array`);
   article.sources.forEach((source, index) => validateColumnSource(source, `${where}.sources[${index}]`));
   if (article.image !== undefined) validateArticleImage(article.image, `${where}.image`);
+  const isDraft = fileName.startsWith("_") || article.publish === false;
+  if (folder === "culture" && !isDraft && (article.category === undefined || article.categoryClass === undefined)) {
+    fail(`${where} needs category and categoryClass; they decide its section (see "Sections and categories" in README.md)`);
+  }
+  if (article.category !== undefined || article.categoryClass !== undefined) {
+    str(article, "category", where);
+    if (!CATEGORIES.includes(article.categoryClass)) fail(`${where}.categoryClass must be one of ${CATEGORIES.join(", ")}`);
+  }
   article.path = `/${folder}/${slug}/`;
 }
 
@@ -2512,7 +2551,7 @@ function renderFrontRails(ctx) {
     </section>`);
   }
   const cols = [
-    ...culture.filter((a) => !shownSlugs.has(a.slug)).slice(0, 2).map((a) => ({ a, href: `${prefix || ""}culture/${a.slug}/`, label: CULTURE_LIFESTYLE_NAME, cls: "cult" })),
+    ...cultureSectionColumns(culture).filter((a) => !shownSlugs.has(a.slug)).slice(0, 2).map((a) => ({ a, href: `${prefix || ""}culture/${a.slug}/`, label: CULTURE_LIFESTYLE_NAME, cls: "cult" })),
     ...grow.slice(0, 1).map((a) => ({ a, href: `${prefix || ""}grow/${a.slug}/`, label: "Grow", cls: "sci" })),
   ].filter((x) => !String(x.a.slug).startsWith("_") && !shownSlugs.has(x.a.slug));
   if (cols.length) {
@@ -2952,15 +2991,18 @@ function pageShell(title, description, canonicalPath, prefix, body, showArchive,
 
 function renderColumnRiverItem(article, prefix) {
   const href = `${prefix || ""}${String(article.path).replace(/^\//, "")}`;
-  const isGrow = String(article.path).startsWith("/grow/");
-  const text = `<span class="cat${isGrow ? "" : " cult"}">${isGrow ? "Grow" : esc(CULTURE_LIFESTYLE_NAME)}</span><strong>${inline(article.title)}</strong><span class="river-dek">${inline(article.dek)}</span><span class="when">By ${esc(article.byline)} · <time datetime="${esc(article.date)}">${esc(formatLong(article.date))}</time></span>`;
+  const isGrow = columnSection(article) === "grow";
+  const chip = isGrow
+    ? '<span class="cat">Grow</span>'
+    : `<span class="cat ${esc(article.categoryClass || "cult")}">${esc(article.category || CULTURE_LIFESTYLE_NAME)}</span>`;
+  const text = `${chip}<strong>${inline(article.title)}</strong><span class="river-dek">${inline(article.dek)}</span><span class="when">By ${esc(article.byline)} · <time datetime="${esc(article.date)}">${esc(formatLong(article.date))}</time></span>`;
   const thumb = article.image ? renderThumb(article.image, prefix) : renderThumbPlaceholder(prefix);
   return `<a class="river-item has-thumb" href="${esc(href)}">${thumb}<span class="river-text">${text}</span></a>`;
 }
 
 function renderCultureLifestylePage(stories, culture, prefix) {
   const items = [
-    ...culture.map((article) => ({ date: article.date, html: renderColumnRiverItem(article, prefix) })),
+    ...cultureSectionColumns(culture).map((article) => ({ date: article.date, html: renderColumnRiverItem(article, prefix) })),
     ...cultureLifestyleStories(stories).map((story) => ({ date: story.updated || story.date, html: renderRiverItem(story, prefix) })),
   ].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
   const list = items.length
@@ -3134,9 +3176,16 @@ function renderPopCulturePage(stories, prefix) {
   return `<main id="top" class="wrap"><section class="sec" id="pop-culture"><div class="sec-h"><h2>Pop Culture</h2><p>Cannabis in mainstream shows, movies, music, and celebrity news. Newest first. Sources linked. No stills.</p></div></section>${shareLink(prefix, "/pop-culture/", "The Stoner Post Pop Culture")}<section class="river" aria-label="Pop Culture stories">${list}</section></main>`;
 }
 
-function renderNewsPage(stories, prefix) {
-  const list = stories.map((story) => renderRiverItem(story, prefix)).join("\n");
-  return `<main id="top" class="wrap"><section class="sec" id="news"><div class="sec-h"><h2>News</h2><p>Every story, newest first. Older pieces stay on this page.</p></div></section>${shareLink(prefix, "/news/", "The Stoner Post News")}<section class="river" aria-label="All stories">${list}</section></main>`;
+function renderNewsPage(stories, prefix, culture = []) {
+  // News lists policy, courts, business and science only. Pop Culture and Lifestyle & Culture pieces list in their own
+  // sections (Dec. 15, 2026). A news-section feature with no stub story is listed here directly.
+  const stubbed = new Set(stories.map(ownPiecePath).filter(Boolean));
+  const items = [
+    ...stories.filter((story) => NEWS_CLASSES.has(story.categoryClass)).map((story, i) => ({ date: story.date, i, html: renderRiverItem(story, prefix) })),
+    ...culture.filter((article) => columnSection(article) === "news" && !stubbed.has(article.path)).map((article) => ({ date: article.date, i: -1, html: renderColumnRiverItem(article, prefix) })),
+  ].sort((a, b) => (a.date !== b.date ? (a.date < b.date ? 1 : -1) : a.i - b.i));
+  const list = items.map((item) => item.html).join("\n");
+  return `<main id="top" class="wrap"><section class="sec" id="news"><div class="sec-h"><h2>News</h2><p>Federal and state policy, courts, business and science, newest first. Older pieces stay on this page.</p></div></section>${shareLink(prefix, "/news/", "The Stoner Post News")}<section class="river" aria-label="All stories">${list}</section></main>`;
 }
 
 function renderDealsPage(editions, prefix) {
@@ -3172,7 +3221,7 @@ function renderArticle(article, prefix) {
     : "";
   const tags = article.tags.map((tag) => `<span>${esc(tag)}</span>`).join(" ");
   return `<main id="top" class="wrap">${renderProgressBar()}${withGameRail(`<article class="column">
-    ${renderBreadcrumbs(articleTrail(kind, article.title), prefix)}
+    ${renderBreadcrumbs(articleTrail(kind, article.title, article.categoryClass), prefix)}
     <p class="week"><time datetime="${esc(article.date)}">${esc(formatLong(article.date))}</time></p>
     <h1>${esc(article.title)}</h1>
     <p class="dek">${esc(article.dek)}</p>
@@ -3306,7 +3355,10 @@ function renderMetaRow(words, extra = "") {
 
 function articleTrail(kind, title, categoryClass) {
   let section = ["/news/", "News"];
-  if (kind === "culture") section = ["/culture/", CULTURE_LIFESTYLE_NAME];
+  if (kind === "culture") {
+    const home = SECTIONS[sectionForClass(categoryClass || "cult")];
+    section = [home.path, home.name];
+  }
   else if (kind === "grow") section = ["/grow/", "Grow"];
   else if (kind === "review") section = ["/reviews/", "Reviews"];
   else if (categoryClass === "pop") section = ["/pop-culture/", "Pop Culture"];
@@ -3390,7 +3442,7 @@ function buildPool({ stories = [], culture = [], grow = [], reviews = [] }) {
     for (const article of list) {
       pool.push({
         kind, ref: article, path: article.path, title: plain(article.title), dek: plain(article.dek || ""), date: article.date,
-        image: article.image, label: kind === "grow" ? "Grow" : CULTURE_LIFESTYLE_NAME, tokens: poolTokens(article.tags || []),
+        image: article.image, label: kind === "grow" ? "Grow" : String(article.category || CULTURE_LIFESTYLE_NAME).split("·")[0].trim(), tokens: poolTokens(article.tags || []),
       });
     }
   }
@@ -3641,10 +3693,10 @@ function columnArticleLd(article) {
       author: article.byline,
       image: article.image,
       words: wordCount(`${article.title} ${article.dek} ${blocksText(article.body)}`),
-      section: article.path.startsWith("/grow/") ? "Grow" : CULTURE_LIFESTYLE_NAME,
+      section: SECTIONS[columnSection(article)].name,
       keywords: article.tags,
     }),
-  }) + breadcrumbLd(articleTrail(article.path.startsWith("/grow/") ? "grow" : "culture", article.title), article.path);
+  }) + breadcrumbLd(articleTrail(article.path.startsWith("/grow/") ? "grow" : "culture", article.title, article.categoryClass), article.path);
 }
 
 function renderAbout(prefix) {
@@ -4215,7 +4267,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   };
   const catalog = stories.length ? stories : editionStories(latest, []);
   const leadLine = (catalog[0] && catalog[0].headline) || latest.topStories.lead.headline;
-  writeSection("news", "The Stoner Post News", clip("Cannabis and hemp news for adults 21+ from The Stoner Post: federal and state policy, business, science and culture, newest first, with sources linked."), renderNewsPage(catalog, sectionPrefix));
+  writeSection("news", "The Stoner Post News", clip("Cannabis and hemp news for adults 21+ from The Stoner Post: federal and state policy, courts, business and science, newest first, with sources linked."), renderNewsPage(catalog, sectionPrefix, culture));
   const popStories = catalog.filter((story) => story.categoryClass === "pop");
   writeSection("pop-culture", "The Stoner Post Pop Culture", popStories[0] ? clip(popStories[0].dek) : "Cannabis in mainstream shows, movies, music, and celebrity news.", renderPopCulturePage(catalog, sectionPrefix));
   const mergedLatest = latestCultureLifestyle(culture, catalog);
@@ -4440,6 +4492,84 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
 
   assertOutput(outDir, editions, potw, { stories, reviews, culture, grow });
   return outDir;
+}
+
+// Each piece lists on exactly one section page, and it is the right one (Sean, Dec. 15, 2026). The homepage, the
+// edition pages, the feeds, search and topic hubs are "all" lists and aren't counted.
+function assertOneSection(outDir, { stories = [], reviews = [], culture = [], grow = [] }) {
+  const pages = { news: "news", culture: "culture", pop: "pop-culture", grow: "grow", reviews: "reviews" };
+  const hrefsOn = {};
+  for (const [key, dir] of Object.entries(pages)) {
+    const html = fs.readFileSync(path.join(outDir, dir, "index.html"), "utf8");
+    const set = new Set();
+    for (const m of html.matchAll(/class="river-item[^"]*" href="([^"]+)"/g)) set.add("/" + m[1].replace(/^(\.\.\/)+/, ""));
+    hrefsOn[key] = set;
+  }
+  const pieces = [];
+  const stubFor = new Map();
+  for (const story of stories) {
+    const own = ownPiecePath(story);
+    if (own) stubFor.set(own, story.path || storyPath(story));
+    else pieces.push({ paths: [story.path || storyPath(story)], want: sectionForClass(story.categoryClass), name: story.slug });
+  }
+  for (const article of [...culture, ...grow]) {
+    pieces.push({ paths: [article.path, stubFor.get(article.path)].filter(Boolean), want: columnSection(article), name: article.slug });
+  }
+  for (const review of reviews) pieces.push({ paths: [review.path], want: "reviews", name: review.slug });
+  for (const piece of pieces) {
+    const on = Object.keys(pages).filter((key) => piece.paths.some((p) => hrefsOn[key].has(p)));
+    if (on.length !== 1 || on[0] !== piece.want) {
+      fail(`${piece.name} lists on [${on.join(", ") || "no section"}]; it belongs on ${SECTIONS[piece.want].path} only`);
+    }
+  }
+}
+
+// Labels must match sections (Sean, Dec. 15, 2026). Pure, so the self-test can feed it bad data.
+const POLICY_LABEL_RE = /\b(federal|state (law|policy|legalization|courts?)|courts?|congress|senate|legaliz\w*|enforcement|regulation|DEA|FDA|politics|opinion)\b/i;
+const POLICY_TAGS = new Set(["federal law", "state law", "courts", "congress", "legalization", "enforcement", "regulations", "dea", "fda", "rescheduling", "politics", "our take", "opinion"]);
+const GROW_TAGS = new Set(["grow", "grow tips", "home grow", "homegrow", "growing", "indoor growing", "genetics", "breeding", "cultivation", "seeds", "harvest"]);
+function sectionProblems({ stories = [], culture = [], grow = [] }) {
+  const problems = [];
+  const label = (where, category, categoryClass) => {
+    const cat = String(category || "");
+    if (CULTURE_LIFESTYLE_CLASSES.has(categoryClass)) {
+      if (!cat.startsWith(CULTURE_LIFESTYLE_NAME)) problems.push(`${where}: categoryClass "${categoryClass}" needs a category starting "${CULTURE_LIFESTYLE_NAME}"`);
+      if (POLICY_LABEL_RE.test(cat)) problems.push(`${where}: a policy label ("${cat}") can't be filed in Lifestyle & Culture; use fed or state`);
+    } else if (categoryClass === "pop") {
+      if (!cat.startsWith("Pop Culture")) problems.push(`${where}: categoryClass "pop" needs a category starting "Pop Culture"`);
+      if (POLICY_LABEL_RE.test(cat)) problems.push(`${where}: a policy label ("${cat}") can't be filed in Pop Culture`);
+    } else {
+      if (/\b(lifestyle|culture)\b/i.test(cat)) problems.push(`${where}: News categoryClass "${categoryClass}" can't carry a Lifestyle or Culture label ("${cat}")`);
+      if (categoryClass === "fed" && /^state\b/i.test(cat)) problems.push(`${where}: a "State" label needs categoryClass "state", not "fed"`);
+      if (categoryClass === "state" && /^federal\b/i.test(cat)) problems.push(`${where}: a "Federal" label needs categoryClass "fed", not "state"`);
+    }
+  };
+  for (const story of stories) label(`content/stories/${story.date}-${story.slug}.json`, story.category, story.categoryClass);
+  for (const article of culture) {
+    const where = `content/culture/${article.date}-${article.slug}.json`;
+    label(where, article.category, article.categoryClass);
+    const tags = (article.tags || []).map((tag) => String(tag).toLowerCase());
+    const growTag = tags.find((tag) => GROW_TAGS.has(tag));
+    if (growTag) problems.push(`${where}: tagged "${growTag}", so it belongs in content/grow/ (add a redirect in REDIRECTS when you move a published piece)`);
+    const policyTag = tags.find((tag) => POLICY_TAGS.has(tag));
+    if (policyTag && columnSection(article) !== "news") problems.push(`${where}: tagged "${policyTag}" but filed as ${article.category}; policy pieces are News (fed or state)`);
+  }
+  const columns = new Map([...culture, ...grow].map((article) => [article.path, article]));
+  for (const story of stories) {
+    const own = ownPiecePath(story);
+    if (!own) continue;
+    const piece = columns.get(own);
+    if (!piece) { problems.push(`content/stories/${story.date}-${story.slug}.json links to ${own}, which isn't a published piece`); continue; }
+    if (piece.categoryClass !== undefined && (piece.category !== story.category || piece.categoryClass !== story.categoryClass)) {
+      problems.push(`content/stories/${story.date}-${story.slug}.json is labeled "${story.category}" (${story.categoryClass}) but its full piece is "${piece.category}" (${piece.categoryClass}); make them match`);
+    }
+  }
+  return problems;
+}
+
+function checkSections(data) {
+  const problems = sectionProblems(data);
+  if (problems.length) fail(`Section and category check failed:\n  ${problems.join("\n  ")}`);
 }
 
 function assertOutput(outDir, editions, potw, { stories = [], reviews = [], culture = [], grow = [] } = {}) {
@@ -4681,9 +4811,9 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (fs.existsSync(hhcPage) && !fs.readFileSync(hhcPage, "utf8").includes("(cropped)")) fail("CC BY-SA photo credit is missing (cropped)");
   const hempPage = path.join(outDir, "news", "2026", "12", "02", "hemp-deadline", "index.html");
   if (fs.existsSync(hempPage) && fs.readFileSync(hempPage, "utf8").includes("Public domain (cropped)")) fail("Public-domain photo credit should not say (cropped)");
-  if (newsHtml.includes("<em>On <em>Jimmy Kimmel")) fail("News river is nesting em tags around italic deks");
-  if (!newsHtml.includes('class="river-dek"') || !newsHtml.includes("On <em>Jimmy Kimmel Live</em>, Snoop")) fail("Snoop dek should keep inline italics in one river-dek");
   const popPage = fs.readFileSync(path.join(outDir, "pop-culture", "index.html"), "utf8");
+  if (popPage.includes("<em>On <em>Jimmy Kimmel")) fail("Pop Culture river is nesting em tags around italic deks");
+  if (stories.some((story) => story.slug === "snoop-kimmel") && (!popPage.includes('class="river-dek"') || !popPage.includes("On <em>Jimmy Kimmel Live</em>, Snoop"))) fail("Snoop dek should keep inline italics in one river-dek");
   for (const name of ["Seth Rogen", "The Gentlemen", "Harold", "Halima"]) {
     if (!popPage.includes(name)) fail(`Pop Culture page is missing ${name}`);
   }
@@ -4695,7 +4825,8 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   const culturePage = fs.readFileSync(path.join(outDir, "culture", "index.html"), "utf8");
   if (!culturePage.includes("Lifestyle &amp; Culture")) fail("Lifestyle & Culture page is missing its heading");
   if (!culturePage.includes("Cousin Walk")) fail("Lifestyle & Culture page is missing the culture column");
-  if (!culturePage.includes("Snoop Dogg")) fail("Lifestyle & Culture page is missing the Culture story");
+  if (culture.some((a) => a.slug === "top-gifts-for-stoners") && !culturePage.includes("Top Gifts for Stoners")) fail("Lifestyle & Culture page is missing the gift guide");
+  assertOneSection(outDir, { stories, reviews, culture, grow });
   const lifestyle = fs.readFileSync(path.join(outDir, "lifestyle", "index.html"), "utf8");
   if (!lifestyle.includes(`rel="canonical" href="${ORIGIN}/culture/"`)) fail("Lifestyle redirect is missing the /culture/ canonical");
   if (!lifestyle.includes('http-equiv="refresh"') || !lifestyle.includes("../culture/")) fail("Lifestyle redirect is missing the meta refresh");
@@ -4918,6 +5049,18 @@ function houseStyleSelfTest() {
 }
 
 function selfTest(editions, potw, strain, recipe, culture, grow, stories, reviews = []) {
+  // Section check (Dec. 15, 2026): a policy story labeled Lifestyle & Culture, a grow piece filed under culture, and a
+  // stub whose label disagrees with its full piece must all fail; the real content must pass.
+  if (sectionProblems({ stories, culture, grow }).length) fail("self-test: the real content fails the section check");
+  const badCult = { date: "2026-12-10", slug: "x", category: "Lifestyle & Culture · Federal law", categoryClass: "cult" };
+  if (!sectionProblems({ stories: [badCult] }).some((p) => p.includes("policy label"))) fail("self-test: a federal-law story labeled Lifestyle & Culture passed the section check");
+  const badFed = { date: "2026-12-10", slug: "y", category: "Lifestyle · Feature", categoryClass: "fed" };
+  if (!sectionProblems({ stories: [badFed] }).length) fail("self-test: a fed story with a Lifestyle label passed the section check");
+  const growInCulture = { date: "2026-12-10", slug: "z", path: "/culture/z/", category: "Lifestyle & Culture · Feature", categoryClass: "cult", tags: ["genetics"] };
+  if (!sectionProblems({ culture: [growInCulture] }).some((p) => p.includes("content/grow/"))) fail("self-test: a genetics piece filed under culture passed the section check");
+  const piece = { date: "2026-12-10", slug: "w", path: "/culture/w/", category: "Federal law · Feature", categoryClass: "fed", tags: [] };
+  const stub = { date: "2026-12-10", slug: "w", category: "Lifestyle & Culture · Feature", categoryClass: "cult", link: { href: "https://thestonerpost.com/culture/w/" } };
+  if (!sectionProblems({ stories: [stub], culture: [piece] }).some((p) => p.includes("make them match"))) fail("self-test: a stub labeled differently from its full piece passed the section check");
   // The fixture is issue 1 (2026-12-02); later editions must not replace it.
   const base = editions.find((e) => e.date === "2026-12-02") || editions[editions.length - 1];
   const copy = JSON.parse(JSON.stringify(base));
@@ -4971,6 +5114,14 @@ function selfTest(editions, potw, strain, recipe, culture, grow, stories, review
 // cannot send server 301s. No noindex: the self-test forbids noindex on every page, and Google treats a refresh of
 // 0 seconds plus a canonical to the new URL as a permanent redirect.
 const REDIRECTS = [
+  {
+    // Sean, Dec. 15, 2026: the seed-pack explainer is a grow piece, not Lifestyle & Culture.
+    from: "/culture/f1-f2-s1-breeding-terms-explained/",
+    to: "/grow/f1-f2-s1-breeding-terms-explained/",
+    title: "F1, F2, S1, BX: The Letters on a Seed Pack, Decoded · The Stoner Post Grow",
+    label: "This article",
+    section: "Grow",
+  },
   {
     from: "/culture/when-to-harvest-check-the-trichomes/",
     to: "/grow/when-to-harvest-check-the-trichomes/",
@@ -5145,6 +5296,7 @@ async function main() {
   const grow = loadColumns("grow", "The Stoner Post Grow Desk", includeDrafts);
   const stories = loadStories();
   const reviews = loadReviews(includeDrafts);
+  checkSections({ stories, culture, grow });
   if (process.argv.includes("--self-test")) {
     selfTest(editions, potw, strain, recipe, culture, grow, stories, reviews);
     return;
