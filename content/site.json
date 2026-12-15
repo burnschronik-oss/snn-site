@@ -41,6 +41,12 @@
     "image": "images/articles/gift-guide-tree.webp",
     "imageAlt": "A Christmas tree made of cannabis-shaped leaves, strung with warm white lights and topped with a glowing round ornament with a leaf silhouette, with wrapped presents around its base in a cozy living room.",
     "expires": "2027-01-02",
-    "sliderStories": 3
+    "sliderStories": 3,
+    "sliderSecond": {
+      "url": "/culture/top-10-christmas-stoner-movies/",
+      "story": "culture/2026-12-15-top-10-christmas-stoner-movies.json",
+      "kicker": "Pop Culture",
+      "expires": "2026-12-27"
+    }
   }
 }
