@@ -1,0 +1,37 @@
+{
+  "slug": "hemp-ban-who-enforces-it",
+  "position": 1,
+  "lead": true,
+  "category": "Federal law · Feature",
+  "categoryClass": "fed",
+  "source": "The Stoner Post",
+  "published": "Feature, Dec. 15, 2026",
+  "headline": "The Hemp Ban Is on the Books. Who's Going to Enforce It?",
+  "dek": "The DEA says banned hemp THC gets treated like any other Schedule I drug. Hemp lawyers say a judge's ruling ties the government's hands, and several states say they'll keep their own hemp rules.",
+  "body": "Most hemp-derived THC products became federally illegal on Dec. 11. Four days later, nobody agrees on who enforces the ban or when.\n\nWe lined up what the DEA and FDA told The Washington Times, what the hemp industry's lawyers say a Texas judge's order means, and why Georgia, Texas, Kentucky and Oregon say they'll keep running their own hemp programs.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/hemp-ban-who-enforces-it/",
+    "label": "Read the full feature →"
+  },
+  "also": {
+    "href": "https://www.marijuanamoment.net/dea-says-federal-hemp-thc-ban-creates-no-separate-inspection-or-enforcement-framework-as-questions-linger-over-crackdown/",
+    "label": "Marijuana Moment on the DEA statement",
+    "prefix": "source:"
+  },
+  "image": {
+    "image": "images/articles/photos/last-call-for-the-corner-store-high-hero.webp",
+    "og": "images/articles/photos/last-call-for-the-corner-store-high-og.jpg",
+    "alt": "A small-town convenience store and gas pump lit up at night, with a car parked out front.",
+    "caption": "A convenience store and gas station in Walpole, N.H., at night (file photo; not a store mentioned in this feature).",
+    "credit": {
+      "author": "MarkBuckawicki",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Convenient_store_gas_station.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "date": "2026-12-15"
+}

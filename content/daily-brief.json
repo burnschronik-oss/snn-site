@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "title": "What You Need to Know Today",
   "intro": "The day's biggest US cannabis news in one line each. Sources linked.",
   "items": [
     {
-      "text": "The Hemp Hangover: Who Pays for the Federal THC Ban",
-      "url": "https://www.denvergazette.com/?p=578948",
-      "source": "Denver Gazette",
-      "ours": "https://thestonerpost.com/news/2026/12/14/hemp-ban-who-pays/",
-      "tag": "Federal"
-    },
-    {
-      "text": "White Girl from Pop's Weed: Frosty to Look At, Quiet to Smell, Fairly Priced",
-      "url": "https://thestonerpost.com/reviews/2026/12/13/pops-weed-white-girl/",
-      "source": "The Weekly Burn",
-      "ours": "https://thestonerpost.com/reviews/2026/12/13/pops-weed-white-girl/",
-      "tag": "Review"
-    },
-    {
-      "text": "Newsom Says National Legalization \"Has to Be\" on His Agenda if He Wins the White House",
-      "url": "https://www.marijuanamoment.net/newsom-pledges-to-legalize-marijuana-nationally-if-elected-president-crediting-snoop-dogg-with-normalizing-cannabis-culture/",
+      "text": "The Hemp Ban Is on the Books. Who's Going to Enforce It?",
+      "url": "https://www.marijuanamoment.net/dea-says-federal-hemp-thc-ban-creates-no-separate-inspection-or-enforcement-framework-as-questions-linger-over-crackdown/",
       "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/13/newsom-pledges-national-legalization/",
+      "ours": "https://thestonerpost.com/culture/hemp-ban-who-enforces-it/",
       "tag": "Federal"
     },
     {
-      "text": "Appeals Court Gives the DEA Until Tuesday Noon to Answer the Medical Marijuana Supply-Chain Challenge",
-      "url": "https://themarijuanaherald.com/2026/12/u-s-appeals-court-orders-dea-to-respond-by-tuesday-to-emergency-motion-in-medical-marijuana-supply-chain-lawsuit/",
-      "source": "The Marijuana Herald",
-      "ours": "https://thestonerpost.com/news/2026/12/13/dc-circuit-orders-dea-response-supply-chain/",
+      "text": "Justice Department Tells Appeals Court Not to Fast-Track the Medical Marijuana Supply-Chain Case",
+      "url": "https://www.marijuanamoment.net/feds-urge-court-to-reject-medical-marijuana-companies-request-to-fast-track-lawsuit-on-dea-supply-chain-rules/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/15/doj-opposes-expediting-supply-chain-case/",
       "tag": "Courts"
     },
     {
-      "text": "States Collected $884 Million in Marijuana Excise Taxes Last Quarter. California's Share Slipped.",
-      "url": "https://themarijuanaherald.com/2026/12/states-884-million-2026/",
+      "text": "More Than 5,000 Medical Marijuana Registration Applications Are Still Waiting on the DEA",
+      "url": "https://themarijuanaherald.com/2026/12/over-5000-medical-marijuana-registration-applications-remain-pending-with-dea-including-roughly-95-of-manufacturer-and-distributor-applications/",
       "source": "The Marijuana Herald",
-      "ours": "https://thestonerpost.com/news/2026/12/13/states-marijuana-excise-taxes-q3-2026/",
-      "tag": "Business"
+      "ours": "https://thestonerpost.com/news/2026/12/15/dea-5000-medical-marijuana-applications-pending/",
+      "tag": "Federal"
     },
     {
-      "text": "Pennsylvania's Most Vocal GOP Legalization Backer Is Bringing His Bill Back",
-      "url": "https://www.marijuanamoment.net/pennsylvania-gop-senator-says-theres-greater-willingness-to-legalize-marijuana-now-that-democrats-have-a-majority/",
+      "text": "North Carolina's Cannabis Council Backs Legalization Sold Through State-Run Stores",
+      "url": "https://www.marijuanamoment.net/north-carolina-governors-cannabis-council-approves-final-legalization-recommendations-including-state-run-stores/",
       "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/13/pennsylvania-laughlin-legalization-bill-return/",
+      "ours": "https://thestonerpost.com/news/2026/12/15/north-carolina-council-state-run-cannabis-stores/",
+      "tag": "State"
+    },
+    {
+      "text": "New York Governor Signs Law Targeting \"Inversion\" of Illicit Weed Into the Legal Market",
+      "url": "https://www.marijuanamoment.net/new-york-governor-signs-bill-cracking-down-on-cannabis-inversion-of-illicit-products-into-legal-market/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/15/new-york-signs-cannabis-inversion-law/",
+      "tag": "State"
+    },
+    {
+      "text": "Georgia Says It Will Keep Enforcing Its Own Hemp Rules, Not the Federal Ban",
+      "url": "https://themarijuanaherald.com/2026/12/georgia-department-of-agriculture-announces-it-will-not-enforce-federal-hemp-ban-will-continue-enforcing-state-law/",
+      "source": "The Marijuana Herald",
+      "ours": "https://thestonerpost.com/news/2026/12/15/georgia-keeps-state-hemp-rules/",
       "tag": "State"
     }
   ]
