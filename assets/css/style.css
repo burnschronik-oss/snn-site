@@ -1238,3 +1238,41 @@ html.tsp-js .cont.is-open .cont-actions{display:none}
 .cont-sources{margin-top:8px}
 @media (prefers-reduced-motion:reduce){.keep-btn{transition:none}}
 @media print{html.tsp-js .cont .cont-rest{max-height:none!important;-webkit-mask-image:none!important;mask-image:none!important}.cont-actions{display:none!important}html.tsp-js .cont .cont-sources{display:block!important}}
+
+/* ---------- Christmas giveaway (preview) ---------- */
+.giveaway{max-width:760px;padding-top:12px;padding-bottom:40px}
+.giveaway .kicker{font:800 15px/1.2 var(--disp);letter-spacing:.12em;text-transform:uppercase;color:var(--red-text);margin:8px 0 0}
+.giveaway h1{font:800 clamp(38px,7vw,68px)/0.95 var(--disp);letter-spacing:.01em;margin:8px 0 12px;text-transform:uppercase}
+.giveaway .dek{font-size:20px;margin:0 0 22px}
+.giveaway h2{font:800 32px/1.05 var(--disp);text-transform:uppercase;letter-spacing:.02em;margin:28px 0 10px}
+.giveaway-cta{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 22px}
+.giveaway-cta .btn{display:inline-block;text-decoration:none;text-align:center}
+.giveaway-photo{margin:0 0 26px}
+.giveaway-photo-slot{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:260px;padding:20px;background:var(--card-warm);border:3px dashed var(--border);border-radius:12px;color:var(--muted)}
+.giveaway-photo-slot p{margin:4px 0;max-width:34em}
+.giveaway-progress{background:var(--card);border:3px solid var(--border);border-radius:12px;box-shadow:5px 5px 0 var(--shadow);padding:16px 18px;margin:0 0 28px}
+.giveaway-progress .count{font:800 28px/1.05 var(--disp);text-transform:uppercase;letter-spacing:.03em;margin:0 0 10px}
+.giveaway-progress .note{font-size:14.5px;color:var(--muted);margin:0}
+.giveaway-prizes{display:grid;gap:12px;margin:0 0 12px}
+.giveaway-prizes article{background:var(--card);border:3px solid var(--border);border-radius:12px;padding:16px 18px;box-shadow:4px 4px 0 var(--shadow)}
+.giveaway-prizes h3{font:800 22px/1.05 var(--disp);text-transform:uppercase;letter-spacing:.04em;margin:0 0 8px;color:var(--red-text)}
+.giveaway-prizes p{margin:0}
+.giveaway .signup{margin-top:20px}
+.giveaway .signup h2{margin:0 0 8px}
+.giveaway .signup-note{margin-top:16px}
+.giveaway #enter{scroll-margin-top:230px}
+.giveaway .npn{font-weight:800;letter-spacing:.02em;text-transform:uppercase;color:var(--red-text);font-size:15px}
+.giveaway .fineprint{font-size:13.5px;color:var(--muted);margin:18px 0 0}
+.giveaway-rules{max-width:760px;padding-top:8px;padding-bottom:48px}
+.giveaway-rules h1{font:800 clamp(36px,5vw,58px)/0.95 var(--disp);margin:8px 0 10px;text-transform:uppercase;letter-spacing:.02em}
+.giveaway-rules h2{font:800 26px/1.1 var(--disp);margin:28px 0 8px;text-transform:uppercase;letter-spacing:.02em}
+.giveaway-rules .lede{font-size:18px}
+.giveaway-rules .rules-npn{font:800 clamp(20px,3vw,28px)/1.2 var(--disp);text-transform:uppercase;color:var(--red-text);letter-spacing:.03em;margin:18px 0}
+.giveaway-rules .rules-back{margin:0 0 4px;font:800 15px/1.2 var(--disp);letter-spacing:.08em;text-transform:uppercase}
+.giveaway-rules .rules-back:last-of-type{margin:26px 0 8px}
+@media (max-width:520px){
+  .giveaway .kicker{font-size:13px;letter-spacing:.08em}
+  .giveaway-cta .btn{flex:1 1 100%}
+  .giveaway-progress .count{font-size:24px}
+  .giveaway-photo-slot{min-height:200px}
+}
