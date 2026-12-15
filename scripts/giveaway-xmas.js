@@ -14,8 +14,8 @@ const GA = {
   email: "tips@thestonerpost.com",
   entrySubject: "Christmas Giveaway Entry",
   winnerSubject: "Christmas Giveaway Winner List",
-  startDisplay: "@@START@@",
-  start: "@@START@@",
+  startDisplay: "December 15, 2026 at 2:00 p.m. Pacific Time",
+  start: "December 15, 2026 at 2:00 p.m. Pacific Time",
   close: "Thursday, December 24, 2026, at 11:59 p.m. Pacific Time",
   checkTime: "9:00 p.m.",
 };
