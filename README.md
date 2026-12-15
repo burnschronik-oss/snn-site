@@ -246,6 +246,8 @@ Other short colon lead-ins left as they are because they aren't rhetorical label
 
 **Banned stock phrases:** "It's worth noting", "It's important to note", "delve", "dive in" / "dive into", "let's unpack", "navigate the (complex) landscape", "in today's fast-paced", "in a world where", "ever-evolving", "game-changer", "a testament to", "tapestry" / "rich tapestry", "plays a pivotal role", "underscores the importance", "at the end of the day", "in conclusion", "only time will tell", "buckle up", "stay tuned".
 
+**Added Dec. 15, 2026** (Sean: "Fix all of this and all ai slop on the site"), all enforced by the lint: "Why this matters" / "Why that matters", "In short,", "Put simply", "In other words,", "Stepping back,", "House rules first" (with or without a colon), "landscape" (a proper name like "Cannabis Market Landscape" is fine), "navigate", "unpack", "pivotal", "underscores", "crucial", "robust", "seamless", "elevate", "whether you're", "in today's world". Formulaic stock section headings are banned too: "What to watch", "What to watch next", "How we got here", "The California angle", "What comes next", "What's next". Write a heading that says what the section is about instead ("Comments close Dec. 24", "California's bigger DEA problem").
+
 **Structure to avoid:**
 - "It's not just X, it's Y" and "not only X but also Y" constructions.
 - Tidy three-item lists everywhere.

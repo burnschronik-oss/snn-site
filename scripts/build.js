@@ -5033,6 +5033,12 @@ function houseStyleSelfTest() {
       write("2026-12-10-label.json", { date: "2026-12-10", body: `${label} The paragraph opens with it.` });
       expect(`a paragraph-starting label '${label}'`, true, label.replace(/:$/, ""));
     }
+    write("2026-12-10-watch.json", { date: "2026-12-10", body: [{ type: "h2", html: "What to watch next" }] });
+    expect("a formulaic 'What to watch next' heading", true, "Formulaic section heading");
+    write("2026-12-10-why.json", { date: "2026-12-10", body: [{ type: "h2", html: "Why this matters in California right now" }] });
+    expect("a 'Why this matters' heading", true, "Why this matters");
+    write("2026-12-10-ri.json", { date: "2026-12-10", body: "Rhode Island's \"Cannabis Market Landscape\" dashboard went live." });
+    expect("the Rhode Island dashboard's proper name", false);
     write("2026-12-10-midlabel.json", { date: "2026-12-10", body: "Readers keep asking our read: nobody knows yet, and the big picture: still forming." });
     expect("the same words used mid-sentence, not as a label", false);
     // Colon lead-in labels are banned anywhere in body copy (Dec. 9, 2026, 1:42 PM PT).
@@ -5183,7 +5189,7 @@ const STYLE_BANNED = [
   ["The short version: / Short version:", /\b(the )?short version\s*:/i],
   ["Quick note for the record:", /\bquick note for the record\s*:/i],
   ["One wrinkle:", /(^|[\s>"”(])one wrinkle\s*:/i],
-  ["House rules first:", /\bhouse rules first\s*:/i],
+  ["House rules first:", /\bhouse rules first\b/i],
   ["Our math:", /(^|[\s>"”(])our math\s*:/i],
   ["What survives:", /\bwhat survives\s*:/i],
   ["The twist:", /\bthe twist\s*:/i],
@@ -5223,6 +5229,25 @@ const STYLE_BANNED = [
   ["stay tuned", /\bstay tuned\b/i],
   ["It's not just X, it's Y", /\bnot just\b[^.!?\n]{0,120}?,\s*(it['’]s|it is|they['’]re|they are)\b/i],
   ["not only X but also Y", /\bnot only\b[^.!?\n]{0,120}?\bbut (also\b)?/i],
+  // Added Dec. 15, 2026 (Sean: "Fix all of this and all ai slop on the site"). Recurring tells found in the sweep, plus the
+  // stock words Sean's list names. A proper name such as Rhode Island's "Cannabis Market Landscape" dashboard is allowed.
+  ["Why this matters", /\bwhy (this|that) matters\b/i],
+  ["In short,", /\bin short,/i],
+  ["Put simply", /\b(put|stated|to put it) simply\b/i],
+  ["In other words,", /\bin other words,/i],
+  ["Stepping back,", /\bstepping back,/i],
+  ["Formulaic section heading (What to watch, How we got here, The California angle, What comes next)", /^\s*(what to watch( next| for)?|how we got here|the california angle\b.*|what comes next|what['’]s next|the takeaway)\s*$/i],
+  ["landscape", /(?<!market )\blandscapes?\b/i],
+  ["navigate", /\bnavigat(e|es|ed|ing)\b/i],
+  ["unpack", /\bunpack(s|ed|ing)?\b/i],
+  ["pivotal", /\bpivotal\b/i],
+  ["underscores", /\bunderscor(es|ed|ing)\b/i],
+  ["crucial", /\bcrucial(ly)?\b/i],
+  ["robust", /\brobust\b/i],
+  ["seamless", /\bseamless(ly)?\b/i],
+  ["elevate", /\belevat(e|es|ed|ing)\b/i],
+  ["whether you're X or Y", /\bwhether you['’]re\b/i],
+  ["in today's world", /\bin today['’]s world\b/i],
 ];
 const STYLE_EM_DASH_LIMIT = 1;
 
