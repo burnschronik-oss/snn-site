@@ -11,14 +11,14 @@ Christmas Giveaway: win a Gallant Gravity prize pack
 
 ## Blurb (short)
 **Christmas Giveaway**
-Win a Gallant Gravity prize pack. Free to enter, 21+ in eligible states, no purchase necessary. One winner is drawn Dec. 28.
+Win a Gallant Gravity prize pack. Free to enter, 21+ in eligible states, no purchase necessary. One winner is drawn Dec. 28. Prize provided free by Gallant; The Stoner Post was not paid.
 
 [Enter at thestonerpost.com/giveaway](https://thestonerpost.com/giveaway/)
 
 Entries close Dec. 24 at 11:59 PM PT, or sooner if @TheStonerPost hits 1,500 followers on X. Following @TheStonerPost on X and reposting the giveaway post earns one extra entry. It is optional. [Official rules](https://thestonerpost.com/giveaway/rules/)
 
 ## Blurb (one line, for a footer or P.S.)
-Christmas Giveaway: win a Gallant Gravity prize pack. Free to enter, 21+ in eligible states. [Enter here](https://thestonerpost.com/giveaway/)
+Christmas Giveaway: win a Gallant Gravity prize pack. Free to enter, 21+ in eligible states. Prize provided free by Gallant; The Stoner Post was not paid. [Enter here](https://thestonerpost.com/giveaway/)
 
 ## Check before sending
 - The /giveaway/ and /giveaway/rules/ pages are live (Marketing's branch is not merged yet).

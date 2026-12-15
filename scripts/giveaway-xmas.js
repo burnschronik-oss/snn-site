@@ -38,14 +38,14 @@ const RULES = [
     "The Unlock only decides when the Entry Period ends. It does not decide who may enter, and the prize will be awarded whether or not the Unlock is reached. Sponsor checks the public follower count on the @TheStonerPost X profile once a day at " + GA.checkTime + " Pacific Time. Sponsor's records of the count and the closing time are final. Sponsor will post the actual closing date and time on the giveaway page within 24 hours after the Entry Period ends.",
   ] },
   { h: "How to Enter", p: [
-    "(a) Complete the entry form at <a href=\"{{PAGE}}\">{{PAGE}}</a>; entering adds you to The Stoner Post newsletter, and you may unsubscribe at any time and remain entered; or (b) email <a href=\"mailto:tips@thestonerpost.com?subject=Christmas%20Giveaway%20Entry\">tips@thestonerpost.com</a> with the subject “Christmas Giveaway Entry” and your full name, age and state; this entry does not subscribe you. Limit one entry per person via (a) or (b).",
+    "(a) Complete the entry form at <a href=\"{{PAGE}}\">{{PAGE}}</a> and click the confirmation link in the email Kit sends you. Entering adds you to The Stoner Post newsletter, and you may unsubscribe at any time and remain entered. A form entry is complete only when it is confirmed. Existing subscribers must also submit the form and confirm. By submitting the form you confirm that you are 21 or older and a legal resident of an eligible state; or (b) email <a href=\"mailto:tips@thestonerpost.com?subject=Christmas%20Giveaway%20Entry\">tips@thestonerpost.com</a> with the subject “Christmas Giveaway Entry” and your full name, age and state of residence; this entry does not subscribe you. Limit one entry per person via (a) or (b). Both methods have the same chance of winning, except that an optional X bonus entry can add one more entry (Section 5).",
   ] },
   { h: "Optional Bonus Entry", p: [
     "Entrants who follow @TheStonerPost on X and repost the official giveaway post during the Entry Period receive one (1) additional entry, limit one bonus entry per person. The bonus is not required to enter or win. Sponsor will verify bonus actions by hand before awarding. No entries are awarded for likes, tags, or activity on Instagram, Facebook or any other platform. Persons using more than one X account, or more than one email address, will be disqualified.",
   ] },
   { h: "Prize", p: [
     "One (1) winner will receive one (1) prize pack.",
-    "One prize pack: Gallant Gravity Water Pipe (provided free by Gallant; ARV $59.99), [brand] rolling papers ($__), filter tips ($__), [model] grinder ($__), The Stoner Post sticker pack ($__). Total ARV approx. $__. Prize provided free by Gallant; The Stoner Post was not paid for this giveaway.",
+    "One prize pack: Gallant Gravity Water Pipe (provided free by Gallant; ARV $59.99 (glass bowl version; confirm)), [brand] rolling papers ($__), filter tips ($__), [model] grinder ($__), The Stoner Post sticker pack ($__). Total ARV approx. $__. Prize provided free by Gallant; The Stoner Post was not paid for this giveaway.",
     "The prize pack includes no cannabis, THC, seeds or other controlled substance, and no lighter or fuel. Prize ships by private carrier with adult signature required to a verified address in an eligible state. Sponsor may substitute a prize of equal or greater value if the prize cannot lawfully be delivered to the winner.",
     "Sponsor pays shipping. The prize is not transferable, and no cash alternative is offered. The winner is solely responsible for any taxes.",
   ] },
@@ -105,7 +105,9 @@ function rulesMarkdown(meta = {}) {
   return out.join("\n");
 }
 
-module.exports = { URL_PAGE, ELIGIBLE_STATES, ELIGIBLE_LIST, GA, NPN, RULES, X_POST, stripHtml, rulesMarkdown };
+const X_POST_REPLY = "Prize provided free by Gallant; The Stoner Post was not paid.";
+
+module.exports = { X_POST_REPLY, URL_PAGE, ELIGIBLE_STATES, ELIGIBLE_LIST, GA, NPN, RULES, X_POST, stripHtml, rulesMarkdown };
 
 if (require.main === module) {
   const fs = require("fs");
