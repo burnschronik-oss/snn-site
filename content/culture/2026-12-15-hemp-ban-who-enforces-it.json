@@ -76,17 +76,10 @@
     }
   ],
   "image": {
-    "image": "images/articles/photos/last-call-for-the-corner-store-high-hero.webp",
-    "og": "images/articles/photos/last-call-for-the-corner-store-high-og.jpg",
-    "alt": "A small-town convenience store and gas pump lit up at night, with a car parked out front.",
-    "caption": "A convenience store and gas station in Walpole, N.H., at night (file photo; not a store mentioned in this feature).",
-    "credit": {
-      "author": "MarkBuckawicki",
-      "source": "Wikimedia Commons",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Convenient_store_gas_station.jpg",
-      "license": "CC0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    },
+    "image": "images/articles/hemp-ban-who-enforces-it-hero-v2.webp",
+    "og": "images/articles/hemp-ban-who-enforces-it-og-v2.jpg",
+    "alt": "A photo-style image of a young hemp plant with long, narrow, saw-toothed leaflets on a dark purple background, with one leaflet yellowing, behind a bold red prohibition circle and slash.",
+    "caption": "Illustration: The Stoner Post.",
     "width": 1600,
     "height": 900
   }
