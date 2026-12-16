@@ -1317,14 +1317,13 @@
     {
       "article": "content/culture/2026-12-15-top-10-christmas-stoner-movies.json",
       "slug": "top-10-christmas-stoner-movies",
-      "file": "assets/images/articles/photos/top-10-christmas-stoner-movies-hero.webp",
-      "commonsFile": "File:Fox Plaza (Los Angeles, Century CIty) August 2024.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fox_Plaza_(Los_Angeles,_Century_CIty)_August_2024.JPG",
-      "author": "Alexis Doine",
-      "license": "CC0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "originalDimensions": "2536x2592",
-      "checked": "2026-12-15"
+      "file": "assets/images/articles/photos/xmas-stoner-movies-hero.webp",
+      "author": "The Stoner Post",
+      "license": "Original AI-generated illustration by The Stoner Post",
+      "hostedDimensions": "1600x900",
+      "checked": "2026-12-15",
+      "kind": "AI-generated holiday movie-night illustration, approved by Sean Dec. 15, 2026 (replaces the CC0 Fox Plaza hero, which stays in the repo and is still used, with its Alexis Doine / Wikimedia Commons CC0 credit, on the Die Hard entry)",
+      "alsoUsedBy": "og: assets/images/articles/photos/xmas-stoner-movies-og.jpg; thumb: assets/images/articles/photos/xmas-stoner-movies-thumb.webp"
     }
   ]
 }
