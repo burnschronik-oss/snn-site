@@ -3900,7 +3900,7 @@ function renderStoryArticle(story, prefix, all = []) {
       <span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span>
       <h1>${inline(story.headline)}</h1>
       <p class="dek">${inline(story.dek)}</p>
-      <p class="byline">By T.S. Post · ${esc(story.published)}${updated}</p>
+      <p class="byline">By ${esc(storyCardByline(story))} · ${esc(story.published)}${updated}</p>
       ${renderMetaRow(words, renderTopicChips(href, prefix))}
     </header>
     ${hero}
