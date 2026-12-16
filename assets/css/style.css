@@ -1269,6 +1269,7 @@ html.tsp-js .cont.is-open .cont-actions{display:none}
 .giveaway-rules h2{font:800 26px/1.1 var(--disp);margin:28px 0 8px;text-transform:uppercase;letter-spacing:.02em}
 .giveaway-rules .lede{font-size:18px}
 .giveaway-rules .rules-npn{font:800 clamp(20px,3vw,28px)/1.2 var(--disp);text-transform:uppercase;color:var(--red-text);letter-spacing:.03em;margin:18px 0}
+.giveaway-change,.rules-change{background:var(--card);border:3px solid var(--border);border-left:8px solid var(--red-text);border-radius:10px;padding:12px 16px;margin:0 0 20px;font-size:15.5px}
 .giveaway-rules .rules-back{margin:0 0 4px;font:800 15px/1.2 var(--disp);letter-spacing:.08em;text-transform:uppercase}
 .giveaway-rules .rules-back:last-of-type{margin:26px 0 8px}
 @media (max-width:520px){

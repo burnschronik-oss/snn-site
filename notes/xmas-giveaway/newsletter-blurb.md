@@ -15,7 +15,7 @@ Win Gallant Gravity, Royal Queen Seeds papers, filter tips and grinder, plus Kan
 
 [Enter at thestonerpost.com/giveaway](https://thestonerpost.com/giveaway/)
 
-Entries close Dec. 24 at 11:59 PM PT, or sooner if @TheStonerPost hits 1,500 followers on X. Following @TheStonerPost on X and reposting the giveaway post earns one extra entry. It is optional. [Official rules](https://thestonerpost.com/giveaway/rules/)
+Entries close Dec. 24 at 11:59 PM PT, or sooner if @TheStonerPost hits 1,500 followers on X. Following @TheStonerPost on X and reposting the giveaway post earns one extra entry. Optional bonus entries are explained in the rules. [Official rules](https://thestonerpost.com/giveaway/rules/)
 
 ## Blurb (one line, for a footer or P.S.)
 Christmas Giveaway: win a Gallant Gravity prize pack. Free to enter, 21+ in eligible states. Prize provided free by Gallant; The Stoner Post was not paid. [Enter here](https://thestonerpost.com/giveaway/)

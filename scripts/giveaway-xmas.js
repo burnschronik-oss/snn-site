@@ -20,6 +20,8 @@ const GA = {
   checkTime: "9:00 p.m.",
 };
 
+const CHANGE_NOTE = "<strong>Rules updated Dec. 15, 2026, [TIME] p.m. PT:</strong> Added an optional Reply Bonus (Section 5A): one extra entry for entrants on X who follow @TheStonerPost, like our pinned giveaway post, and reply to it with the exact words “The Stoner Post rules! #giveaway”, tagging three friends who are 21 or older. Entrants who enter by email can claim the same bonus with one free email to tips@thestonerpost.com, no X account needed. Everyone who has already entered can claim it too, until the giveaway closes. The most any person can have is three entries. Updated Sections 4, 5, 9, 10 and 12 to match. The prize, eligibility, closing time (Dec. 24, 11:59 p.m. PT, or earlier if @TheStonerPost reaches 1,500 followers) and the Dec. 28 drawing are unchanged. Free to enter, no purchase necessary.";
+
 const NPN = "No purchase or payment of any kind is necessary to enter or win. A purchase or payment will not increase your chances of winning. Void where prohibited.";
 
 // Rules sections: h = heading, p = array of paragraphs (HTML). {{PAGE}} becomes the giveaway page URL.
@@ -39,10 +41,21 @@ const RULES = [
     "The Unlock only decides when the Entry Period ends. It does not decide who may enter, and the prize will be awarded whether or not the Unlock is reached. Sponsor checks the public follower count on the @TheStonerPost X profile once a day at " + GA.checkTime + " Pacific Time. Sponsor's records of the count and the closing time are final. Sponsor will post the actual closing date and time on the giveaway page within 24 hours after the Entry Period ends.",
   ] },
   { h: "How to Enter", p: [
-    "(a) Complete the entry form at <a href=\"{{PAGE}}\">{{PAGE}}</a> and click the confirmation link in the email Kit sends you. Entering adds you to The Stoner Post newsletter, and you may unsubscribe at any time and remain entered. A form entry is complete only when it is confirmed. Existing subscribers must also submit the form and confirm. By submitting the form you confirm that you are 21 or older and a legal resident of an eligible state; or (b) email <a href=\"mailto:tips@thestonerpost.com?subject=Christmas%20Giveaway%20Entry\">tips@thestonerpost.com</a> with the subject “Christmas Giveaway Entry” and your full name, age and state of residence; this entry does not subscribe you. Limit one entry per person via (a) or (b). Both methods have the same chance of winning, except that an optional X bonus entry can add one more entry (Section 5).",
+    "(a) Complete the entry form at <a href=\"{{PAGE}}\">{{PAGE}}</a> and click the confirmation link in the email Kit sends you. Entering adds you to The Stoner Post newsletter, and you may unsubscribe at any time and remain entered. A form entry is complete only when it is confirmed. Existing subscribers must also submit the form and confirm. By submitting the form you confirm that you are 21 or older and a legal resident of an eligible state; or (b) email <a href=\"mailto:tips@thestonerpost.com?subject=Christmas%20Giveaway%20Entry\">tips@thestonerpost.com</a> with the subject “Christmas Giveaway Entry” and your full name, age and state of residence; this entry does not subscribe you. Limit one base entry per person via (a) or (b). Both methods have the same chance of winning. Each entrant may also earn up to two (2) optional bonus entries, one under Section 5 and one under Section 5A, for a maximum of three (3) entries per person.",
   ] },
-  { h: "Optional Bonus Entry", p: [
-    "Entrants who follow @TheStonerPost on X and repost the official giveaway post during the Entry Period receive one (1) additional entry, limit one bonus entry per person. The bonus is not required to enter or win. Sponsor will verify bonus actions by hand before awarding. No entries are awarded for likes, tags, or activity on Instagram, Facebook or any other platform. Persons using more than one X account, or more than one email address, will be disqualified.",
+  { n: "5", h: "Optional Bonus Entry: Follow and Repost", p: [
+    "Entrants who follow @TheStonerPost on X and repost the official giveaway post during the Entry Period receive one (1) additional entry, limit one bonus entry per person. The bonus is not required to enter or win. Sponsor will verify bonus actions by hand before awarding. Except for the Reply Bonus in Section 5A, no entries are awarded for likes, tags, or activity on X or any other platform. No entries are awarded for any activity on Instagram or Facebook. Persons using more than one X account, or more than one email address, will be disqualified.",
+  ] },
+  { n: "5A", h: "Optional Reply Bonus Entry", p: [
+    "Added December 15, 2026 at [TIME] p.m. Pacific Time.",
+    "<strong>(a) What it is.</strong> Each eligible entrant may earn one (1) additional entry (the “Reply Bonus”). It is free and optional, and is not needed to enter or win. It is available to everyone who entered under Section 4, including entrants who entered before this Section was added. The Reply Bonus is available until the Entry Period ends.",
+    "<strong>(b) How to earn it on X.</strong> Using one X account, do all of the following during the Entry Period: (1) follow @TheStonerPost; (2) like the official giveaway post, which is the post pinned to the top of the @TheStonerPost profile; (3) reply publicly to that post with the exact words “The Stoner Post rules! #giveaway” (you may add your own words); and (4) in that reply, tag three (3) friends who are 21 or older. Tag people only, not businesses or brands, and do not tag anyone you know to be under 21. The required phrase in step (3) is set by Sponsor.",
+    "<strong>(c) Matching your reply to your entry.</strong> Give Sponsor your X handle, either in the optional “X handle” field on the entry form or by emailing <a href=\"mailto:tips@thestonerpost.com?subject=Christmas%20Giveaway%20Bonus\">tips@thestonerpost.com</a> with the subject “Christmas Giveaway Bonus” from the email address you used to enter, with your X handle in the message. Actions you took before this Section was added count if they are still in place when Sponsor checks, and you give your handle before the Entry Period ends. The follow that counts for Section 5 also counts here.",
+    "<strong>(d) Email method, no X account needed.</strong> If you entered by email under Section 4(b), you may instead claim the Reply Bonus by emailing <a href=\"mailto:tips@thestonerpost.com?subject=Christmas%20Giveaway%20Bonus\">tips@thestonerpost.com</a> from the email address you used to enter, with the subject “Christmas Giveaway Bonus” and the words “The Stoner Post rules!” (you may add your own words). No X account, follow, like or tag is required for this method.",
+    "<strong>(e) Limits.</strong> One (1) Reply Bonus per person, however it is claimed. Extra replies, extra tags and repeat posts earn nothing more. Persons using more than one X account, or more than one email address, will be disqualified. The maximum for any person is three (3) entries (Sections 4, 5 and 5A).",
+    "<strong>(f) Verification.</strong> Sponsor checks the follow, like and reply by hand. The follow, like and reply must still be in place when Sponsor checks and when the drawing is held. Sponsor cannot count a reply it cannot see, such as one from a protected account, a deleted reply, or one that X filters from view. If you think your reply was missed, email <a href=\"mailto:tips@thestonerpost.com\">tips@thestonerpost.com</a> with a link to it before the Entry Period ends. Replies that are abusive, unlawful, spam, or about selling cannabis or any other illegal activity do not count.",
+    "<strong>(g) Tagged friends.</strong> A tagged friend receives no entry, prize or promise of any kind from Sponsor and does not need to do anything. Sponsor will not contact, follow, add to a list, or save or use the handles of tagged people. Sponsor will not repost, quote or feature entrants' replies.",
+    "<strong>(h) Platform.</strong> The Reply Bonus is on X only. No entries are awarded for activity on Instagram or Facebook. This Sweepstakes is not sponsored, endorsed or administered by, or associated with, X.",
   ] },
   { h: "Prize", p: [
     "One (1) winner will receive one (1) prize pack.",
@@ -59,16 +72,16 @@ const RULES = [
     "The prize ships within seven (7) days after the winner is verified. Prize ships by private carrier with adult signature required to a verified address in an eligible state. Delivery dates depend on the carrier and are not guaranteed.",
   ] },
   { h: "Odds", p: [
-    "Odds of winning depend on the number of eligible entries received. Entrants who claim the bonus have two entries.",
+    "Odds of winning depend on the number of eligible entries received. Each entrant has one (1) base entry. An entrant may earn one (1) bonus entry under Section 5 and one (1) bonus entry under Section 5A, so the most any person can have is three (3) entries. Both entry methods in Section 4 have the same chance of winning. Bonus entries add to the total number of entries in the drawing and so affect everyone's odds.",
   ] },
   { h: "Privacy", p: [
-    "Sponsor collects your email address, and for entry by email your name, age and state, to run the Sweepstakes. Entering through the form adds you to The Stoner Post newsletter, which is sent through Kit. Entering by email does not. For the bonus entry, Sponsor looks at public X activity by hand. See <a href=\"https://thestonerpost.com/privacy/\">thestonerpost.com/privacy</a> and <a href=\"https://kit.com/privacy\" rel=\"noopener\" target=\"_blank\">Kit's privacy policy</a>. Sponsor does not sell entrants' personal information.",
+    "Sponsor collects your email address and state through the entry form, and, if you choose to add it, your X handle. For entry by email, Sponsor collects your name, age and state. Entering through the form adds you to The Stoner Post newsletter, which is sent through Kit. Entering by email does not. For the bonus entries, Sponsor looks at public X activity by hand and uses your X handle only to match it to your entry. Sponsor does not collect or use the handles of people you tag. See <a href=\"https://thestonerpost.com/privacy/\">thestonerpost.com/privacy</a> and <a href=\"https://kit.com/privacy\" rel=\"noopener\" target=\"_blank\">Kit's privacy policy</a>. Sponsor does not sell entrants' personal information.",
   ] },
   { h: "Publicity", p: [
     "Sponsor will use a winner's name, likeness, city, state or social media handle in connection with the Sweepstakes only with the winner's separate written consent. Consent is not a condition of winning.",
   ] },
   { h: "General Conditions and Release", p: [
-    "By entering, each entrant agrees to these Official Rules and to Sponsor's decisions, which are final. Sponsor may disqualify anyone who tampers with the entry process or breaks these rules. If fraud or a technical failure affects the Sweepstakes, Sponsor may modify or end it, and will award the prize by random drawing from eligible entries received up to that point if it can do so fairly.",
+    "By entering, each entrant agrees to these Official Rules and to Sponsor's decisions, which are final. Sponsor may disqualify anyone who tampers with the entry process or breaks these rules. Sponsor may add optional ways to earn entries, or make other changes that do not reduce any entrant's entries or chances, by posting a dated notice on the Official Rules page and at <a href=\"{{PAGE}}\">{{PAGE}}</a>. Sponsor will not shorten the Entry Period, change the prize, or remove entries already earned, except as stated in this Section for fraud or technical failure. If fraud or a technical failure affects the Sweepstakes, Sponsor may modify or end it, and will award the prize by random drawing from eligible entries received up to that point if it can do so fairly.",
     "To the fullest extent permitted by law, entrants release Sponsor, The Stoner Post, X, Instagram, Facebook, Meta and Kit from claims arising out of the Sweepstakes or any prize. This does not waive claims that cannot be waived under applicable law.",
   ] },
   { h: "Winner List", p: [
@@ -95,10 +108,12 @@ function rulesMarkdown(meta = {}) {
   out.push("");
   out.push(meta.header || "");
   out.push("");
+  out.push(stripHtml(CHANGE_NOTE).replace("[TIME]", meta.time || "[TIME]"));
+  out.push("");
   out.push("**" + NPN.toUpperCase() + "**");
   out.push("");
   RULES.forEach((s, i) => {
-    out.push("## " + (i + 1) + ". " + s.h);
+    out.push("## " + (s.n || String(i >= 6 ? i : i + 1)) + ". " + s.h);
     out.push("");
     for (const p of s.p) out.push(stripHtml(p).replaceAll("{{PAGE}}", URL_PAGE), "");
   });
@@ -108,7 +123,7 @@ function rulesMarkdown(meta = {}) {
 
 const X_POST_REPLY = "Prize provided free by Gallant; The Stoner Post was not paid.";
 
-module.exports = { X_POST_REPLY, URL_PAGE, ELIGIBLE_STATES, ELIGIBLE_LIST, GA, NPN, RULES, X_POST, stripHtml, rulesMarkdown };
+module.exports = { CHANGE_NOTE, X_POST_REPLY, URL_PAGE, ELIGIBLE_STATES, ELIGIBLE_LIST, GA, NPN, RULES, X_POST, stripHtml, rulesMarkdown };
 
 if (require.main === module) {
   const fs = require("fs");
