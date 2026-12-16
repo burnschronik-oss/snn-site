@@ -3970,6 +3970,7 @@ function renderAbout(prefix) {
       <li>Every story links its real source. We summarize and link. We never copy articles.</li>
       <li>Cannabis deals come from licensed California retailers only. Glass and head shop deals list accessories only, from legal storefronts, and are not cannabis sales. Each one shows the date we checked it and the expiry.</li>
       <li>No sales. No medical claims. Adults 21 and older only.</li>
+      <li>New articles are bylined Hunter S. Post. Pieces published before Dec. 16, 2026 keep the T.S. Post byline, and pieces Sean writes are bylined Sean.</li>
       <li>Corrections are made openly. Email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a>.</li>
     </ul>
     <p>Read the full <a href="${esc((prefix || "") + "editorial-policy/")}">Editorial and Ethics Policy</a>. Event organizers and PR teams: see the <a href="${esc((prefix || "") + "media-kit/")}">Press Kit</a>.</p>
@@ -5041,6 +5042,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!home.includes('"@type":"WebSite"') && !home.includes('"@type": "WebSite"')) fail("Homepage is missing WebSite JSON-LD");
   if (!home.includes("application/rss+xml")) fail("Homepage is missing the feed link");
   const about = fs.readFileSync(path.join(outDir, "about", "index.html"), "utf8");
+  if (!about.includes("New articles are bylined Hunter S. Post")) fail("About page is missing the Hunter S. Post byline line");
   if (!about.includes("No medical claims")) fail("About page is missing the medical-claims rule");
   if (!about.includes("On the ground")) fail("About page is missing the live-events section");
   const mediaKit = fs.readFileSync(path.join(outDir, "media-kit", "index.html"), "utf8");
