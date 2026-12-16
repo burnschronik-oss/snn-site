@@ -1019,7 +1019,7 @@ function newsArticleLd({ headline, description, url, date, modified, author, ima
       "@id": `${ORIGIN}/#publisher`,
       name: "The Stoner Post",
       url: `${ORIGIN}/`,
-      logo: { "@type": "ImageObject", url: `${ORIGIN}/icon-512.png`, width: 512, height: 512 },
+      logo: { "@type": "ImageObject", url: `${ORIGIN}/icon-512-v2.png`, width: 512, height: 512 },
     },
     inLanguage: "en-US",
     isAccessibleForFree: true,
@@ -2897,7 +2897,7 @@ ${partial("notice-dismiss.js.html")}
 <link rel="icon" href="${esc(ORIGIN + "/favicon.svg")}" type="image/svg+xml">
 <link rel="icon" href="${esc(ORIGIN + "/favicon.ico")}" sizes="48x48">
 <link rel="icon" href="${esc(ORIGIN + "/favicon-32.png")}" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="${esc(ORIGIN + "/apple-touch-icon.png")}">
+<link rel="apple-touch-icon" href="${esc(ORIGIN + "/apple-touch-icon-v2.png")}">
 <link rel="manifest" href="${esc(ORIGIN + "/site.webmanifest")}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(clip(description, 200))}">
@@ -4033,7 +4033,7 @@ function renderMediaKit(prefix, data = {}) {
     <h3>Logo</h3>
     <p>Use the logo to identify The Stoner Post in your coverage or event listings. Please do not alter it.</p>
     <ul>
-      <li><a href="${esc(p + "press/the-stoner-post-logo-512.png")}" download>Round logo, PNG, 512 x 512</a></li>
+      <li><a href="${esc(p + "press/the-stoner-post-logo-512-v2.png")}" download>Round logo, PNG, 512 x 512</a></li>
       <li><a href="${esc(p + "images/wordmark-compact-on-light.svg")}" download>Wordmark for light backgrounds, SVG</a></li>
       <li><a href="${esc(p + "images/wordmark-compact-on-dark.svg")}" download>Wordmark for dark backgrounds, SVG</a></li>
     </ul>
@@ -4259,7 +4259,7 @@ function renderFeed(items) {
     <atom:link href="${ORIGIN}/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <image>
-      <url>${ORIGIN}/icon-512.png</url>
+      <url>${ORIGIN}/icon-512-v2.png</url>
       <title>The Stoner Post</title>
       <link>${ORIGIN}/</link>
     </image>
@@ -4454,7 +4454,7 @@ function renderFullFeed(items) {
     <atom:link href="${ORIGIN}/feed-full.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <image>
-      <url>${ORIGIN}/icon-512.png</url>
+      <url>${ORIGIN}/icon-512-v2.png</url>
       <title>The Stoner Post</title>
       <link>${ORIGIN}/</link>
     </image>
@@ -4758,6 +4758,9 @@ function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture =
     ["favicon-32.png", "favicon-32.png"], ["favicon-48.png", "favicon-48.png"],
     ["apple-touch-icon-180.png", "apple-touch-icon.png"], ["icon-192.png", "icon-192.png"],
     ["icon-512.png", "icon-512.png"], ["site.webmanifest", "site.webmanifest"],
+    // Dec. 16, 2026: new SP badge logo under new names so cached icons refresh. Old files stay published.
+    ["apple-touch-icon-180-v2.png", "apple-touch-icon-v2.png"], ["icon-192-v2.png", "icon-192-v2.png"],
+    ["icon-512-v2.png", "icon-512-v2.png"],
   ]) {
     fs.copyFileSync(path.join(ROOT, "assets", "icons", src), path.join(outDir, dest));
   }
