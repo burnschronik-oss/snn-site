@@ -1,0 +1,153 @@
+{
+ "title": "Weed and Alzheimer's: What the Research Actually Shows",
+ "dek": "Your feed says cannabis clears out Alzheimer's plaques. The studies, from mouse labs to a 120-patient hospice trial, tell a smaller and more careful story, and none of them show it helps memory in people with the disease.",
+ "byline": "Hunter S. Post",
+ "date": "2026-12-16",
+ "slug": "alzheimers-cannabis-research",
+ "category": "Science · Feature",
+ "categoryClass": "sci",
+ "tags": [
+  "feature",
+  "science",
+  "research",
+  "Alzheimer's",
+  "dementia"
+ ],
+ "body": [
+  "Spend enough time on cannabis X and you'll see some version of this post: cannabis compounds wiped out toxic Alzheimer's proteins, real medicine, know the facts. One landed in our bookmarks this week. So we went and read the research behind posts like it, from 2016 to last month.",
+  "We'll give you the answer first. No study has shown that cannabis prevents, slows or treats Alzheimer's disease in people. The plaque-clearing results come from lab dishes and mice. The strongest human evidence is about agitation, the restlessness and distress that often come with late-stage dementia, and not about memory. And the big population studies disagree with each other depending on who gets counted.",
+  "None of this is medical advice. If you or someone you love is dealing with Alzheimer's, talk to their doctor before adding anything, cannabis included.",
+  {
+   "type": "h2",
+   "html": "Cells in a dish, mice in a maze",
+   "glance": "THC and CBD changed amyloid and inflammation in lab cells and mice. One 2025 mouse study found no memory benefit at all."
+  },
+  "The \"eliminated toxic proteins\" line traces back to work like a [2016 study from the Salk Institute](https://www.nature.com/articles/npjamd201612), published June 23, 2016. Researchers in David Schubert's lab grew nerve cells that made lots of amyloid beta, the sticky protein that clumps into plaques in Alzheimer's brains. THC lowered amyloid levels in those cells and blocked the inflammation the protein set off. Those were cells in a dish. Not a brain. Not a person.",
+  "A year later, a team led by Andreas Zimmer at the University of Bonn [reported in Nature Medicine](https://www.nature.com/articles/nm.4311) on May 8, 2017 that a small daily dose of THC reversed age-related memory decline in mice 12 and 18 months old. The same dose made 2-month-old mice worse at the tasks. These were ordinary aging mice, not Alzheimer's models.",
+  "The newer mouse work is messier. A Spanish-led team at Universidad Francisco de Vitoria, working with researchers from Tulane, the Medical College of Wisconsin and Jazz Pharmaceuticals, gave mice bred to grow amyloid plaques a 99-to-1 CBD-to-THC mix twice a day for 28 days. The study was [published online Dec. 12, 2025 in Biomedicine & Pharmacotherapy](https://pubmed.ncbi.nlm.nih.gov/41389629/). The brain's cleanup cells ate more plaque. Memory on an object-recognition test didn't change at all. And the treated mice moved less and showed more anxiety- and depression-like behavior, which the authors flagged as a reason for caution.",
+  "A [May 2026 review in Frontiers in Behavioral Neuroscience](https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2026.1833021/full) summed up the animal record: in mice, CBD and THC cut amyloid buildup, eased tau changes and calmed brain inflammation. The same review spends a lot of its time on why those results are hard to carry over to people.",
+  "Mice have been cured of a lot of things. Plenty of treatments that looked great in a mouse never did much for a human being, which is exactly why anyone bothers running human trials.",
+  {
+   "type": "h2",
+   "html": "The human trials are about agitation",
+   "glance": "LiBBY tested a THC/CBD oil in 120 hospice-eligible dementia patients. It measured agitation, not memory. Serious side effects ran higher."
+  },
+  "The biggest human result so far came out this summer. The [LiBBY trial](https://www.eurekalert.org/news-releases/1135740) enrolled 120 people with Alzheimer's or another dementia who were eligible for hospice and dealing with significant agitation. Ten medical centers ran visits in patients' homes. Half got an oral THC and CBD formulation twice a day and half got a placebo, for 12 weeks. Jacobo Mintzer of the Medical University of South Carolina and Georgetown's Brigid Reynolds presented the findings July 14, 2026 at the Alzheimer's Association International Conference in London.",
+  "The numbers were strong. Agitation scores in the THC/CBD group fell 6.27 points more than placebo at two weeks, and the gap held through week 12, according to the [research team's July 28 release](https://www.eurekalert.org/news-releases/1137866). Clinicians rated 87.2% of the treated group as improved at 12 weeks, against 23.6% on placebo. Overall side effect rates were close, 46.7% versus 42.4%. Serious adverse events were about twice as common in the treatment group, 23.3% versus 11.9%, per a [Dec. 15 conference report in EMJ](https://www.emjreviews.com/neurology/news/thc-cbd-combination-eases-agitation-in-dementia-aaic-2026/), though none were judged related to the study drug.",
+  "That's a real result in a group of patients that research usually skips. It's also a phase 2 trial ([NCT05644262](https://clinicaltrials.gov/study/NCT05644262)) of 120 very sick people near the end of life, and the numbers so far come from the conference presentation and the team's releases. It measured agitation. It wasn't built to say anything about memory, and the researchers didn't claim it did.",
+  "Before LiBBY there was nabilone, a synthetic cannabinoid sold as a prescription drug. A small crossover trial led by Nathan Herrmann at Sunnybrook in Toronto, [published in 2019 in The American Journal of Geriatric Psychiatry](https://pubmed.ncbi.nlm.nih.gov/31182351/), gave 39 people with moderate-to-severe Alzheimer's six weeks of nabilone and six weeks of placebo. Agitation improved on nabilone. Patients also got a lot sleepier, with sedation in 45% of them on the drug versus 16% on placebo.",
+  "This is the one study in the pile that measured thinking directly, and it cut both ways. Scores on a short screening test, the sMMSE, came out slightly better on nabilone. On a longer test given to 25 of the patients, the Severe Impairment Battery, placebo did better. The authors wrote that sedation and cognition \"should be closely monitored.\" A [January 2026 follow-up analysis](https://www.intpsychogeriatrics.org/article/S1041-6102%2826%2900001-3/fulltext) of the same 39 patients looked at who responded best, and patients with more pain and less cognitive impairment topped the list.",
+  {
+   "type": "h2",
+   "html": "The population studies don't agree",
+   "glance": "Ontario linked cannabis ER visits to more dementia diagnoses. A Yale-Oxford study found no causal link between cannabis and dementia risk."
+  },
+  "In April 2025, researchers led by Daniel Myran of the University of Ottawa [reported in JAMA Neurology](https://jamanetwork.com/journals/jamaneurology/fullarticle/2832249) on 6 million Ontario adults 45 and older. Among people who'd landed in an ER or a hospital because of cannabis, 5% were diagnosed with dementia within five years. That compared with 3.6% of people who'd had an ER visit for any reason and 1.3% of the general population. After adjusting for other health problems, the risk stayed 23% higher than the ER group and 72% higher than the general population. That's use heavy enough to put someone in a hospital, and the study shows a link, not a cause.",
+  "Then in February 2026, a University of Oxford and Yale team, with Oxford psychiatrist Anya Topiwala as senior author, [published in BMJ Mental Health](https://pubmed.ncbi.nlm.nih.gov/41741130/) on the UK Biobank and the U.S. Million Veteran Program. Lifetime cannabis users scored a little better on numeric memory and reasoning at the start, then declined at the same rate as everyone else. Among veterans, cannabis use disorder wasn't significantly tied to dementia. Genetic analyses found no sign that cannabis causes either better scores or dementia.",
+  "The newest one came out Nov. 26. In [Communications Biology](https://www.nature.com/articles/s42003-026-11191-y), Zening Fu, Vince Calhoun and colleagues compared brain scans of 23,970 UK Biobank participants ages 44 to 81. People who had ever used cannabis did better on six of nine thinking tests, memory among them, and some of their brain wiring patterns ran opposite to typical aging. \"Ever used\" counts someone who tried it once decades ago, and a snapshot like this can't show cannabis caused any of it.",
+  {
+   "type": "h2",
+   "html": "So does weed help memory?",
+   "glance": "No study here shows cannabis improves memory in people who have Alzheimer's. The one human trial that tested thinking got mixed results."
+  },
+  "Nobody has shown that. None of these studies tested cannabis as a memory treatment in people with Alzheimer's and found that it works. The animal results run both ways. The newest mouse study saw no memory change. The only human trial that tested thinking got a small plus on one test and a minus on another.",
+  "The population studies mostly follow people who used cannabis at some point in their lives and didn't have dementia. A better test score at 60 tells you nothing about what THC does to a brain that already has Alzheimer's. And THC messes with short-term memory while you're high. Nobody needs a grant to tell a stoner that.",
+  "What would change the picture is bigger, longer trials in people, with memory as an actual measured outcome. Mintzer called LiBBY \"a major step forward\" for a population \"historically overlooked in clinical research,\" and that's about agitation. Until something like that exists, the next time a post says weed cleans out Alzheimer's proteins, check whether the study behind it had any humans in it.",
+  "Again, talk to a doctor. We report on research. We don't hand out medical advice."
+ ],
+ "sources": [
+  {
+   "title": "Amyloid proteotoxicity initiates an inflammatory response blocked by cannabinoids",
+   "outlet": "npj Aging and Mechanisms of Disease (Salk Institute)",
+   "url": "https://www.nature.com/articles/npjamd201612",
+   "date": "2016-06-23"
+  },
+  {
+   "title": "A chronic low dose of Δ9-tetrahydrocannabinol (THC) restores cognitive function in old mice",
+   "outlet": "Nature Medicine",
+   "url": "https://www.nature.com/articles/nm.4311",
+   "date": "2017-05-08"
+  },
+  {
+   "title": "Treatment with a botanical mixture of cannabidiol:Δ9-tetrahydrocannabinol enhances microglial phagocytosis and shapes amyloid plaques in a mouse model of Alzheimer's disease",
+   "outlet": "Biomedicine & Pharmacotherapy (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41389629/",
+   "date": "2025-12-12"
+  },
+  {
+   "title": "Cannabinoids in Alzheimer's disease: animal-human evidence and clinical pharmacology challenges",
+   "outlet": "Frontiers in Behavioral Neuroscience",
+   "url": "https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2026.1833021/full",
+   "date": "2026-05-13"
+  },
+  {
+   "title": "Combination of THC and CBD significantly reduced agitation in people with late-stage dementia",
+   "outlet": "Georgetown University Medical Center via EurekAlert",
+   "url": "https://www.eurekalert.org/news-releases/1135740",
+   "date": "2026-07-14"
+  },
+  {
+   "title": "Topline results from LiBBY trial show THC/CBD combination significantly reduces agitation for people with dementia at end of life",
+   "outlet": "EurekAlert",
+   "url": "https://www.eurekalert.org/news-releases/1137866",
+   "date": "2026-07-28"
+  },
+  {
+   "title": "THC/CBD Combination Eases Agitation in Dementia: AAIC 2026",
+   "outlet": "EMJ",
+   "url": "https://www.emjreviews.com/neurology/news/thc-cbd-combination-eases-agitation-in-dementia-aaic-2026/",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "LiBBY trial record (NCT05644262)",
+   "outlet": "ClinicalTrials.gov",
+   "url": "https://clinicaltrials.gov/study/NCT05644262",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Randomized Placebo-Controlled Trial of Nabilone for Agitation in Alzheimer's Disease",
+   "outlet": "The American Journal of Geriatric Psychiatry (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31182351/",
+   "date": "2019-11-01"
+  },
+  {
+   "title": "Assessment of clinical factors that predict response to nabilone for agitation in Alzheimer's disease",
+   "outlet": "International Psychogeriatrics",
+   "url": "https://www.intpsychogeriatrics.org/article/S1041-6102(26)00001-3/fulltext",
+   "date": "2026-01-12"
+  },
+  {
+   "title": "Risk of Dementia in Individuals With Emergency Department Visits or Hospitalizations Due to Cannabis",
+   "outlet": "JAMA Neurology",
+   "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2832249",
+   "date": "2025-04-14"
+  },
+  {
+   "title": "Cannabis use, cognitive function and dementia risk in older adults: observational and genetic analyses",
+   "outlet": "BMJ Mental Health (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41741130/",
+   "date": "2026-02-25"
+  },
+  {
+   "title": "Neural signatures of cannabis use: associations with brain aging and cognitive function via functional connectivity",
+   "outlet": "Communications Biology",
+   "url": "https://www.nature.com/articles/s42003-026-11191-y",
+   "date": "2026-11-26"
+  }
+ ],
+ "image": {
+  "image": "images/articles/photos/alzheimers-cannabis-research-hero.webp",
+  "og": "images/articles/photos/alzheimers-cannabis-research-og.jpg",
+  "alt": "Several laboratory micropipettes, including an electronic one on a charging stand, on a lab bench.",
+  "caption": "Lab micropipettes (file photo). Most of the plaque research in this story happened in labs like this, on cells and mice.",
+  "credit": {
+   "author": "Gannu03",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electronic_micropipette_01.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "width": 1600,
+  "height": 900
+ }
+}

@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "title": "What You Need to Know Today",
   "intro": "The day's biggest US cannabis news, plus culture and grow, in one line each. Sources linked.",
   "items": [
     {
-      "text": "The Hemp Ban Is on the Books. Who's Going to Enforce It?",
-      "url": "https://www.marijuanamoment.net/dea-says-federal-hemp-thc-ban-creates-no-separate-inspection-or-enforcement-framework-as-questions-linger-over-crackdown/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/culture/hemp-ban-who-enforces-it/",
+      "text": "Weed and Alzheimer's: What the Research Actually Shows",
+      "url": "https://www.eurekalert.org/news-releases/1137866",
+      "source": "EurekAlert",
+      "ours": "https://thestonerpost.com/culture/alzheimers-cannabis-research/",
+      "tag": "Science"
+    },
+    {
+      "text": "Rand Paul Says He'll File a Bipartisan Bill to Repeal the Hemp Ban When Congress Returns",
+      "url": "https://themarijuanaherald.com/2026/12/u-s-senator-rand-paul-confirms-hell-introduce-bipartisan-bill-to-repeal-federal-hemp-thc-ban-in-2027/",
+      "source": "The Marijuana Herald",
+      "ours": "https://thestonerpost.com/news/2026/12/16/rand-paul-hemp-ban-repeal-bill-2027/",
       "tag": "Federal"
     },
     {
-      "text": "The Top 10 Christmas Stoner Movies of All Time (Yes, Die Hard Is #1)",
-      "url": "https://thestonerpost.com/culture/top-10-christmas-stoner-movies/",
-      "source": "The Stoner Post",
-      "ours": "https://thestonerpost.com/culture/top-10-christmas-stoner-movies/",
-      "tag": "Pop Culture"
+      "text": "The Congressman Behind the Hemp Ban Says Adults Who Want THC Should Buy 'Highly Regulated' Marijuana",
+      "url": "https://www.marijuanamoment.net/anti-cannabis-congressman-says-adults-who-want-thc-should-buy-highly-regulated-marijuana-instead-of-hemp/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/16/andy-harris-says-buy-regulated-marijuana-not-hemp/",
+      "tag": "Federal"
     },
     {
-      "text": "Justice Department Tells Appeals Court Not to Fast-Track the Medical Marijuana Supply-Chain Case",
-      "url": "https://www.marijuanamoment.net/feds-urge-court-to-reject-medical-marijuana-companies-request-to-fast-track-lawsuit-on-dea-supply-chain-rules/",
+      "text": "South Carolina Lawmakers Prefile Bills to Decriminalize Weed and Legalize Medical Cannabis",
+      "url": "https://www.marijuanamoment.net/south-carolina-lawmakers-file-bills-to-decriminalize-marijuana-legalize-medical-cannabis-and-regulate-hemp-for-2027-session/",
       "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/15/doj-opposes-expediting-supply-chain-case/",
-      "tag": "Courts"
-    },
-    {
-      "text": "North Carolina's Cannabis Council Backs Legalization Sold Through State-Run Stores",
-      "url": "https://www.marijuanamoment.net/north-carolina-governors-cannabis-council-approves-final-legalization-recommendations-including-state-run-stores/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/15/north-carolina-council-state-run-cannabis-stores/",
+      "ours": "https://thestonerpost.com/news/2026/12/16/south-carolina-marijuana-bills-2027/",
       "tag": "State"
     },
     {
-      "text": "'The Weed Eaters' Gives the Munchies a Body Count, Streaming Christmas Day",
-      "url": "https://rue-morgue.com/the-weed-eaters-get-a-nasty-case-of-the-munchies-this-christmas-see-the-trailer/",
-      "source": "Rue Morgue",
-      "ours": "https://thestonerpost.com/news/2026/12/15/the-weed-eaters-christmas-vod/",
-      "tag": "Pop Culture"
+      "text": "Your Spring Outdoor Grow Starts in December",
+      "url": "https://thestonerpost.com/grow/plan-spring-outdoor-grow-in-december/",
+      "source": "The Stoner Post",
+      "ours": "https://thestonerpost.com/grow/plan-spring-outdoor-grow-in-december/",
+      "tag": "Grow"
     },
     {
-      "text": "Dry January Is Three Weeks Out, and Weed Already RSVP'd",
-      "url": "https://news.gallup.com/poll/713534/americans-drinking-remains-record-low.aspx",
-      "source": "Gallup",
-      "ours": "https://thestonerpost.com/culture/dry-january-weed/",
+      "text": "Gifting Weed This Holiday Season: How to Do It Right in California",
+      "url": "https://thestonerpost.com/culture/gifting-weed-holidays-california/",
+      "source": "The Stoner Post",
+      "ours": "https://thestonerpost.com/culture/gifting-weed-holidays-california/",
       "tag": "Lifestyle & Culture"
     },
     {
-      "text": "Cold House, Slow Dry: Drying and Curing a December Harvest",
-      "url": "https://openscholar.uga.edu/record/27813",
-      "source": "University of Georgia",
-      "ours": "https://thestonerpost.com/grow/dry-and-cure-in-a-cold-house/",
-      "tag": "Grow"
+      "text": "A Broadway Musical and a Times Square Dispensary Just Teamed Up",
+      "url": "https://cannabisnow.com/broadway-cannabis-partnership-wanted-daily-green/",
+      "source": "Cannabis Now",
+      "ours": "https://thestonerpost.com/news/2026/12/16/broadway-wanted-daily-green-partnership/",
+      "tag": "Pop Culture"
     }
   ]
 }

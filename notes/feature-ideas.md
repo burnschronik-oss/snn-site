@@ -25,3 +25,6 @@ Drafted Dec. 4, 2026. Every idea is a lead, not a fact: re-verify each claim aga
 ## Added Dec. 5
 11. **Pharmacy-only medical cannabis: does it work anywhere?** Indiana's Sen. Bohacek wants pharmacies, not dispensaries. Compare states/countries that tried pharmacy dispensing (e.g., Louisiana's original model, Germany), with primary sources. Wait for bill text.
 12. **Cannabis antitrust: when license deals count as mergers.** Connecticut's Dec. 4 "gun jumping" judgment as the hook; what California DCC requires for ownership changes. Start: CT AG judgment PDF, DCC ownership-change rules.
+
+## Used (Dec. 16)
+- Dec. 16: Weed and Alzheimer's, what the research shows (science feature, the lead; byline Hunter S. Post). Animal work (Salk 2016 cells, Bonn 2017 old mice, Madrid Dec. 2025 mouse study) kept apart from human evidence (LiBBY THC/CBD agitation trial, AAIC July 2026 topline and EMJ Dec. 15 writeup; nabilone 2019 RCT and Jan. 2026 post hoc; JAMA Neurology Apr. 2025 cohort; BMJ Mental Health Feb. 2026; Communications Biology Nov. 2026). No medical claims; talk-to-a-doctor lines. Hook: a Dec. 14 bookmarked X post claiming cannabis compounds cleared Alzheimer's proteins (used as a tip only). No opinion piece. Follow-up: full LiBBY paper in a journal; NCT05644262 results posting; any FDA/regulatory reaction.

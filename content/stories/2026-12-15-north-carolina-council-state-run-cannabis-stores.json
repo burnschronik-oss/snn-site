@@ -7,7 +7,7 @@
   "published": "Dec. 15, 2026",
   "headline": "North Carolina's Cannabis Council Backs Legalization Sold Through State-Run Stores",
   "dek": "The governor-appointed council approved its final recommendations Tuesday, calling a state-controlled retail system modeled on the state's liquor stores \"the most restrictive and conservative\" option it considered.",
-  "body": "North Carolina's Advisory Council on Cannabis voted Tuesday to approve a final report recommending that the state legalize marijuana for adults 21 and older and sell it through state-controlled stores, much like North Carolina sells liquor, Marijuana Moment reported. The agency would control purchasing, distribution, pricing and where stores go, while private licensed businesses would grow and process the cannabis.\n\nThe report says state-run stores make it easier to limit advertising and promotions, since the First Amendment would restrict how far the state could limit promotion by private retailers. It also recommends no home growing, one THC system covering both hemp and marijuana, and no separate medical program. Gov. Josh Stein has favored the liquor-store model. Whether lawmakers take it up in the session that starts in January is another question. Asked earlier this month, Stein said, \"I don't know yet.\"",
+  "body": "North Carolina's Advisory Council on Cannabis voted Tuesday to approve a final report recommending that the state legalize marijuana for adults 21 and older and sell it through state-controlled stores, much like North Carolina sells liquor, Marijuana Moment reported. The agency would control purchasing, distribution, pricing and where stores go, while private licensed businesses would grow and process the cannabis.\n\nThe report says state-run stores make it easier to limit advertising and promotions, since the First Amendment would restrict how far the state could limit promotion by private retailers. It also recommends no home growing, one THC system covering both hemp and marijuana, and no separate medical program. Gov. Josh Stein has favored the liquor-store model. Whether lawmakers take it up in the session that starts in January is another question. Asked earlier this month, Stein said, \"I don't know yet.\"\n\nUpdate, Dec. 16: Stein put out a statement Tuesday after the vote, saying North Carolina \"cannot keep putting our heads in the sand when it comes to the sale of cannabis\" and that he looks forward to working with the new General Assembly \"to establish a well-regulated adult use market for cannabis that protects kids,\" Marijuana Moment reported.",
   "link": {
     "href": "https://www.marijuanamoment.net/north-carolina-governors-cannabis-council-approves-final-legalization-recommendations-including-state-run-stores/",
     "label": "Read at Marijuana Moment →"
@@ -28,5 +28,11 @@
     "width": 1600,
     "height": 900
   },
-  "date": "2026-12-15"
+  "date": "2026-12-15",
+  "updated": "2026-12-16",
+  "also": {
+    "href": "https://www.marijuanamoment.net/north-carolina-governor-says-state-cant-keep-putting-our-heads-in-the-sand-on-marijuana-as-council-finalizes-legalization-plan/",
+    "label": "Marijuana Moment on Stein's statement (Dec. 16)",
+    "prefix": "update:"
+  }
 }

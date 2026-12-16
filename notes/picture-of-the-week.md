@@ -47,3 +47,12 @@ Checked and downloaded 2026-12-02 from the Commons thumbnail of `File:CannabisBu
 - Source: https://commons.wikimedia.org/wiki/File:Close-Up_of_Cannabis_Plant_in_Sunlight.jpg
 - Author field: Soyamol17. License: CC0 1.0 (checked on the Commons file page via the API, Dec. 8, 2026).
 - Shows: a single cannabis plant backlit by sun. No people, packaging, brand or logo. Not a reader submission.
+
+---
+
+# Picture of the Week — week of 2026-12-14
+
+- File: `assets/images/picture-of-the-week.webp`, 1400x1050 WebP (center 4:3 crop of the Commons file), metadata stripped by re-encode.
+- Source: https://commons.wikimedia.org/wiki/File:Esteban_Lopez_2017-05-30_(Unsplash).jpg (originally published on Unsplash).
+- Author: Esteban Lopez. License: CC0 1.0 (checked on the Commons file page via the API, Dec. 16, 2026).
+- Shows: dried cannabis buds, close up. No people, packaging, brand or logo. Not a reader submission.

@@ -1,0 +1,517 @@
+{
+  "date": "2026-12-16",
+  "issue": 13,
+  "weekday": "Wednesday",
+  "dateDisplay": "December 16, 2026",
+  "dateShort": "Wed., Dec. 16, 2026",
+  "location": "Temecula, CA",
+  "ticker": [
+    {
+      "text": "Feature: Weed and Alzheimer's: What the Research Actually Shows",
+      "link": "https://thestonerpost.com/culture/alzheimers-cannabis-research/"
+    },
+    {
+      "text": "New: Rand Paul Says He'll File a Bipartisan Bill to Repeal the Hemp Ban When Congress Returns",
+      "link": "#rand-paul-hemp-ban-repeal-bill-2027"
+    },
+    {
+      "text": "New: The Congressman Behind the Hemp Ban Says Adults Who Want THC Should Buy 'Highly Regulated' Marijuana",
+      "link": "#andy-harris-says-buy-regulated-marijuana-not-hemp"
+    },
+    {
+      "text": "New: Massachusetts Regulators Advance a Big Rewrite of the State's Weed Rules",
+      "link": "#massachusetts-draft-cannabis-rules"
+    },
+    {
+      "text": "New: Missouri's Hemp THC Drink Ban Is Live. A Senator Wants to Bring Them Back, Sold Like Beer.",
+      "link": "#missouri-hemp-drink-ban-alcohol-style-bill"
+    },
+    {
+      "text": "New: Minnesota's Cannabis Expungement Board Has Cleared 1,361 Marijuana Cases",
+      "link": "#minnesota-expungement-board-1361-cases"
+    },
+    {
+      "text": "New: South Carolina Lawmakers Prefile Bills to Decriminalize Weed and Legalize Medical Cannabis",
+      "link": "#south-carolina-marijuana-bills-2027"
+    },
+    {
+      "text": "Grow Tips: Your Spring Outdoor Grow Starts in December",
+      "link": "https://thestonerpost.com/grow/plan-spring-outdoor-grow-in-december/"
+    },
+    {
+      "text": "Culture: Gifting Weed This Holiday Season: How to Do It Right in California",
+      "link": "https://thestonerpost.com/culture/gifting-weed-holidays-california/"
+    },
+    {
+      "text": "Pop: A Broadway Musical and a Times Square Dispensary Just Teamed Up",
+      "link": "https://thestonerpost.com/news/2026/12/16/broadway-wanted-daily-green-partnership/"
+    }
+  ],
+  "topStories": {
+    "intro": "US cannabis news: policy, law, business, science and culture. Our summaries are original; every story links to its source.",
+    "lead": {
+      "id": "alzheimers-cannabis-research",
+      "category": "Science · Feature",
+      "categoryClass": "sci",
+      "source": "The Stoner Post",
+      "published": "Feature, Dec. 16, 2026",
+      "headline": "Weed and Alzheimer's: What the Research Actually Shows",
+      "body": "Cannabis compounds clearing Alzheimer's proteins from cells in a lab dish make for a great social post. The human evidence is thinner and a lot messier.\n\nWe read the mouse studies, the small trials on agitation in dementia and the big population studies, and kept them in separate piles so you can see what's known and what's still a guess.",
+      "link": {
+        "href": "https://thestonerpost.com/culture/alzheimers-cannabis-research/",
+        "label": "Read the full feature →"
+      },
+      "also": {
+        "href": "https://www.eurekalert.org/news-releases/1137866",
+        "label": "LiBBY trial topline results (EurekAlert)",
+        "prefix": "source:"
+      }
+    },
+    "secondary": [
+      {
+        "id": "rand-paul-hemp-ban-repeal-bill-2027",
+        "category": "Federal law · Hemp",
+        "categoryClass": "fed",
+        "source": "The Marijuana Herald",
+        "published": "Dec. 15, 2026",
+        "headline": "Rand Paul Says He'll File a Bipartisan Bill to Repeal the Hemp Ban When Congress Returns",
+        "body": "Sen. Rand Paul (R-Ky.) says he'll introduce a bipartisan bill to repeal the federal hemp THC ban once the new Congress convenes in January, The Marijuana Herald reported Tuesday. \"While I am disappointed by the ban, I have not given up,\" Paul said in a statement first published by the Kentucky Lantern.\n\nPaul hasn't said whether the bill will copy his Hemp Safety Enforcement Act from April, which would have let states and tribes set their own hemp definitions. That bill never got a committee vote, and his amendment to last week's funding bill never got a floor vote either. So the plan is to try again with a Congress that, so far, has let the ban happen by doing nothing. The 120th Congress begins Jan. 3, 2027.",
+        "link": {
+          "href": "https://themarijuanaherald.com/2026/12/u-s-senator-rand-paul-confirms-hell-introduce-bipartisan-bill-to-repeal-federal-hemp-thc-ban-in-2027/",
+          "label": "Read at The Marijuana Herald →"
+        }
+      },
+      {
+        "id": "andy-harris-says-buy-regulated-marijuana-not-hemp",
+        "category": "Congress · Hemp",
+        "categoryClass": "fed",
+        "source": "Marijuana Moment",
+        "published": "Dec. 16, 2026",
+        "headline": "The Congressman Behind the Hemp Ban Says Adults Who Want THC Should Buy 'Highly Regulated' Marijuana",
+        "body": "Rep. Andy Harris (R-Md.), who helped get the hemp THC ban into last year's spending law, told The National Press that adults who want THC should get it from state-regulated marijuana markets instead of hemp, Marijuana Moment reported Wednesday. \"If you want to take something for THC, then again, marijuana is available. It's highly regulated,\" Harris said in the interview, posted Friday, the day the ban took effect. He called the hemp market \"a wild, wild west.\"\n\nHarris has led the fight in Congress to block legal marijuana sales in Washington, D.C. The regulated state markets he's now praising exist because voters and legislatures legalized them, mostly over objections like his. We'll take the endorsement.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/anti-cannabis-congressman-says-adults-who-want-thc-should-buy-highly-regulated-marijuana-instead-of-hemp/",
+          "label": "Read at Marijuana Moment →"
+        }
+      }
+    ],
+    "more": [
+      {
+        "id": "massachusetts-draft-cannabis-rules",
+        "category": "State policy · Massachusetts",
+        "categoryClass": "state",
+        "source": "The Marijuana Herald",
+        "published": "Dec. 15, 2026",
+        "headline": "Massachusetts Regulators Advance a Big Rewrite of the State's Weed Rules",
+        "body": "The Massachusetts Cannabis Control Commission voted 3-0 Tuesday to move a large package of draft rules into formal public review, The Marijuana Herald reported. The drafts would create a standalone medical dispensary license, let out-of-state residents register as Massachusetts medical patients, set new testing-lab standards and let shops advertise inside their stores and on their websites.\n\nOne testing rule would require 30 grams of flower per production batch, which commissioners flagged for more public input because of the cost to businesses. Public comments open in January, a hearing follows in February and a final vote is expected in March. For anyone keeping score, that's about as fast as a state cannabis rulebook moves.",
+        "link": {
+          "href": "https://themarijuanaherald.com/2026/12/massachusetts-marijuana-regulators-unanimously-approve-sweeping-rules-on-testing-medical-access-advertising-and-licensing/",
+          "label": "Read at The Marijuana Herald →"
+        }
+      },
+      {
+        "id": "missouri-hemp-drink-ban-alcohol-style-bill",
+        "category": "State policy · Hemp",
+        "categoryClass": "state",
+        "source": "Marijuana Moment (Missouri Independent)",
+        "published": "Dec. 15, 2026",
+        "headline": "Missouri's Hemp THC Drink Ban Is Live. A Senator Wants to Bring Them Back, Sold Like Beer.",
+        "body": "Missouri's ban on intoxicating hemp drinks took effect Friday alongside the federal one, the Missouri Independent reported via Marijuana Moment. State law now treats anything over 0.4 milligrams of THC per container as marijuana, and selling it without a marijuana license can bring a $5,000 fine per transaction and a class D felony charge. Attorney General Catherine Hanaway said enforcement will target sellers, not the people who bought the drinks.\n\nState Sen. David Gregory (R) has prefiled a bill to license hemp beverage makers, distributors and retailers in a three-tier setup like alcohol. Liquor stores could add a hemp drink license, and marijuana dispensaries could sell the drinks without one.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/missouri-ban-on-hemp-thc-drinks-takes-effect-but-new-bill-would-legalize-and-regulate-them-like-alcohol/",
+          "label": "Read at Marijuana Moment →"
+        }
+      },
+      {
+        "id": "minnesota-expungement-board-1361-cases",
+        "category": "State policy · Expungement",
+        "categoryClass": "state",
+        "source": "The Marijuana Herald",
+        "published": "Dec. 15, 2026",
+        "headline": "Minnesota's Cannabis Expungement Board Has Cleared 1,361 Marijuana Cases",
+        "body": "Minnesota's Cannabis Expungement Board has vacated, dismissed and expunged 1,361 marijuana cases since it started, including 787 this year, according to figures the board gave The Marijuana Herald. Of the 1,425 cases presented to the board, about 95.5% were cleared.\n\nThe pace picked up in 2026. Between Jan. 1 and Dec. 10, the board took up 844 cases and cleared 787, which is nearly 58% of everything it has cleared so far. That's 1,361 people with one less record following them into job and apartment applications.",
+        "link": {
+          "href": "https://themarijuanaherald.com/2026/12/minnesota-cannabis-expungement-board-has-cleared-1361-marijuana-cases-including-787-in-2026/",
+          "label": "Read at The Marijuana Herald →"
+        }
+      },
+      {
+        "id": "south-carolina-marijuana-bills-2027",
+        "category": "State policy · South Carolina",
+        "categoryClass": "state",
+        "source": "Marijuana Moment",
+        "published": "Dec. 15, 2026",
+        "headline": "South Carolina Lawmakers Prefile Bills to Decriminalize Weed and Legalize Medical Cannabis",
+        "body": "South Carolina lawmakers have prefiled bills for 2027 that would decriminalize marijuana, legalize medical cannabis, protect some veterans with PTSD and regulate hemp, Marijuana Moment reported. House Minority Leader Kambrell Garvin's bill would make possession of up to an ounce a civil citation with a $100 to $200 fine for a first offense. Rep. Todd Rutherford's \"Put Patients First Act\" would let registered patients possess two ounces and grow up to six plants, with no more than three flowering.\n\nGarvin's bill says the state averages 65 possession arrests a day. Sen. Tom Davis (R) says he'll refile his own medical bill, which passed the Senate in 2022 and 2024 and died in the House both times, and he's counting on Gov.-elect Alan Wilson, who has said he's open to medical cannabis. The session starts Jan. 12.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/south-carolina-lawmakers-file-bills-to-decriminalize-marijuana-legalize-medical-cannabis-and-regulate-hemp-for-2027-session/",
+          "label": "Read at Marijuana Moment →"
+        }
+      }
+    ],
+    "calendar": [
+      {
+        "datetime": "2026-12-24",
+        "label": "Dec. 24",
+        "text": "Comments close on the DCC's revised multipack rule: variety packs and a 2,000 mg limit for adult-use concentrates and topicals.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-01-r-multipack-cannabis-goods/",
+          "label": "DCC"
+        }
+      },
+      {
+        "datetime": "2027-01-08",
+        "label": "Jan. 8",
+        "text": "Supreme Court conference the petitioners requested for Peridot Tree v. Washington, the cannabis license residency case.",
+        "link": {
+          "href": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-343.html",
+          "label": "Docket"
+        }
+      },
+      {
+        "datetime": "2027-01-12",
+        "label": "Jan. 12",
+        "text": "Texas Legislature convenes; SB 237 and two House legalization bills await committee referral.",
+        "link": {
+          "href": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB237",
+          "label": "TLO"
+        }
+      },
+      {
+        "datetime": "2027-01-12",
+        "label": "Jan. 12",
+        "text": "South Carolina's legislative session opens, with medical and adult-use marijuana bills already prefiled.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/south-carolina-lawmakers-file-bills-to-decriminalize-marijuana-legalize-medical-cannabis-and-regulate-hemp-for-2027-session/",
+          "label": "Marijuana Moment"
+        }
+      }
+    ]
+  },
+  "deals": {
+    "intro": "Cannabis deals come from licensed California retailers only. Glass & head shop deals, below, are accessories only and come from legal storefronts. Temecula does not allow storefront dispensaries, so the closest shops are in Vista and Wildomar, under the other SoCal deals. A deal is shown only when the shop's own page listed one. Checked Dec. 16, 2026, except where noted. Confirm with the retailer.",
+    "items": [
+      {
+        "region": "San Diego · Old Town",
+        "name": "KLOVER",
+        "where": "3500 Estudillo St, San Diego 92110",
+        "what": "30% off everything, every day",
+        "details": "Plus 50% off select items that rotate weekly, 5% back for loyalty members, and a posted price-match promise vs. licensed San Diego shops. Deals apply while supplies last.",
+        "expires": "No end date listed (everyday pricing).",
+        "license": "C10-0000174-LIC (Adult-Use & Medicinal), exp. 6/11/2027",
+        "checked": "checked Dec. 16, 2026",
+        "link": {
+          "href": "https://kloverup.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      },
+      {
+        "region": "Riverside County · Lake Elsinore",
+        "name": "Gelato",
+        "where": "31875 Corydon Rd, Ste 140, Lake Elsinore 92530",
+        "what": "\"Happy hour\" 30% off the entire store",
+        "details": "Listed hours: 6:00–8:00 a.m., 4:20–5:20 p.m. and 8:30–9:30 p.m.",
+        "caveat": "The page says \"all month long\" but doesn't name the month. Confirm it's still running.",
+        "license": "C10-0000920-LIC (Adult-Use & Medicinal), exp. 12/21/2026",
+        "checked": "checked Dec. 16, 2026",
+        "link": {
+          "href": "https://gelatoretail.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      }
+    ],
+    "closest": {
+      "title": "Closest to Temecula",
+      "intro": "Temecula bans storefront dispensaries, so there is no licensed shop in the city. These are active DCC retail licenses in Vista (San Diego County) and Wildomar (Riverside County) whose own websites loaded on Dec. 16, 2026. Not an endorsement. The Stoner Post doesn't sell cannabis. 21+.",
+      "shops": [
+        {
+          "name": "The Cake House",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "1275 S Santa Fe Ave #103, Vista 92083",
+          "license": "C10-0000769-LIC (Adult-Use and Medicinal), exp. 12/29/2026",
+          "checked": "checked Dec. 16, 2026",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/vista/",
+            "label": "The Cake House →"
+          },
+          "deal": {
+            "what": "50% off a first visit",
+            "details": "Listed on the Vista store page (\"50% Off First Visit\").",
+            "expires": "No end date listed.",
+            "checked": "checked Dec. 16, 2026",
+            "link": {
+              "href": "https://cakehousecannabis.com/location/vista/",
+              "label": "See it on their page →"
+            }
+          }
+        },
+        {
+          "name": "March and Ash",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "2465 Dogwood Way, Suite 100, Vista 92081",
+          "license": "C10-0000636-LIC (Adult-Use and Medicinal), exp. 10/14/2027",
+          "checked": "checked Dec. 16, 2026",
+          "link": {
+            "href": "https://marchandash.com/",
+            "label": "March and Ash →"
+          }
+        },
+        {
+          "name": "STIIIZY Vista",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "415 La Tortuga Dr, Vista 92081",
+          "license": "C10-0000780-LIC (Adult-Use and Medicinal), exp. 2/2/2027",
+          "checked": "checked Dec. 16, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/vista-dispensary",
+            "label": "STIIIZY Vista →"
+          }
+        },
+        {
+          "name": "Urbn Leaf",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "909 Vista Way W, Vista 92083",
+          "license": "C10-0000776-LIC (Adult-Use and Medicinal), exp. 1/15/2027",
+          "checked": "checked Dec. 16, 2026",
+          "link": {
+            "href": "https://www.urbnleaf.com/vista",
+            "label": "Urbn Leaf Vista →"
+          }
+        },
+        {
+          "name": "BUZZ Cannabis",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "22812 Palomar St, Ste 100, Wildomar 92595",
+          "license": "C10-0001371-LIC (Adult-Use and Medicinal), exp. 7/30/2027",
+          "checked": "checked Dec. 16, 2026",
+          "link": {
+            "href": "https://buzzcannabis.com/about/wildomar-palomar",
+            "label": "BUZZ Cannabis →"
+          }
+        },
+        {
+          "name": "The Cake House",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "32475 Clinton Keith Rd, Wildomar 92595",
+          "license": "C10-0000859-LIC (Adult-Use and Medicinal), exp. 8/11/2027",
+          "checked": "checked Dec. 16, 2026",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/wildomar/",
+            "label": "The Cake House →"
+          }
+        },
+        {
+          "name": "STIIIZY Wildomar",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "36330 Hidden Springs Rd, Suite B–C, Wildomar 92595",
+          "license": "C10-0001252-LIC (Adult-Use), exp. 4/6/2027",
+          "checked": "checked Dec. 16, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/wildomar-dispensary",
+            "label": "STIIIZY Wildomar →"
+          }
+        },
+        {
+          "name": "STIIIZY Mission Trail",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "33980 Mission Trail, Unit A & B, Wildomar 92592",
+          "license": "C10-0001667-LIC (Adult-Use and Medicinal), exp. 1/28/2027",
+          "checked": "checked Dec. 16, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/lake-elsinore-dispensary",
+            "label": "STIIIZY Mission Trail →"
+          }
+        }
+      ]
+    }
+  },
+  "foodDay": {
+    "intro": "The unofficial food holiday on today's calendar, plus a verified SoCal spot when we can find one.",
+    "datetime": "2026-12-16",
+    "dateLabel": "Dec 16",
+    "weekday": "Wednesday",
+    "category": "Today's food holiday",
+    "categoryClass": "cult",
+    "title": "National Chocolate-Covered Anything Day",
+    "body": "December 16 is National Chocolate-Covered Anything Day, per National Today and National Day Calendar. The rules are loose on purpose. National Day Calendar's suggestions run from pretzels and nuts to pound cake, gummy candies and coffee beans, or you can dip your own. If it fits in your hand and survives a bath in melted chocolate, it qualifies.",
+    "source": {
+      "href": "https://nationaltoday.com/december-16-holidays/",
+      "label": "National Today →"
+    },
+    "also": {
+      "href": "https://nationaldaycalendar.com/national-chocolate-covered-anything-day-december-16/",
+      "label": "National Day Calendar"
+    },
+    "place": {
+      "area": "Temecula",
+      "name": "See's Candies (Vail Ranch Plaza)",
+      "address": "32413 Temecula Pkwy., Suite 230, Temecula, CA 92592",
+      "hours": "10 a.m.–8 p.m. Monday–Saturday, 9 a.m.–6 p.m. Sunday, per its shop page; holiday hours can differ",
+      "note": "See's shop page lists a candy counter and a free sample at this Temecula location, so you can pick chocolates by the piece. Checked Dec. 16, 2026.",
+      "link": {
+        "href": "https://chocolateshops.sees.com/ca/temecula/chocolate_shops_temecula_ca_1ca136.html",
+        "label": "Shop page →"
+      }
+    }
+  },
+  "munchies": {
+    "intro": "Where to refuel in SoCal when the snack voice gets loud. Sites checked Dec. 16, 2026. Hours change, so confirm before you go.",
+    "places": [
+      {
+        "area": "Temecula",
+        "name": "Old Town Pub & Grub",
+        "address": "28677 Old Town Front St, Temecula",
+        "hours": "Check current hours before you go",
+        "body": "The menu is basically a love letter to fried things: beer-battered fries and onion rings, pickle chips, cheese curds and a big Bavarian pretzel with jalapeño cheese sauce. Porch seating over Old Town Front Street.",
+        "link": {
+          "href": "https://www.oldtownpubtemecula.com/menu.html",
+          "label": "See the menu →"
+        },
+        "image": {
+          "image": "images/munchies/old-town-pub-grub-onion-rings.webp",
+          "alt": "A pile of golden beer-battered onion rings in a glass bowl lined with paper.",
+          "width": 1500,
+          "height": 1125,
+          "caption": "Representative photo, not from Old Town Pub & Grub: onion rings, one of the fried things on its menu.",
+          "representative": true,
+          "credit": {
+            "author": "Revital Salomon",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onion_Rings_in_a_glass_bowl.jpg",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        }
+      },
+      {
+        "area": "Los Angeles · Chinatown",
+        "name": "Philippe the Original",
+        "address": "1001 N. Alameda St, Los Angeles",
+        "hours": "Breakfast served daily 6–10:30 a.m., per its site; check current hours for the rest of the day",
+        "body": "The downtown deli that has been dipping sandwiches since 1908, per its own history. The menu runs from French dips to soups, chili and desserts, and breakfast starts at 6 a.m. for the early-wake-and-bake crowd.",
+        "link": {
+          "href": "https://www.philippes.com/",
+          "label": "philippes.com →"
+        },
+        "image": {
+          "image": "images/munchies/philippe-the-original.webp",
+          "alt": "The cream-colored corner building of Philippe the Original in Chinatown, with its striped awning and blue-and-orange French Dipped Sandwiches signs under a clear sky.",
+          "width": 1600,
+          "height": 1200,
+          "caption": "Philippe the Original in Chinatown, photographed in December 2007.",
+          "credit": {
+            "author": "Bobak Ha'Eri",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:120207-LA-Philippes.jpg",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+          }
+        }
+      },
+      {
+        "area": "Los Angeles",
+        "name": "Pink's Hot Dogs",
+        "address": "709 N La Brea Ave, Los Angeles",
+        "hours": "Check current hours before you go",
+        "body": "A family-owned La Brea hot dog stand with a menu built for the munchies: 9-inch stretch dogs, chili cheese dogs, the Brando, a Philly cheesesteak dog and a spicy Ozzy dog with nacho cheese and guacamole.",
+        "link": {
+          "href": "https://www.pinkshollywood.com/",
+          "label": "pinkshollywood.com →"
+        },
+        "image": {
+          "image": "images/munchies/pinks-hot-dogs.webp",
+          "alt": "The Pink's Hot Dogs stand on La Brea Avenue, with its hand-lettered Hot Dogs, Chili Dogs and Burgers signs above a red walk-up counter.",
+          "width": 1600,
+          "height": 1200,
+          "caption": "Pink's Hot Dogs on La Brea, photographed in July 2023.",
+          "credit": {
+            "author": "Benoît Prieur",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pink%27s_Hot_Dogs_(Los_Angeles)_July_2023.jpg",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        }
+      },
+      {
+        "area": "Los Angeles · Westlake",
+        "name": "Original Tommy's (Beverly & Rampart)",
+        "address": "2575 W. Beverly Blvd., Los Angeles",
+        "hours": "Open 24 hours, including Christmas Eve and Christmas Day, per its locations page",
+        "body": "The shack where Tom Koulax opened the first Original Tommy's on May 15, 1946, per the company. The menu leans hard on chili: chili cheese dogs, chili cheese fries, a tamale and the Caliente Burger. This original stand is open 24 hours.",
+        "link": {
+          "href": "https://originaltommys.com/locations/",
+          "label": "Locations and hours →"
+        },
+        "image": {
+          "image": "images/munchies/original-tommys-beverly.webp",
+          "alt": "The original Tommy's burger stand at Beverly and Rampart, a small white shack with a red shingled roof under a teal Tommy's Hamburgers sign, a red Open 24 Hours sign and palm trees behind it.",
+          "width": 1600,
+          "height": 1200,
+          "caption": "The original Tommy's stand at Beverly and Rampart, photographed in July 2012.",
+          "credit": {
+            "author": "Carol M. Highsmith (Jon B. Lovelace Collection, Library of Congress)",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Original_Tommy%27s_World_Famous_Hamburgers,_Los_Angeles,_California_LCCN2013632497.tif",
+            "license": "Public domain",
+            "licenseUrl": "https://www.loc.gov/pictures/item/2013632497/"
+          }
+        }
+      }
+    ],
+    "driveLead": "Don't drive high.",
+    "driveRest": "Get the snacks delivered, take a rideshare, or hand the keys to a sober friend."
+  },
+  "picks": {
+    "intro": "Shows, events and tools worth your attention this week. Not paid placements.",
+    "items": [
+      {
+        "kind": "Have your say · Through Dec. 24",
+        "title": "Comment on California's variety-pack rule",
+        "body": "The DCC is taking written comments through Dec. 24 on revised rules that would allow multipacks and gift-basket variety packs and raise the adult-use limit for concentrate and topical packages to 2,000 mg. The notice lists the email address and mailing address. Our feature explains what's in it.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-01-r-multipack-cannabis-goods/",
+          "label": "DCC rulemaking page →"
+        },
+        "also": {
+          "href": "https://thestonerpost.com/culture/california-2000-mg-concentrates-variety-packs/",
+          "label": "Our feature"
+        }
+      },
+      {
+        "kind": "Tool · Free · 24/7",
+        "title": "Alzheimer's Association 24/7 Helpline",
+        "body": "If today's feature hits close to home, the Alzheimer's Association runs a free helpline at 800-272-3900, staffed around the clock, 365 days a year, with interpreters for more than 200 languages. It's for people living with dementia, caregivers, families and anyone with questions, and calls are confidential, per the association.",
+        "link": {
+          "href": "https://www.alz.org/help-support/resources/helpline",
+          "label": "Helpline details →"
+        },
+        "also": {
+          "href": "https://thestonerpost.com/culture/alzheimers-cannabis-research/",
+          "label": "Our feature"
+        }
+      },
+      {
+        "kind": "Tool · Free",
+        "title": "Real CA Cannabis: Find Legal Retailers",
+        "body": "The California Department of Cannabis Control runs a free retailer finder, and the DCC license search lists license status and expiration. With the federal hemp change in effect, it's the quickest way to check that a shop or delivery service is state licensed before you buy. We used the DCC license search for every deal above.",
+        "link": {
+          "href": "https://real.cannabis.ca.gov/licensed-retailers/",
+          "label": "Find legal retailers →"
+        },
+        "also": {
+          "href": "https://search.cannabis.ca.gov/",
+          "label": "License search"
+        }
+      }
+    ]
+  }
+}

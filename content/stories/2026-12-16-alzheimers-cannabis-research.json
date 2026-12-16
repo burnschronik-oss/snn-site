@@ -1,0 +1,37 @@
+{
+ "slug": "alzheimers-cannabis-research",
+ "position": 1,
+ "lead": true,
+ "category": "Science · Feature",
+ "categoryClass": "sci",
+ "source": "The Stoner Post",
+ "published": "Feature, Dec. 16, 2026",
+ "headline": "Weed and Alzheimer's: What the Research Actually Shows",
+ "dek": "Lab dishes and mice, a hospice trial for agitation, and population studies that disagree. None of it shows cannabis helps memory in people with Alzheimer's.",
+ "body": "Posts about cannabis wiping out Alzheimer's proteins keep going around. We read the research they're built on, from a 2016 Salk Institute cell study to a Nov. 26 brain-scan paper.\n\nThe plaque results come from cells and mice. The best human trial, LiBBY, measured agitation in 120 hospice-eligible dementia patients, not memory. Talk to a doctor; this is reporting, not medical advice.",
+ "link": {
+  "href": "https://thestonerpost.com/culture/alzheimers-cannabis-research/",
+  "label": "Read the full feature →"
+ },
+ "also": {
+  "href": "https://www.eurekalert.org/news-releases/1135740",
+  "label": "Georgetown on the LiBBY trial",
+  "prefix": "source:"
+ },
+ "image": {
+  "image": "images/articles/photos/alzheimers-cannabis-research-hero.webp",
+  "og": "images/articles/photos/alzheimers-cannabis-research-og.jpg",
+  "alt": "Several laboratory micropipettes, including an electronic one on a charging stand, on a lab bench.",
+  "caption": "Lab micropipettes (file photo). Most of the plaque research in this story happened in labs like this, on cells and mice.",
+  "credit": {
+   "author": "Gannu03",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electronic_micropipette_01.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "width": 1600,
+  "height": 900
+ },
+ "date": "2026-12-16"
+}

@@ -949,6 +949,14 @@ function businessEmailLink() {
 
 // Structured-data author (SEO, Dec. 14, 2026). Sean's pieces credit him as a person with his title, as the About
 // masthead does. The house byline "T.S. Post" and the desk bylines are the publication, linked to the About page.
+// House byline change (Sean, Dec. 16, 2026): the Editor-in-Chief's byline is "Hunter S. Post" on pieces dated
+// 2026-12-16 or later. Earlier pieces keep "T.S. Post". Sean's own pieces stay "Sean".
+const HOUSE_BYLINE_SWITCH = "2026-12-16";
+function houseByline(date) {
+  return String(date || "") >= HOUSE_BYLINE_SWITCH ? "Hunter S. Post" : "T.S. Post";
+}
+const HOUSE_BYLINES = new Set(["T.S. Post", "Hunter S. Post"]);
+
 function authorLd(byline) {
   const name = String(byline || "T.S. Post");
   if (/^Sean\b/.test(name)) return { "@type": "Person", name: "Sean Burns", jobTitle: "Publisher & Editor", url: `${ORIGIN}/about/` };
@@ -1040,7 +1048,8 @@ function validateColumn(article, fileName, where, byline, folder) {
   only(article, ["publish", "title", "dek", "byline", "date", "slug", "category", "categoryClass", "tags", "body", "sources", "image"], where);
   str(article, "title", where);
   str(article, "dek", where);
-  if (article.byline !== byline && article.byline !== "T.S. Post" && article.byline !== "Sean") fail(`${where}.byline must be "${byline}", "T.S. Post" or "Sean"`);
+  if (article.byline !== byline && !HOUSE_BYLINES.has(article.byline) && article.byline !== "Sean") fail(`${where}.byline must be "${byline}", "${houseByline(article.date)}" or "Sean"`);
+  if (HOUSE_BYLINES.has(article.byline) && article.byline !== houseByline(article.date)) fail(`${where}.byline must be "${houseByline(article.date)}" for a piece dated ${article.date} (the house byline is "Hunter S. Post" from ${HOUSE_BYLINE_SWITCH}, "T.S. Post" before)`);
   parseIso(article.date, `${where}.date`);
   const slug = str(article, "slug", where);
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) fail(`${where}.slug must be lowercase words separated by hyphens`);
@@ -3435,7 +3444,7 @@ function storyJsonLd(story) {
       url: `${ORIGIN}${story.path || storyPath(story)}`,
       date: story.date,
       modified: story.updated || story.date,
-      author: "T.S. Post",
+      author: storyCardByline(story),
       image: story.image,
       words: wordCount(`${title} ${story.dek || ""} ${story.body || ""}`),
       section: isReview ? "Reviews" : String(story.category).split("·")[0].trim(),
@@ -3850,10 +3859,11 @@ function ownPieceFor(story) {
 }
 
 // Dec. 15, 2026 (Sean): a story card for one of our own long-form pieces shows that piece's byline,
-// so a card for a piece by Sean reads "By Sean". Every other story card stays "By T.S. Post".
+// so a card for a piece by Sean reads "By Sean". Every other story card shows the house byline for its date:
+// "By Hunter S. Post" from Dec. 16, 2026, "By T.S. Post" before that.
 function storyCardByline(story) {
   const piece = ownPieceFor(story);
-  return piece && piece.byline ? piece.byline : "T.S. Post";
+  return piece && piece.byline ? piece.byline : houseByline(story.date);
 }
 
 function renderContinuation(story, piece, prefix) {
@@ -3872,7 +3882,7 @@ function renderContinuation(story, piece, prefix) {
   const tail = render(blocks.slice(split));
   const sameHero = story.image && piece.image && story.image.image === piece.image.image;
   const pieceHero = !sameHero && piece.image ? renderHero(piece.image, prefix) : "";
-  const bylineNote = piece.byline && piece.byline !== "T.S. Post" ? `<p class="cont-byline">By ${esc(piece.byline)}</p>` : "";
+  const bylineNote = piece.byline && !HOUSE_BYLINES.has(piece.byline) ? `<p class="cont-byline">By ${esc(piece.byline)}</p>` : "";
   const sources = piece.sources && piece.sources.length
     ? `<h3>Sources</h3><ul>${piece.sources.map((source) => renderColumnSource(source)).join("")}</ul>`
     : "";
@@ -4002,7 +4012,7 @@ function renderMediaKit(prefix, data = {}) {
     <ul>
       <li><strong>Sean Burns</strong>, Publisher &amp; Editor. Writes the coverage and the reviews. <a href="mailto:sean@thestonerpost.com">sean@thestonerpost.com</a></li>
     </ul>
-    <p>Articles are bylined T.S. Post, and pieces Sean writes are bylined Sean. Sean is responsible for everything we publish.</p>
+    <p>New articles are bylined Hunter S. Post (pieces published before Dec. 16, 2026 keep the T.S. Post byline), and pieces Sean writes are bylined Sean. Sean is responsible for everything we publish.</p>
     <h3>Coverage areas</h3>
     <ul>
       <li>US cannabis policy, legalization, business, and science</li>
@@ -4202,7 +4212,7 @@ function feedItems(stories, culture, grow, reviews = []) {
       link: `${ORIGIN}${story.path || storyPath(story)}`,
       date: story.updated || story.date,
       description: story.dek || story.body.split("\n")[0],
-      author: "T.S. Post",
+      author: storyCardByline(story),
       content: String(story.body || "").split(/\n+/).map((para) => plain(para)).filter(Boolean),
       image: story.image && story.image.og ? { url: `${ORIGIN}/${story.image.og}`, type: "image/jpeg", length: (() => { try { return fs.statSync(path.join(ROOT, "assets", story.image.og)).size; } catch (e) { return 0; } })() } : null,
     });
@@ -4348,7 +4358,7 @@ function fullFeedStory(story) {
     link: `${ORIGIN}${story.path || storyPath(story)}`,
     date: story.updated || story.date,
     description: feedExcerpt(story.dek, story.body),
-    author: "T.S. Post",
+    author: storyCardByline(story),
     html: parts.filter(Boolean).join("\n"),
     image,
   };
@@ -5124,6 +5134,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!titleOf(home) || titleOf(home) === titleOf(editionHtml)) fail("Homepage and edition titles are not unique");
   const newsHtml = fs.readFileSync(path.join(outDir, "news", "index.html"), "utf8");
   if (!newsHtml.includes("By T.S. Post")) fail("News stories are missing the T.S. Post byline");
+  if (stories.some((st) => String(st.date) >= HOUSE_BYLINE_SWITCH && !ownPieceFor(st)) && !newsHtml.includes("By Hunter S. Post")) fail("News stories dated 2026-12-16 or later are missing the Hunter S. Post byline");
   if (newsHtml.includes("By The Stoner Post")) fail("News page still shows the old By The Stoner Post byline");
   const floridaStory = stories.find((story) => (story.slug || "") === "florida-ag-lawsuit" || (story.path || storyPath(story) || "").includes("florida-ag-lawsuit"));
   const floridaRel = floridaStory ? (floridaStory.path || storyPath(floridaStory)).replace(/^\//, "") : "news/2026/12/04/florida-ag-lawsuit/";
@@ -5417,6 +5428,10 @@ function selfTest(editions, potw, strain, recipe, culture, grow, stories, review
   // Section check (Dec. 15, 2026): a policy story labeled Lifestyle & Culture, a grow piece filed under culture, and a
   // stub whose label disagrees with its full piece must all fail; the real content must pass.
   if (sectionProblems({ stories, culture, grow }).length) fail("self-test: the real content fails the section check");
+  if (houseByline("2026-12-15") !== "T.S. Post") fail("self-test: a Dec. 15, 2026 piece did not get the T.S. Post byline");
+  if (houseByline("2026-12-16") !== "Hunter S. Post" || houseByline("2027-01-04") !== "Hunter S. Post") fail("self-test: a piece dated Dec. 16, 2026 or later did not get the Hunter S. Post byline");
+  if (storyCardByline({ date: "2026-12-16", slug: "self-test-byline", link: { href: "https://example.com/" } }) !== "Hunter S. Post") fail("self-test: a new story card is not bylined Hunter S. Post");
+  if (storyCardByline({ date: "2026-12-14", slug: "self-test-byline", link: { href: "https://example.com/" } }) !== "T.S. Post") fail("self-test: an older story card lost its T.S. Post byline");
   if (briefHasNonPolicy([{ tag: "Federal" }, { tag: "State" }, { tag: "Courts" }])) fail("self-test: an all-policy daily brief passed the non-policy check");
   if (!briefHasNonPolicy([{ tag: "Federal" }, { tag: "Pop Culture" }])) fail("self-test: a brief with a Pop Culture line failed the non-policy check");
   {
