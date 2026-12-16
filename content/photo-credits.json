@@ -766,6 +766,19 @@
     },
     {
       "article": "content/recipe-of-the-week.json",
+      "slug": "fruity-pebbles-treats",
+      "file": "assets/images/recipes/fruity-pebbles-treats.webp",
+      "commonsFile": "File:Fruity-Pebbles-Treats.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruity-Pebbles-Treats.jpg",
+      "author": "Evan-Amos",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalDimensions": "3280x1840",
+      "checked": "2026-12-15",
+      "kind": "representative (store-bought Fruity Pebbles treat bar, not this recipe)"
+    },
+    {
+      "article": "content/past-recipes.json",
       "slug": "salted-maple-popcorn",
       "file": "assets/images/recipes/salted-maple-popcorn.webp",
       "commonsFile": "File:Popcorn Confection.jpg",

@@ -1,58 +1,59 @@
 {
-  "weekOf": "2026-12-07",
-  "title": "Salted maple stovetop popcorn with infused coconut oil",
-  "intro": "Movie-night snack, two steps. Make a small jar of infused coconut oil, then pop a pot of corn and toss it in a salty-sweet maple glaze. This card will not guess how strong your batch is.",
+  "weekOf": "2026-12-14",
+  "title": "Fruity Pebbles treats with cannabutter",
+  "intro": "The Saturday-morning classic, all grown up. Make a small batch of cannabutter, melt it down with marshmallows, and fold in a bright pile of Fruity Pebbles. Press, cool, cut, and try very hard to wait the two hours. This card will not guess how strong your batch is.",
   "parts": [
     {
-      "name": "1. Infused coconut oil",
-      "note": "Makes a little more than you need. Label the jar, keep it in the fridge, and keep it away from kids and pets.",
+      "name": "1. Cannabutter",
+      "note": "You only need 6 tablespoons for the treats. The rest keeps in the fridge, labeled, away from kids and pets.",
       "ingredients": [
-        "1/2 cup refined coconut oil",
+        "1/2 cup (1 stick / 113 g) unsalted butter",
         "3.5 grams cannabis flower, ground",
-        "1/4 cup water"
+        "1/2 cup water"
       ],
       "steps": [
-        "Heat the oven to 240°F (115°C). Spread the ground flower on a parchment-lined baking sheet and bake 40 minutes, stirring once, until it looks toasted, not dark. That's the decarb.",
-        "Put the coconut oil and water in a small saucepan over the lowest heat. When the oil melts, stir in the toasted flower.",
-        "Hold it at a bare shimmer, never a boil, for 45 to 60 minutes, stirring now and then.",
-        "Strain through cheesecloth or a fine strainer into a heatproof jar. Let it drip, then give it a gentle press.",
-        "Chill until firm. If water settles at the bottom, lift the oil off and toss the water. Label the jar with the date and \"contains cannabis.\""
+        "Heat the oven to 240°F (115°C). Spread the ground flower on a parchment-lined baking sheet and bake 40 minutes, stirring once, until it looks toasted, not black. That's the decarb.",
+        "Put the butter and water in a small saucepan on the lowest heat. When the butter melts, stir in the toasted flower.",
+        "Keep it at a bare shimmer, never a hard boil, for 45 to 60 minutes, stirring now and then.",
+        "Pour it through cheesecloth or a fine strainer into a heatproof jar. Let it drip, then give it a gentle press.",
+        "Chill until firm. If water settles underneath, lift the butter off and toss the water. Label the jar with the date and \"contains cannabis.\""
       ]
     },
     {
-      "name": "2. The popcorn",
-      "pan": "Large heavy pot with a lid",
-      "yield": "About 10 cups, for 4 to 6 people to share",
+      "name": "2. The treats",
+      "pan": "9x13-inch baking pan, buttered or lined with parchment",
+      "yield": "24 squares",
       "ingredients": [
-        "2 tablespoons plain refined coconut oil, for popping",
-        "1/2 cup popcorn kernels",
-        "2 tablespoons infused coconut oil, from the step above",
-        "2 tablespoons pure maple syrup",
-        "1/2 teaspoon fine salt, plus more to taste",
-        "Pinch of cinnamon (optional)"
+        "6 tablespoons cannabutter, from the step above",
+        "10 oz marshmallows (about 40 regular), plus 1 cup mini marshmallows (optional, for extra goo)",
+        "6 cups Fruity Pebbles cereal",
+        "Butter or cooking spray, for the pan and spatula"
       ],
       "steps": [
-        "Put the plain coconut oil and three kernels in the pot over medium-high heat. When those three pop, add the rest of the kernels in one layer, cover, and take the pot off the heat for 30 seconds.",
-        "Back on the heat. Shake the pot every few seconds, with the lid slightly open to let steam out. When the pops slow to a few seconds apart, pull it off and tip the popcorn into a big bowl.",
-        "In a small pan on the lowest heat, melt the infused coconut oil with the maple syrup, salt and cinnamon. Stir just until it's smooth and warm. Don't let it bubble hard.",
-        "Drizzle the glaze over the popcorn a little at a time, tossing as you go so every handful gets some.",
-        "Taste, add a pinch more salt if you like, and serve it in one shared bowl, labeled, away from anyone under 21. Go slow. Edibles take their time."
+        "Butter the pan, or line it with parchment and butter the parchment. Butter a spatula too.",
+        "Melt the cannabutter in a large pot over low heat. Don't let it brown.",
+        "Add the regular marshmallows and stir until they're almost fully melted and smooth. Pull the pot off the heat.",
+        "If you're using the mini marshmallows, stir them in now. They stay a little chunky, which is the fun part.",
+        "Pour in the cereal and fold gently with the spatula until every piece is coated. Move fast, because the mixture firms up as it cools.",
+        "Tip it into the pan and press it out lightly into an even layer. Pushing hard makes dense, chewy bricks, so go easy.",
+        "Let it cool at room temperature for about an hour, until set. Skip the fridge, which makes them hard.",
+        "Lift the slab out and cut 24 squares with a buttered knife. Store them in a labeled, airtight container, away from anyone under 21, and away from kids and pets. Eat one small piece first and give it time."
       ]
     }
   ],
   "image": {
-    "image": "images/recipes/salted-maple-popcorn.webp",
-    "alt": "A close-up of glossy caramel-coated popcorn in a pile.",
+    "image": "images/recipes/fruity-pebbles-treats.webp",
+    "alt": "A colorful Fruity Pebbles cereal treat bar with white icing drizzled across the top.",
     "width": 1600,
     "height": 900,
-    "caption": "Representative photo, not from this recipe: caramel popcorn, close up.",
+    "caption": "Representative photo, not from this recipe: a store-bought Fruity Pebbles treat bar.",
     "representative": true,
     "credit": {
-      "author": "Capvideo",
+      "author": "Evan-Amos",
       "source": "Wikimedia Commons",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Popcorn_Confection.jpg",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruity-Pebbles-Treats.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
     }
   }
 }

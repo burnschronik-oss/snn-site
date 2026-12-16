@@ -1334,3 +1334,20 @@ html.tsp-js .cont.is-open .cont-actions{display:none}
    so each card lines up with its own entry on wide screens. */
 .column .movie-row{clear:both}
 .column .movie-row::after{content:"";display:block;clear:both}
+
+/* Past recipes under the current Recipe of the Week (Dec. 15, 2026) */
+.past-recipes{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.past-recipe{background:var(--card);border:3px solid var(--border);border-radius:12px;box-shadow:4px 4px 0 var(--shadow)}
+.past-recipe summary{display:flex;flex-direction:column;gap:4px;padding:14px 44px 14px 16px;cursor:pointer;position:relative;list-style:none;min-height:44px}
+.past-recipe summary::-webkit-details-marker{display:none}
+.past-recipe summary::after{content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);font:800 28px/1 var(--disp);color:var(--haze-text)}
+.past-recipe[open] summary::after{content:"\2212"}
+.past-recipe summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:10px}
+.past-recipe-title{font:800 24px/1.05 var(--disp)}
+.past-recipe-week{font:800 13px/1 var(--disp);letter-spacing:.12em;text-transform:uppercase;color:var(--haze-text)}
+.past-recipe-body{padding:0 16px 16px}
+.past-recipe-body > p{margin:0 0 14px}
+.past-recipe-photo{margin:0 0 14px}
+.past-recipe-photo img{aspect-ratio:16/9}
+.past-recipe-links{margin:14px 0 0;font-size:14.5px}
+.past-recipe-back{margin:18px 0 0}

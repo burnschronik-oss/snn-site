@@ -1242,6 +1242,11 @@ function loadRecipe() {
   const where = "content/recipe-of-the-week.json";
   const recipe = readJson(path.join(ROOT, where));
   only(recipe, ["weekOf", "title", "intro", "parts", "adaptedFrom", "image"], where);
+  validateRecipeBody(recipe, where);
+  return recipe;
+}
+
+function validateRecipeBody(recipe, where) {
   parseIso(recipe.weekOf, `${where}.weekOf`);
   str(recipe, "title", where);
   str(recipe, "intro", where);
@@ -1265,7 +1270,28 @@ function loadRecipe() {
   const flat = JSON.stringify(recipe);
   if (/\$\s*\d/.test(flat)) fail(`${where} must not include a price`);
   if (/\d+\s*mg\b/i.test(flat)) fail(`${where} must not invent a milligram dose`);
-  return recipe;
+}
+
+// Past recipes (Sean, Dec. 15, 2026): earlier Infused Recipes of the Week, newest first, listed under the current one on /recipes/.
+function loadPastRecipes(current) {
+  const where = "content/past-recipes.json";
+  const file = path.join(ROOT, where);
+  if (!fs.existsSync(file)) return [];
+  const list = readJson(file);
+  if (!Array.isArray(list)) fail(`${where} must be a list of recipes, newest first`);
+  const slugs = new Set();
+  list.forEach((recipe, index) => {
+    const at = `${where}[${index}]`;
+    only(recipe, ["slug", "weekOf", "title", "intro", "parts", "adaptedFrom", "image"], at);
+    str(recipe, "slug", at);
+    if (!/^[a-z0-9][a-z0-9-]*$/.test(recipe.slug)) fail(`${at}.slug must be lowercase letters, digits and hyphens`);
+    if (slugs.has(recipe.slug)) fail(`${at}.slug "${recipe.slug}" is used twice`);
+    slugs.add(recipe.slug);
+    validateRecipeBody(recipe, at);
+    if (current && recipe.title === current.title) fail(`${at} repeats the current recipe "${recipe.title}"`);
+    if (index > 0 && recipe.weekOf > list[index - 1].weekOf) fail(`${at} is out of order; list past recipes newest first`);
+  });
+  return list;
 }
 
 function esc(value) {
@@ -1668,7 +1694,7 @@ function renderStrain(strain, prefix) {
   </section>`;
 }
 
-function renderRecipe(recipe, prefix) {
+function renderRecipeParts(recipe) {
   const parts = recipe.parts.map((part) => {
     const facts = ["pan", "bake", "yield"].filter((key) => part[key]).map((key) => `<span><b>${esc(key === "yield" ? "Yield" : key === "bake" ? "Bake" : "Pan")}</b> ${esc(part[key])}</span>`).join("");
     const ingredients = part.ingredients.map((item) => `<li>${inline(item)}</li>`).join("");
@@ -1684,6 +1710,15 @@ function renderRecipe(recipe, prefix) {
         <ol>${steps}</ol>
       </article>`;
   }).join("\n      ");
+  return parts;
+}
+
+const RECIPE_SAFE = `<aside class="recipe-safe">
+        <p><strong>Adults 21+ only, where legal.</strong> Potency varies a lot with flower and method, and The Stoner Post can't tell you the dose of your batch. Start low (a small piece), wait at least 2 hours before eating more, since edibles kick in slowly. Label them clearly and keep them away from kids and pets. Don't drive.</p>
+      </aside>`;
+
+function renderRecipe(recipe, prefix) {
+  const parts = renderRecipeParts(recipe);
   const credit = recipe.adaptedFrom
     ? `<p class="recipe-credit">Adapted from ${extLink(recipe.adaptedFrom.href, recipe.adaptedFrom.label)}.</p>`
     : "";
@@ -1699,11 +1734,60 @@ function renderRecipe(recipe, prefix) {
       ${parts}
       </div>
       ${credit}
-      <aside class="recipe-safe">
-        <p><strong>Adults 21+ only, where legal.</strong> Potency varies a lot with flower and method, and The Stoner Post can't tell you the dose of your batch. Start low (a small piece), wait at least 2 hours before eating more, since edibles kick in slowly. Label them clearly and keep them away from kids and pets. Don't drive.</p>
-      </aside>
+      ${RECIPE_SAFE}
       <p class="recipe-print-foot">The Stoner Post, thestonerpost.com</p>
     </article>
+  </section>`;
+}
+
+// Past recipes under the current one on /recipes/ (Sean, Dec. 15, 2026). Each opens in place, and each links to its own page, which has a Print recipe button.
+function renderPastRecipes(past, prefix) {
+  if (!past.length) return "";
+  const items = past.map((recipe) => `<li class="past-recipe-item">
+        <details class="past-recipe" id="past-${esc(recipe.slug)}">
+          <summary><span class="past-recipe-title">${esc(recipe.title)}</span><span class="past-recipe-week">Week of ${esc(formatLong(recipe.weekOf))}</span></summary>
+          <div class="past-recipe-body">
+            ${renderPlaceFigure(recipe.image, prefix, "past-recipe-photo")}
+            <p>${inline(recipe.intro)}</p>
+            <div class="recipe-parts">
+            ${renderRecipeParts(recipe)}
+            </div>
+            ${RECIPE_SAFE}
+            <p class="past-recipe-links"><a href="${esc(prefix)}recipes/${esc(recipe.slug)}/">Open this recipe on its own page to print it</a></p>
+          </div>
+        </details>
+      </li>`).join("\n      ");
+  return `
+  <section class="sec" id="past-recipes" aria-labelledby="h-past-recipes">
+    <div class="sec-h"><h2 id="h-past-recipes">Past recipes</h2><p>Earlier Infused Recipes of the Week. Tap one to open it.</p></div>
+    <ul class="past-recipes">
+      ${items}
+    </ul>
+  </section>`;
+}
+
+// A past recipe on its own page, /recipes/<slug>/, laid out like the current recipe so the same Print recipe button works.
+function renderPastRecipePage(recipe, prefix) {
+  const parts = renderRecipeParts(recipe);
+  const credit = recipe.adaptedFrom
+    ? `<p class="recipe-credit">Adapted from ${extLink(recipe.adaptedFrom.href, recipe.adaptedFrom.label)}.</p>`
+    : "";
+  return `<section class="sec" id="recipe" aria-labelledby="h-recipe">
+    <div class="sec-h"><h2 id="h-recipe">Past recipe</h2><p>From the Infused Recipe of the Week archive. Not a paid placement.</p></div>
+    <article class="recipe">
+      ${renderPlaceFigure(recipe.image, prefix, "recipe-photo")}
+      <p class="week">Week of ${esc(formatLong(recipe.weekOf))}</p>
+      <h3 class="recipe-title">${esc(recipe.title)}</h3>
+      <p>${inline(recipe.intro)}</p>
+      <p class="recipe-actions"><button type="button" class="print-recipe" id="print-recipe">Print recipe</button></p>
+      <div class="recipe-parts">
+      ${parts}
+      </div>
+      ${credit}
+      ${RECIPE_SAFE}
+      <p class="recipe-print-foot">The Stoner Post, thestonerpost.com</p>
+    </article>
+    <p class="past-recipe-back"><a href="${esc(prefix)}recipes/#past-recipes">Back to all recipes</a></p>
   </section>`;
 }
 
@@ -4355,7 +4439,7 @@ ${rows}
 `;
 }
 
-function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], strain, recipe, potw, showArchive }) {
+function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], strain, recipe, pastRecipes = [], potw, showArchive }) {
   const latest = editions[0].date;
   const columnDate = (articles) => (articles[0] ? articles[0].date : latest);
   const strainDate = `${strain.month}-01` > latest ? `${strain.month}-01` : latest;
@@ -4371,6 +4455,7 @@ function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], s
     ["/grow/", columnDate(grow)],
     ["/strains/", strainDate],
     ["/recipes/", recipe.weekOf],
+    ...pastRecipes.map((past) => [`/recipes/${past.slug}/`, past.weekOf]),
     ["/photos/", potw.weekOf],
     ["/about/", latest],
     ["/media-kit/", latest],
@@ -4423,7 +4508,7 @@ function renderNewsSitemap(stories, latestDate, features = []) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n${rows}\n</urlset>\n`;
 }
 
-function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], stories = [], reviews = [], outDir }) {
+function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture = [], grow = [], stories = [], reviews = [], outDir }) {
   fs.rmSync(outDir, { recursive: true, force: true });
   fs.mkdirSync(outDir, { recursive: true });
   const showArchive = editions.length > 1;
@@ -4468,7 +4553,9 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   const writeSection = (slug, title, description, body, jsonLd, ogType, ogImage) => {
     const dir = path.join(outDir, slug);
     fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join(dir, "index.html"), pageShell(title, description, `/${slug}/`, sectionPrefix, body, showArchive, jsonLd, ogType, ogImage));
+    // Nested section pages such as /recipes/<slug>/ sit one folder deeper, so their relative links need ../../ (Dec. 15, 2026).
+    const prefix = "../".repeat(slug.split("/").length);
+    fs.writeFileSync(path.join(dir, "index.html"), pageShell(title, description, `/${slug}/`, prefix, body, showArchive, jsonLd, ogType, ogImage));
   };
   const catalog = stories.length ? stories : editionStories(latest, []);
   const leadLine = (catalog[0] && catalog[0].headline) || latest.topStories.lead.headline;
@@ -4550,7 +4637,11 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   }
   writeSection("munchies", "The Stoner Post Munchies", clip(`National Food Day and snack stops for ${latest.dateDisplay}. Adults 21+.`), renderMunchiesPage(editions, sectionPrefix), undefined, undefined, ogImageFor(SITE.sectionImages.munchies));
   writeSection("strains", `The Stoner Post Strains · ${strain.strain}`, clip(`${strain.strain} is Strain of the Month. ${strain.blurb}`), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/strains/", "The Stoner Post Strains")}${renderStrain(strain, sectionPrefix)}${editions.map((edition, index) => `<section class="sec"><div class="sec-h"><h2>Picks · ${esc(edition.dateDisplay)}</h2></div>${renderPicks(edition, index === 0 ? "picks" : `picks-${edition.date}`)}</section>`).join("")}</main>`, undefined, undefined, strain.og ? ogImageFor({ og: strain.og.image, alt: strain.og.alt }) : undefined);
-  writeSection("recipes", `The Stoner Post Recipes · ${recipe.title}`, clip(recipe.intro), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/recipes/", recipe.title)}${renderRecipe(recipe, sectionPrefix)}</main>`);
+  writeSection("recipes", `The Stoner Post Recipes · ${recipe.title}`, clip(recipe.intro), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/recipes/", recipe.title)}${renderRecipe(recipe, sectionPrefix)}${renderPastRecipes(pastRecipes, sectionPrefix)}</main>`);
+  for (const past of pastRecipes) {
+    const pastPrefix = "../../";
+    writeSection(`recipes/${past.slug}`, `The Stoner Post Recipes · ${past.title}`, clip(past.intro), `<main id="top" class="wrap">${shareLink(pastPrefix, `/recipes/${past.slug}/`, past.title)}${renderPastRecipePage(past, pastPrefix)}</main>`);
+  }
   writeSection("photos", `The Stoner Post Photos · ${potw.title}`, clip(potw.caption), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/photos/", "The Stoner Post Picture of the Week")}${renderPicture(potw, sectionPrefix)}</main>`);
   const growIndex = renderColumnIndex(grow, "grow", "Grow", "Weekly home-grow notes from The Stoner Post Grow Desk. Adults 21+ only. Check your state and local law. California allows adults 21+ to grow up to six plants.", sectionPrefix);
   writeSection("grow", "The Stoner Post Grow", grow[0] ? clip(grow[0].dek) : "Weekly Grow Tips from The Stoner Post Grow Desk for adults 21+. Nothing is filed yet.", growIndex.replace("</main>", `${renderGrowForm()}</main>`));
@@ -4692,7 +4783,7 @@ function buildSite({ editions, potw, strain, recipe, culture = [], grow = [], st
   ].join("\n"));
   fs.writeFileSync(path.join(outDir, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /search/\n\nSitemap: ${ORIGIN}/sitemap.xml\nSitemap: ${ORIGIN}/news-sitemap.xml\n`);
   fs.writeFileSync(path.join(outDir, `${INDEXNOW_KEY}.txt`), `${INDEXNOW_KEY}\n`);
-  const entries = sitemapEntries({ editions, culture, grow, stories, reviews, strain, recipe, potw, showArchive });
+  const entries = sitemapEntries({ editions, culture, grow, stories, reviews, strain, recipe, pastRecipes, potw, showArchive });
   fs.writeFileSync(path.join(outDir, "sitemap.xml"), renderSitemap(entries));
   fs.writeFileSync(path.join(outDir, "news-sitemap.xml"), renderNewsSitemap(stories.length ? stories : [], editions[0].date, culture));
   fs.writeFileSync(path.join(outDir, "feed.xml"), renderFeed(feedItems(stories.length ? stories : catalog, culture, grow, reviews)));
@@ -5579,6 +5670,7 @@ async function main() {
   const potw = loadPotw();
   const strain = loadStrain();
   const recipe = loadRecipe();
+  const pastRecipes = loadPastRecipes(recipe);
   const includeDrafts = process.argv.includes("--drafts");
   const culture = loadColumns("culture", "The Stoner Post Culture Desk", includeDrafts);
   const grow = loadColumns("grow", "The Stoner Post Grow Desk", includeDrafts);
@@ -5590,7 +5682,7 @@ async function main() {
     return;
   }
   const outDir = path.join(ROOT, "dist");
-  buildSite({ editions, potw, strain, recipe, culture, grow, stories, reviews, outDir });
+  buildSite({ editions, potw, strain, recipe, pastRecipes, culture, grow, stories, reviews, outDir });
   await require("./responsive-images").run(outDir, ROOT);
   const archive = editions.length > 1 ? "archive page on" : "no archive link";
   console.log(`Built ${editions.length} edition(s) → dist/ (${archive})`);
