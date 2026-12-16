@@ -3254,9 +3254,19 @@ function renderReviewsIndex(reviews, prefix) {
       <p class="strain-law">Purchased by The Stoner Post or legally grown. Disclosure every time. Licensed California retail only when a shop is involved. Sean has the final say. ${esc(REVIEW_NOTICE)}</p>
       ${shareLink(prefix, "/reviews/", "The Weekly Burn")}
       <section class="river" aria-label="Reviews">${list}</section>
+      ${renderReviewAsk(prefix)}
     </section>
     ${renderReviewForm()}
   </main>`;
+}
+
+// Reader question at the end of every Weekly Burn review and on /reviews/ (Sean, Dec. 15, 2026).
+// "note" goes to the existing review submission form on /reviews/#submit.
+function renderReviewAsk(prefix) {
+  const p = prefix || "";
+  return `<aside class="col-box review-ask" aria-label="Suggest a review">
+    <p>Is there a brand, strain, store or device you'd like us to honestly review? Drop us a <a href="${esc(p + "reviews/#submit")}">note</a>, message or comment and we'll take a look.</p>
+  </aside>`;
 }
 
 function renderReviewPhotos(photos, prefix) {
@@ -3297,6 +3307,7 @@ function renderReviewArticle(review, prefix) {
     ${body}
     ${renderRating(review.rating)}
     ${renderReviewPhotos(review.photos, prefix)}
+    ${renderReviewAsk(prefix)}
     ${sources}
     ${shareLink(prefix, review.path, review.title)}
     ${renderArticleCta(prefix)}
