@@ -18,17 +18,10 @@
     "prefix": "also:"
   },
   "image": {
-    "image": "images/articles/photos/top-10-christmas-stoner-movies-hero.webp",
-    "og": "images/articles/photos/top-10-christmas-stoner-movies-og.jpg",
-    "alt": "Fox Plaza, a glass-and-stone office tower in Los Angeles's Century City, rising above treetops and rooftops under a clear blue sky.",
-    "caption": "Fox Plaza in Century City, the tower that stood in for Nakatomi Plaza in Die Hard (file photo, not from the film).",
-    "credit": {
-      "author": "Alexis Doine",
-      "source": "Wikimedia Commons",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fox_Plaza_(Los_Angeles,_Century_CIty)_August_2024.JPG",
-      "license": "CC0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    },
+    "image": "images/articles/photos/xmas-stoner-movies-hero.webp",
+    "og": "images/articles/photos/xmas-stoner-movies-og.jpg",
+    "alt": "A cozy living room on Christmas night set up for a movie night: a lit Christmas tree with glass ornaments, stockings and candy canes on a brick fireplace mantel, and a softly glowing TV. On the wooden coffee table in front sit a clear glass beaker bong and a smaller glass tube, three hand-rolled joints on a wooden tray, a bowl of chips, iced sugar cookies, dark chocolate, candy canes and a mug of cocoa with marshmallows.",
+    "caption": "AI-generated illustration: The Stoner Post.",
     "width": 1600,
     "height": 900
   },
