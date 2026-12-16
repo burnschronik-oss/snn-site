@@ -1812,6 +1812,8 @@ function renderNav(prefix, { showArchive, currentPath }) {
   const sections = [
     ["", "Front"],
     ["news/", "News"],
+    // Preview only (Dec. 16, 2026): the new Around the World feature sits right after News, since it is half policy explainer.
+    ...(WORLD ? [["around-the-world/", "World"]] : []),
     ["deals/", "Deals"],
     ["munchies/", "Munchies"],
     ["local-vibe/", "Local Vibe"],
@@ -4492,6 +4494,7 @@ function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], s
     ["/privacy/", latest],
     ["/contact/", latest],
     ["/guide/", latest],
+    ...(WORLD ? [["/around-the-world/", WORLD.data.date > latest ? latest : WORLD.data.date]] : []),
     ["/giveaway/", latest],
     ["/giveaway/rules/", latest],
   ];
@@ -4536,6 +4539,274 @@ function renderNewsSitemap(stories, latestDate, features = []) {
   </url>`).join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n${rows}\n</urlset>\n`;
 }
+
+// ---------- Cannabis Around the World (preview, Dec. 16, 2026) ----------
+// Sean, Dec. 16, 2026, 8:19 AM PT: "Start a cannabis around the world page feature different strains from around the world,
+// odd how different countries what they have, how their laws are, etc. Have an interactive map, click on country or province
+// and the laws." Content lives in content/around-the-world.json (so the house style lint covers it). Map shapes come from
+// scripts/data/world-geo.json, built by scripts/make-world-map.js from Natural Earth (public domain). No tiles, no map service.
+const WORLD_STATUSES = ["sales", "grow", "tolerated", "varies", "illegal"];
+const WORLD_ZOOMS = [
+  ["world", "World", null],
+  ["na", "N. America", ["USA", "MEX", "CAN", "JAM", "CUB", "GTM"]],
+  ["sa", "S. America", ["BRA", "ARG", "CHL", "COL", "VEN", "PER", "URY"]],
+  ["eu", "Europe", ["ESP", "PRT", "IRL", "GBR", "DEU", "POL", "ITA", "GRC", "MLT", "CZE", "NLD", "DNK"]],
+  ["af", "Africa", ["MAR", "EGY", "ZAF", "SEN", "SOM", "MDG", "TUN"]],
+  ["as", "Asia", ["JPN", "THA", "SGP", "IND", "CHN", "AFG", "PAK", "IDN", "PHL", "TUR"]],
+  ["oc", "Oceania", ["AUS", "NZL", "PNG"]],
+];
+const WORLD_DOTS = ["MLT", "LUX", "SGP"]; // too small to tap at world scale, so they get a dot
+let WORLD = null;
+
+// Box of a country's biggest piece (mainland), so islands across the date line don't stretch a zoom box.
+function pathBox(d) {
+  let best = null;
+  for (const part of d.split("M").filter(Boolean)) {
+    let x = 0, y = 0, minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+    const re = /([Ml])\s*(-?[\d.]+)[ ,]?(-?[\d.]+)/g;
+    let m;
+    const seg = "M" + part;
+    while ((m = re.exec(seg))) {
+      const a = parseFloat(m[2]), b = parseFloat(m[3]);
+      if (m[1] === "M") { x = a; y = b; } else { x += a; y += b; }
+      minX = Math.min(minX, x); minY = Math.min(minY, y); maxX = Math.max(maxX, x); maxY = Math.max(maxY, y);
+    }
+    const box = [minX, minY, maxX, maxY];
+    if (!best || (box[2] - box[0]) * (box[3] - box[1]) > (best[2] - best[0]) * (best[3] - best[1])) best = box;
+  }
+  return best;
+}
+
+function validateWorldSource(src, where) {
+  only(src, ["title", "publisher", "url", "published"], where);
+  str(src, "title", where);
+  str(src, "publisher", where);
+  httpsUrl(str(src, "url", where), where + ".url");
+  if (src.published !== undefined && !/^\d{4}-\d{2}(-\d{2})?$/.test(src.published)) fail(where + ".published must be YYYY-MM or YYYY-MM-DD");
+}
+
+function worldProblemsFor(data, geo) {
+  const problems = [];
+  const ids = new Set(geo.world.items.map((c) => c.id));
+  const p = (msg) => problems.push(msg);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(data.checked || "")) p("checked must be YYYY-MM-DD");
+  if (data.byline !== houseByline(data.date)) p("byline must be " + houseByline(data.date));
+  for (const key of WORLD_STATUSES) if (!data.statuses || !data.statuses[key]) p("statuses." + key + " is missing");
+  const seen = new Set();
+  for (const c of data.countries || []) {
+    const at = "countries." + c.iso;
+    if (!ids.has(c.iso)) p(at + ": no map shape with that code");
+    if (seen.has(c.iso)) p(at + ": listed twice");
+    seen.add(c.iso);
+    if (!WORLD_STATUSES.includes(c.status)) p(at + ": unknown status " + c.status);
+    if (!Array.isArray(c.sources) || !c.sources.length) p(at + ": needs at least one source");
+    if (!Array.isArray(c.rules) || !c.rules.length) p(at + ": needs rules");
+    if (c.regions) {
+      const reg = geo.regions[c.regionsKey];
+      if (!reg) p(at + ": no region map " + c.regionsKey);
+      const codes = new Set(reg ? reg.items.map((r) => r.id) : []);
+      for (const r of c.regions) {
+        if (!codes.has(r.code)) p(at + "." + r.code + ": no region shape");
+        if (!Array.isArray(r.sources) || !r.sources.length) p(at + "." + r.code + ": needs a source");
+      }
+    }
+    for (const s of c.strains || []) if (!(data.strains || []).some((x) => x.id === s)) p(at + ": unknown strain " + s);
+  }
+  for (const s of data.strains || []) {
+    if (!s.source || !s.source.url) p("strains." + s.id + ": needs a source");
+    for (const iso of s.iso || []) if (!ids.has(iso)) p("strains." + s.id + ": no map shape " + iso);
+  }
+  for (const o of data.strainOnly || []) if (seen.has(o.iso)) p("strainOnly." + o.iso + " also has a checked entry");
+  return problems;
+}
+
+function loadWorld() {
+  const file = path.join(ROOT, "content", "around-the-world.json");
+  if (!fs.existsSync(file)) return null;
+  const data = readJson(file);
+  const geo = JSON.parse(fs.readFileSync(path.join(ROOT, "scripts", "data", "world-geo.json"), "utf8"));
+  for (const c of data.countries) {
+    (c.sources || []).forEach((s, i) => validateWorldSource(s, "around-the-world.json countries." + c.iso + ".sources[" + i + "]"));
+    for (const r of c.regions || []) r.sources.forEach((s, i) => validateWorldSource(s, "around-the-world.json countries." + c.iso + "." + r.code + ".sources[" + i + "]"));
+  }
+  for (const s of data.strains) validateWorldSource(s.source, "around-the-world.json strains." + s.id + ".source");
+  const problems = worldProblemsFor(data, geo);
+  if (problems.length) fail("content/around-the-world.json:\n  " + problems.join("\n  "));
+  WORLD = { data, geo };
+  return WORLD;
+}
+
+function worldDate(iso) {
+  const [y, m, d] = iso.split("-").map(Number);
+  const months = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."];
+  return d ? months[m - 1] + " " + d + ", " + y : months[m - 1] + " " + y;
+}
+
+function renderWorldSources(sources, checked) {
+  return '<p class="w-src-h">Sources, checked ' + esc(worldDate(checked)) + '</p><ul class="w-src">' + sources.map((s) =>
+    '<li><a href="' + esc(s.url) + '" rel="noopener" target="_blank">' + esc(s.title) + '</a> <span class="muted">' + esc(s.publisher) + (s.published ? ", " + esc(worldDate(s.published)) : "") + "</span></li>").join("") + "</ul>";
+}
+
+function renderWorldRegions(c, geo, checked) {
+  const reg = geo.regions[c.regionsKey];
+  const byCode = new Map(c.regions.map((r) => [r.code, r]));
+  const shapes = reg.items.map((it) => {
+    const r = byCode.get(it.id);
+    return r
+      ? '<path class="r on-' + c.status + '" d="' + it.d + '" data-reg="' + esc(it.id) + '" tabindex="0" role="button" aria-label="' + esc(r.name) + '"><title>' + esc(r.name) + "</title></path>"
+      : '<path class="r r-none" d="' + it.d + '" data-reg="' + esc(it.id) + '"><title>' + esc(it.name) + ": not checked yet</title></path>";
+  }).join("");
+  const missing = reg.items.filter((it) => !byCode.has(it.id)).map((it) => it.name);
+  const options = c.regions.slice().sort((a, b) => a.name.localeCompare(b.name)).map((r) => '<option value="' + esc(r.code) + '">' + esc(r.name) + "</option>").join("")
+    + missing.map((n) => '<option value="" disabled>' + esc(n) + " (not checked yet)</option>").join("");
+  const blocks = c.regions.map((r) => '<div class="w-reg" data-reg="' + esc(r.code) + '"><h4>' + esc(r.name) + '</h4><p class="w-reg-sum">' + esc(r.summary) + '</p><ul class="w-rules">' + r.rules.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul>" + renderWorldSources(r.sources, checked) + "</div>").join("");
+  const none = missing.length ? '<p class="muted w-reg-missing">Not checked yet: ' + esc(missing.join(", ")) + ".</p>" : "";
+  return '<div class="w-regions" data-key="' + esc(c.regionsKey) + '"><p class="w-reg-h">Rules change by ' + esc(c.regionLabel) + ". Tap one on the map or pick it from the list.</p>"
+    + '<svg class="w-reg-map" viewBox="' + reg.viewBox + '" role="group" aria-label="Map of ' + esc(c.name) + ' by ' + esc(c.regionLabel) + '">' + shapes + "</svg>"
+    + '<label class="w-reg-pick-l">Pick a ' + esc(c.regionLabel) + ' <select class="w-reg-pick"><option value="">Choose one</option>' + options + "</select></label>"
+    + '<div class="w-reg-list">' + blocks + "</div>" + none + "</div>";
+}
+
+function renderWorldBody(c, data, geo) {
+  const st = data.statuses[c.status];
+  const strains = (c.strains || []).map((id) => data.strains.find((s) => s.id === id));
+  const strainLine = strains.length ? '<p class="w-strains">Born here: ' + strains.map((s) => '<a href="#strain-' + esc(s.id) + '">' + esc(s.name) + "</a>").join(", ") + "</p>" : "";
+  return '<div class="w-body" data-iso="' + esc(c.iso) + '">'
+    + '<p class="w-status"><span class="w-chip s-' + esc(c.status) + '">' + esc(st.label) + "</span></p>"
+    + '<p class="w-head">' + esc(c.headline) + "</p>"
+    + '<ul class="w-rules">' + c.rules.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul>"
+    + (c.odd ? '<p class="w-odd"><span class="w-odd-k">Only here</span> ' + esc(c.odd) + "</p>" : "")
+    + (c.regions ? renderWorldRegions(c, geo, data.checked) : "")
+    + strainLine
+    + renderWorldSources(c.sources, data.checked)
+    + "</div>";
+}
+
+function renderWorldStrainOnlyBody(o, data) {
+  const strains = data.strains.filter((s) => s.iso.includes(o.iso));
+  return '<div class="w-body" data-iso="' + esc(o.iso) + '"><p class="w-status"><span class="w-chip s-none">Laws not checked yet</span></p>'
+    + "<p class=\"w-head\">We haven't checked " + esc(o.name) + "'s cannabis laws yet, so we won't guess. It's on the map for its famous strains.</p>"
+    + '<p class="w-strains">Born here: ' + strains.map((s) => '<a href="#strain-' + esc(s.id) + '">' + esc(s.name) + "</a>").join(", ") + "</p></div>";
+}
+
+function renderWorldMapSvg(data, geo) {
+  const checked = new Map(data.countries.map((c) => [c.iso, c]));
+  const strainOnly = new Map(data.strainOnly.map((o) => [o.iso, o]));
+  const items = geo.world.items.slice().sort((a, b) => {
+    const ka = checked.has(a.id) || strainOnly.has(a.id) ? 1 : 0, kb = checked.has(b.id) || strainOnly.has(b.id) ? 1 : 0;
+    return ka - kb || a.name.localeCompare(b.name);
+  });
+  const shapes = items.map((it) => {
+    const c = checked.get(it.id), o = strainOnly.get(it.id);
+    if (c) return '<path class="c s-' + c.status + '" d="' + it.d + '" data-iso="' + it.id + '" tabindex="0" role="button" aria-label="' + esc(c.name + ", " + data.statuses[c.status].label) + '"><title>' + esc(c.name) + "</title></path>";
+    if (o) return '<path class="c s-none s-strain" d="' + it.d + '" data-iso="' + it.id + '" tabindex="0" role="button" aria-label="' + esc(o.name + ", laws not checked yet") + '"><title>' + esc(o.name) + "</title></path>";
+    return '<path class="c s-none" d="' + it.d + '" data-iso="' + it.id + '" data-name="' + esc(it.name) + '"><title>' + esc(it.name) + "</title></path>";
+  }).join("");
+  const dots = WORLD_DOTS.map((iso) => {
+    const it = geo.world.items.find((x) => x.id === iso);
+    const c = checked.get(iso);
+    return it && c ? '<circle class="dot s-' + c.status + '" cx="' + it.lx + '" cy="' + it.ly + '" r="3.2" data-iso="' + iso + '" aria-hidden="true"></circle>' : "";
+  }).join("");
+  return '<svg class="wm-svg" id="wm-svg" viewBox="' + geo.world.viewBox + '" data-world="' + geo.world.viewBox + '" role="group" aria-label="World map. Countries with a checked entry can be selected with Tab and Enter.">' + shapes + dots + "</svg>";
+}
+
+function worldZoomBoxes(geo) {
+  const box = new Map(geo.world.items.map((it) => [it.id, pathBox(it.d)]));
+  return WORLD_ZOOMS.map(([key, label, isos]) => {
+    if (!isos) return [key, label, geo.world.viewBox];
+    let [x0, y0, x1, y1] = [Infinity, Infinity, -Infinity, -Infinity];
+    for (const iso of isos) {
+      const b = box.get(iso);
+      if (!b) continue;
+      x0 = Math.min(x0, b[0]); y0 = Math.min(y0, b[1]); x1 = Math.max(x1, b[2]); y1 = Math.max(y1, b[3]);
+    }
+    const pad = 6;
+    return [key, label, [x0 - pad, y0 - pad, x1 - x0 + pad * 2, y1 - y0 + pad * 2].map((n) => Math.round(n)).join(" ")];
+  });
+}
+
+function renderWorldPage(prefix) {
+  const { data, geo } = WORLD;
+  const byRegion = new Map();
+  const listed = data.countries.map((c) => ({ c, body: renderWorldBody(c, data, geo) }))
+    .concat(data.strainOnly.map((o) => ({ c: { iso: o.iso, name: o.name, region: o.region || ({ AFG: "Asia", PAK: "Asia", MWI: "Africa" })[o.iso] || "Elsewhere", status: "none", headline: "Laws not checked yet. On the map for its strains." }, body: renderWorldStrainOnlyBody(o, data) })));
+  for (const item of listed) {
+    if (!byRegion.has(item.c.region)) byRegion.set(item.c.region, []);
+    byRegion.get(item.c.region).push(item);
+  }
+  const regionOrder = ["North America", "Caribbean", "South America", "Europe", "Africa", "Asia", "Oceania", "Elsewhere"];
+  const list = regionOrder.filter((r) => byRegion.has(r)).map((r) => '<div class="w-group"><h3>' + esc(r) + "</h3>" + byRegion.get(r).sort((a, b) => a.c.name.localeCompare(b.c.name)).map(({ c, body }) =>
+    '<details class="w-entry" id="c-' + c.iso.toLowerCase() + '" data-iso="' + c.iso + '" data-name="' + esc(c.name.toLowerCase()) + '"><summary><span class="w-name">' + esc(c.name) + '</span><span class="w-chip s-' + esc(c.status) + '">' + esc(c.status === "none" ? "Not checked" : data.statuses[c.status].label) + '</span><span class="w-sum-head">' + esc(c.headline) + "</span></summary>" + body + "</details>").join("") + "</div>").join("");
+  const legend = WORLD_STATUSES.map((k) => '<li><span class="w-sw s-' + k + '"></span><span class="w-lg"><strong>' + esc(data.statuses[k].label) + '</strong><span class="w-lg-b">' + esc(data.statuses[k].blurb) + "</span></span></li>").join("")
+    + '<li><span class="w-sw s-none"></span><span class="w-lg"><strong>Not checked yet</strong><span class="w-lg-b">We haven\'t verified it, so we don\'t guess.</span></span></li>';
+  const zooms = worldZoomBoxes(geo).map(([key, label, vb], i) => '<button type="button" class="wm-zoom" data-vb="' + vb + '" aria-pressed="' + (i === 0 ? "true" : "false") + '">' + esc(label) + "</button>").join("");
+  const strainCards = data.strains.map((s) => '<li class="w-strain" id="strain-' + esc(s.id) + '"><h3>' + esc(s.name) + '</h3><p class="w-place">' + esc(s.place) + "</p><p>" + esc(s.blurb) + '</p><p class="w-strain-foot"><a href="' + esc(s.source.url) + '" rel="noopener" target="_blank">' + esc(s.source.publisher) + "</a>, checked " + esc(worldDate(data.checked)) + ' · <a href="#map" data-open="' + esc(s.iso[0]) + '">See it on the map</a></p></li>').join("");
+  const odd = data.countries.filter((c) => c.odd).map((c) => '<li><a href="#c-' + c.iso.toLowerCase() + '" data-open="' + c.iso + '"><strong>' + esc(c.name) + ".</strong></a> " + esc(c.odd) + "</li>").join("");
+  const checkedCount = data.countries.length;
+  const regionCount = data.countries.reduce((n, c) => n + (c.regions ? c.regions.length : 0), 0);
+  const toc = [
+    ["map", "The map", "Tap a country, get its rules."],
+    ["countries", "Find a country", checkedCount + " countries and " + regionCount + " provinces, states and territories, all sourced."],
+    ["strains", "Born somewhere", "Landraces and the places they're named for."],
+    ["odd", "Only here", "The strangest rule we found in each country."],
+    ["method", "How we checked", "Sources, dates and where the map comes from."],
+  ];
+  const trail = [{ name: "Front", path: "/" }, { name: "Around the World" }];
+  return '<main id="top" class="wrap world">' + renderProgressBar() + '<article class="column">'
+    + renderBreadcrumbs(trail, prefix)
+    + '<p class="week"><time datetime="' + esc(data.date) + '">' + esc(formatLong(data.date)) + "</time></p>"
+    + "<h1>" + esc(data.title) + '</h1><p class="dek">' + esc(data.dek) + '</p><p class="byline">By ' + esc(data.byline) + "</p>"
+    + '<p class="muted w-checked">Laws checked ' + esc(worldDate(data.checked)) + ". For adults 21+. Not legal advice.</p>"
+    + shareLink(prefix, "/around-the-world/", data.title)
+    + '<nav class="toc" aria-label="In this story"><p class="toc-h">In this story</p><ol>' + toc.map(([id, label, note]) => '<li><a href="#' + id + '">' + esc(label) + '</a><span class="toc-note">' + esc(note) + "</span></li>").join("") + "</ol></nav>"
+    + data.intro.map((p) => "<p>" + esc(p) + "</p>").join("")
+    + "</article>"
+    + '<section class="wm" id="map" aria-labelledby="wm-h"><h2 id="wm-h">The map</h2>'
+    + '<div class="wm-zooms" role="group" aria-label="Zoom to a region">' + zooms + "</div>"
+    + '<div class="wm-grid"><div class="wm-frame">' + renderWorldMapSvg(data, geo) + '</div>'
+    + '<aside class="wm-panel" id="wm-panel" aria-live="polite" tabindex="-1"><div class="wm-empty"><p class="wm-empty-h">Tap a country</p><p>Colored countries have a checked entry. Gray ones we haven\'t checked yet. On a phone, the region buttons zoom in, or use the country list below.</p></div></aside></div>'
+    + '<ul class="w-legend">' + legend + "</ul>"
+    + '<p class="muted wm-credit">Map shapes: Natural Earth (public domain). Borders are shown for reference only.</p></section>'
+    + '<section class="w-list" id="countries" aria-labelledby="wl-h"><h2 id="wl-h">Find a country</h2>'
+    + '<label class="w-search-l" for="w-search">Search countries</label><input id="w-search" class="w-search" type="search" placeholder="Try Germany, Thailand or Quebec" autocomplete="off">'
+    + '<p class="muted w-search-status" id="w-search-status" aria-live="polite"></p>' + list
+    + '<p class="muted">Every other country: laws not checked yet. We\'ll add more as we verify them.</p><p class="w-back"><a href="#map">Back to the map</a></p></section>'
+    + '<section class="w-strains-sec" id="strains" aria-labelledby="ws-h"><h2 id="ws-h">Born somewhere: strains with a hometown</h2><ul class="w-strain-grid">' + strainCards + '</ul><p class="w-back"><a href="#map">Back to the map</a></p></section>'
+    + '<section class="w-odd-sec column" id="odd" aria-labelledby="wo-h"><h2 id="wo-h">Only here</h2><ul>' + odd + "</ul></section>"
+    + '<section class="column w-method" id="method" aria-labelledby="wh-h"><h2 id="wh-h">How we checked</h2>' + data.method.map((p) => "<p>" + esc(p) + "</p>").join("") + "</section>"
+    + "<script>" + WORLD_JS + "<\/script></main>";
+}
+
+const WORLD_JS = '(function(){'
+  + 'var svg=document.getElementById("wm-svg"),panel=document.getElementById("wm-panel");if(!svg||!panel)return;'
+  + 'var empty=panel.innerHTML,last=null,narrow=window.matchMedia("(max-width: 899px)");function mastH(){var m=document.querySelector(".mast");if(!m)return 0;var r=m.getBoundingClientRect();return getComputedStyle(m).position==="sticky"||getComputedStyle(m).position==="fixed"?Math.max(0,r.bottom):0;}function setMast(){var m=document.querySelector(".mast");document.documentElement.style.setProperty("--wm-mast",(m?m.offsetHeight:0)+"px");}setMast();window.addEventListener("resize",setMast);'
+  + 'function entry(iso){return document.getElementById("c-"+iso.toLowerCase());}'
+  + 'function mark(iso){svg.querySelectorAll(".on").forEach(function(e){e.classList.remove("on")});if(iso)svg.querySelectorAll("[data-iso=\\""+iso+"\\"]").forEach(function(e){e.classList.add("on")});}'
+  + 'function show(iso,src){var e=entry(iso),h="";last=src||null;mark(iso);'
+  + 'if(e){var b=e.querySelector(".w-body").cloneNode(true);h="<div class=\\"wm-top\\"><h3>"+e.querySelector(".w-name").textContent+"</h3><button type=\\"button\\" class=\\"wm-close\\" aria-label=\\"Close\\">Close</button></div>";panel.innerHTML=h;b.querySelectorAll(".w-regions").forEach(function(x){delete x.dataset.ready;x.classList.remove("js")});panel.appendChild(b);initRegions(panel);}'
+  + 'else{var p=svg.querySelector("[data-iso=\\""+iso+"\\"]"),n=p?p.getAttribute("data-name"):iso;panel.innerHTML="<div class=\\"wm-top\\"><h3></h3><button type=\\"button\\" class=\\"wm-close\\" aria-label=\\"Close\\">Close</button></div><p class=\\"w-status\\"><span class=\\"w-chip s-none\\">Laws not checked yet</span></p><p class=\\"w-head\\">We haven\'t checked these laws yet, so we won\'t guess.</p>";panel.querySelector("h3").textContent=n;}'
+  + 'panel.classList.add("has");if(narrow.matches){var r=panel.getBoundingClientRect(),m=mastH();if(r.top>window.innerHeight*0.6||r.top<m)window.scrollTo({top:r.top+window.scrollY-m-10,behavior:"smooth"});}panel.focus({preventScroll:true});}'
+  + 'function close(){panel.innerHTML=empty;panel.classList.remove("has");mark(null);if(last)last.focus();}'
+  + 'svg.addEventListener("click",function(ev){var t=ev.target.closest("[data-iso]");if(t)show(t.getAttribute("data-iso"),t.tagName==="circle"?svg.querySelector("path[data-iso=\\""+t.getAttribute("data-iso")+"\\"]"):t);});'
+  + 'svg.addEventListener("keydown",function(ev){if((ev.key==="Enter"||ev.key===" ")&&ev.target.getAttribute("data-iso")){ev.preventDefault();show(ev.target.getAttribute("data-iso"),ev.target);}});'
+  + 'panel.addEventListener("click",function(ev){if(ev.target.closest(".wm-close"))close();});'
+  + 'document.addEventListener("keydown",function(ev){if(ev.key==="Escape"&&panel.classList.contains("has"))close();});'
+  + 'document.querySelectorAll(".wm-zoom").forEach(function(b){b.addEventListener("click",function(){svg.setAttribute("viewBox",b.getAttribute("data-vb"));document.querySelectorAll(".wm-zoom").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});svg.classList.toggle("zoomed",b.getAttribute("data-vb")!==svg.getAttribute("data-world"));var z=document.querySelector(".wm-zooms").getBoundingClientRect(),m=mastH();if(z.top<m)window.scrollTo({top:z.top+window.scrollY-m-8,behavior:"smooth"});});});'
+  + 'document.querySelectorAll("[data-open]").forEach(function(a){a.addEventListener("click",function(ev){var iso=a.getAttribute("data-open");if(a.getAttribute("href")==="#map"){ev.preventDefault();document.getElementById("map").scrollIntoView({behavior:"smooth"});show(iso,null);}else{var e=entry(iso);if(e)e.open=true;}});});'
+  // Province / state pickers, in the list and in the panel copy.
+  + 'function pick(box,code){box.querySelectorAll(".w-reg").forEach(function(r){r.hidden=r.getAttribute("data-reg")!==code});box.querySelectorAll(".w-reg-map .r").forEach(function(p){p.classList.toggle("on",p.getAttribute("data-reg")===code)});var s=box.querySelector(".w-reg-pick");if(s&&code)s.value=code;}'
+  + 'function initRegions(root){root.querySelectorAll(".w-regions").forEach(function(box){if(box.dataset.ready)return;box.dataset.ready="1";box.classList.add("js");pick(box,"");'
+  + 'box.querySelector(".w-reg-pick").addEventListener("change",function(ev){pick(box,ev.target.value)});'
+  + 'box.querySelector(".w-reg-map").addEventListener("click",function(ev){var p=ev.target.closest(".r[tabindex]");if(p)pick(box,p.getAttribute("data-reg"));});'
+  + 'box.querySelector(".w-reg-map").addEventListener("keydown",function(ev){if((ev.key==="Enter"||ev.key===" ")&&ev.target.getAttribute("tabindex")){ev.preventDefault();pick(box,ev.target.getAttribute("data-reg"));}});});}'
+  + 'initRegions(document);'
+  // Search: filters the country list, and matches provinces too.
+  + 'var q=document.getElementById("w-search"),st=document.getElementById("w-search-status");'
+  + 'if(q)q.addEventListener("input",function(){var v=q.value.trim().toLowerCase(),n=0;document.querySelectorAll(".w-entry").forEach(function(e){var hit=!v||e.getAttribute("data-name").indexOf(v)>-1||Array.prototype.some.call(e.querySelectorAll(".w-reg h4"),function(h){return h.textContent.toLowerCase().indexOf(v)>-1});e.hidden=!hit;if(hit)n++;});'
+  + 'document.querySelectorAll(".w-group").forEach(function(g){g.hidden=!g.querySelector(".w-entry:not([hidden])")});st.textContent=v?(n?n+(n===1?" country":" countries")+" match.":"No checked country matches. It may not be checked yet."):"";});'
+  + 'document.querySelectorAll(".w-entry").forEach(function(e){e.addEventListener("toggle",function(){if(e.open)mark(e.getAttribute("data-iso"));});});'
+  + 'var h=location.hash.match(/^#c-([a-z]{3})$/);if(h){var e=entry(h[1]);if(e)e.open=true;}'
+  + '})();';
 
 function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture = [], grow = [], stories = [], reviews = [], outDir }) {
   fs.rmSync(outDir, { recursive: true, force: true });
@@ -4690,6 +4961,13 @@ function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture =
     renderGiveawayRules("../../"),
     showArchive
   ));
+  if (WORLD) {
+    writeSection("around-the-world", "Cannabis Around the World · The Stoner Post", clip(WORLD.data.dek), renderWorldPage(sectionPrefix));
+    const worldPage = fs.readFileSync(path.join(outDir, "around-the-world", "index.html"), "utf8");
+    for (const c of WORLD.data.countries) if (!worldPage.includes('id="c-' + c.iso.toLowerCase() + '"')) fail("/around-the-world/ is missing the " + c.name + " entry");
+    if (!worldPage.includes('id="wm-svg"') || !worldPage.includes('id="w-search"')) fail("/around-the-world/ is missing the map or the country search");
+    if (/<(img|script|link|iframe)[^>]+(src|href)="https?:\/\/(?!thestonerpost\.com)[^"]*(tile|map|leaflet|mapbox|google)/i.test(worldPage)) fail("/around-the-world/ loads a third-party map service");
+  }
   writeSection("guide", "Licensed shops near Temecula", "A free guide to 31 state-licensed cannabis shops near Temecula. Licenses checked December 4, 2026. Adults 21+.", renderGuide(sectionPrefix));
   if (topicHubs.length) {
     writeSection("topics", "Topics · The Stoner Post", "Every Stoner Post story grouped by subject: hemp, federal law, state law, courts, business, California and more.", renderTopicIndex(topicHubs, sectionPrefix), breadcrumbLd([{ name: "Front", path: "/" }, { name: "Topics" }], "/topics/"));
@@ -5427,6 +5705,15 @@ function houseStyleSelfTest() {
 }
 
 function selfTest(editions, potw, strain, recipe, culture, grow, stories, reviews = []) {
+  if (WORLD) {
+    // Around the World: the real content passes, and an entry with no source or a made-up country code fails.
+    if (worldProblemsFor(WORLD.data, WORLD.geo).length) fail("self-test: content/around-the-world.json fails its own check");
+    const bad = JSON.parse(JSON.stringify(WORLD.data));
+    bad.countries[0].sources = [];
+    bad.countries.push({ iso: "XXX", name: "Nowhere", status: "legal", rules: ["x"], sources: [{ url: "https://example.com/" }] });
+    const probs = worldProblemsFor(bad, WORLD.geo).join("\n");
+    if (!/needs at least one source/.test(probs) || !/no map shape/.test(probs) || !/unknown status/.test(probs)) fail("self-test: the Around the World check let an unsourced or unknown entry through");
+  }
   // Section check (Dec. 15, 2026): a policy story labeled Lifestyle & Culture, a grow piece filed under culture, and a
   // stub whose label disagrees with its full piece must all fail; the real content must pass.
   if (sectionProblems({ stories, culture, grow }).length) fail("self-test: the real content fails the section check");
@@ -5701,6 +5988,7 @@ async function main() {
   loadSite();
   loadGiveawayPromo();
   loadExtras();
+  loadWorld();
   const editions = loadEditions();
   const potw = loadPotw();
   const strain = loadStrain();

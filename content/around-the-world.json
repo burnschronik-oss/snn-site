@@ -1,0 +1,1068 @@
+{
+  "title": "Cannabis Around the World",
+  "dek": "Same plant, wildly different rules. Tap a country for its weed laws in plain words, with the source and the date we checked.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-17",
+  "checked": "2026-12-16",
+  "intro": [
+    "Board a plane in Toronto with a perfectly legal habit, land in Tokyo, and that same habit is now worth up to seven years. Nobody changed the plant at 35,000 feet. The paperwork changed. That's the deal with weed on this planet: one species, a stack of wildly different rulebooks, and a lot of people at customs pretending they've never heard of Durban.",
+    "So we built a map. Tap a country and you get the rules in plain words, with the source we read and the date we read it. Where the law changes at a provincial or state line, like Canada and Australia, tap again for the local version. We covered 23 countries carefully instead of 195 badly. Gray means we haven't checked it yet, and we say so.",
+    "This is a guide for curious adults, not legal advice. Laws move fast and travel is where people get burned, so check the linked source before you pack anything."
+  ],
+  "method": [
+    "Every entry was checked against the page it links on Dec. 16, 2026. We used government and court sources where they would load, and named the news outlet, law firm or guide when we leaned on one.",
+    "The colors are a broad sort, not a legal ruling. Read the entry for the details that matter.",
+    "Strain origins come from Leafly's strain pages. Landrace history is part science, part grower lore, so we cite where we read it.",
+    "Map shapes come from Natural Earth, which is public domain. The map is drawn on our own page. No map service, no tiles and no trackers."
+  ],
+  "statuses": {
+    "sales": {
+      "label": "Legal to buy",
+      "blurb": "Adults can buy through a legal national system."
+    },
+    "grow": {
+      "label": "Legal to have and grow, no shops",
+      "blurb": "Adults can possess and grow under national law, but there's no legal store."
+    },
+    "tolerated": {
+      "label": "Decriminalized or tolerated",
+      "blurb": "Still against the law, but small amounts bring a fine, a ticket or nothing."
+    },
+    "varies": {
+      "label": "Depends where you are",
+      "blurb": "The rules change by state, territory or city trial."
+    },
+    "illegal": {
+      "label": "Illegal for adult use",
+      "blurb": "No legal recreational cannabis. Some allow prescribed medical use."
+    }
+  },
+  "countries": [
+    {
+      "iso": "CAN",
+      "name": "Canada",
+      "region": "North America",
+      "status": "sales",
+      "headline": "Legal nationwide. Each province picks the age and who runs the stores.",
+      "rules": [
+        "Adults can carry up to 30 grams of dried cannabis in public, the same in every province and territory.",
+        "The federal cap is four plants per household, shared by everyone who lives there.",
+        "The legal age is 19 almost everywhere, 18 in Alberta and 21 in Quebec.",
+        "Quebec bans growing at home. Manitoba used to, but its current law lets adults 19 and over grow four plants."
+      ],
+      "odd": "Walk across a bridge from Ottawa, Ontario, to Gatineau, Quebec, and a 20-year-old goes from legal customer to too young. Ontario's age is 19. Quebec's is 21.",
+      "regionsKey": "CAN",
+      "regionLabel": "province or territory",
+      "regions": [
+        {
+          "code": "CA-AB",
+          "name": "Alberta",
+          "summary": "Legal age 18. Legal stores: private licensed in-person and online stores.",
+          "rules": [
+            "Public possession limit: 30 grams of dried cannabis or the equivalent."
+          ],
+          "sources": [
+            {
+              "title": "Authorized cannabis retailers in the provinces and territories",
+              "publisher": "Health Canada (canada.ca)",
+              "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/laws-regulations/provinces-territories.html"
+            }
+          ]
+        },
+        {
+          "code": "CA-BC",
+          "name": "British Columbia",
+          "summary": "Legal age 19. Legal stores: government-run in-person and online stores, or private licensed in-person stores.",
+          "rules": [
+            "Public possession limit: 30 grams of dried cannabis or the equivalent.",
+            "Four plants per household, age 19 or older, indoors or outdoors, kept out of public view."
+          ],
+          "sources": [
+            {
+              "title": "Authorized cannabis retailers in the provinces and territories",
+              "publisher": "Health Canada (canada.ca)",
+              "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/laws-regulations/provinces-territories.html"
+            },
+            {
+              "title": "How Many Cannabis Plants Can You Grow at Home in Canada?",
+              "publisher": "nsra-adnf.ca",
+              "url": "https://nsra-adnf.ca/cannabis/growing-cannabis-at-home-by-province"
+            }
+          ]
+        },
+        {
+          "code": "CA-MB",
+          "name": "Manitoba",
+          "summary": "Legal age 19. Legal stores: private licensed in-person and online stores.",
+          "rules": [
+            "Public possession limit: 30 grams of dried cannabis or the equivalent.",
+            "Home growing is now allowed: four plants in your residence for people 19 and over."
+          ],
+          "sources": [
+            {
+              "title": "Authorized cannabis retailers in the provinces and territories",
+              "publisher": "Health Canada (canada.ca)",
+              "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/laws-regulations/provinces-territories.html"
+            },
+            {
+              "title": "How Many Cannabis Plants Can You Grow at Home in Canada?",
+              "publisher": "nsra-adnf.ca",
+              "url": "https://nsra-adnf.ca/cannabis/growing-cannabis-at-home-by-province"
+            }
+          ]
+        },
+        {
+          "code": "CA-NB",
+          "name": "New Brunswick",
+          "summary": "Legal age 19. Legal stores: government-run in-person and online stores.",
+          "rules": [
+            "Public possession limit: 30 grams of dried cannabis or the equivalent."
+          ],
+          "sources": [
+            {
+              "title": "Authorized cannabis retailers in the provinces and territories",
+              "publisher": "Health Canada (canada.ca)",
+              "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/laws-regulations/provinces-territories.html"
+            }
+          ]
+        },
+        {
+          "code": "CA-NL",
+          "name": "Newfoundland and Labrador",
+          "summary": "Legal age 19. Legal stores: private licensed in-person stores, or the government-run online store.",
+          "rules": [
+            "Public possession limit: 30 grams of dried cannabis or the equivalent.",
+            "Four plants per dwelling, indoors only, at your main home or a secure building next to it."
+          ],
+          "sources": [
+            {
+              "title": "Authorized cannabis retailers in the provinces and territories",
+              "publisher": "Health Canada (canada.ca)",
+              "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/laws-regulations/provinces-territories.html"
+            },
+            {
+              "title": "How Many Cannabis Plants Can You Grow at Home in Canada?",
+              "publisher": "nsra-adnf.ca",
+              "url": "https://nsra-adnf.ca/cannabis/growing-cannabis-at-home-by-province"
+            }
+          ]
+        },
+        {
+          "code": "CA-NT",
+          "name": "Northwest Territories",
+          "summary": "Legal age 19. Legal stores: government-run in-person and online stores.",
+          "rules": [
+            "Public possession limit: 30 grams of dried cannabis or the equivalent."
+          ],
+          "sources": [
+            {
+              "title": "Authorized cannabis retailers in the provinces and territories",
+              "publisher": "Health Canada (canada.ca)",
+              "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/laws-regulations/provinces-territories.html"
+            }
+          ]
+        },
+        {
+          "code": "CA-NS",
+          "name": "Nova Scotia",
+          "summary": "Legal age 19. Legal stores: government-run in-person and online stores.",
+          "rules": [
+            "Public possession limit: 30 grams of dried cannabis or the equivalent."
+          ],
+          "sources": [
+            {
+              "title": "Authorized cannabis retailers in the provinces and territories",
+              "publisher": "Health Canada (canada.ca)",
+              "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/laws-regulations/provinces-territories.html"
+            }
+          ]
+        },
+        {
+          "code": "CA-NU",
+          "name": "Nunavut",
+          "summary": "Legal age 19. Legal stores: private licensed in-person and online stores.",
+          "rules": [
+            "Public possession limit: 30 grams of dried cannabis or the equivalent."
+          ],
+          "sources": [
+            {
+              "title": "Authorized cannabis retailers in the provinces and territories",
+              "publisher": "Health Canada (canada.ca)",
+              "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/laws-regulations/provinces-territories.html"
+            }
+          ]
+        },
+        {
+          "code": "CA-ON",
+          "name": "Ontario",
+          "summary": "Legal age 19. Legal stores: private licensed in-person stores, or the government-run online store.",
+          "rules": [
+            "Public possession limit: 30 grams of dried cannabis or the equivalent.",
+            "Four plants per residence, not per person, age 19 or older, if your lease or condo rules allow it."
+          ],
+          "sources": [
+            {
+              "title": "Authorized cannabis retailers in the provinces and territories",
+              "publisher": "Health Canada (canada.ca)",
+              "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/laws-regulations/provinces-territories.html"
+            },
+            {
+              "title": "How Many Cannabis Plants Can You Grow at Home in Canada?",
+              "publisher": "nsra-adnf.ca",
+              "url": "https://nsra-adnf.ca/cannabis/growing-cannabis-at-home-by-province"
+            }
+          ]
+        },
+        {
+          "code": "CA-PE",
+          "name": "Prince Edward Island",
+          "summary": "Legal age 19. Legal stores: government-run in-person and online stores.",
+          "rules": [
+            "Public possession limit: 30 grams of dried cannabis or the equivalent."
+          ],
+          "sources": [
+            {
+              "title": "Authorized cannabis retailers in the provinces and territories",
+              "publisher": "Health Canada (canada.ca)",
+              "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/laws-regulations/provinces-territories.html"
+            }
+          ]
+        },
+        {
+          "code": "CA-QC",
+          "name": "Quebec",
+          "summary": "Legal age 21. Legal stores: government-run in-person and online stores.",
+          "rules": [
+            "Public possession limit: 30 grams of dried cannabis or the equivalent.",
+            "Growing at home, and even possessing a cannabis plant, is prohibited."
+          ],
+          "sources": [
+            {
+              "title": "Authorized cannabis retailers in the provinces and territories",
+              "publisher": "Health Canada (canada.ca)",
+              "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/laws-regulations/provinces-territories.html"
+            },
+            {
+              "title": "How Many Cannabis Plants Can You Grow at Home in Canada?",
+              "publisher": "nsra-adnf.ca",
+              "url": "https://nsra-adnf.ca/cannabis/growing-cannabis-at-home-by-province"
+            }
+          ]
+        },
+        {
+          "code": "CA-SK",
+          "name": "Saskatchewan",
+          "summary": "Legal age 19. Legal stores: private licensed in-person and online stores.",
+          "rules": [
+            "Public possession limit: 30 grams of dried cannabis or the equivalent."
+          ],
+          "sources": [
+            {
+              "title": "Authorized cannabis retailers in the provinces and territories",
+              "publisher": "Health Canada (canada.ca)",
+              "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/laws-regulations/provinces-territories.html"
+            }
+          ]
+        },
+        {
+          "code": "CA-YT",
+          "name": "Yukon",
+          "summary": "Legal age 19. Legal stores: private licensed in-person and online stores.",
+          "rules": [
+            "Public possession limit: 30 grams of dried cannabis or the equivalent."
+          ],
+          "sources": [
+            {
+              "title": "Authorized cannabis retailers in the provinces and territories",
+              "publisher": "Health Canada (canada.ca)",
+              "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/laws-regulations/provinces-territories.html"
+            }
+          ]
+        }
+      ],
+      "strains": [],
+      "sources": [
+        {
+          "title": "Authorized cannabis retailers in the provinces and territories",
+          "publisher": "Health Canada (canada.ca)",
+          "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/laws-regulations/provinces-territories.html"
+        },
+        {
+          "title": "How Many Cannabis Plants Can You Grow at Home in Canada?",
+          "publisher": "nsra-adnf.ca",
+          "url": "https://nsra-adnf.ca/cannabis/growing-cannabis-at-home-by-province"
+        }
+      ]
+    },
+    {
+      "iso": "USA",
+      "name": "United States",
+      "region": "North America",
+      "status": "varies",
+      "headline": "State medical marijuana moved to Schedule III in 2026. Adult-use weed is still Schedule I federally, and each state writes its own rules.",
+      "rules": [
+        "A federal final rule put FDA-approved marijuana medicines and medical marijuana sold under a state medical license in Schedule III.",
+        "Everything else, including what you buy at a recreational shop, is still Schedule I under federal law.",
+        "A separate DEA hearing on moving marijuana to Schedule III was set to start June 29, 2026. DEA's rescheduling page, checked Dec. 16, lists no final rule on the rest.",
+        "Legal sales, possession limits and home grow are set state by state, so the answer changes at every state line."
+      ],
+      "odd": "In a state with both kinds of stores, the medical counter and the rec counter now sit on different federal schedules.",
+      "strains": [],
+      "sources": [
+        {
+          "title": "Marijuana Rescheduling Regulatory Actions",
+          "publisher": "DEA.gov",
+          "url": "https://www.dea.gov/marijuana-rescheduling-regulatory-actions"
+        }
+      ]
+    },
+    {
+      "iso": "MEX",
+      "name": "Mexico",
+      "region": "North America",
+      "status": "tolerated",
+      "headline": "Court-ordered permits for personal use exist. Selling it is still illegal.",
+      "rules": [
+        "COFEPRIS, Mexico's federal health regulator, says it follows Supreme Court rulings on permits for personal recreational use of cannabis and THC.",
+        "COFEPRIS says those permits don't legalize marijuana and give no right to sell, supply or distribute it.",
+        "In 2026 the Supreme Court also approved joint permits, as long as each person is named as a permit holder."
+      ],
+      "odd": "You can hold a federal permit to smoke weed for fun and still have no legal place to buy it.",
+      "strains": [
+        "acapulco-gold"
+      ],
+      "sources": [
+        {
+          "title": "Cofepris acata resolución de la Suprema Corte sobre permisos para autoconsumo lúdico de cannabis",
+          "publisher": "La Razón de México",
+          "published": "2026-07-07",
+          "url": "https://www.razon.com.mx/mexico/2026/07/07/cofepris-acata-resolucion-de-la-suprema-corte-sobre-permisos-para-autoconsumo-ludico-de-cannabis/"
+        }
+      ]
+    },
+    {
+      "iso": "COL",
+      "name": "Colombia",
+      "region": "South America",
+      "status": "tolerated",
+      "headline": "A 1986 law sets the personal dose at 20 grams.",
+      "rules": [
+        "The national drug law defines a personal dose as up to 20 grams of marijuana or 5 grams of hash.",
+        "Any amount carried to sell doesn't count as a personal dose, however small.",
+        "The law's cultivation penalties are written for plantations, which it defines as more than 20 plants."
+      ],
+      "odd": "Colombia's personal-dose rule is older than most of the people using it. It dates to 1986, and the Constitutional Court upheld it in 1994.",
+      "strains": [
+        "colombian-gold"
+      ],
+      "sources": [
+        {
+          "title": "Ley 30 de 1986 (Estatuto Nacional de Estupefacientes)",
+          "publisher": "Alcaldía de Bogotá legal database",
+          "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=2774"
+        }
+      ]
+    },
+    {
+      "iso": "BRA",
+      "name": "Brazil",
+      "region": "South America",
+      "status": "tolerated",
+      "headline": "Carrying up to 40 grams for personal use is no longer a crime. It's still illegal.",
+      "rules": [
+        "The Federal Supreme Court ruled that possession for personal use isn't a crime and set 40 grams as the line between user and dealer.",
+        "Possession is still illegal. Consequences are administrative: a warning or a required educational course, with no criminal record.",
+        "Up to six female plants carries no criminal consequences either.",
+        "Smoking in public is still prohibited."
+      ],
+      "odd": "The court didn't just count plants. It specified six female ones.",
+      "strains": [],
+      "sources": [
+        {
+          "title": "Brazil's Supreme Court upholds ruling on personal marijuana use",
+          "publisher": "Agência Brasil",
+          "published": "2025-02",
+          "url": "https://agenciabrasil.ebc.com.br/en/justica/noticia/2025-02/brazils-supreme-court-upholds-ruling-personal-marijuana-use"
+        }
+      ]
+    },
+    {
+      "iso": "URY",
+      "name": "Uruguay",
+      "region": "South America",
+      "status": "sales",
+      "headline": "Legal to grow, join a club or buy at a pharmacy, for citizens and permanent residents.",
+      "rules": [
+        "There are three legal ways in: grow up to six female plants at home, join a membership club, or buy at a licensed pharmacy.",
+        "You pick one. The regulator, IRCCA, says each user gets cannabis from a single source.",
+        "Pharmacy buyers are capped at 10 grams a week, 40 grams a month and 480 grams a year.",
+        "Registration takes a Uruguayan ID showing citizenship or permanent residence, so tourists can't buy legally."
+      ],
+      "odd": "The buyer registry runs on fingerprint readers, so your thumb is basically your weed card.",
+      "strains": [],
+      "sources": [
+        {
+          "title": "Vías de acceso",
+          "publisher": "IRCCA (Uruguay's cannabis regulator)",
+          "url": "https://ircca.gub.uy/vias-de-acceso/"
+        },
+        {
+          "title": "Preguntas frecuentes",
+          "publisher": "IRCCA (Uruguay's cannabis regulator)",
+          "url": "https://ircca.gub.uy/recursos-de-informacion/preguntas-frecuentes/"
+        }
+      ]
+    },
+    {
+      "iso": "JAM",
+      "name": "Jamaica",
+      "region": "Caribbean",
+      "status": "tolerated",
+      "headline": "Two ounces or less gets a ticket, not a record. Five plants per household are legal.",
+      "rules": [
+        "Possessing 2 ounces or less isn't an arrestable offence. Police can issue a J$500 ticket, payable within 30 days, with no criminal record.",
+        "More than 2 ounces is still a crime.",
+        "Each household may grow up to five plants.",
+        "No smoking in public or within five metres of a public place."
+      ],
+      "odd": "Rastafarians may smoke ganja as a sacrament at registered places of Rastafarian worship.",
+      "strains": [],
+      "sources": [
+        {
+          "title": "Dangerous Drugs Act Facts",
+          "publisher": "Jamaica Information Service",
+          "url": "https://jis.gov.jm/features/dangerous-drugs-act-facts/"
+        }
+      ]
+    },
+    {
+      "iso": "NLD",
+      "name": "Netherlands",
+      "region": "Europe",
+      "status": "tolerated",
+      "headline": "Technically illegal. Coffee shops sell anyway, under a toleration policy.",
+      "rules": [
+        "Possessing, selling and producing drugs is against the law. Prosecutors don't go after coffee shops that follow strict conditions.",
+        "Prosecutors also don't pursue people for up to 5 grams of cannabis or up to 5 plants.",
+        "Coffee shops can't sell more than 5 grams in one transaction, can't advertise and can't sell to minors.",
+        "Ten cities, including Breda, Tilburg and Groningen, are in the government's closed coffee shop chain experiment, and every coffee shop in them has to take part."
+      ],
+      "odd": "Since 2013 the official rule is that only registered Dutch residents may buy in coffee shops. Whether a city enforces it is up to the city.",
+      "strains": [],
+      "sources": [
+        {
+          "title": "Toleration policy regarding soft drugs and coffee shops",
+          "publisher": "Government.nl",
+          "url": "https://www.government.nl/topics/drugs/toleration-policy-regarding-soft-drugs-and-coffee-shops"
+        },
+        {
+          "title": "Deelnemende gemeenten wietexperiment",
+          "publisher": "Rijksoverheid.nl",
+          "url": "https://www.rijksoverheid.nl/onderwerpen/experiment-gesloten-coffeeshopketen-wietexperiment/deelnemende-gemeenten"
+        }
+      ]
+    },
+    {
+      "iso": "DEU",
+      "name": "Germany",
+      "region": "Europe",
+      "status": "grow",
+      "headline": "Legal to carry, keep and grow. No shops, only non-profit clubs.",
+      "rules": [
+        "Adults 18 and over can carry up to 25 grams and keep up to 50 grams at home.",
+        "Up to three living plants per adult.",
+        "Cultivation associations can pass members up to 25 grams a day and 50 grams a month, less for members under 21.",
+        "States can cap clubs at one per 6,000 residents in a district."
+      ],
+      "odd": "Germany legalized the plant and the club. It never legalized the store.",
+      "strains": [],
+      "sources": [
+        {
+          "title": "§ 3 KCanG (Konsumcannabisgesetz)",
+          "publisher": "gesetze-im-internet.de (German Federal Ministry of Justice)",
+          "url": "https://www.gesetze-im-internet.de/kcang/__3.html"
+        },
+        {
+          "title": "Frequently asked questions on the Cannabis Act",
+          "publisher": "German Federal Ministry of Health",
+          "url": "https://www.bundesgesundheitsministerium.de/en/themen/cannabis/faq-cannabis-act"
+        }
+      ]
+    },
+    {
+      "iso": "CZE",
+      "name": "Czech Republic",
+      "region": "Europe",
+      "status": "grow",
+      "headline": "Since Jan. 1, 2026: three plants, 100 grams at home, 25 grams out. Still no legal store.",
+      "rules": [
+        "Adults 21 and over can grow up to three plants, keep up to 100 grams at home and carry up to 25 grams in public.",
+        "Selling THC cannabis for recreational use is still illegal.",
+        "A little over the limit is a misdemeanour. Way over is a crime."
+      ],
+      "odd": "You can legally keep 100 grams at home and there's still no legal way to buy any of it.",
+      "strains": [],
+      "sources": [
+        {
+          "title": "Cannafest takes place during first year home cannabis cultivation is legal in Czechia",
+          "publisher": "Radio Prague International",
+          "published": "2026-11-10",
+          "url": "https://english.radio.cz/cannafest-takes-place-during-first-year-home-cannabis-cultivation-legal-czechia-8902255"
+        },
+        {
+          "title": "Is Weed Legal in Prague? Czech Cannabis Law 2026",
+          "publisher": "aroundprague.cz",
+          "published": "2026-12-13",
+          "url": "https://aroundprague.cz/en/guides/is-weed-legal-in-prague-czech-cannabis-law-2026"
+        }
+      ]
+    },
+    {
+      "iso": "MLT",
+      "name": "Malta",
+      "region": "Europe",
+      "status": "grow",
+      "headline": "Carry 7 grams, keep 50, grow four plants, join a club. Officially not legalized.",
+      "rules": [
+        "Adults can carry up to 7 grams in public and keep up to 50 grams of dried cannabis at home.",
+        "Up to four plants per household, from seeds you can import for personal use.",
+        "Adults 18 and over can join a cannabis harm reduction association.",
+        "The regulator says the 2021 law partly decriminalized cannabis. It didn't legalize it."
+      ],
+      "odd": "Malta's regulator insists cannabis isn't legal while running the system that lets clubs grow it for members.",
+      "strains": [],
+      "sources": [
+        {
+          "title": "Harm Reduction",
+          "publisher": "ARUC (Malta's Authority on the Responsible Use of Cannabis)",
+          "url": "https://aruc.mt/harmreduction/"
+        }
+      ]
+    },
+    {
+      "iso": "LUX",
+      "name": "Luxembourg",
+      "region": "Europe",
+      "status": "grow",
+      "headline": "Legal at home, four plants per household. Outside the house, even 3 grams is a fine.",
+      "rules": [
+        "Adults can use cannabis in their own home. Using it anywhere else is banned.",
+        "Up to four plants per household, indoors or outdoors, grown from seed only.",
+        "Carrying, buying or being given 3 grams or less outside the home is a €145 fine. Using it outside the home is too."
+      ],
+      "odd": "Your plants are legal and your couch is legal. The walk home with 3 grams is €145.",
+      "strains": [],
+      "sources": [
+        {
+          "title": "New regulations for the use and cultivation of cannabis",
+          "publisher": "Grand Ducal Police, Luxembourg",
+          "published": "2023-07-24",
+          "url": "https://police.public.lu/en/actualites/2023/07/semaine-30/dispositions-cannabis-en.html"
+        }
+      ]
+    },
+    {
+      "iso": "CHE",
+      "name": "Switzerland",
+      "region": "Europe",
+      "status": "varies",
+      "headline": "Banned for fun, except inside government-approved city pilot trials.",
+      "rules": [
+        "Recreational cannabis is banned outside the pilot trials.",
+        "The federal health office has authorized pilot trials that sell to enrolled adults through pharmacies, social clubs and non-profit stores.",
+        "Products under 1% total THC fall outside the narcotics law, and doctors have been able to prescribe medical cannabis since Aug. 1, 2022."
+      ],
+      "odd": "Legal weed in Switzerland comes with a study attached. To buy, you sign up for the science.",
+      "strains": [],
+      "sources": [
+        {
+          "title": "Overview of authorised pilot trials with cannabis",
+          "publisher": "Swiss Federal Office of Public Health",
+          "url": "https://www.bag.admin.ch/en/overview-of-authorised-pilot-trials-with-cannabis"
+        },
+        {
+          "title": "Swiss cannabis pilot trials: 2026 results",
+          "publisher": "Swiss CBD (swisscbd.co)",
+          "url": "https://swisscbd.co/en/blogs/cbd-blog/swiss-cannabis-pilot-trials-results"
+        }
+      ]
+    },
+    {
+      "iso": "ESP",
+      "name": "Spain",
+      "region": "Europe",
+      "status": "tolerated",
+      "headline": "Private use falls outside the criminal code. Public possession is a fine. Clubs live in a gray zone.",
+      "rules": [
+        "Private possession and use fall outside Spain's Penal Code through how courts read it, not through a decriminalization law.",
+        "Public possession is an administrative offence that can bring a fine under a 2015 law.",
+        "Cannabis social clubs rely on a court doctrine called shared consumption. The Supreme Court convicted organizers of large clubs in three 2015 cases.",
+        "Medical cannabis has been legal since October 2025, as hospital-only oils."
+      ],
+      "odd": "Spain's famous clubs don't rest on a law. They rest on a legal reading that courts keep narrowing.",
+      "strains": [],
+      "sources": [
+        {
+          "title": "Spain's Cannabis Social Clubs: The Law, the Courts and a Market in Limbo",
+          "publisher": "Business of Cannabis",
+          "url": "https://businessofcannabis.com/is-cannabis-legal-in-spain-clubs-courts-and-a-market-in-limbo/"
+        }
+      ]
+    },
+    {
+      "iso": "PRT",
+      "name": "Portugal",
+      "region": "Europe",
+      "status": "tolerated",
+      "headline": "Possession for your own use is an administrative offence, not a crime.",
+      "rules": [
+        "Law 30/2000 decriminalized buying, possessing and using drugs for your own consumption and made it an administrative offence."
+      ],
+      "odd": "Portugal made the switch with laws passed in 2000 and 2001, and it applied the same rule to every drug.",
+      "strains": [],
+      "sources": [
+        {
+          "title": "Decriminalization of Narcotics: Portugal",
+          "publisher": "Law Library of Congress",
+          "url": "https://catalog.loc.gov/law/help/decriminalization-of-narcotics/portugal.php"
+        }
+      ]
+    },
+    {
+      "iso": "GBR",
+      "name": "United Kingdom",
+      "region": "Europe",
+      "status": "illegal",
+      "headline": "Class B drug. Possession can mean up to 5 years.",
+      "rules": [
+        "Cannabis is a Class B drug.",
+        "Possession carries up to 5 years in prison, an unlimited fine or both. Supply and production carry up to 14 years.",
+        "Police can issue a warning or an on-the-spot fine of up to £90 instead."
+      ],
+      "odd": "The maximum for possession is five years. The first move is often a warning or a £90 ticket.",
+      "strains": [],
+      "sources": [
+        {
+          "title": "Drugs penalties",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/penalties-drug-possession-dealing"
+        }
+      ]
+    },
+    {
+      "iso": "MAR",
+      "name": "Morocco",
+      "region": "Africa",
+      "status": "illegal",
+      "headline": "Illegal for fun. Licensed farming is legal for medicine and industry.",
+      "rules": [
+        "Recreational cannabis, hash included, is fully illegal.",
+        "Law 13-21 lets licensed growers cultivate, process and export cannabis for medical, pharmaceutical and industrial uses.",
+        "A national agency, ANRAC, issues the licences. Non-medical industrial hemp is capped at 1% THC."
+      ],
+      "odd": "The Rif region has long been a major hash producer. Now some of its farms can get a legal licence, as long as the crop goes to medicine or industry.",
+      "strains": [],
+      "sources": [
+        {
+          "title": "Cannabis, THC, CBD & Hemp Regulations in Morocco",
+          "publisher": "CBD Africa (cbdafrica.com)",
+          "url": "https://www.cbdafrica.com/regulations/morocco/"
+        }
+      ]
+    },
+    {
+      "iso": "ZAF",
+      "name": "South Africa",
+      "region": "Africa",
+      "status": "grow",
+      "headline": "Adults can grow, have and use cannabis in private under a 2024 law.",
+      "rules": [
+        "The Cannabis for Private Purposes Act, signed May 28, 2024, regulates growing, possession and use by adults in a private setting.",
+        "The government says the reforms will take cannabis out of the Drugs and Drug Trafficking Act entirely."
+      ],
+      "odd": "The country that gave the world Durban Poison wrote its weed law around one word: private.",
+      "strains": [
+        "durban-poison"
+      ],
+      "sources": [
+        {
+          "title": "President Cyril Ramaphosa assents to the Cannabis Private Purposes Bill",
+          "publisher": "South African Government (gov.za)",
+          "published": "2024-05-28",
+          "url": "https://www.gov.za/news/media-statements/president-cyril-ramaphosa-assents-cannabis-private-purposes-bill-28-may-2024"
+        }
+      ]
+    },
+    {
+      "iso": "THA",
+      "name": "Thailand",
+      "region": "Asia",
+      "status": "illegal",
+      "headline": "Decriminalized in 2022, prescription-only since June 2025, with a medical-only law on the way.",
+      "rules": [
+        "Thailand became the first Asian country to decriminalize cannabis use in 2022.",
+        "Since June 2025, buying cannabis takes a doctor's prescription and a medical certificate.",
+        "Recreational cannabis is not legal.",
+        "Cabinet approved a medical-only Cannabis Control bill in September 2026. It cleared Council of State review in late November and still has more steps before it's law."
+      ],
+      "odd": "Thailand went from Asia's first decriminalization to prescriptions only in about three years. On Koh Phangan, a local legal guide reports, the green storefronts never fully went away.",
+      "strains": [
+        "thai",
+        "chocolate-thai"
+      ],
+      "sources": [
+        {
+          "title": "Cabinet approves 'medical use only' cannabis bill",
+          "publisher": "Bangkok Post",
+          "published": "2026-09-22",
+          "url": "https://www.bangkokpost.com/thailand/general/3324188/cabinet-approves-medical-use-only-cannabis-bill"
+        },
+        {
+          "title": "Order signed on need for doctor's prescription for cannabis",
+          "publisher": "Bangkok Post",
+          "published": "2025-06-25",
+          "url": "https://www.bangkokpost.com/learning/easy/3057516/order-signed-on-need-for-doctors-prescription-for-cannabis"
+        },
+        {
+          "title": "Thailand cannabis bill clears Council of State",
+          "publisher": "THAI.NEWS",
+          "published": "2026-11-29",
+          "url": "https://thai.news/news/thailand/thailand-cannabis-bill-clears-council-of-state"
+        },
+        {
+          "title": "Is weed legal in Thailand in 2026? Rules and fines",
+          "publisher": "Phangan Law Guide",
+          "published": "2026-12-02",
+          "url": "https://phanganlawguide.com/en/disputes/cannabis-weed-legal-thailand/"
+        }
+      ]
+    },
+    {
+      "iso": "JPN",
+      "name": "Japan",
+      "region": "Asia",
+      "status": "illegal",
+      "headline": "Classed as a narcotic since Dec. 12, 2024. Possession or use: up to 7 years.",
+      "rules": [
+        "Japan reclassified cannabis as a narcotic starting Dec. 12, 2024, with heavier punishment than before.",
+        "Tokyo police list possession and use of cannabis at up to 7 years in prison."
+      ],
+      "odd": "Tokyo police now list cannabis in the same penalty line as cocaine, MDMA, ketamine and LSD.",
+      "strains": [],
+      "sources": [
+        {
+          "title": "Warning (drug violations)",
+          "publisher": "Tokyo Metropolitan Police Department",
+          "url": "https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/safe_society/law_violations/warning.html"
+        }
+      ]
+    },
+    {
+      "iso": "SGP",
+      "name": "Singapore",
+      "region": "Asia",
+      "status": "illegal",
+      "headline": "Trafficking more than 500 grams can bring the death penalty.",
+      "rules": [
+        "Trafficking less than 330 grams: at least 5 years in prison and 5 strokes of the cane, up to 20 years and 15 strokes.",
+        "330 to 500 grams: at least 20 years and 15 strokes, up to 30 years or life.",
+        "More than 500 grams: liable for the death penalty."
+      ],
+      "odd": "Half a kilo is the line between a very long prison term and a possible death sentence.",
+      "strains": [],
+      "sources": [
+        {
+          "title": "Cannabis",
+          "publisher": "Central Narcotics Bureau, Singapore",
+          "url": "https://www.cnb.gov.sg/singapore-drug-situation/drugs--psychoactive-substances--and-inhalants/cannabis/"
+        }
+      ]
+    },
+    {
+      "iso": "AUS",
+      "name": "Australia",
+      "region": "Oceania",
+      "status": "varies",
+      "headline": "Prescribed medicinal cannabis is legal. Everything else is illegal, and each state handles small amounts differently.",
+      "rules": [
+        "Registered health practitioners can legally prescribe medicinal cannabis. Other forms are illegal.",
+        "The Australian Capital Territory lets adults hold small amounts and grow two plants without a territory offence.",
+        "Most other states and territories send small-time cases to a caution, a fine or a diversion program instead of court."
+      ],
+      "odd": "In Canberra, adults can grow two plants without breaking territory law. Over the border in New South Wales, the best case for the same stash is a police caution.",
+      "regionsKey": "AUS",
+      "regionLabel": "state or territory",
+      "regions": [
+        {
+          "code": "AU-ACT",
+          "name": "Australian Capital Territory",
+          "summary": "Decriminalized, not legal.",
+          "rules": [
+            "Adults 18 and over commit no territory offence with up to 50 grams dried (150 grams wet) or by growing one or two plants where they live, with no more than four plants at a home.",
+            "Selling or even giving cannabis away is still an offence."
+          ],
+          "sources": [
+            {
+              "title": "ACT cannabis laws: possession limits, growing and penalties",
+              "publisher": "Go To Court Lawyers",
+              "url": "https://www.gotocourt.com.au/criminal-law/act/cannabis-and-the-law"
+            }
+          ]
+        },
+        {
+          "code": "AU-NSW",
+          "name": "New South Wales",
+          "summary": "Illegal. Police can caution adults for minor offences.",
+          "rules": [
+            "The Cannabis Cautioning Scheme, running since 2000, lets police formally caution adults for minor cannabis offences instead of charging them.",
+            "A person can be cautioned only twice, and police can still choose to charge."
+          ],
+          "sources": [
+            {
+              "title": "Drug Programs and Initiatives",
+              "publisher": "NSW Police Force",
+              "url": "https://www.police.nsw.gov.au/crime/drugs_and_alcohol/drugs/drug_pages/drug_programs_and_initiatives"
+            }
+          ]
+        },
+        {
+          "code": "AU-VIC",
+          "name": "Victoria",
+          "summary": "Illegal. First-time small amounts usually get a caution.",
+          "rules": [
+            "Using, possessing or growing cannabis is against the law.",
+            "For a small amount and a first offence, police usually give a caution, which comes with drug counselling."
+          ],
+          "sources": [
+            {
+              "title": "Drug possession",
+              "publisher": "Victoria Legal Aid",
+              "url": "https://www.legalaid.vic.gov.au/drug-possession"
+            }
+          ]
+        },
+        {
+          "code": "AU-QLD",
+          "name": "Queensland",
+          "summary": "Illegal. New diversion rules started Dec. 14, 2026.",
+          "rules": [
+            "A minor cannabis offence is possessing no more than 50 grams.",
+            "Since Dec. 14, 2026, police must offer an eligible adult a drug diversion program for a minor cannabis offence. It's available once."
+          ],
+          "sources": [
+            {
+              "title": "Queensland drug diversion replaced from 14 December 2026",
+              "publisher": "By Lawyers",
+              "url": "https://bylawyers.com.au/news/articles/queensland-drug-diversion-replaced-from-14-decembe/"
+            }
+          ]
+        },
+        {
+          "code": "AU-SA",
+          "name": "South Australia",
+          "summary": "Illegal. Small amounts can be settled with an expiation notice.",
+          "rules": [
+            "A simple cannabis offence covers up to 100 grams of cannabis, 20 grams of resin, private smoking, equipment or one plant.",
+            "Police can issue a Cannabis Expiation Notice. Pay it within the time allowed and there's no prosecution."
+          ],
+          "sources": [
+            {
+              "title": "Simple Cannabis Offences",
+              "publisher": "Law Handbook, Legal Services Commission of South Australia",
+              "url": "https://www.lawhandbook.sa.gov.au/ch12s10s02.php"
+            }
+          ]
+        },
+        {
+          "code": "AU-NT",
+          "name": "Northern Territory",
+          "summary": "Illegal. Minor drug offences can get an infringement notice.",
+          "rules": [
+            "Police can serve adults an infringement notice for prescribed minor drug offences.",
+            "Pay it within 28 days and no further action is taken."
+          ],
+          "sources": [
+            {
+              "title": "Drug Diversion Programs in the NT",
+              "publisher": "Go To Court Lawyers",
+              "url": "https://www.gotocourt.com.au/criminal-law/nt/drug-diversion-programs"
+            }
+          ]
+        },
+        {
+          "code": "AU-TAS",
+          "name": "Tasmania",
+          "summary": "Illegal. Police run a diversion program.",
+          "rules": [
+            "Adults who admit to possessing a personal-use amount may be eligible for a caution or diversion under the Illicit Drug Diversion Initiative.",
+            "A diversion means contacting Alcohol and Drug Services Tasmania within three business days. Skip it and you get a court summons."
+          ],
+          "sources": [
+            {
+              "title": "Illicit Drug Diversion Initiative",
+              "publisher": "Tasmania Police",
+              "url": "https://www.police.tas.gov.au/about-us/illicit-drug-diversion-initiative/"
+            }
+          ]
+        }
+      ],
+      "strains": [],
+      "sources": [
+        {
+          "title": "The law",
+          "publisher": "Alcohol and Drug Foundation (adf.org.au)",
+          "url": "https://adf.org.au/talking-about-drugs/law/"
+        }
+      ]
+    },
+    {
+      "iso": "NZL",
+      "name": "New Zealand",
+      "region": "Oceania",
+      "status": "illegal",
+      "headline": "Voters narrowly rejected legal recreational cannabis in 2020.",
+      "rules": [
+        "In the 2020 referendum, 50.7 percent voted against the Cannabis Legalisation and Control Bill and 48.4 percent voted for it.",
+        "With the bill rejected, recreational cannabis stayed illegal."
+      ],
+      "odd": "Legal weed lost by 2.3 points. The euthanasia referendum on the same ballot passed with about 65 percent.",
+      "strains": [],
+      "sources": [
+        {
+          "title": "'No' vote for cannabis legalisation shrinks to 50.7 percent after final votes",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/national/430007/no-vote-for-cannabis-legalisation-shrinks-to-50-point-7-percent-after-final-votes"
+        }
+      ]
+    }
+  ],
+  "strainOnly": [
+    {
+      "iso": "AFG",
+      "name": "Afghanistan"
+    },
+    {
+      "iso": "PAK",
+      "name": "Pakistan"
+    },
+    {
+      "iso": "MWI",
+      "name": "Malawi"
+    }
+  ],
+  "strains": [
+    {
+      "id": "durban-poison",
+      "name": "Durban Poison",
+      "place": "Durban, South Africa",
+      "iso": [
+        "ZAF"
+      ],
+      "blurb": "A pure sativa that Leafly says originates from the South African port city of Durban. Known for a sweet smell and an energetic reputation.",
+      "source": {
+        "title": "Durban Poison strain",
+        "publisher": "Leafly",
+        "url": "https://www.leafly.com/strains/durban-poison"
+      }
+    },
+    {
+      "id": "acapulco-gold",
+      "name": "Acapulco Gold",
+      "place": "Acapulco, Mexico",
+      "iso": [
+        "MEX"
+      ],
+      "blurb": "Comes from the area in and around Acapulco, per Leafly, and gets its name from orange hairs that make the buds look like gold nuggets.",
+      "source": {
+        "title": "Acapulco Gold strain",
+        "publisher": "Leafly",
+        "url": "https://www.leafly.com/strains/acapulco-gold"
+      }
+    },
+    {
+      "id": "colombian-gold",
+      "name": "Colombian Gold",
+      "place": "Santa Marta mountains, Colombia",
+      "iso": [
+        "COL"
+      ],
+      "blurb": "Also called Santa Marta Colombian Gold. A landrace sativa from the Santa Marta mountains that Leafly credits as a parent of Skunk #1.",
+      "source": {
+        "title": "Colombian Gold strain",
+        "publisher": "Leafly",
+        "url": "https://www.leafly.com/strains/colombian-gold"
+      }
+    },
+    {
+      "id": "thai",
+      "name": "Thai",
+      "place": "Thailand",
+      "iso": [
+        "THA"
+      ],
+      "blurb": "Grows natively in Thailand and reached the U.S. in the '70s and '80s. Nicknamed Thai Stick because the buds were traditionally dried and tied onto sticks.",
+      "source": {
+        "title": "Thai strain",
+        "publisher": "Leafly",
+        "url": "https://www.leafly.com/strains/thai"
+      }
+    },
+    {
+      "id": "chocolate-thai",
+      "name": "Chocolate Thai",
+      "place": "Thailand",
+      "iso": [
+        "THA"
+      ],
+      "blurb": "A Thai landrace that showed up in the U.S. in the 1960s as Thai sticks, remembered for slim brown buds and a chocolate-coffee smell.",
+      "source": {
+        "title": "Chocolate Thai strain",
+        "publisher": "Leafly",
+        "url": "https://www.leafly.com/strains/chocolate-thai"
+      }
+    },
+    {
+      "id": "hindu-kush",
+      "name": "Hindu Kush",
+      "place": "Hindu Kush mountains, Afghanistan and Pakistan",
+      "iso": [
+        "AFG",
+        "PAK"
+      ],
+      "blurb": "Named after the mountain range between Pakistan and Afghanistan where it originated. The harsh climate gave it the thick trichome coat hash makers love.",
+      "source": {
+        "title": "Hindu Kush strain",
+        "publisher": "Leafly",
+        "url": "https://www.leafly.com/strains/hindu-kush"
+      }
+    },
+    {
+      "id": "afghani",
+      "name": "Afghani",
+      "place": "Afghanistan",
+      "iso": [
+        "AFG"
+      ],
+      "blurb": "Also sold as Afghan. Leafly says it's named after its geographic origin. An indica with a sweet, earthy flavor.",
+      "source": {
+        "title": "Afghani strain",
+        "publisher": "Leafly",
+        "url": "https://www.leafly.com/strains/afghani"
+      }
+    },
+    {
+      "id": "malawi",
+      "name": "Malawi",
+      "place": "Salima region, Malawi",
+      "iso": [
+        "MWI"
+      ],
+      "blurb": "A pure sativa from the Salima region of Malawi, with a flowering time Leafly puts as long as 120 days. Patience is the price of admission.",
+      "source": {
+        "title": "Malawi strain",
+        "publisher": "Leafly",
+        "url": "https://www.leafly.com/strains/malawi"
+      }
+    }
+  ]
+}
