@@ -5,9 +5,9 @@
   "date": "2026-12-17",
   "checked": "2026-12-16",
   "intro": [
-    "Board a plane in Toronto with a perfectly legal habit, land in Tokyo, and that same habit is now worth up to seven years. Nobody changed the plant at 35,000 feet. The paperwork changed. That's the deal with weed on this planet: one species, a stack of wildly different rulebooks, and a lot of people at customs pretending they've never heard of Durban.",
+    "Board a plane in Toronto with a perfectly legal habit, land in Tokyo, and that same habit is now worth up to seven years. Nobody changed the plant at 35,000 feet. The paperwork changed. That's the deal with weed on this planet: one species, a stack of wildly different rulebooks, and a lot of very different answers at customs.",
     "So we built a map. Tap a country and you get the rules in plain words, with the source we read and the date we read it. Where the law changes at a provincial or state line, like Canada and Australia, tap again for the local version. We covered 23 countries carefully instead of 195 badly. Gray means we haven't checked it yet, and we say so.",
-    "This is a guide for curious adults, not legal advice. Laws move fast and travel is where people get burned, so check the linked source before you pack anything."
+    "This is a guide for curious adults, not legal advice. Laws move fast and travel is where people get burned, so check the linked source before you go, and never carry cannabis across a border, even between two places where it's legal."
   ],
   "method": [
     "Every entry was checked against the page it links on Dec. 16, 2026. We used government and court sources where they would load, and named the news outlet, law firm or guide when we leaned on one.",
@@ -301,9 +301,9 @@
       "status": "varies",
       "headline": "State medical marijuana moved to Schedule III in 2026. Adult-use weed is still Schedule I federally, and each state writes its own rules.",
       "rules": [
-        "A federal final rule put FDA-approved marijuana medicines and medical marijuana sold under a state medical license in Schedule III.",
+        "After a December 2025 executive order, a final rule that took effect April 28, 2026 put FDA-approved marijuana medicines and medical marijuana sold under a state medical license in Schedule III.",
         "Everything else, including what you buy at a recreational shop, is still Schedule I under federal law.",
-        "A separate DEA hearing on moving marijuana to Schedule III was set to start June 29, 2026. DEA's rescheduling page, checked Dec. 16, lists no final rule on the rest.",
+        "A separate DEA hearing on moving all marijuana to Schedule III was held in June and July 2026. As of Dec. 16, neither DEA's rescheduling page nor the Federal Register shows a final rule on the rest, so adult-use weed is still Schedule I.",
         "Legal sales, possession limits and home grow are set state by state, so the answer changes at every state line."
       ],
       "odd": "In a state with both kinds of stores, the medical counter and the rec counter now sit on different federal schedules.",
@@ -313,6 +313,18 @@
           "title": "Marijuana Rescheduling Regulatory Actions",
           "publisher": "DEA.gov",
           "url": "https://www.dea.gov/marijuana-rescheduling-regulatory-actions"
+        },
+        {
+          "title": "Schedules of Controlled Substances: Rescheduling of Food and Drug Administration Approved Products Containing Marijuana From Schedule I to Schedule III (91 FR 22714)",
+          "publisher": "Federal Register",
+          "published": "2026-04-28",
+          "url": "https://www.federalregister.gov/documents/2026/04/28/2026-08176/"
+        },
+        {
+          "title": "Executive Order 14370, Increasing Medical Marijuana and Cannabidiol Research (90 FR 60541)",
+          "publisher": "Federal Register",
+          "published": "2025-12-23",
+          "url": "https://www.federalregister.gov/documents/2025/12/23/2025-23846/increasing-medical-marijuana-and-cannabidiol-research"
         }
       ]
     },
@@ -496,7 +508,7 @@
       "status": "grow",
       "headline": "Since Jan. 1, 2026: three plants, 100 grams at home, 25 grams out. Still no legal store.",
       "rules": [
-        "Adults 21 and over can grow up to three plants, keep up to 100 grams at home and carry up to 25 grams in public.",
+        "Adults 21 and over can grow up to three plants, keep up to 100 grams at home and carry up to 25 grams outside your home.",
         "Selling THC cannabis for recreational use is still illegal.",
         "A little over the limit is a misdemeanour. Way over is a crime."
       ],
@@ -510,10 +522,9 @@
           "url": "https://english.radio.cz/cannafest-takes-place-during-first-year-home-cannabis-cultivation-legal-czechia-8902255"
         },
         {
-          "title": "Is Weed Legal in Prague? Czech Cannabis Law 2026",
-          "publisher": "aroundprague.cz",
-          "published": "2026-12-13",
-          "url": "https://aroundprague.cz/en/guides/is-weed-legal-in-prague-czech-cannabis-law-2026"
+          "title": "Act No. 167/1998 Coll. on Addictive Substances, §5(12)–(13), as in force Jan. 1, 2026",
+          "publisher": "Czech Republic (consolidated text, zakonyprolidi.cz)",
+          "url": "https://www.zakonyprolidi.cz/print/cs/1998-167/zneni-20260101.htm"
         }
       ]
     },
@@ -581,9 +592,9 @@
           "url": "https://www.bag.admin.ch/en/overview-of-authorised-pilot-trials-with-cannabis"
         },
         {
-          "title": "Swiss cannabis pilot trials: 2026 results",
-          "publisher": "Swiss CBD (swisscbd.co)",
-          "url": "https://swisscbd.co/en/blogs/cbd-blog/swiss-cannabis-pilot-trials-results"
+          "title": "Amendments to Narcotics Ordinances on cannabis for medical purposes enter into force on 1 August 2022",
+          "publisher": "Swissmedic",
+          "url": "https://www.swissmedic.ch/dam/jcr:c21f4747-e682-4669-87d9-45c0e811fedb/anpassungen-in-n-betm-verordnungen-zu-cannabis-fuer-medizinische-zwecke-treten-auf-1-august-2022-in-kraft_en.6f85f091d6b41f25f51e035f333bfa4e.pdf"
         }
       ]
     },
@@ -656,7 +667,7 @@
       "status": "illegal",
       "headline": "Illegal for fun. Licensed farming is legal for medicine and industry.",
       "rules": [
-        "Recreational cannabis, hash included, is fully illegal.",
+        "Law 13-21 covers only licensed medical, pharmaceutical and industrial uses. It doesn't make recreational use legal.",
         "Law 13-21 lets licensed growers cultivate, process and export cannabis for medical, pharmaceutical and industrial uses.",
         "A national agency, ANRAC, issues the licences. Non-medical industrial hemp is capped at 1% THC."
       ],
@@ -664,9 +675,9 @@
       "strains": [],
       "sources": [
         {
-          "title": "Cannabis, THC, CBD & Hemp Regulations in Morocco",
-          "publisher": "CBD Africa (cbdafrica.com)",
-          "url": "https://www.cbdafrica.com/regulations/morocco/"
+          "title": "FAQ",
+          "publisher": "ANRAC (National Agency for the Regulation of Cannabis-Related Activities)",
+          "url": "https://www.anrac.gov.ma/en/faq/"
         }
       ]
     },
@@ -703,9 +714,9 @@
         "Thailand became the first Asian country to decriminalize cannabis use in 2022.",
         "Since June 2025, buying cannabis takes a doctor's prescription and a medical certificate.",
         "Recreational cannabis is not legal.",
-        "Cabinet approved a medical-only Cannabis Control bill in September 2026. It cleared Council of State review in late November and still has more steps before it's law."
+        "Thailand's Cabinet approved a medical-only Cannabis Control bill in September 2026, the Bangkok Post reported, and THAI.NEWS reported on Nov. 29 that it had cleared Council of State review. It isn't law yet. (News reports; not confirmed by an official Thai source.)"
       ],
-      "odd": "Thailand went from Asia's first decriminalization to prescriptions only in about three years. On Koh Phangan, a local legal guide reports, the green storefronts never fully went away.",
+      "odd": "Thailand went from Asia's first decriminalization to prescriptions only in about three years.",
       "strains": [
         "thai",
         "chocolate-thai"
@@ -728,12 +739,6 @@
           "publisher": "THAI.NEWS",
           "published": "2026-11-29",
           "url": "https://thai.news/news/thailand/thailand-cannabis-bill-clears-council-of-state"
-        },
-        {
-          "title": "Is weed legal in Thailand in 2026? Rules and fines",
-          "publisher": "Phangan Law Guide",
-          "published": "2026-12-02",
-          "url": "https://phanganlawguide.com/en/disputes/cannabis-weed-legal-thailand/"
         }
       ]
     },
@@ -798,10 +803,15 @@
           "name": "Australian Capital Territory",
           "summary": "Decriminalized, not legal.",
           "rules": [
-            "Adults 18 and over commit no territory offence with up to 50 grams dried (150 grams wet) or by growing one or two plants where they live, with no more than four plants at a home.",
+            "Adults 18 and over face no territory penalty for up to 50 grams dried (150 grams harvested). A law firm's guide says they can also grow one or two plants where they live, with no more than four at a home.",
             "Selling or even giving cannabis away is still an offence."
           ],
           "sources": [
+            {
+              "title": "Drug law reform",
+              "publisher": "ACT Government",
+              "url": "https://www.act.gov.au/health/drugs-alcohol-smoking-and-vaping/drug-law-reform"
+            },
             {
               "title": "ACT cannabis laws: possession limits, growing and penalties",
               "publisher": "Go To Court Lawyers",
@@ -851,9 +861,16 @@
           ],
           "sources": [
             {
-              "title": "Queensland drug diversion replaced from 14 December 2026",
-              "publisher": "By Lawyers",
-              "url": "https://bylawyers.com.au/news/articles/queensland-drug-diversion-replaced-from-14-decembe/"
+              "title": "Expanding Adult Crime, Adult Time and Taking a Strong Stance on Drugs and Anti-Social Behaviour Amendment Act 2026 (Act No. 7 of 2026)",
+              "publisher": "Queensland Legislation",
+              "published": "2026-04-30",
+              "url": "https://www.legislation.qld.gov.au/view/pdf/asmade/act-2026-007"
+            },
+            {
+              "title": "Proclamation SL 2026 No. 177, fixing Dec. 14, 2026 as the commencement date",
+              "publisher": "Queensland Legislation",
+              "published": "2026-12-11",
+              "url": "https://www.legislation.qld.gov.au/view/pdf/asmade/sl-2026-0177"
             }
           ]
         },
@@ -878,14 +895,14 @@
           "name": "Northern Territory",
           "summary": "Illegal. Minor drug offences can get an infringement notice.",
           "rules": [
-            "Police can serve adults an infringement notice for prescribed minor drug offences.",
+            "Police can give adults an infringement notice for growing up to two cannabis plants or holding small amounts. They don't have to.",
             "Pay it within 28 days and no further action is taken."
           ],
           "sources": [
             {
-              "title": "Drug Diversion Programs in the NT",
-              "publisher": "Go To Court Lawyers",
-              "url": "https://www.gotocourt.com.au/criminal-law/nt/drug-diversion-programs"
+              "title": "Misuse of Drugs Act 1990 (NT), ss 20–20E, as in force July 1, 2026",
+              "publisher": "Northern Territory Legislation",
+              "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12012"
             }
           ]
         },

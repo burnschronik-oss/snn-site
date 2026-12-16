@@ -12,6 +12,7 @@
 const fs = require("fs");
 const os = require("os");
 const path = require("path");
+const STATE_LAWS = require("./state-laws"); // State laws map (Dec. 17, 2026). See "State laws map" in README.md.
 
 const ROOT = path.resolve(__dirname, "..");
 const ORIGIN = "https://thestonerpost.com";
@@ -1812,8 +1813,9 @@ function renderNav(prefix, { showArchive, currentPath }) {
   const sections = [
     ["", "Front"],
     ["news/", "News"],
-    // Preview only (Dec. 16, 2026): the new Around the World feature sits right after News, since it is half policy explainer.
+    // Dec. 17, 2026: the Around the World feature sits right after News, since it is half policy explainer.
     ...(WORLD ? [["around-the-world/", "World"]] : []),
+    ["state-laws/", "State Laws"],
     ["deals/", "Deals"],
     ["munchies/", "Munchies"],
     ["local-vibe/", "Local Vibe"],
@@ -4488,6 +4490,7 @@ function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], s
     ["/recipes/", recipe.weekOf],
     ...pastRecipes.map((past) => [`/recipes/${past.slug}/`, past.weekOf]),
     ["/photos/", potw.weekOf],
+    ...(fs.existsSync(path.join(ROOT, "content", "state-laws.json")) ? [["/state-laws/", JSON.parse(fs.readFileSync(path.join(ROOT, "content", "state-laws.json"), "utf8")).checked]] : []),
     ["/about/", latest],
     ["/media-kit/", latest],
     ["/editorial-policy/", latest],
@@ -4540,7 +4543,7 @@ function renderNewsSitemap(stories, latestDate, features = []) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n${rows}\n</urlset>\n`;
 }
 
-// ---------- Cannabis Around the World (preview, Dec. 16, 2026) ----------
+// ---------- Cannabis Around the World (Dec. 17, 2026) ----------
 // Sean, Dec. 16, 2026, 8:19 AM PT: "Start a cannabis around the world page feature different strains from around the world,
 // odd how different countries what they have, how their laws are, etc. Have an interactive map, click on country or province
 // and the laws." Content lives in content/around-the-world.json (so the house style lint covers it). Map shapes come from
@@ -4766,7 +4769,7 @@ function renderWorldPage(prefix) {
     + '<div class="wm-grid"><div class="wm-frame">' + renderWorldMapSvg(data, geo) + '</div>'
     + '<aside class="wm-panel" id="wm-panel" aria-live="polite" tabindex="-1"><div class="wm-empty"><p class="wm-empty-h">Tap a country</p><p>Colored countries have a checked entry. Gray ones we haven\'t checked yet. On a phone, the region buttons zoom in, or use the country list below.</p></div></aside></div>'
     + '<ul class="w-legend">' + legend + "</ul>"
-    + '<p class="muted wm-credit">Map shapes: Natural Earth (public domain). Borders are shown for reference only.</p></section>'
+    + '<p class="muted wm-credit">Map shapes: Made with Natural Earth (public domain). Borders are shown for reference only.</p></section>'
     + '<section class="w-list" id="countries" aria-labelledby="wl-h"><h2 id="wl-h">Find a country</h2>'
     + '<label class="w-search-l" for="w-search">Search countries</label><input id="w-search" class="w-search" type="search" placeholder="Try Germany, Thailand or Quebec" autocomplete="off">'
     + '<p class="muted w-search-status" id="w-search-status" aria-live="polite"></p>' + list
@@ -4860,6 +4863,13 @@ function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture =
   const catalog = stories.length ? stories : editionStories(latest, []);
   const leadLine = (catalog[0] && catalog[0].headline) || latest.topStories.lead.headline;
   writeSection("news", "The Stoner Post News", clip("Cannabis and hemp news for adults 21+ from The Stoner Post: federal and state policy, courts, business and science, newest first, with sources linked."), renderNewsPage(catalog, sectionPrefix, culture));
+  const stateLaws = STATE_LAWS.loadStateLaws(ROOT);
+  if (stateLaws) {
+    const slProblems = STATE_LAWS.stateLawProblems(stateLaws.data, stateLaws.geo);
+    if (slProblems.length) fail("State laws map:\n  " + slProblems.join("\n  "));
+    const slBody = STATE_LAWS.renderStateLawsPage(stateLaws, { prefix: sectionPrefix, shareHtml: shareLink(sectionPrefix, "/state-laws/", stateLaws.data.title) }).replace("</main>", "</main>" + partial("state-map.js.html"));
+    writeSection("state-laws", "Where Weed Is Legal: State Cannabis Laws Map | The Stoner Post", clip("Tap your state for its cannabis laws in plain words: adult use, medical, decriminalization, possession and home-grow limits, plus the states keeping their own hemp rules. Adults 21+."), slBody);
+  }
   const popStories = catalog.filter((story) => story.categoryClass === "pop");
   writeSection("pop-culture", "The Stoner Post Pop Culture", popStories[0] ? clip(popStories[0].dek) : "Cannabis in mainstream shows, movies, music, and celebrity news.", renderPopCulturePage(catalog, sectionPrefix));
   const mergedLatest = latestCultureLifestyle(culture, catalog);
@@ -5717,6 +5727,20 @@ function selfTest(editions, potw, strain, recipe, culture, grow, stories, review
   // Section check (Dec. 15, 2026): a policy story labeled Lifestyle & Culture, a grow piece filed under culture, and a
   // stub whose label disagrees with its full piece must all fail; the real content must pass.
   if (sectionProblems({ stories, culture, grow }).length) fail("self-test: the real content fails the section check");
+  {
+    const sl = STATE_LAWS.loadStateLaws(ROOT);
+    if (sl) {
+      if (STATE_LAWS.stateLawProblems(sl.data, sl.geo).length) fail("self-test: the real state laws data fails its check");
+      const bad = JSON.parse(JSON.stringify(sl.data));
+      bad.states = bad.states.filter((st) => st.code !== "DC");
+      bad.states[0].sources = [];
+      const badProblems = STATE_LAWS.stateLawProblems(bad, sl.geo);
+      if (!badProblems.some((p) => p.includes("missing DC")) || !badProblems.some((p) => p.includes("needs at least one source"))) fail("self-test: the state laws check passed a file missing D.C. or a source");
+      const html = STATE_LAWS.renderStateLawsPage(sl, { prefix: "../" });
+      if (!/not legal advice/i.test(html) || !html.includes("Adults 21+")) fail("self-test: the state laws page lost its legal note or 21+ line");
+      if ((html.match(/class="sl-state"/g) || []).length !== 51) fail("self-test: the state laws A to Z list does not have 51 entries");
+    }
+  }
   if (houseByline("2026-12-15") !== "T.S. Post") fail("self-test: a Dec. 15, 2026 piece did not get the T.S. Post byline");
   if (houseByline("2026-12-16") !== "Hunter S. Post" || houseByline("2027-01-04") !== "Hunter S. Post") fail("self-test: a piece dated Dec. 16, 2026 or later did not get the Hunter S. Post byline");
   if (storyCardByline({ date: "2026-12-16", slug: "self-test-byline", link: { href: "https://example.com/" } }) !== "Hunter S. Post") fail("self-test: a new story card is not bylined Hunter S. Post");

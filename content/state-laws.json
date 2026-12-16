@@ -1,0 +1,1020 @@
+{
+  "_note": "State cannabis laws map. Every status and limit comes from the linked sources, opened on the checked date. Update this file and the checked date when a law changes. Geometry lives in scripts/data/us-states.json (U.S. Census Bureau, public domain).",
+  "title": "Where Weed Is Legal: Tap Your State",
+  "dek": "Every state's cannabis rules in plain words, plus the states that kept their own hemp rules after the federal THC ban hit on Dec. 11.",
+  "byline": "Hunter S. Post",
+  "checked": "2026-12-16",
+  "quick": [
+    "Adults 21 and over can legally have weed in 24 states and D.C. Another 17 states allow it only as medicine. Eight allow nothing stronger than low-THC or CBD products, and Idaho allows none of the above.",
+    "Then there's hemp. Congress rewrote the federal definition of hemp, the ban on most hemp THC products took effect Dec. 11, 2026. A federal judge in Texas refused to pause it on Dec. 10, and that lawsuit is still going. Congress left the states to clean up the mess. At least 11 states have said they'll keep running their own hemp rules. One of them, Indiana, can't agree with itself."
+  ],
+  "legal": "This is a plain-words guide, not legal advice. Laws change, and cities, counties, landlords and employers can add their own rules. Check your state's official cannabis or health department site before you buy, grow or travel. Weed bought legally in one state still can't legally cross into another.",
+  "hempIntro": "A state keeping its own hemp rules doesn't make a product legal under federal law. Several agencies below said that outright, and warned businesses that shipping across state lines, banking and payment processing are still federal headaches.",
+  "hempWatch": "Wisconsin's incoming Senate majority leader has promised a state fix for hemp businesses in the 2027 session. That's a pledge, not a law or an agency order, so Wisconsin isn't marked on the hemp map.",
+  "hempWatchSource": {
+    "href": "https://www.marijuanamoment.net/wisconsin-senate-leader-pledges-state-level-action-to-help-hemp-businesses-hurt-by-federal-ban/",
+    "label": "Marijuana Moment",
+    "date": "2026-12-11"
+  },
+  "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "status": "medical",
+      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        }
+      ]
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 1 ounce.",
+      "homeGrow": "Up to 6 plants, no more than 3 flowering. A single home tops out at 12 plants, 6 flowering.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://www.commerce.alaska.gov/web/Portals/9/pub/Archive26/MCB/StatutesAndRegulations/AS17.38.pdf",
+          "label": "Alaska Statutes 17.38, posted by the Alcohol and Marijuana Control Office (PDF)"
+        }
+      ]
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 1 ounce, with no more than 5 grams of it as concentrate.",
+      "homeGrow": "Up to 6 plants at your primary residence, and no more than 12 in one home.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://azleg.gov/ars/36/02852.htm",
+          "label": "Arizona Revised Statutes 36-2852"
+        }
+      ]
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "status": "medical",
+      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        }
+      ]
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 28.5 grams of flower and 8 grams of concentrate.",
+      "homeGrow": "Up to 6 living plants. Cities and counties can add their own rules.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=11362.1.&lawCode=HSC",
+          "label": "California Health and Safety Code 11362.1"
+        },
+        {
+          "href": "https://www.cannabis.ca.gov/consumers/whats-legal/",
+          "label": "California Department of Cannabis Control, What's legal"
+        }
+      ]
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "homeGrow": "Up to 6 plants per resident 21 and over, with no more than 3 flowering at once.",
+      "note": "We left the possession limit off because the sources we could open today don't agree. Check the state's own cannabis site.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://cannabis.colorado.gov/home-grow-laws",
+          "label": "Colorado cannabis site, Home grow laws"
+        }
+      ],
+      "hemp": {
+        "stance": "keeps",
+        "what": "State health regulators said Colorado's hemp laws and rules remain in effect and weren't changed by the federal law. Gov. Polis's office said the state will keep enforcing its own hemp laws and urged Congress to revise the ban.",
+        "sources": [
+          {
+            "href": "https://cannabislaw.report/wp-content/uploads/2026/12/261202-Joint-Agency-Hemp-Bulletin.pdf",
+            "label": "Colorado CDPHE notice, copy posted by Cannabis Law Report (PDF)",
+            "date": "2026-12-02"
+          },
+          {
+            "href": "https://www.marijuanamoment.net/colorado-governor-and-willie-nelson-team-up-to-slam-new-federal-hemp-ban/",
+            "label": "Marijuana Moment on Gov. Polis's release",
+            "date": "2026-12-11"
+          }
+        ]
+      }
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 1.5 ounces on you, and up to 5 ounces locked up at home or in a locked glove box or trunk.",
+      "homeGrow": "Up to 3 mature and 3 immature plants.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://portal.ct.gov/dcp/news-releases-from-the-department-of-consumer-protection/2023-news-releases/consumer-protection-reminds-adults-21-who-purchase-cannabis-to-use-products-responsibly",
+          "label": "Connecticut Department of Consumer Protection, possession limits"
+        },
+        {
+          "href": "https://portal.ct.gov/cannabis/knowledge-base/categories/consumer-information/home-grow",
+          "label": "Connecticut cannabis portal, Home grow"
+        }
+      ],
+      "hemp": {
+        "stance": "keeps",
+        "what": "The Department of Consumer Protection said nothing changed under state law for THC drinks with 5 mg or less. Licensed makers can still make them and endorsed package stores can still sell them. Shipping them across state lines is now a federal problem.",
+        "sources": [
+          {
+            "href": "https://portal.ct.gov/-/media/cannabis/notices/2026/12042026-federal-law-re-infused-beverages.pdf",
+            "label": "Connecticut DCP notice (PDF)",
+            "date": "2026-12-04"
+          }
+        ]
+      }
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 1 ounce, or 750 milligrams of concentrated THC products.",
+      "homeGrow": "Not allowed.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://omc.delaware.gov/adult-use/",
+          "label": "Delaware Office of the Marijuana Commissioner, Adult Use"
+        }
+      ]
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and D.C. also runs a medical program.",
+      "possession": "Up to 2 ounces.",
+      "homeGrow": "Up to 6 plants, 3 or fewer flowering, inside your main home. No more than 12 plants (6 flowering) per home.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://code.dccouncil.gov/us/dc/council/code/sections/48-904.01",
+          "label": "D.C. Code 48-904.01"
+        }
+      ]
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "status": "medical",
+      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        }
+      ]
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "status": "medical",
+      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law.",
+      "note": "NCSL lists a 2026 law, SB 220, that replaced Georgia's older low-THC oil program.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        }
+      ],
+      "hemp": {
+        "stance": "keeps",
+        "what": "Agriculture Commissioner Tyler Harper said his department will keep enforcing Georgia's hemp laws as written unless lawmakers, a court or another legal authority says otherwise. He also asked Congress to rethink the ban.",
+        "sources": [
+          {
+            "href": "https://agr.georgia.gov/pr/commissioner-tyler-harper-issues-statement-regulatory-advisory-federal-hemp-changes",
+            "label": "Georgia Department of Agriculture release",
+            "date": "2026-12-14"
+          }
+        ]
+      }
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "status": "medical",
+      "decrim": true,
+      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law.",
+      "possession": "Not legal, but decriminalized: getting caught with 3 grams or less is a fine ($130), not a crime, per the Marijuana Policy Project.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://www.mpp.org/issues/decriminalization/state-laws-with-alternatives-to-incarceration-for-marijuana-possession/",
+          "label": "Marijuana Policy Project, state possession penalty table"
+        }
+      ]
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "status": "none",
+      "summary": "No adult-use law, no medical program, and no low-THC program on NCSL's lists. Idaho is the only state with none of the three.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        }
+      ]
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Residents: 60 grams of flower, 10 grams of concentrate and 1,000 milligrams of THC in infused products. Visitors get half of each.",
+      "homeGrow": "Only registered medical patients, up to 5 plants.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://cannabis.illinois.gov/about/faqs.html",
+          "label": "Illinois cannabis site, FAQs"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "status": "lowthc",
+      "summary": "No adult-use law and no full medical program. The state allows only low-THC or CBD products in limited cases.",
+      "note": "NCSL lists products with at least 5% CBD and no more than 0.3% THC.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        }
+      ],
+      "hemp": {
+        "stance": "split",
+        "what": "The Alcohol and Tobacco Commission said it and the State Excise Police won't enforce the federal hemp definition. Attorney General Todd Rokita's office has indicated, according to Newsweek, that it's pursuing these products under state consumer protection laws, so Indiana is split.",
+        "sources": [
+          {
+            "href": "https://www.in.gov/atc/files/Federal%20Hemp%20Ban%20Letter%202026.pdf",
+            "label": "Indiana ATC letter (PDF)",
+            "date": "2026-12-11"
+          },
+          {
+            "href": "https://www.newsweek.com/map-shows-states-push-back-new-federal-thc-rules-12826192",
+            "label": "Newsweek, Map shows states pushing back on new federal THC rules",
+            "date": "2026-12-15"
+          }
+        ]
+      }
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "status": "lowthc",
+      "summary": "No adult-use law and no full medical program. The state allows only low-THC or CBD products in limited cases.",
+      "note": "NCSL lists products with less than 0.3% THC.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        }
+      ]
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "status": "lowthc",
+      "summary": "No adult-use law and no full medical program. The state allows only low-THC or CBD products in limited cases.",
+      "note": "NCSL lists a CBD law with THC no more than 5% relative to weight, and notes Kansas doesn't regulate making or selling those products.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        }
+      ]
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "status": "medical",
+      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law.",
+      "note": "The medical program comes from SB 47, passed in 2023, according to NCSL.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        }
+      ],
+      "hemp": {
+        "stance": "keeps",
+        "what": "Gov. Beshear signed an executive order so hemp growers, makers and shops can keep operating under Kentucky law inside the state. His office said products hit by the federal ban still can't cross state lines.",
+        "sources": [
+          {
+            "href": "https://content.govdelivery.com/accounts/KYGOV/bulletins/43615ae",
+            "label": "Office of Gov. Beshear, news release",
+            "date": "2026-12-11"
+          }
+        ]
+      }
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "status": "medical",
+      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law.",
+      "possession": "Up to 14 grams brings a fine of up to $100, according to the Marijuana Policy Project, which lists the offense type as unclear. So we don't call it decriminalized.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://www.mpp.org/issues/decriminalization/state-laws-with-alternatives-to-incarceration-for-marijuana-possession/",
+          "label": "Marijuana Policy Project, state possession penalty table"
+        }
+      ]
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 2.5 ounces, including no more than 10 grams of concentrate.",
+      "homeGrow": "Up to 6 mature plants, 12 immature plants and unlimited seedlings.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://www.maine.gov/dafs/ocp/resources/faq",
+          "label": "Maine Office of Cannabis Policy, FAQ"
+        },
+        {
+          "href": "https://legislature.maine.gov/statutes/28-b/title28-Bsec1502.html",
+          "label": "Maine statutes, Title 28-B, section 1502"
+        }
+      ]
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 1.5 ounces of flower, 12 grams of concentrate, or products with up to 750 milligrams of THC.",
+      "homeGrow": "Up to 2 plants, out of public view. That is also the cap for the whole household.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://cannabis.maryland.gov/Pages/cannabisfaq.aspx",
+          "label": "Maryland Cannabis Administration, FAQ"
+        }
+      ]
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 2 ounces on you, and up to 10 ounces at home.",
+      "homeGrow": "Up to 6 plants, and no more than 12 in one home.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://www.mass.gov/info-details/massachusetts-law-about-recreational-marijuana",
+          "label": "Mass.gov, Massachusetts law about recreational marijuana"
+        }
+      ]
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 2.5 ounces, no more than 15 grams of it as concentrate. Up to 10 ounces at home.",
+      "homeGrow": "Up to 12 plants per residence.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-333-27955.pdf",
+          "label": "Michigan Compiled Laws 333.27955 (PDF)"
+        }
+      ]
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 2 ounces of flower in public and 2 pounds at home, plus 8 grams of concentrate and edibles with up to 800 milligrams of THC.",
+      "homeGrow": "Up to 8 plants per home, no more than 4 flowering.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://www.revisor.mn.gov/statutes/cite/342.09",
+          "label": "Minnesota Statutes 342.09"
+        }
+      ],
+      "hemp": {
+        "stance": "keeps",
+        "what": "The Office of Cannabis Management said the federal change doesn't change how Minnesota defines its lower-potency hemp edibles or whether they're legal in the state. It told Newsweek it won't enforce the federal limit against products that follow state law.",
+        "sources": [
+          {
+            "href": "https://mn.gov/ocm/assets/Federal_hemp_changes_handout_v1.1_tcm1202-766683.pdf",
+            "label": "Minnesota OCM handout (PDF, written before Dec. 11)",
+            "date": "2026-09-03"
+          },
+          {
+            "href": "https://www.newsweek.com/map-shows-states-push-back-new-federal-thc-rules-12826192",
+            "label": "Newsweek, Map shows states pushing back on new federal THC rules",
+            "date": "2026-12-15"
+          }
+        ]
+      }
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "status": "medical",
+      "decrim": true,
+      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law.",
+      "possession": "Not legal, but decriminalized: 30 grams or less brings a $100 to $250 fine and a civil summons on a first or second offense, per the Marijuana Policy Project. A third offense is a criminal misdemeanor.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://www.mpp.org/issues/decriminalization/state-laws-with-alternatives-to-incarceration-for-marijuana-possession/",
+          "label": "Marijuana Policy Project, state possession penalty table"
+        }
+      ]
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 3 ounces.",
+      "homeGrow": "Only with a state cultivation card. The card covers 6 flowering plants, 6 nonflowering plants and 6 clones.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://health.mo.gov/business-professionals/cannabis-regulation/adult-use-faqs",
+          "label": "Missouri DHSS, Adult-use FAQs"
+        },
+        {
+          "href": "https://health.mo.gov/safety/cannabis/patient-cultivation.php",
+          "label": "Missouri DHSS, Cultivation for patients, caregivers and consumers"
+        }
+      ]
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 1 ounce, no more than 8 grams of it as concentrate.",
+      "homeGrow": "2 mature plants and 2 seedlings. A home can hold no more than double that.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://leg.mt.gov/bills/mca/title_0160/chapter_0120/part_0010/section_0060/0160-0120-0010-0060.html",
+          "label": "Montana Code 16-12-106"
+        },
+        {
+          "href": "https://revenue.mt.gov/cannabis/education/know-before-you-grow",
+          "label": "Montana Department of Revenue, Know before you grow"
+        }
+      ]
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "status": "medical",
+      "decrim": true,
+      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law.",
+      "note": "Voters approved the medical measures, 437 and 438, in 2024.",
+      "possession": "Not legal, but decriminalized: 1 ounce or less is a civil infraction with a $300 fine on a first offense, per the Marijuana Policy Project. Later offenses are criminal misdemeanors.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://www.mpp.org/issues/decriminalization/state-laws-with-alternatives-to-incarceration-for-marijuana-possession/",
+          "label": "Marijuana Policy Project, state possession penalty table"
+        }
+      ]
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 2.5 ounces of flower and 1/4 ounce of concentrate.",
+      "homeGrow": "Only if you live more than 25 miles from a licensed adult-use store. Up to 6 plants in a locked, enclosed space out of public view, and no more than 12 per home.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://ccb.nv.gov/wp-content/uploads/2024/01/CannabisTransactionPossession-Limit-Exchange-Chart.pdf",
+          "label": "Nevada Cannabis Compliance Board, possession limit chart (PDF)"
+        },
+        {
+          "href": "https://www.leg.state.nv.us/NRS/NRS-678D.html",
+          "label": "Nevada Revised Statutes 678D.200 and 678D.310"
+        }
+      ]
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "status": "medical",
+      "decrim": true,
+      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law.",
+      "possession": "Not legal, but decriminalized: up to 3/4 ounce is a civil violation with a $100 fine for adults, per the Marijuana Policy Project.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://www.mpp.org/issues/decriminalization/state-laws-with-alternatives-to-incarceration-for-marijuana-possession/",
+          "label": "Marijuana Policy Project, state possession penalty table"
+        }
+      ]
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 6 ounces.",
+      "homeGrow": "Not allowed.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://www.nj.gov/cannabis/resources/faqs/general/",
+          "label": "New Jersey Cannabis Regulatory Commission, FAQ"
+        }
+      ]
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 2 ounces, 16 grams of concentrate and 800 milligrams of edibles outside your home. You can keep more at home if it's out of public view.",
+      "homeGrow": "Up to 12 plants per adult, no more than 6 flowering. A home with several adults tops out at 12 flowering plants.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://www.rld.nm.gov/cannabis/cannabis-in-new-mexico/adult-use/personal-use-of-cannabis/",
+          "label": "New Mexico Regulation and Licensing Department, Personal use"
+        },
+        {
+          "href": "https://www.rld.nm.gov/wp-content/uploads/2023/08/ARTICLE-2C-Cannabis-Regulation-_-Chapter-26-Drugs-and-Cosmetics.pdf",
+          "label": "NMSA 26-2C-25 (NM Regulation and Licensing Department copy)"
+        }
+      ]
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 3 ounces and 24 grams of concentrate.",
+      "homeGrow": "3 mature and 3 immature plants per adult, and no more than 12 per home.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://cannabis.ny.gov/adult-use-information",
+          "label": "New York Office of Cannabis Management, Adult-use information"
+        },
+        {
+          "href": "https://cannabis.ny.gov/home-cultivation-faqs",
+          "label": "New York OCM, Home cultivation FAQs"
+        }
+      ],
+      "hemp": {
+        "stance": "keeps",
+        "what": "The Office of Cannabis Management said the federal changes don't replace New York's Cannabinoid Hemp Program. It also warned that products legal under state rules can still break federal law.",
+        "sources": [
+          {
+            "href": "https://content.govdelivery.com/accounts/NYOCM/bulletins/43370e0",
+            "label": "New York OCM bulletin",
+            "date": "2026-12-10"
+          }
+        ]
+      }
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "status": "lowthc",
+      "summary": "No adult-use law and no full medical program. The state allows only low-THC or CBD products in limited cases.",
+      "note": "NCSL lists hemp extracts with less than 0.9% THC and at least 5% CBD.",
+      "possession": "Half an ounce or less is a Class 3 criminal misdemeanor with a fine of up to $200, per the Marijuana Policy Project. That's a reduced penalty, but it's still a crime.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://www.mpp.org/issues/decriminalization/state-laws-with-alternatives-to-incarceration-for-marijuana-possession/",
+          "label": "Marijuana Policy Project, state possession penalty table"
+        }
+      ],
+      "hemp": {
+        "stance": "keeps",
+        "what": "Alcohol Law Enforcement said North Carolina hasn't adopted the new federal limits, so a product that lost its federal hemp status doesn't automatically become marijuana under state law. Agents will keep enforcing state law and work with federal partners when appropriate.",
+        "sources": [
+          {
+            "href": "https://myfox8.com/news/north-carolina/ale-releases-statement-about-enforcement-of-federal-hemp-ban-in-north-carolina/",
+            "label": "FOX8 WGHP, ALE statement",
+            "date": "2026-12-14"
+          },
+          {
+            "href": "https://wcti12.com/news/local/nc-ale-responds-to-upcoming-federal-hemp-rule-changes",
+            "label": "WCTI, ALE statement",
+            "date": "2026-12-15"
+          }
+        ]
+      }
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "status": "medical",
+      "decrim": true,
+      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law.",
+      "possession": "Not legal, but decriminalized: up to half an ounce is an infraction with a fine of up to $1,000 for adults, per the Marijuana Policy Project.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://www.mpp.org/issues/decriminalization/state-laws-with-alternatives-to-incarceration-for-marijuana-possession/",
+          "label": "Marijuana Policy Project, state possession penalty table"
+        }
+      ]
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 2.5 ounces of plant material and 15 grams of extract.",
+      "homeGrow": "Up to 6 plants per adult, and no more than 12 per residence.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://codes.ohio.gov/ohio-revised-code/section-3796.221",
+          "label": "Ohio Revised Code 3796.221"
+        },
+        {
+          "href": "https://codes.ohio.gov/ohio-revised-code/section-3796.04",
+          "label": "Ohio Revised Code 3796.04"
+        }
+      ]
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "status": "medical",
+      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        }
+      ]
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 2 ounces outside your home and 8 ounces at home.",
+      "homeGrow": "Up to 4 plants per residence, out of public view.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://www.oregon.gov/olcc/Docs/EducateBeforeYouRecreate.pdf",
+          "label": "Oregon Liquor and Cannabis Commission, Educate Before You Recreate (PDF)"
+        }
+      ],
+      "hemp": {
+        "stance": "keeps",
+        "what": "The state agriculture department and the Oregon Liquor and Cannabis Commission said Oregon's definition of hemp isn't changing for now, and that neither agency enforces federal hemp law.",
+        "sources": [
+          {
+            "href": "https://content.govdelivery.com/accounts/OLCC/bulletins/4357a85",
+            "label": "ODA and OLCC bulletin",
+            "date": "2026-12-07"
+          }
+        ]
+      }
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "status": "medical",
+      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        }
+      ]
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 1 ounce on you and up to 10 ounces at home.",
+      "homeGrow": "Up to 3 mature and 3 immature plants.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://health.ri.gov/cannabis-safety/information/cannabis-information-adults",
+          "label": "Rhode Island Department of Health, Cannabis information for adults"
+        }
+      ]
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "status": "lowthc",
+      "summary": "No adult-use law and no full medical program. The state allows only low-THC or CBD products in limited cases.",
+      "note": "NCSL lists cannabidiol products with no more than 0.9% THC.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        }
+      ]
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "status": "medical",
+      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        }
+      ]
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "status": "lowthc",
+      "summary": "No adult-use law and no full medical program. The state allows only low-THC or CBD products in limited cases.",
+      "note": "NCSL lists cannabis oil with less than 0.9% THC.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        }
+      ],
+      "hemp": {
+        "stance": "keeps",
+        "what": "The Tennessee Alcoholic Beverage Commission told WKRN it plans to keep enforcing Tennessee law as it stands unless the legislature, a court or another authority says otherwise.",
+        "sources": [
+          {
+            "href": "https://www.wkrn.com/news/local-news/farmers-retailers-brace-for-impact-of-new-federal-hemp-regulations-in-tennessee/",
+            "label": "WKRN, statement from the Tennessee ABC",
+            "date": "2026-12-08"
+          }
+        ]
+      }
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "status": "medical",
+      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law.",
+      "note": "NCSL lists HB 46 (2025) as the law behind the current program.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        }
+      ],
+      "hemp": {
+        "stance": "keeps",
+        "what": "The state health department and the Texas Alcoholic Beverage Commission said existing Texas hemp laws remain in effect and they'll keep enforcing Texas law as written unless lawmakers or a court say otherwise. They also warned that Texas can't decide how the feds enforce federal law.",
+        "sources": [
+          {
+            "href": "https://www.dshs.texas.gov/sites/default/files/CP-Hemp/docs/pdf/dshs-tabc-hemp-notice.pdf",
+            "label": "DSHS and TABC joint notice (PDF)",
+            "date": "2026-12-10"
+          }
+        ]
+      }
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "status": "medical",
+      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        }
+      ]
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 2 ounces or 10 grams of hashish.",
+      "homeGrow": "2 mature and 4 immature plants per home.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://legislature.vermont.gov/statutes/section/18/084/04230a",
+          "label": "Vermont statutes, 18 V.S.A. 4230a"
+        },
+        {
+          "href": "https://legislature.vermont.gov/statutes/section/18/084/04230e",
+          "label": "Vermont statutes, 18 V.S.A. 4230e"
+        }
+      ]
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 2 ounces outside your home.",
+      "homeGrow": "Up to 4 plants per household, not per person.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://cca.virginia.gov/faq",
+          "label": "Virginia Cannabis Control Authority, FAQ"
+        }
+      ]
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "status": "adult",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "possession": "Up to 1 ounce of flower, 7 grams of concentrate, 16 ounces of solid edibles and 72 ounces of infused drinks.",
+      "homeGrow": "Not allowed for adult use. Registered medical patients can grow.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://lcb.wa.gov/education/using_and_having_cannabis",
+          "label": "Washington Liquor and Cannabis Board, Using and having cannabis"
+        },
+        {
+          "href": "https://app.leg.wa.gov/RCW/default.aspx?cite=69.50.4013",
+          "label": "RCW 69.50.4013"
+        }
+      ]
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "status": "medical",
+      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        }
+      ]
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "status": "lowthc",
+      "summary": "No adult-use law and no full medical program. The state allows only low-THC or CBD products in limited cases.",
+      "note": "NCSL lists CBD \"in a form without a psychoactive effect,\" with no set THC or CBD level.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        }
+      ]
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "status": "lowthc",
+      "summary": "No adult-use law and no full medical program. The state allows only low-THC or CBD products in limited cases.",
+      "note": "NCSL lists hemp extracts with less than 0.3% THC and at least 5% CBD, under supervised medical use.",
+      "sources": [
+        {
+          "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
+          "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        }
+      ]
+    }
+  ]
+}

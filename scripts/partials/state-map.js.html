@@ -1,0 +1,51 @@
+<script>
+(function(){
+  var root = document.querySelector(".state-laws");
+  if (!root) return;
+  var map = root.querySelector(".sl-map");
+  var pick = document.getElementById("sl-pick");
+  var panel = document.getElementById("sl-panel");
+  var head = document.getElementById("sl-panel-h");
+  var body = document.getElementById("sl-panel-b");
+  var current = "";
+  function shapes(code){ return root.querySelectorAll('.sl-st[data-code="' + code + '"]'); }
+  function select(code, opts){
+    opts = opts || {};
+    var src = document.getElementById("st-" + code);
+    if (!src) return;
+    if (current) Array.prototype.forEach.call(shapes(current), function(el){ el.classList.remove("on"); });
+    current = code;
+    Array.prototype.forEach.call(shapes(code), function(el){ el.classList.add("on"); });
+    head.textContent = src.querySelector("summary span").textContent;
+    body.innerHTML = src.querySelector(".sl-body").innerHTML;
+    if (pick.value !== code) pick.value = code;
+    if (opts.hash !== false && history.replaceState) history.replaceState(null, "", "#" + code);
+    if (opts.focus !== false) {
+      var r = panel.getBoundingClientRect();
+      if (r.top < 0 || r.top > window.innerHeight * 0.6) panel.scrollIntoView({ behavior: "smooth", block: "start" });
+      panel.focus({ preventScroll: true });
+    }
+  }
+  root.addEventListener("click", function(e){
+    var t = e.target.closest("[data-code],[data-pick]");
+    if (!t || !root.contains(t)) return;
+    select(t.getAttribute("data-code") || t.getAttribute("data-pick"));
+  });
+  root.addEventListener("keydown", function(e){
+    var t = e.target;
+    if (!t.getAttribute || !t.getAttribute("data-code")) return;
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(t.getAttribute("data-code")); }
+  });
+  pick.addEventListener("change", function(){ if (pick.value) select(pick.value); });
+  Array.prototype.forEach.call(root.querySelectorAll(".sl-modes button"), function(b){
+    b.addEventListener("click", function(){
+      var mode = b.getAttribute("data-mode");
+      map.setAttribute("data-mode", mode);
+      root.setAttribute("data-mode", mode);
+      Array.prototype.forEach.call(root.querySelectorAll(".sl-modes button"), function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+    });
+  });
+  var h = (location.hash || "").replace("#", "").toUpperCase();
+  if (/^[A-Z]{2}$/.test(h) && document.getElementById("st-" + h)) select(h, { hash: false, focus: false });
+})();
+</script>

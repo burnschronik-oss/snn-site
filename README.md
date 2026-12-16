@@ -64,6 +64,16 @@ The site opens in dark mode. A Light / Dark control in the header stores the cho
 | `/photos/` | Picture of the Week and Submit your shot | `content/picture-of-the-week.json` |
 | `/archive/` | Every edition, newest first. The nav link appears only when a second edition exists | the edition files |
 
+## State laws map
+
+`/state-laws/` is the interactive state cannabis laws map (added Dec. 17, 2026). It sits in the nav after News and World.
+
+- Data: `content/state-laws.json`. One entry per state plus D.C. with `status` (`adult`, `medical`, `lowthc`, `none`), optional `decrim`, `possession`, `homeGrow`, `note`, `sources`, and an optional `hemp` block (`stance` `keeps` or `split`, `what`, dated `sources`) for states pushing back on the Dec. 11, 2026 federal hemp THC ban. `checked` is the date every source was opened. The house style lint covers this file.
+- Every status and limit links its source. If a source can't be opened or sources disagree, leave the detail out and say so in `note`. Never fill a limit from memory.
+- Shapes: `scripts/data/us-states.json`, built from the U.S. Census Bureau 2023 cartographic boundary file `cb_2023_us_state_20m` (public domain, a U.S. government work), projected and simplified by us. No map service, no tracking, no outside requests.
+- Code: `scripts/state-laws.js` (check and render) and `scripts/partials/state-map.js.html` (tap, menu, keyboard and the hemp toggle). The build fails if a state is missing, a state has no source, or a hemp entry has no dated source. `--self-test` proves the check catches a missing D.C. and a missing source.
+- The page carries a not-legal-advice line and the 21+ line. Keep both.
+
 ## Sections and categories
 
 Set Dec. 15, 2026, after Sean found policy stories labeled Lifestyle & Culture and listed in two sections, and a seed-genetics explainer filed under Lifestyle. Every piece has **one** home section, and its label has to match it. `checkSections()` in `scripts/build.js` runs on every build and `--self-test`, and `assertOneSection()` checks the built section pages. Either one fails the build when a piece is filed wrong.
@@ -122,7 +132,7 @@ A new edition file is only needed when the daily modules change on a new date. C
 
 If the file is wrong, the build stops and names the file and field. Fix that and push again.
 
-The nav always lists Front, News, Deals, Munchies, Lifestyle & Culture, Pop Culture, Grow, Reviews, Strains, Recipes, Photos, and About. When a second edition file exists, the build adds an Archive link and an `/archive/` page. It does not add that link for issue 1 alone.
+The nav always lists Front, News, World, State Laws, Deals, Munchies, Lifestyle & Culture, Pop Culture, Grow, Reviews, Strains, Recipes, Photos, and About. When a second edition file exists, the build adds an Archive link and an `/archive/` page. It does not add that link for issue 1 alone.
 
 Check it locally before pushing:
 
