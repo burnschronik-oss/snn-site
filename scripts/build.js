@@ -1906,7 +1906,7 @@ function storyStamp(story) {
 }
 
 function renderRiverItem(story, prefix) {
-  const text = `<span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span><strong>${inline(story.headline)}</strong><span class="river-dek">${inline(story.dek)}</span><span class="when">By T.S. Post · ${storyStamp(story)}</span>`;
+  const text = `<span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span><strong>${inline(story.headline)}</strong><span class="river-dek">${inline(story.dek)}</span><span class="when">By ${esc(storyCardByline(story))} · ${storyStamp(story)}</span>`;
   const thumb = story.image ? renderThumb(story.image, prefix) : renderThumbPlaceholder(prefix);
   return `<a class="river-item has-thumb" href="${esc(storyHref(story, prefix))}">${thumb}<span class="river-text">${text}</span></a>`;
 }
@@ -2219,7 +2219,7 @@ function heroStorySlide(story, prefix, { eager = false } = {}) {
     headline: story.headline,
     dek: story.dek,
     kicker: story.category,
-    by: `By T.S. Post · ${storyStamp(story)}`,
+    by: `By ${esc(storyCardByline(story))} · ${storyStamp(story)}`,
     image: story.image ? { src: story.image.image, alt: story.image.alt, width: story.image.width, height: story.image.height } : null,
     credit: story.image ? `${esc(story.image.caption || (story.image.credit ? "" : ILLUSTRATION_CAPTION))}${story.image.credit ? ` ${renderPhotoCredit(story.image.credit)}` : ""}` : "",
     eager,
@@ -2642,7 +2642,7 @@ function renderFrontLead(lead, prefix) {
           <span class="kicker">${esc(lead.category)}</span>
           <span class="lead-x-h">${inline(lead.headline)}</span>
           ${lead.dek ? `<span class="lead-x-dek">${inline(lead.dek)}</span>` : ""}
-          <span class="lead-x-by">By T.S. Post · ${storyStamp(lead)}</span>
+          <span class="lead-x-by">By ${esc(storyCardByline(lead))} · ${storyStamp(lead)}</span>
         </span>
       </a>
       ${credit}
@@ -2651,7 +2651,7 @@ function renderFrontLead(lead, prefix) {
 
 function renderFrontCard(story, prefix) {
   const img = story.image ? renderThumb(story.image, prefix).replace('class="river-thumb"', 'class="fc-img"') : "";
-  return `<a class="front-card" href="${esc(storyHref(story, prefix))}">${img ? `<span class="fc-ph">${img}</span>` : ""}<span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span><strong>${inline(story.headline)}</strong><span class="fc-dek">${inline(story.dek)}</span><span class="when">By T.S. Post · ${storyStamp(story)}</span></a>`;
+  return `<a class="front-card" href="${esc(storyHref(story, prefix))}">${img ? `<span class="fc-ph">${img}</span>` : ""}<span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span><strong>${inline(story.headline)}</strong><span class="fc-dek">${inline(story.dek)}</span><span class="when">By ${esc(storyCardByline(story))} · ${storyStamp(story)}</span></a>`;
 }
 
 function renderRanked(list, prefix) {
@@ -2793,9 +2793,9 @@ function renderRoundup(edition, stories, ctx) {
   const lead = day[0];
   const rest = day.slice(1);
   const leadHtml = lead
-    ? renderStory(withHref(lead, prefix), true, { name: "T.S. Post", date: lead.date || edition.date, dateDisplay: formatLong(lead.date || edition.date) })
+    ? renderStory(withHref(lead, prefix), true, { name: storyCardByline(lead), date: lead.date || edition.date, dateDisplay: formatLong(lead.date || edition.date) })
     : "";
-  const cards = rest.map((story) => renderStory(withHref(story, prefix), false, { name: "T.S. Post", date: story.date || edition.date, dateDisplay: formatLong(story.date || edition.date) })).join("\n");
+  const cards = rest.map((story) => renderStory(withHref(story, prefix), false, { name: storyCardByline(story), date: story.date || edition.date, dateDisplay: formatLong(story.date || edition.date) })).join("\n");
   return `${partial("notice.html")}
   <p class="dek">Issue No. ${pad(edition.issue)} · ${esc(edition.dateDisplay)}. The stories from this day stay here. The front page keeps adding newer ones on top.</p>
   <section class="front-lead" aria-label="Lead story">
@@ -3838,6 +3838,13 @@ function ownPieceFor(story) {
   return item ? item.ref : null;
 }
 
+// Dec. 15, 2026 (Sean): a story card for one of our own long-form pieces shows that piece's byline,
+// so a card for a piece by Sean reads "By Sean". Every other story card stays "By T.S. Post".
+function storyCardByline(story) {
+  const piece = ownPieceFor(story);
+  return piece && piece.byline ? piece.byline : "T.S. Post";
+}
+
 function renderContinuation(story, piece, prefix) {
   const withIds = withHeadingIds(piece.body);
   const blocks = withIds.blocks;
@@ -3961,7 +3968,7 @@ function renderMediaKit(prefix, data = {}) {
   const reviewLinks = reviews.slice(0, 3).map((r) => `<li><a href="${esc(p + String(r.path || reviewPath(r)).replace(/^\//, ""))}">${inline(r.title)}</a> <span class="muted">By ${esc(String(r.byline).replace(/,\s*Publisher.*$/, ""))} · ${esc(formatLong(r.date))}</span></li>`).join("\n      ");
   const deskLinks = [...culture, ...grow].sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 4).map((a) => `<li><a href="${esc(p + String(a.path).replace(/^\//, ""))}">${inline(a.title)}</a> <span class="muted">By ${esc(a.byline)} · ${esc(formatLong(a.date))}</span></li>`).join("\n      ");
   const deskSlugs = new Set([...culture, ...grow].map((a) => a.slug));
-  const newsLinks = stories.filter((st) => !deskSlugs.has(st.slug)).slice(0, 3).map((st) => `<li><a href="${esc(storyHref(st, p))}">${inline(st.headline)}</a> <span class="muted">By T.S. Post · ${esc(formatLong(st.date))}</span></li>`).join("\n      ");
+  const newsLinks = stories.filter((st) => !deskSlugs.has(st.slug)).slice(0, 3).map((st) => `<li><a href="${esc(storyHref(st, p))}">${inline(st.headline)}</a> <span class="muted">By ${esc(storyCardByline(st))} · ${esc(formatLong(st.date))}</span></li>`).join("\n      ");
   return `<main id="top" class="wrap"><article class="column">
     <h2>Press Kit</h2>
     <p class="dek">For event organizers, PR teams, and brands. The Stoner Post is a daily cannabis magazine for adults 21 and older.</p>
