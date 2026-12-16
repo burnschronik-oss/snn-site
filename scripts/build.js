@@ -1076,7 +1076,12 @@ function validateColumnBlock(block, where) {
   }
   const kind = block && block.type;
   if (kind === "figure") {
-    only(block, ["type", "image", "alt", "caption", "width", "height"], where);
+    only(block, ["type", "image", "alt", "caption", "width", "height", "style", "credit"], where);
+    // Optional "style" for per-entry art in list features (Dec. 15, 2026, Top 10 Christmas movies):
+    // "poster" (a film poster shown small beside its own entry), "title-card" (our own text-only card) and
+    // "entry-photo" (a credited photo beside its entry). Unstyled figures render exactly as before.
+    if (block.style !== undefined && !["poster", "title-card", "entry-photo"].includes(block.style)) fail(`${where}.style must be poster, title-card, or entry-photo`);
+    if (block.credit !== undefined) validatePhotoCredit(block.credit, `${where}.credit`);
     const rel = str(block, "image", where);
     if (!/^images\/articles\/[A-Za-z0-9][A-Za-z0-9._-]*\.(webp|jpe?g|png)$/.test(rel)) fail(`${where}.image must look like images/articles/name.webp`);
     const src = path.join(ROOT, "assets", rel);
@@ -1183,9 +1188,39 @@ function renderTimeline(block) {
   return `<ol class="tl">${items}</ol>`;
 }
 
+// The poster disclaimer line (Legal, Dec. 15, 2026) is set in small type.
+const POSTER_NOTE = "Posters are shown only to identify the films discussed. Their studios, distributors, actors and filmmakers are not affiliated with The Stoner Post and do not endorse it or any cannabis product.";
+
+// A styled entry figure (poster, title card or entry photo) that is followed by a one-item list, as in the
+// "Stocking stuffers" of the Top 10 Christmas movies, is wrapped with that list so the art stays beside its own entry.
+function renderColumnBlocks(blocks, prefix = "") {
+  const out = [];
+  for (let i = 0; i < blocks.length; i++) {
+    const block = blocks[i];
+    const next = blocks[i + 1];
+    if (block && typeof block === "object" && block.type === "figure" && block.style && next && typeof next === "object" && next.type === "ul") {
+      out.push(`<div class="movie-row">\
+${renderColumnBlock(block, prefix)}\
+${renderColumnBlock(next, prefix)}\
+</div>`);
+      i++;
+      continue;
+    }
+    out.push(renderColumnBlock(block, prefix));
+  }
+  return out.join("\
+");
+}
+
 function renderColumnBlock(block, prefix = "") {
   if (typeof block === "string") return `<p>${richText(block)}</p>`;
+  if (block.type === "p" && block.html === POSTER_NOTE) return `<p class="poster-note">${block.html}</p>`;
   if (block.type === "figure") {
+    if (block.style) {
+      const cls = { poster: "movie-poster", "title-card": "movie-card", "entry-photo": "movie-photo" }[block.style];
+      const credit = block.credit ? renderPhotoCredit(block.credit) : "";
+      return `<figure class="col-fig movie-art ${cls}"><img src="${esc(prefix + block.image)}" alt="${esc(block.alt)}" width="${block.width}" height="${block.height}" loading="lazy" decoding="async"><figcaption>${esc(block.caption)}${credit}</figcaption></figure>`;
+    }
     return `<figure class="col-fig"><img src="${esc(prefix + block.image)}" alt="${esc(block.alt)}" width="${block.width}" height="${block.height}" loading="lazy" decoding="async"><figcaption>${esc(block.caption)}</figcaption></figure>`;
   }
   if (block.type === "timeline") return renderTimeline(block);
@@ -3232,7 +3267,7 @@ function renderColumnIndex(articles, folder, title, intro, prefix) {
 
 function renderArticle(article, prefix) {
   const withIds = withHeadingIds(article.body);
-  const paragraphs = withIds.blocks.map((block) => renderColumnBlock(block, prefix)).join("\n");
+  const paragraphs = renderColumnBlocks(withIds.blocks, prefix);
   const kind = article.path.startsWith("/grow/") ? "grow" : "culture";
   const sources = article.sources.length
     ? `<ul>${article.sources.map((source) => renderColumnSource(source)).join("")}</ul>`
@@ -4223,7 +4258,7 @@ function fullFeedColumn(article, notice) {
   const figure = feedFigure(image, article.title);
   if (figure) parts.push(figure);
   if (article.dek) parts.push(`<p><em>${esc(article.dek)}</em></p>`);
-  parts.push(article.body.map((block) => renderColumnBlock(block, `${ORIGIN}/`)).join("\n"));
+  parts.push(renderColumnBlocks(article.body, `${ORIGIN}/`));
   if (article.sources && article.sources.length) {
     parts.push(`<h3>Sources</h3><ul>${article.sources.map((source) => renderColumnSource(source)).join("")}</ul>`);
   }

@@ -1314,3 +1314,23 @@ html.tsp-js .cont.is-open .cont-actions{display:none}
 .giveaway-hero{margin:0 0 26px}
 .giveaway-hero img{display:block;width:100%;height:auto;border:3px solid var(--border);border-radius:12px;box-shadow:5px 5px 0 var(--shadow)}
 .giveaway-hero figcaption{font-size:13px;color:var(--muted);margin:8px 2px 0}
+
+/* ---------- Per-movie art in list features (Dec. 15, 2026, Top 10 Christmas movies) ----------
+   Posters, our own title cards and the Die Hard photo sit small under their own entry heading.
+   Phones: stacked above the entry text, left aligned, 250px wide.
+   Wide screens: floated right beside the entry text at about 260px. */
+.column .movie-art{clear:both;width:250px;max-width:72%;margin:12px 0 14px}
+.column .movie-art img{border-radius:6px;border:1px solid var(--line);background:#140c2c}
+.column .movie-art figcaption{font-size:12.5px;line-height:1.35;color:var(--muted);margin-top:6px}
+.column .movie-art figcaption .photo-credit{display:block;font-size:12px;margin-top:2px}
+.column .movie-art figcaption .photo-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.column .movie-art + ul{margin-top:0}
+.column p.poster-note{font-size:13px;line-height:1.45;color:var(--muted);margin:18px 0 6px}
+.column h2,.column h3{clear:both}
+@media (min-width:760px){
+  .column .movie-art{float:right;width:260px;max-width:40%;margin:4px 0 14px 24px}
+}
+/* Stocking-stuffer entries: the card and its list item share a wrapper, and the wrapper clears floats,
+   so each card lines up with its own entry on wide screens. */
+.column .movie-row{clear:both}
+.column .movie-row::after{content:"";display:block;clear:both}
