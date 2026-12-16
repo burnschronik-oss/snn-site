@@ -4014,7 +4014,7 @@ function renderGiveaway(prefix) {
     <p>The prize pack includes no cannabis. It ships by private carrier with adult signature required, so the winner will need photo ID that shows they are 21 or older.</p>
     <h2>Who can enter</h2>
     <p class="npn">${esc(XMAS.NPN)}</p>
-    <p>Open only to legal residents of ${esc(XMAS.ELIGIBLE_LIST)} who are 21 or older at entry. Void elsewhere and where prohibited. One entry per person.</p>
+    <p>Open only to legal residents of ${esc(XMAS.ELIGIBLE_LIST)} who are 21 or older at entry. Void elsewhere and where prohibited. One base entry per person.</p>
     <aside class="signup signup-home" id="enter" aria-label="Giveaway entry form">
       <h2>Enter free</h2>
       <p>Free to enter. Entering adds you to The Stoner Post newsletter; you can unsubscribe anytime and stay entered. Don't want the newsletter? Email <a href="${esc(mailto)}">${esc(XMAS.GA.email)}</a> with 'Christmas Giveaway Entry' and your full name, age and state. Same odds for both ways to enter. Two optional bonuses can add up to two extra entries (three in all). Details and the Reply Bonus are in the Official Rules.</p>
