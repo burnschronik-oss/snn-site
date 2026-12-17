@@ -1,0 +1,539 @@
+{
+ "date": "2026-12-17",
+ "issue": 14,
+ "weekday": "Thursday",
+ "dateDisplay": "December 17, 2026",
+ "dateShort": "Thu., Dec. 17, 2026",
+ "location": "Temecula, CA",
+ "ticker": [
+  {
+   "text": "Feature: Virginia Finally Wrote the Rules for Legal Weed Stores. Here's What Shopping There Will Look Like",
+   "link": "https://thestonerpost.com/culture/virginia-legal-weed-rules-explained/"
+  },
+  {
+   "text": "New: Medical Weed Companies Tell Court a Faster DEA Ruling Means 'Damaged' Instead of 'Gone for Good'",
+   "link": "https://thestonerpost.com/news/2026/12/17/dea-supply-chain-companies-reply-fast-track/"
+  },
+  {
+   "text": "New: Anti-Weed Group Asks Appeals Court to Revive Its Suit Against Medicare's $500 Hemp Program",
+   "link": "https://thestonerpost.com/news/2026/12/17/sam-medicare-hemp-cbd-appeal-reply/"
+  },
+  {
+   "text": "New: FDIC Says It Follows Treasury's New Marijuana Banking Guidance",
+   "link": "https://thestonerpost.com/news/2026/12/17/fdic-follows-fincen-marijuana-banking-guidance/"
+  },
+  {
+   "text": "New: Nevada Dispensaries Can Now Take Curbside Orders in the Parking Lot",
+   "link": "https://thestonerpost.com/news/2026/12/17/nevada-curbside-ordering-id-rules/"
+  },
+  {
+   "text": "New: Nebraska Petition for a Constitutional Right to Weed Is Now Gathering Signatures for 2028",
+   "link": "https://thestonerpost.com/news/2026/12/17/nebraska-2028-legalization-initiative-circulating/"
+  },
+  {
+   "text": "Grow Tips: Clones Count: How to Keep a Mother Plant Going Through Winter Without Busting Your Six",
+   "link": "https://thestonerpost.com/grow/keep-a-mother-plant-through-winter/"
+  },
+  {
+   "text": "Pop Culture: Stephen A. Smith, Who Sells 'Stay Off the Weed' Hoodies, Says Pat McAfee Can Join His Dream Smoke Session",
+   "link": "https://thestonerpost.com/news/2026/12/17/stephen-a-smith-mcafee-dream-session/"
+  },
+  {
+   "text": "Column: Sports Stopped Treating Weed Like a Scandal. The Fine Print Didn't Get the Memo",
+   "link": "https://thestonerpost.com/culture/sports-weed-rules-loosening-column/"
+  },
+  {
+   "text": "New on the site: Where Weed Is Legal, our state-by-state map",
+   "link": "https://thestonerpost.com/state-laws/"
+  },
+  {
+   "text": "New on the site: Cannabis Around the World, country by country",
+   "link": "https://thestonerpost.com/around-the-world/"
+  }
+ ],
+ "topStories": {
+  "intro": "US cannabis news: policy, law, business, science and culture. Our summaries are original; every story links to its source.",
+  "lead": {
+   "id": "virginia-legal-weed-rules-explained",
+   "category": "State policy · Feature",
+   "categoryClass": "state",
+   "source": "The Stoner Post",
+   "published": "Feature, Dec. 17, 2026",
+   "headline": "Virginia Finally Wrote the Rules for Legal Weed Stores. Here's What Shopping There Will Look Like",
+   "body": "Virginia's Cannabis Control Authority approved the rules for its first adult-use stores on Dec. 16. Sales start July 1, 2027, with 163 stores in the first round, 5 mg edible servings and no curbside or drive-through.\n\nWe lined the rules up against California's, from the 10 mg gummy to the 15% excise tax, and laid out the timeline from here to the first sale.",
+   "link": {
+    "href": "https://thestonerpost.com/culture/virginia-legal-weed-rules-explained/",
+    "label": "Read the full feature →"
+   },
+   "also": {
+    "href": "https://themarijuanaherald.com/2026/12/virginia-cannabis-control-authority-approves-recreational-marijuana-sales-regulations-ahead-of-july-1-launch/",
+    "label": "The Marijuana Herald on the vote",
+    "prefix": "source:"
+   }
+  },
+  "secondary": [
+   {
+    "id": "dea-supply-chain-companies-reply-fast-track",
+    "category": "Courts · DEA",
+    "categoryClass": "fed",
+    "source": "Marijuana Moment",
+    "published": "Dec. 16, 2026",
+    "headline": "Medical Weed Companies Tell Court a Faster DEA Ruling Means 'Damaged' Instead of 'Gone for Good'",
+    "body": "Four medical marijuana companies suing the DEA told the D.C. Circuit on Wednesday that a faster ruling is \"the difference between businesses damaged and businesses gone for good,\" Marijuana Moment reported. They were answering the Justice Department, which argued Tuesday that the case doesn't need to be fast-tracked.\n\nThe fight is over an October DEA email telling roughly 7,100 businesses with pending federal applications to deal only with other registered or timely applicants. The companies say that rewrote the rescheduling rule without notice and comment, and that inventory runs dry in January. They agreed to give the government its full 30 days to answer, so their brief would be due Jan. 8 and DOJ's Feb. 8. This follows our Dec. 15 story on DOJ's opposition.",
+    "link": {
+     "href": "https://www.marijuanamoment.net/medical-marijuana-companies-say-faster-ruling-in-dea-lawsuit-is-difference-between-businesses-damaged-and-gone-for-good/",
+     "label": "Read at Marijuana Moment →"
+    },
+    "also": {
+     "href": "https://thestonerpost.com/news/2026/12/15/doj-opposes-expediting-supply-chain-case/",
+     "label": "Our Dec. 15 story",
+     "prefix": "earlier:"
+    }
+   },
+   {
+    "id": "nevada-curbside-ordering-id-rules",
+    "category": "State policy · Nevada",
+    "categoryClass": "state",
+    "source": "The Marijuana Herald",
+    "published": "Dec. 17, 2026",
+    "headline": "Nevada Dispensaries Can Now Take Curbside Orders in the Parking Lot",
+    "body": "Nevada dispensaries no longer need customers to order ahead for curbside pickup, The Marijuana Herald reported Thursday. The Cannabis Compliance Board's 87-page rules package, R103-26, was filed with the Secretary of State on Dec. 16, which put nearly all of it into effect.\n\nShoppers can now pull up and order on the spot, but they still have to stay in the car, and a shop needs regulatory approval and written procedures to offer curbside. The rules also get specific about ID. Staff must check a government photo ID by hand at the door and again at the register, and run it through an approved electronic scanner at one of those two points. So you can order from the parking lot now, and if you go inside, plan on getting carded twice.",
+    "link": {
+     "href": "https://themarijuanaherald.com/2026/12/nevada-marijuana-dispensaries-now-allowed-to-take-curbside-orders-onsite-new-id-requirements-take-effect/",
+     "label": "Read at The Marijuana Herald →"
+    }
+   }
+  ],
+  "more": [
+   {
+    "id": "fdic-follows-fincen-marijuana-banking-guidance",
+    "category": "Business · Banking",
+    "categoryClass": "biz",
+    "source": "The Marijuana Herald",
+    "published": "Dec. 16, 2026",
+    "headline": "FDIC Says It Follows Treasury's New Marijuana Banking Guidance",
+    "body": "The Federal Deposit Insurance Corporation told The Marijuana Herald on Wednesday that it follows the marijuana banking guidance from Treasury's Financial Crimes Enforcement Network. \"On this matter, the FDIC follow's the guidance of the Treasury Department's Financial Crimes Enforcement Network,\" a spokesperson wrote, typo and all.\n\nFinCEN's new guidance, issued six days earlier, means banks no longer have to file a suspicious activity report just because a customer is in the marijuana business, though reports are still required for suspected illegal activity. A separate FinCEN statement gives a three-year enforcement pause for banks serving properly registered medical marijuana businesses. The FDIC hasn't issued separate guidance of its own.",
+    "link": {
+     "href": "https://themarijuanaherald.com/2026/12/fdic-confirms-it-follows-fincen-guidance-on-marijuana-banking-following-federal-policy-changes/",
+     "label": "Read at The Marijuana Herald →"
+    },
+    "also": {
+     "href": "https://thestonerpost.com/culture/treasury-marijuana-banking-guidance-explained/",
+     "label": "Our FinCEN explainer",
+     "prefix": "background:"
+    }
+   },
+   {
+    "id": "nebraska-2028-legalization-initiative-circulating",
+    "category": "State policy · Nebraska",
+    "categoryClass": "state",
+    "source": "The Marijuana Herald",
+    "published": "Dec. 16, 2026",
+    "headline": "Nebraska Petition for a Constitutional Right to Weed Is Now Gathering Signatures for 2028",
+    "body": "A proposed amendment to give everyone 21 and older in Nebraska a constitutional right to use cannabis is now officially circulating for the November 2028 ballot, The Marijuana Herald reported. The entire measure is one sentence: \"All persons twenty-one years of age or older have the right to use all plants in the genus Cannabis.\"\n\nIt sets no possession limits and creates no stores, licenses or taxes. To qualify, backers need valid signatures from 10% of registered voters, including 5% in at least 38 of the state's 93 counties, by July 7, 2028. The same sponsors tried for 2026 and fell short. Nebraska voters approved medical marijuana in 2024; see where every state stands on our new Where Weed Is Legal map at thestonerpost.com/state-laws.",
+    "link": {
+     "href": "https://themarijuanaherald.com/2026/12/nebraska-marijuana-legalization-initiative-officially-in-circulation-for-2028-ballot/",
+     "label": "Read at The Marijuana Herald →"
+    },
+    "also": {
+     "href": "https://thestonerpost.com/state-laws/",
+     "label": "Where Weed Is Legal (our state map)",
+     "prefix": "see:"
+    }
+   },
+   {
+    "id": "stephen-a-smith-mcafee-dream-session",
+    "category": "Pop Culture",
+    "categoryClass": "pop",
+    "source": "Awful Announcing",
+    "published": "Dec. 11, 2026",
+    "headline": "Stephen A. Smith, Who Sells 'Stay Off the Weed' Hoodies, Says Pat McAfee Can Join His Dream Smoke Session",
+    "body": "Stephen A. Smith told Pat McAfee on *The Pat McAfee Show* that he has never smoked weed, though he now sells \"Stay Off the Weed\" hoodies, Awful Announcing reported. When McAfee offered to be there if Smith ever tries it, Smith added him to a hypothetical session list that already had Snoop Dogg, Bill Maher and Katt Williams.\n\n\"I don't think I'm ready,\" Smith said. He also said he got a contact high on Maher's *Club Random* podcast and has \"no recollection\" of what he said. The man has a merch line telling athletes to stay off the weed and a celebrity smoke circle on standby. We respect the range.",
+    "link": {
+     "href": "https://awfulannouncing.com/espn/stephen-a-smith-adds-pat-mcafee-to-his-dream-blunt-rotation.html",
+     "label": "Read at Awful Announcing →"
+    }
+   }
+  ],
+  "calendar": [
+   {
+    "datetime": "2026-12-24",
+    "label": "Dec. 24",
+    "text": "Comments close on the DCC's revised multipack rule: variety packs and a 2,000 mg limit for adult-use concentrates and topicals.",
+    "link": {
+     "href": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-01-r-multipack-cannabis-goods/",
+     "label": "DCC"
+    }
+   },
+   {
+    "datetime": "2027-01-08",
+    "label": "Jan. 8",
+    "text": "Supreme Court conference the petitioners requested for Peridot Tree v. Washington, the cannabis license residency case.",
+    "link": {
+     "href": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-343.html",
+     "label": "Docket"
+    }
+   },
+   {
+    "datetime": "2027-01-12",
+    "label": "Jan. 12",
+    "text": "Texas Legislature convenes; SB 237 and two House legalization bills await committee referral.",
+    "link": {
+     "href": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB237",
+     "label": "TLO"
+    }
+   },
+   {
+    "datetime": "2027-01-12",
+    "label": "Jan. 12",
+    "text": "South Carolina's legislative session opens, with medical and adult-use marijuana bills already prefiled.",
+    "link": {
+     "href": "https://www.marijuanamoment.net/south-carolina-lawmakers-file-bills-to-decriminalize-marijuana-legalize-medical-cannabis-and-regulate-hemp-for-2027-session/",
+     "label": "Marijuana Moment"
+    }
+   }
+  ]
+ },
+ "deals": {
+  "intro": "Cannabis deals come from licensed California retailers only. Glass & head shop deals, below, are accessories only and come from legal storefronts. Temecula does not allow storefront dispensaries, so the closest shops are in Vista and Wildomar, under the other SoCal deals. A deal is shown only when the shop's own page listed one. Checked Dec. 17, 2026, except where noted. Confirm with the retailer.",
+  "items": [
+   {
+    "region": "San Diego · Old Town",
+    "name": "KLOVER",
+    "where": "3500 Estudillo St, San Diego 92110",
+    "what": "30% off everything, every day",
+    "details": "Plus 50% off select items that rotate weekly, 5% back for loyalty members, and a posted price-match promise vs. licensed San Diego shops. Deals apply while supplies last.",
+    "expires": "No end date listed (everyday pricing).",
+    "license": "C10-0000174-LIC (Adult-Use & Medicinal), exp. 6/11/2027",
+    "checked": "checked Dec. 17, 2026",
+    "link": {
+     "href": "https://kloverup.com/deals/",
+     "label": "Retailer's deal page →"
+    }
+   },
+   {
+    "region": "Riverside County · Lake Elsinore",
+    "name": "Gelato",
+    "where": "31875 Corydon Rd, Ste 140, Lake Elsinore 92530",
+    "what": "\"Happy hour\" 30% off the entire store",
+    "details": "Listed hours: 6:00–8:00 a.m., 4:20–5:20 p.m. and 8:30–9:30 p.m.",
+    "caveat": "The page says \"all month long\" but doesn't name the month. Confirm it's still running.",
+    "license": "C10-0000920-LIC (Adult-Use & Medicinal), exp. 12/21/2026",
+    "checked": "checked Dec. 17, 2026",
+    "link": {
+     "href": "https://gelatoretail.com/deals/",
+     "label": "Retailer's deal page →"
+    }
+   }
+  ],
+  "closest": {
+   "title": "Closest to Temecula",
+   "intro": "Temecula bans storefront dispensaries, so there is no licensed shop in the city. These are active DCC retail licenses in Vista (San Diego County) and Wildomar (Riverside County) whose own websites loaded on Dec. 17, 2026. Not an endorsement. The Stoner Post doesn't sell cannabis. 21+.",
+   "shops": [
+    {
+     "name": "The Cake House",
+     "city": "Vista",
+     "county": "San Diego County",
+     "address": "1275 S Santa Fe Ave #103, Vista 92083",
+     "license": "C10-0000769-LIC (Adult-Use and Medicinal), exp. 12/29/2026",
+     "checked": "checked Dec. 17, 2026",
+     "link": {
+      "href": "https://cakehousecannabis.com/location/vista/",
+      "label": "The Cake House →"
+     },
+     "deal": {
+      "what": "50% off a first visit",
+      "details": "Listed on the Vista store page (\"50% Off First Visit\").",
+      "expires": "No end date listed.",
+      "checked": "checked Dec. 17, 2026",
+      "link": {
+       "href": "https://cakehousecannabis.com/location/vista/",
+       "label": "See it on their page →"
+      }
+     }
+    },
+    {
+     "name": "March and Ash",
+     "city": "Vista",
+     "county": "San Diego County",
+     "address": "2465 Dogwood Way, Suite 100, Vista 92081",
+     "license": "C10-0000636-LIC (Adult-Use and Medicinal), exp. 10/14/2027",
+     "checked": "checked Dec. 17, 2026",
+     "link": {
+      "href": "https://marchandash.com/",
+      "label": "March and Ash →"
+     }
+    },
+    {
+     "name": "STIIIZY Vista",
+     "city": "Vista",
+     "county": "San Diego County",
+     "address": "415 La Tortuga Dr, Vista 92081",
+     "license": "C10-0000780-LIC (Adult-Use and Medicinal), exp. 2/2/2027",
+     "checked": "checked Dec. 17, 2026",
+     "link": {
+      "href": "https://www.stiiizy.com/pages/vista-dispensary",
+      "label": "STIIIZY Vista →"
+     }
+    },
+    {
+     "name": "Urbn Leaf",
+     "city": "Vista",
+     "county": "San Diego County",
+     "address": "909 Vista Way W, Vista 92083",
+     "license": "C10-0000776-LIC (Adult-Use and Medicinal), exp. 1/15/2027",
+     "checked": "checked Dec. 17, 2026",
+     "link": {
+      "href": "https://www.urbnleaf.com/vista",
+      "label": "Urbn Leaf Vista →"
+     }
+    },
+    {
+     "name": "BUZZ Cannabis",
+     "city": "Wildomar",
+     "county": "Riverside County",
+     "address": "22812 Palomar St, Ste 100, Wildomar 92595",
+     "license": "C10-0001371-LIC (Adult-Use and Medicinal), exp. 7/30/2027",
+     "checked": "checked Dec. 17, 2026",
+     "link": {
+      "href": "https://buzzcannabis.com/about/wildomar-palomar",
+      "label": "BUZZ Cannabis →"
+     }
+    },
+    {
+     "name": "The Cake House",
+     "city": "Wildomar",
+     "county": "Riverside County",
+     "address": "32475 Clinton Keith Rd, Wildomar 92595",
+     "license": "C10-0000859-LIC (Adult-Use and Medicinal), exp. 8/11/2027",
+     "checked": "checked Dec. 17, 2026",
+     "link": {
+      "href": "https://cakehousecannabis.com/location/wildomar/",
+      "label": "The Cake House →"
+     }
+    },
+    {
+     "name": "STIIIZY Wildomar",
+     "city": "Wildomar",
+     "county": "Riverside County",
+     "address": "36330 Hidden Springs Rd, Suite B–C, Wildomar 92595",
+     "license": "C10-0001252-LIC (Adult-Use), exp. 4/6/2027",
+     "checked": "checked Dec. 17, 2026",
+     "link": {
+      "href": "https://www.stiiizy.com/pages/wildomar-dispensary",
+      "label": "STIIIZY Wildomar →"
+     }
+    },
+    {
+     "name": "STIIIZY Mission Trail",
+     "city": "Wildomar",
+     "county": "Riverside County",
+     "address": "33980 Mission Trail, Unit A & B, Wildomar 92592",
+     "license": "C10-0001667-LIC (Adult-Use and Medicinal), exp. 1/28/2027",
+     "checked": "checked Dec. 17, 2026",
+     "link": {
+      "href": "https://www.stiiizy.com/pages/lake-elsinore-dispensary",
+      "label": "STIIIZY Mission Trail →"
+     }
+    }
+   ]
+  }
+ },
+ "foodDay": {
+  "intro": "The unofficial food holiday on today's calendar, plus a verified SoCal spot when we can find one.",
+  "datetime": "2026-12-17",
+  "dateLabel": "Dec 17",
+  "weekday": "Thursday",
+  "category": "Today's food holiday",
+  "categoryClass": "cult",
+  "title": "National Maple Syrup Day",
+  "body": "December 17 is National Maple Syrup Day, per National Day Calendar and National Today. Pour it on pancakes, waffles or a pile of bacon, and if you're feeling fancy, check the label for the real thing instead of the pancake syrup.",
+  "source": {
+   "href": "https://nationaldaycalendar.com/national-maple-syrup-day-december-17/",
+   "label": "National Day Calendar →"
+  },
+  "also": {
+   "href": "https://nationaltoday.com/december-17-holidays/",
+   "label": "National Today"
+  },
+  "place": {
+   "area": "Temecula",
+   "name": "The Original Pancake House (Temecula)",
+   "address": "41377 Margarita Road, Suite F101, Temecula, CA 92591",
+   "hours": "7 a.m.–2 p.m. Monday–Friday, 7 a.m.–3 p.m. Saturday and Sunday, per the chain's California locations page; holiday hours can differ",
+   "note": "The chain's menu lists buttermilk, buckwheat and sourdough pancakes served with hot syrup, plus Swedish pancakes with lingonberries. Checked Dec. 17, 2026.",
+   "link": {
+    "href": "https://www.originalpancakehouse.com/phloc_ca.html",
+    "label": "Location page →"
+   },
+   "image": {
+    "image": "images/munchies/original-pancake-house-temecula.webp",
+    "alt": "A stack of plain golden pancakes on a white plate on a wooden table.",
+    "width": 1600,
+    "height": 1200,
+    "caption": "Representative photo, not from The Original Pancake House: a stack of pancakes.",
+    "representative": true,
+    "credit": {
+     "author": "Shisma",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pancake_stack.jpg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   }
+  }
+ },
+ "munchies": {
+  "intro": "Where to refuel in SoCal when the snack voice gets loud. Sites checked Dec. 17, 2026. Hours change, so confirm before you go.",
+  "places": [
+   {
+    "area": "Temecula",
+    "name": "The Original Pancake House",
+    "address": "41377 Margarita Road, Suite F101, Temecula",
+    "hours": "7 a.m.–2 p.m. weekdays, 7 a.m.–3 p.m. weekends, per the chain's locations page",
+    "body": "Morning munchies, handled. The menu runs from buttermilk and buckwheat pancakes to plate-sized 49'er flapjacks, bacon pancakes and lacy Swedish pancakes with lingonberries, all with whipped butter and hot syrup. Fitting for Maple Syrup Day.",
+    "link": {
+     "href": "https://www.originalpancakehouse.com/phm_pancakes2.html",
+     "label": "See the pancake menu →"
+    },
+    "image": {
+     "image": "images/munchies/original-pancake-house-temecula.webp",
+     "alt": "A stack of plain golden pancakes on a white plate on a wooden table.",
+     "width": 1600,
+     "height": 1200,
+     "caption": "Representative photo, not from The Original Pancake House: a stack of pancakes.",
+     "representative": true,
+     "credit": {
+      "author": "Shisma",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pancake_stack.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+     }
+    }
+   },
+   {
+    "area": "Temecula",
+    "name": "Old Town Pub & Grub",
+    "address": "28677 Old Town Front St, Temecula",
+    "hours": "Check current hours before you go",
+    "body": "The menu is basically a love letter to fried things: beer-battered fries and onion rings, pickle chips, cheese curds and a big Bavarian pretzel with jalapeño cheese sauce. Porch seating over Old Town Front Street.",
+    "link": {
+     "href": "https://www.oldtownpubtemecula.com/menu.html",
+     "label": "See the menu →"
+    },
+    "image": {
+     "image": "images/munchies/old-town-pub-grub-onion-rings.webp",
+     "alt": "A pile of golden beer-battered onion rings in a glass bowl lined with paper.",
+     "width": 1500,
+     "height": 1125,
+     "caption": "Representative photo, not from Old Town Pub & Grub: onion rings, one of the fried things on its menu.",
+     "representative": true,
+     "credit": {
+      "author": "Revital Salomon",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onion_Rings_in_a_glass_bowl.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+     }
+    }
+   },
+   {
+    "area": "Los Angeles · Chinatown",
+    "name": "Philippe the Original",
+    "address": "1001 N. Alameda St, Los Angeles",
+    "hours": "Breakfast served daily 6–10:30 a.m., per its site; check current hours for the rest of the day",
+    "body": "The downtown deli that has been dipping sandwiches since 1908, per its own history. The menu runs from French dips to soups, chili and desserts, and breakfast starts at 6 a.m. for the early-wake-and-bake crowd.",
+    "link": {
+     "href": "https://www.philippes.com/",
+     "label": "philippes.com →"
+    },
+    "image": {
+     "image": "images/munchies/philippe-the-original.webp",
+     "alt": "The cream-colored corner building of Philippe the Original in Chinatown, with its striped awning and blue-and-orange French Dipped Sandwiches signs under a clear sky.",
+     "width": 1600,
+     "height": 1200,
+     "caption": "Philippe the Original in Chinatown, photographed in December 2007.",
+     "credit": {
+      "author": "Bobak Ha'Eri",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:120207-LA-Philippes.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+     }
+    }
+   },
+   {
+    "area": "Los Angeles · Westlake",
+    "name": "Original Tommy's (Beverly & Rampart)",
+    "address": "2575 W. Beverly Blvd., Los Angeles",
+    "hours": "Open 24 hours, including Christmas Eve and Christmas Day, per its locations page",
+    "body": "The shack where Tom Koulax opened the first Original Tommy's on May 15, 1946, per the company. The menu leans hard on chili: chili cheese dogs, chili cheese fries, a tamale and the Caliente Burger. This original stand is open 24 hours.",
+    "link": {
+     "href": "https://originaltommys.com/locations/",
+     "label": "Locations and hours →"
+    },
+    "image": {
+     "image": "images/munchies/original-tommys-beverly.webp",
+     "alt": "The original Tommy's burger stand at Beverly and Rampart, a small white shack with a red shingled roof under a teal Tommy's Hamburgers sign, a red Open 24 Hours sign and palm trees behind it.",
+     "width": 1600,
+     "height": 1200,
+     "caption": "The original Tommy's stand at Beverly and Rampart, photographed in July 2012.",
+     "credit": {
+      "author": "Carol M. Highsmith (Jon B. Lovelace Collection, Library of Congress)",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Original_Tommy%27s_World_Famous_Hamburgers,_Los_Angeles,_California_LCCN2013632497.tif",
+      "license": "Public domain",
+      "licenseUrl": "https://www.loc.gov/pictures/item/2013632497/"
+     }
+    }
+   }
+  ],
+  "driveLead": "Don't drive high.",
+  "driveRest": "Get the snacks delivered, take a rideshare, or hand the keys to a sober friend."
+ },
+ "picks": {
+  "intro": "Shows, events and tools worth your attention this week. Not paid placements.",
+  "items": [
+   {
+    "kind": "Tool · New · Free",
+    "title": "Where Weed Is Legal: our state laws map",
+    "body": "New this week on The Stoner Post: tap any state to see whether weed is legal for adults, medical-only or still illegal, with possession and home-grow limits and a source for each. Its sister page, Cannabis Around the World, does the same country by country. Not legal advice.",
+    "link": {
+     "href": "https://thestonerpost.com/state-laws/",
+     "label": "Open the state map →"
+    },
+    "also": {
+     "href": "https://thestonerpost.com/around-the-world/",
+     "label": "Cannabis Around the World"
+    }
+   },
+   {
+    "kind": "Have your say · Through Dec. 24",
+    "title": "Comment on California's variety-pack rule",
+    "body": "The DCC is taking written comments through Dec. 24 on revised rules that would allow multipacks and gift-basket variety packs and raise the adult-use limit for concentrate and topical packages to 2,000 mg. The notice lists the email address and mailing address. Our feature explains what's in it.",
+    "link": {
+     "href": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-01-r-multipack-cannabis-goods/",
+     "label": "DCC rulemaking page →"
+    },
+    "also": {
+     "href": "https://thestonerpost.com/culture/california-2000-mg-concentrates-variety-packs/",
+     "label": "Our feature"
+    }
+   },
+   {
+    "kind": "Tool · Free",
+    "title": "Real CA Cannabis: Find Legal Retailers",
+    "body": "The California Department of Cannabis Control runs a free retailer finder, and the DCC license search lists license status and expiration. With the federal hemp change in effect, it's the quickest way to check that a shop or delivery service is state licensed before you buy. We used the DCC license search for every deal above.",
+    "link": {
+     "href": "https://real.cannabis.ca.gov/licensed-retailers/",
+     "label": "Find legal retailers →"
+    },
+    "also": {
+     "href": "https://search.cannabis.ca.gov/",
+     "label": "License search"
+    }
+   }
+  ]
+ }
+}

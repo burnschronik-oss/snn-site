@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "title": "What You Need to Know Today",
   "intro": "The day's biggest US cannabis news, plus culture and grow, in one line each. Sources linked.",
   "items": [
     {
-      "text": "Weed and Alzheimer's: What the Research Actually Shows",
-      "url": "https://www.eurekalert.org/news-releases/1137866",
-      "source": "EurekAlert",
-      "ours": "https://thestonerpost.com/culture/alzheimers-cannabis-research/",
-      "tag": "Science"
-    },
-    {
-      "text": "Rand Paul Says He'll File a Bipartisan Bill to Repeal the Hemp Ban When Congress Returns",
-      "url": "https://themarijuanaherald.com/2026/12/u-s-senator-rand-paul-confirms-hell-introduce-bipartisan-bill-to-repeal-federal-hemp-thc-ban-in-2027/",
+      "text": "Virginia Finally Wrote the Rules for Legal Weed Stores. Here's What Shopping There Will Look Like",
+      "url": "https://themarijuanaherald.com/2026/12/virginia-cannabis-control-authority-approves-recreational-marijuana-sales-regulations-ahead-of-july-1-launch/",
       "source": "The Marijuana Herald",
-      "ours": "https://thestonerpost.com/news/2026/12/16/rand-paul-hemp-ban-repeal-bill-2027/",
-      "tag": "Federal"
-    },
-    {
-      "text": "The Congressman Behind the Hemp Ban Says Adults Who Want THC Should Buy 'Highly Regulated' Marijuana",
-      "url": "https://www.marijuanamoment.net/anti-cannabis-congressman-says-adults-who-want-thc-should-buy-highly-regulated-marijuana-instead-of-hemp/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/16/andy-harris-says-buy-regulated-marijuana-not-hemp/",
-      "tag": "Federal"
-    },
-    {
-      "text": "South Carolina Lawmakers Prefile Bills to Decriminalize Weed and Legalize Medical Cannabis",
-      "url": "https://www.marijuanamoment.net/south-carolina-lawmakers-file-bills-to-decriminalize-marijuana-legalize-medical-cannabis-and-regulate-hemp-for-2027-session/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/16/south-carolina-marijuana-bills-2027/",
+      "ours": "https://thestonerpost.com/culture/virginia-legal-weed-rules-explained/",
       "tag": "State"
     },
     {
-      "text": "Your Spring Outdoor Grow Starts in December",
-      "url": "https://thestonerpost.com/grow/plan-spring-outdoor-grow-in-december/",
-      "source": "The Stoner Post",
-      "ours": "https://thestonerpost.com/grow/plan-spring-outdoor-grow-in-december/",
+      "text": "Medical Weed Companies Tell Court a Faster DEA Ruling Means 'Damaged' Instead of 'Gone for Good'",
+      "url": "https://www.marijuanamoment.net/medical-marijuana-companies-say-faster-ruling-in-dea-lawsuit-is-difference-between-businesses-damaged-and-gone-for-good/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/17/dea-supply-chain-companies-reply-fast-track/",
+      "tag": "Courts"
+    },
+    {
+      "text": "FDIC Says It Follows Treasury's New Marijuana Banking Guidance",
+      "url": "https://themarijuanaherald.com/2026/12/fdic-confirms-it-follows-fincen-guidance-on-marijuana-banking-following-federal-policy-changes/",
+      "source": "The Marijuana Herald",
+      "ours": "https://thestonerpost.com/news/2026/12/17/fdic-follows-fincen-marijuana-banking-guidance/",
+      "tag": "Federal"
+    },
+    {
+      "text": "Nevada Dispensaries Can Now Take Curbside Orders in the Parking Lot",
+      "url": "https://themarijuanaherald.com/2026/12/nevada-marijuana-dispensaries-now-allowed-to-take-curbside-orders-onsite-new-id-requirements-take-effect/",
+      "source": "The Marijuana Herald",
+      "ours": "https://thestonerpost.com/news/2026/12/17/nevada-curbside-ordering-id-rules/",
+      "tag": "State"
+    },
+    {
+      "text": "Stephen A. Smith, Who Sells 'Stay Off the Weed' Hoodies, Says Pat McAfee Can Join His Dream Smoke Session",
+      "url": "https://awfulannouncing.com/espn/stephen-a-smith-adds-pat-mcafee-to-his-dream-blunt-rotation.html",
+      "source": "Awful Announcing",
+      "ours": "https://thestonerpost.com/news/2026/12/17/stephen-a-smith-mcafee-dream-session/",
+      "tag": "Pop Culture"
+    },
+    {
+      "text": "Clones Count: How to Keep a Mother Plant Going Through Winter Without Busting Your Six",
+      "url": "https://www.cannabis.ca.gov/consumers/whats-legal/",
+      "source": "California DCC",
+      "ours": "https://thestonerpost.com/grow/keep-a-mother-plant-through-winter/",
       "tag": "Grow"
     },
     {
-      "text": "Gifting Weed This Holiday Season: How to Do It Right in California",
-      "url": "https://thestonerpost.com/culture/gifting-weed-holidays-california/",
+      "text": "New on our site: Where Weed Is Legal, a state-by-state map, plus Cannabis Around the World.",
+      "url": "https://thestonerpost.com/state-laws/",
       "source": "The Stoner Post",
-      "ours": "https://thestonerpost.com/culture/gifting-weed-holidays-california/",
-      "tag": "Lifestyle & Culture"
-    },
-    {
-      "text": "A Broadway Musical and a Times Square Dispensary Just Teamed Up",
-      "url": "https://cannabisnow.com/broadway-cannabis-partnership-wanted-daily-green/",
-      "source": "Cannabis Now",
-      "ours": "https://thestonerpost.com/news/2026/12/16/broadway-wanted-daily-green-partnership/",
-      "tag": "Pop Culture"
+      "ours": "https://thestonerpost.com/around-the-world/",
+      "tag": "Site"
     }
   ]
 }
