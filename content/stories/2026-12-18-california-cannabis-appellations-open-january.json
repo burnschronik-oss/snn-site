@@ -1,0 +1,37 @@
+{
+ "slug": "california-cannabis-appellations-open-january",
+ "position": 1,
+ "category": "State policy · Feature",
+ "categoryClass": "state",
+ "source": "The Stoner Post",
+ "published": "Feature, Dec. 18, 2026",
+ "headline": "Humboldt on the Label, For Real This Time: California's Cannabis Appellations Open Jan. 12",
+ "dek": "Ten years after Prop 64 promised place names for sun-grown weed, the state starts taking petitions in January. It costs $17,100, takes months, and only outdoor, in-ground farms can play.",
+ "body": "California's Department of Food and Agriculture starts accepting petitions for cannabis appellations of origin on Jan. 12, 2027, ten years after Prop 64 called for them. Only cannabis planted in the ground and grown in full sun can qualify, and a petition costs $17,100.\n\nWe counted the state's active outdoor grow licenses by county, traced the decade of rulemaking, and looked at what a protected place name would tell shoppers.",
+ "link": {
+  "href": "https://thestonerpost.com/culture/california-cannabis-appellations-open-january/",
+  "label": "Read the full feature →"
+ },
+ "also": {
+  "href": "https://www.cdfa.ca.gov/oars/cap/",
+  "label": "CDFA's appellations program page",
+  "prefix": "source:"
+ },
+ "lead": true,
+ "image": {
+  "image": "images/articles/photos/california-cannabis-appellations-open-january-hero.webp",
+  "og": "images/articles/photos/california-cannabis-appellations-open-january-og.jpg",
+  "alt": "Tall outdoor cannabis plants with budding tops growing in rows in an open garden.",
+  "caption": "Outdoor cannabis plants in an open garden (file photo).",
+  "credit": {
+   "author": "Cannabis Training University",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannabis_Garden.JPG",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "width": 1600,
+  "height": 900
+ },
+ "date": "2026-12-18"
+}

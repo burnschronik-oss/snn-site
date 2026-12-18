@@ -1,6 +1,6 @@
 {
   "intro": "Concerts, music nights, cannabis events, theater, holiday and culture events across SoCal. We refresh the list every week. Each event is confirmed on the venue's or organizer's own page. Past events drop off automatically.",
-  "checked": "Checked Dec. 16, 2026. Times and details can change, so confirm before you go. Age limits and rules are set by each venue.",
+  "checked": "Checked Dec. 16, 2026, with past events pruned Dec. 18. Times and details can change, so confirm before you go. Age limits and rules are set by each venue.",
   "updated": "2026-12-16",
   "empty": "New events are coming soon. Organizers can send tips to tips@thestonerpost.com.",
   "items": [
@@ -54,23 +54,6 @@
       "checked": "2026-12-16"
     },
     {
-      "name": "Holiday Slow Jams Live: Divina",
-      "kind": "Cannabis lounge · Live music",
-      "category": "cannabis",
-      "start": "2026-12-17",
-      "when": "Thu., Dec. 17, 7 p.m.",
-      "venue": "Sessions by the Bay, 700 Bay Marina Dr.",
-      "city": "National City",
-      "area": "San Diego",
-      "hook": "Divina plays holiday slow jams live at Sessions by the Bay, a 21+ cannabis lounge in the South Bay, per the venue.",
-      "license": "State license: DCC retailer C10-0001553-LIC, Active as of Dec. 16, 2026. The venue describes itself as a consumption lounge; we haven't confirmed city on-site consumption authorization.",
-      "link": {
-        "href": "https://sessionsbythebay.com/events",
-        "label": "Sessions by the Bay events calendar →"
-      },
-      "checked": "2026-12-16"
-    },
-    {
       "name": "Rudolph the Red-Nosed Reindeer: The Musical",
       "kind": "Theater",
       "start": "2026-12-17",
@@ -83,21 +66,6 @@
       "link": {
         "href": "https://temeculaca.gov/theater",
         "label": "Theater calendar and tickets →"
-      },
-      "checked": "2026-12-16"
-    },
-    {
-      "name": "Tyler Henry: The Hollywood Medium",
-      "kind": "Live show",
-      "start": "2026-12-17",
-      "when": "Thu., Dec. 17, 8 p.m.",
-      "venue": "Pechanga Theater, Pechanga Resort Casino",
-      "city": "Temecula",
-      "area": "Temecula",
-      "hook": "The TV medium brings his live reading show to the Pechanga Theater stage.",
-      "link": {
-        "href": "https://www.pechanga.com/entertain/tyler-henry",
-        "label": "Pechanga event page →"
       },
       "checked": "2026-12-16"
     },
@@ -127,13 +95,13 @@
       "venue": "Belly Up, 143 S. Cedros Ave.",
       "city": "Solana Beach",
       "area": "San Diego",
-      "hook": "The '90s alt-rock band plays the Belly Up. Saturday's show is sold out, per the club; Friday still listed tickets on Dec. 16. Ages 21 and up.",
+      "hook": "The '90s alt-rock band plays the Belly Up. Friday's show is sold out, per the club, as checked Dec. 18. Ages 21 and up.",
       "price": "General admission $85 in advance, $90 day of show, reserved loft $149, per Belly Up (box office prices; fees online).",
       "link": {
         "href": "https://bellyup.com/calendar/14262904/gin-blossoms",
         "label": "Belly Up event page →"
       },
-      "checked": "2026-12-16"
+      "checked": "2026-12-18"
     },
     {
       "name": "Freestyle x Gigi De Lana",

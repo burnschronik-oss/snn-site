@@ -1,0 +1,78 @@
+{
+  "title": "Prop 215 Turns 30: The AIDS-Era Vote That Made California First on Medical Weed",
+  "dek": "On Nov. 5, 1996, California voters approved the Compassionate Use Act with 55.6% of the vote. Thirty years on, the people close to it say what's changed since.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-18",
+  "slug": "prop-215-turns-30",
+  "category": "Lifestyle & Culture · History",
+  "categoryClass": "cult",
+  "tags": [
+    "history",
+    "California",
+    "Prop 215",
+    "culture",
+    "San Francisco"
+  ],
+  "body": [
+    "Thirty years ago this fall, California voters did something no state had done before. On Nov. 5, 1996, they approved Proposition 215, the Compassionate Use Act, which protected patients and their caregivers from state criminal laws for possessing or growing marijuana for medical use with a doctor's recommendation.",
+    "It passed with [55.6% of the vote](https://www.multistate.us/elections/ballot-measures/california/1996-proposition-215-19003), 5,382,915 yes votes to 4,301,960 no, according to the certified results in the California Secretary of State's Statement of Vote. That's a margin of about 1.08 million votes.",
+    {
+      "type": "h2",
+      "html": "A movement that started with AIDS patients",
+      "glance": "Prop 215 grew out of San Francisco activism during the AIDS crisis, led by Dennis Peron and the Cannabis Buyers Club."
+    },
+    "The measure came out of San Francisco, and out of grief. In a [Cannabis Now piece published Dec. 17](https://cannabisnow.com/happy-30th-to-californias-prop-215/), writer Andrew DeAngelo sat down with John Entwistle, the husband and longtime right-hand man of the late activist Dennis Peron, at the Castro home that served as Peron's headquarters. DeAngelo writes that the push was driven by the HIV/AIDS crisis, and that Peron saw his lover, Jonathan West, die of AIDS and saw cannabis bring him peace.",
+    "Entwistle told him, \"Movements are built, not made.\" Peron died in 2018.",
+    "A [High Times look back published Nov. 10](https://hightimes.com/culture/prop-215-30-years-california-medical-cannabis/) fills in more of the campaign. Grower and author Ed Rosenthal told the magazine that Peron had pushed a statewide initiative after a year of committee work hadn't produced wording, and that San Francisco's Proposition P, a 1991 measure calling on the state to legalize medical marijuana, had already won 79% of the vote. Rosenthal said he brought in Ethan Nadelmann, then running the Lindesmith Center, whose backers helped pay for signature gathering.",
+    "High Times also recounts Peron's San Francisco Cannabis Buyers Club, which survived a 1996 raid before then-Attorney General Dan Lungren shut it down by court order in 1998.",
+    {
+      "type": "h2",
+      "html": "What 215 did, and what it left open",
+      "glance": "Prop 215 let patients and caregivers grow, but said nothing about where anyone could buy. Collectives came with SB 420 in 2004."
+    },
+    "The law was short, and it left a big gap. High Times notes that it let patients and caregivers grow the plant but said nothing about where anyone was supposed to buy it. Senate Bill 420, which took effect in 2004, let patients form collectives and cooperatives. Twenty years after 215, Proposition 64 legalized adult use, and licensed recreational sales began in January 2018.",
+    "The magazine points to a March 2025 report from the Department of Cannabis Control that found only about 40% of the cannabis consumed in California comes from the licensed market, and that 54% of cities and counties don't allow any type of cannabis business. Temecula is one of those cities, which is why locals drive to Vista or Wildomar to shop.",
+    "Entwistle is blunt about what changed as the market got regulated. \"It ended that wild, wild west mentality, and replaced it with this wet blanket mentality,\" he told Cannabis Now. He complained that patients who need strong edibles can't find them anymore or can't afford them.",
+    {
+      "type": "h2",
+      "html": "Where it stands at 30"
+    },
+    "DeAngelo argues that the younger generation running cannabis businesses today has lost touch with where the industry came from, and that forgetting it is \"a business mistake.\" Entwistle thinks Peron would still celebrate how many people can get cannabis now, even while fighting to fix what he saw as broken.",
+    "Plenty of Californians buying weed today weren't born when 215 passed. For them, dispensaries and adult-use shops are just how it works. The patients and activists who pushed the measure through in 1996 were working while marijuana was still illegal under state law, and the fight they started is the one Entwistle says still needs its grassroots energy."
+  ],
+  "sources": [
+    {
+      "title": "California Proposition 215 (1996): Medical Use of Marijuana",
+      "outlet": "MultiState Elections (results from California Secretary of State, Statement of Vote, Nov. 5, 1996)",
+      "url": "https://www.multistate.us/elections/ballot-measures/california/1996-proposition-215-19003",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Prop 215 Turns 30",
+      "outlet": "Cannabis Now",
+      "url": "https://cannabisnow.com/happy-30th-to-californias-prop-215/",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "California Legalized Medical Marijuana 30 Years Ago. So Why Is Most of Its Cannabis Still Underground?",
+      "outlet": "High Times",
+      "url": "https://hightimes.com/culture/prop-215-30-years-california-medical-cannabis/",
+      "date": "2026-11-10"
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/prop-215-turns-30-hero.webp",
+    "og": "images/articles/photos/prop-215-turns-30-og.jpg",
+    "alt": "A pale yellow corner building in Oakland with a dark roof and an Oaksterdam University sign above red awnings on the ground floor.",
+    "caption": "Oaksterdam University in Oakland, part of the California cannabis culture that grew after Prop 215, photographed in 2015 (file photo).",
+    "credit": {
+      "author": "Myotus",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oaksterdam_University_2015.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

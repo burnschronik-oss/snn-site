@@ -1,0 +1,549 @@
+{
+ "date": "2026-12-18",
+ "issue": 15,
+ "weekday": "Friday",
+ "dateDisplay": "December 18, 2026",
+ "dateShort": "Fri., Dec. 18, 2026",
+ "location": "Temecula, CA",
+ "ticker": [
+  {
+   "text": "Feature: Humboldt on the Label, For Real This Time: California's Cannabis Appellations Open Jan. 12",
+   "link": "https://thestonerpost.com/culture/california-cannabis-appellations-open-january/"
+  },
+  {
+   "text": "New: Hemp Businesses Ask Texas Judge to Reconsider, Saying Agencies Gave Them a 'Bureaucratic Runaround'",
+   "link": "https://thestonerpost.com/news/2026/12/18/hemp-businesses-ask-judge-reconsider-ban-ruling/"
+  },
+  {
+   "text": "New: Full D.C. Circuit Won't Reconsider, So DEA's Supply-Chain Limits on Medical Weed Companies Stay",
+   "link": "https://thestonerpost.com/news/2026/12/18/full-dc-circuit-denies-en-banc-dea-supply-chain/"
+  },
+  {
+   "text": "New: Florida Hemp Businesses Sue the State for Enforcing a Federal Ban Florida Never Adopted",
+   "link": "https://thestonerpost.com/news/2026/12/18/florida-hemp-businesses-sue-state-over-federal-ban/"
+  },
+  {
+   "text": "New: The Farm Bill Headed for Final Passage Has a Hemp Farmer Protection Written Backwards",
+   "link": "https://thestonerpost.com/news/2026/12/18/farm-bill-hemp-drafting-error-backwards/"
+  },
+  {
+   "text": "New: New Jersey Governor Signs Bill Allowing Business-to-Business Samples and 12-Month Expiration Dates",
+   "link": "https://thestonerpost.com/news/2026/12/18/new-jersey-sherrill-signs-marijuana-reform-bill/"
+  },
+  {
+   "text": "Our Take: Rand Paul's Plan Lets States Opt Out of the Hemp Ban. That's a Start, Not a Rescue.",
+   "link": "https://thestonerpost.com/culture/our-take-rand-paul-state-hemp-override/"
+  },
+  {
+   "text": "Grow Tips: White Dust on the Leaves: Spotting and Slowing Powdery Mildew in a Winter Indoor Grow",
+   "link": "https://thestonerpost.com/grow/powdery-mildew-winter-indoor-grow/"
+  },
+  {
+   "text": "Pop Culture: Bone Thugs-N-Harmony Got a Walk of Fame Star. Flesh-n-Bone Says They Were 'Pioneers' of Weed Culture in Music",
+   "link": "https://thestonerpost.com/news/2026/12/18/bone-thugs-walk-of-fame-weed-rap/"
+  },
+  {
+   "text": "Lifestyle & Culture: Prop 215 Turns 30: The AIDS-Era Vote That Made California First on Medical Weed",
+   "link": "https://thestonerpost.com/culture/prop-215-turns-30/"
+  },
+  {
+   "text": "New on the site: Where Weed Is Legal, our state-by-state map",
+   "link": "https://thestonerpost.com/state-laws/"
+  }
+ ],
+ "topStories": {
+  "intro": "US cannabis news: policy, law, business, science and culture. Our summaries are original; every story links to its source.",
+  "lead": {
+   "category": "State policy · Feature",
+   "categoryClass": "state",
+   "source": "The Stoner Post",
+   "published": "Feature, Dec. 18, 2026",
+   "headline": "Humboldt on the Label, For Real This Time: California's Cannabis Appellations Open Jan. 12",
+   "body": "California's Department of Food and Agriculture starts accepting petitions for cannabis appellations of origin on Jan. 12, 2027, ten years after Prop 64 called for them. Only cannabis planted in the ground and grown in full sun can qualify, and a petition costs $17,100.\n\nWe counted the state's active outdoor grow licenses by county, traced the decade of rulemaking, and looked at what a protected place name would tell shoppers.",
+   "link": {
+    "href": "https://thestonerpost.com/culture/california-cannabis-appellations-open-january/",
+    "label": "Read the full feature →"
+   },
+   "also": {
+    "href": "https://www.cdfa.ca.gov/oars/cap/",
+    "label": "CDFA's appellations program page",
+    "prefix": "source:"
+   },
+   "id": "california-cannabis-appellations-open-january"
+  },
+  "secondary": [
+   {
+    "category": "Courts · Hemp",
+    "categoryClass": "fed",
+    "source": "Marijuana Moment",
+    "published": "Dec. 18, 2026",
+    "headline": "Hemp Businesses Ask Texas Judge to Reconsider, Saying Agencies Gave Them a 'Bureaucratic Runaround'",
+    "body": "The hemp businesses suing to block the federal THC product ban asked a federal judge in Lubbock on Thursday to reconsider his rejection of their emergency request, Marijuana Moment reported. Their new filing says advocacy groups spent months seeking answers from the FDA, DEA and other agencies and got what the brief calls a \"bureaucratic runaround.\" \"The industry did not sit on its hands,\" it says. \"The Government sat on the answers.\"\n\nThe filing includes a Whitney Economics survey of 762 hemp industry respondents in 33 states: 11% said they had already closed and 36.8% said they are closing or will soon. Judge James Wesley Hendrix denied the temporary restraining order on Dec. 10, faulting the businesses for suing less than two days before the ban took effect.",
+    "link": {
+     "href": "https://www.marijuanamoment.net/hemp-businesses-ask-judge-to-reconsider-federal-thc-ban-ruling-releasing-emails-showing-agencies-giving-industry-a-bureaucratic-runaround/",
+     "label": "Read at Marijuana Moment →"
+    },
+    "also": {
+     "href": "https://thestonerpost.com/news/2026/12/11/hemp-ban-in-effect-judge-denies-bid/",
+     "label": "Our Dec. 11 story on the ruling",
+     "prefix": "earlier:"
+    },
+    "id": "hemp-businesses-ask-judge-reconsider-ban-ruling"
+   },
+   {
+    "category": "Courts · DEA",
+    "categoryClass": "fed",
+    "source": "Marijuana Moment",
+    "published": "Dec. 17, 2026",
+    "headline": "Full D.C. Circuit Won't Reconsider, So DEA's Supply-Chain Limits on Medical Weed Companies Stay",
+    "body": "The full U.S. Court of Appeals for the D.C. Circuit on Thursday denied a request from four medical marijuana companies to reconsider its Dec. 8 order, Marijuana Moment reported. That leaves the DEA's supply-chain restrictions in place. The unsigned order treated the filing as a motion for en banc reconsideration and denied it, with no dissents noted.\n\nThe companies, from Utah, Arizona, Oklahoma and Pennsylvania, say the rules cut them off from state-licensed suppliers and warn of shortages and layoffs in January. Their separate request to fast-track the underlying lawsuit is still pending, and the Justice Department has urged the court to reject it. This follows our Dec. 17 story on the companies' reply brief.",
+    "link": {
+     "href": "https://www.marijuanamoment.net/full-federal-appeals-court-rejects-medical-marijuana-companies-emergency-bid-to-halt-dea-supply-chain-restrictions/",
+     "label": "Read at Marijuana Moment →"
+    },
+    "also": {
+     "href": "https://thestonerpost.com/news/2026/12/17/dea-supply-chain-companies-reply-fast-track/",
+     "label": "Our Dec. 17 story",
+     "prefix": "earlier:"
+    },
+    "id": "full-dc-circuit-denies-en-banc-dea-supply-chain"
+   }
+  ],
+  "more": [
+   {
+    "category": "State policy · Hemp",
+    "categoryClass": "state",
+    "source": "Marijuana Moment",
+    "published": "Dec. 17, 2026",
+    "headline": "Florida Hemp Businesses Sue the State for Enforcing a Federal Ban Florida Never Adopted",
+    "body": "The Florida Healthy Alternatives Association, which says it has about 210 members, and four hemp companies sued the Florida Department of Agriculture and Consumer Services and Commissioner Wilton Simpson in Broward County circuit court on Wednesday, Marijuana Moment reported. They challenge a department notice saying hemp products made illegal by the federal ban would be treated as adulterated under state law, pulled under stop-sale orders and possibly fined. \"Plaintiffs do not challenge the validity of federal law in this action,\" the complaint says.\n\nFlorida law still defines hemp by a total delta-9 THC limit of 0.3% and sets no per-container milligram cap, the suit says. The trade group says about 95% of its members have laid off employees and about 75% face the prospect of shutting down. The plaintiffs also asked the court to pause enforcement while the case goes on. This follows our Dec. 6 story on the department's notice.",
+    "link": {
+     "href": "https://www.marijuanamoment.net/florida-hemp-businesses-sue-state-agriculture-officials-over-plan-to-enforce-federal-thc-product-ban/",
+     "label": "Read at Marijuana Moment →"
+    },
+    "also": {
+     "href": "https://thestonerpost.com/news/2026/12/06/florida-hemp-stop-sale/",
+     "label": "Our Dec. 6 story",
+     "prefix": "earlier:"
+    },
+    "id": "florida-hemp-businesses-sue-state"
+   },
+   {
+    "category": "Opinion · Our Take · Hemp",
+    "categoryClass": "fed",
+    "source": "The Stoner Post",
+    "published": "Opinion / Our Take, Dec. 18, 2026",
+    "headline": "Rand Paul's Plan Lets States Opt Out of the Hemp Ban. That's a Start, Not a Rescue.",
+    "body": "Sen. Rand Paul says he'll introduce legislation letting states with their own hemp rules override the federal hemp THC ban that took effect Dec. 11. He's looking for a Democratic co-sponsor on the agriculture committee.\n\nWe think an opt-out beats a ban, but it doesn't fix the bigger problem: products that are legal in one state still can't legally cross into another.",
+    "link": {
+     "href": "https://thestonerpost.com/culture/our-take-rand-paul-state-hemp-override/",
+     "label": "Read the opinion →"
+    },
+    "also": {
+     "href": "https://www.newsnationnow.com/health/hemp-ban-reversal-legislation-rand-paul/",
+     "label": "NewsNation on Paul's plan",
+     "prefix": "source:"
+    },
+    "id": "our-take-rand-paul-state-hemp-override"
+   },
+   {
+    "category": "Pop Culture",
+    "categoryClass": "pop",
+    "source": "Cannabis Now",
+    "published": "Nov. 23, 2026",
+    "headline": "Bone Thugs-N-Harmony Got a Walk of Fame Star. Flesh-n-Bone Says They Were 'Pioneers' of Weed Culture in Music",
+    "body": "Bone Thugs-N-Harmony received the 2,851st star on the Hollywood Walk of Fame on July 8, with all five members present and Fat Joe and Ice-T speaking, Billboard reported. In a Cannabis Now interview published Nov. 23, Flesh-n-Bone said, \"We were pioneers when it comes to weed culture and music. We planted our flag in it.\"\n\nThe magazine pointed to \"Budsmokers Only\" and \"Buddha Lovaz\" on the group's 1995 album *E. 1999 Eternal*. It also reported that the group hosted its own Budsmokers Only Festival in Michigan on Oct. 9 and 10 and has new Budsmokers Only THC and CBD products planned with brands in several states. Flesh-n-Bone said the group has 25 to 30 songs for a new project.",
+    "link": {
+     "href": "https://cannabisnow.com/bone-thugs-n-harmony-still-smokin-after-all-these-years/",
+     "label": "Read at Cannabis Now →"
+    },
+    "also": {
+     "href": "https://www.billboard.com/music/rb-hip-hop/bone-thugs-n-harmony-fat-joe-ice-t-hollywood-star-1236290189/",
+     "label": "Billboard on the ceremony",
+     "prefix": "also:"
+    },
+    "id": "bone-thugs-walk-of-fame-weed-rap"
+   }
+  ],
+  "calendar": [
+   {
+    "datetime": "2026-12-24",
+    "label": "Dec. 24",
+    "text": "Comments close on the DCC's revised multipack rule: variety packs and a 2,000 mg limit for adult-use concentrates and topicals.",
+    "link": {
+     "href": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-01-r-multipack-cannabis-goods/",
+     "label": "DCC"
+    }
+   },
+   {
+    "datetime": "2027-01-08",
+    "label": "Jan. 8",
+    "text": "Supreme Court conference the petitioners requested for Peridot Tree v. Washington, the cannabis license residency case.",
+    "link": {
+     "href": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-343.html",
+     "label": "Docket"
+    }
+   },
+   {
+    "datetime": "2027-01-12",
+    "label": "Jan. 12",
+    "text": "Texas Legislature convenes; SB 237 and two House legalization bills await committee referral.",
+    "link": {
+     "href": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB237",
+     "label": "TLO"
+    }
+   },
+   {
+    "datetime": "2027-01-12",
+    "label": "Jan. 12",
+    "text": "South Carolina's legislative session opens, with medical and adult-use marijuana bills already prefiled.",
+    "link": {
+     "href": "https://www.marijuanamoment.net/south-carolina-lawmakers-file-bills-to-decriminalize-marijuana-legalize-medical-cannabis-and-regulate-hemp-for-2027-session/",
+     "label": "Marijuana Moment"
+    }
+   }
+  ]
+ },
+ "deals": {
+  "intro": "Cannabis deals come from licensed California retailers only. Glass & head shop deals, below, are accessories only and come from legal storefronts. Temecula does not allow storefront dispensaries, so the closest shops are in Vista and Wildomar, under the other SoCal deals. A deal is shown only when the shop's own page listed one. Checked Dec. 18, 2026, except where noted. Confirm with the retailer.",
+  "items": [
+   {
+    "region": "San Diego · Old Town",
+    "name": "KLOVER",
+    "where": "3500 Estudillo St, San Diego 92110",
+    "what": "30% off everything, every day",
+    "details": "Plus 50% off select items that rotate weekly, 5% back for loyalty members, and a posted price-match promise vs. licensed San Diego shops. Deals apply while supplies last.",
+    "expires": "No end date listed (everyday pricing).",
+    "license": "C10-0000174-LIC (Adult-Use & Medicinal), exp. 6/11/2027",
+    "checked": "checked Dec. 18, 2026",
+    "link": {
+     "href": "https://kloverup.com/deals/",
+     "label": "Retailer's deal page →"
+    }
+   },
+   {
+    "region": "Riverside County · Lake Elsinore",
+    "name": "Gelato",
+    "where": "31875 Corydon Rd, Ste 140, Lake Elsinore 92530",
+    "what": "\"Happy hour\" 30% off the entire store",
+    "details": "Listed hours: 6:00–8:00 a.m., 4:20–5:20 p.m. and 8:30–9:30 p.m.",
+    "caveat": "The page says \"all month long\" but doesn't name the month. Confirm it's still running.",
+    "license": "C10-0000920-LIC (Adult-Use & Medicinal), exp. 12/21/2027",
+    "checked": "checked Dec. 18, 2026",
+    "link": {
+     "href": "https://gelatoretail.com/deals/",
+     "label": "Retailer's deal page →"
+    }
+   }
+  ],
+  "closest": {
+   "title": "Closest to Temecula",
+   "intro": "Temecula bans storefront dispensaries, so there is no licensed shop in the city. These are active DCC retail licenses in Vista (San Diego County) and Wildomar (Riverside County) whose own websites loaded on Dec. 18, 2026. Not an endorsement. The Stoner Post doesn't sell cannabis. 21+.",
+   "shops": [
+    {
+     "name": "The Cake House",
+     "city": "Vista",
+     "county": "San Diego County",
+     "address": "1275 S Santa Fe Ave #103, Vista 92083",
+     "license": "C10-0000769-LIC (Adult-Use and Medicinal), exp. 12/29/2026",
+     "checked": "checked Dec. 18, 2026",
+     "link": {
+      "href": "https://cakehousecannabis.com/location/vista/",
+      "label": "The Cake House →"
+     },
+     "deal": {
+      "what": "50% off a first visit",
+      "details": "Listed on the Vista store page (\"50% Off First Visit\").",
+      "expires": "No end date listed.",
+      "checked": "checked Dec. 18, 2026",
+      "link": {
+       "href": "https://cakehousecannabis.com/location/vista/",
+       "label": "See it on their page →"
+      }
+     }
+    },
+    {
+     "name": "March and Ash",
+     "city": "Vista",
+     "county": "San Diego County",
+     "address": "2465 Dogwood Way, Suite 100, Vista 92081",
+     "license": "C10-0000636-LIC (Adult-Use and Medicinal), exp. 10/14/2027",
+     "checked": "checked Dec. 18, 2026",
+     "link": {
+      "href": "https://marchandash.com/",
+      "label": "March and Ash →"
+     }
+    },
+    {
+     "name": "STIIIZY Vista",
+     "city": "Vista",
+     "county": "San Diego County",
+     "address": "415 La Tortuga Dr, Vista 92081",
+     "license": "C10-0000780-LIC (Adult-Use and Medicinal), exp. 2/2/2027",
+     "checked": "checked Dec. 18, 2026",
+     "link": {
+      "href": "https://www.stiiizy.com/pages/vista-dispensary",
+      "label": "STIIIZY Vista →"
+     }
+    },
+    {
+     "name": "Urbn Leaf",
+     "city": "Vista",
+     "county": "San Diego County",
+     "address": "909 Vista Way W, Vista 92083",
+     "license": "C10-0000776-LIC (Adult-Use and Medicinal), exp. 1/15/2027",
+     "checked": "checked Dec. 18, 2026",
+     "link": {
+      "href": "https://www.urbnleaf.com/vista",
+      "label": "Urbn Leaf Vista →"
+     }
+    },
+    {
+     "name": "BUZZ Cannabis",
+     "city": "Wildomar",
+     "county": "Riverside County",
+     "address": "22812 Palomar St, Ste 100, Wildomar 92595",
+     "license": "C10-0001371-LIC (Adult-Use and Medicinal), exp. 7/30/2027",
+     "checked": "checked Dec. 18, 2026",
+     "link": {
+      "href": "https://buzzcannabis.com/about/wildomar-palomar",
+      "label": "BUZZ Cannabis →"
+     }
+    },
+    {
+     "name": "The Cake House",
+     "city": "Wildomar",
+     "county": "Riverside County",
+     "address": "32475 Clinton Keith Rd, Wildomar 92595",
+     "license": "C10-0000859-LIC (Adult-Use and Medicinal), exp. 8/11/2027",
+     "checked": "checked Dec. 18, 2026",
+     "link": {
+      "href": "https://cakehousecannabis.com/location/wildomar/",
+      "label": "The Cake House →"
+     }
+    },
+    {
+     "name": "STIIIZY Wildomar",
+     "city": "Wildomar",
+     "county": "Riverside County",
+     "address": "36330 Hidden Springs Rd, Suite B–C, Wildomar 92595",
+     "license": "C10-0001252-LIC (Adult-Use), exp. 4/6/2027",
+     "checked": "checked Dec. 18, 2026",
+     "link": {
+      "href": "https://www.stiiizy.com/pages/wildomar-dispensary",
+      "label": "STIIIZY Wildomar →"
+     }
+    },
+    {
+     "name": "STIIIZY Mission Trail",
+     "city": "Wildomar",
+     "county": "Riverside County",
+     "address": "33980 Mission Trail, Unit A & B, Wildomar 92592",
+     "license": "C10-0001667-LIC (Adult-Use and Medicinal), exp. 1/28/2027",
+     "checked": "checked Dec. 18, 2026",
+     "link": {
+      "href": "https://www.stiiizy.com/pages/lake-elsinore-dispensary",
+      "label": "STIIIZY Mission Trail →"
+     }
+    }
+   ]
+  }
+ },
+ "foodDay": {
+  "intro": "The unofficial food holiday on today's calendar, plus a verified SoCal spot when we can find one.",
+  "datetime": "2026-12-18",
+  "dateLabel": "Dec 18",
+  "weekday": "Friday",
+  "category": "Today's food holiday",
+  "categoryClass": "cult",
+  "title": "Bake Cookies Day",
+  "body": "December 18 is Bake Cookies Day, per National Today, which says the day invites everyone to get into the kitchen and make their favorite sweet treats. It's also National Roast Suckling Pig Day, per National Day Calendar, but cookies are the easier call for a Friday. If your cookies are the infused kind, label them and keep them away from kids and pets.",
+  "source": {
+   "href": "https://nationaltoday.com/bake-cookies-day/",
+   "label": "National Today →"
+  },
+  "also": {
+   "href": "https://nationaldaycalendar.com/national-roast-suckling-pig-day-december-18/",
+   "label": "National Day Calendar on Roast Suckling Pig Day"
+  },
+  "place": {
+   "area": "Westwood · SoCal pick",
+   "name": "Diddy Riese",
+   "address": "926 Broxton Ave, Westwood Village, Los Angeles",
+   "hours": "Hours aren't posted on its site; call the store before a late run",
+   "note": "The menu on its site says its cookies are made from scratch all day, every day, and lists flavors from chocolate chip and peanut butter to white chocolate macadamia. One cookie is listed at $.75, a half dozen at $4.50. You can also build an ice cream sandwich with two cookies and a scoop. Checked Dec. 18, 2026.",
+   "link": {
+    "href": "https://diddyriese.com/menu",
+    "label": "See the menu →"
+   },
+   "image": {
+    "image": "images/munchies/chocolate-chip-cookies.webp",
+    "alt": "A pile of chocolate chip cookies on a clear glass serving tray.",
+    "width": 1600,
+    "height": 1200,
+    "caption": "Representative photo, not from Diddy Riese: chocolate chip cookies.",
+    "representative": true,
+    "credit": {
+     "author": "Famartin",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019-10-24_06_36_54_Chocolate_chip_cookies_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   }
+  }
+ },
+ "munchies": {
+  "intro": "Where to refuel in SoCal when the snack voice gets loud. Sites checked Dec. 18, 2026. Hours change, so confirm before you go.",
+  "places": [
+   {
+    "area": "Los Angeles · Westwood",
+    "name": "Diddy Riese",
+    "address": "926 Broxton Ave, Westwood Village, Los Angeles",
+    "hours": "Check current hours before you go",
+    "body": "A Westwood cookie shop near UCLA whose menu says its cookies are baked from scratch all day. Flavors run from chocolate chip and double chocolate to peanut butter, sugar cinnamon and white chocolate macadamia, and the ice cream sandwiches pair any two cookies with a scoop. Cheap, warm and easy to overdo, which fits Bake Cookies Day.",
+    "link": {
+     "href": "https://diddyriese.com/menu",
+     "label": "See the menu →"
+    },
+    "image": {
+     "image": "images/munchies/chocolate-chip-cookies.webp",
+     "alt": "A pile of chocolate chip cookies on a clear glass serving tray.",
+     "width": 1600,
+     "height": 1200,
+     "caption": "Representative photo, not from Diddy Riese: chocolate chip cookies.",
+     "representative": true,
+     "credit": {
+      "author": "Famartin",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019-10-24_06_36_54_Chocolate_chip_cookies_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+     }
+    }
+   },
+   {
+    "area": "Temecula",
+    "name": "Old Town Pub & Grub",
+    "address": "28677 Old Town Front St, Temecula",
+    "hours": "Check current hours before you go",
+    "body": "The menu is basically a love letter to fried things: beer-battered fries and onion rings, pickle chips, cheese curds and a big Bavarian pretzel with jalapeño cheese sauce. Porch seating over Old Town Front Street.",
+    "link": {
+     "href": "https://www.oldtownpubtemecula.com/menu.html",
+     "label": "See the menu →"
+    },
+    "image": {
+     "image": "images/munchies/old-town-pub-grub-onion-rings.webp",
+     "alt": "A pile of golden beer-battered onion rings in a glass bowl lined with paper.",
+     "width": 1500,
+     "height": 1125,
+     "caption": "Representative photo, not from Old Town Pub & Grub: onion rings, one of the fried things on its menu.",
+     "representative": true,
+     "credit": {
+      "author": "Revital Salomon",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onion_Rings_in_a_glass_bowl.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+     }
+    }
+   },
+   {
+    "area": "Los Angeles · Chinatown",
+    "name": "Philippe the Original",
+    "address": "1001 N. Alameda St, Los Angeles",
+    "hours": "Breakfast served daily 6–10:30 a.m., per its site; check current hours for the rest of the day",
+    "body": "The downtown deli that has been dipping sandwiches since 1908, per its own history. The menu runs from French dips to soups, chili and desserts, and breakfast starts at 6 a.m. for the early-wake-and-bake crowd.",
+    "link": {
+     "href": "https://www.philippes.com/",
+     "label": "philippes.com →"
+    },
+    "image": {
+     "image": "images/munchies/philippe-the-original.webp",
+     "alt": "The cream-colored corner building of Philippe the Original in Chinatown, with its striped awning and blue-and-orange French Dipped Sandwiches signs under a clear sky.",
+     "width": 1600,
+     "height": 1200,
+     "caption": "Philippe the Original in Chinatown, photographed in December 2007.",
+     "credit": {
+      "author": "Bobak Ha'Eri",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:120207-LA-Philippes.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+     }
+    }
+   },
+   {
+    "area": "Los Angeles · Westlake",
+    "name": "Original Tommy's (Beverly & Rampart)",
+    "address": "2575 W. Beverly Blvd., Los Angeles",
+    "hours": "Open 24 hours, including Christmas Eve and Christmas Day, per its locations page",
+    "body": "The shack where Tom Koulax opened the first Original Tommy's on May 15, 1946, per the company. The menu leans hard on chili: chili cheese dogs, chili cheese fries, a tamale and the Caliente Burger. This original stand is open 24 hours.",
+    "link": {
+     "href": "https://originaltommys.com/locations/",
+     "label": "Locations and hours →"
+    },
+    "image": {
+     "image": "images/munchies/original-tommys-beverly.webp",
+     "alt": "The original Tommy's burger stand at Beverly and Rampart, a small white shack with a red shingled roof under a teal Tommy's Hamburgers sign, a red Open 24 Hours sign and palm trees behind it.",
+     "width": 1600,
+     "height": 1200,
+     "caption": "The original Tommy's stand at Beverly and Rampart, photographed in July 2012.",
+     "credit": {
+      "author": "Carol M. Highsmith (Jon B. Lovelace Collection, Library of Congress)",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Original_Tommy%27s_World_Famous_Hamburgers,_Los_Angeles,_California_LCCN2013632497.tif",
+      "license": "Public domain",
+      "licenseUrl": "https://www.loc.gov/pictures/item/2013632497/"
+     }
+    }
+   }
+  ],
+  "driveLead": "Don't drive high.",
+  "driveRest": "Get the snacks delivered, take a rideshare, or hand the keys to a sober friend."
+ },
+ "picks": {
+  "intro": "Shows, events and tools worth your attention this week. Not paid placements.",
+  "items": [
+   {
+    "kind": "Coming Jan. 12 · California growers",
+    "title": "California's cannabis appellations program opens for petitions",
+    "body": "CDFA says it will start accepting petitions for cannabis appellations of origin on Jan. 12, 2027. Only licensed cultivators growing in the ground and in full sun can take part, and at least three separate licensed businesses have to file together. The petition manual and overview slides are on the program page. Our feature walks through the fees and the review.",
+    "link": {
+     "href": "https://www.cdfa.ca.gov/oars/cap/",
+     "label": "CDFA appellations program →"
+    },
+    "also": {
+     "href": "https://thestonerpost.com/culture/california-cannabis-appellations-open-january/",
+     "label": "Our feature"
+    }
+   },
+   {
+    "kind": "Have your say · Through Dec. 24",
+    "title": "Comment on California's variety-pack rule",
+    "body": "The DCC is taking written comments through Dec. 24 on revised rules that would allow multipacks and gift-basket variety packs and raise the adult-use limit for concentrate and topical packages to 2,000 mg. The notice lists the email address and mailing address. Our feature explains what's in it.",
+    "link": {
+     "href": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-01-r-multipack-cannabis-goods/",
+     "label": "DCC rulemaking page →"
+    },
+    "also": {
+     "href": "https://thestonerpost.com/culture/california-2000-mg-concentrates-variety-packs/",
+     "label": "Our feature"
+    }
+   },
+   {
+    "kind": "Tool · Free",
+    "title": "Real CA Cannabis: Find Legal Retailers",
+    "body": "The California Department of Cannabis Control runs a free retailer finder, and the DCC license search lists license status and expiration. With the federal hemp change in effect, it's the quickest way to check that a shop or delivery service is state licensed before you buy. We used the DCC license search for every deal above.",
+    "link": {
+     "href": "https://real.cannabis.ca.gov/licensed-retailers/",
+     "label": "Find legal retailers →"
+    },
+    "also": {
+     "href": "https://search.cannabis.ca.gov/",
+     "label": "License search"
+    }
+   }
+  ]
+ }
+}

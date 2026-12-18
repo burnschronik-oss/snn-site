@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "title": "What You Need to Know Today",
   "intro": "The day's biggest US cannabis news, plus culture and grow, in one line each. Sources linked.",
   "items": [
     {
-      "text": "Virginia Finally Wrote the Rules for Legal Weed Stores. Here's What Shopping There Will Look Like",
-      "url": "https://themarijuanaherald.com/2026/12/virginia-cannabis-control-authority-approves-recreational-marijuana-sales-regulations-ahead-of-july-1-launch/",
-      "source": "The Marijuana Herald",
-      "ours": "https://thestonerpost.com/culture/virginia-legal-weed-rules-explained/",
+      "text": "Humboldt on the Label, For Real This Time: California's Cannabis Appellations Open Jan. 12",
+      "url": "https://www.cdfa.ca.gov/oars/cap/",
+      "source": "California Department of Food and Agriculture",
+      "ours": "https://thestonerpost.com/culture/california-cannabis-appellations-open-january/",
       "tag": "State"
     },
     {
-      "text": "Medical Weed Companies Tell Court a Faster DEA Ruling Means 'Damaged' Instead of 'Gone for Good'",
-      "url": "https://www.marijuanamoment.net/medical-marijuana-companies-say-faster-ruling-in-dea-lawsuit-is-difference-between-businesses-damaged-and-gone-for-good/",
+      "text": "Hemp Businesses Ask Texas Judge to Reconsider, Saying Agencies Gave Them a 'Bureaucratic Runaround'",
+      "url": "https://www.marijuanamoment.net/hemp-businesses-ask-judge-to-reconsider-federal-thc-ban-ruling-releasing-emails-showing-agencies-giving-industry-a-bureaucratic-runaround/",
       "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/17/dea-supply-chain-companies-reply-fast-track/",
+      "ours": "https://thestonerpost.com/news/2026/12/18/hemp-businesses-ask-judge-reconsider-ban-ruling/",
       "tag": "Courts"
     },
     {
-      "text": "FDIC Says It Follows Treasury's New Marijuana Banking Guidance",
-      "url": "https://themarijuanaherald.com/2026/12/fdic-confirms-it-follows-fincen-guidance-on-marijuana-banking-following-federal-policy-changes/",
-      "source": "The Marijuana Herald",
-      "ours": "https://thestonerpost.com/news/2026/12/17/fdic-follows-fincen-marijuana-banking-guidance/",
-      "tag": "Federal"
+      "text": "Full D.C. Circuit Won't Reconsider, So DEA's Supply-Chain Limits on Medical Weed Companies Stay",
+      "url": "https://www.marijuanamoment.net/full-federal-appeals-court-rejects-medical-marijuana-companies-emergency-bid-to-halt-dea-supply-chain-restrictions/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/18/full-dc-circuit-denies-en-banc-dea-supply-chain/",
+      "tag": "Courts"
     },
     {
-      "text": "Nevada Dispensaries Can Now Take Curbside Orders in the Parking Lot",
-      "url": "https://themarijuanaherald.com/2026/12/nevada-marijuana-dispensaries-now-allowed-to-take-curbside-orders-onsite-new-id-requirements-take-effect/",
-      "source": "The Marijuana Herald",
-      "ours": "https://thestonerpost.com/news/2026/12/17/nevada-curbside-ordering-id-rules/",
+      "text": "Florida Hemp Businesses Sue the State for Enforcing a Federal Ban Florida Never Adopted",
+      "url": "https://www.marijuanamoment.net/florida-hemp-businesses-sue-state-agriculture-officials-over-plan-to-enforce-federal-thc-product-ban/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/18/florida-hemp-businesses-sue-state-over-federal-ban/",
       "tag": "State"
     },
     {
-      "text": "Stephen A. Smith, Who Sells 'Stay Off the Weed' Hoodies, Says Pat McAfee Can Join His Dream Smoke Session",
-      "url": "https://awfulannouncing.com/espn/stephen-a-smith-adds-pat-mcafee-to-his-dream-blunt-rotation.html",
-      "source": "Awful Announcing",
-      "ours": "https://thestonerpost.com/news/2026/12/17/stephen-a-smith-mcafee-dream-session/",
+      "text": "Rand Paul's Plan Lets States Opt Out of the Hemp Ban. That's a Start, Not a Rescue.",
+      "url": "https://thestonerpost.com/culture/our-take-rand-paul-state-hemp-override/",
+      "source": "The Stoner Post",
+      "ours": "https://thestonerpost.com/culture/our-take-rand-paul-state-hemp-override/",
+      "tag": "Opinion"
+    },
+    {
+      "text": "Bone Thugs-N-Harmony Got a Walk of Fame Star. Flesh-n-Bone Says They Were 'Pioneers' of Weed Culture in Music",
+      "url": "https://cannabisnow.com/bone-thugs-n-harmony-still-smokin-after-all-these-years/",
+      "source": "Cannabis Now",
+      "ours": "https://thestonerpost.com/news/2026/12/18/bone-thugs-walk-of-fame-weed-rap/",
       "tag": "Pop Culture"
     },
     {
-      "text": "Clones Count: How to Keep a Mother Plant Going Through Winter Without Busting Your Six",
-      "url": "https://www.cannabis.ca.gov/consumers/whats-legal/",
-      "source": "California DCC",
-      "ours": "https://thestonerpost.com/grow/keep-a-mother-plant-through-winter/",
+      "text": "White Dust on the Leaves: Spotting and Slowing Powdery Mildew in a Winter Indoor Grow",
+      "url": "https://ipm.ucanr.edu/PDF/PESTNOTES/pnpowderymildewvegetables.pdf",
+      "source": "UC Statewide IPM Program",
+      "ours": "https://thestonerpost.com/grow/powdery-mildew-winter-indoor-grow/",
       "tag": "Grow"
-    },
-    {
-      "text": "New on our site: Where Weed Is Legal, a state-by-state map, plus Cannabis Around the World.",
-      "url": "https://thestonerpost.com/state-laws/",
-      "source": "The Stoner Post",
-      "ours": "https://thestonerpost.com/around-the-world/",
-      "tag": "Site"
     }
   ]
 }

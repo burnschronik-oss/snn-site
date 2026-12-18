@@ -1,0 +1,106 @@
+{
+  "title": "White Dust on the Leaves: Spotting and Slowing Powdery Mildew in a Winter Indoor Grow",
+  "dek": "Powdery mildew doesn't need wet leaves to spread, and indoor rooms can suit it just fine. UC guides say airflow, spacing and catching it early do most of the work.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-18",
+  "slug": "powdery-mildew-winter-indoor-grow",
+  "tags": [
+    "grow tips",
+    "home grow",
+    "indoor",
+    "powdery mildew",
+    "winter",
+    "California"
+  ],
+  "body": [
+    "Winter moves a lot of home grows indoors, into tents, closets and spare rooms. That's where powdery mildew likes to show up: small white, powdery spots on leaves that spread if you ignore them.",
+    "This column is for adults 21 and older growing legally at home in California, up to six plants per residence, and plants grown outdoors have to be in a locked space and not visible from a public place. Check your city and county rules too.",
+    {
+      "type": "h2",
+      "html": "What it looks like",
+      "glance": "Look for white, powdery spots on leaves, shoots and sometimes flowers. Infected leaves can yellow, curl and die."
+    },
+    "The [UC Statewide IPM Program's guide to powdery mildew on vegetables](https://ipm.ucanr.edu/PDF/PESTNOTES/pnpowderymildewvegetables.pdf) says it first appears as white, powdery spots that can form on both sides of leaves, on shoots and sometimes on flowers. The spots spread, and infected leaves may turn yellow, die and fall off. Leaves can also twist or buckle.",
+    "On cannabis, the [Pacific Northwest Plant Disease Management Handbook's hemp page](https://pnwhandbooks.org/node/2870/print), written by Oregon State University plant pathologist Cynthia Ocamb, says infections show up as whitish, powdery spots on the upper leaf surface. It says the disease can hit at any growth stage, and leaves, leaf stems and flower bracts can all be infected.",
+    {
+      "type": "h2",
+      "html": "Why indoor rooms suit it",
+      "glance": "Unlike most leaf fungi, powdery mildew doesn't need wet leaves. Moderate temperatures, shade and still air favor it."
+    },
+    "Most leaf diseases need water sitting on the leaf. Powdery mildew doesn't. UC IPM says powdery mildews \"generally do not require moist conditions to establish and grow,\" which is one reason they're common in California's dry summers.",
+    "The [UC IPM floriculture guidelines](https://ipm.ucanr.edu/PMG/r280101011.html) say the fungi are favored by warm days and cool nights and moderate temperatures of 68 to 86°F, plus shade or low light and relative humidity above 95%. \"Greenhouse conditions are often ideal for development of the disease,\" the guide says. A closed tent with crowded plants and weak airflow can look a lot like a greenhouse.",
+    {
+      "type": "h2",
+      "html": "Prevention beats cleanup",
+      "glance": "UC IPM says to give plants good light, space and air movement, prune excess foliage, and not overdo nitrogen."
+    },
+    "UC IPM's vegetable guide lays out the basics:",
+    {
+      "type": "ul",
+      "html": "<li><strong>Light and air.</strong> Grow plants in sunny spots, and provide good air circulation by pruning excess foliage and spacing plants properly.</li><li><strong>Go easy on nitrogen.</strong> Too much causes lush foliage and shade, which favors the fungus. The Oregon State handbook says the same for hemp: keep nitrogen adequate but don't over-apply, because softer tissue is more susceptible.</li><li><strong>Move air indoors.</strong> The floriculture guide says increased air movement around greenhouse plants tends to reduce infection.</li><li><strong>Don't crowd cycles.</strong> The handbook warns against overlapping cropping cycles, because mildew can reach epidemic levels when young plants sit near older infected ones.</li>"
+    },
+    "Spacing matters more when you're capped at six plants in a small room. Give each plant room to breathe instead of packing them shoulder to shoulder.",
+    {
+      "type": "h2",
+      "html": "If you spot it",
+      "glance": "Remove infected leaves early and get rid of them. The handbook says early removal can help delay an outbreak."
+    },
+    "[UC Marin Master Gardeners](https://ucanr.edu/site/uc-marin-master-gardeners/article/powdery-mildew) say that if you see powdery mildew on a few leaves, removing them will help with control, and that infected plant parts and fallen leaves can carry it over. The Oregon State handbook says removing infected leaves early in disease development can aid in delaying epidemics.",
+    "Bag up what you remove and get it out of the grow space. Then fix whatever let it start: more airflow, more space, less crowding.",
+    "If you're thinking about spraying anything, check first. California's Department of Pesticide Regulation keeps a [list of pesticide products that meet the state's criteria for legal use on cannabis](https://www.cdpr.ca.gov/cac-letter/list-of-products-legal-to-use-on-cannabis/), and no pesticide product is federally registered for use on cannabis. Home growers are better off starting with airflow and cleanup.",
+    "Dealing with mildew in your tent this winter, or did you beat it with a fan and a pair of scissors? Show us your setup. The [Submit your grow form on our Grow page](https://thestonerpost.com/grow/) takes a photo and a few details, for adults 21+ growing legally."
+  ],
+  "sources": [
+    {
+      "title": "Powdery Mildew on Vegetables",
+      "outlet": "UC Statewide IPM Program",
+      "url": "https://ipm.ucanr.edu/PDF/PESTNOTES/pnpowderymildewvegetables.pdf",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Powdery Mildew, Floriculture and Ornamental Nurseries Pest Management Guidelines",
+      "outlet": "UC Statewide IPM Program",
+      "url": "https://ipm.ucanr.edu/PMG/r280101011.html",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Powdery mildew",
+      "outlet": "UC Marin Master Gardeners",
+      "url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/powdery-mildew",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Hemp (Cannabis sativa)-Powdery Mildew",
+      "outlet": "Pacific Northwest Pest Management Handbooks",
+      "url": "https://pnwhandbooks.org/node/2870/print",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "List of Products Legal to Use on Cannabis",
+      "outlet": "California Department of Pesticide Regulation",
+      "url": "https://www.cdpr.ca.gov/cac-letter/list-of-products-legal-to-use-on-cannabis/",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "What's legal",
+      "outlet": "California Department of Cannabis Control",
+      "url": "https://www.cannabis.ca.gov/consumers/whats-legal/",
+      "date": "2026-12-18"
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/powdery-mildew-winter-indoor-grow-hero.webp",
+    "og": "images/articles/photos/powdery-mildew-winter-indoor-grow-og.jpg",
+    "alt": "A mature cannabis plant in bloom with frosty buds and green fan leaves, with more plants blurred in the background of a greenhouse.",
+    "caption": "A mature cannabis plant in bloom in a greenhouse (file photo).",
+    "credit": {
+      "author": "My 420 Tours",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blooming_cannabis_plant.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}
