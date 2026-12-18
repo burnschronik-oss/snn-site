@@ -19,16 +19,21 @@
  },
  "lead": true,
  "image": {
-  "image": "images/articles/photos/california-cannabis-appellations-open-january-hero.webp",
-  "og": "images/articles/photos/california-cannabis-appellations-open-january-og.jpg",
-  "alt": "Tall outdoor cannabis plants with budding tops growing in rows in an open garden.",
-  "caption": "Outdoor cannabis plants in an open garden (file photo).",
-  "credit": {
-   "author": "Cannabis Training University",
-   "source": "Wikimedia Commons",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannabis_Garden.JPG",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "image": "images/articles/photos/california-cannabis-appellations-open-january-custom-art-hero.webp",
+  "og": "images/articles/photos/california-cannabis-appellations-open-january-custom-art-og.jpg",
+  "alt": "The Stoner Post card: 'Humboldt on the Label, For Real This Time.' Small text: 'California. Petitions open Jan. 12, 2027.' A county map of California with Humboldt, Mendocino and Trinity highlighted in red.",
+  "caption": "Illustration: The Stoner Post. Map: U.S. Census Bureau boundaries.",
+  "slider": {
+   "image": "images/articles/photos/california-cannabis-appellations-open-january-hero.webp",
+   "alt": "Tall outdoor cannabis plants with budding tops growing in rows in an open garden.",
+   "caption": "Outdoor cannabis plants in an open garden (file photo).",
+   "credit": {
+    "author": "Cannabis Training University",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannabis_Garden.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
   },
   "width": 1600,
   "height": 900

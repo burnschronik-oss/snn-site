@@ -71,16 +71,21 @@
   }
  ],
  "image": {
-  "image": "images/articles/photos/our-take-rand-paul-state-hemp-override-hero.webp",
-  "og": "images/articles/photos/our-take-rand-paul-state-hemp-override-og.jpg",
-  "alt": "The Kentucky State Capitol in Frankfort, a stone building with columns and a domed tower wrapped in scaffolding, behind a round flower bed.",
-  "caption": "The Kentucky State Capitol in Frankfort (file photo).",
-  "credit": {
-   "author": "TheLexingtonTimes",
-   "source": "Wikimedia Commons",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kentucky_State_Capitol_Building.jpg",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "image": "images/articles/photos/our-take-rand-paul-state-hemp-override-custom-art-hero.webp",
+  "og": "images/articles/photos/our-take-rand-paul-state-hemp-override-custom-art-og.jpg",
+  "alt": "The Stoner Post Our Take card: 'Rand Paul's hemp plan: A start, not a rescue.' Beside the headline, a map of the eastern U.S. with Kentucky highlighted in red.",
+  "caption": "Illustration: The Stoner Post. Map: U.S. Census Bureau boundaries.",
+  "slider": {
+   "image": "images/articles/photos/our-take-rand-paul-state-hemp-override-hero.webp",
+   "alt": "The Kentucky State Capitol in Frankfort, a stone building with columns and a domed tower wrapped in scaffolding, behind a round flower bed.",
+   "caption": "The Kentucky State Capitol in Frankfort (file photo).",
+   "credit": {
+    "author": "TheLexingtonTimes",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kentucky_State_Capitol_Building.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   }
   },
   "width": 1600,
   "height": 900

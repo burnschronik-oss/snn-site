@@ -1549,33 +1549,35 @@
   {
    "article": "content/culture/2026-12-18-california-cannabis-appellations-open-january.json",
    "slug": "california-cannabis-appellations-open-january",
-   "file": "assets/images/articles/photos/california-cannabis-appellations-open-january-hero.webp",
-   "commonsFile": "File:Cannabis Garden.JPG",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannabis_Garden.JPG",
-   "author": "Cannabis Training University",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "originalDimensions": "4272x2848",
+   "file": "assets/images/articles/photos/california-cannabis-appellations-open-january-custom-art-hero.webp",
+   "author": "The Stoner Post",
+   "source": "Original illustration by The Stoner Post (Direction A, Front Page, v2), drawn with code; map from U.S. Census Bureau boundaries, public domain (U.S. government work)",
+   "license": "Original work by The Stoner Post; Census boundaries public domain",
+   "hostedDimensions": "1600x900",
    "checked": "2026-12-18",
-   "kind": "file photo (illustrative, not an event in the story)",
+   "kind": "original illustration (custom art style), replaces the old Wikimedia Commons file photo",
+   "sourceFiles": "/workspace/snn/art/custom-art-style/direction-A-front-page/tsp-hero-ca-appellations-dirA-frontpage-1600x900-v2.png; share image: /workspace/snn/art/custom-art-style/direction-A-front-page/tsp-share-ca-appellations-dirA-frontpage-1200x630-v2.png",
+   "replacedPhoto": "assets/images/articles/photos/california-cannabis-appellations-open-january-hero.webp (File:Cannabis Garden.JPG by Cannabis Training University, Wikimedia Commons, CC BY-SA 3.0; kept in the repo. No longer used on this article, but still used on the homepage top-stories slider through image.slider, with its original caption and credit)",
    "alsoUsedBy": [
-    "content/stories/2026-12-18-california-cannabis-appellations-open-january.json"
+    "content/stories/2026-12-18-california-cannabis-appellations-open-january.json",
+    "og: assets/images/articles/photos/california-cannabis-appellations-open-january-custom-art-og.jpg"
    ]
   },
   {
    "article": "content/culture/2026-12-18-our-take-rand-paul-state-hemp-override.json",
    "slug": "our-take-rand-paul-state-hemp-override",
-   "file": "assets/images/articles/photos/our-take-rand-paul-state-hemp-override-hero.webp",
-   "commonsFile": "File:Kentucky State Capitol Building.jpg",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kentucky_State_Capitol_Building.jpg",
-   "author": "TheLexingtonTimes",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "originalDimensions": "4192x2795",
+   "file": "assets/images/articles/photos/our-take-rand-paul-state-hemp-override-custom-art-hero.webp",
+   "author": "The Stoner Post",
+   "source": "Original illustration by The Stoner Post (Direction A, Front Page, v2), drawn with code; map from U.S. Census Bureau boundaries, public domain (U.S. government work)",
+   "license": "Original work by The Stoner Post; Census boundaries public domain",
+   "hostedDimensions": "1600x900",
    "checked": "2026-12-18",
-   "kind": "file photo (illustrative, not an event in the story)",
+   "kind": "original illustration (custom art style), replaces the old Wikimedia Commons file photo",
+   "sourceFiles": "/workspace/snn/art/custom-art-style/direction-A-front-page/tsp-hero-rand-paul-hemp-opt-out-dirA-frontpage-1600x900-v2.png; share image: /workspace/snn/art/custom-art-style/direction-A-front-page/tsp-x-rand-paul-hemp-opt-out-dirA-frontpage-1200x630-v2.png",
+   "replacedPhoto": "assets/images/articles/photos/our-take-rand-paul-state-hemp-override-hero.webp (File:Kentucky State Capitol Building.jpg by TheLexingtonTimes, Wikimedia Commons, CC BY-SA 4.0; kept in the repo. No longer used on this article, but still set as this story's homepage slider image through image.slider, with its original caption and credit. As of Dec. 18, 2026 this story is not one of the slider slides)",
    "alsoUsedBy": [
-    "content/stories/2026-12-18-our-take-rand-paul-state-hemp-override.json"
+    "content/stories/2026-12-18-our-take-rand-paul-state-hemp-override.json",
+    "og: assets/images/articles/photos/our-take-rand-paul-state-hemp-override-custom-art-og.jpg"
    ]
   },
   {

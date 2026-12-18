@@ -125,7 +125,7 @@ const ILLUSTRATION_CAPTION = "Illustration by The Stoner Post.";
 // Article hero and social image. Hero is 1600x900 (WebP or JPG), og is 1200x630 (JPG). Each stays under 300KB.
 function validateArticleImage(image, where) {
   if (!image || typeof image !== "object" || Array.isArray(image)) fail(`${where} must be an object`);
-  only(image, ["image", "og", "alt", "caption", "credit", "width", "height"], where);
+  only(image, ["image", "og", "alt", "caption", "credit", "width", "height", "slider"], where);
   for (const key of ["image", "og"]) {
     const rel = str(image, key, where);
     if (!ARTICLE_IMAGE_RE.test(rel)) fail(`${where}.${key} must look like images/articles/name-hero.webp or images/articles/name-og.jpg`);
@@ -139,6 +139,34 @@ function validateArticleImage(image, where) {
   if (image.credit !== undefined) validatePhotoCredit(image.credit, `${where}.credit`);
   if (!Number.isInteger(image.width) || image.width < 1) fail(`${where}.width must be a positive integer`);
   if (!Number.isInteger(image.height) || image.height < 1) fail(`${where}.height must be a positive integer`);
+  if (image.slider !== undefined) validateSliderImage(image.slider, `${where}.slider`);
+}
+
+// Optional homepage slider image (Dec. 18, 2026). When the article hero is custom art with its own headline,
+// the top-stories slider can keep a different picture, usually the earlier photo, so the overlaid headline stays readable.
+// Only the homepage slider reads it. Article pages, share images and story cards keep using image/og.
+function validateSliderImage(slider, where) {
+  if (!slider || typeof slider !== "object" || Array.isArray(slider)) fail(`${where} must be an object`);
+  only(slider, ["image", "alt", "caption", "credit", "width", "height"], where);
+  const rel = str(slider, "image", where);
+  if (!ARTICLE_IMAGE_RE.test(rel)) fail(`${where}.image must look like images/articles/name-hero.webp`);
+  const src = path.join(ROOT, "assets", rel);
+  if (!fs.existsSync(src)) fail(`${where}.image does not match a file at assets/${rel}`);
+  const bytes = fs.statSync(src).size;
+  if (bytes > 300 * 1024) fail(`${where}.image is ${bytes} bytes. Keep it under 300KB.`);
+  str(slider, "alt", where);
+  if (slider.caption !== undefined && slider.caption !== "") str(slider, "caption", where);
+  if (slider.credit !== undefined) validatePhotoCredit(slider.credit, `${where}.credit`);
+  for (const key of ["width", "height"]) {
+    if (slider[key] !== undefined && (!Number.isInteger(slider[key]) || slider[key] < 1)) fail(`${where}.${key} must be a positive integer`);
+  }
+}
+
+// The picture the homepage slider shows for a story: its slider image when one is set, otherwise the story image.
+function sliderImageOf(image) {
+  if (!image || image.slider === undefined) return image;
+  const s = image.slider;
+  return { image: s.image, alt: s.alt, caption: s.caption, credit: s.credit, width: s.width || image.width, height: s.height || image.height };
 }
 
 // Real photos carry a credit: one object or a list of them (a photo made from two pictures).
@@ -2233,8 +2261,8 @@ function heroStorySlide(story, prefix, { eager = false } = {}) {
     dek: story.dek,
     kicker: story.category,
     by: `By ${esc(storyCardByline(story))} · ${storyStamp(story)}`,
-    image: story.image ? { src: story.image.image, alt: story.image.alt, width: story.image.width, height: story.image.height } : null,
-    credit: story.image ? `${esc(story.image.caption || (story.image.credit ? "" : ILLUSTRATION_CAPTION))}${story.image.credit ? ` ${renderPhotoCredit(story.image.credit)}` : ""}` : "",
+    image: story.image ? { src: sliderImageOf(story.image).image, alt: sliderImageOf(story.image).alt, width: sliderImageOf(story.image).width, height: sliderImageOf(story.image).height } : null,
+    credit: story.image ? `${esc(sliderImageOf(story.image).caption || (sliderImageOf(story.image).credit ? "" : ILLUSTRATION_CAPTION))}${sliderImageOf(story.image).credit ? ` ${renderPhotoCredit(sliderImageOf(story.image).credit)}` : ""}` : "",
     eager,
   };
 }
@@ -2642,11 +2670,12 @@ function renderGlassDeals(sectionId = "glass-deals") {
 
 function renderFrontLead(lead, prefix) {
   const href = esc(storyHref(lead, prefix));
-  const img = lead.image
-    ? `<img src="${esc((prefix || "") + lead.image.image)}" alt="${esc(lead.image.alt)}" width="${lead.image.width}" height="${lead.image.height}" fetchpriority="high" decoding="async">`
+  const leadImg = sliderImageOf(lead.image);
+  const img = leadImg
+    ? `<img src="${esc((prefix || "") + leadImg.image)}" alt="${esc(leadImg.alt)}" width="${leadImg.width}" height="${leadImg.height}" fetchpriority="high" decoding="async">`
     : "";
-  const credit = lead.image
-    ? `<p class="lead-x-credit">${esc(lead.image.caption || (lead.image.credit ? "" : ILLUSTRATION_CAPTION))}${lead.image.credit ? ` ${renderPhotoCredit(lead.image.credit)}` : ""}</p>`
+  const credit = leadImg
+    ? `<p class="lead-x-credit">${esc(leadImg.caption || (leadImg.credit ? "" : ILLUSTRATION_CAPTION))}${leadImg.credit ? ` ${renderPhotoCredit(leadImg.credit)}` : ""}</p>`
     : "";
   return `<article class="lead-x${img ? "" : " no-img"}">
       <a class="lead-x-link" href="${href}">
