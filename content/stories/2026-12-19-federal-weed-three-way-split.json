@@ -1,0 +1,37 @@
+{
+ "slug": "federal-weed-three-way-split",
+ "position": 1,
+ "category": "Federal policy · Feature",
+ "categoryClass": "fed",
+ "source": "The Stoner Post",
+ "published": "Feature, Dec. 19, 2026",
+ "headline": "One Year After Trump's Rescheduling Order, Federal Weed Policy Just Split Three Ways in One Day",
+ "dek": "On Friday alone, a DEA judge urged keeping recreational weed in Schedule I, the IRS dropped 2026 tax relief for medical operators, and Medicare opened a path to state-licensed medical cannabis in June.",
+ "body": "On the one-year anniversary of President Trump's rescheduling executive order, three federal agencies moved in three different directions on the same afternoon. A DEA judge recommended leaving non-medical marijuana in Schedule I, the IRS issued Notice 2027-6 giving DEA-registered medical operators 2026 tax relief with a Jan. 31 split deadline for mixed shops, and Medicare set June 1, 2027 to add state-licensed medical cannabis to its LEAD Model.\n\nWe break down all three Friday actions, the one-year timeline since Dec. 18, 2025, and why California's dual-licensed dispensaries face a six-week IRS clock.",
+ "link": {
+  "href": "https://thestonerpost.com/culture/federal-weed-three-way-split/",
+  "label": "Read the full feature →"
+ },
+ "also": {
+  "href": "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/",
+  "label": "Marijuana Moment on the DEA judge ruling",
+  "prefix": "source:"
+ },
+ "lead": true,
+ "image": {
+  "image": "images/articles/photos/federal-weed-three-way-split-hero.webp",
+  "og": "images/articles/photos/federal-weed-three-way-split-og.jpg",
+  "alt": "The limestone facade of the Robert F. Kennedy Department of Justice Building in Washington, D.C., framed by street trees.",
+  "caption": "The Robert F. Kennedy Department of Justice Building in Washington, D.C. (file photo).",
+  "credit": {
+   "author": "Tony Webster",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Department_of_Justice_Building_-_Washington,_DC_(14323816141).jpg",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "width": 1600,
+  "height": 900
+ },
+ "date": "2026-12-19"
+}
