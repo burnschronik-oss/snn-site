@@ -1864,6 +1864,13 @@ function renderNav(prefix, { showArchive, currentPath }) {
     const current = navCurrent(path, currentPath);
     return MENU_POSTERS.renderPosterLink({ href: esc(href), label: esc(label), sectionPath: path, current });
   });
+  links.push(MENU_POSTERS.renderPosterLink({
+    href: esc(MERCH_SHOP_URL),
+    label: "Shop",
+    sectionPath: "shop/",
+    current: false,
+    extraAttr: ' rel="noopener" target="_blank"',
+  }));
   const pin = pinnedLive();
   if (pin && pin.header) {
     const href = pinHref(pin, prefix);
@@ -1880,13 +1887,6 @@ function renderNav(prefix, { showArchive, currentPath }) {
     links.splice(1, 0, pinLink); // right after Front, so it shows on mobile without scrolling the nav
   }
   const more = [];
-  more.push(MENU_POSTERS.renderMoreLink({
-    href: esc(MERCH_SHOP_URL),
-    label: "Shop",
-    sectionPath: "shop/",
-    current: false,
-    extraAttr: ' rel="noopener" target="_blank"',
-  }));
   more.push(MENU_POSTERS.renderMoreLink({
     href: esc((prefix || "") + "about/"),
     label: "About",
@@ -5392,8 +5392,9 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!home.includes('class="topic-strip"') || !home.includes('class="topic-badge"') || !home.includes('aria-hidden="true"')) fail("Homepage Topics slider is missing the illustrated topic badges");
   if (!home.includes('class="menu-poster') || !home.includes('class="menu-kicker"') || !home.includes(">More</p>")) fail("Homepage Menu is missing the Layout 2 poster stack");
   if (!home.includes('class="mt-art"') || !home.includes('aria-hidden="true"')) fail("Homepage Menu posters are missing decorative SVG motifs");
-  if (!home.includes(`href="${MERCH_SHOP_URL}"`) || !home.includes("Shop</a>")) fail("Homepage Menu is missing the Shop link");
+  if (!home.includes('class="menu-poster k-shop"') || !home.includes(`href="${MERCH_SHOP_URL}"`) || !home.includes(">Shop</span>")) fail("Homepage Menu is missing the Shop tile");
   if (!home.includes(`href="${MERCH_SHOP_URL}" rel="noopener" target="_blank"`)) fail("Homepage Shop link is missing the external-link attributes");
+  if (home.includes('class="menu-more" href="' + MERCH_SHOP_URL + '"')) fail("Homepage Shop link is still in the More row");
   if (!home.includes('"@type":"WebSite"') && !home.includes('"@type": "WebSite"')) fail("Homepage is missing WebSite JSON-LD");
   if (!home.includes("application/rss+xml")) fail("Homepage is missing the feed link");
   const about = fs.readFileSync(path.join(outDir, "about", "index.html"), "utf8");
@@ -5872,7 +5873,7 @@ function selfTest(editions, potw, strain, recipe, culture, grow, stories, review
     houseStyleSelfTest();
     const older = fs.readFileSync(path.join(out, "editions", "2026-12-02", "index.html"), "utf8");
     if (!older.includes(">Archive<")) fail("self-test: older edition is missing Archive");
-    if (!older.includes(`href="${MERCH_SHOP_URL}"`) || !older.includes("Shop</a>")) fail("self-test: older edition is missing Shop");
+    if (!older.includes('class="menu-poster k-shop"') || !older.includes(`href="${MERCH_SHOP_URL}"`) || !older.includes(">Shop</span>")) fail("self-test: older edition is missing Shop");
     if (!older.includes("Hemp Farmers to Congress")) fail("self-test: older edition lost its story");
     buildSite({ editions: [base], potw, strain, recipe, culture, grow, stories, reviews, outDir: outOne });
     console.log("self-test ok");

@@ -47,7 +47,7 @@ const SCHEMES = {
   photos: { bg: RED, fg: CREAM, motif: INK, op: 0.36 },
   about: { bg: INK, fg: CREAM, motif: CREAM, op: 0.3 },
   archive: { bg: CREAM, fg: INK, motif: NAVY, op: 0.34 },
-  shop: { bg: GOLD, fg: INK, motif: INK, op: 0.26 },
+  shop: { bg: LIME, fg: INK, motif: INK, op: 0.22 },
   fallback: { bg: NAVY, fg: CREAM, motif: LIME, op: 0.32 },
 };
 
@@ -319,11 +319,12 @@ function about(main, shade) {
 
 function shop(main, shade) {
   const s = [];
-  s.push(`<path d="M22,20 C22,11 42,11 42,20" fill="none" stroke="${main}" stroke-width="3.4" stroke-linecap="round"/>`);
-  s.push(`<path d="M12,22 L52,22 L48.5,58 L15.5,58 Z" fill="${main}"/>`);
-  s.push(`<rect x="20" y="30" width="24" height="3.2" rx="1.6" fill="${shade}" opacity=".85"/>`);
-  s.push(`<circle cx="24" cy="22" r="2.1" fill="${shade}"/>`);
-  s.push(`<circle cx="40" cy="22" r="2.1" fill="${shade}"/>`);
+  s.push(`<path d="M21,23 C21,12 27,7.5 32,7.5 C37,7.5 43,12 43,23" fill="none" stroke="${main}" stroke-width="3.2" stroke-linecap="round"/>`);
+  s.push(`<path d="M11,23 L53,23 L49.2,58.5 C48.8,61.2 46.4,62.6 43.6,62.6 L20.4,62.6 C17.6,62.6 15.2,61.2 14.8,58.5 Z" fill="${main}"/>`);
+  s.push(`<path d="M11,23 L53,23 L51.6,29.4 L12.4,29.4 Z" fill="${shade}" opacity=".5"/>`);
+  s.push(`<rect x="23.5" y="36" width="17" height="13" rx="1.6" fill="${shade}"/>`);
+  s.push(`<circle cx="32" cy="39.4" r="1.5" fill="${main}"/>`);
+  s.push(`<path d="M16.2,32 L17.4,56" stroke="${shade}" stroke-width="1.5" opacity=".4" stroke-linecap="round"/>`);
   return g(s);
 }
 
