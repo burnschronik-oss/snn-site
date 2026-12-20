@@ -1921,15 +1921,14 @@
   {
    "article": "content/stories/2026-12-20-super-troopers-broken-lizard-leap-psas.json",
    "slug": "super-troopers-broken-lizard-leap-psas",
-   "file": "assets/images/articles/photos/super-troopers-broken-lizard-leap-psas-hero.webp",
-   "commonsFile": "File:Massachusetts State House, Boston, Massachusetts.jpg",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Massachusetts_State_House,_Boston,_Massachusetts.jpg",
-   "author": "Christian David",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "originalDimensions": "9135x6090",
+   "file": "assets/images/articles/photos/super-troopers-broken-lizard-leap-psas-hero-v2.webp",
+   "author": "The Stoner Post",
+   "license": "Original AI-generated editorial illustration by The Stoner Post",
+   "originalDimensions": "1280x720",
+   "hostedDimensions": "1600x900",
    "checked": "2026-12-20",
-   "kind": "file photo (Massachusetts State House)"
+   "kind": "AI-generated editorial illustration: a highway-trooper campaign hat and aviator sunglasses on a patrol cruiser dashboard at twilight, with no people, faces, badges or text. Replaces the Wikimedia Commons file photo of the Massachusetts State House (Christian David, CC BY-SA 4.0) after Sean asked for a better hero picture on Dec. 20, 2026. The old hero and og files stay in the repo, unused.",
+   "alsoUsedBy": "og: assets/images/articles/photos/super-troopers-broken-lizard-leap-psas-og-v2.jpg; thumb: assets/images/articles/photos/super-troopers-broken-lizard-leap-psas-thumb-v2.webp"
   },
   {
    "article": "content/stories/2026-12-20-rep-troy-carter-dea-reject-rescheduling-recommendation.json",

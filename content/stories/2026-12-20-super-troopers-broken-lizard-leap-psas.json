@@ -13,17 +13,10 @@
   "label": "Read at High Times →"
  },
  "image": {
-  "image": "images/articles/photos/super-troopers-broken-lizard-leap-psas-hero.webp",
-  "og": "images/articles/photos/super-troopers-broken-lizard-leap-psas-og.jpg",
-  "alt": "The red-brick Massachusetts State House in Boston with its white columns and gold dome under a blue sky.",
-  "caption": "The Massachusetts State House in Boston. Broken Lizard's earlier video addressed the state's Question 8 repeal measure.",
-  "credit": {
-   "author": "Christian David",
-   "source": "Wikimedia Commons",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Massachusetts_State_House,_Boston,_Massachusetts.jpg",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-  },
+  "image": "images/articles/photos/super-troopers-broken-lizard-leap-psas-hero-v2.webp",
+  "og": "images/articles/photos/super-troopers-broken-lizard-leap-psas-og-v2.jpg",
+  "alt": "A brown felt highway-trooper campaign hat with a braided gold cord stands on the dark dashboard of a vintage patrol cruiser, gold-rimmed aviator sunglasses leaning on its brim, red and blue lightbar glow reflecting on them, with a winding misty highway through forested hills at twilight seen through the windshield.",
+  "caption": "Original AI-generated editorial illustration by The Stoner Post.",
   "width": 1600,
   "height": 900
  },
