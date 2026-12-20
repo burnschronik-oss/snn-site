@@ -40,7 +40,7 @@ Have the day's new stories and module refresh on `main` by 8:00 AM Pacific. The 
 
 ## How the pages fit together
 
-The front page is the tabloid: one lead story, a secondary row, a Latest river, then the section modules. The sticky nav links to the section pages. On a narrow screen the nav collapses to a Menu button.
+The front page is the tabloid: one lead story, a secondary row, a Latest river, then the section modules. The sticky nav links to the section pages. On a narrow screen the nav collapses to a Menu button. The open Menu drawer uses the Layout 2 Wide Poster Stack: the 14 section links are full-width duotone poster bars, and About and Archive sit below under a More label.
 
 The site opens in dark mode. A Light / Dark control in the header stores the choice in localStorage on that device. It does not set a cookie. If the reader has never used the control and their system is set to light, the page follows that. After they pick a theme, the page keeps that choice.
 

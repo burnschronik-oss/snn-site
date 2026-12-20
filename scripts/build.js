@@ -14,6 +14,7 @@ const os = require("os");
 const path = require("path");
 const STATE_LAWS = require("./state-laws"); // State laws map (Dec. 17, 2026). See "State laws map" in README.md.
 const TOPIC_BADGES = require("./topic-badges"); // Option A compact illustrated topic badges (Dec. 20, 2026).
+const MENU_POSTERS = require("./menu-posters"); // Option D Wide Poster Stack for the Menu drawer (Dec. 20, 2026).
 
 const ROOT = path.resolve(__dirname, "..");
 const ORIGIN = "https://thestonerpost.com";
@@ -1839,6 +1840,7 @@ function navCurrent(path, canonicalPath) {
 }
 
 function renderNav(prefix, { showArchive, currentPath }) {
+  MENU_POSTERS.resetClipSeq();
   const sections = [
     ["", "Front"],
     ["news/", "News"],
@@ -1855,22 +1857,48 @@ function renderNav(prefix, { showArchive, currentPath }) {
     ["strains/", "Strains"],
     ["recipes/", "Recipes"],
     ["photos/", "Photos"],
-    ["about/", "About"],
   ];
   const links = sections.map(([path, label]) => {
     const href = (prefix || "") + (path || (prefix ? "" : "./"));
     const current = navCurrent(path, currentPath);
-    return `<a href="${esc(href)}"${current ? ' aria-current="page"' : ""}>${label}</a>`;
+    return MENU_POSTERS.renderPosterLink({ href: esc(href), label: esc(label), sectionPath: path, current });
   });
-  if (showArchive) {
-    const href = prefix + "archive/";
-    const current = navCurrent("archive/", currentPath);
-    links.push(`<a href="${esc(href)}"${current ? ' aria-current="page"' : ""}>Archive</a>`);
+  const pin = pinnedLive();
+  if (pin && pin.header) {
+    const href = pinHref(pin, prefix);
+    const current = ("/" + pin.url.replace(/^\//, "")) === currentPath;
+    const pinLink = MENU_POSTERS.renderPosterLink({
+      href: esc(href),
+      label: esc(pin.navLabel || "Gifts"),
+      sectionPath: "",
+      current,
+      extraClass: "nav-pin",
+      extraHtml: `<span class="nav-pin-dot" aria-hidden="true"></span><span class="sr">: holiday gift guide</span>`,
+      extraAttr: pinExpiresAttr(pin),
+    });
+    links.splice(1, 0, pinLink); // right after Front, so it shows on mobile without scrolling the nav
   }
-  const pinNav = renderPinnedNavItem(prefix, currentPath);
-  if (pinNav) links.splice(1, 0, pinNav); // right after Front, so it shows on mobile without scrolling the nav
+  const more = [];
+  more.push(MENU_POSTERS.renderMoreLink({
+    href: esc((prefix || "") + "about/"),
+    label: "About",
+    sectionPath: "about/",
+    current: navCurrent("about/", currentPath),
+  }));
+  if (showArchive) {
+    more.push(MENU_POSTERS.renderMoreLink({
+      href: esc(prefix + "archive/"),
+      label: "Archive",
+      sectionPath: "archive/",
+      current: navCurrent("archive/", currentPath),
+    }));
+  }
   return `<nav class="main" id="site-menu" aria-label="Sections">
     ${links.join("\n    ")}
+    <p class="menu-kicker">More</p>
+    <div class="menu-sub">
+    ${more.join("\n    ")}
+    </div>
   </nav>
   <div class="menu-extras">
     <a class="btn menu-news" href="${esc((prefix || "") + "#newsletter")}">Get the newsletter</a>
@@ -2335,14 +2363,6 @@ function renderHeroSlider(stories, lead, prefix) {
       <p class="sr hs-live" aria-live="polite"></p>
     </div>
     ${shareLink(prefix || "./", lead.path, lead.headline)}`;
-}
-
-// Option A: plain "Gifts" nav item with a small red dot.
-function renderPinnedNavItem(prefix, currentPath) {
-  const pin = pinnedLive();
-  if (!pin || !pin.header) return "";
-  const current = ("/" + pin.url.replace(/^\//, "")) === currentPath;
-  return `<a class="nav-pin" href="${esc(pinHref(pin, prefix))}"${current ? ' aria-current="page"' : ""}${pinExpiresAttr(pin)}><span class="nav-pin-dot" aria-hidden="true"></span>${esc(pin.navLabel || "Gifts")}<span class="sr">: holiday gift guide</span></a>`;
 }
 
 // Option B: compact card at the top of "What You Need to Know Today".
@@ -5362,6 +5382,8 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!home.includes(esc(frontLead))) fail("Homepage is not the latest edition");
   if (!home.includes(`rel="canonical" href="${ORIGIN}/"`)) fail("Homepage canonical is not /");
   if (!home.includes('class="topic-strip"') || !home.includes('class="topic-badge"') || !home.includes('aria-hidden="true"')) fail("Homepage Topics slider is missing the illustrated topic badges");
+  if (!home.includes('class="menu-poster') || !home.includes('class="menu-kicker"') || !home.includes(">More</p>")) fail("Homepage Menu is missing the Layout 2 poster stack");
+  if (!home.includes('class="mt-art"') || !home.includes('aria-hidden="true"')) fail("Homepage Menu posters are missing decorative SVG motifs");
   if (!home.includes('"@type":"WebSite"') && !home.includes('"@type": "WebSite"')) fail("Homepage is missing WebSite JSON-LD");
   if (!home.includes("application/rss+xml")) fail("Homepage is missing the feed link");
   const about = fs.readFileSync(path.join(outDir, "about", "index.html"), "utf8");

@@ -660,6 +660,9 @@ html[data-theme="dark"] .navbar{border-top-color:#2a303c}
 .navbar nav.main a[aria-current="page"]::after{content:"";position:absolute;left:9px;right:9px;bottom:0;height:4px;background:var(--lime)}
 .navbar .nav-toggle{display:none !important}
 html[data-theme="dark"] .navbar nav.main a{box-shadow:none}
+.navbar nav.main .mt-art,.navbar nav.main .mt-bar,.navbar nav.main .menu-kicker,.navbar nav.main a.menu-more svg{display:none}
+.navbar nav.main .menu-sub{display:contents}
+.navbar nav.main .mt-lb{display:inline}
 
 /* front page runs a little wider */
 body:has(.front-hero) .wrap{max-width:1300px}
@@ -809,6 +812,7 @@ html[data-theme="dark"] .rk-cat.biz{color:var(--gold)}html[data-theme="dark"] .r
 @media (max-width:800px){
   .mast .main,.navbar nav.main{display:flex !important;flex-direction:row;width:auto;padding-top:0}
   .mast.is-open .main a{font-size:16px;width:auto;padding:13px 10px}
+  .mast.is-open .navbar nav.main a.menu-poster{font-size:32px;padding:0}
 }
 @media (max-width:760px){
   .mast .wrap.mast-top{display:flex;flex-direction:column;gap:10px;padding-top:14px;padding-bottom:12px}
@@ -1134,10 +1138,8 @@ body.is-printing-recipe .recipe-photo{display:none !important}
   .mast .navbar{display:none;border-top:3px solid var(--border);border-bottom:4px solid var(--red);max-height:calc(100vh - 118px);max-height:calc(100dvh - 118px);overflow-y:auto;overscroll-behavior:contain}
   .mast.is-open .navbar{display:block}
   .navbar .wrap{padding:0}
-  .mast .navbar nav.main{display:grid !important;grid-template-columns:1fr 1fr;gap:0;overflow:visible;flex-direction:row;width:auto;padding:0}
-  .mast .navbar nav.main a{display:flex;align-items:center;min-height:52px;padding:0 16px;font-size:21px;letter-spacing:.07em;white-space:normal;border-bottom:1px solid #2a303c;border-right:1px solid #2a303c;width:auto}
-  .mast .navbar nav.main a:nth-child(2n){border-right:0}
-  .mast .navbar nav.main a[aria-current="page"]{color:var(--lime);box-shadow:inset 5px 0 0 var(--lime)}
+  .mast .navbar nav.main{display:flex !important;flex-direction:column;gap:8px;overflow:visible;width:auto;padding:12px 16px 10px}
+  .mast .navbar nav.main a{display:flex;align-items:center;min-height:52px;padding:0 16px;font-size:21px;letter-spacing:.07em;white-space:normal;width:auto}
   .mast .navbar nav.main a[aria-current="page"]::after{display:none}
   .menu-extras{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px 16px;background:#14161c}
   .menu-extras .btn{min-height:46px;display:inline-flex;align-items:center;font-size:17px;padding:0 16px;text-decoration:none}
@@ -1177,7 +1179,7 @@ body.is-printing-recipe .recipe-photo{display:none !important}
 @media (max-width:380px){
   .mast-logo .sp-logo{height:36px}
   .nav-toggle{padding:0 11px;gap:7px}
-  .mast .navbar nav.main a{font-size:19px;padding:0 12px}
+  .mast .navbar nav.main a.menu-poster .mt-lb{font-size:28px;padding-left:18px}
 }
 /* Long source links and URLs wrap instead of widening the page on phones. */
 .column,.column li,.column p,.column a{overflow-wrap:anywhere}
@@ -1554,3 +1556,79 @@ html[data-theme="light"] .world{--w-none:#d9d4c7;--w-stroke:#fbf9f3;--w-var:#5b2
 #sl-map-top{scroll-margin-top:80px}
 /* Phone widths: the floating TOP button would sit on top of panel copy and source links, so this page uses inline "Back to the map" links instead. */
 @media (max-width:899px){body:has(.state-laws) .to-top{display:none!important}}
+
+/* ---- Layout 2 Wide Poster Stack Menu drawer (Dec. 20, 2026) ---- */
+.menu-poster{position:relative}
+.mt-art{position:absolute;inset:0;width:100%;height:100%;max-width:none;pointer-events:none}
+.mt-lb{position:relative;z-index:1;font-family:var(--disp);font-weight:800;text-transform:uppercase;letter-spacing:.015em}
+.mt-bar{position:absolute;left:0;top:0;bottom:0;width:7px;background:var(--mp-fg,#f3f0e6);z-index:1}
+.menu-kicker{font:800 13px/1 var(--disp);letter-spacing:.16em;text-transform:uppercase;color:#c8c4b6;padding:12px 18px 0;margin:0}
+.menu-sub{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:2px 16px 12px}
+.menu-sub a.menu-more{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 14px;border:2px solid #3a4150;border-radius:6px;color:#f3f0e6;text-decoration:none;font:800 20px/1 var(--disp);letter-spacing:.07em;text-transform:uppercase;background:#14161c}
+.menu-sub a.menu-more svg{width:22px;height:22px;flex:none;max-width:none;display:block}
+.menu-sub a.menu-more:hover,.menu-sub a.menu-more:focus-visible{border-color:#b6ff3c;color:#fff}
+.menu-sub a.menu-more[aria-current="page"]{border-color:#b6ff3c;box-shadow:inset 0 0 0 1px #b6ff3c}
+.mast .navbar .menu-extras{border-top:1px solid #2a303c}
+
+@media (max-width:800px){
+  .mast .navbar{background:#0d0d12}
+  .mast .navbar nav.main a.menu-poster{
+    position:relative;overflow:hidden;border-radius:6px;display:flex;align-items:center;
+    height:64px;min-height:64px;padding:0;background:var(--mp-bg);color:var(--mp-fg);
+    box-shadow:none;border:0
+  }
+  .mast .navbar nav.main a.menu-poster .mt-art{display:block}
+  .mast .navbar nav.main a.menu-poster .mt-bar{display:block}
+  .mast .navbar nav.main a.menu-poster .mt-lb{display:flex;flex-direction:row;align-items:center;gap:9px;padding-left:22px;font-size:32px;line-height:.86;color:inherit}
+  .mast .navbar nav.main a.menu-poster:hover{filter:brightness(1.06);color:var(--mp-fg)}
+  .mast .navbar nav.main a.menu-poster:focus-visible{outline:3px solid var(--focus);outline-offset:2px;color:var(--mp-fg)}
+  .mast .navbar nav.main a.menu-poster[aria-current="page"]{color:var(--mp-fg);box-shadow:inset 0 0 0 3px #b6ff3c}
+  .mast .navbar nav.main a.menu-poster[aria-current="page"]::after{display:none}
+  .mast .navbar nav.main .menu-kicker{display:block}
+  .mast .navbar nav.main .menu-sub{display:grid}
+  .mast .navbar nav.main a.menu-more{min-height:48px;padding:0 14px;border-bottom:0;border-right:0;background:#14161c;color:#f3f0e6}
+  .mast .navbar nav.main a.menu-more svg{display:block}
+  .mast .navbar nav.main a.menu-more[aria-current="page"]{color:#f3f0e6;box-shadow:inset 0 0 0 1px #b6ff3c}
+  html[data-theme="light"] .mast .navbar,
+  html[data-theme="light"] .menu-extras{background:#0d0d12}
+  html[data-theme="light"] .menu-kicker{color:#c8c4b6}
+  html[data-theme="light"] .menu-sub a.menu-more{color:#f3f0e6;background:#14161c;border-color:#3a4150}
+  html[data-theme="light"] .menu-extras .theme-toggle{border-color:#9aa3b5}
+  html[data-theme="light"] .menu-extras .theme-toggle button{color:#f3f0e6}
+  html[data-theme="light"] .menu-extras .theme-toggle button[aria-pressed="true"]{color:#0d0d12}
+}
+
+/* Desktop Menu drawer: same poster stack, opened from the Menu button. Closed state keeps the tab bar. */
+@media (min-width:801px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 14px;font:800 16px/1 var(--disp);letter-spacing:.1em;text-transform:uppercase;background:var(--lime);color:var(--ink);border:3px solid var(--border);border-radius:8px;box-shadow:3px 3px 0 var(--shadow);cursor:pointer}
+  .nav-toggle[aria-expanded="true"]{background:var(--ink);color:var(--lime)}
+  .mast.is-open .navbar{display:block;max-height:calc(100vh - 140px);max-height:calc(100dvh - 140px);overflow-y:auto;overscroll-behavior:contain;background:#0d0d12}
+  .mast.is-open .navbar .wrap{padding:0;max-width:none}
+  .mast.is-open .navbar nav.main{display:flex !important;flex-direction:column;flex-wrap:nowrap;justify-content:flex-start;gap:8px;overflow:visible;padding:12px 20px 10px}
+  .mast.is-open .navbar nav.main a.menu-poster{
+    position:relative;overflow:hidden;border-radius:6px;display:flex;align-items:center;
+    height:64px;min-height:64px;padding:0;background:var(--mp-bg);color:var(--mp-fg);
+    box-shadow:none;border:0;white-space:nowrap
+  }
+  .mast.is-open .navbar nav.main a.menu-poster .mt-art{display:block}
+  .mast.is-open .navbar nav.main a.menu-poster .mt-bar{display:block}
+  .mast.is-open .navbar nav.main a.menu-poster .mt-lb{display:flex;flex-direction:row;align-items:center;gap:9px;padding-left:22px;font-size:32px;line-height:.86;color:inherit}
+  .mast.is-open .navbar nav.main a.menu-poster:hover{filter:brightness(1.06);color:var(--mp-fg);background:var(--mp-bg)}
+  .mast.is-open .navbar nav.main a.menu-poster:focus-visible{outline:3px solid var(--focus);outline-offset:2px;color:var(--mp-fg)}
+  .mast.is-open .navbar nav.main a.menu-poster[aria-current="page"]{color:var(--mp-fg);box-shadow:inset 0 0 0 3px #b6ff3c;background:var(--mp-bg)}
+  .mast.is-open .navbar nav.main a.menu-poster[aria-current="page"]::after{display:none}
+  .mast.is-open .navbar nav.main .menu-kicker{display:block}
+  .mast.is-open .navbar nav.main .menu-sub{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:2px 20px 12px}
+  .mast.is-open .navbar nav.main a.menu-more{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 14px;border:2px solid #3a4150;border-radius:6px;background:#14161c;color:#f3f0e6}
+  .mast.is-open .navbar nav.main a.menu-more svg{display:block}
+  .mast.is-open .navbar nav.main a.menu-more[aria-current="page"]::after{display:none}
+  .mast.is-open .menu-extras{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px 16px;background:#14161c}
+  .mast.is-open .menu-extras .btn{min-height:46px;display:inline-flex;align-items:center;font-size:17px;padding:0 16px;text-decoration:none}
+  .mast.is-open .menu-extras .theme-toggle{display:inline-flex}
+  .mast.is-open .menu-extras .theme-toggle button{min-height:44px;padding:0 14px;color:#f3f0e6}
+  .mast.is-open .menu-extras .theme-toggle button[aria-pressed="true"]{color:var(--ink)}
+  html[data-theme="light"] .mast.is-open .navbar,
+  html[data-theme="light"] .mast.is-open .menu-extras{background:#0d0d12}
+  html[data-theme="light"] .mast.is-open .menu-kicker{color:#c8c4b6}
+  html[data-theme="light"] .mast.is-open .menu-sub a.menu-more{color:#f3f0e6;background:#14161c;border-color:#3a4150}
+}
