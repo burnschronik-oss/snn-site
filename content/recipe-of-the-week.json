@@ -81,18 +81,18 @@
   }
  ],
  "image": {
-  "image": "images/recipes/peppermint-chocolate-crinkle-cookies.webp",
-  "alt": "Six chocolate crinkle cookies coated in cracked powdered sugar, arranged on a speckled ceramic plate on a wooden table.",
+  "image": "images/recipes/peppermint-chocolate-crinkle-cookies-v2.webp",
+  "alt": "A stack of dark chocolate crinkle cookies coated in cracked powdered sugar, drizzled with glossy dark chocolate and sprinkled with crushed red-and-white candy canes, on a dark plate with warm holiday lights blurred behind.",
   "width": 1600,
   "height": 900,
-  "caption": "Representative photo, not from this recipe: chocolate crinkle cookies.",
+  "caption": "Representative photo, not from this recipe: AI-generated photo illustration of peppermint chocolate crinkle cookies.",
   "representative": true,
   "credit": {
-   "author": "John V. Pozniak",
-   "source": "Wikimedia Commons",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chocolate_Crinkles.jpg",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   "label": "Image",
+   "author": "The Stoner Post",
+   "source": "The Stoner Post",
+   "sourceUrl": "https://thestonerpost.com/",
+   "license": "Original AI-generated photo illustration"
   }
  }
 }

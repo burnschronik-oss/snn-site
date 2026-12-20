@@ -1973,15 +1973,13 @@
   {
    "article": "content/recipe-of-the-week.json",
    "slug": "peppermint-chocolate-crinkle-cookies",
-   "file": "assets/images/recipes/peppermint-chocolate-crinkle-cookies.webp",
-   "commonsFile": "File:Chocolate Crinkles.jpg",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chocolate_Crinkles.jpg",
-   "author": "John V. Pozniak",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "originalDimensions": "4032x3024",
+   "file": "assets/images/recipes/peppermint-chocolate-crinkle-cookies-v2.webp",
+   "author": "The Stoner Post",
+   "license": "Original AI-generated photo illustration by The Stoner Post",
+   "originalDimensions": "1280x720",
+   "hostedDimensions": "1600x900",
    "checked": "2026-12-20",
-   "kind": "representative photo, not from this recipe (Recipe of the Week, Christmas week)"
+   "kind": "AI-generated photo illustration, representative, not from this recipe (Recipe of the Week, Christmas week). Replaces the Wikimedia Commons file photo of plain chocolate crinkles (John V. Pozniak, CC BY-SA 4.0) after Sean asked for a better recipe picture on Dec. 20, 2026. The old file stays in the repo, unused."
   },
   {
    "article": "content/editions/2026-12-20.json",
