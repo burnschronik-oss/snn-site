@@ -40,7 +40,7 @@ Have the day's new stories and module refresh on `main` by 8:00 AM Pacific. The 
 
 ## How the pages fit together
 
-The front page is the tabloid: one lead story, a secondary row, a Latest river, then the section modules. The sticky nav links to the section pages. On a narrow screen the nav collapses to a Menu button. The open Menu drawer uses the Layout 2 Wide Poster Stack on phones: the 14 section links are full-width duotone poster bars, and About and Archive sit below under a More label. On desktop the same posters sit in a 2-column grid.
+The front page is the tabloid: one lead story, a secondary row, a Latest river, then the section modules. The sticky nav links to the section pages. On a narrow screen the nav collapses to a Menu button. The open Menu drawer uses the Layout 2 Wide Poster Stack on phones: the 14 section links are full-width duotone poster bars, and Shop, About, and Archive sit below under a More label. Shop opens the merch store at `https://shop.thestonerpost.com/` in a new tab. On desktop the same posters sit in a 2-column grid.
 
 The site opens in dark mode. A Light / Dark control in the header stores the choice in localStorage on that device. It does not set a cookie. If the reader has never used the control and their system is set to light, the page follows that. After they pick a theme, the page keeps that choice.
 
@@ -132,7 +132,7 @@ A new edition file is only needed when the daily modules change on a new date. C
 
 If the file is wrong, the build stops and names the file and field. Fix that and push again.
 
-The nav always lists Front, News, World, State Laws, Deals, Munchies, Lifestyle & Culture, Pop Culture, Grow, Reviews, Strains, Recipes, Photos, and About. When a second edition file exists, the build adds an Archive link and an `/archive/` page. It does not add that link for issue 1 alone.
+The nav always lists Front, News, World, State Laws, Deals, Munchies, Local Vibe, Lifestyle & Culture, Pop Culture, Grow, Reviews, Strains, Recipes, Photos, Shop, and About. Shop points at the live merch store, `https://shop.thestonerpost.com/`, and opens in a new tab. When a second edition file exists, the build adds an Archive link and an `/archive/` page. It does not add that link for issue 1 alone.
 
 Check it locally before pushing:
 
