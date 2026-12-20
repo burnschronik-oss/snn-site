@@ -27,6 +27,7 @@ const PATH_KEYS = {
   "photos/": "photos",
   "about/": "about",
   "archive/": "archive",
+  "shop/": "shop",
 };
 
 const SCHEMES = {
@@ -46,6 +47,7 @@ const SCHEMES = {
   photos: { bg: RED, fg: CREAM, motif: INK, op: 0.36 },
   about: { bg: INK, fg: CREAM, motif: CREAM, op: 0.3 },
   archive: { bg: CREAM, fg: INK, motif: NAVY, op: 0.34 },
+  shop: { bg: LIME, fg: INK, motif: INK, op: 0.22 },
   fallback: { bg: NAVY, fg: CREAM, motif: LIME, op: 0.32 },
 };
 
@@ -315,6 +317,17 @@ function about(main, shade) {
   return g(s);
 }
 
+function shop(main, shade) {
+  const s = [];
+  s.push(`<path d="M21,23 C21,12 27,7.5 32,7.5 C37,7.5 43,12 43,23" fill="none" stroke="${main}" stroke-width="3.2" stroke-linecap="round"/>`);
+  s.push(`<path d="M11,23 L53,23 L49.2,58.5 C48.8,61.2 46.4,62.6 43.6,62.6 L20.4,62.6 C17.6,62.6 15.2,61.2 14.8,58.5 Z" fill="${main}"/>`);
+  s.push(`<path d="M11,23 L53,23 L51.6,29.4 L12.4,29.4 Z" fill="${shade}" opacity=".5"/>`);
+  s.push(`<rect x="23.5" y="36" width="17" height="13" rx="1.6" fill="${shade}"/>`);
+  s.push(`<circle cx="32" cy="39.4" r="1.5" fill="${main}"/>`);
+  s.push(`<path d="M16.2,32 L17.4,56" stroke="${shade}" stroke-width="1.5" opacity=".4" stroke-linecap="round"/>`);
+  return g(s);
+}
+
 function archive(main, shade) {
   const s = [];
   s.push(`<rect x="12" y="6" width="40" height="7" rx="1" fill="${shade}" opacity=".75"/>`);
@@ -357,6 +370,7 @@ function motif(key, scheme) {
   if (key === "photos") return photos(mo, sh, bg);
   if (key === "about") return about(mo, sh);
   if (key === "archive") return archive(mo, sh);
+  if (key === "shop") return shop(mo, sh);
   return fallbackMotif(mo, sh);
 }
 
@@ -396,10 +410,10 @@ function renderPosterLink({ href, label, sectionPath, current, extraClass = "", 
   return `<a class="${cls}" href="${href}"${currentAttr}${extraAttr} style="--mp-bg:${scheme.bg};--mp-fg:${scheme.fg}">${posterArt(key, clipId)}${extraHtml}<span class="mt-lb">${label}</span><span class="mt-bar" aria-hidden="true"></span></a>`;
 }
 
-function renderMoreLink({ href, label, sectionPath, current }) {
+function renderMoreLink({ href, label, sectionPath, current, extraAttr = "" }) {
   const key = keyForPath(sectionPath);
   const currentAttr = current ? ' aria-current="page"' : "";
-  return `<a class="menu-more" href="${href}"${currentAttr}>${moreIcon(key)}${label}</a>`;
+  return `<a class="menu-more" href="${href}"${currentAttr}${extraAttr}>${moreIcon(key)}${label}</a>`;
 }
 
 function resetClipSeq() {
