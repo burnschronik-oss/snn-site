@@ -1598,31 +1598,35 @@ html[data-theme="light"] .world{--w-none:#d9d4c7;--w-stroke:#fbf9f3;--w-var:#5b2
   html[data-theme="light"] .menu-extras .theme-toggle button[aria-pressed="true"]{color:#0d0d12}
 }
 
-/* Desktop Menu drawer: same poster stack, opened from the Menu button. Closed state keeps the tab bar. */
+/* Desktop Menu drawer: 2-column poster grid, opened from the Menu button. Closed state keeps the tab bar.
+   Motifs sit in a fixed right-hand crop so they keep the original 358×64 proportions instead of stretching across a wide bar. */
 @media (min-width:801px){
   .nav-toggle{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 14px;font:800 16px/1 var(--disp);letter-spacing:.1em;text-transform:uppercase;background:var(--lime);color:var(--ink);border:3px solid var(--border);border-radius:8px;box-shadow:3px 3px 0 var(--shadow);cursor:pointer}
   .nav-toggle[aria-expanded="true"]{background:var(--ink);color:var(--lime)}
   .mast.is-open .navbar{display:block;max-height:calc(100vh - 140px);max-height:calc(100dvh - 140px);overflow-y:auto;overscroll-behavior:contain;background:#0d0d12}
-  .mast.is-open .navbar .wrap{padding:0;max-width:none}
-  .mast.is-open .navbar nav.main{display:flex !important;flex-direction:column;flex-wrap:nowrap;justify-content:flex-start;gap:8px;overflow:visible;padding:12px 20px 10px}
+  .mast.is-open .navbar .wrap{padding:0;max-width:1180px;margin:0 auto}
+  .mast.is-open .navbar nav.main{display:grid !important;grid-template-columns:1fr 1fr;gap:8px;overflow:visible;padding:14px 20px 10px}
   .mast.is-open .navbar nav.main a.menu-poster{
     position:relative;overflow:hidden;border-radius:6px;display:flex;align-items:center;
-    height:64px;min-height:64px;padding:0;background:var(--mp-bg);color:var(--mp-fg);
+    height:68px;min-height:68px;padding:0;background:var(--mp-bg);color:var(--mp-fg);
     box-shadow:none;border:0;white-space:nowrap
   }
-  .mast.is-open .navbar nav.main a.menu-poster .mt-art{display:block}
+  .mast.is-open .navbar nav.main a.menu-poster .mt-art{
+    display:block;inset:auto;left:auto;right:0;top:0;bottom:0;
+    width:190px;height:100%;max-width:none
+  }
   .mast.is-open .navbar nav.main a.menu-poster .mt-bar{display:block}
-  .mast.is-open .navbar nav.main a.menu-poster .mt-lb{display:flex;flex-direction:row;align-items:center;gap:9px;padding-left:22px;font-size:32px;line-height:.86;color:inherit}
+  .mast.is-open .navbar nav.main a.menu-poster .mt-lb{display:flex;flex-direction:row;align-items:center;gap:9px;padding-left:22px;padding-right:150px;font-size:30px;line-height:.86;color:inherit}
   .mast.is-open .navbar nav.main a.menu-poster:hover{filter:brightness(1.06);color:var(--mp-fg);background:var(--mp-bg)}
   .mast.is-open .navbar nav.main a.menu-poster:focus-visible{outline:3px solid var(--focus);outline-offset:2px;color:var(--mp-fg)}
   .mast.is-open .navbar nav.main a.menu-poster[aria-current="page"]{color:var(--mp-fg);box-shadow:inset 0 0 0 3px #b6ff3c;background:var(--mp-bg)}
   .mast.is-open .navbar nav.main a.menu-poster[aria-current="page"]::after{display:none}
-  .mast.is-open .navbar nav.main .menu-kicker{display:block}
-  .mast.is-open .navbar nav.main .menu-sub{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:2px 20px 12px}
+  .mast.is-open .navbar nav.main .menu-kicker{display:block;grid-column:1 / -1;padding:10px 2px 0}
+  .mast.is-open .navbar nav.main .menu-sub{display:grid;grid-column:1 / -1;grid-template-columns:1fr 1fr;gap:8px;padding:2px 0 12px}
   .mast.is-open .navbar nav.main a.menu-more{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 14px;border:2px solid #3a4150;border-radius:6px;background:#14161c;color:#f3f0e6}
   .mast.is-open .navbar nav.main a.menu-more svg{display:block}
   .mast.is-open .navbar nav.main a.menu-more[aria-current="page"]::after{display:none}
-  .mast.is-open .menu-extras{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px 16px;background:#14161c}
+  .mast.is-open .menu-extras{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px 16px;background:#14161c;max-width:1180px;margin:0 auto}
   .mast.is-open .menu-extras .btn{min-height:46px;display:inline-flex;align-items:center;font-size:17px;padding:0 16px;text-decoration:none}
   .mast.is-open .menu-extras .theme-toggle{display:inline-flex}
   .mast.is-open .menu-extras .theme-toggle button{min-height:44px;padding:0 14px;color:#f3f0e6}
