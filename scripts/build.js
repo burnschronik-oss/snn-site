@@ -13,6 +13,7 @@ const fs = require("fs");
 const os = require("os");
 const path = require("path");
 const STATE_LAWS = require("./state-laws"); // State laws map (Dec. 17, 2026). See "State laws map" in README.md.
+const TOPIC_BADGES = require("./topic-badges"); // Option A compact illustrated topic badges (Dec. 20, 2026).
 
 const ROOT = path.resolve(__dirname, "..");
 const ORIGIN = "https://thestonerpost.com";
@@ -3787,16 +3788,20 @@ function renderProgressBar() {
   return `<div class="read-progress" aria-hidden="true"><span></span></div>`;
 }
 
+function renderTopicBadgeLink(topic, prefix) {
+  return TOPIC_BADGES.renderTopicBadge(topic, (prefix || "") + "topics/" + topic.slug + "/", esc);
+}
+
 function renderTopicStrip(prefix) {
   const topics = TOPICS.filter((topic) => TOPIC_HUBS.has(topic.slug));
   if (!topics.length) return "";
-  return `<nav class="topic-strip" aria-label="Browse by topic"><span class="topic-strip-h">Topics</span>${topics.map((topic) => `<a href="${esc((prefix || "") + "topics/" + topic.slug + "/")}">${esc(topic.name)}</a>`).join("")}</nav>`;
+  return `<nav class="topic-strip" aria-label="Browse by topic"><span class="topic-strip-h">Topics</span>${topics.map((topic) => renderTopicBadgeLink(topic, prefix)).join("")}</nav>`;
 }
 
 function renderTopicHub(topic, items, prefix) {
   const list = items.map((item) => (item.kind === "story" ? renderRiverItem(item.ref, prefix) : renderColumnRiverItem(item.ref, prefix))).join("\n");
   const others = TOPICS.filter((other) => other.slug !== topic.slug && TOPIC_HUBS.has(other.slug))
-    .map((other) => `<a href="${esc(prefix + "topics/" + other.slug + "/")}">${esc(other.name)}</a>`).join("");
+    .map((other) => renderTopicBadgeLink(other, prefix)).join("");
   const feature = topic.feature
     ? `<a class="topic-feature" href="${esc(prefix + topic.feature.path.replace(/^\//, ""))}"><span class="topic-feature-k">${esc(topic.feature.kicker)}</span><strong>${esc(topic.feature.title)}</strong><span>${esc(topic.feature.blurb)}</span></a>`
     : "";
@@ -3829,7 +3834,7 @@ function searchIndex() {
 
 function renderSearchPage(prefix) {
   const topics = TOPICS.filter((topic) => TOPIC_HUBS.has(topic.slug))
-    .map((topic) => `<a href="${esc(prefix + "topics/" + topic.slug + "/")}">${esc(topic.name)}</a>`).join("");
+    .map((topic) => renderTopicBadgeLink(topic, prefix)).join("");
   return `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>Search</h2><p>Stories, features, reviews and sections. The search runs in your browser.</p></div></section>
   <form class="search-form" role="search" action="${esc(prefix + "search/")}" method="get">
     <label class="sr-only" for="q">Search The Stoner Post</label>
@@ -5356,6 +5361,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   const frontLead = stories.length ? pickLead(stories).headline : editions[0].topStories.lead.headline;
   if (!home.includes(esc(frontLead))) fail("Homepage is not the latest edition");
   if (!home.includes(`rel="canonical" href="${ORIGIN}/"`)) fail("Homepage canonical is not /");
+  if (!home.includes('class="topic-strip"') || !home.includes('class="topic-badge"') || !home.includes('aria-hidden="true"')) fail("Homepage Topics slider is missing the illustrated topic badges");
   if (!home.includes('"@type":"WebSite"') && !home.includes('"@type": "WebSite"')) fail("Homepage is missing WebSite JSON-LD");
   if (!home.includes("application/rss+xml")) fail("Homepage is missing the feed link");
   const about = fs.readFileSync(path.join(outDir, "about", "index.html"), "utf8");
