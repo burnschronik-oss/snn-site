@@ -13,17 +13,10 @@
   "label": "Read the column →"
  },
  "image": {
-  "image": "images/articles/photos/california-preroll-multipacks-culture-hero.webp",
-  "og": "images/articles/photos/california-preroll-multipacks-culture-og.jpg",
-  "alt": "A close-up of a flowering cannabis plant with frosty buds and serrated green leaves.",
-  "caption": "A mature cannabis plant in bloom in a commercial greenhouse (file photo).",
-  "credit": {
-   "author": "My 420 Tours",
-   "source": "Wikimedia Commons",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blooming_cannabis_plant.jpg",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-  },
+  "image": "images/articles/photos/california-preroll-multipacks-culture-hero-v2.webp",
+  "og": "images/articles/photos/california-preroll-multipacks-culture-og-v2.jpg",
+  "alt": "An open matte forest-green metal pocket tin on a dark walnut table, holding five hand-rolled kraft-brown mini pre-rolls: four lying side by side and one resting at an angle across the top, with a plain brushed-brass lighter beside it, lit by warm amber light against a deep black background.",
+  "caption": "Original AI-generated editorial illustration by The Stoner Post.",
   "width": 1600,
   "height": 900
  },

@@ -1869,15 +1869,14 @@
   {
    "article": "content/culture/2026-12-20-california-preroll-multipacks-culture.json",
    "slug": "california-preroll-multipacks-culture",
-   "file": "assets/images/articles/photos/california-preroll-multipacks-culture-hero.webp",
-   "commonsFile": "File:Blooming cannabis plant.jpg",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blooming_cannabis_plant.jpg",
-   "author": "My 420 Tours",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "originalDimensions": "2592x1944",
+   "file": "assets/images/articles/photos/california-preroll-multipacks-culture-hero-v2.webp",
+   "author": "The Stoner Post",
+   "license": "Original AI-generated editorial illustration by The Stoner Post",
+   "originalDimensions": "1280x720",
+   "hostedDimensions": "1600x900",
    "checked": "2026-12-20",
-   "kind": "file photo (flowering cannabis plant)"
+   "kind": "AI-generated editorial illustration: an open unbranded matte forest-green metal pocket tin holding five hand-rolled kraft-paper mini pre-rolls, with a plain brushed-brass lighter beside it, on a dark walnut table under warm amber light. No brands, logos, labels or text. Replaces the Wikimedia Commons file photo of a flowering cannabis plant (My 420 Tours, CC BY-SA 4.0) after Sean asked for the same custom hero treatment on Dec. 20, 2026. The old hero and og files stay in the repo, unused.",
+   "alsoUsedBy": "og: assets/images/articles/photos/california-preroll-multipacks-culture-og-v2.jpg; thumb: assets/images/articles/photos/california-preroll-multipacks-culture-thumb-v2.webp; homepage card: content/stories/2026-12-20-california-preroll-multipacks-culture.json"
   },
   {
    "article": "content/grow/2026-12-20-hemp-russet-mites-home-grow.json",
