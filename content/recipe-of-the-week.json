@@ -1,59 +1,98 @@
 {
-  "weekOf": "2026-12-14",
-  "title": "Fruity Pebbles treats with cannabutter",
-  "intro": "The Saturday-morning classic, all grown up. Make a small batch of cannabutter, melt it down with marshmallows, and fold in a bright pile of Fruity Pebbles. Press, cool, cut, and try very hard to wait the two hours. This card will not guess how strong your batch is.",
-  "parts": [
-    {
-      "name": "1. Cannabutter",
-      "note": "You only need 6 tablespoons for the treats. The rest keeps in the fridge, labeled, away from kids and pets.",
-      "ingredients": [
-        "1/2 cup (1 stick / 113 g) unsalted butter",
-        "3.5 grams cannabis flower, ground",
-        "1/2 cup water"
-      ],
-      "steps": [
-        "Heat the oven to 240°F (115°C). Spread the ground flower on a parchment-lined baking sheet and bake 40 minutes, stirring once, until it looks toasted, not black. That's the decarb.",
-        "Put the butter and water in a small saucepan on the lowest heat. When the butter melts, stir in the toasted flower.",
-        "Keep it at a bare shimmer, never a hard boil, for 45 to 60 minutes, stirring now and then.",
-        "Pour it through cheesecloth or a fine strainer into a heatproof jar. Let it drip, then give it a gentle press.",
-        "Chill until firm. If water settles underneath, lift the butter off and toss the water. Label the jar with the date and \"contains cannabis.\""
-      ]
-    },
-    {
-      "name": "2. The treats",
-      "pan": "9x13-inch baking pan, buttered or lined with parchment",
-      "yield": "24 squares",
-      "ingredients": [
-        "6 tablespoons cannabutter, from the step above",
-        "10 oz marshmallows (about 40 regular), plus 1 cup mini marshmallows (optional, for extra goo)",
-        "6 cups Fruity Pebbles cereal",
-        "Butter or cooking spray, for the pan and spatula"
-      ],
-      "steps": [
-        "Butter the pan, or line it with parchment and butter the parchment. Butter a spatula too.",
-        "Melt the cannabutter in a large pot over low heat. Don't let it brown.",
-        "Add the regular marshmallows and stir until they're almost fully melted and smooth. Pull the pot off the heat.",
-        "If you're using the mini marshmallows, stir them in now. They stay a little chunky, which is the fun part.",
-        "Pour in the cereal and fold gently with the spatula until every piece is coated. Move fast, because the mixture firms up as it cools.",
-        "Tip it into the pan and press it out lightly into an even layer. Pushing hard makes dense, chewy bricks, so go easy.",
-        "Let it cool at room temperature for about an hour, until set. Skip the fridge, which makes them hard.",
-        "Lift the slab out and cut 24 squares with a buttered knife. Store them in a labeled, airtight container, away from anyone under 21, and away from kids and pets. Eat one small piece first and give it time."
-      ]
-    }
-  ],
-  "image": {
-    "image": "images/recipes/fruity-pebbles-treats.webp",
-    "alt": "A colorful Fruity Pebbles cereal treat bar with white icing drizzled across the top.",
-    "width": 1600,
-    "height": 900,
-    "caption": "Representative photo, not from this recipe: a store-bought Fruity Pebbles treat bar.",
-    "representative": true,
-    "credit": {
-      "author": "Evan-Amos",
-      "source": "Wikimedia Commons",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruity-Pebbles-Treats.jpg",
-      "license": "CC0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+ "weekOf": "2026-12-20",
+ "title": "Double-Infused Peppermint Chocolate Crinkle Cookies",
+ "intro": "Fudgy cocoa crinkle cookies made with cannabutter, rolled in powdered sugar until they crack, then topped with crushed candy canes and a glossy chocolate-peppermint drizzle made with infused MCT oil. You can keep the drizzle plain for a single-infusion batch; part 4 explains how. Double-infusion note: the dough and the drizzle can both carry cannabis, so one cookie can hold more than you'd guess from a regular infused cookie. For adults 21+ only, where legal. Potency varies a lot from batch to batch, especially with two infused fats. Start with a small piece of one cookie, or half, and wait at least 2 hours before having more. Label the container as infused and keep it away from kids, pets and holiday guests who don't know what's in it. Don't drive.",
+ "parts": [
+  {
+   "name": "1. Cannabutter",
+   "note": "You need 1/2 cup for the dough. Any extra keeps in the fridge, labeled, away from kids and pets.",
+   "ingredients": [
+    "1/2 cup plus 2 tablespoons (141 g) unsalted butter",
+    "3.5 grams cannabis flower, ground",
+    "1/2 cup water"
+   ],
+   "steps": [
+    "Heat the oven to 240°F (115°C). Spread the ground flower on a parchment-lined baking sheet and bake 40 minutes, stirring once, until it looks toasted, not black. That's the decarb.",
+    "Put the butter and water in a small saucepan on the lowest heat. When the butter melts, stir in the toasted flower.",
+    "Keep it at a bare shimmer, never a boil, for 45 to 60 minutes, stirring now and then.",
+    "Pour it through cheesecloth or a fine strainer into a heatproof measuring cup or jar. Let it drip, then press gently.",
+    "Chill until firm. If water settles underneath, lift the butter off and toss the water. Label it with the date and \"contains cannabis.\""
+   ]
+  },
+  {
+   "name": "2. Infused MCT oil (for the drizzle)",
+   "note": "Skip this part if you want a single-infusion batch, and use plain MCT oil or a teaspoon of plain butter in the drizzle instead.",
+   "ingredients": [
+    "1/4 cup MCT oil (or refined coconut oil)",
+    "1.5 grams cannabis flower, ground"
+   ],
+   "steps": [
+    "Decarb the flower the same way as above: 240°F (115°C) for 40 minutes, stirring once.",
+    "Warm the MCT oil in a small saucepan on the lowest heat and stir in the toasted flower.",
+    "Hold it at a bare simmer, never bubbling hard, for 45 minutes, stirring now and then.",
+    "Strain through cheesecloth into a small labeled jar. Label it with the date and \"contains cannabis.\""
+   ]
+  },
+  {
+   "name": "3. The crinkle cookies",
+   "pan": "Two baking sheets lined with parchment",
+   "bake": "350°F (175°C), 10 to 12 minutes",
+   "yield": "About 24 cookies",
+   "ingredients": [
+    "1/2 cup (113 g) cannabutter, melted and slightly cooled",
+    "1 1/4 cups granulated sugar",
+    "2 large eggs",
+    "2 teaspoons vanilla extract",
+    "1 teaspoon peppermint extract",
+    "1 cup unsweetened cocoa powder",
+    "1 1/2 cups all-purpose flour",
+    "1 teaspoon baking powder",
+    "1/4 teaspoon salt",
+    "1/2 cup powdered sugar, for rolling",
+    "3 or 4 candy canes, crushed (about 1/3 cup)"
+   ],
+   "steps": [
+    "Make the dough. In a large bowl, whisk the melted cannabutter and granulated sugar until combined. Whisk in the eggs one at a time, then the vanilla and peppermint extracts.",
+    "In another bowl, whisk the cocoa powder, flour, baking powder and salt. Stir the dry mix into the wet mix until no streaks of flour remain. The dough will be soft and sticky.",
+    "Cover the bowl and chill at least 4 hours, or overnight. Cold dough is much easier to roll.",
+    "Heat the oven to 350°F (175°C) and line two baking sheets with parchment. Put the powdered sugar in a shallow bowl.",
+    "Scoop the dough into balls about 1 1/4 inches across, roughly 1 tablespoon each. Roll each ball in powdered sugar until heavily coated.",
+    "Set the balls 2 inches apart on the sheets. Bake 10 to 12 minutes, until the tops crack and the edges look set. The centers will still look soft.",
+    "Let the cookies cool on the sheet for 5 minutes, then move them to a rack to cool completely before drizzling."
+   ]
+  },
+  {
+   "name": "4. Chocolate-peppermint drizzle and candy cane topping",
+   "note": "Single-infusion option: use 1 tablespoon plain MCT oil, or 1 teaspoon plain butter, in place of the infused MCT oil. The cookies still have cannabutter in the dough.",
+   "ingredients": [
+    "4 oz semisweet or dark chocolate, chopped",
+    "1 tablespoon infused MCT oil, from part 2 (or plain MCT oil or 1 teaspoon plain butter)",
+    "1/4 teaspoon peppermint extract",
+    "Crushed candy canes, from part 3"
+   ],
+   "steps": [
+    "Melt the chocolate with the MCT oil in a microwave in 20-second bursts, stirring between each, or in a heatproof bowl set over a pan of barely simmering water. Stir until smooth.",
+    "Stir in the peppermint extract.",
+    "Drizzle the chocolate over the cooled cookies with a spoon or a small zip-top bag with a corner snipped off.",
+    "While the drizzle is still wet, sprinkle crushed candy cane over the top.",
+    "Let the chocolate set at room temperature, about 30 minutes. Don't refrigerate unless your kitchen is very warm, since the fridge can dull the powdered sugar.",
+    "Store in a labeled, airtight container that says \"contains cannabis,\" away from anyone under 21, and away from kids, pets and holiday guests who don't know what's in them."
+   ]
   }
+ ],
+ "image": {
+  "image": "images/recipes/peppermint-chocolate-crinkle-cookies.webp",
+  "alt": "Six chocolate crinkle cookies coated in cracked powdered sugar, arranged on a speckled ceramic plate on a wooden table.",
+  "width": 1600,
+  "height": 900,
+  "caption": "Representative photo, not from this recipe: chocolate crinkle cookies.",
+  "representative": true,
+  "credit": {
+   "author": "John V. Pozniak",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chocolate_Crinkles.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ }
 }

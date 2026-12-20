@@ -1,0 +1,83 @@
+{
+ "title": "Shortest Day, Longest Night: Winter Solstice Checks for Your Indoor Grow",
+ "dek": "The winter solstice lands Monday, Dec. 21. Indoor plants don't care about the calendar, but short days, heaters and dry air do change the room around them. A few checks from university extension guides.",
+ "byline": "Hunter S. Post",
+ "date": "2026-12-20",
+ "slug": "winter-solstice-indoor-grow-light-humidity",
+ "tags": [
+  "grow tips",
+  "home grow",
+  "indoor",
+  "winter",
+  "lighting",
+  "humidity"
+ ],
+ "body": [
+  "Monday, Dec. 21 is the winter solstice, the shortest day of the year in the Northern Hemisphere. Los Angeles gets about 9 hours 53 minutes of daylight that day, according to [NOAA figures compiled by Crisp Times](https://crisptimes.com/science/when-is-the-winter-solstice-2026-exact-time-where-you-live). Your indoor plants won't notice the date, but they will notice what winter does to the room: less daylight leaking in through windows, heaters kicking on, and drier air.",
+  "This is for adults 21 and older growing legally at home in California, where adults 21+ can grow up to six plants per residence. Check your city and county rules too.",
+  {
+   "type": "h2",
+   "html": "Check your light schedule, especially in flower",
+   "glance": "Photoperiod plants flower on long, uninterrupted nights, so light leaks and timer mistakes matter more in winter."
+  },
+  "Photoperiod cannabis flowers when it gets long, uninterrupted nights, which is why indoor growers switch flowering plants to 12 hours of light and 12 of darkness. In winter, the dark period is long outside, but inside, stray light is the thing to watch. A hallway light left on, a window facing a streetlight, or a tent zipper that doesn't close all the way can let light into the dark hours.",
+  "A simple test: turn off the grow light at the start of the dark period, wait a few minutes for your eyes to adjust, and look around the room and inside the tent for any glow. Fix what you find with weather stripping, a towel over a gap, or a timer on the offending lamp.",
+  "Also check the timer itself. Holiday light strings, new power strips and rearranged rooms have a way of knocking mechanical timers or unplugging things. Watch one on-off cycle if anything in the room changed recently.",
+  {
+   "type": "h2",
+   "html": "Give vegetative plants enough light on gray days",
+   "glance": "Plants kept on a vegetative schedule near a window may stretch toward weak winter light, so supplemental light can help."
+  },
+  "Plants in veg that sit near a window get less natural light this time of year. [University of Minnesota Extension's winter houseplant tips](https://extension.umn.edu/news/winter-houseplant-tips) note that supplemental lighting may be necessary for houseplants in winter, and that plants bending to reach light can be helped by adding a lamp overhead. Turning plants every few weeks so each side gets equal light helps even things out.",
+  "For cannabis on a vegetative schedule, the grow light usually does the heavy lifting. Just make sure it's actually running for the full schedule, and keep the canopy at the distance your light maker recommends so tops don't stretch or bleach.",
+  {
+   "type": "h2",
+   "html": "Watch humidity when the heater runs",
+   "glance": "Indoor humidity drops in winter, and heaters make the air drier, so a cheap hygrometer earns its keep."
+  },
+  "Minnesota Extension also points out that humidity levels are low indoors during winter, which can hurt humidity-loving plants. A space heater or forced-air heat dries things out even more. A basic hygrometer tells you what's happening in the tent instead of making you guess.",
+  "If the air is too dry, the extension suggests a few low-tech fixes for houseplants: set plants on a saucer of clay pebbles with water below the top of the pebbles, group plants together, or use a humidifier. For cannabis, go easy on raising humidity once plants are flowering, since damp, stagnant air around dense buds raises the risk of mold. Airflow from a small fan helps either way.",
+  "Cold is the other side of winter. Keep plants away from drafty windows and exterior doors, and don't park a heater so close that it scorches leaves or dries out one side of the tent.",
+  {
+   "type": "h2",
+   "html": "Quarantine anything new",
+   "glance": "Winter is a common time for indoor pest problems, so keep new plants apart until you're sure they're clean."
+  },
+  "Minnesota Extension notes that indoor pests don't face natural predators, rain or other outdoor checks, and recommends quarantining new additions until you're sure they aren't carrying anything. If a friend offers clones over the holidays, give them their own corner for a week or two and look them over before they join the tent. Our [russet mite guide](https://thestonerpost.com/grow/hemp-russet-mites-home-grow/) covers one pest that's easy to miss."
+ ],
+ "sources": [
+  {
+   "title": "Winter houseplant tips",
+   "outlet": "University of Minnesota Extension",
+   "url": "https://extension.umn.edu/news/winter-houseplant-tips",
+   "date": "2026-02-02"
+  },
+  {
+   "title": "When is the winter solstice in 2026?",
+   "outlet": "Crisp Times (citing U.S. Naval Observatory and NOAA)",
+   "url": "https://crisptimes.com/science/when-is-the-winter-solstice-2026-exact-time-where-you-live",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "What's legal",
+   "outlet": "California Department of Cannabis Control",
+   "url": "https://www.cannabis.ca.gov/consumers/whats-legal/",
+   "date": "2026-12-20"
+  }
+ ],
+ "image": {
+  "image": "images/articles/photos/winter-solstice-indoor-grow-light-humidity-hero.webp",
+  "og": "images/articles/photos/winter-solstice-indoor-grow-light-humidity-og.jpg",
+  "alt": "A tray packed with young cannabis clones with bright green fan leaves.",
+  "caption": "Young cannabis clones in a tray (file photo).",
+  "credit": {
+   "author": "Cannabis Training University",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannabis_Clones_in_Box.JPG",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "width": 1600,
+  "height": 900
+ }
+}

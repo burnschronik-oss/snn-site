@@ -1,0 +1,82 @@
+{
+ "title": "Tiny, Two-Legged and Hard to See: How to Spot Hemp Russet Mites Before They Bronze Your Plants",
+ "dek": "Russet mites are too small to see without a strong lens, leave no webbing, and can stunt leaves and buds. Colorado State University's pest guide explains what to look for and how to keep them from spreading.",
+ "byline": "Hunter S. Post",
+ "date": "2026-12-20",
+ "slug": "hemp-russet-mites-home-grow",
+ "tags": [
+  "grow tips",
+  "home grow",
+  "pests",
+  "russet mites",
+  "indoor"
+ ],
+ "body": [
+  "Spider mites announce themselves. You see the webbing, you see the pale speckles, and you know you have a problem. Russet mites are sneakier. They don't spin webs, and they're so small that Colorado State University says you can't see them without a lens of at least 15 to 20 times magnification. By the time the plant looks off, they may have been there a while.",
+  "This guide is for adults 21 and older growing legally at home. California allows adults 21+ to grow up to six plants per residence, and your city or county may have its own rules, so check those too.",
+  {
+   "type": "h2",
+   "html": "What they are",
+   "glance": "Hemp russet mites are eriophyid mites with two pairs of legs that feed only on cannabis and hemp."
+  },
+  "According to [Colorado State University's hemp russet mite page](https://agsci.colostate.edu/agbio/ipm-pests/29895-2/), these mites have cylindrical bodies that taper sharply at the rear, are pale, and have two pairs of legs near the head. Most mites have four pairs. They feed by piercing plant cells and sucking out the contents.",
+  "They're picky eaters. CSU says the hemp russet mite is highly host specific and only feeds on cannabis and hemp. The whole life cycle can take as little as a week in favorable conditions, especially high humidity and warmth, and they produce overlapping generations. They can crawl short distances and ride wind currents, and they overwinter in crop debris, but they can survive indoors as long as there's a plant to feed on.",
+  {
+   "type": "h2",
+   "html": "Signs to look for",
+   "glance": "Smaller leaves, brittle foliage and a bronze or rusty look on leaves and stems point to a heavy infestation."
+  },
+  "Because you can't see the mites themselves without magnification, you watch the plant. CSU says feeding damage isn't noticeable when numbers are low, and leaf curling doesn't show up on every plant. At high densities, though, leaves get smaller and foliage turns brittle, and leaves and stems can take on a bronze or rusty look. Severe infestations can also leave lots of cast skins, which may look like a dark powder on leaves and stems.",
+  "If something looks wrong, get a jeweler's loupe or a USB microscope and check the undersides of leaves first. CSU says the mites tend to prefer leaf undersides, then spread to the tops of leaves, stems and flower buds as numbers grow. Look closely at leaf edges too. CSU notes the mites can be seen hanging from the leaf edge, which is how they catch the wind.",
+  {
+   "type": "h2",
+   "html": "Keeping them from spreading",
+   "glance": "Inspect clones and mother plants closely, clean tools, and isolate anything that looks suspicious."
+  },
+  "Clones are a common way pests move from one grow to another. CSU recommends carefully inspecting clippings and the parent plant when cloning to make sure russet mites are absent or numbers are low. If you picked up clones from a friend or a nursery, keep them apart from your other plants for a while and check them with a loupe.",
+  "Clean any tools you used on a suspicious plant before using them on a healthy one. CSU also recommends limiting the movement of people and supplies between infested and uninfested areas. In a home grow, that can be as simple as dealing with the healthy plants first and washing your hands and tools afterward.",
+  "For plants that are badly infested, CSU's advice for growers is to remove and destroy them. It also notes that without host plants, remaining mites die within a month, and that established infestations are extremely difficult to wipe out where plants are grown continuously.",
+  {
+   "type": "h2",
+   "html": "Predators and products",
+   "glance": "CSU says the predatory mite Amblyseius andersoni feeds on russet mites; two common spider mite predators don't work on them."
+  },
+  "If you use beneficial insects, check which ones. CSU says the predatory mite Amblyseius andersoni is known to feed on hemp russet mites, while Phytoseiulus persimilis and Amblyseius californicus, both used against twospotted spider mites, are not effective against russet mites. CSU also lists horticultural oils applied as dips or foliar sprays among chemical controls.",
+  "Before you spray anything on a plant you'll later smoke, check that it's allowed. California's Department of Pesticide Regulation keeps a [list of pesticide products that meet the state's criteria for legal use on cannabis](https://www.cdpr.ca.gov/cac-letter/list-of-products-legal-to-use-on-cannabis/), and it's worth reading before you buy anything off a garden-center shelf."
+ ],
+ "sources": [
+  {
+   "title": "Hemp russet mite",
+   "outlet": "Colorado State University, Agricultural Biology",
+   "url": "https://agsci.colostate.edu/agbio/ipm-pests/29895-2/",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "List of Products Legal to Use on Cannabis",
+   "outlet": "California Department of Pesticide Regulation",
+   "url": "https://www.cdpr.ca.gov/cac-letter/list-of-products-legal-to-use-on-cannabis/",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "What's legal",
+   "outlet": "California Department of Cannabis Control",
+   "url": "https://www.cannabis.ca.gov/consumers/whats-legal/",
+   "date": "2026-12-20"
+  }
+ ],
+ "image": {
+  "image": "images/articles/photos/hemp-russet-mites-home-grow-hero.webp",
+  "og": "images/articles/photos/hemp-russet-mites-home-grow-og.jpg",
+  "alt": "A single green cannabis fan leaf backlit against a bright, blurred background.",
+  "caption": "A cannabis leaf (file photo). Russet mites are too small to see without magnification.",
+  "credit": {
+   "author": "Elsa Olofsson",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marijuana_plant_leaves.jpg",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "width": 1600,
+  "height": 900
+ }
+}

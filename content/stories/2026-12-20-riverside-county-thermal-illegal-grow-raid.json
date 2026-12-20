@@ -1,0 +1,36 @@
+{
+ "slug": "riverside-county-thermal-illegal-grow-raid",
+ "position": 7,
+ "category": "State policy · Enforcement",
+ "categoryClass": "state",
+ "source": "Bureau of Land Management",
+ "published": "Dec. 18, 2026",
+ "headline": "BLM Details Its Role in the Riverside County Raid That Wiped Out More Than 385,000 Illegal Cannabis Plants",
+ "dek": "A Dec. 18 BLM release says its rangers helped in the multiagency operation near Thermal, which eradicated more than 385,000 plants and detained nearly 180 people.",
+ "body": "The Bureau of Land Management said Dec. 18 that its law enforcement officers assisted in a multiagency operation near Thermal, California, that eradicated more than 385,000 illegal cannabis plants, seized about $1 million in cash and detained nearly 180 people. BLM said rangers from its Palm Springs and El Centro field offices and a BLM special agent supported the warrant, which the FBI led with help from the California Department of Justice's illicit cannabis eradication campaign.\n\nThe governor's office said Dec. 11 that the operation near Mecca in Riverside County targeted about 1,000 hoop houses and called all figures preliminary. The Los Angeles Times reported the Dec. 9 raid took place on the Cabazon Band of Cahuilla Indians reservation, and that officials reported no arrests or charges. BLM said the FBI investigation remains ongoing.",
+ "link": {
+  "href": "https://www.blm.gov/press-release/blm-assisted-op-disrupts-large-scale-illegal-cannabis-grow-operation-southern-california",
+  "label": "Read the BLM release →"
+ },
+ "also": {
+  "href": "https://www.gov.ca.gov/2026/12/11/california-dismantles-massive-illicit-cannabis-operation-capable-of-producing-3-billion-in-illegal-cannabis-annually/",
+  "label": "Governor's office release",
+  "prefix": "also:"
+ },
+ "image": {
+  "image": "images/articles/photos/riverside-county-thermal-illegal-grow-raid-hero.webp",
+  "og": "images/articles/photos/riverside-county-thermal-illegal-grow-raid-og.jpg",
+  "alt": "The north shore of the Salton Sea in California, with shrubs and palms in the foreground, pale water and mountains under a clear blue sky.",
+  "caption": "The north shore of the Salton Sea, near the Thermal and Mecca area of Riverside County (file photo, 2018; not the grow site).",
+  "credit": {
+   "author": "Farragutful",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Salton_Sea_-_North_Shore_02.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "width": 1600,
+  "height": 900
+ },
+ "date": "2026-12-20"
+}
