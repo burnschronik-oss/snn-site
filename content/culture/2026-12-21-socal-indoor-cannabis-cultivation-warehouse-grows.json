@@ -1,0 +1,133 @@
+{
+ "title": "Grown Under Lights: Southern California's Legal Cannabis Farms Are Mostly Indoors, and Mostly in Warehouses",
+ "dek": "Ask where California weed comes from and most people say Humboldt. Down south, the state's license data tells a different story: indoor grows in Los Angeles warehouses and High Desert industrial parks, plus a lot of sun in Santa Barbara County.",
+ "byline": "Hunter S. Post",
+ "date": "2026-12-21",
+ "slug": "socal-indoor-cannabis-cultivation-warehouse-grows",
+ "category": "Lifestyle & Culture · Craft Cannabis",
+ "categoryClass": "cult",
+ "tags": [
+  "craft cannabis",
+  "Southern California",
+  "Los Angeles",
+  "indoor cultivation",
+  "cultivation licenses",
+  "culture"
+ ],
+ "body": [
+  "The postcard version of California cannabis is a sun-grown plant on a hillside in Humboldt or Mendocino, trimmed by hand and named after the county it came from. That picture is real. It's also incomplete, especially if you live in Southern California.",
+  "Down here, a lot of legal weed grows behind roll-up doors. We went through the Department of Cannabis Control's public license data on the morning of Dec. 21, 2026, and counted every active cultivation license in the eight Southern California counties. The result is a region split in two: open fields and hoop houses along the Central Coast, and indoor grows packed into warehouses in Los Angeles and the Inland Empire.",
+  {
+   "type": "h2",
+   "html": "Counting the active grow licenses",
+   "glance": "Eight Southern California counties held 1,214 active cultivation licenses, about 28% of the 4,328 active statewide."
+  },
+  "The DCC publishes its license records through the same data behind the [DCC license search](https://search.cannabis.ca.gov/), and the copy we pulled carried a refresh date of Dec. 20, 2026. It listed 4,328 active cultivation licenses statewide. That count includes nurseries, which grow clones and immature plants, and processors, which trim, dry and package.",
+  "We counted Los Angeles, San Diego, Orange, Riverside, San Bernardino, Ventura, Santa Barbara and Imperial counties as Southern California. Together they held 1,214 active cultivation licenses, about 28% of the state total.",
+  {
+   "type": "ul",
+   "html": "<li><strong>Santa Barbara County:</strong> 528</li><li><strong>Los Angeles County:</strong> 323</li><li><strong>San Bernardino County:</strong> 129</li><li><strong>Riverside County:</strong> 116</li><li><strong>Ventura County:</strong> 91</li><li><strong>Orange County:</strong> 20</li><li><strong>San Diego County:</strong> 4</li><li><strong>Imperial County:</strong> 3</li>"
+  },
+  "Santa Barbara County alone has more active cultivation licenses than the next two counties on that list combined. It's also the only Southern California county in the state's top three, behind Humboldt (720) and ahead of Mendocino (473).",
+  "San Diego County has four.",
+  {
+   "type": "h2",
+   "html": "Two kinds of Southern California grow",
+   "glance": "Of the 503 indoor cultivation licenses in Southern California, 480 are in Los Angeles, San Bernardino and Riverside counties."
+  },
+  "The DCC sorts cultivation licenses by how the plants get their light. [Its cultivation license types page](https://www.cannabis.ca.gov/applicants/license-types/cultivation-license-types/) defines outdoor licenses as growing outside with no artificial light on mature plants, indoor licenses as growing in a permanent structure with at least 25 watts of artificial light per square foot, and mixed-light licenses as growing in a greenhouse, hoop house or similar structure.",
+  "Statewide, outdoor licenses are the biggest group, with 2,215 active, followed by 900 indoor and 821 mixed-light. Southern California leans much harder indoors:",
+  {
+   "type": "ul",
+   "html": "<li><strong>Indoor:</strong> 503</li><li><strong>Outdoor:</strong> 476</li><li><strong>Mixed-light:</strong> 110</li><li><strong>Nursery:</strong> 76</li><li><strong>Processor:</strong> 49</li>"
+  },
+  "Those indoor and outdoor numbers look close until you see where they sit. Of the 476 outdoor licenses, 423 are in Santa Barbara County and 48 are in Ventura County. Of the 503 indoor licenses, 287 are in Los Angeles County, 103 in San Bernardino County and 90 in Riverside County. That's 480 of 503.",
+  "So the coast grows in the sun, and the metro areas grow under lights.",
+  {
+   "type": "h2",
+   "html": "Los Angeles grows small, and indoors",
+   "glance": "The City of Los Angeles had 239 active cultivation licenses; 117 were specialty indoor, for 501 to 5,000 square feet of canopy."
+  },
+  "Los Angeles County's 323 active cultivation licenses include 287 indoor ones. Just two are outdoor.",
+  "The City of Los Angeles itself accounts for 239 of the county's cultivation licenses. The most common type there is specialty indoor, with 117. The DCC defines specialty indoor as 501 to 5,000 square feet of canopy, the area where mature flowering plants grow. Small indoor, which runs from 5,001 to 10,000 square feet, comes next with 76.",
+  "For a craft grower, that size matters. A specialty indoor license is one of the smaller commercial grows the state licenses, and in Los Angeles it's the most common kind. Long Beach, next door, has 34 active cultivation licenses, and 16 of those are specialty indoor too.",
+  "Across the state, Los Angeles County holds 141 of the 320 active specialty indoor licenses, more than three times as many as Sacramento County, which is second with 40.",
+  {
+   "type": "h2",
+   "html": "The High Desert and the Coachella Valley",
+   "glance": "Adelanto had 97 active cultivation licenses, Desert Hot Springs 41 and Cathedral City 34, almost all of them indoor."
+  },
+  "Drive east and north and the grows get bigger, but they stay indoors. Adelanto, in the High Desert of San Bernardino County, had 97 active cultivation licenses. Most are small indoor (33) or medium indoor (26), and 18 are nurseries.",
+  "Adelanto's [cannabis permitting page](https://adelantoca.gov/services/community_development_services/planning/cannabis_permitting.php) says the city takes applications for cultivation, manufacturing, distribution, nurseries and testing. It no longer accepts temporary use permits for cannabis, and it says all land use activities have to be in permanent structures. Greenhouses aren't banned there, but the city says they must meet building code, be fully enclosed and be screened from view.",
+  "In Riverside County, the cluster is in the Coachella Valley. Desert Hot Springs had 41 active cultivation licenses and Cathedral City had 34. Coachella had 14. Most of those are indoor too.",
+  {
+   "type": "h2",
+   "html": "What it costs to hold one",
+   "glance": "A specialty indoor license costs $19,540 a year in state fees, compared with $1,830 for specialty cottage indoor."
+  },
+  "State license fees climb fast with size, and indoor licenses cost more than outdoor ones of the same size. From the [DCC cultivation license fee table](https://www.cannabis.ca.gov/applicants/application-license-fees/cultivation-license-fees/):",
+  {
+   "type": "ul",
+   "html": "<li><strong>Specialty cottage indoor</strong> (up to 500 square feet of canopy): $205 application fee, $1,830 annual license fee</li><li><strong>Specialty indoor</strong> (501 to 5,000 square feet): $2,170 application fee, $19,540 annual license fee</li><li><strong>Small indoor</strong> (5,001 to 10,000 square feet): $3,935 application fee, $35,410 annual license fee</li><li><strong>Medium indoor</strong> (10,001 to 22,000 square feet): $8,655 application fee, $77,905 annual license fee</li>"
+  },
+  "State fees are only the start. A grower still needs local approval, a building, electricity for all those lights, and whatever the fire department and air district require. Adelanto's page, for example, says approvals from the county fire department, the Mojave Desert Air Quality Management District and the Lahontan Water Board are typically required for cannabis operations.",
+  "That helps explain why the smallest tier is rare here. Across all four specialty cottage types, Southern California has 11 active licenses. The state has 129, and most of those are up north.",
+  {
+   "type": "h2",
+   "html": "What this means when you shop",
+   "glance": "A California flower label must name the licensed cultivator or the licensee that packaged it, so you can look that business up."
+  },
+  "None of this tells you whether indoor flower is better than sun-grown. That's a taste question, and growers on both sides will argue it all night. What the numbers do tell you is that a lot of the legal weed sold around Los Angeles and the Inland Empire was grown indoors, close to where it was sold.",
+  "You can find out who grew what's in your jar. Under [state labeling rules](https://www.law.cornell.edu/regulations/california/4-CCR-17403), a package of flower has to list the name of the licensed cultivator or the licensee that packaged it, plus that licensee's contact number or website. Look that name up on the [DCC license search](https://search.cannabis.ca.gov/) and you'll see the license type, which tells you whether it's an indoor, outdoor or mixed-light grow, and roughly how big.",
+  "If you want to support smaller growers, the license type is a decent clue. It won't tell you if the buds were hand-trimmed or dried slowly. For that, ask the budtender who grew it.",
+  "Yesterday we looked at [California's microbusiness license](https://thestonerpost.com/culture/california-microbusiness-license-socal-craft/), which lets one small business grow, make and sell under a single license. Put the two counts side by side and a pattern shows up. Southern California's small cannabis businesses tend to work inside buildings, whether that's a microbusiness suite or a specialty indoor grow in a warehouse off the freeway.",
+  "Next month, some outdoor growers will get another way to put their region on the label. As we covered in our [feature on cannabis appellations](https://thestonerpost.com/culture/california-cannabis-appellations-open-january/), the state's appellations program opens for petitions on Jan. 12, 2027, and it's limited to licensed cultivators growing in the ground and in full sun. That leaves out almost every grow in Los Angeles, Adelanto and the Coachella Valley. We'll be watching to see whether indoor growers push for a way in, and we'll keep counting the licenses as the list changes."
+ ],
+ "sources": [
+  {
+   "title": "Cultivation: License types",
+   "outlet": "California Department of Cannabis Control",
+   "url": "https://www.cannabis.ca.gov/applicants/license-types/cultivation-license-types/",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "DCC public license search data (refreshed Dec. 20, 2026)",
+   "outlet": "California Department of Cannabis Control",
+   "url": "https://search.cannabis.ca.gov/",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Cultivation license fees",
+   "outlet": "California Department of Cannabis Control",
+   "url": "https://www.cannabis.ca.gov/applicants/application-license-fees/cultivation-license-fees/",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Cannabis Permitting",
+   "outlet": "City of Adelanto",
+   "url": "https://adelantoca.gov/services/community_development_services/planning/cannabis_permitting.php",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "4 CCR § 17403, Primary Panel Labeling Requirements: Nonmanufactured Cannabis Goods",
+   "outlet": "California Code of Regulations, via Cornell LII",
+   "url": "https://www.law.cornell.edu/regulations/california/4-CCR-17403",
+   "date": "2026-12-21"
+  }
+ ],
+ "image": {
+  "image": "images/articles/photos/socal-indoor-cannabis-cultivation-warehouse-grows-hero.webp",
+  "og": "images/articles/photos/socal-indoor-cannabis-cultivation-warehouse-grows-og.jpg",
+  "alt": "Flowering cannabis plants with dense buds and serrated leaves growing indoors under grow lights, with more plants blurred behind them.",
+  "caption": "Flowering cannabis plants in a licensed indoor grow (file photo from a legal grow in Colorado; not a Southern California facility).",
+  "credit": {
+   "author": "Brett Levin",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:LEGAL_Colorado_Marijuana_Grow_-_12160394195.jpg",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "width": 1600,
+  "height": 900
+ }
+}

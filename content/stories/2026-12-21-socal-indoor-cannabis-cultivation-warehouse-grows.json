@@ -1,0 +1,37 @@
+{
+ "slug": "socal-indoor-cannabis-cultivation-warehouse-grows",
+ "position": 1,
+ "category": "Lifestyle & Culture · Craft Cannabis",
+ "categoryClass": "cult",
+ "source": "The Stoner Post",
+ "published": "Feature, Dec. 21, 2026",
+ "headline": "Grown Under Lights: Southern California's Legal Cannabis Farms Are Mostly Indoors, and Mostly in Warehouses",
+ "dek": "We counted the DCC's active cultivation licenses county by county. Southern California's legal grows split in two: sun in Santa Barbara County, and indoor grows in Los Angeles warehouses and High Desert industrial parks.",
+ "body": "The DCC's public license data, refreshed Dec. 20, 2026, listed 4,328 active cultivation licenses statewide. Eight Southern California counties held 1,214 of them, about 28%.\n\nOf the region's 503 indoor cultivation licenses, 480 are in Los Angeles, San Bernardino and Riverside counties. Of its 476 outdoor licenses, 423 are in Santa Barbara County. We break down where the grows are, how big they are and what the licenses cost.",
+ "link": {
+  "href": "https://thestonerpost.com/culture/socal-indoor-cannabis-cultivation-warehouse-grows/",
+  "label": "Read the full feature →"
+ },
+ "also": {
+  "href": "https://www.cannabis.ca.gov/applicants/license-types/cultivation-license-types/",
+  "label": "DCC cultivation license types",
+  "prefix": "source:"
+ },
+ "lead": true,
+ "image": {
+  "image": "images/articles/photos/socal-indoor-cannabis-cultivation-warehouse-grows-hero.webp",
+  "og": "images/articles/photos/socal-indoor-cannabis-cultivation-warehouse-grows-og.jpg",
+  "alt": "Flowering cannabis plants with dense buds and serrated leaves growing indoors under grow lights, with more plants blurred behind them.",
+  "caption": "Flowering cannabis plants in a licensed indoor grow (file photo from a legal grow in Colorado; not a Southern California facility).",
+  "credit": {
+   "author": "Brett Levin",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:LEGAL_Colorado_Marijuana_Grow_-_12160394195.jpg",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "width": 1600,
+  "height": 900
+ },
+ "date": "2026-12-21"
+}

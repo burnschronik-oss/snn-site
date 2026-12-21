@@ -1,0 +1,56 @@
+{
+ "title": "Light and Warmth Are Rough on Your Stash: What a Four-Year Study Found About Storing Weed",
+ "dek": "A forensic lab in Italy tracked THC in cannabis samples for four years under different storage conditions. Samples kept at room temperature lost almost all of their THC.",
+ "byline": "Hunter S. Post",
+ "date": "2026-12-21",
+ "slug": "storing-cannabis-flower-dark-cool",
+ "category": "Lifestyle & Culture",
+ "categoryClass": "life",
+ "tags": [
+  "storage",
+  "stash",
+  "lifestyle",
+  "THC"
+ ],
+ "body": [
+  "A good drop you've been saving, the jar you keep meaning to finish, the eighth that got buried behind the coffee. A lot of us have weed sitting around longer than we planned. Where you keep it makes a difference.",
+  "Researchers at a forensic toxicology lab in Venice, Italy, and the University of Padua ran a [four-year study on storage conditions](https://pubmed.ncbi.nlm.nih.gov/30901710/), published in *Forensic Science International* in 2019. They used six high-potency cannabis products, both flower and hash, and kept samples under four conditions: light around the clock at room temperature (22°C, about 72°F), darkness at room temperature, darkness in a refrigerator (4°C), and darkness in a freezer (-20°C).",
+  {
+   "type": "h2",
+   "html": "What happened over four years",
+   "glance": "Samples stored at room temperature, in light and in darkness, lost almost 100% of their THC after four years."
+  },
+  "The team measured THC, CBD and CBN, a compound that forms as THC breaks down, about every 100 days. They found significant drops in THC, and rises in CBN, in the samples kept at room temperature, both in the light and in the dark. After four years, almost 100% of the THC in those samples was gone.",
+  "The researchers wrote that temperature and light acted differently. Temperature changed only the speed of the breakdown, while light changed both the speed and how the breakdown played out.",
+  {
+   "type": "h2",
+   "html": "What to do with that at home"
+  },
+  "Four years is a long time, and most stashes don't last that long. Still, the direction is clear enough to act on. Keep your flower somewhere cool and out of the light, not on a sunny windowsill or in a hot car.",
+  "An airtight jar keeps the smell in and limits how much air gets to the buds. A cabinet or drawer away from the stove and the heater is a better home than the counter. And keep it all out of reach of kids and pets.",
+  "The study measured cannabinoids, not flavor or smell, so it doesn't say how fast terpenes fade. For that, trust your nose. If a jar that used to smell loud now smells like hay, it has been sitting too long or in the wrong spot."
+ ],
+ "sources": [
+  {
+   "title": "The role of time and storage conditions on the composition of hashish and marijuana samples: A four-year study",
+   "outlet": "Forensic Science International, via PubMed",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30901710/",
+   "date": "2019-03-08"
+  }
+ ],
+ "image": {
+  "image": "images/articles/photos/storing-cannabis-flower-dark-cool-hero.webp",
+  "og": "images/articles/photos/storing-cannabis-flower-dark-cool-og.jpg",
+  "alt": "A close-up of a frosty green cannabis bud held between two fingers, with orange pistils and a warm, blurred background.",
+  "caption": "A close-up of a cannabis bud (file photo).",
+  "credit": {
+   "author": "Psychonaught",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dank_Nug_Xyren.jpg",
+   "license": "CC0 1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "width": 1600,
+  "height": 900
+ }
+}

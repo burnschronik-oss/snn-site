@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-20",
-  "title": "What You Need to Know Today",
-  "intro": "The day's biggest US cannabis news, plus culture and grow, in one line each. Sources linked.",
-  "items": [
-    {
-      "text": "One License, Three Jobs: How California's Microbusiness Became a Home for Small Craft Cannabis",
-      "url": "https://thestonerpost.com/culture/california-microbusiness-license-socal-craft/",
-      "source": "The Stoner Post",
-      "ours": "https://thestonerpost.com/culture/california-microbusiness-license-socal-craft/",
-      "tag": "Lifestyle & Culture"
-    },
-    {
-      "text": "The Five-Pack Took Over: Why California's Pre-Roll Aisle Is All Multipacks Now",
-      "url": "https://www.headset.io/blog/mitchell-laferla-igniteit-california-recap-2026",
-      "source": "Headset",
-      "ours": "https://thestonerpost.com/culture/california-preroll-multipacks-culture/",
-      "tag": "Lifestyle & Culture"
-    },
-    {
-      "text": "Snoop Dogg Hosts 'Oh Christmas Trees!', a Death Row Holiday EP, 30 Years After 'Christmas on Death Row'",
-      "url": "https://hightimes.com/culture/snoop-dogg-oh-christmas-trees-death-row/",
-      "source": "High Times",
-      "ours": "https://thestonerpost.com/news/2026/12/20/snoop-dogg-oh-christmas-trees-death-row/",
-      "tag": "Pop Culture"
-    },
-    {
-      "text": "Shortest Day, Longest Night: Winter Solstice Checks for Your Indoor Grow",
-      "url": "https://extension.umn.edu/news/winter-houseplant-tips",
-      "source": "University of Minnesota Extension",
-      "ours": "https://thestonerpost.com/grow/winter-solstice-indoor-grow-light-humidity/",
-      "tag": "Grow"
-    },
-    {
-      "text": "Rep. Troy Carter Urges DEA Chief to Reject Judge's Recommendation and Finish Rescheduling Weed",
-      "url": "https://www.marijuanamoment.net/congressman-tells-dea-head-to-reschedule-marijuana-and-reject-judges-recommendation-as-advocates-and-industry-also-weigh-in/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/20/rep-troy-carter-dea-reject-rescheduling-recommendation/",
-      "tag": "Federal"
-    },
-    {
-      "text": "Trulieve Sues the Federal Government for an $18.14 Million Tax Refund Over 280E",
-      "url": "https://themarijuanaherald.com/2026/12/trulieve-sues-federal-government-for-18-million-marijuana-tax-refund-as-irs-rules-out-retroactive-relief-for-prior-years/",
-      "source": "The Marijuana Herald",
-      "ours": "https://thestonerpost.com/news/2026/12/20/trulieve-18-million-tax-refund-lawsuit/",
-      "tag": "Business"
-    },
-    {
-      "text": "BLM Details Its Role in the Riverside County Raid That Wiped Out More Than 385,000 Illegal Cannabis Plants",
-      "url": "https://www.blm.gov/press-release/blm-assisted-op-disrupts-large-scale-illegal-cannabis-grow-operation-southern-california",
-      "source": "Bureau of Land Management",
-      "ours": "https://thestonerpost.com/news/2026/12/20/riverside-county-thermal-illegal-grow-raid/",
-      "tag": "State"
-    }
-  ]
+ "date": "2026-12-21",
+ "title": "What You Need to Know Today",
+ "intro": "The day's biggest US cannabis news, plus culture and grow, in one line each. Sources linked.",
+ "items": [
+  {
+   "text": "Grown Under Lights: Southern California's Legal Cannabis Farms Are Mostly Indoors, and Mostly in Warehouses",
+   "url": "https://www.cannabis.ca.gov/applicants/license-types/cultivation-license-types/",
+   "source": "California Department of Cannabis Control",
+   "ours": "https://thestonerpost.com/culture/socal-indoor-cannabis-cultivation-warehouse-grows/",
+   "tag": "Lifestyle & Culture"
+  },
+  {
+   "text": "Flip the Jar Over: How to Read a California Cannabis Label and Find Out Who Grew It",
+   "url": "https://www.law.cornell.edu/regulations/california/4-CCR-17403",
+   "source": "California Code of Regulations",
+   "ours": "https://thestonerpost.com/culture/california-cannabis-label-universal-symbol/",
+   "tag": "Lifestyle & Culture"
+  },
+  {
+   "text": "Belly's 'Best Budz' Puts a Crew of Cartoon Cannabis Buds in an Abandoned Grow House",
+   "url": "https://variety.com/2026/tv/news/vice-studios-wonder-studios-belly-best-budz-1236973999/",
+   "source": "Variety",
+   "ours": "https://thestonerpost.com/news/2026/12/21/belly-best-budz-animated-holiday-special/",
+   "tag": "Pop Culture"
+  },
+  {
+   "text": "Yellow Tips, Purple Stems, Brown Edges: Reading What Your Plant's Leaves Are Telling You",
+   "url": "https://extension.usu.edu/pests/ipm/notes_ag/hemp-nutrient-deficiencies",
+   "source": "Utah State University Extension",
+   "ours": "https://thestonerpost.com/grow/cannabis-nutrient-deficiency-leaf-symptoms/",
+   "tag": "Grow"
+  },
+  {
+   "text": "Don't Let Winter Kill Your Seeds: How Gene Banks Keep Seeds Alive, and What Home Growers Can Borrow",
+   "url": "https://www.ars.usda.gov/Main/docs.htm?docid=13482&page=5",
+   "source": "USDA Agricultural Research Service",
+   "ours": "https://thestonerpost.com/grow/storing-cannabis-seeds-cool-dry-dark/",
+   "tag": "Grow"
+  },
+  {
+   "text": "San Diego Dispensary Says Confusion Over the Federal Hemp Law Is Costing Licensed Shops Customers",
+   "url": "https://www.10news.com/homepage-showcase/federal-hemp-law-confuses-cannabis-customers",
+   "source": "ABC 10News San Diego",
+   "ours": "https://thestonerpost.com/news/2026/12/21/san-diego-hemp-law-confuses-cannabis-customers/",
+   "tag": "State"
+  },
+  {
+   "text": "Tennessee Commission to Recommend Pharmacy-Run Medical Marijuana With No Smokable Products",
+   "url": "https://www.marijuanamoment.net/tennessee-government-commission-recommends-lawmakers-adopt-pharmacist-led-medical-marijuana-program-without-smokable-products/",
+   "source": "Tennessee Lookout",
+   "ours": "https://thestonerpost.com/news/2026/12/21/tennessee-commission-pharmacy-medical-marijuana/",
+   "tag": "State"
+  }
+ ]
 }

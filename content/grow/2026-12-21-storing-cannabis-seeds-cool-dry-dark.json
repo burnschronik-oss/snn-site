@@ -1,0 +1,63 @@
+{
+ "title": "Don't Let Winter Kill Your Seeds: How Gene Banks Keep Seeds Alive, and What Home Growers Can Borrow",
+ "dek": "The USDA stores seeds cold, dry and sealed so they stay viable for decades. The same three ideas help a home grower keep leftover seeds good until spring.",
+ "byline": "Hunter S. Post",
+ "date": "2026-12-21",
+ "slug": "storing-cannabis-seeds-cool-dry-dark",
+ "tags": [
+  "grow tips",
+  "home grow",
+  "seeds",
+  "storage",
+  "winter"
+ ],
+ "body": [
+  "If you grew this year, there's a good chance you have a few seeds left in a packet somewhere. Maybe you're saving them for spring. Maybe a friend handed you some. Either way, where they sit between now and planting matters.",
+  "This is for adults 21 and older growing legally at home in California, where adults can grow up to six plants per residence. Check your city or county rules too.",
+  {
+   "type": "h2",
+   "html": "How the professionals do it",
+   "glance": "A USDA gene bank keeps its long-term seeds at -18°C and its working collection at 4°C and 30% relative humidity."
+  },
+  "The USDA's Agricultural Research Service runs [gene banks that store seeds for decades](https://www.ars.usda.gov/Main/docs.htm?docid=13482&page=5). The North Central Regional Plant Introduction Station describes two setups. Its original seed samples, the long-term collection, are stored at -18°C (about 0°F) in thick, resealable plastic packaging that the station describes as highly impermeable to air and moisture. The seeds are dried before they go into the freezer.",
+  "Its working collection, the seeds it hands out to requesters, is stored at 4°C (about 39°F) and 30% relative humidity. Those seeds are dried first too. The station says glass jars are used instead of plastic for small seeds that build up static.",
+  {
+   "type": "h2",
+   "html": "What to borrow for your stash of seeds"
+  },
+  "You don't need a gene bank freezer. The principles carry over: cool, dry, dark and sealed.",
+  "Dry matters as much as cold. The USDA dries seeds before storing them, and a seed that goes into a cold container damp can pick up moisture trouble. Keep seeds in an airtight container, like a small jar or a sealed bag, away from sunlight and away from spots that heat up and cool down, like a windowsill or a garage that bakes in the afternoon.",
+  "A refrigerator is closer to the gene bank's working collection than a kitchen drawer is, but only if the container is sealed, because fridges are humid and doors open a lot. If you take a cold container out, let it warm up before you open it so moisture doesn't condense on cold seeds.",
+  "Label everything with the strain and the date you got it. Unlabeled seeds all look alike by March.",
+  "Growing something new this winter, or keeping a favorite line going? Show us. The [Submit your grow form on our Grow page](https://thestonerpost.com/grow/) takes a photo and a few details, and we feature reader grows there."
+ ],
+ "sources": [
+  {
+   "title": "Storage Conditions",
+   "outlet": "USDA Agricultural Research Service, North Central Regional Plant Introduction Station",
+   "url": "https://www.ars.usda.gov/Main/docs.htm?docid=13482&page=5",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "What's legal",
+   "outlet": "California Department of Cannabis Control",
+   "url": "https://www.cannabis.ca.gov/consumers/whats-legal/",
+   "date": "2026-12-21"
+  }
+ ],
+ "image": {
+  "image": "images/articles/photos/storing-cannabis-seeds-cool-dry-dark-hero.webp",
+  "og": "images/articles/photos/storing-cannabis-seeds-cool-dry-dark-og.jpg",
+  "alt": "About a dozen small, oval cannabis seeds scattered on a plain white surface.",
+  "caption": "Cannabis seeds (file photo).",
+  "credit": {
+   "author": "Rickproser",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indica_seeds.JPG",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "width": 1600,
+  "height": 900
+ }
+}

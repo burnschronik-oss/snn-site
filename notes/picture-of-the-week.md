@@ -56,3 +56,12 @@ Checked and downloaded 2026-12-02 from the Commons thumbnail of `File:CannabisBu
 - Source: https://commons.wikimedia.org/wiki/File:Esteban_Lopez_2017-05-30_(Unsplash).jpg (originally published on Unsplash).
 - Author: Esteban Lopez. License: CC0 1.0 (checked on the Commons file page via the API, Dec. 16, 2026).
 - Shows: dried cannabis buds, close up. No people, packaging, brand or logo. Not a reader submission.
+
+---
+
+# Picture of the Week, week of 2026-12-21
+
+- File: `assets/images/picture-of-the-week-2026-12-21.webp`, 1400x1050 WebP (4:3 from the Commons file), metadata stripped by re-encode.
+- Source: https://commons.wikimedia.org/wiki/File:Bullriderr.jpg
+- Author: Psychonaught. License: Public domain, own work (checked on the Commons file page via the API, Dec. 21, 2026).
+- Shows: a frosty cannabis bud with orange pistils, close up. No people, packaging, brand or logo. Not a reader submission.

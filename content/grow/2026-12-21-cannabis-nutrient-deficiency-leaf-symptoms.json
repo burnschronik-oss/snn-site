@@ -1,0 +1,74 @@
+{
+ "title": "Yellow Tips, Purple Stems, Brown Edges: Reading What Your Plant's Leaves Are Telling You",
+ "dek": "Leaves often show the first signs that a plant isn't getting what it needs. Utah State University Extension's hemp guide describes how nitrogen, phosphorus and potassium problems look, and why a soil test beats guessing.",
+ "byline": "Hunter S. Post",
+ "date": "2026-12-21",
+ "slug": "cannabis-nutrient-deficiency-leaf-symptoms",
+ "tags": [
+  "grow tips",
+  "home grow",
+  "nutrients",
+  "indoor",
+  "plant health"
+ ],
+ "body": [
+  "A leaf turns yellow, or the edges go brown, and the first instinct is to add more food. Sometimes that's right. Sometimes the plant is getting plenty of nutrients but can't take them up, and adding more makes things worse.",
+  "This guide is for adults 21 and older growing legally at home. California allows adults 21+ to grow up to six plants per residence, and your city or county may have its own rules.",
+  {
+   "type": "h2",
+   "html": "Nitrogen: yellowing that starts on older leaves",
+   "glance": "USU says nitrogen deficiency shows as yellowing on older leaves, starting at the tips and moving inward."
+  },
+  "[Utah State University Extension's hemp nutrient guide](https://extension.usu.edu/pests/ipm/notes_ag/hemp-nutrient-deficiencies) says nitrogen drives leaf and stem growth, and plants need more of it during vegetative growth. It notes that nitrogen washes out of soil easily, so it has to be replaced regularly.",
+  "When a plant runs short, USU describes yellowing that begins on older leaves, starts at the leaf tips and moves toward the center. Severely yellowed older leaves can drop off. Too much nitrogen looks different: leaves darken starting from the lowest leaves, and stems can grow weak.",
+  {
+   "type": "h2",
+   "html": "Phosphorus: purple stems and bluish leaves",
+   "glance": "USU lists purple petioles and bluish-green leaves as phosphorus deficiency signs, often seen during flowering."
+  },
+  "Phosphorus problems, according to USU, can show up as purple petioles, the small stalks that attach leaves to the stem, and bluish-green leaves. Growth slows, and lower leaves can curl downward. USU says deficiencies tend to be common during flowering.",
+  "The cause isn't always too little phosphorus in the soil. USU says high pH, above 7, makes phosphorus unavailable to the roots, and cold soil can also prevent uptake. If your grow room or garage gets cold at night, that matters.",
+  {
+   "type": "h2",
+   "html": "Potassium: rusty-brown edges",
+   "glance": "Potassium deficiency shows as rusty-brown, dried-looking, upcurled margins and tips on young leaves, per USU."
+  },
+  "For potassium, USU describes rusty-brown, dehydrated, upcurled margins and tips on young leaves, along with rust-colored blotches that turn brown. Stems get weak. High salt levels in the soil, from excess fertilizer or sodium in the water, can make potassium unavailable, and cold soil reduces uptake too.",
+  {
+   "type": "h2",
+   "html": "Don't diagnose from one leaf"
+  },
+  "Several problems can look alike, and USU notes that too much of one nutrient can cause symptoms that look like a shortage of another. Too much phosphorus, for example, can look like iron or zinc deficiency. Pests, root problems and overwatering can change leaves too.",
+  "USU recommends soil testing and, during growth, collecting leaf tissue for nutrient testing to guide what you add. For a home grower, a cheap pH meter and a look at your feeding schedule are a good start before you reach for another bottle.",
+  "Figured out what your plant was missing? Show us how it bounced back. The [Submit your grow form on our Grow page](https://thestonerpost.com/grow/) takes a photo and a few details."
+ ],
+ "sources": [
+  {
+   "title": "Nutrient Deficiencies",
+   "outlet": "Utah State University Extension",
+   "url": "https://extension.usu.edu/pests/ipm/notes_ag/hemp-nutrient-deficiencies",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "What's legal",
+   "outlet": "California Department of Cannabis Control",
+   "url": "https://www.cannabis.ca.gov/consumers/whats-legal/",
+   "date": "2026-12-21"
+  }
+ ],
+ "image": {
+  "image": "images/articles/photos/cannabis-nutrient-deficiency-leaf-symptoms-hero.webp",
+  "og": "images/articles/photos/cannabis-nutrient-deficiency-leaf-symptoms-og.jpg",
+  "alt": "Rows of leafy green cannabis plants growing in black pots inside an indoor grow room lined with reflective material.",
+  "caption": "Cannabis plants in an indoor grow (file photo).",
+  "credit": {
+   "author": "Plantlady223",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indoor_cannabis_plants.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "width": 1600,
+  "height": 900
+ }
+}
