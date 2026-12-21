@@ -1995,15 +1995,14 @@
   {
    "article": "content/culture/2026-12-21-socal-indoor-cannabis-cultivation-warehouse-grows.json",
    "slug": "socal-indoor-cannabis-cultivation-warehouse-grows",
-   "file": "assets/images/articles/photos/socal-indoor-cannabis-cultivation-warehouse-grows-hero.webp",
-   "commonsFile": "File:LEGAL Colorado Marijuana Grow - 12160394195.jpg",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:LEGAL_Colorado_Marijuana_Grow_-_12160394195.jpg",
-   "author": "Brett Levin",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-   "originalDimensions": "4928x3264",
+   "file": "assets/images/articles/photos/socal-indoor-cannabis-cultivation-warehouse-grows-hero-v2.webp",
+   "author": "The Stoner Post",
+   "license": "Original AI-generated editorial illustration by The Stoner Post",
+   "originalDimensions": "1280x720",
+   "hostedDimensions": "1600x900",
    "checked": "2026-12-21",
-   "kind": "file photo (legal indoor grow in Colorado; not a Southern California facility)"
+   "kind": "AI-generated editorial illustration: the interior of a dark commercial indoor cannabis cultivation warehouse, rows of flowering cannabis plants on rolling grow tables lit by warm golden-amber LED bars with faint violet accents, a concrete aisle receding into haze, and a deeply shadowed steel-truss ceiling and left side. No people, brands, logos or text. Replaces the Wikimedia Commons file photo of a legal indoor grow in Colorado (Brett Levin, CC BY 2.0) after Sean asked for a custom hero picture for the lead story on Dec. 21, 2026. The old hero and og files stay in the repo, unused.",
+   "alsoUsedBy": "og: assets/images/articles/photos/socal-indoor-cannabis-cultivation-warehouse-grows-og-v2.jpg; thumb: assets/images/articles/photos/socal-indoor-cannabis-cultivation-warehouse-grows-thumb-v2.webp; homepage card: content/stories/2026-12-21-socal-indoor-cannabis-cultivation-warehouse-grows.json"
   },
   {
    "article": "content/culture/2026-12-21-california-cannabis-label-universal-symbol.json",

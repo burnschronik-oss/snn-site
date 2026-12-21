@@ -19,17 +19,10 @@
  },
  "lead": true,
  "image": {
-  "image": "images/articles/photos/socal-indoor-cannabis-cultivation-warehouse-grows-hero.webp",
-  "og": "images/articles/photos/socal-indoor-cannabis-cultivation-warehouse-grows-og.jpg",
-  "alt": "Flowering cannabis plants with dense buds and serrated leaves growing indoors under grow lights, with more plants blurred behind them.",
-  "caption": "Flowering cannabis plants in a licensed indoor grow (file photo from a legal grow in Colorado; not a Southern California facility).",
-  "credit": {
-   "author": "Brett Levin",
-   "source": "Wikimedia Commons",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:LEGAL_Colorado_Marijuana_Grow_-_12160394195.jpg",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
-  },
+  "image": "images/articles/photos/socal-indoor-cannabis-cultivation-warehouse-grows-hero-v2.webp",
+  "og": "images/articles/photos/socal-indoor-cannabis-cultivation-warehouse-grows-og-v2.jpg",
+  "alt": "Inside a dark commercial indoor cannabis cultivation warehouse: long rows of flowering cannabis plants on rolling grow tables glow under warm golden-amber LED light bars, a concrete aisle runs back into the hazy distance, and the steel-truss ceiling and left side of the room fall into deep shadow.",
+  "caption": "Original AI-generated editorial illustration by The Stoner Post.",
   "width": 1600,
   "height": 900
  },
