@@ -1,56 +1,56 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "title": "What You Need to Know Today",
  "intro": "The day's biggest US cannabis news, plus culture and grow, in one line each. Sources linked.",
  "items": [
   {
-   "text": "Grown Under Lights: Southern California's Legal Cannabis Farms Are Mostly Indoors, and Mostly in Warehouses",
-   "url": "https://www.cannabis.ca.gov/applicants/license-types/cultivation-license-types/",
+   "text": "Small Farms, Big SoCal Craft: Inside Southern California's Sun-Grown Cannabis Belt",
+   "url": "https://search.cannabis.ca.gov/",
    "source": "California Department of Cannabis Control",
-   "ours": "https://thestonerpost.com/culture/socal-indoor-cannabis-cultivation-warehouse-grows/",
+   "ours": "https://thestonerpost.com/culture/small-farms-big-socal-craft-sungrown-cannabis/",
    "tag": "Lifestyle & Culture"
   },
   {
-   "text": "Flip the Jar Over: How to Read a California Cannabis Label and Find Out Who Grew It",
-   "url": "https://www.law.cornell.edu/regulations/california/4-CCR-17403",
-   "source": "California Code of Regulations",
-   "ours": "https://thestonerpost.com/culture/california-cannabis-label-universal-symbol/",
-   "tag": "Lifestyle & Culture"
+   "text": "Where You Can Actually Smoke Legally Out in Public: A Guide to SoCal Cannabis Lounges",
+   "url": "https://www.thewoodsweho.com/",
+   "source": "California DCC & SoCal lounges",
+   "ours": "https://thestonerpost.com/culture/socal-cannabis-consumption-lounges-guide/",
+   "tag": "SoCal"
   },
   {
-   "text": "Belly's 'Best Budz' Puts a Crew of Cartoon Cannabis Buds in an Abandoned Grow House",
-   "url": "https://variety.com/2026/tv/news/vice-studios-wonder-studios-belly-best-budz-1236973999/",
+   "text": "Simulator Study: Alcohol Impairs Driving More Than Inhaled THC, While Flagging Cannabis Risks",
+   "url": "https://link.springer.com/article/10.1007/s00213-026-07202-9",
+   "source": "Psychopharmacology / NORML",
+   "ours": "https://thestonerpost.com/news/2026/12/22/psychopharmacology-study-alcohol-inhaled-cannabis-simulated-driving/",
+   "tag": "Science"
+  },
+  {
+   "text": "Hemp Advocacy Group Asks DOJ to Probe Whether Beer Giants Colluded Against THC Drinks",
+   "url": "https://www.marijuanamoment.net/cannabis-group-asks-doj-to-investigate-if-beer-giants-made-private-agreements-to-limit-competition-from-thc-drinks/",
+   "source": "Marijuana Moment",
+   "ours": "https://thestonerpost.com/news/2026/12/22/cannabis-group-doj-antitrust-beer-giants-thc-drinks/",
+   "tag": "Federal"
+  },
+  {
+   "text": "Non-Medical Marijuana Rescheduling Now Rests With DEA Chief Terrance Cole After Judge's Rejection",
+   "url": "https://www.marijuanamoment.net/marijuana-rescheduling-is-now-in-the-hands-of-a-dea-chief-who-said-his-stance-on-cannabis-is-just-say-no/",
+   "source": "Marijuana Moment",
+   "ours": "https://thestonerpost.com/news/2026/12/22/dea-administrator-terrance-cole-marijuana-rescheduling-decision/",
+   "tag": "Federal"
+  },
+  {
+   "text": "SoCal Tap Water and pH: Why Half of Indoor Home-Grow Problems Start at the Faucet",
+   "url": "https://www.mwdh2o.com/your-water/water-quality/",
+   "source": "MWD of Southern California / USU Extension",
+   "ours": "https://thestonerpost.com/grow/socal-tap-water-ph-home-grow-basics/",
+   "tag": "Grow"
+  },
+  {
+   "text": "Michael Douglas Tells Bill Maher He Paid for College Smuggling Weed in Kirk Douglas's Suitcases",
+   "url": "https://variety.com/2026/tv/news/michael-douglas-bill-maher-real-time-smuggling-marijuana-nepo-baby-1236907300/",
    "source": "Variety",
-   "ours": "https://thestonerpost.com/news/2026/12/21/belly-best-budz-animated-holiday-special/",
+   "ours": "https://thestonerpost.com/news/2026/12/22/michael-douglas-bill-maher-smuggling-marijuana-memoir/",
    "tag": "Pop Culture"
-  },
-  {
-   "text": "Yellow Tips, Purple Stems, Brown Edges: Reading What Your Plant's Leaves Are Telling You",
-   "url": "https://extension.usu.edu/pests/ipm/notes_ag/hemp-nutrient-deficiencies",
-   "source": "Utah State University Extension",
-   "ours": "https://thestonerpost.com/grow/cannabis-nutrient-deficiency-leaf-symptoms/",
-   "tag": "Grow"
-  },
-  {
-   "text": "Don't Let Winter Kill Your Seeds: How Gene Banks Keep Seeds Alive, and What Home Growers Can Borrow",
-   "url": "https://www.ars.usda.gov/Main/docs.htm?docid=13482&page=5",
-   "source": "USDA Agricultural Research Service",
-   "ours": "https://thestonerpost.com/grow/storing-cannabis-seeds-cool-dry-dark/",
-   "tag": "Grow"
-  },
-  {
-   "text": "San Diego Dispensary Says Confusion Over the Federal Hemp Law Is Costing Licensed Shops Customers",
-   "url": "https://www.10news.com/homepage-showcase/federal-hemp-law-confuses-cannabis-customers",
-   "source": "ABC 10News San Diego",
-   "ours": "https://thestonerpost.com/news/2026/12/21/san-diego-hemp-law-confuses-cannabis-customers/",
-   "tag": "State"
-  },
-  {
-   "text": "Tennessee Commission to Recommend Pharmacy-Run Medical Marijuana With No Smokable Products",
-   "url": "https://www.marijuanamoment.net/tennessee-government-commission-recommends-lawmakers-adopt-pharmacist-led-medical-marijuana-program-without-smokable-products/",
-   "source": "Tennessee Lookout",
-   "ours": "https://thestonerpost.com/news/2026/12/21/tennessee-commission-pharmacy-medical-marijuana/",
-   "tag": "State"
   }
  ]
 }

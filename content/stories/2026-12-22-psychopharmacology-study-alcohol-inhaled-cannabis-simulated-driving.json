@@ -1,0 +1,36 @@
+{
+ "slug": "psychopharmacology-study-alcohol-inhaled-cannabis-simulated-driving",
+ "position": 3,
+ "category": "Science · Driving",
+ "categoryClass": "sci",
+ "source": "Psychopharmacology / NORML",
+ "published": "Dec. 22, 2026",
+ "headline": "Simulator Study Finds Alcohol Impairs Driving More Profoundly Than Inhaled Cannabis, While Flagging Real THC Risks",
+ "dek": "University of Kentucky researchers tested oral alcohol against inhaled THC in a small lab study. Alcohol caused lane weaving, while cannabis altered braking and following distance and lowered drivers' confidence.",
+ "body": "A peer-reviewed human laboratory study published Nov. 21, 2026 in [Psychopharmacology](https://link.springer.com/article/10.1007/s00213-026-07202-9) compared the acute effects of oral alcohol and inhaled cannabis on simulated driving performance and subjective driving confidence. Researchers led by Maribeth Stafford and Shanna Babalonis at the University of Kentucky enrolled nine healthy near-daily cannabis users across five placebo-controlled sessions testing inhaled cannabis (0, 15 and 30 mg THC, plus 15 mg THC with 7.5 mg CBD) and an intoxicating dose of oral alcohol (0.8 g/kg, reduced 15% for women), tracking participants for 7.5 hours.\n\nAlcohol produced clear, measurable driving impairment, including decreased lateral lane control. Inhaled cannabis did not produce the same profound alcohol-like lane weaving, a contrast [NORML highlighted in a Dec. 3 report](https://norml.org/news/2026/12/03/study-alcohols-effects-on-simulated-driving-performance-more-profound-than-those-associated-with-cannabis/), yet the authors stressed that cannabis was not without risk: THC decreased brake force and altered headway distance during obstacle navigation, every active cannabis dose reduced participants' willingness to drive a real vehicle, and the 30 mg THC dose increased self-reported impairment and sedation. Driving under the influence of cannabis or alcohol remains illegal and unsafe; never get behind the wheel after consuming.",
+ "link": {
+  "href": "https://link.springer.com/article/10.1007/s00213-026-07202-9",
+  "label": "Read the Psychopharmacology paper →"
+ },
+ "also": {
+  "href": "https://norml.org/news/2026/12/03/study-alcohols-effects-on-simulated-driving-performance-more-profound-than-those-associated-with-cannabis/",
+  "label": "NORML summary",
+  "prefix": "also:"
+ },
+ "image": {
+  "image": "images/articles/photos/psychopharmacology-study-alcohol-inhaled-cannabis-simulated-driving-hero.webp",
+  "og": "images/articles/photos/psychopharmacology-study-alcohol-inhaled-cannabis-simulated-driving-og.jpg",
+  "alt": "A driver's-seat view of a car steering wheel and illuminated speedometer gauges inside a vehicle.",
+  "caption": "File photo of a vehicle steering wheel and instrument cluster (not from the University of Kentucky driving simulator).",
+  "width": 1600,
+  "height": 900,
+  "credit": {
+   "author": "Kskhh",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Toyota_Land_Cruiser_V8_Speedometer.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ },
+ "date": "2026-12-22"
+}

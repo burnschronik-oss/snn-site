@@ -1,0 +1,72 @@
+{
+ "title": "SoCal Tap Water and pH: Why Half of Indoor Home-Grow Problems Start at the Faucet",
+ "dek": "Southern California municipal water often comes out of the tap alkaline and mineral-heavy. Checking your pH and knowing whether your water district uses chloramine saves a lot of guesswork.",
+ "byline": "Hunter S. Post",
+ "date": "2026-12-22",
+ "slug": "socal-tap-water-ph-home-grow-basics",
+ "tags": [
+  "grow tips",
+  "home grow",
+  "water",
+  "ph",
+  "socal",
+  "indoor"
+ ],
+ "body": [
+  "Home growers love to blame bottled nutrients when leaves start spotting or curling. In Southern California, the real culprit is often coming straight out of the kitchen sink. Much of the region's tap water blends Colorado River water with local groundwater, leaving it hard, alkaline and treated with disinfectants that living soil microbes dislike.",
+  "This guide is for adults 21 and older growing legally at home. California allows adults 21+ to grow up to six plants per residence in a locked space that is not visible from a public place, and local cities or counties may add their own rules.",
+  {
+   "type": "h2",
+   "html": "Why pH locks out nutrients even when they are in the pot",
+   "glance": "Soil grows absorb nutrients best around pH 6.0 to 7.0, while coco coir and hydro need 5.5 to 6.5; SoCal tap water often runs higher."
+  },
+  "Cannabis roots can only pull up minerals like calcium, magnesium, iron and phosphorus within a narrow acidity window. [Utah State University Extension's hemp fertility guide](https://extension.usu.edu/pests/ipm/notes_ag/hemp-nutrient-deficiencies) notes that nutrient availability drops sharply when root-zone pH drifts outside its target range. In potting soil, most home growers aim for a water and nutrient solution pH between 6.0 and 7.0 (sweet spot near 6.3 to 6.5). In coco coir or hydroponics, the window drops lower, roughly 5.5 to 6.5.",
+  "Municipal tap water across Riverside, San Diego and Los Angeles counties regularly tests between pH 7.5 and 8.3 out of the faucet. Pour that straight into a five-gallon fabric pot for six weeks and your soil buffer eventually gives up, triggering yellow interveinal streaks that look just like a deficiency even when the pot is full of fertilizer.",
+  {
+   "type": "h2",
+   "html": "Chlorine vs. chloramine in Southern California water",
+   "glance": "Leaving a bucket out overnight evaporates chlorine, but it will not remove chloramine used by many SoCal water agencies."
+  },
+  "Old grow-forum advice says to leave a five-gallon bucket of tap water sitting open for 24 hours so chlorine bubbles off. That still works for plain chlorine, but the [Metropolitan Water District of Southern California](https://www.mwdh2o.com/your-water/water-quality/) uses chloramine as its primary disinfectant across huge stretches of SoCal. Chloramine does not evaporate on a kitchen counter.",
+  "If you are running organic living soil with compost teas or dry amendments, chloramine can knock back beneficial soil microbes. An inexpensive RV-style catalytic carbon hose filter, a small batch of vitamin C (ascorbic acid) powder, or a countertop reverse-osmosis filter handles chloramine cleanly without wrecking your budget.",
+  {
+   "type": "h2",
+   "html": "A simple three-step watering routine",
+   "glance": "Mix nutrients first, test and adjust pH last, and check runoff once a week so salt buildup never sneaks up on you."
+  },
+  {
+   "type": "ul",
+   "html": "<li><strong>Mix your feed before checking pH:</strong> Liquid nutrients shift water pH on their own, so always test after everything is stirred in.</li><li><strong>Calibrate your pen once a month:</strong> Cheap yellow pH pens drift fast. Keep 4.0 and 7.0 calibration packets on hand, or keep liquid pH test drops as a foolproof backup.</li><li><strong>Check runoff occasionally:</strong> Once a week, water until 10% to 15% drains into the saucer and test that runoff. If it reads much lower or higher than what you poured in, flush gently with properly pH-balanced plain water before feeding again.</li>"
+  },
+  "Got a six-plant tent or patio setup humming along this winter? Send a photo and a quick note through the [Submit Your Grow form on our Grow page](/grow/) and we may feature your setup."
+ ],
+ "sources": [
+  {
+   "label": "Utah State University Extension: Hemp Nutrient Deficiencies",
+   "href": "https://extension.usu.edu/pests/ipm/notes_ag/hemp-nutrient-deficiencies"
+  },
+  {
+   "label": "Metropolitan Water District of Southern California: Water Quality",
+   "href": "https://www.mwdh2o.com/your-water/water-quality/"
+  },
+  {
+   "label": "California Department of Cannabis Control: Growing Cannabis at Home",
+   "href": "https://cannabis.ca.gov/consumers/whats-legal/"
+  }
+ ],
+ "image": {
+  "image": "images/articles/photos/socal-tap-water-ph-home-grow-basics-hero.webp",
+  "og": "images/articles/photos/socal-tap-water-ph-home-grow-basics-og.jpg",
+  "alt": "A hand dipping a red digital pH meter probe into a white bucket of water, displaying a reading of 4.96 on the screen.",
+  "caption": "Testing water pH with a handheld digital meter (file photo).",
+  "width": 1600,
+  "height": 900,
+  "credit": {
+   "author": "Ildar Sagdejev",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009-03-30_Red_pH_meter_reads_4.96.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ }
+}
