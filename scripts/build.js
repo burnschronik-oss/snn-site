@@ -4235,9 +4235,12 @@ function renderGiveaway(prefix) {
       ${GIVEAWAY_KIT_SIGNUP}
       <p class="signup-note">Enter your state on the form. By entering you confirm you are 21 or older and a legal resident of an eligible state. Check the email Kit sends you to confirm. Optional: add your X handle to claim the Reply Bonus. See <a href="${rules}">Official Rules, Section 5A</a>. <a href="${privacy}">See our Privacy page.</a></p>
     </aside>
-    <h2>Optional bonus entries on X</h2>
-    <p>Follow @TheStonerPost on X and repost the official giveaway post during the entry period for one extra entry. The bonus is optional, one per person, and we check it by hand. It is not needed to enter or win. Other than the Reply Bonus, likes and tags on X earn nothing. Nothing on Instagram or Facebook earns entries.</p>
-    <p>Reply Bonus: follow @TheStonerPost on X, like the pinned giveaway post, then reply with the exact words “The Stoner Post rules! #giveaway” and tag three friends who are 21 or older. Already entered? It counts. Entered by email? You can claim it with one free email, no X account needed.</p>
+    <h2>Optional bonus entries (up to 2 extra entries; max 3 total per person)</h2>
+    <ul class="giveaway-bonus">
+      <li><strong>Social Bonus (+1 entry, limit 1 per person):</strong> After entering free above (or by email), do <strong>one</strong> of these during the entry period: (1) on X, follow @TheStonerPost, like, and repost (one repost only) any official giveaway post(s) designated by Sponsor (bonus entries already earned on our Dec. 15 X post still count even after it is unpinned); or (2) email <a href="mailto:tips@thestonerpost.com?subject=Christmas%20Giveaway%20Social%20Bonus">tips@thestonerpost.com</a> with the subject “Christmas Giveaway Social Bonus” (no social account needed). Nothing on Instagram or Facebook earns entries.</li>
+      <li><strong>Reply Bonus (+1 entry, limit 1 per person):</strong> Follow @TheStonerPost on X, like an official giveaway post designated by Sponsor, and reply with “The Stoner Post rules! #giveaway” tagging three friends 21+, or claim the same bonus with one free email to <a href="mailto:tips@thestonerpost.com?subject=Christmas%20Giveaway%20Bonus">tips@thestonerpost.com</a> (no X account needed). Any eligible entrant can use the email method.</li>
+      <li>Both bonuses are optional, checked by hand, and not needed to enter or win. Read the Official Rules for full terms.</li>
+    </ul>
     <p><a href="${rules}">Read the Official Rules</a> for the drawing, winner notice, shipping and the full entry terms.</p>
     <p class="fineprint">Sponsor: BurnsChronik Studios, Temecula, California, publisher of The Stoner Post. Not sponsored, endorsed or administered by X, Instagram, Meta or Kit. Official Rules apply.</p>
   </main>`;
