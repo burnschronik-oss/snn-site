@@ -1,0 +1,133 @@
+{
+  "title": "Reschedule vs. Deschedule: What Schedule III Actually Changes, and What Stays Illegal",
+  "dek": "Moving marijuana from Schedule I to Schedule III does not legalize weed, does not let recreational shops deduct taxes, and does not open interstate commerce. Here is the plain-English breakdown of rescheduling versus full descheduling.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-23",
+  "slug": "reschedule-vs-deschedule-federal-marijuana-law-explained",
+  "category": "Federal law · Policy",
+  "categoryClass": "fed",
+  "tags": [
+    "federal law",
+    "rescheduling",
+    "descheduling",
+    "schedule iii",
+    "280e",
+    "dea",
+    "policy"
+  ],
+  "accentPhrase": "Actually Changes",
+  "image": {
+    "image": "images/articles/photos/reschedule-vs-deschedule-federal-marijuana-law-explained-hero.webp",
+    "og": "images/articles/photos/reschedule-vs-deschedule-federal-marijuana-law-explained-og.jpg",
+    "alt": "Exterior view of the Drug Enforcement Administration headquarters complex at 700 Army Navy Drive in Arlington, Virginia.",
+    "caption": "Drug Enforcement Administration headquarters complex in Arlington, Virginia. Photo by Thomson200, CC0 via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900,
+    "credit": {
+      "author": "Thomson200",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:700_Army_Navy_Drive_April_2019.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/reschedule-deschedule-gavel.png",
+      "alt": "A wooden courtroom gavel cut out on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "Photo by Santeri Viinamäki (CC BY-SA 4.0) via Wikimedia Commons"
+    }
+  ],
+  "statCallout": {
+    "number": "280E",
+    "label": "IRS tax penalty lifted only for Schedule III sales",
+    "afterParagraph": 3
+  },
+  "pullQuote": {
+    "text": "Schedule III moves marijuana down two rungs on the federal ladder, while leaving the ladder bolted to the wall.",
+    "kicker": "The Stoner Post · Federal Law",
+    "afterParagraph": 5
+  },
+  "body": [
+    "Quick answer up top: rescheduling marijuana to Schedule III does not legalize weed federally. It moves cannabis to a lower rung of the Controlled Substances Act, unlocks IRS Section 280E tax deductions for qualifying medical businesses, and keeps recreational weed federally illegal. Descheduling removes marijuana from the Controlled Substances Act completely, the way alcohol and tobacco sit outside it, and only Congress can do that.",
+    "Right now, federal weed law is split down the middle in a way only Washington could invent. Since April 28, 2026, [Attorney General Order No. 6754-2026 (91 FR 22714)](https://www.federalregister.gov/documents/2026/04/28/2026-08176/schedules-of-controlled-substances-rescheduling-of-food-and-drug-administration-approved-products) placed FDA-approved marijuana products and marijuana handled under a state medical license into Schedule III, while leaving adult-use marijuana in Schedule I. On Dec. 18, DEA Chief Administrative Law Judge Derek Julius recommended keeping non-medical marijuana in Schedule I, sending the final administrative decision to [DEA Administrator Terrance Cole](https://thestonerpost.com/news/2026/12/22/dea-administrator-terrance-cole-marijuana-rescheduling-decision/). Meanwhile, advocacy groups like [@DescheduleEarth](https://x.com/DescheduleEarth/status/2135202382015582618) and [NORML](https://norml.org/blog/2026/12/18/dea-judge-rejects-hhs-recommendation-to-reclassify-botanical-cannabis-to-schedule-iii/) keep pointing out that rescheduling leaves prohibition intact. Here is how Schedule III and full descheduling actually stack up across eight real-world questions.",
+    {
+      "type": "h2",
+      "html": "1. Federal legality and state-legal dispensaries",
+      "glance": "Schedule III still requires DEA registration and excludes adult-use shops; descheduling removes cannabis from the CSA entirely."
+    },
+    "Under [21 U.S.C. § 812](https://www.law.cornell.edu/uscode/text/21/812), Schedule I means Congress or the DEA considers a substance to have no currently accepted medical use. Schedule III recognizes accepted medical use and lower abuse potential than Schedules I and II, putting medical marijuana in the same legal neighborhood as Tylenol with codeine and ketamine. It is still a controlled substance. Under [91 FR 22714](https://www.federalregister.gov/documents/full_text/text/2026/04/28/2026-08176.txt), only businesses registered with the DEA may lawfully manufacture, distribute or dispense Schedule III marijuana, and those registrations explicitly \"do not authorize\" non-medical sales. As the [California Department of Cannabis Control reported on Dec. 22](https://mailchi.mp/cannabis/federalreschedulingupdate12222026), DEA headquarters has told California it will not approve any state medical applicants until California addresses how it separates medical from adult-use operations and its written recommendation rules.",
+    "Full descheduling erases marijuana from the CSA schedules altogether. Bills like the [MORE Act (H.R. 5068)](https://www.congress.gov/bill/119th-congress/house-bill/5068), currently parked in a House subcommittee, would remove cannabis from federal scheduling, regulate it more like alcohol with a federal excise tax, and stop treating state-licensed retail sales as federal drug trafficking. States would still set their own licenses, age limits and local bans.",
+    "Schedule III moves marijuana down two rungs on the federal ladder, while leaving the ladder bolted to the wall.",
+    {
+      "type": "h2",
+      "html": "2. IRS Section 280E taxes and banking",
+      "glance": "Section 280E ends for Schedule III medical sales, but dual-use stores still cannot deduct adult-use costs, and SAFE Banking is stalled."
+    },
+    "Money is where Schedule III makes its biggest dent. [26 U.S.C. § 280E](https://www.law.cornell.edu/uscode/text/26/280E), written in 1982, blocks businesses from deducting ordinary operating expenses like rent and payroll if they traffic in Schedule I or II controlled substances. Because 280E stops at Schedule II, the [Congressional Research Service (IF12715, June 16, 2026)](https://www.congress.gov/crs-product/IF12715) notes that Section 280E no longer applies to products moved to Schedule III. Catch: businesses selling both medical and recreational weed still cannot deduct the costs of selling recreational marijuana, and the IRS ties its relief to completed DEA registration. Full descheduling would kill 280E for every legal cannabis business in one stroke.",
+    "Banking follows the same split. On Dec. 10, 2026, [FinCEN Guidance FIN-2026-G001](https://www.fincen.gov/sites/default/files/100/FinCEN-Guidance-FIN-2026-G001.pdf) and an accompanying [Statement of Enforcement Policy](https://www.fincen.gov/sites/default/files/100/Statement-of-Enforcement-FinCEN.pdf) pledged three years of no supervisory or civil enforcement against banks serving DEA-registered medical or FDA-approved marijuana businesses, saying banks do not have to file a Suspicious Activity Report solely for that activity. Adult-use dispensaries are left out in the cold, and the [SAFE Banking Act of 2026 (S. 4942](https://www.congress.gov/bill/119th-congress/senate-bill/4942/all-info) and [H.R. 9471)](https://www.congress.gov/bill/119th-congress/house-bill/9471/all-info) is still collecting dust in committee. Descheduling would remove the underlying CSA violation that makes banks nervous in the first place.",
+    {
+      "type": "h2",
+      "html": "3. Interstate commerce and FDA / pharma rules",
+      "glance": "Schedule III stays inside DEA's closed system and keeps FDA authority intact; descheduling removes the CSA barrier to interstate trade."
+    },
+    "Do not expect California craft jars to ship legally to New York under Schedule III. Schedule III drugs move inside the DEA's closed distribution system, and international imports or exports require permits under the Single Convention (as detailed in [91 FR 22714](https://www.federalregister.gov/documents/full_text/text/2026/04/28/2026-08176.txt)). Even state bills trying to open medical trade, like Utah's newly filed HB 143, still have to reckon with federal limits. Descheduling would lift the CSA's ban on crossing state lines, though Congress could still attach federal rules and individual states could restrict imports.",
+    "On the regulatory side, Schedule III drugs normally require a prescription. For state medical programs, [91 FR 22714](https://www.federalregister.gov/documents/full_text/text/2026/04/28/2026-08176.txt) lets DEA accept state-authorized medical marijuana certifications as long as they list the patient's name and address, are dated and signed the day of issuance and name the practitioner. Meanwhile, the [Congressional Research Service (LSB11105)](https://www.congress.gov/crs_external_products/LSB/PDF/LSB11105/LSB11105.2.pdf) emphasizes that the FDA still regulates cannabis foods, drugs and supplements under the Federal Food, Drug, and Cosmetic Act under either Schedule III or descheduling, unless Congress rewrites FDA authority too.",
+    {
+      "type": "h2",
+      "html": "4. Criminal penalties and everyday consumers",
+      "glance": "Marijuana-specific federal penalties, simple possession charges and gun, job and immigration consequences stay largely intact."
+    },
+    "Here is the part most people miss when they see a Schedule III headline: for an ordinary adult smoking a joint, almost nothing changes. As [CRS IF12715](https://www.congress.gov/crs-product/IF12715) explains, many federal Controlled Substances Act penalties for marijuana are written specifically for marijuana by weight, not tied to its schedule number, so quantity-based mandatory minimums do not budge. Only schedule-specific rules, such as the Schedule I advertising ban under 21 U.S.C. § 843(c), drop away for Schedule III products.",
+    "Simple federal possession of unauthorized marijuana still carries up to one year in prison and/or a minimum $1,000 fine, and CRS notes that collateral consequences covering federal jobs, public housing, gun purchases and immigration \"remain the same\" for unlawful use. Even if DEA Chief Cole overruled Judge Julius and moved all marijuana to Schedule III, [CRS LSB11105](https://www.congress.gov/crs_external_products/LSB/PDF/LSB11105/LSB11105.2.pdf) confirms recreational manufacture, distribution and possession would stay federally illegal. Only an act of Congress descheduling cannabis, like the MORE Act's elimination of federal possession penalties and expungement framework, actually ends federal prohibition for everyday consumers. Until Congress stops admiring the problem in subcommittee hearings, Schedule III is tax paperwork for qualifying medical shops, not legalization."
+  ],
+  "sources": [
+    {
+      "label": "21 U.S.C. § 812: Schedules of Controlled Substances",
+      "href": "https://www.law.cornell.edu/uscode/text/21/812"
+    },
+    {
+      "label": "26 U.S.C. § 280E: Expenditures in connection with the illegal sale of drugs",
+      "href": "https://www.law.cornell.edu/uscode/text/26/280E"
+    },
+    {
+      "label": "Federal Register 91 FR 22714 (Apr. 28, 2026): Schedule III Final Order",
+      "href": "https://www.federalregister.gov/documents/2026/04/28/2026-08176/schedules-of-controlled-substances-rescheduling-of-food-and-drug-administration-approved-products"
+    },
+    {
+      "label": "CRS IF12715 (June 16, 2026): Rescheduling Medical Marijuana: Criminal & Collateral Consequences",
+      "href": "https://www.congress.gov/crs-product/IF12715"
+    },
+    {
+      "label": "CRS LSB11105 (May 1, 2024): Legal Consequences of Rescheduling Marijuana",
+      "href": "https://www.congress.gov/crs_external_products/LSB/PDF/LSB11105/LSB11105.2.pdf"
+    },
+    {
+      "label": "FinCEN Guidance FIN-2026-G001 (Dec. 10, 2026)",
+      "href": "https://www.fincen.gov/sites/default/files/100/FinCEN-Guidance-FIN-2026-G001.pdf"
+    },
+    {
+      "label": "FinCEN Statement of Enforcement Policy (Dec. 10, 2026)",
+      "href": "https://www.fincen.gov/sites/default/files/100/Statement-of-Enforcement-FinCEN.pdf"
+    },
+    {
+      "label": "Congress.gov: SAFE Banking Act of 2026 (S. 4942)",
+      "href": "https://www.congress.gov/bill/119th-congress/senate-bill/4942/all-info"
+    },
+    {
+      "label": "Congress.gov: MORE Act (H.R. 5068)",
+      "href": "https://www.congress.gov/bill/119th-congress/house-bill/5068"
+    },
+    {
+      "label": "California DCC Federal Rescheduling Update (Dec. 22, 2026)",
+      "href": "https://mailchi.mp/cannabis/federalreschedulingupdate12222026"
+    },
+    {
+      "label": "NORML Statement on DEA Judge Ruling (Dec. 18, 2026)",
+      "href": "https://norml.org/blog/2026/12/18/dea-judge-rejects-hhs-recommendation-to-reclassify-botanical-cannabis-to-schedule-iii/"
+    }
+  ]
+}

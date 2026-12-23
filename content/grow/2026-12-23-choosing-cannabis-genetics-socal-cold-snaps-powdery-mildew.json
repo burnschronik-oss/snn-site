@@ -1,0 +1,72 @@
+{
+  "title": "Picking Genetics for a SoCal Winter-to-Spring Grow: Cold Snaps and Powdery Mildew Resistance",
+  "dek": "Before you pop seeds for early 2027, university hemp trials show why cultivar choice matters as much as sprays: mature plants shrug off light frost down to 29°F while seedlings fold fast, and genetic resistance is the strongest defense against powdery mildew.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-23",
+  "slug": "choosing-cannabis-genetics-socal-cold-snaps-powdery-mildew",
+  "tags": [
+    "grow tips",
+    "genetics",
+    "powdery mildew",
+    "cold snaps",
+    "socal",
+    "home grow"
+  ],
+  "accentPhrase": "Cold Snaps",
+  "image": {
+    "image": "images/articles/photos/choosing-cannabis-genetics-socal-cold-snaps-powdery-mildew-hero.webp",
+    "og": "images/articles/photos/choosing-cannabis-genetics-socal-cold-snaps-powdery-mildew-og.jpg",
+    "alt": "Close-up of a green flowering Cannabis sativa plant outdoors.",
+    "caption": "Flowering Cannabis sativa plant. Photo by Skalle-Per Hedenhös, CC BY-SA 4.0 via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900,
+    "credit": {
+      "author": "Skalle-Per Hedenhös",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampa_Cannabis_sativa_L.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "statCallout": {
+    "number": "29–32°F",
+    "label": "Light-frost range mature outdoor cannabis tolerates",
+    "afterParagraph": 2
+  },
+  "body": [
+    "Southern California spoils outdoor growers until a clear January night drops inland valleys like Temecula, Murrieta or the High Desert right down to freezing, or a damp coastal marine layer turns a dense canopy white with powdery mildew. Before you pick what to run next under [California's six-plant adult home-grow allowance](https://www.cannabis.ca.gov/consumers/whats-legal/), university extension research points to a simpler edge than buying another bottle of spray: pick genetics suited to the stress your yard or tent actually gets.",
+    "We covered [how to spot and manage powdery mildew](/grow/powdery-mildew-indoor-cannabis-winter-grow/) last week and [prepping outdoor beds for spring](/grow/spring-outdoor-grow-starts-in-december/) earlier in December. Choosing the right cultivar before germination is the upstream half of both jobs.",
+    {
+      "type": "h2",
+      "html": "What cold nights actually do to cannabis plants",
+      "glance": "Mature plants survive 29–32°F, take damage at 25–28°F and fail below 24°F, while young spring seedlings die in a single frost."
+    },
+    "Cannabis handles cool autumn air better than most first-time growers expect, as long as the plant is already mature. According to [University of Vermont Extension's cold-temperature guide](https://blog.uvm.edu/outcropn/2019/10/22/hemp-and-cold-temperatures/), mature hemp plants tolerate light frost in the 29°F to 32°F range. Drop into a moderate freeze of 25°F to 28°F and foliage starts taking visible damage; at 24°F and colder, heavy freeze damage sets in. In UVM's 2018 uncovered cold-tolerance trial, mature plants hit a low of 27.8°F with no apparent drop in total potential cannabinoid output.",
+    "Notice the two big caveats for Southern California growers. First, UVM emphasizes that young spring seedlings have none of that toughness and are killed outright by frost, so rushing tender starts outdoors in February before inland cold snaps finish is asking for empty pots. Second, cold nights trigger purple or red anthocyanin pigments in some cultivars and not others: [Purdue University's Pest & Crop newsletter](https://extension.entm.purdue.edu/newsletters/pestandcrop/article/frost-and-hemp-should-growers-worry/) documented cultivars reacting completely differently to the same cold snap, with one turning deep purple while another stayed green, without necessarily harming resin production.",
+    {
+      "type": "h2",
+      "html": "Why genetic resistance beats chasing powdery mildew later",
+      "glance": "Cornell's screening of 105 USDA germplasm accessions shows wide genetic variation in resistance to powdery mildew."
+    },
+    "For indoor tents and humid coastal patios, powdery mildew (*Golovinomyces ambrosiae*) is the bigger headache. A September 2024 [Cornell University Hemp fact sheet](https://bpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/a/7491/files/2024/09/LVignale-PM-Fact-Sheet-2024_09_08.pdf) calls powdery mildew one of the most prevalent diseases in indoor cultivation and states bluntly that one of the most effective control methods is using genetically resistant cultivars. Screening 105 accessions from the USDA Germplasm Repository, Cornell researchers found a wide range of susceptibility across *Cannabis sativa* genetics, pointing to specific markers including Powdery Mildew Locus 1 (CsPM1) and the susceptibility gene Mildew Locus O 1 (CsMLO1).",
+    "For home growers, the practical lesson is straightforward: when you ask a licensed California nursery or fellow local grower about clones or seeds for a coastal patio or cool garage tent, ask about mold resistance, internode spacing and bud density before you ask about THC numbers. Open, airy flower structure dries faster after morning dew than rock-hard golf-ball colas, and resistant lines save you weeks of spraying. Growing something tough this winter? Share a photo and your cultivar notes through our [Submit Your Grow form](/grow/#submit-your-grow)."
+  ],
+  "sources": [
+    {
+      "label": "Cornell Hemp Fact Sheet: Screening for Resistance to Hemp Powdery Mildew (Sept. 2024)",
+      "href": "https://bpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/a/7491/files/2024/09/LVignale-PM-Fact-Sheet-2024_09_08.pdf"
+    },
+    {
+      "label": "UVM Extension: Hemp and Cold Temperatures (Oct. 22, 2019)",
+      "href": "https://blog.uvm.edu/outcropn/2019/10/22/hemp-and-cold-temperatures/"
+    },
+    {
+      "label": "Purdue Pest & Crop: Frost and Hemp, Should Growers Worry? (Oct. 9, 2020)",
+      "href": "https://extension.entm.purdue.edu/newsletters/pestandcrop/article/frost-and-hemp-should-growers-worry/"
+    },
+    {
+      "label": "California DCC: What's Legal (Home Cultivation Rules)",
+      "href": "https://www.cannabis.ca.gov/consumers/whats-legal/"
+    }
+  ]
+}

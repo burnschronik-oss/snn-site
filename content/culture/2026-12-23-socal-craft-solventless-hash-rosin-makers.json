@@ -1,0 +1,130 @@
+{
+  "title": "Ice, Water and Pressure: Inside Southern California's Craft Solventless Hash and Rosin Scene",
+  "dek": "California's public license rolls show 122 of the state's 225 active Type 6 non-volatile manufacturing permits sit in Southern California, with 85 in Los Angeles County alone, as rosin climbs to 41% of statewide concentrate sales.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-23",
+  "slug": "socal-craft-solventless-hash-rosin-makers",
+  "category": "Lifestyle & Culture · Craft Cannabis",
+  "categoryClass": "life",
+  "tags": [
+    "craft cannabis",
+    "socal",
+    "rosin",
+    "solventless",
+    "hash",
+    "los angeles",
+    "california"
+  ],
+  "accentPhrase": "Solventless Hash",
+  "image": {
+    "image": "images/articles/photos/socal-craft-solventless-hash-rosin-makers-hero.webp",
+    "og": "images/articles/photos/socal-craft-solventless-hash-rosin-makers-og.jpg",
+    "alt": "Macro close-up photograph of golden-brown cannabis hashish showing dense pressed resin trichomes.",
+    "caption": "File photo of pressed cannabis hashish. Photo by Määsk, public domain via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900,
+    "credit": {
+      "author": "Määsk",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haschich_Macrophoto.jpg",
+      "license": "Public domain"
+    }
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/socal-solventless-bubble-hash.png",
+      "alt": "Close-up cutout of a pressed ice-water bubble hash piece on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "File photo by Syd Storm (CC0) via Wikimedia Commons"
+    }
+  ],
+  "statCallout": {
+    "number": "54%",
+    "label": "SoCal's share of California's active Type 6 licenses",
+    "afterParagraph": 3
+  },
+  "pullQuote": {
+    "text": "You cannot hide bad flower inside ice water and a pair of heated plates.",
+    "kicker": "The Stoner Post · Craft Cannabis",
+    "afterParagraph": 6
+  },
+  "body": [
+    "Spend ten minutes at a Southern California dispensary counter and you will hear two words repeated like a mantra: live rosin. While hydrocarbon extracts built the first decade of California's legal concentrate shelf, the energy in small-batch extraction has shifted hard toward rooms stocked with ice, filtered water, micron mesh bags and hydraulic rosin presses. No butane, no propane and no closed-loop hydrocarbon columns.",
+    "Much of California's legacy hash lore belongs to the North Coast, where mountain farms in Humboldt and Trinity counties turned ice-water washing into an art form long before legal licensing existed. Pull the state's current manufacturing rolls, though, and the center of gravity for licensed non-volatile extraction sits squarely in Southern California. In the [California Department of Cannabis Control public license database](https://search.cannabis.ca.gov/), refreshed Dec. 22, 2026, eight Southern California counties hold 122 of the state's 225 active Type 6 licenses, or 54.2% of the entire state.",
+    {
+      "type": "h2",
+      "html": "Where California's Type 6 manufacturing licenses actually sit",
+      "glance": "Southern California holds 122 of California's 225 active Type 6 licenses, led by 85 in Los Angeles County."
+    },
+    "Under [DCC manufacturing license rules](https://www.cannabis.ca.gov/applicants/license-types/manufacturing-license-types/), Type 6 covers non-volatile solvent extraction as well as mechanical extraction, which the agency defines as using pressure, heat or cold rather than chemicals, citing rosin presses and dry ice as textbook examples. Because Type 6 also covers ethanol and carbon dioxide extraction, not every Type 6 licensee is a solventless shop. Still, if you want to press rosin legally at commercial scale in California, Type 6 (or a microbusiness permit with a Level 1 manufacturing activity) is the ticket.",
+    "Statewide, the Dec. 22 DCC dataset counts 434 active manufacturing licenses across all types (Types 6, 7, N, P and S), and 228 of them (52.5%) are in Southern California's eight counties. Compare Type 6 with Type 7, the volatile-solvent permit required for butane and propane extraction: California lists 110 active Type 7 licenses statewide, and 45 of them sit in Southern California. Type 6 outnumbers Type 7 more than two to one statewide, and nearly three to one in SoCal.",
+    {
+      "type": "ul",
+      "html": "<li><strong>Los Angeles County:</strong> 85 active Type 6 licenses, more than two-thirds of Southern California's total and over a third of the state.</li><li><strong>Orange County:</strong> 11 active Type 6 licenses.</li><li><strong>San Diego County:</strong> 9 active Type 6 licenses.</li><li><strong>San Bernardino County:</strong> 6 active Type 6 licenses.</li><li><strong>Riverside County:</strong> 5 active Type 6 licenses.</li><li><strong>Santa Barbara County:</strong> 5 active Type 6 licenses.</li><li><strong>San Luis Obispo County:</strong> 1 active Type 6 license (18 Type 6 records statewide list county as Data Not Available and are excluded from county totals).</li><li><strong>SoCal microbusinesses:</strong> 151 active Type 12 microbusiness licenses across the eight counties, with 125 of them listing a manufacturing activity.</li>"
+    },
+    "You cannot hide bad flower inside ice water and a pair of heated plates. When a solventless maker washes fresh-frozen buds, the water only knocks off intact trichome heads, and the press only squeezes out what the plant actually produced. That unforgiving math explains why so many SoCal hash rooms cluster right beside the indoor warehouse grows we counted in Los Angeles County earlier this week, and why small farms up in Santa Barbara and Northern California ship fresh-frozen harvests straight into Los Angeles wash labs.",
+    {
+      "type": "h2",
+      "html": "Rosin is carrying California's concentrate shelf",
+      "glance": "Headset's November 2026 data puts rosin at 41% of California concentrate sales, up 9.8% year over year."
+    },
+    "The retail numbers back up what budtenders have been seeing in the fridge all year. According to [Headset's California market snapshot](https://www.headset.io/markets/california) for November 2026 (dated Dec. 3, 2026), statewide legal cannabis sales totaled $315.5 million, down 2.1% year over year. Concentrates bucked that slump, rising 3.0% year over year to $15.69 million for the month.",
+    "Rosin did the heavy lifting. Headset reports that rosin accounted for roughly 41% of California concentrate sales in November, pulling in $6.39 million, up 9.8% from a year earlier, at an average item price of $30.28. Live resin brought in $4.32 million, down 1.7%, at an average price of $14.74. Traditional hash remained a smaller niche at $0.49 million, though it jumped 20.0% year over year with an average price of $18.92. Those are statewide California figures rather than a SoCal-only breakout, and they show consumers willing to pay roughly double the price of live resin for cold-cured jars.",
+    "Headset's top three concentrate brands in California for November illustrate that price ladder: Raw Garden led volume at $1.93 million (average $16.73), STIIIZY posted $1.20 million (average $13.54), and solventless flagship 710 Labs generated $1.27 million at an average item price of $45.65.",
+    {
+      "type": "h2",
+      "html": "Inside Southern California's solventless shops and hash culture",
+      "glance": "Torrance and Los Angeles anchor a scene spanning single-farm Black Label runs, four-tier live rosin lines and blind tasting events."
+    },
+    "Look past the statewide leaderboard and Southern California's own solventless bench runs deep. In Torrance, [Rosin Tech Labs](https://rosintechlabs.com/) traces its roots back to 2015, when the crew started out showing heads how to press their own hash before building out its own commercial wash and press floor. On its [process page](https://rosintechlabs.com/process), the company describes washing fresh-frozen flower in ice water, pressing at manual stations with zero solvents at any stage, cold-curing in airtight jars and hand-rolling hash holes on site in Torrance. Its Black Label line focuses on single-farm, limited runs that mostly come in under 1,000 grams. In the DCC database, distributor license C11-0001694-LIC is registered under DBA Rosin Tech Labs to legal entity Calmeds Farmers Union in Los Angeles (active through June 28, 2027), and that same legal entity holds active Los Angeles County Type 6 license DCC-10004053. The brand is still out in the neighborhoods every week, with pop-ups listed today, Dec. 23, at Cake House in El Monte (1 to 3 p.m.) and OG Nation in Maywood (4 to 6 p.m.).",
+    "In Los Angeles, [Punch Extracts](https://punchextracts.com/rosin/) (Punch Edibles & Extracts) states that its extracts line solely produces live rosin, washing fresh-frozen flower into ice-water hash and pressing through fine mesh into fresh press or cold-cure batter across four small-batch tiers. DCC records list Punch Media, LLC with active Los Angeles Type 6 license DCC-10003615 (expiring July 3, 2027), alongside an active distributor permit and a Specialty Indoor cultivation license.",
+    "Then there are the vertically integrated microbusinesses keeping every step under one roof. [L.A. Family Farms](https://losangelesfamilyfarms.com/), based in Los Angeles, grows indoor flower and runs pheno hunting, cultivation, manufacturing and distribution in-house under active microbusiness license C12-0000481-LIC (Level 1 Manufacturer, Cultivator under 10,000 square feet, Distributor, Indoor). Its menu pairs half-gram jars of solventless hash rosin with rosin-infused and ice-water-hash-infused pre-rolls.",
+    "That concentration of makers has turned Los Angeles into a gathering spot for California's hash obsessives. On May 3, 2026, the inaugural [Hash Flight Tournament](https://hashflighttournament.com/) brought California's first head-to-head blind hash rosin tasting competition to Berbere Imports in Inglewood. Out of 143 competitors, only five matched every blind sample in Round 1, with Bob Lafleur taking the title across a lineup that featured SoCal makers like Punch Extracts alongside North Coast heavyweights such as Humboldt's [Have Hash](https://www.havehash.com/) and Trinity County's family-run [Hash and Flowers](https://hashandflowers.com/about-us/). Down in Orange County, Santa Ana's [Tropicanna Dispensary](https://thetropicannalife.com/blog/californias-biggest-selection-of-hash-rosin-only-at-tropicanna/) markets what it calls California's largest selection of hash and rosin, stocking 710 Labs, Have Hash, Rosin Tech Labs and Humboldt Terp Council side by side.",
+    {
+      "type": "h2",
+      "html": "How to spot real solventless craft before you pay the fridge tax",
+      "glance": "Check the storage fridge, read the label for fresh press vs. cold cure, and verify the license number on the DCC portal."
+    },
+    "At $30 to $60 a gram before taxes, live rosin is the easiest place in a dispensary to overpay for tired product. Before you hand over cash, check whether the shop actually keeps its rosin refrigerated; sitting warm under display lights flattens volatile terpenes fast and dries fresh press into chalky crumble. Check the packaging date on the back, and note whether you are buying fresh press (glassy, taffy-like, meant to stay cold) or cold cure (whipped, badder-like and more stable at room temperature). Finally, if you want to know who actually washed and pressed the jar, type the license number on the label into the [DCC license search](https://search.cannabis.ca.gov/). The database tells you whether the maker holds a Type 6 manufacturing permit or a Type 12 microbusiness license, and which county the press actually lives in."
+  ],
+  "sources": [
+    {
+      "label": "California DCC: Public License Search (data refreshed Dec. 22, 2026)",
+      "href": "https://search.cannabis.ca.gov/"
+    },
+    {
+      "label": "California DCC: Manufacturing License Types",
+      "href": "https://www.cannabis.ca.gov/applicants/license-types/manufacturing-license-types/"
+    },
+    {
+      "label": "Headset: California Cannabis Market Snapshot (Nov. 2026, dated Dec. 3, 2026)",
+      "href": "https://www.headset.io/markets/california"
+    },
+    {
+      "label": "Rosin Tech Labs: Process & California Products",
+      "href": "https://rosintechlabs.com/process"
+    },
+    {
+      "label": "Punch Extracts: Live Rosin",
+      "href": "https://punchextracts.com/rosin/"
+    },
+    {
+      "label": "L.A. Family Farms",
+      "href": "https://losangelesfamilyfarms.com/"
+    },
+    {
+      "label": "Hash Flight Tournament (Inglewood, May 3, 2026)",
+      "href": "https://hashflighttournament.com/"
+    },
+    {
+      "label": "Have Hash (Humboldt County)",
+      "href": "https://www.havehash.com/"
+    },
+    {
+      "label": "Hash and Flowers (Trinity County)",
+      "href": "https://hashandflowers.com/about-us/"
+    }
+  ]
+}

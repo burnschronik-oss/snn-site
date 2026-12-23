@@ -1,0 +1,622 @@
+{
+  "date": "2026-12-23",
+  "issue": 20,
+  "weekday": "Wednesday",
+  "dateDisplay": "December 23, 2026",
+  "dateShort": "Wed., Dec. 23, 2026",
+  "location": "Temecula, CA",
+  "ticker": [
+    {
+      "text": "Feature: Ice, Water and Pressure: Inside Southern California's Craft Solventless Hash and Rosin Scene",
+      "link": "https://thestonerpost.com/culture/socal-craft-solventless-hash-rosin-makers/"
+    },
+    {
+      "text": "Science: Can Hemp Really Replace Every Plastic? Sorting Polymer Science From Viral Hype",
+      "link": "https://thestonerpost.com/culture/hemp-plastic-fact-check-biodegradable-hype-vs-science/"
+    },
+    {
+      "text": "Federal Law: Reschedule vs. Deschedule: What Schedule III Actually Changes, and What Stays Illegal",
+      "link": "https://thestonerpost.com/culture/reschedule-vs-deschedule-federal-marijuana-law-explained/"
+    },
+    {
+      "text": "California: DEA Tells California It Won't Approve Any State Medical Marijuana Businesses Without Two Rule Changes",
+      "link": "https://thestonerpost.com/news/2026/12/23/dea-california-medical-marijuana-registration-hold/"
+    },
+    {
+      "text": "Lifestyle & Culture: Holiday Houseguests and Pets: How to Keep Your Stash and Edibles Away From Dogs and Cats This Week",
+      "link": "https://thestonerpost.com/culture/keeping-cannabis-away-from-dogs-cats-holiday-guests/"
+    },
+    {
+      "text": "Grow Tips: Feed the Soil, Not the Bottle: Living Soil and Organic Amendments for California Home Grows",
+      "link": "https://thestonerpost.com/grow/living-soil-organic-amendments-california-home-grows/"
+    },
+    {
+      "text": "Grow: Picking Genetics for a SoCal Winter-to-Spring Grow: Cold Snaps and Powdery Mildew Resistance",
+      "link": "https://thestonerpost.com/grow/choosing-cannabis-genetics-socal-cold-snaps-powdery-mildew/"
+    },
+    {
+      "text": "Pop Culture: Joe Rogan Lays Into Republicans Over Weed and the Schedule III Setback on His Podcast",
+      "link": "https://thestonerpost.com/news/2026/12/23/joe-rogan-blasts-republicans-marijuana-rescheduling/"
+    },
+    {
+      "text": "Pop Culture: Carmelo Anthony Backs Owtlet, a Live Cannabis Shopping Network Launching in New York",
+      "link": "https://thestonerpost.com/news/2026/12/23/carmelo-anthony-owtlet-live-cannabis-shopping-network/"
+    },
+    {
+      "text": "Recipe: Double-Infused Peppermint Chocolate Crinkle Cookies",
+      "link": "https://thestonerpost.com/recipes/"
+    }
+  ],
+  "topStories": {
+    "intro": "US cannabis news: policy, law, business, science and culture. Our summaries are original; every story links to its source.",
+    "lead": {
+      "category": "Lifestyle & Culture · Craft Cannabis",
+      "categoryClass": "cult",
+      "source": "The Stoner Post",
+      "published": "Feature, Dec. 21, 2026",
+      "headline": "Grown Under Lights: Southern California's Legal Cannabis Farms Are Mostly Indoors, and Mostly in Warehouses",
+      "body": "The DCC's public license data, refreshed Dec. 20, 2026, listed 4,328 active cultivation licenses statewide. Eight Southern California counties held 1,214 of them, about 28%.\n\nOf the region's 503 indoor cultivation licenses, 480 are in Los Angeles, San Bernardino and Riverside counties. Of its 476 outdoor licenses, 423 are in Santa Barbara County. We break down where the grows are, how big they are and what the licenses cost.",
+      "link": {
+        "href": "https://thestonerpost.com/culture/socal-indoor-cannabis-cultivation-warehouse-grows/",
+        "label": "Read the full feature →"
+      },
+      "also": {
+        "href": "https://www.cannabis.ca.gov/applicants/license-types/cultivation-license-types/",
+        "label": "DCC cultivation license types",
+        "prefix": "source:"
+      },
+      "id": "socal-indoor-cultivation"
+    },
+    "secondary": [
+      {
+        "category": "Lifestyle & Culture · Shopping",
+        "categoryClass": "life",
+        "source": "The Stoner Post",
+        "published": "Column, Dec. 21, 2026",
+        "headline": "Flip the Jar Over: How to Read a California Cannabis Label and Find Out Who Grew It",
+        "body": "California requires a flower package to list the licensed cultivator or the licensee that packaged it, plus the date it was packaged for retail sale. The front has to carry the state's universal cannabis symbol.\n\nWe walk through what the rules require, how THC is listed on flower and edibles, and when a label can name a California city or county.",
+        "link": {
+          "href": "https://thestonerpost.com/culture/california-cannabis-label-universal-symbol/",
+          "label": "Read the column →"
+        }
+      },
+      {
+        "category": "Pop Culture",
+        "categoryClass": "pop",
+        "source": "Variety",
+        "published": "Dec. 14, 2026",
+        "headline": "Belly's 'Best Budz' Puts a Crew of Cartoon Cannabis Buds in an Abandoned Grow House",
+        "body": "Rapper Belly is behind \"Best Budz,\" an adult animated comedy made with Vice Studios and the AI studio Wonder Studios, Variety reported on Dec. 14. The logline sets it in the \"Garden of Weeden,\" which its inhabitants don't realize is an abandoned grow house, and introduces a crew of best friends who also happen to be buds.\n\nBelly and music executive Alan Zadeh wrote the scripts and original music and did the voiceovers, with Wonder's AI-assisted animation. Variety said a five-minute holiday special with a new song, \"Churn the Butter,\" would launch on YouTube on Dec. 18, ahead of a full short-form series planned for 2027. Eric Fogel, who worked on MTV's \"Celebrity Deathmatch,\" is directing.",
+        "link": {
+          "href": "https://variety.com/2026/tv/news/vice-studios-wonder-studios-belly-best-budz-1236973999/",
+          "label": "Read at Variety →"
+        }
+      }
+    ],
+    "more": [
+      {
+        "category": "Lifestyle & Culture",
+        "categoryClass": "life",
+        "source": "The Stoner Post",
+        "published": "Column, Dec. 21, 2026",
+        "headline": "Light and Warmth Are Rough on Your Stash: What a Four-Year Study Found About Storing Weed",
+        "body": "In a four-year study published in 2019, researchers in Italy kept cannabis samples at room temperature in light and in darkness, and in darkness in a refrigerator and a freezer. The room-temperature samples lost almost 100% of their THC by the end.\n\nFour years is longer than most stashes last, but the lesson is simple: keep your flower cool and out of the light.",
+        "link": {
+          "href": "https://thestonerpost.com/culture/storing-cannabis-flower-dark-cool/",
+          "label": "Read the column →"
+        }
+      },
+      {
+        "category": "State policy · Hemp",
+        "categoryClass": "state",
+        "source": "ABC 10News San Diego",
+        "published": "Dec. 20, 2026",
+        "headline": "San Diego Dispensary Says Confusion Over the Federal Hemp Law Is Costing Licensed Shops Customers",
+        "body": "The federal law that took effect Dec. 11 tightens the definition of hemp, and ABC 10News San Diego reported on Dec. 20 that the change is confusing some cannabis customers. The station noted the law targets many hemp-derived gummies and drinks sold outside licensed dispensaries, not regulated cannabis, and that California had already restricted intoxicating hemp food and drinks.\n\nLuis Ituarte, controller at Wellgreens San Diego, told 10News that unlicensed sellers don't go through licensing and extra testing, while licensed businesses pay for those rules, which raises their costs and can affect prices. He said the confusion is already costing businesses customers, and that he hopes the new restrictions bring more shoppers to licensed dispensaries.",
+        "link": {
+          "href": "https://www.10news.com/homepage-showcase/federal-hemp-law-confuses-cannabis-customers",
+          "label": "Read at ABC 10News →"
+        },
+        "also": {
+          "href": "https://thestonerpost.com/culture/hemp-ban-who-pays/",
+          "label": "Our feature on who pays for the hemp ban",
+          "prefix": "background:"
+        }
+      },
+      {
+        "category": "State policy · Tennessee",
+        "categoryClass": "state",
+        "source": "Tennessee Lookout, via Marijuana Moment",
+        "published": "Dec. 21, 2026",
+        "headline": "Tennessee Commission to Recommend Pharmacy-Run Medical Marijuana With No Smokable Products",
+        "body": "The Tennessee Medical Cannabis Commission will recommend that state lawmakers adopt a medical marijuana program run through pharmacies, with no smokable products, Tennessee Lookout reported. The commission finished its recommendations at a meeting this month and plans to send them to the General Assembly at the start of the year.\n\nAt an October hearing, the commission recommended limiting access to patients with conditions including cancer, epilepsy, ALS and sickle cell disease. A Tennessee lawyer told commissioners the pharmacy model looked tailored to what lawmakers might pass rather than what patients need, and a commission member who is a district attorney disagreed. Sen. Ferrell Haile, a Republican and pharmacist who has led the push, said he would discuss his legislation once the recommendations are formally sent.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/tennessee-government-commission-recommends-lawmakers-adopt-pharmacist-led-medical-marijuana-program-without-smokable-products/",
+          "label": "Read at Marijuana Moment →"
+        }
+      },
+      {
+        "category": "Lifestyle & Culture",
+        "categoryClass": "life",
+        "source": "The Stoner Post",
+        "published": "Column, Dec. 20, 2026",
+        "headline": "The Five-Pack Took Over: Why California's Pre-Roll Aisle Is All Multipacks Now",
+        "body": "Multipacks now make up 65% of California pre-roll category dollars, and multi-pack units grew nearly twice as fast as singles, according to Headset data presented in Los Angeles in October.\n\nWe look at why packs took over the pre-roll shelf and what to check on the label before you buy one.",
+        "link": {
+          "href": "https://thestonerpost.com/culture/california-preroll-multipacks-culture/",
+          "label": "Read the column →"
+        },
+        "id": "preroll-multipacks"
+      },
+      {
+        "category": "Pop Culture",
+        "categoryClass": "pop",
+        "source": "High Times",
+        "published": "Dec. 18, 2026",
+        "headline": "Snoop Dogg Hosts 'Oh Christmas Trees!', a Death Row Holiday EP, 30 Years After 'Christmas on Death Row'",
+        "body": "Snoop Dogg is back with holiday music. Death Row Records released *Oh Christmas Trees!*, a nine-track Christmas EP hosted by Snoop, 30 years after the label's 1996 compilation *Christmas on Death Row*, High Times reported.\n\nSnoop opens with \"Thankful\" and threads in interludes about gathering around the game and making sure nobody leaves without a to-go plate. The focus track is \"Twinkle Twinkle,\" a soul-leaning R&B take featuring JANE HANDCOCK. October London returns with \"No More Mistletoe,\" and Charlie Bereal takes on \"Santa Go Straight to the Ghetto,\" a new version of the Snoop single that opened the 1996 compilation.",
+        "link": {
+          "href": "https://hightimes.com/culture/snoop-dogg-oh-christmas-trees-death-row/",
+          "label": "Read at High Times →"
+        },
+        "id": "snoop-christmas-ep"
+      },
+      {
+        "category": "Federal policy",
+        "categoryClass": "fed",
+        "source": "Marijuana Moment",
+        "published": "Dec. 19, 2026",
+        "headline": "Rep. Troy Carter Urges DEA Chief to Reject Judge's Recommendation and Finish Rescheduling Weed",
+        "body": "Rep. Troy Carter (D-LA) said in a statement Friday that DEA Chief Administrative Law Judge Derek Julius's recommendation to keep non-medical marijuana in Schedule I is \"misguided and inconsistent with the progress we have made as a nation,\" Marijuana Moment reported. He urged DEA Administrator Terrance Cole and the Justice Department to \"reject this recommendation and expeditiously complete the rescheduling of marijuana to Schedule III.\"\n\nThe recommendation is not final. Parties have 20 days from the recommended decision to file exceptions, and after a waiting period of at least 25 days the judge sends the recommendation and record to Cole, who makes the final call and can accept or reject it.",
+        "link": {
+          "href": "https://www.marijuanamoment.net/congressman-tells-dea-head-to-reschedule-marijuana-and-reject-judges-recommendation-as-advocates-and-industry-also-weigh-in/",
+          "label": "Read at Marijuana Moment →"
+        },
+        "also": {
+          "href": "https://www.marijuanamoment.net/trumps-position-on-cannabis-is-abundantly-clear-white-house-says-as-dea-judge-recommends-keeping-non-medical-marijuana-in-schedule-i/",
+          "label": "White House says Trump's cannabis position is \"abundantly clear\"",
+          "prefix": "also:"
+        },
+        "id": "troy-carter-dea-rescheduling"
+      },
+      {
+        "category": "Business · Taxes",
+        "categoryClass": "biz",
+        "source": "The Marijuana Herald",
+        "published": "Dec. 18, 2026",
+        "headline": "Trulieve Sues the Federal Government for an $18.14 Million Tax Refund Over 280E",
+        "body": "Trulieve has sued the United States in the U.S. District Court for the Northern District of Florida, seeking a refund of $18.14 million in taxes paid for 2019 and challenging how the IRS applied Section 280E, The Marijuana Herald reported. Section 280E bars businesses trafficking in Schedule I or II drugs from deducting ordinary expenses like rent and salaries.\n\nThe suit was filed Thursday, Dec. 17. The next day, IRS Notice 2027-6 allowed qualifying medical marijuana businesses tax relief for all of 2026 but excluded earlier tax years, including cases in litigation, appeals or audits. That leaves Trulieve to pursue its refund in court, and the outcome could matter for other companies trying to recover taxes paid before 2026.",
+        "link": {
+          "href": "https://themarijuanaherald.com/2026/12/trulieve-sues-federal-government-for-18-million-marijuana-tax-refund-as-irs-rules-out-retroactive-relief-for-prior-years/",
+          "label": "Read at The Marijuana Herald →"
+        },
+        "also": {
+          "href": "https://thestonerpost.com/news/2026/12/19/irs-notice-2027-6-marijuana-tax-relief/",
+          "label": "Our story on IRS Notice 2027-6",
+          "prefix": "background:"
+        },
+        "id": "trulieve-tax-refund-suit"
+      },
+      {
+        "category": "Pop Culture",
+        "categoryClass": "pop",
+        "source": "High Times",
+        "published": "Dec. 18, 2026",
+        "headline": "The 'Super Troopers' Comedy Troupe Made Two New Cannabis PSAs With Real Cops",
+        "body": "Broken Lizard, the comedy troupe behind the *Super Troopers* movies, has two new public service announcements for the Law Enforcement Action Partnership (LEAP), premiering on High Times. In \"The Dealer,\" the five members, dressed as park security guards, confront a smooth-talking dealer and talk up a legal, state-regulated cannabis industry. In \"Change My Mind,\" they square off with two retired police officers and LEAP speakers at one of those \"change my mind\" tables.\n\nThe partnership started with Massachusetts. A week before the November election, the troupe posted a video urging viewers to vote against Question 8, the measure to repeal the state's adult-use market. High Times reported the video drew more than half a million views before voters defeated the measure, with roughly 76% voting no.",
+        "link": {
+          "href": "https://hightimes.com/culture/super-troopers-broken-lizard-leap-cannabis-psa/",
+          "label": "Read at High Times →"
+        },
+        "id": "super-troopers-leap-psas"
+      }
+    ],
+    "calendar": [
+      {
+        "datetime": "2026-12-24",
+        "label": "Dec. 24",
+        "text": "Comments close on the DCC's revised multipack rule: variety packs and a 2,000 mg limit for adult-use concentrates and topicals.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-01-r-multipack-cannabis-goods/",
+          "label": "DCC"
+        }
+      },
+      {
+        "datetime": "2027-01-01",
+        "label": "Jan. 1",
+        "text": "Medicare's 10-year LEAD Model launches with hemp products meeting the 0.4 mg per container federal THC cap.",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/19/medicare-lead-model-medical-marijuana-june-2027/",
+          "label": "Our story"
+        }
+      },
+      {
+        "datetime": "2027-01-12",
+        "label": "Jan. 12",
+        "text": "CDFA begins accepting Cannabis Appellations Program petitions for outdoor, in-ground California cannabis.",
+        "link": {
+          "href": "https://thestonerpost.com/culture/california-cannabis-appellations-open-january/",
+          "label": "Our feature"
+        }
+      },
+      {
+        "datetime": "2027-01-31",
+        "label": "Jan. 31",
+        "text": "IRS Notice 2027-6 deadline for calendar-year mixed medical/rec operators to split off a separate medical business for 2026 280E relief.",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/19/irs-notice-2027-6-marijuana-tax-relief/",
+          "label": "Our story"
+        }
+      },
+      {
+        "datetime": "2027-06-01",
+        "label": "June 1",
+        "text": "Medicare's LEAD Model expands to allow approved ACOs in legal states to offer eligible state-licensed medical marijuana products.",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/19/medicare-lead-model-medical-marijuana-june-2027/",
+          "label": "Our story"
+        }
+      }
+    ]
+  },
+  "deals": {
+    "intro": "Cannabis deals come from licensed California retailers only. Glass & head shop deals, below, are accessories only and come from legal storefronts. Temecula does not allow storefront dispensaries, so the closest shops are in Vista and Wildomar, under the other SoCal deals. A deal is shown only when the shop's own page listed one. Checked Dec. 23, 2026, except where noted. Confirm with the retailer.",
+    "items": [
+      {
+        "region": "San Diego · Old Town",
+        "name": "KLOVER",
+        "where": "3500 Estudillo St, San Diego 92110",
+        "what": "30% off everything, every day",
+        "details": "Plus 5% back for rewards members and a posted price-match promise vs. licensed San Diego shops. Deals apply while supplies last.",
+        "expires": "No end date listed (everyday pricing).",
+        "license": "C10-0000174-LIC (Adult-Use & Medicinal), exp. 6/11/2027",
+        "checked": "checked Dec. 23, 2026",
+        "link": {
+          "href": "https://kloverup.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      },
+      {
+        "region": "Riverside County · Lake Elsinore",
+        "name": "Gelato",
+        "where": "31875 Corydon Rd, Ste 140, Lake Elsinore 92530",
+        "what": "\"Happy hour\" 30% off the entire store",
+        "details": "Listed hours: 6:00–8:00 a.m., 4:20–5:20 p.m. and 8:30–9:30 p.m. Page also lists $12 Gelato eighths, $10 3.5g flower, and 50% off Pacific Reserve and Rype edibles.",
+        "caveat": "The page says \"all month long\" without naming the month. Confirm it's still running.",
+        "license": "C10-0000920-LIC (Adult-Use & Medicinal), exp. 12/21/2027",
+        "checked": "checked Dec. 23, 2026",
+        "link": {
+          "href": "https://gelatoretail.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      },
+      {
+        "region": "San Diego County · Vista",
+        "name": "The Cake House Vista",
+        "where": "1275 S Santa Fe Ave #103, Vista 92083",
+        "what": "50% off first visit & daily markdowns",
+        "details": "Today's Deals page on Dec. 23 listed Almora 100mg live resin lemonade at $9.99 (was $19.99), Sluggers 0.7g infused pre-rolls at $4.99 (was $9.99) and Jeeter 2.5g quad infused pre-rolls at $16.49 (was $32.99).",
+        "expires": "Daily rotation; while supplies last.",
+        "license": "C10-0000769-LIC (Adult-Use & Medicinal), exp. 12/29/2026",
+        "checked": "checked Dec. 23, 2026",
+        "link": {
+          "href": "https://cakehousecannabis.com/location/vista/",
+          "label": "Retailer's deal page →"
+        }
+      },
+      {
+        "region": "Riverside County · Wildomar",
+        "name": "The Cake House Wildomar",
+        "where": "32475 Clinton Keith Rd, Wildomar 92595",
+        "what": "Up to 60% off select flower and vapes",
+        "details": "Today's Deals page on Dec. 23 listed STIIIZY Blue Octane 3.5g flower at $10.00 (was $24.99), MADE Pippen 3.5g flower at $18.00 (was $44.99) and Claybourne Co. vapes at $17.99 (was $35.99).",
+        "expires": "Daily rotation; while supplies last.",
+        "license": "C10-0000859-LIC (Adult-Use & Medicinal), exp. 8/11/2027",
+        "checked": "checked Dec. 23, 2026",
+        "link": {
+          "href": "https://cakehousecannabis.com/location/wildomar/",
+          "label": "Retailer's deal page →"
+        }
+      }
+    ],
+    "closest": {
+      "title": "Closest to Temecula",
+      "intro": "Temecula bans storefront dispensaries, so there is no licensed shop in the city. These are active DCC retail licenses in Vista (San Diego County) and Wildomar (Riverside County) checked against the Dec. 22, 2026 DCC database on Dec. 23, 2026. Not an endorsement. The Stoner Post doesn't sell cannabis. 21+.",
+      "shops": [
+        {
+          "name": "The Cake House",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "1275 S Santa Fe Ave #103, Vista 92083",
+          "license": "C10-0000769-LIC (Adult-Use and Medicinal), exp. 12/29/2026",
+          "checked": "checked Dec. 23, 2026",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/vista/",
+            "label": "The Cake House →"
+          },
+          "deal": {
+            "what": "50% off a first visit",
+            "details": "Listed on the Vista store page (\"50% Off First Visit\").",
+            "expires": "No end date listed.",
+            "checked": "checked Dec. 21, 2026",
+            "link": {
+              "href": "https://cakehousecannabis.com/location/vista/",
+              "label": "See it on their page →"
+            }
+          }
+        },
+        {
+          "name": "March and Ash",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "2465 Dogwood Way, Suite 100, Vista 92081",
+          "license": "C10-0000636-LIC (Adult-Use and Medicinal), exp. 10/14/2027",
+          "checked": "checked Dec. 23, 2026",
+          "link": {
+            "href": "https://marchandash.com/",
+            "label": "March and Ash →"
+          }
+        },
+        {
+          "name": "STIIIZY Vista",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "415 La Tortuga Dr, Vista 92081",
+          "license": "C10-0000780-LIC (Adult-Use and Medicinal), exp. 2/2/2028",
+          "checked": "checked Dec. 23, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/vista-dispensary",
+            "label": "STIIIZY Vista →"
+          }
+        },
+        {
+          "name": "Urbn Leaf",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "909 Vista Way W, Vista 92083",
+          "license": "C10-0000776-LIC (Adult-Use and Medicinal), exp. 1/15/2027",
+          "checked": "checked Dec. 23, 2026",
+          "link": {
+            "href": "https://www.urbnleaf.com/vista",
+            "label": "Urbn Leaf Vista →"
+          }
+        },
+        {
+          "name": "BUZZ Cannabis",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "22812 Palomar St, Ste 100, Wildomar 92595",
+          "license": "C10-0001371-LIC (Adult-Use and Medicinal), exp. 7/30/2027",
+          "checked": "checked Dec. 23, 2026",
+          "link": {
+            "href": "https://buzzcannabis.com/about/wildomar-palomar",
+            "label": "BUZZ Cannabis →"
+          }
+        },
+        {
+          "name": "The Cake House",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "32475 Clinton Keith Rd, Wildomar 92595",
+          "license": "C10-0000859-LIC (Adult-Use and Medicinal), exp. 8/11/2027",
+          "checked": "checked Dec. 23, 2026",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/wildomar/",
+            "label": "The Cake House →"
+          }
+        },
+        {
+          "name": "STIIIZY Wildomar",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "36330 Hidden Springs Rd, Suite B–C, Wildomar 92595",
+          "license": "C10-0001252-LIC (Adult-Use), exp. 4/6/2027",
+          "checked": "checked Dec. 23, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/wildomar-dispensary",
+            "label": "STIIIZY Wildomar →"
+          }
+        },
+        {
+          "name": "STIIIZY Mission Trail",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "33980 Mission Trail, Unit A & B, Wildomar 92592",
+          "license": "C10-0001667-LIC (Adult-Use and Medicinal), exp. 1/28/2028",
+          "checked": "checked Dec. 23, 2026",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/lake-elsinore-dispensary",
+            "label": "STIIIZY Mission Trail →"
+          }
+        }
+      ]
+    }
+  },
+  "foodDay": {
+    "intro": "The unofficial food holiday on today's calendar, plus a verified SoCal spot when we can find one.",
+    "datetime": "2026-12-23",
+    "dateLabel": "Dec 23",
+    "weekday": "Wednesday",
+    "category": "Today's food holiday",
+    "categoryClass": "cult",
+    "title": "National Pfeffernüsse Day",
+    "body": "December 23 is National Pfeffernüsse Day, per National Day Calendar, celebrating the classic German holiday spice cookies (the name translates to \"peppernuts\") dusted in powdered sugar and seasoned with warm spices and a pinch of black pepper.",
+    "source": {
+      "href": "https://nationaldaycalendar.com/national-pfeffernusse-day-december-23/",
+      "label": "National Day Calendar →"
+    },
+    "place": {
+      "area": "Huntington Beach · Orange County · German holiday market",
+      "name": "Christmas Market OC Bakery & Deli at Old World Village",
+      "address": "7561 Center Ave, Huntington Beach, CA 92647",
+      "hours": "Mon–Thu 9 a.m.–9 p.m. this week, per its holiday calendar",
+      "note": "We could not confirm in-stock pfeffernüsse online at SoCal German delis today, so call ahead (714-893-0112) before making a special trip. Old World's German Deli & Bakery stocks German holiday staples including lebkuchen, zimtsterne, spekulatius and stollen during Christmas Market OC.",
+      "link": {
+        "href": "https://www.christmasmarketoc.com/",
+        "label": "Christmas Market OC →"
+      },
+      "image": {
+        "image": "images/munchies/pfeffernusse-cookies.webp",
+        "alt": "Powdered-sugar-dusted pfeffernüsse German spice cookies piled on a plate.",
+        "width": 1600,
+        "height": 1200,
+        "caption": "Representative photo: pfeffernüsse holiday spice cookies. Photo by Durova, CC BY-SA 4.0 via Wikimedia Commons.",
+        "credit": {
+          "author": "Durova",
+          "source": "Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pfeffernuesse.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    }
+  },
+  "munchies": {
+    "intro": "Where to refuel in SoCal when the snack voice gets loud. Sites checked Dec. 23, 2026. Hours change, so confirm before you go.",
+    "places": [
+      {
+        "area": "San Diego · Downtown",
+        "name": "Hodad's Downtown",
+        "address": "945 Broadway, San Diego, CA 92101",
+        "hours": "Open daily 11 a.m.–9 p.m. (closed Christmas Day), per its website",
+        "body": "The downtown outpost of San Diego's longtime burger institution, built for serious munchies: single bacon cheeseburgers ($17.50), double bacon cheeseburgers ($28.00), chili fries ($11.75) and giant baskets of \"Frings\" (onion rings and fries, $30.00). Note that a 3% surcharge is added to checks; menu checked Dec. 23, 2026.",
+        "link": {
+          "href": "https://hodadsdowntown.com/food-menu",
+          "label": "See the menu →"
+        },
+        "image": {
+          "image": "images/munchies/hodads-san-diego.webp",
+          "alt": "The colorful storefront and neon sign of Hodad's burger restaurant in San Diego.",
+          "width": 1600,
+          "height": 1200,
+          "caption": "Hodad's in San Diego, photographed in July 2011. Photo by andreasivarsson, CC BY 2.0 via Wikimedia Commons.",
+          "credit": {
+            "author": "andreasivarsson",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hodad%27s_-_6077139265.jpg",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+          }
+        }
+      },
+      {
+        "area": "Temecula",
+        "name": "Old Town Pub & Grub",
+        "address": "28677 Old Town Front St, Temecula",
+        "hours": "Check current hours before you go",
+        "body": "The menu is basically a love letter to fried things: beer-battered fries and onion rings, pickle chips, cheese curds and a big Bavarian pretzel with jalapeño cheese sauce. Porch seating over Old Town Front Street.",
+        "link": {
+          "href": "https://www.oldtownpubtemecula.com/menu.html",
+          "label": "See the menu →"
+        },
+        "image": {
+          "image": "images/munchies/old-town-pub-grub-onion-rings.webp",
+          "alt": "A pile of golden beer-battered onion rings in a glass bowl lined with paper.",
+          "width": 1500,
+          "height": 1125,
+          "caption": "Representative photo, not from Old Town Pub & Grub: onion rings, one of the fried things on its menu.",
+          "representative": true,
+          "credit": {
+            "author": "Revital Salomon",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onion_Rings_in_a_glass_bowl.jpg",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        }
+      },
+      {
+        "area": "Los Angeles · Chinatown",
+        "name": "Philippe the Original",
+        "address": "1001 N. Alameda St, Los Angeles",
+        "hours": "Breakfast served daily 6–10:30 a.m., per its site; check current hours for the rest of the day",
+        "body": "The downtown deli that has been dipping sandwiches since 1908, per its own history. The menu runs from French dips to soups, chili and desserts, and breakfast starts at 6 a.m. for the early-wake-and-bake crowd.",
+        "link": {
+          "href": "https://www.philippes.com/",
+          "label": "philippes.com →"
+        },
+        "image": {
+          "image": "images/munchies/philippe-the-original.webp",
+          "alt": "The cream-colored corner building of Philippe the Original in Chinatown, with its striped awning and blue-and-orange French Dipped Sandwiches signs under a clear sky.",
+          "width": 1600,
+          "height": 1200,
+          "caption": "Philippe the Original in Chinatown, photographed in December 2007.",
+          "credit": {
+            "author": "Bobak Ha'Eri",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:120207-LA-Philippes.jpg",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+          }
+        }
+      },
+      {
+        "area": "Los Angeles · Westlake",
+        "name": "Original Tommy's (Beverly & Rampart)",
+        "address": "2575 W. Beverly Blvd., Los Angeles",
+        "hours": "Open 24 hours, including Christmas Eve and Christmas Day, per its locations page",
+        "body": "The shack where Tom Koulax opened the first Original Tommy's on May 15, 1946, per the company. The menu leans hard on chili: chili cheese dogs, chili cheese fries, a tamale and the Caliente Burger. This original stand is open 24 hours.",
+        "link": {
+          "href": "https://originaltommys.com/locations/",
+          "label": "Locations and hours →"
+        },
+        "image": {
+          "image": "images/munchies/original-tommys-beverly.webp",
+          "alt": "The original Tommy's burger stand at Beverly and Rampart, a small white shack with a red shingled roof under a teal Tommy's Hamburgers sign, a red Open 24 Hours sign and palm trees behind it.",
+          "width": 1600,
+          "height": 1200,
+          "caption": "The original Tommy's stand at Beverly and Rampart, photographed in July 2012.",
+          "credit": {
+            "author": "Carol M. Highsmith (Jon B. Lovelace Collection, Library of Congress)",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Original_Tommy%27s_World_Famous_Hamburgers,_Los_Angeles,_California_LCCN2013632497.tif",
+            "license": "Public domain",
+            "licenseUrl": "https://www.loc.gov/pictures/item/2013632497/"
+          }
+        }
+      }
+    ],
+    "driveLead": "Don't drive high.",
+    "driveRest": "Get the snacks delivered, take a rideshare, or hand the keys to a sober friend."
+  },
+  "picks": {
+    "intro": "Shows, deals and public-comment deadlines worth your attention this week. Not paid placements.",
+    "items": [
+      {
+        "kind": "Switch 2 eShop sale · Through Jan. 3",
+        "title": "Final Fantasy VII Rebirth for Nintendo Switch 2 is $7.49 (85% off)",
+        "body": "Nintendo's Play the Hits eShop sale knocks the digital Nintendo Switch 2 edition of Final Fantasy VII Rebirth down from $49.99 to $7.49 through Jan. 3, 2027 at 11:59 p.m. PT (Jan. 4 at 7:59 a.m. UTC on Nintendo's store page). Deku Deals also lists the physical Switch 2 edition at $24.88.",
+        "link": {
+          "href": "https://www.nintendo.com/us/store/products/final-fantasy-vii-rebirth-switch-2/",
+          "label": "Nintendo eShop listing →"
+        },
+        "also": {
+          "href": "https://www.dekudeals.com/items/final-fantasy-vii-rebirth",
+          "label": "Deku Deals tracker"
+        }
+      },
+      {
+        "kind": "Last call · Closes tomorrow, Dec. 24",
+        "title": "Final day tomorrow to comment on California's variety-pack rule",
+        "body": "California's DCC closes written public comments tomorrow, Dec. 24, on proposed rules that would allow multipacks and gift-basket variety packs and raise the adult-use limit for concentrate and topical packages to 2,000 mg. Our feature breaks down what is in the proposal.",
+        "link": {
+          "href": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-01-r-multipack-cannabis-goods/",
+          "label": "DCC rulemaking page →"
+        },
+        "also": {
+          "href": "https://thestonerpost.com/culture/california-2000-mg-concentrates-variety-packs/",
+          "label": "Our feature"
+        }
+      },
+      {
+        "kind": "Pasadena · Friday, Jan. 1, 2027",
+        "title": "138th Rose Parade sets 'Welcome' theme for New Year's Day",
+        "body": "The Pasadena Tournament of Roses rolls out the 138th Rose Parade and 113th Rose Bowl Game on Friday, Jan. 1, 2027 under the theme \"Welcome,\" kicking off Southern California's New Year's morning down Colorado Boulevard.",
+        "link": {
+          "href": "https://tournamentofroses.com/pasadena-tournament-of-roses-president-terry-madigan-announces-2027-theme/",
+          "label": "Tournament of Roses →"
+        }
+      }
+    ]
+  }
+}

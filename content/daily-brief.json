@@ -1,56 +1,56 @@
 {
- "date": "2026-12-22",
- "title": "What You Need to Know Today",
- "intro": "The day's biggest US cannabis news, plus culture and grow, in one line each. Sources linked.",
- "items": [
-  {
-   "text": "Small Farms, Big SoCal Craft: Inside Southern California's Sun-Grown Cannabis Belt",
-   "url": "https://search.cannabis.ca.gov/",
-   "source": "California Department of Cannabis Control",
-   "ours": "https://thestonerpost.com/culture/small-farms-big-socal-craft-sungrown-cannabis/",
-   "tag": "Lifestyle & Culture"
-  },
-  {
-   "text": "Where You Can Actually Smoke Legally Out in Public: A Guide to SoCal Cannabis Lounges",
-   "url": "https://www.thewoodsweho.com/",
-   "source": "California DCC & SoCal lounges",
-   "ours": "https://thestonerpost.com/culture/socal-cannabis-consumption-lounges-guide/",
-   "tag": "SoCal"
-  },
-  {
-   "text": "Simulator Study: Alcohol Impairs Driving More Than Inhaled THC, While Flagging Cannabis Risks",
-   "url": "https://link.springer.com/article/10.1007/s00213-026-07202-9",
-   "source": "Psychopharmacology / NORML",
-   "ours": "https://thestonerpost.com/news/2026/12/22/psychopharmacology-study-alcohol-inhaled-cannabis-simulated-driving/",
-   "tag": "Science"
-  },
-  {
-   "text": "Hemp Advocacy Group Asks DOJ to Probe Whether Beer Giants Colluded Against THC Drinks",
-   "url": "https://www.marijuanamoment.net/cannabis-group-asks-doj-to-investigate-if-beer-giants-made-private-agreements-to-limit-competition-from-thc-drinks/",
-   "source": "Marijuana Moment",
-   "ours": "https://thestonerpost.com/news/2026/12/22/cannabis-group-doj-antitrust-beer-giants-thc-drinks/",
-   "tag": "Federal"
-  },
-  {
-   "text": "Non-Medical Marijuana Rescheduling Now Rests With DEA Chief Terrance Cole After Judge's Rejection",
-   "url": "https://www.marijuanamoment.net/marijuana-rescheduling-is-now-in-the-hands-of-a-dea-chief-who-said-his-stance-on-cannabis-is-just-say-no/",
-   "source": "Marijuana Moment",
-   "ours": "https://thestonerpost.com/news/2026/12/22/dea-administrator-terrance-cole-marijuana-rescheduling-decision/",
-   "tag": "Federal"
-  },
-  {
-   "text": "SoCal Tap Water and pH: Why So Many Indoor Home-Grow Problems Start at the Faucet",
-   "url": "https://www.mwdh2o.com/your-water/water-quality/",
-   "source": "MWD of Southern California / USU Extension",
-   "ours": "https://thestonerpost.com/grow/socal-tap-water-ph-home-grow-basics/",
-   "tag": "Grow"
-  },
-  {
-   "text": "Michael Douglas Tells Bill Maher He Paid for College Smuggling Weed in Kirk Douglas's Suitcases",
-   "url": "https://variety.com/2026/tv/news/michael-douglas-bill-maher-real-time-smuggling-marijuana-nepo-baby-1236907300/",
-   "source": "Variety",
-   "ours": "https://thestonerpost.com/news/2026/12/22/michael-douglas-bill-maher-smuggling-marijuana-memoir/",
-   "tag": "Pop Culture"
-  }
- ]
+  "date": "2026-12-23",
+  "title": "What You Need to Know Today",
+  "intro": "The day's biggest US cannabis news, plus SoCal craft, culture and grow, in one line each. Sources linked.",
+  "items": [
+    {
+      "text": "Ice, Water and Pressure: Inside Southern California's Craft Solventless Hash and Rosin Scene",
+      "url": "https://search.cannabis.ca.gov/",
+      "source": "California DCC & Headset",
+      "ours": "https://thestonerpost.com/culture/socal-craft-solventless-hash-rosin-makers/",
+      "tag": "Lifestyle & Culture"
+    },
+    {
+      "text": "Can Hemp Really Replace Every Plastic? Sorting Polymer Science From Viral Hype",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40753831/",
+      "source": "Waste Management / UConn / USDA",
+      "ours": "https://thestonerpost.com/culture/hemp-plastic-fact-check-biodegradable-hype-vs-science/",
+      "tag": "Science"
+    },
+    {
+      "text": "Reschedule vs. Deschedule: What Schedule III Actually Changes, and What Stays Illegal",
+      "url": "https://www.congress.gov/crs-product/IF12715",
+      "source": "Congressional Research Service / DEA",
+      "ours": "https://thestonerpost.com/culture/reschedule-vs-deschedule-federal-marijuana-law-explained/",
+      "tag": "Federal"
+    },
+    {
+      "text": "DEA Tells California It Won't Approve Any State Medical Marijuana Businesses Without Two Rule Changes",
+      "url": "https://mailchi.mp/cannabis/federalreschedulingupdate12222026",
+      "source": "California DCC / Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/23/dea-california-medical-marijuana-registration-hold/",
+      "tag": "California"
+    },
+    {
+      "text": "Holiday Houseguests and Pets: How to Keep Your Stash and Edibles Away From Dogs and Cats This Week",
+      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/Cannabis-THC-intoxication-in-dogs",
+      "source": "Cornell Vet / ASPCA / CDPH",
+      "ours": "https://thestonerpost.com/culture/keeping-cannabis-away-from-dogs-cats-holiday-guests/",
+      "tag": "SoCal"
+    },
+    {
+      "text": "Feed the Soil, Not the Bottle: Living Soil and Organic Amendments for California Home Grows",
+      "url": "https://ucanr.edu/blog/fresno-gardening-green/article/boost-soil-health-tips-local-master-gardeners",
+      "source": "UC Master Gardeners / UC Davis",
+      "ours": "https://thestonerpost.com/grow/living-soil-organic-amendments-california-home-grows/",
+      "tag": "Grow"
+    },
+    {
+      "text": "Joe Rogan Lays Into Republicans Over Weed and the Schedule III Setback on His Podcast",
+      "url": "https://www.mediaite.com/media/podcasts/doesnt-make-any-fcking-sense-joe-rogan-lays-into-republicans-for-being-totally-ignorant-on-one-major-issue-they-dismiss/",
+      "source": "Mediaite / The Comeback",
+      "ours": "https://thestonerpost.com/news/2026/12/23/joe-rogan-blasts-republicans-marijuana-rescheduling/",
+      "tag": "Pop Culture"
+    }
+  ]
 }

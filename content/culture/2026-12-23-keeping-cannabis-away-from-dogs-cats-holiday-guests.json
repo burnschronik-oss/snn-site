@@ -1,0 +1,83 @@
+{
+  "title": "Holiday Houseguests and Pets: How to Keep Your Stash and Edibles Away From Dogs and Cats This Week",
+  "dek": "Veterinary poison hotlines see their highest call volumes of the year in November and December, and infused holiday treats mix THC with chocolate, butter and xylitol. Here is how to lock things down before guests arrive.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-23",
+  "slug": "keeping-cannabis-away-from-dogs-cats-holiday-guests",
+  "category": "Lifestyle & Culture · Home",
+  "categoryClass": "life",
+  "tags": [
+    "pets",
+    "holidays",
+    "edibles",
+    "safety",
+    "california",
+    "socal"
+  ],
+  "accentPhrase": "Houseguests and Pets",
+  "image": {
+    "image": "images/articles/photos/keeping-cannabis-away-from-dogs-cats-holiday-guests-hero.webp",
+    "og": "images/articles/photos/keeping-cannabis-away-from-dogs-cats-holiday-guests-og.jpg",
+    "alt": "A Golden Retriever looking alertly indoors.",
+    "caption": "File photo of a Golden Retriever. Photo by Robert J. Boser EditorASC, CC BY 3.0 via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900,
+    "credit": {
+      "author": "Robert J. Boser EditorASC",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:0805EyeOnTheBall.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    }
+  },
+  "statCallout": {
+    "number": "72 hrs",
+    "label": "How long THC intoxication signs can last in dogs",
+    "afterParagraph": 2
+  },
+  "pullQuote": {
+    "text": "A zippered guest backpack on the bedroom floor is basically a snack buffet at dog height.",
+    "kicker": "The Stoner Post · Home",
+    "afterParagraph": 4
+  },
+  "body": [
+    "Christmas week turns every living room into a buffet of dropped crumbs, open tote bags and half-wrapped treats on low coffee tables. If you have dogs or cats at home and houseguests rolling through Southern California with infused gummies, cannabutter cookies or vape carts, this is the easiest week of the year for an accidental pet exposure. As Dr. Renee Schmid of the [Pet Poison Helpline](https://www.petpoisonhelpline.com/uncategorized/holiday-pet-dangers/) notes, veterinary poison specialists receive more potential poisoning calls in November and December than at any other time of year.",
+    "Dogs are far more sensitive to THC than humans are. According to the [Cornell University College of Veterinary Medicine](https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/Cannabis-THC-intoxication-in-dogs), dogs carry a higher density of cannabinoid receptors in their brains, and edibles create a double hazard: they smell and taste like baked goods or candy, and they often pack extra toxins like dark chocolate, rich butter or the sweetener xylitol. The [ASPCA](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/marijuana) lists Delta-9-THC as toxic to dogs, cats and horses.",
+    {
+      "type": "h2",
+      "html": "The packaging trap most California buyers overlook",
+      "glance": "Under 4 CCR § 17412, California inhalable and topical cannabis packages only have to be child-resistant until first opened."
+    },
+    "Do not rely on dispensary bags to stop a determined Labrador. Under [California Code of Regulations 4 CCR § 17412](https://www.law.cornell.edu/regulations/california/4-CCR-17412), edibles and orally consumed concentrates must stay child-resistant for the life of the product, while inhalable products like pre-rolls, flower and vape carts only have to be child-resistant until first opened (those packages carry the line: \"This package is not child-resistant after opening\"). Even an intact plastic tin is no match for dog teeth. The [California Department of Public Health](https://www.cdph.ca.gov/Programs/CCDPHP/sapb/cannabis/Pages/Cannabis-Safety-Measures.aspx) recommends keeping all cannabis in a locked, childproof container, out of sight and reach, in its original packaging and resealed right after use.",
+    "A zippered guest backpack on the bedroom floor is basically a snack buffet at dog height. When friends stay over, hand them a high closet shelf or a small lockbox for their stash, keep infused holiday cookies on a separate labeled platter well off the counter edge, and empty ashtrays and roach clips before going to bed.",
+    {
+      "type": "h2",
+      "html": "Signs of THC exposure and what to do right away",
+      "glance": "Signs can appear in 30 minutes and last up to 72 hours; call a vet or poison hotline and never induce vomiting once symptoms start."
+    },
+    "Cornell's veterinary guide says signs of THC intoxication in dogs can start anywhere from 30 minutes to several hours after ingestion and last up to 72 hours. Classic signs include wobbly walking or incoordination, glassy or dilated eyes, lethargy, dribbling urine, vomiting and sudden flinching at sound or touch. Severe cases can involve low body temperature, low blood pressure or seizures.",
+    "There is no antidote for THC in pets, so veterinary care focuses on supportive treatment, and Cornell notes that most dogs recover well within one to two days with proper care. One critical rule from Cornell: do not try to induce vomiting at home once a dog is already showing signs, because sedation raises the risk of choking or aspiration. Be honest with your vet about what your pet ate and whether chocolate or xylitol was in the recipe; vets are treating your animal, not calling the police. Keep these numbers in your phone for the week: ASPCA Animal Poison Control Center at 1-888-426-4435, Pet Poison Helpline at 1-855-764-7661, and California Poison Control (for people) at 1-800-222-1222."
+  ],
+  "sources": [
+    {
+      "label": "Cornell University College of Veterinary Medicine: Cannabis (THC) Intoxication in Dogs",
+      "href": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/Cannabis-THC-intoxication-in-dogs"
+    },
+    {
+      "label": "ASPCA Poison Control: Marijuana Toxicity",
+      "href": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/marijuana"
+    },
+    {
+      "label": "California Department of Public Health: Cannabis Safety Measures",
+      "href": "https://www.cdph.ca.gov/Programs/CCDPHP/sapb/cannabis/Pages/Cannabis-Safety-Measures.aspx"
+    },
+    {
+      "label": "California Code of Regulations 4 CCR § 17412: Child-Resistant Packaging",
+      "href": "https://www.law.cornell.edu/regulations/california/4-CCR-17412"
+    },
+    {
+      "label": "Pet Poison Helpline: Holiday Pet Dangers",
+      "href": "https://www.petpoisonhelpline.com/uncategorized/holiday-pet-dangers/"
+    }
+  ]
+}

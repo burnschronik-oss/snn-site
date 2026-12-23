@@ -1,31 +1,30 @@
 {
- "slug": "small-farms-big-socal-craft-sungrown-cannabis",
- "position": 1,
- "category": "Lifestyle & Culture · Craft Cannabis",
- "categoryClass": "life",
- "source": "The Stoner Post",
- "published": "Feature, Dec. 22, 2026",
- "headline": "Small Farms, Big SoCal Craft: Inside Southern California's Sun-Grown Cannabis Belt",
- "dek": "California's DCC license rolls show 586 active outdoor and mixed-light cultivation licenses across Southern California, outnumbering the region's 503 indoor permits, alongside 147 microbusinesses.",
- "body": "Yesterday we counted Southern California's indoor warehouse grows. Pull the same Dec. 19, 2026 California DCC license dataset one column to the left, and sun-grown and greenhouse permits still outnumber indoor rooms across the eight-county region, anchored by 487 outdoor and mixed-light licenses in Santa Barbara County and 83 in Ventura County.\n\nWe break down the county-by-county numbers, look at licensed coastal farms and Type 12 microbusinesses keeping small-batch craft alive, and show how to use the DCC license lookup to tell who actually grew the flower in your jar.",
- "link": {
-  "href": "https://thestonerpost.com/culture/small-farms-big-socal-craft-sungrown-cannabis/",
-  "label": "Read the full feature →"
- },
- "also": {
-  "href": "https://search.cannabis.ca.gov/",
-  "label": "California DCC license search",
-  "prefix": "source:"
- },
- "lead": true,
- "image": {
-  "image": "images/articles/photos/small-farms-big-socal-craft-sungrown-cannabis-hero.webp",
-  "og": "images/articles/photos/small-farms-big-socal-craft-sungrown-cannabis-og.jpg",
-  "alt": "Inside a sunlit Southern California curing room at golden hour: dried cannabis branches hang from a wooden rail behind clear glass mason jars filled with trimmed buds, trimming scissors and a wooden tray sit on a rustic plank table, and an open window looks out over rolling golden hills and a palm tree.",
-  "caption": "Original AI-generated editorial illustration by The Stoner Post.",
-  "width": 1600,
-  "height": 900
- },
- "date": "2026-12-22",
- "accentPhrase": "Big SoCal"
+  "slug": "small-farms-big-socal-craft-sungrown-cannabis",
+  "position": 1,
+  "category": "Lifestyle & Culture · Craft Cannabis",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Feature, Dec. 22, 2026",
+  "headline": "Small Farms, Big SoCal Craft: Inside Southern California's Sun-Grown Cannabis Belt",
+  "dek": "California's DCC license rolls show 586 active outdoor and mixed-light cultivation licenses across Southern California, outnumbering the region's 503 indoor permits, alongside 147 microbusinesses.",
+  "body": "Yesterday we counted Southern California's indoor warehouse grows. Pull the same Dec. 19, 2026 California DCC license dataset one column to the left, and sun-grown and greenhouse permits still outnumber indoor rooms across the eight-county region, anchored by 487 outdoor and mixed-light licenses in Santa Barbara County and 83 in Ventura County.\n\nWe break down the county-by-county numbers, look at licensed coastal farms and Type 12 microbusinesses keeping small-batch craft alive, and show how to use the DCC license lookup to tell who actually grew the flower in your jar.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/small-farms-big-socal-craft-sungrown-cannabis/",
+    "label": "Read the full feature →"
+  },
+  "also": {
+    "href": "https://search.cannabis.ca.gov/",
+    "label": "California DCC license search",
+    "prefix": "source:"
+  },
+  "image": {
+    "image": "images/articles/photos/small-farms-big-socal-craft-sungrown-cannabis-hero.webp",
+    "og": "images/articles/photos/small-farms-big-socal-craft-sungrown-cannabis-og.jpg",
+    "alt": "Inside a sunlit Southern California curing room at golden hour: dried cannabis branches hang from a wooden rail behind clear glass mason jars filled with trimmed buds, trimming scissors and a wooden tray sit on a rustic plank table, and an open window looks out over rolling golden hills and a palm tree.",
+    "caption": "Original AI-generated editorial illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
+  },
+  "date": "2026-12-22",
+  "accentPhrase": "Big SoCal"
 }

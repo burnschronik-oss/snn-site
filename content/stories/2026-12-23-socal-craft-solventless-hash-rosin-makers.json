@@ -1,0 +1,37 @@
+{
+  "slug": "socal-craft-solventless-hash-rosin-makers",
+  "position": 1,
+  "category": "Lifestyle & Culture · Craft Cannabis",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Feature, Dec. 23, 2026",
+  "headline": "Ice, Water and Pressure: Inside Southern California's Craft Solventless Hash and Rosin Scene",
+  "dek": "California's public license rolls show 122 of the state's 225 active Type 6 non-volatile manufacturing permits sit in Southern California, with 85 in Los Angeles County alone, as rosin climbs to 41% of statewide concentrate sales.",
+  "body": "Pull the Dec. 22, 2026 California DCC manufacturing rolls and 122 of the state's 225 active Type 6 non-volatile and mechanical extraction licenses sit in Southern California, with 85 in Los Angeles County alone.\n\nWe map the county-by-county Type 6 counts, look at Headset's November 2026 data showing rosin climbing to 41% of California concentrate sales, and profile the SoCal wash rooms and blind tasting tournaments driving the solventless scene.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/socal-craft-solventless-hash-rosin-makers/",
+    "label": "Read the full feature →"
+  },
+  "also": {
+    "href": "https://search.cannabis.ca.gov/",
+    "label": "California DCC license search",
+    "prefix": "source:"
+  },
+  "lead": true,
+  "image": {
+    "image": "images/articles/photos/socal-craft-solventless-hash-rosin-makers-hero.webp",
+    "og": "images/articles/photos/socal-craft-solventless-hash-rosin-makers-og.jpg",
+    "alt": "Macro close-up photograph of golden-brown cannabis hashish showing dense pressed resin trichomes.",
+    "caption": "File photo of pressed cannabis hashish. Photo by Määsk, public domain via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900,
+    "credit": {
+      "author": "Määsk",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haschich_Macrophoto.jpg",
+      "license": "Public domain"
+    }
+  },
+  "date": "2026-12-23",
+  "accentPhrase": "Solventless Hash"
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "dea-california-medical-marijuana-registration-hold",
+  "position": 4,
+  "category": "State · California",
+  "categoryClass": "state",
+  "source": "California DCC / Marijuana Moment",
+  "published": "Dec. 22, 2026",
+  "headline": "DEA Tells California It Won't Approve Any State Medical Marijuana Businesses Without Two Rule Changes",
+  "dek": "The Department of Cannabis Control warned licensees on Dec. 22 that DEA headquarters is blocking California Schedule III registrations over medical-recreational separation and written recommendations.",
+  "body": "Federal drug regulators told California officials last week that they will not approve any California medical marijuana applicants for Schedule III registration unless the state resolves two issues: separating medicinal and adult-use operations, and tightening California's requirements for written medical recommendations, according to a Dec. 22 update from the California Department of Cannabis Control.\n\nDCC said it is aware of at least one DEA order to show cause sent to a licensee that already obtained separate medicinal and adult-use licenses under the agency's emergency rulemaking, and noted that DEA did not answer when asked how much operational separation would be enough. Marijuana Moment reported that DEA has sent similar orders to applicants in at least six other jurisdictions while registering more than 900 medical dispensaries in states including Florida, Texas and Virginia.",
+  "link": {
+    "href": "https://mailchi.mp/cannabis/federalreschedulingupdate12222026",
+    "label": "Read the California DCC update →"
+  },
+  "also": {
+    "href": "https://www.marijuanamoment.net/dea-wont-approve-any-california-medical-marijuana-businesses-for-rescheduling-protections-unless-state-addresses-its-concerns-officials-say/",
+    "label": "Marijuana Moment coverage",
+    "prefix": "also:"
+  },
+  "image": {
+    "image": "images/articles/photos/dea-california-medical-marijuana-registration-hold-hero.webp",
+    "og": "images/articles/photos/dea-california-medical-marijuana-registration-hold-og.jpg",
+    "alt": "Exterior of the California State Capitol building in Sacramento framed by trees under a clear sky.",
+    "caption": "California State Capitol in Sacramento. Photo by Andre m, CC BY-SA 3.0 via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900,
+    "credit": {
+      "author": "Andre m",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sacramento,-California---State-Capitol_(cropped).jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  "date": "2026-12-23"
+}

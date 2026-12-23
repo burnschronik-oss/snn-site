@@ -1,0 +1,36 @@
+{
+  "slug": "hemp-plastic-fact-check-biodegradable-hype-vs-science",
+  "position": 2,
+  "category": "Science · Hemp",
+  "categoryClass": "sci",
+  "source": "The Stoner Post",
+  "published": "Explainer, Dec. 23, 2026",
+  "headline": "Can Hemp Really Replace Every Plastic? Sorting Polymer Science From Viral Hype",
+  "dek": "A viral X graphic claims everything plastic can be made from hemp and breaks down into soil in 180 days. Real polymer science says hemp works as a feedstock, but most commercial hemp plastic is still about 80% petroleum polypropylene.",
+  "body": "A viral X infographic claims everything plastic can be made from hemp and turns back into soil in 180 days. We checked the polymer chemistry, ASTM D6400 and EN 13432 composting standards, and peer-reviewed field tests.\n\nHemp hurd cellulose and lab-stage CBD polymers are real, but most commercial 'hemp plastic' is about 80% petroleum polypropylene that does not biodegrade in dirt, seawater or a landfill.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/hemp-plastic-fact-check-biodegradable-hype-vs-science/",
+    "label": "Read the explainer →"
+  },
+  "also": {
+    "href": "https://pubmed.ncbi.nlm.nih.gov/40753831/",
+    "label": "Waste Management field study",
+    "prefix": "source:"
+  },
+  "image": {
+    "image": "images/articles/photos/hemp-plastic-fact-check-biodegradable-hype-vs-science-hero.webp",
+    "og": "images/articles/photos/hemp-plastic-fact-check-biodegradable-hype-vs-science-og.jpg",
+    "alt": "Rows of green industrial hemp plants growing in a sunlit field under a blue sky.",
+    "caption": "Industrial hemp field in Maryland. Photo by USDAgov, public domain via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900,
+    "credit": {
+      "author": "USDAgov",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hemp_Farm_MD_(20200814-AMS-RAY-0004).jpg",
+      "license": "Public domain"
+    }
+  },
+  "date": "2026-12-23",
+  "accentPhrase": "Polymer Science"
+}
