@@ -1725,10 +1725,19 @@ main.s1 .s1-art-credit{clear:both;margin:6px 0 20px;font:400 12.5px/1.5 var(--bo
 main.s1 .s1-art{float:right;width:150px;margin:6px 0 10px;shape-margin:16px;position:relative}
 main.s1 .s1-art.s1-art-left{float:left}
 html main.s1 .s1-art img{display:block;width:100%;height:auto;max-width:none;background:none;border-radius:0;box-shadow:none;filter:drop-shadow(0 18px 24px rgba(0,0,0,.65)) drop-shadow(0 0 24px rgba(182,255,60,.14))}
-/* stat: oversized numeral in the flow, copy wraps beside it */
-main.s1 .s1-stat{float:left;width:min(44%,170px);margin:6px 20px 8px 0}
+/* stat: oversized numeral with its label. It is a block of its own: the old left float let the
+   lead's inline source line (".src2" / "a.src") run beside the numeral, squeezed against the right-floated spot art,
+   so the "80%" slash cut through "source:". Now the stat clears the spot art, takes the full column, and sets the
+   numeral beside its label with a neon divider and a real gap. Everything after it starts below it. */
+main.s1 .s1-stat{clear:both;float:none;display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;width:auto;max-width:100%;margin:26px 0 22px}
+main.s1 .s1-stat strong{flex:0 0 auto}
+main.s1 .s1-stat span{flex:1 1 180px;min-width:0;max-width:30em;margin-top:0;padding:4px 0 4px 20px;border-top:0;border-left:3px solid var(--neon)}
+/* the lead's source line and the spot-art credit always start on their own line below the stat and the art */
+main.s1 .s1-prose>.src2,main.s1 .s1-prose>a.src,main.s1 .s1-prose>.src2+a.src{display:block;clear:both}
+main.s1 .s1-prose>a.src{width:fit-content;max-width:100%;margin-top:6px}
+main.s1 .s1-stat~.src2,main.s1 .s1-stat~a.src{margin-top:4px}
 main.s1 .s1-stat strong{display:block;font:900 clamp(66px,19vw,108px)/.82 var(--serif-d);color:var(--neon);letter-spacing:-.04em;text-shadow:0 0 34px rgba(182,255,60,.4);white-space:nowrap}
-main.s1 .s1-stat span{display:block;margin-top:10px;padding-top:9px;border-top:3px solid var(--neon);font:800 13px/1.25 var(--disp);letter-spacing:.14em;text-transform:uppercase;color:#fff}
+main.s1 .s1-stat span{display:block;font:800 13px/1.25 var(--disp);letter-spacing:.14em;text-transform:uppercase;color:#fff}
 /* pull quote: full-bleed atmospheric break, edge-faded, glowing neon */
 main.s1 .s1-break{clear:both;position:relative;isolation:isolate;width:100vw;margin:46px 0 46px calc(50% - 50vw);padding:84px 24px}
 main.s1 .s1-break .s1-break-img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:70% 40%;border-radius:0;background:none;box-shadow:none;
@@ -1742,14 +1751,16 @@ main.s1 .column .hero img{background:none}
 main.s1 .more-news,main.s1 .keep-reading{color:var(--text)}
 @media (max-width:359px){
   main.s1 .s1-art{width:112px}
-  main.s1 .s1-stat{width:42%}
+  main.s1 .s1-stat{gap:8px 14px}
+  main.s1 .s1-stat span{flex-basis:130px;padding-left:14px}
 }
 @media (min-width:900px){
   main.s1 :is(.s1-prose,.article-body,.cont-body) :is(p,li){font-size:21px}
   main.s1 .column .s1-dek{font-size:27px}
   main.s1 .s1-art{width:250px;margin-left:24px}
   main.s1 .s1-art.s1-art-left{margin-left:0;margin-right:24px}
-  main.s1 .s1-stat{width:230px;margin-right:26px}
+  main.s1 .s1-stat{gap:12px 30px;margin:32px 0 26px}
+  main.s1 .s1-stat span{padding-left:28px;font-size:15px}
   main.s1 .s1-stat strong{font-size:150px}
   main.s1 .s1-prose h2,main.s1 .cont-body h2,main.s1 .article-body h2{font-size:38px}
   .s1-open{min-height:min(74svh,700px)}
@@ -1811,7 +1822,7 @@ html[data-theme="light"] main.s1 .column .tags span{background:#ffffff;color:#3d
 html[data-theme="light"] main.s1 .s1-art-credit{color:#555a55}
 html[data-theme="light"] main.s1 .s1-art img{filter:drop-shadow(0 14px 18px rgba(40,36,20,.28))}
 html[data-theme="light"] main.s1 .s1-stat strong{text-shadow:none}
-html[data-theme="light"] main.s1 .s1-stat span{color:#0d0d12;border-top-color:#5aa300}
+html[data-theme="light"] main.s1 .s1-stat span{color:#0d0d12;border-left-color:#5aa300}
 /* pull quote: a deep green-black band so the glowing neon quote keeps its punch on a light page */
 html[data-theme="light"] main.s1 .s1-break::before{background:linear-gradient(180deg,#fbf9f3 0,rgba(11,13,12,.78) 16%,rgba(11,13,12,.8) 84%,#fbf9f3 100%)}
 html[data-theme="light"] main.s1 .s1-break blockquote{color:#b6ff3c}
