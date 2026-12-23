@@ -2465,6 +2465,46 @@
       "license": "Original AI-generated editorial illustration by The Stoner Post",
       "kind": "Style #1 in-article spot art (transparent PNG amber dropper bottle and pipette). Original art, no third-party source.",
       "checked": "2026-12-23"
+    },
+    {
+      "article": "content/stories/2026-12-23-carmelo-anthony-owtlet-live-cannabis-shopping-network.json",
+      "slug": "carmelo-anthony-owtlet-live-cannabis-shopping-network-spot",
+      "file": "assets/images/articles/spot/owtlet-live-shopping-phone.png",
+      "license": "Original AI-generated editorial illustration by The Stoner Post",
+      "kind": "transparent PNG spot illustration (live-shopping phone on ring-light tripod, bag, jar). Original art, no third-party source.",
+      "checked": "2026-12-23"
+    },
+    {
+      "article": "content/stories/2026-12-23-dea-california-medical-marijuana-registration-hold.json",
+      "slug": "dea-california-medical-marijuana-registration-hold-spot",
+      "file": "assets/images/articles/spot/dea-california-registration-hold-padlock.png",
+      "license": "Original AI-generated editorial illustration by The Stoner Post",
+      "kind": "transparent PNG spot illustration (padlock on cannabis-leaf tag with paperwork and stamp). Original art, no third-party source.",
+      "checked": "2026-12-23"
+    },
+    {
+      "article": "content/stories/2026-12-23-joe-rogan-blasts-republicans-marijuana-rescheduling.json",
+      "slug": "joe-rogan-blasts-republicans-marijuana-rescheduling-spot",
+      "file": "assets/images/articles/spot/rogan-rescheduling-microphone-leaf.png",
+      "license": "Original AI-generated editorial illustration by The Stoner Post",
+      "kind": "transparent PNG spot illustration (generic podcast microphone and cannabis leaf, no likeness). Original art, no third-party source.",
+      "checked": "2026-12-23"
+    },
+    {
+      "article": "content/culture/2026-12-23-keeping-cannabis-away-from-dogs-cats-holiday-guests.json",
+      "slug": "keeping-cannabis-away-from-dogs-cats-holiday-guests-spot",
+      "file": "assets/images/articles/spot/pets-holiday-stash-lockbox.png",
+      "license": "Original AI-generated editorial illustration by The Stoner Post",
+      "kind": "transparent PNG spot illustration (dog and cat beside a locked stash jar, holly). Original art, no third-party source.",
+      "checked": "2026-12-23"
+    },
+    {
+      "article": "content/grow/2026-12-23-choosing-cannabis-genetics-socal-cold-snaps-powdery-mildew.json",
+      "slug": "choosing-cannabis-genetics-socal-cold-snaps-powdery-mildew-spot",
+      "file": "assets/images/articles/spot/genetics-seedling-frost-pot.png",
+      "license": "Original AI-generated editorial illustration by The Stoner Post",
+      "kind": "transparent PNG spot illustration (seedling in terracotta pot with frost snowflake). Original art, no third-party source.",
+      "checked": "2026-12-23"
     }
   ]
 }

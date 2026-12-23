@@ -32,5 +32,20 @@
     }
   },
   "date": "2026-12-23",
-  "accentPhrase": "Polymer Science"
+  "accentPhrase": "Polymer Science",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/hemp-plastic-shives.png",
+      "alt": "Cutout photo of pale woody hemp shives, the cellulose-rich hurd core of the hemp stalk, on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "Photo by Florian Gerlach (CC BY-SA 3.0) via Wikimedia Commons"
+    }
+  ],
+  "statCallout": {
+    "number": "80%",
+    "label": "of most commercial hemp plastic is petroleum polypropylene",
+    "afterParagraph": 2
+  }
 }

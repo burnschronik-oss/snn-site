@@ -27,5 +27,20 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
     }
   },
-  "date": "2026-12-23"
+  "date": "2026-12-23",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/owtlet-live-shopping-phone.png",
+      "alt": "Illustration of a smartphone on a ring-light tripod showing a green play button, with a plain paper shopping bag and an amber glass jar beside it, on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    }
+  ],
+  "pullQuote": {
+    "text": "Consumers need more than access. They need understanding.",
+    "kicker": "Carmelo Anthony, in the Owtlet announcement",
+    "afterParagraph": 2
+  }
 }

@@ -33,5 +33,20 @@
     }
   },
   "date": "2026-12-23",
-  "accentPhrase": "Actually Changes"
+  "accentPhrase": "Actually Changes",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/reschedule-deschedule-gavel.png",
+      "alt": "Cutout photo of a wooden judge's gavel on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "Photo by Santeri Viinamäki (CC BY-SA 4.0) via Wikimedia Commons"
+    }
+  ],
+  "statCallout": {
+    "number": "8",
+    "label": "real-world differences between rescheduling and descheduling",
+    "afterParagraph": 2
+  }
 }

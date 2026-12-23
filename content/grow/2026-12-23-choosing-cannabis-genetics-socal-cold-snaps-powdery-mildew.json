@@ -29,13 +29,13 @@
     }
   },
   "statCallout": {
-    "number": "29–32°F",
-    "label": "Light-frost range mature outdoor cannabis tolerates",
+    "number": "29°F",
+    "label": "Low end of the light frost mature plants tolerate",
     "afterParagraph": 2
   },
   "body": [
     "Southern California spoils outdoor growers until a clear January night drops inland valleys like Temecula, Murrieta or the High Desert right down to freezing, or a damp coastal marine layer turns a dense canopy white with powdery mildew. Before you pick what to run next under [California's six-plant adult home-grow allowance](https://www.cannabis.ca.gov/consumers/whats-legal/), university extension research points to a simpler edge than buying another bottle of spray: pick genetics suited to the stress your yard or tent actually gets.",
-    "We covered [how to spot and manage powdery mildew](/grow/powdery-mildew-indoor-cannabis-winter-grow/) last week and [prepping outdoor beds for spring](/grow/spring-outdoor-grow-starts-in-december/) earlier in December. Choosing the right cultivar before germination is the upstream half of both jobs.",
+    "We covered [how to spot and manage powdery mildew](https://thestonerpost.com/grow/powdery-mildew-indoor-cannabis-winter-grow/) last week and [prepping outdoor beds for spring](https://thestonerpost.com/grow/spring-outdoor-grow-starts-in-december/) earlier in December. Choosing the right cultivar before germination is the upstream half of both jobs.",
     {
       "type": "h2",
       "html": "What cold nights actually do to cannabis plants",
@@ -49,7 +49,7 @@
       "glance": "Cornell's screening of 105 USDA germplasm accessions shows wide genetic variation in resistance to powdery mildew."
     },
     "For indoor tents and humid coastal patios, powdery mildew (*Golovinomyces ambrosiae*) is the bigger headache. A September 2024 [Cornell University Hemp fact sheet](https://bpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/a/7491/files/2024/09/LVignale-PM-Fact-Sheet-2024_09_08.pdf) calls powdery mildew one of the most prevalent diseases in indoor cultivation and states bluntly that one of the most effective control methods is using genetically resistant cultivars. Screening 105 accessions from the USDA Germplasm Repository, Cornell researchers found a wide range of susceptibility across *Cannabis sativa* genetics, pointing to specific markers including Powdery Mildew Locus 1 (CsPM1) and the susceptibility gene Mildew Locus O 1 (CsMLO1).",
-    "For home growers, the practical lesson is straightforward: when you ask a licensed California nursery or fellow local grower about clones or seeds for a coastal patio or cool garage tent, ask about mold resistance, internode spacing and bud density before you ask about THC numbers. Open, airy flower structure dries faster after morning dew than rock-hard golf-ball colas, and resistant lines save you weeks of spraying. Growing something tough this winter? Share a photo and your cultivar notes through our [Submit Your Grow form](/grow/#submit-your-grow)."
+    "For home growers, the practical lesson is straightforward: when you ask a licensed California nursery or fellow local grower about clones or seeds for a coastal patio or cool garage tent, ask about mold resistance, internode spacing and bud density before you ask about THC numbers. Open, airy flower structure dries faster after morning dew than rock-hard golf-ball colas, and resistant lines save you weeks of spraying. Growing something tough this winter? Share a photo and your cultivar notes through our [Submit Your Grow form](https://thestonerpost.com/grow/#submit-your-grow)."
   ],
   "sources": [
     {
@@ -68,5 +68,20 @@
       "label": "California DCC: What's Legal (Home Cultivation Rules)",
       "href": "https://www.cannabis.ca.gov/consumers/whats-legal/"
     }
-  ]
+  ],
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/genetics-seedling-frost-pot.png",
+      "alt": "Illustration of a young cannabis seedling in a terracotta pot beside a pale-blue frost crystal snowflake, on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    }
+  ],
+  "pullQuote": {
+    "text": "Ask about mold resistance, internode spacing and bud density before you ask about THC numbers.",
+    "kicker": "The Stoner Post · Grow",
+    "afterParagraph": 6
+  }
 }

@@ -32,5 +32,20 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     }
   },
-  "date": "2026-12-23"
+  "date": "2026-12-23",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/dea-california-registration-hold-padlock.png",
+      "alt": "Illustration of a brass padlock hanging from a green cannabis-leaf-shaped tag beside a stack of blank paperwork with a rubber stamp, on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    }
+  ],
+  "statCallout": {
+    "number": "900+",
+    "label": "medical dispensaries DEA has registered in other states",
+    "afterParagraph": 2
+  }
 }

@@ -33,5 +33,20 @@
     }
   },
   "date": "2026-12-23",
-  "accentPhrase": "Solventless Hash"
+  "accentPhrase": "Solventless Hash",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/socal-solventless-bubble-hash.png",
+      "alt": "Close-up cutout of a pressed ice-water bubble hash piece on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "File photo by Syd Storm (CC0) via Wikimedia Commons"
+    }
+  ],
+  "statCallout": {
+    "number": "122",
+    "label": "of California's 225 active Type 6 licenses sit in SoCal",
+    "afterParagraph": 2
+  }
 }

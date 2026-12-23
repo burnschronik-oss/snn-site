@@ -31,5 +31,20 @@
       "license": "Public domain"
     }
   },
-  "date": "2026-12-23"
+  "date": "2026-12-23",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/rogan-rescheduling-microphone-leaf.png",
+      "alt": "Illustration of a vintage chrome podcast microphone in front of a large green cannabis leaf, on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    }
+  ],
+  "pullQuote": {
+    "text": "…what's wrong with these Republicans when it comes to weed",
+    "kicker": "Joe Rogan on the Dec. 22 episode, per Mediaite",
+    "afterParagraph": 2
+  }
 }

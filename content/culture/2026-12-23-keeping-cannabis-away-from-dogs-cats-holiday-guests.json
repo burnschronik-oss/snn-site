@@ -31,7 +31,7 @@
     }
   },
   "statCallout": {
-    "number": "72 hrs",
+    "number": "72h",
     "label": "How long THC intoxication signs can last in dogs",
     "afterParagraph": 2
   },
@@ -78,6 +78,16 @@
     {
       "label": "Pet Poison Helpline: Holiday Pet Dangers",
       "href": "https://www.petpoisonhelpline.com/uncategorized/holiday-pet-dangers/"
+    }
+  ],
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/pets-holiday-stash-lockbox.png",
+      "alt": "Illustration of a sleepy dog and a curled cat beside an amber glass stash jar locked in a clear box, with a sprig of holly, on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
     }
   ]
 }

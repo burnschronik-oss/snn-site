@@ -33,5 +33,15 @@
     }
   },
   "date": "2026-12-23",
-  "accentPhrase": "Houseguests and Pets"
+  "accentPhrase": "Houseguests and Pets",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/pets-holiday-stash-lockbox.png",
+      "alt": "Illustration of a sleepy dog and a curled cat beside an amber glass stash jar locked in a clear box, with a sprig of holly, on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    }
+  ]
 }
