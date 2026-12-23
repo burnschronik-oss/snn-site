@@ -69,7 +69,7 @@ const RULES = [
   ] },
   { h: "Prize", p: [
     "One (1) winner will receive one (1) prize pack.",
-    "One prize pack: Gallant Gravity Water Pipe, Glass Signature Edition (provided free by Gallant; ARV $59.99), Royal Queen Seeds papers, filter tips and grinder, Kanha holiday stickers and The Stoner Post stickers (combined ARV under $40). Total ARV under $100. Prize provided free by Gallant; The Stoner Post was not paid for this giveaway. Prize images are illustrations; actual items may vary in appearance.",
+    "One prize pack: Gallant Gravity Water Pipe (provided free by Gallant; ARV $59.99), Royal Queen Seeds papers, filter tips and grinder, Kanha holiday stickers and The Stoner Post stickers (combined ARV under $40). Total ARV under $100. Prize provided free by Gallant; The Stoner Post was not paid for this giveaway. Prize images are illustrations; actual items may vary in appearance.",
     "The prize pack includes no cannabis, THC, seeds or other controlled substance, and no lighter or fuel. Prize ships by private carrier with adult signature required to a verified address in an eligible state. Sponsor may substitute a prize of equal or greater value if the prize cannot lawfully be delivered to the winner.",
     "Sponsor pays shipping. The prize is not transferable, and no cash alternative is offered. The winner is solely responsible for any taxes.",
   ] },
