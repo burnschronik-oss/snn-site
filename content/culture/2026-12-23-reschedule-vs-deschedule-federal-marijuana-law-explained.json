@@ -39,6 +39,24 @@
       "shape": "auto",
       "afterParagraph": 1,
       "credit": "Photo by Santeri Viinamäki (CC BY-SA 4.0) via Wikimedia Commons"
+    },
+    {
+      "src": "images/articles/spot/reschedule-280e-coin-stack.png",
+      "alt": "A tilted stack of gold coins wrapped in a loosened iron chain with a fresh cannabis leaf on top, cut out on a transparent background.",
+      "side": "left",
+      "shape": "auto",
+      "section": 2,
+      "paragraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    },
+    {
+      "src": "images/articles/spot/reschedule-state-federal-padlock.png",
+      "alt": "An open brass padlock with a small ornate key and a cannabis leaf charm hanging from the shackle, cut out on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "section": 4,
+      "paragraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
     }
   ],
   "statCallout": {

@@ -236,6 +236,24 @@
       "shape": "auto",
       "afterParagraph": 3,
       "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    },
+    {
+      "src": "images/articles/spot/mct-carrier-oil-lineup.png",
+      "alt": "A pat of butter, an olive oil bottle, a jar of coconut oil and a clear bottle of MCT oil with a lifted dropper, cut out on a transparent background.",
+      "side": "left",
+      "shape": "auto",
+      "section": 4,
+      "paragraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    },
+    {
+      "src": "images/articles/spot/mct-decarb-herbal-infuser.png",
+      "alt": "A stainless countertop herbal infuser with a glass lid, golden oil and herb inside, with loose buds and a wooden spoon in front, cut out on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "section": 6,
+      "paragraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
     }
   ],
   "statCallout": {

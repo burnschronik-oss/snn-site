@@ -38,6 +38,24 @@
       "shape": "auto",
       "afterParagraph": 1,
       "credit": "File photo by Syd Storm (CC0) via Wikimedia Commons"
+    },
+    {
+      "src": "images/articles/spot/rosin-cold-cure-jar-dabber.png",
+      "alt": "An open amber glass jar of pale golden cold-cured rosin with a steel dabber holding a golden dab across the rim, cut out on a transparent background.",
+      "side": "left",
+      "shape": "auto",
+      "section": 2,
+      "paragraph": 2,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    },
+    {
+      "src": "images/articles/spot/rosin-ice-water-wash-bucket.png",
+      "alt": "A steel bucket of ice and cold water with a green micron mesh bag of frosty buds lifted out dripping, cut out on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "section": 3,
+      "paragraph": 2,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
     }
   ],
   "statCallout": {

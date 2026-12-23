@@ -36,6 +36,24 @@
       "shape": "auto",
       "afterParagraph": 1,
       "credit": "Photo by Florian Gerlach (CC BY-SA 3.0) via Wikimedia Commons"
+    },
+    {
+      "src": "images/articles/spot/hemp-plastic-compost-pile.png",
+      "alt": "A mound of dark compost with a cracked, half-decomposed molded fiber tray buried in it and a small seedling growing on top, cut out on a transparent background.",
+      "side": "left",
+      "shape": "auto",
+      "section": 3,
+      "paragraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    },
+    {
+      "src": "images/articles/spot/hemp-plastic-fiber-clamshell.png",
+      "alt": "An open tan molded fiber food clamshell with visible hemp flecks beside a small tuft of raw hemp fiber, cut out on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "section": 4,
+      "paragraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
     }
   ],
   "statCallout": {

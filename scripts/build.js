@@ -210,6 +210,35 @@ function pngSize(file) {
   return { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20) };
 }
 
+// Per-section spot art (Dec. 23, 2026). In a column or review body, an inArticleArt entry may say where it goes by topic
+// instead of counting paragraphs: { "section": 2, "paragraph": 1 } = after paragraph 1 of the 2nd h2 section ("section": 0 is the
+// intro above the first h2; "paragraph" defaults to 1). It is resolved here to the same afterParagraph number the rest of the build
+// uses, so old files that use afterParagraph keep working. The art must be followed by at least one more paragraph in its own section,
+// so the text has something to wrap and the float never runs into the next heading.
+function resolveArtSections(item, where) {
+  if (!Array.isArray(item.inArticleArt) || !Array.isArray(item.body)) return;
+  const sections = [[]];
+  let count = 0;
+  for (const block of item.body) {
+    if (block && typeof block === "object" && block.type === "h2") sections.push([]);
+    else if (isProseBlock(block)) sections[sections.length - 1].push(++count);
+  }
+  item.inArticleArt.forEach((art, index) => {
+    if (!art || typeof art !== "object") return;
+    const at = `${where}.inArticleArt[${index}]`;
+    if (art.section === undefined && art.paragraph === undefined) return;
+    if (art.afterParagraph !== undefined) fail(`${at} uses either afterParagraph or section (+ paragraph), not both`);
+    if (!Number.isInteger(art.section) || art.section < 0 || art.section >= sections.length) fail(`${at}.section must be a whole number from 0 (the intro) to ${sections.length - 1} (the number of h2 sections)`);
+    const paragraph = art.paragraph === undefined ? 1 : art.paragraph;
+    const list = sections[art.section];
+    if (!Number.isInteger(paragraph) || paragraph < 1 || paragraph > list.length) fail(`${at}.paragraph must be a whole number from 1 to ${list.length} (the paragraphs in section ${art.section})`);
+    if (paragraph === list.length) fail(`${at} would land on the last paragraph of section ${art.section}, with nothing left to wrap beside it. Use an earlier paragraph`);
+    art.afterParagraph = list[paragraph - 1];
+    delete art.section;
+    delete art.paragraph;
+  });
+}
+
 function validateStyleOneExtras(item, titleText, paragraphCount, where) {
   if (item.accentPhrase !== undefined) {
     const phrase = str(item, "accentPhrase", where);
@@ -225,7 +254,7 @@ function validateStyleOneExtras(item, titleText, paragraphCount, where) {
     if (!Array.isArray(item.inArticleArt) || !item.inArticleArt.length) fail(`${where}.inArticleArt must be a non-empty array`);
     item.inArticleArt.forEach((art, index) => {
       const at = `${where}.inArticleArt[${index}]`;
-      only(art, ["src", "alt", "side", "shape", "afterParagraph", "caption", "credit"], at);
+      only(art, ["src", "alt", "side", "shape", "afterParagraph", "section", "paragraph", "caption", "credit"], at);
       const src = str(art, "src", at);
       if (!S1_SPOT_RE.test(src)) fail(`${at}.src must look like images/articles/spot/name.png (a transparent PNG)`);
       const abs = path.join(ROOT, "assets", src);
@@ -967,6 +996,7 @@ function validateReview(review, fileName, where) {
   if (review.rating) validateReviewRating(review.rating, `${where}.rating`);
   if (review.photos !== undefined) validateReviewPhotos(review.photos, where);
   if (review.image !== undefined) validateArticleImage(review.image, `${where}.image`);
+  resolveArtSections(review, where);
   validateStyleOneExtras(review, review.title, review.body.filter(isProseBlock).length, where);
   review.path = reviewPath(review);
   review.column = "The Weekly Burn";
@@ -1297,6 +1327,7 @@ function validateColumn(article, fileName, where, byline, folder) {
   if (!Array.isArray(article.sources)) fail(`${where}.sources must be an array`);
   article.sources.forEach((source, index) => validateColumnSource(source, `${where}.sources[${index}]`));
   if (article.image !== undefined) validateArticleImage(article.image, `${where}.image`);
+  resolveArtSections(article, where);
   validateStyleOneExtras(article, article.title, article.body.filter(isProseBlock).length, where);
   const isDraft = fileName.startsWith("_") || article.publish === false;
   if (folder === "culture" && !isDraft && (article.category === undefined || article.categoryClass === undefined)) {
@@ -4166,9 +4197,23 @@ function renderContinuation(story, piece, prefix) {
     if (typeof b === "string" || (b && b.type === "p") || (b && !b.type && b.html)) paragraphsSeen++;
     if (paragraphsSeen >= 2) { split = i + 1; break; }
   }
-  const render = (list) => list.map((block) => renderColumnBlock(block, prefix)).join("\n");
-  const head = render(blocks.slice(0, split));
-  const tail = render(blocks.slice(split));
+  // The full piece's own spot art (section art, added Dec. 23, 2026) rides along on the story page too. Art the story already
+  // shows in its own lead (same file) is skipped so nothing appears twice. Stat callouts and pull quotes stay with the story.
+  const storyArt = new Set((story.inArticleArt || []).map((art) => art.src));
+  const pieceArt = (piece.inArticleArt || []).filter((art) => !storyArt.has(art.src));
+  const artAfter = new Map();
+  pieceArt.forEach((art) => artAfter.set(art.afterParagraph, (artAfter.get(art.afterParagraph) || "") + renderS1Art(art, prefix)));
+  let proseSeen = 0;
+  const rendered = blocks.map((block) => {
+    let html = renderColumnBlock(block, prefix);
+    if (isProseBlock(block)) {
+      proseSeen++;
+      if (artAfter.has(proseSeen)) html += artAfter.get(proseSeen);
+    }
+    return html;
+  });
+  const head = rendered.slice(0, split).join("\n");
+  const tail = rendered.slice(split).join("\n") + renderS1ArtCredits({ inArticleArt: pieceArt });
   const sameHero = story.image && piece.image && story.image.image === piece.image.image;
   const pieceHero = !sameHero && piece.image ? renderHero(piece.image, prefix) : "";
   const bylineNote = piece.byline && !HOUSE_BYLINES.has(piece.byline) ? `<p class="cont-byline">By ${esc(piece.byline)}</p>` : "";

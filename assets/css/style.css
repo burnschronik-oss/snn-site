@@ -1749,6 +1749,18 @@ main.s1 .s1-break small{display:block;max-width:720px;margin:18px auto 0;font:80
 /* things that were built for the light page */
 main.s1 .column .hero img{background:none}
 main.s1 .more-news,main.s1 .keep-reading{color:var(--text)}
+/* per-section spot art: any heading, box, stat, quote or credit starts below a float from the section above, and on a phone the art
+   stays narrow so the text beside it keeps a readable column (about 190px at 390px wide, never a one-word sliver) */
+main.s1 .s1-prose :is(h3,.col-box,.movie-row,.s1-break){clear:both}
+@media (max-width:899px){
+  main.s1 .s1-art.s1-art-left{margin-right:12px}
+  main.s1 .s1-art.s1-art-right{margin-left:12px}
+}
+@media (max-width:520px){
+  main.s1 .s1-art{width:126px;shape-margin:12px}
+  main.s1 .s1-art.s1-art-left{margin-right:8px}
+  main.s1 .s1-art.s1-art-right{margin-left:8px}
+}
 @media (max-width:359px){
   main.s1 .s1-art{width:112px}
   main.s1 .s1-stat{gap:8px 14px}
