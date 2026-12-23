@@ -23,6 +23,8 @@ const SIZES = {
   "river-thumb": "(max-width: 640px) calc(100vw - 40px), 200px",
   "fc-img": "(max-width: 640px) calc(50vw - 28px), 270px",
   "rk-img": "80px",
+  "s1-hero-img": "100vw",
+  "s1-break-img": "100vw",
   "tease-thumb": "(max-width: 640px) calc(100vw - 40px), 370px",
   "pin-card-img": "96px",
   potw: "(max-width: 800px) calc(100vw - 40px), 1140px",
@@ -68,6 +70,7 @@ function skipImage(tag, src) {
   if (!src || /^(https?:|data:|\/\/)/.test(src)) return true;
   if (!/\.(webp|jpe?g|png)$/i.test(src)) return true; // svg logos
   if (/house-ads\//.test(src)) return true; // small game art and icons
+  if (/images\/articles\/spot\//.test(src)) return true; // Style #1 transparent spot art: a flattened JPEG fallback would lose the alpha
   if (/images\/giveaway\//.test(src)) return true; // promo banners are already sized, and sit inside their own <picture>
   if (/-og\.(jpe?g|png)$/i.test(src)) return true;
   if (/\sdata-preview\b/.test(tag) || /\shidden\b/.test(tag)) return true;

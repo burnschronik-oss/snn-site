@@ -109,5 +109,26 @@
   "caption": "Original AI-generated editorial illustration by The Stoner Post.",
   "width": 1600,
   "height": 900
+ },
+ "accentPhrase": "Big SoCal",
+ "inArticleArt": [
+  {
+   "src": "images/articles/spot/small-farms-big-socal-craft-jar.png",
+   "alt": "A clear glass curing jar packed with trimmed cannabis buds, cut out on a transparent background.",
+   "side": "right",
+   "shape": "auto",
+   "afterParagraph": 1,
+   "credit": "Original AI-generated editorial illustration by The Stoner Post"
+  }
+ ],
+ "statCallout": {
+  "number": "586",
+  "label": "Active outdoor & mixed-light licenses",
+  "afterParagraph": 3
+ },
+ "pullQuote": {
+  "text": "Craft is one of the most abused words in retail weed.",
+  "kicker": "The Stoner Post · Lifestyle & Culture",
+  "afterParagraph": 5
  }
 }

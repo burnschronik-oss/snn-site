@@ -203,6 +203,23 @@ A gap card, for a region you checked and could not verify, sets `"type": "gap"` 
 
 In prose fields (`headline`, `body`, `what`, `details`, `caveat`, `expires`, `license`, food and place notes, munchies and picks prose, and the picture caption), wrap a phrase in single asterisks for italics: `*Jimmy Kimmel Live*`. Do not put HTML in any field. Write an ampersand as `&`. The build escapes it.
 
+## Style #1 article layout (standard from Dec. 22, 2026)
+
+Every article page uses the dark "Rolling Stone / GQ" feature layout (Sean, Dec. 22, 2026). It applies to News stories, Lifestyle & Culture, Pop Culture, Grow and Weekly Burn reviews. Nothing extra is needed: an article with no new fields still gets the full-bleed hero that fades into the page, the serif headline, the neon kicker, a drop cap on the opening paragraph, and the dark "In this story" box.
+
+What the build does for you:
+- **Opener.** The hero dissolves into the page on a dark scrim, with the headline sitting on it. Neon green (`#b6ff3c`) appears only on dark ground. A headline longer than 50 characters with a colon ("Main idea: what the story covers") shows as a big line plus a small caps line. The h1 text stays whole. If an article's hero is a poster with its own headline baked in, set `image.slider` to a text-free picture. The opener uses that picture so the words are never doubled.
+- **Drop cap.** Only on a plain opening paragraph that starts with a letter and runs 120+ characters. Short summaries, links first and lists get none.
+- **The article area stays dark in both site themes.** Fonts are Playfair Display (headline), Newsreader (body), Barlow Condensed and Inter, all served from the site (SIL OFL, in `assets/fonts/`).
+
+Optional fields, in any story, column or review JSON (all validated by the build):
+- `accentPhrase`: words from the headline set in neon italic, for example `"Big SoCal"`. Leave it out for a plain white headline.
+- `inArticleArt`: a list of `{ "src", "alt", "side": "left"|"right", "shape": "auto"|"circle", "afterParagraph": n, "caption"?, "credit"? }`. Spot art is a transparent PNG at `assets/images/articles/spot/<name>.png`, under 250 KB, about 560 px wide. After adding one, run `python3 scripts/compute-art-shape.py` (needs Pillow) and commit `content/art-shapes.json` with it. The text then wraps the art's outline with `shape-outside` and there is no box. If the outline is missing the build warns and wraps the image rectangle. Credit original art as "Original AI-generated editorial illustration by The Stoner Post" (the default). Also add a row to `content/photo-credits.json`.
+- `statCallout`: `{ "number": "586", "label": "Active outdoor & mixed-light licenses", "afterParagraph": n }`. An oversized neon number with the copy wrapping beside it. Number is 8 characters or fewer.
+- `pullQuote`: `{ "text", "kicker"?, "afterParagraph": n }`. A full-bleed glowing quote over the article's own picture, 160 characters or fewer. Use a sentence from the piece.
+
+`afterParagraph` counts plain paragraphs only (not headings or lists) and the element lands right after paragraph n. Put art and stats before a long paragraph, not before a heading or a short list. Keep floats at least two paragraphs apart. Check the page at 390 px and 1280 px before publishing.
+
 ## House style: sound human
 
 Sean, Dec. 9, 2026: "take 'Why it matters:' phrasing out of all future articles. That is a key indicator of AI written content." / "same with anything else that indicates or points toward ai." At 1:29 PM PT the same day, Sean approved scrubbing the existing published content too. On Dec. 9, 2026 the leftover labels "What happens next:", "Here's the headline version:", "One caution:" and "Our read:" were removed and banned under the same rule. Every piece we write, daily or weekly, news or column, follows this section.

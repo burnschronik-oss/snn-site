@@ -1638,3 +1638,136 @@ html[data-theme="light"] .world{--w-none:#d9d4c7;--w-stroke:#fbf9f3;--w-var:#5b2
   html[data-theme="light"] .mast.is-open .menu-kicker{color:#c8c4b6}
   html[data-theme="light"] .mast.is-open .menu-sub a.menu-more{color:#f3f0e6;background:#14161c;border-color:#3a4150}
 }
+
+/* ======================================================================
+   Style #1 article layout (Rolling Stone / GQ dark feature), Dec. 22, 2026.
+   Every article page: full-bleed hero that dissolves into obsidian, serif headline, neon accent, drop cap,
+   and optional spot art, stat and pull quote that sit inside the prose. Neon #b6ff3c is used on dark grounds only.
+   The article area keeps its own dark palette in both site themes.
+   ====================================================================== */
+@font-face{font-family:"Playfair Display";src:url("../fonts/PlayfairDisplay-normal-900.woff2") format("woff2");font-weight:900;font-style:normal;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url("../fonts/PlayfairDisplay-italic-900.woff2") format("woff2");font-weight:900;font-style:italic;font-display:swap}
+@font-face{font-family:"Newsreader";src:url("../fonts/Newsreader-normal-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Newsreader";src:url("../fonts/Newsreader-normal-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Newsreader";src:url("../fonts/Newsreader-italic-400.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
+main.s1{
+  --neon:#b6ff3c; --obs:#0b0d0c; --obs2:#111412;
+  --serif-d:"Playfair Display",Georgia,"Times New Roman",serif;
+  --serif:"Newsreader","Iowan Old Style",Georgia,"Times New Roman",serif;
+  --paper:#0b0d0c; --text:#e9ece6; --muted:#a9b1a8; --soft:#d9ded4;
+  --card:#141814; --card-warm:#111412; --nav:#1b211d;
+  --border:#3a423b; --shadow:#000; --line:#2a302b;
+  --link:#b6ff3c; --input:#0e110f; --focus:#ff5a72;
+  --haze-text:#c4b5fd; --red-text:#ff6b80;
+  --caveat:#3a2e14; --caveat-text:#f3d48a; --ok-bg:#123322; --ok-fg:#8ee0ad; --ok-line:#3d8f62; --gapcard:#2a2340;
+  max-width:none; padding:0; background:var(--obs); color:var(--text); overflow-x:clip;
+}
+.s1-in{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+/* opener: the picture dissolves into the page, no box */
+.s1-open{position:relative;display:flex;align-items:flex-end;min-height:min(78svh,620px);isolation:isolate;overflow:hidden}
+.s1-open.no-img{min-height:0;background:radial-gradient(90% 120% at 15% 0,rgba(182,255,60,.12),transparent 60%),var(--obs)}
+.s1-open .s1-hero{position:absolute;inset:0;z-index:-1;margin:0;
+  -webkit-mask-image:linear-gradient(to bottom,#000 0,#000 38%,rgba(0,0,0,.55) 66%,transparent 98%);
+  mask-image:linear-gradient(to bottom,#000 0,#000 38%,rgba(0,0,0,.55) 66%,transparent 98%)}
+.s1-open .s1-hero img.s1-hero-img{display:block;width:100%;height:100%;aspect-ratio:auto;border-radius:0;object-fit:cover;object-position:62% 30%;background:var(--obs)}
+.s1-open .s1-hero::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(to bottom,rgba(11,13,12,.78) 0,rgba(11,13,12,0) 26%),
+  radial-gradient(130% 90% at 35% 100%,rgba(11,13,12,.94),rgba(11,13,12,.6) 55%,transparent 82%)}
+.s1-top{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding-top:6px}
+.s1-top .crumbs{margin:0}
+.s1-top .crumbs ol,.s1-top .crumbs a,.s1-top .crumbs li,.s1-top .crumbs [aria-current]{color:#f1f4ec;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+.s1-top .crumbs li+li::before{color:#f1f4ec}
+.s1-age{flex:none;margin-top:8px;background:rgba(11,13,12,.82);border:1.5px solid var(--neon);color:var(--neon);padding:5px 9px 4px;border-radius:3px;font:800 15px/1 var(--disp);letter-spacing:.12em}
+.s1-ot{position:relative;padding-top:110px;padding-bottom:24px}
+.s1-kicker{margin:0 0 14px;display:flex;align-items:center;gap:10px;font:800 14px/1.2 var(--disp);letter-spacing:.15em;text-transform:uppercase;color:var(--neon)}
+.s1-kicker::before{content:"";flex:none;width:24px;height:3px;background:var(--neon);box-shadow:0 0 14px var(--neon)}
+.s1-h1{margin:0;font:900 clamp(40px,11vw,112px)/.96 var(--serif-d);letter-spacing:-.02em;color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.7);text-wrap:balance;overflow-wrap:break-word;hyphens:manual}
+.s1-h1.t-xl{font-size:clamp(46px,12.4vw,108px)}
+.s1-h1.t-l{font-size:clamp(40px,10.2vw,96px)}
+.s1-h1.t-m{font-size:clamp(34px,8.6vw,76px)}
+.s1-h1.t-s{font-size:clamp(30px,7vw,58px);line-height:1.02}
+.s1-h1 .g{color:var(--neon);font-style:italic;text-shadow:0 0 30px rgba(182,255,60,.28),0 2px 20px rgba(0,0,0,.75)}
+.s1-sub{display:block;margin-top:16px;font:600 15px/1.35 var(--disp);letter-spacing:.2em;text-transform:uppercase;color:#e8eee3;text-shadow:0 1px 14px rgba(0,0,0,.85)}
+/* body column */
+main.s1 .column{max-width:720px;margin-left:auto;margin-right:auto;font-family:var(--serif);color:var(--text)}
+main.s1 .s1-figcap{margin:12px 0 0;font:400 12.5px/1.5 var(--body);color:#9aa49a}
+main.s1 .s1-figcap .photo-credit{display:block;font-size:12px;margin-top:2px}
+main.s1 .s1-figcap a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+main.s1 .column .s1-dek{margin:18px 0 20px;font:italic 400 22px/1.42 var(--serif);color:#fff}
+main.s1 .column .s1-by{display:flex;gap:6px 14px;align-items:center;flex-wrap:wrap;margin:0;padding:14px 0;border-top:1px solid #2a302b;border-bottom:1px solid #2a302b;font:700 13px/1.3 var(--disp);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+main.s1 .column .s1-by i{width:4px;height:4px;background:var(--neon);border-radius:50%;flex:none}
+main.s1 .column .art-meta{margin:14px 0 6px}
+main.s1 .column .share-row{margin:8px 0 6px}
+main.s1 .column .toc{margin:22px 0 30px;padding:0;background:none;border:0;border-radius:0;box-shadow:none}
+main.s1 .column .toc-h{margin:0 0 6px;font:800 13px/1 var(--disp);letter-spacing:.24em;color:var(--neon)}
+main.s1 .column .toc ol{margin:0;padding:0 0 0 2.2em}
+main.s1 .column .toc li{margin:0;padding:11px 0 11px 6px;border-top:1px solid #262c27;font:400 15px/1.35 var(--body);color:var(--muted)}
+main.s1 .column .toc li:last-child{border-bottom:1px solid #262c27}
+main.s1 .column .toc li::marker{color:var(--neon);font:900 22px/1 var(--serif-d)}
+main.s1 .column .toc li.toc-plain{padding-left:0;margin-left:-2.2em}
+main.s1 .column .toc a{display:inline;color:#fff;font:700 16px/1.25 var(--body);border-bottom:0;text-decoration:none}
+main.s1 .column .toc a:hover{background:none;color:var(--neon)}
+main.s1 .column .toc-note{margin:2px 0 0;font:400 14.5px/1.4 var(--body);color:var(--muted)}
+/* prose */
+main.s1 :is(.s1-prose,.article-body,.cont-body) :is(p,li){font:400 18px/1.6 var(--serif);color:var(--text);margin-top:0}
+main.s1 :is(.s1-prose,.article-body,.cont-body) p{margin:0 0 1.05em;hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
+main.s1 :is(.s1-prose,.article-body,.cont-body) strong{font-weight:600;color:#fff}
+main.s1 :is(.s1-prose,.article-body,.cont-body) a{color:var(--neon);text-decoration-thickness:1px;text-underline-offset:3px}
+main.s1 :is(.s1-prose,.article-body,.cont-body) li::marker{color:var(--neon)}
+main.s1 :is(.s1-prose,.cont-body) :is(p.strain-law,p.poster-note){font:400 14px/1.5 var(--body);color:var(--muted)}
+main.s1 .s1-prose h2,main.s1 .cont-body h2,main.s1 .article-body h2{clear:both;margin:42px 0 14px;font:900 30px/1.08 var(--serif-d);letter-spacing:-.01em;color:#fff}
+main.s1 .s1-prose h2::before,main.s1 .cont-body h2::before,main.s1 .article-body h2::before{content:"";display:block;width:44px;height:4px;background:var(--neon);margin-bottom:14px;box-shadow:0 0 14px rgba(182,255,60,.6)}
+main.s1 .s1-prose h3,main.s1 .cont-body h3{color:#fff}
+main.s1 p.s1-drop::first-letter{float:left;font:900 5.3em/.78 var(--serif-d);color:var(--neon);padding:.06em .1em 0 0;text-shadow:0 0 28px rgba(182,255,60,.35)}
+main.s1 .column .tags span{background:var(--card);color:var(--muted);border:1px solid var(--line)}
+main.s1 .s1-art-credit{clear:both;margin:6px 0 20px;font:400 12.5px/1.5 var(--body);color:#8f998f}
+/* spot art: transparent cutout, text hugs its outline (shape-outside comes from the PNG's alpha) */
+main.s1 .s1-art{float:right;width:150px;margin:6px 0 10px;shape-margin:16px;position:relative}
+main.s1 .s1-art.s1-art-left{float:left}
+html main.s1 .s1-art img{display:block;width:100%;height:auto;max-width:none;background:none;border-radius:0;box-shadow:none;filter:drop-shadow(0 18px 24px rgba(0,0,0,.65)) drop-shadow(0 0 24px rgba(182,255,60,.14))}
+/* stat: oversized numeral in the flow, copy wraps beside it */
+main.s1 .s1-stat{float:left;width:min(44%,170px);margin:6px 20px 8px 0}
+main.s1 .s1-stat strong{display:block;font:900 clamp(66px,19vw,108px)/.82 var(--serif-d);color:var(--neon);letter-spacing:-.04em;text-shadow:0 0 34px rgba(182,255,60,.4);white-space:nowrap}
+main.s1 .s1-stat span{display:block;margin-top:10px;padding-top:9px;border-top:3px solid var(--neon);font:800 13px/1.25 var(--disp);letter-spacing:.14em;text-transform:uppercase;color:#fff}
+/* pull quote: full-bleed atmospheric break, edge-faded, glowing neon */
+main.s1 .s1-break{clear:both;position:relative;isolation:isolate;width:100vw;margin:46px 0 46px calc(50% - 50vw);padding:84px 24px}
+main.s1 .s1-break .s1-break-img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:70% 40%;border-radius:0;background:none;box-shadow:none;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 24%,#000 76%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 24%,#000 76%,transparent 100%)}
+main.s1 .s1-break::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,var(--obs) 0,rgba(11,13,12,.66) 24%,rgba(11,13,12,.72) 76%,var(--obs) 100%)}
+main.s1 .s1-break blockquote{margin:0 auto;max-width:720px;font:900 italic clamp(30px,8.4vw,60px)/1.07 var(--serif-d);letter-spacing:-.01em;color:var(--neon);text-shadow:0 0 26px rgba(182,255,60,.45),0 2px 18px rgba(0,0,0,.9);text-wrap:balance}
+main.s1 .s1-break blockquote::before{content:"\201C";display:block;font-size:1.7em;line-height:.5;height:.5em;margin-bottom:.12em}
+main.s1 .s1-break small{display:block;max-width:720px;margin:18px auto 0;font:800 13px/1.2 var(--disp);letter-spacing:.22em;text-transform:uppercase;color:#e4eadf}
+/* things that were built for the light page */
+main.s1 .column .hero img{background:none}
+main.s1 .more-news,main.s1 .keep-reading{color:var(--text)}
+@media (max-width:359px){
+  main.s1 .s1-art{width:112px}
+  main.s1 .s1-stat{width:42%}
+}
+@media (min-width:900px){
+  main.s1 :is(.s1-prose,.article-body,.cont-body) :is(p,li){font-size:21px}
+  main.s1 .column .s1-dek{font-size:27px}
+  main.s1 .s1-art{width:250px;margin-left:24px}
+  main.s1 .s1-art.s1-art-left{margin-left:0;margin-right:24px}
+  main.s1 .s1-stat{width:230px;margin-right:26px}
+  main.s1 .s1-stat strong{font-size:150px}
+  main.s1 .s1-prose h2,main.s1 .cont-body h2,main.s1 .article-body h2{font-size:38px}
+  .s1-open{min-height:min(74svh,700px)}
+  .s1-ot{padding-top:150px;padding-bottom:34px}
+}
+@media (min-width:1080px){
+  /* the right rail shares the row, so the pull quote fills the article column instead of the whole window */
+  main.s1 .s1-break{width:auto;margin-left:0;margin-right:0}
+  main.s1 .s1-break .s1-break-img{-webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent 100%);mask-image:radial-gradient(closest-side,#000 55%,transparent 100%)}
+}
+html[data-theme="light"] main.s1 .read-progress span{background:linear-gradient(90deg,var(--lime),var(--gold),var(--red))}
+@media print{
+  main.s1,main.s1 .column{background:#fff;color:#000}
+  .s1-open{min-height:0}.s1-open .s1-hero,.s1-break-img{display:none}
+  .s1-h1,.s1-kicker,.s1-sub{color:#000;text-shadow:none}
+}
+main.s1 .column .share-row a,main.s1 .column .share-row button{color:var(--muted);text-decoration:none}
+main.s1 .column .share-row a:hover,main.s1 .column .share-row button:hover{color:var(--neon);text-decoration:underline}
+/* a list or heading right after the paragraph that sits beside a stat starts below it */
+main.s1 .s1-stat + p + :is(ul,ol,table,figure,blockquote){clear:both}
+main.s1 .s1-art + p + :is(ul,ol,table){clear:both}

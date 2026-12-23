@@ -172,6 +172,200 @@ function sliderImageOf(image) {
   return { image: s.image, alt: s.alt, caption: s.caption, credit: s.credit, width: s.width || image.width, height: s.height || image.height };
 }
 
+// ---- Style #1 magazine article layout (Sean, Dec. 22, 2026) ----
+// Every article page (news stories, Lifestyle & Culture, Grow, Pop Culture, Weekly Burn reviews) renders in the dark
+// "Rolling Stone / GQ" feature layout: full-bleed hero that dissolves into the page, serif headline with an optional neon accent
+// phrase, drop cap, and three optional magazine elements that sit inside the prose with no boxes:
+//   accentPhrase  "Big SoCal"                      neon italic words inside the headline
+//   inArticleArt  [{ src, alt, side, shape, afterParagraph, caption?, credit? }]   transparent PNG spot art, text wraps its outline
+//   statCallout   { number, label, afterParagraph }   oversized neon number with the copy wrapping beside it
+//   pullQuote     { text, kicker?, afterParagraph }   full-bleed glowing pull quote over the article's picture
+// afterParagraph counts the body's plain paragraphs (not headings or lists): the element lands right after paragraph n.
+// See "Style #1 article layout" in README.md. Pages without these fields still get the new look.
+const S1_SPOT_RE = /^images\/articles\/spot\/[A-Za-z0-9][A-Za-z0-9._-]*\.png$/;
+const S1_ART_CREDIT = "Original AI-generated editorial illustration by The Stoner Post";
+let ART_SHAPES = null;
+
+function artShapes() {
+  if (!ART_SHAPES) {
+    const file = path.join(ROOT, "content", "art-shapes.json");
+    ART_SHAPES = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : {};
+  }
+  return ART_SHAPES;
+}
+
+// A plain paragraph block of a column body: a string, a {type:"p"} block, or an untyped {html} block.
+function isProseBlock(block) {
+  if (typeof block === "string") return true;
+  if (!block || typeof block !== "object") return false;
+  if (block.type === "p") return block.html !== POSTER_NOTE;
+  return !block.type && typeof block.html === "string";
+}
+
+function pngSize(file) {
+  const buf = fs.readFileSync(file);
+  if (buf.length < 24 || buf.toString("latin1", 1, 4) !== "PNG") return null;
+  return { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20) };
+}
+
+function validateStyleOneExtras(item, titleText, paragraphCount, where) {
+  if (item.accentPhrase !== undefined) {
+    const phrase = str(item, "accentPhrase", where);
+    if (/[*<>]/.test(phrase)) fail(`${where}.accentPhrase must be plain words`);
+    if (!plain(titleText).includes(phrase)) fail(`${where}.accentPhrase must be words that appear in the headline`);
+  }
+  const after = (obj, at) => {
+    if (!Number.isInteger(obj.afterParagraph) || obj.afterParagraph < 1 || obj.afterParagraph > paragraphCount) {
+      fail(`${at}.afterParagraph must be a whole number from 1 to ${paragraphCount} (the element lands after that paragraph of the body)`);
+    }
+  };
+  if (item.inArticleArt !== undefined) {
+    if (!Array.isArray(item.inArticleArt) || !item.inArticleArt.length) fail(`${where}.inArticleArt must be a non-empty array`);
+    item.inArticleArt.forEach((art, index) => {
+      const at = `${where}.inArticleArt[${index}]`;
+      only(art, ["src", "alt", "side", "shape", "afterParagraph", "caption", "credit"], at);
+      const src = str(art, "src", at);
+      if (!S1_SPOT_RE.test(src)) fail(`${at}.src must look like images/articles/spot/name.png (a transparent PNG)`);
+      const abs = path.join(ROOT, "assets", src);
+      if (!fs.existsSync(abs)) fail(`${at}.src does not match a file at assets/${src}`);
+      const bytes = fs.statSync(abs).size;
+      if (bytes > 250 * 1024) fail(`${at}.src is ${bytes} bytes. Keep spot art under 250KB.`);
+      if (!pngSize(abs)) fail(`${at}.src is not a PNG file`);
+      if (typeof art.alt !== "string") fail(`${at}.alt must be a string (use "" for purely decorative art)`);
+      if (art.side !== "left" && art.side !== "right") fail(`${at}.side must be "left" or "right"`);
+      if (art.shape !== undefined && art.shape !== "auto" && art.shape !== "circle") fail(`${at}.shape must be "auto" or "circle"`);
+      after(art, at);
+      optionalStr(art, "caption", at);
+      optionalStr(art, "credit", at);
+    });
+  }
+  if (item.statCallout !== undefined) {
+    const at = `${where}.statCallout`;
+    only(item.statCallout, ["number", "label", "afterParagraph"], at);
+    if (str(item.statCallout, "number", at).length > 8) fail(`${at}.number is too long for the big numeral (8 characters max)`);
+    if (str(item.statCallout, "label", at).length > 60) fail(`${at}.label must be 60 characters or fewer`);
+    after(item.statCallout, at);
+  }
+  if (item.pullQuote !== undefined) {
+    const at = `${where}.pullQuote`;
+    only(item.pullQuote, ["text", "kicker", "afterParagraph"], at);
+    if (str(item.pullQuote, "text", at).length > 160) fail(`${at}.text must be 160 characters or fewer`);
+    optionalStr(item.pullQuote, "kicker", at);
+    after(item.pullQuote, at);
+  }
+}
+
+// shape-outside for a spot image: the traced silhouette from content/art-shapes.json (made by scripts/compute-art-shape.py),
+// a circle, or null (the text then wraps the image's rectangle, which is still clean for transparent art).
+function s1ArtShape(art) {
+  if (art.shape === "circle") return "circle(50% at 50% 50%)";
+  const sha = require("crypto").createHash("sha1").update(fs.readFileSync(path.join(ROOT, "assets", art.src))).digest("hex");
+  const entry = artShapes()[art.src];
+  if (!entry || entry.sha1 !== sha) {
+    console.warn(`Style #1: no current outline for ${art.src}. Run: python3 scripts/compute-art-shape.py (the text wraps the image box until then)`);
+    return null;
+  }
+  return entry.polygon;
+}
+
+function renderS1Art(art, prefix) {
+  const size = pngSize(path.join(ROOT, "assets", art.src));
+  const shape = s1ArtShape(art);
+  return `<figure class="s1-art s1-art-${art.side}"${shape ? ` style="shape-outside:${esc(shape)}"` : ""}><img src="${esc(prefix + art.src)}" alt="${esc(art.alt)}" width="${size.width}" height="${size.height}" loading="lazy" decoding="async"></figure>`;
+}
+
+function renderS1Stat(stat) {
+  return `<div class="s1-stat"><strong>${esc(stat.number)}</strong><span>${esc(stat.label)}</span></div>`;
+}
+
+function renderS1Pull(pull, image, prefix) {
+  const pic = image ? sliderImageOf(image) : null;
+  const img = pic ? `<img class="s1-break-img" src="${esc(prefix + pic.image)}" alt="" width="${pic.width}" height="${pic.height}" loading="lazy" decoding="async">` : "";
+  return `<aside class="s1-break${pic ? "" : " no-img"}" aria-label="Pull quote">${img}<blockquote>${esc(pull.text)}</blockquote>${pull.kicker ? `<small>${esc(pull.kicker)}</small>` : ""}</aside>`;
+}
+
+// Map of paragraph number -> html for the art, stat and pull quote that land after that paragraph.
+function buildS1Extras(item, prefix) {
+  const map = new Map();
+  const add = (n, html) => map.set(n, (map.get(n) || "") + html);
+  (item.inArticleArt || []).forEach((art) => add(art.afterParagraph, renderS1Art(art, prefix)));
+  if (item.statCallout) add(item.statCallout.afterParagraph, renderS1Stat(item.statCallout));
+  if (item.pullQuote) add(item.pullQuote.afterParagraph, renderS1Pull(item.pullQuote, item.image, prefix));
+  return map;
+}
+
+function renderS1ArtCredits(item) {
+  const lines = [];
+  for (const art of item.inArticleArt || []) {
+    const line = [art.caption, art.credit || S1_ART_CREDIT].filter(Boolean).map((t) => String(t).replace(/\.$/, "")).join(". ");
+    if (!lines.includes(line)) lines.push(line);
+  }
+  return lines.length ? `<p class="s1-art-credit">Spot art: ${esc(lines.join(". "))}.</p>` : "";
+}
+
+// Drop cap only on a real opening paragraph: starts with a letter, and long enough that it is not a one-line summary.
+function s1DropOk(raw) {
+  const text = plain(String(raw));
+  return /^[A-Za-z]/.test(text) && text.length >= 120;
+}
+
+function s1DropFirst(html, firstBlock) {
+  const raw = typeof firstBlock === "string" ? firstBlock : firstBlock && firstBlock.type === "p" ? firstBlock.html : "";
+  if (!raw || /^</.test(String(raw).trim()) || !s1DropOk(String(raw).replace(/<[^>]+>/g, ""))) return html;
+  return html.replace("<p>", '<p class="s1-drop">');
+}
+
+function s1Paragraphs(value, extras) {
+  const parts = String(value).split(/\n\n+/).map((part) => part.trim()).filter(Boolean);
+  const out = [];
+  parts.forEach((part, index) => {
+    out.push(`<p${index === 0 && s1DropOk(part) && !/^[\[*]/.test(part) ? ' class="s1-drop"' : ""}>${inline(part)}</p>`);
+    if (extras && extras.has(index + 1)) out.push(extras.get(index + 1));
+  });
+  return out.join("\n        ");
+}
+
+function s1AccentHtml(text, accent) {
+  const at = accent ? text.indexOf(accent) : -1;
+  if (at < 0) return esc(text);
+  return esc(text.slice(0, at)) + '<em class="g">' + esc(accent) + "</em>" + esc(text.slice(at + accent.length));
+}
+
+// A long headline with a colon ("Main idea: what the story covers") splits into a big line and a small caps line.
+// The h1 text stays whole for readers and search engines.
+function renderS1Headline(text, accent) {
+  const raw = String(text);
+  const tierOf = (n) => (n <= 30 ? "xl" : n <= 48 ? "l" : n <= 72 ? "m" : "s");
+  if (raw.includes("*")) return { html: inline(raw), tier: tierOf(plain(raw).length) };
+  const m = raw.length > 50 ? /^(.{14,}?): (.{15,})$/.exec(raw) : null;
+  const main = m ? m[1] : raw;
+  const sub = m ? m[2] : "";
+  return {
+    html: `<span class="s1-t">${s1AccentHtml(main, accent)}</span>` + (sub ? `<span class="s1-sub"><span class="sr-only">: </span>${s1AccentHtml(sub, accent)}</span>` : ""),
+    tier: tierOf(main.length),
+  };
+}
+
+// Full-bleed opener. The picture fades into the page; the headline sits on a dark scrim. When an article's hero is a poster
+// with its own headline baked in, its text-free slider picture is used here so the words are never doubled.
+function renderS1Opener({ crumbs, kicker, headline, accent, image, prefix }) {
+  const pic = image ? sliderImageOf(image) : null;
+  const h = renderS1Headline(headline, accent);
+  const fig = pic
+    ? `<figure class="hero s1-hero"><img class="s1-hero-img" src="${esc((prefix || "") + pic.image)}" alt="${esc(pic.alt)}" width="${pic.width}" height="${pic.height}" fetchpriority="high" decoding="async"></figure>`
+    : "";
+  return `<header class="s1-open${pic ? "" : " no-img"}">${fig}<div class="s1-top s1-in">${crumbs}<span class="s1-age" aria-label="For adults 21 and older">21+</span></div><div class="s1-ot s1-in"><p class="s1-kicker">${esc(kicker)}</p><h1 class="s1-h1 t-${h.tier}">${h.html}</h1></div></header>`;
+}
+
+function renderS1Figcap(image) {
+  if (!image) return "";
+  const pic = sliderImageOf(image);
+  const caption = pic.caption || (pic.credit ? "" : ILLUSTRATION_CAPTION);
+  const credit = pic.credit ? renderPhotoCredit(pic.credit) : "";
+  if (!caption && !credit) return "";
+  return `<p class="s1-figcap">${esc(caption)}${credit}</p>`;
+}
+
 // Real photos carry a credit: one object or a list of them (a photo made from two pictures).
 // { author, authorUrl?, source, sourceUrl, license, licenseUrl?, subject? }. Only licensed photos are allowed:
 // public domain, CC0, CC BY, CC BY-SA, or the Unsplash and Pexels licenses. See notes/photo-licensing.md.
@@ -623,7 +817,7 @@ function sortStories(stories) {
 }
 
 function validateStoryFile(story, fileName, where) {
-  only(story, ["date", "slug", "lead", "position", "category", "categoryClass", "source", "published", "headline", "dek", "body", "link", "also", "clock", "updated", "image"], where);
+  only(story, ["date", "slug", "lead", "position", "category", "categoryClass", "source", "published", "headline", "dek", "body", "link", "also", "clock", "updated", "image", "accentPhrase", "inArticleArt", "statCallout", "pullQuote"], where);
   parseIso(story.date, `${where}.date`);
   const slug = str(story, "slug", where);
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) fail(`${where}.slug must be lowercase words separated by hyphens`);
@@ -644,6 +838,7 @@ function validateStoryFile(story, fileName, where) {
   alsoLink(story.also, `${where}.also`);
   if (story.clock) validateClock(story.clock, `${where}.clock`);
   if (story.image !== undefined) validateArticleImage(story.image, `${where}.image`);
+  validateStyleOneExtras(story, story.headline, String(story.body).split(/\n\n+/).filter((p) => p.trim()).length, where);
   if (story.updated) {
     parseIso(story.updated, `${where}.updated`);
     if (story.updated < story.date) fail(`${where}.updated cannot be earlier than date`);
@@ -743,7 +938,7 @@ function reviewPath(review) {
 }
 
 function validateReview(review, fileName, where) {
-  only(review, ["publish", "title", "dek", "byline", "date", "slug", "section", "column", "category", "reader_review", "tags", "disclosure", "notice_21", "product", "rating", "body", "sources", "photos", "image"], where);
+  only(review, ["publish", "title", "dek", "byline", "date", "slug", "section", "column", "category", "reader_review", "tags", "disclosure", "notice_21", "product", "rating", "body", "sources", "photos", "image", "accentPhrase", "inArticleArt", "statCallout", "pullQuote"], where);
   str(review, "title", where);
   str(review, "dek", where);
   str(review, "byline", where);
@@ -770,6 +965,7 @@ function validateReview(review, fileName, where) {
   if (review.rating) validateReviewRating(review.rating, `${where}.rating`);
   if (review.photos !== undefined) validateReviewPhotos(review.photos, where);
   if (review.image !== undefined) validateArticleImage(review.image, `${where}.image`);
+  validateStyleOneExtras(review, review.title, review.body.filter(isProseBlock).length, where);
   review.path = reviewPath(review);
   review.column = "The Weekly Burn";
 }
@@ -1077,7 +1273,7 @@ function loadColumns(folder, byline, includeDrafts) {
 }
 
 function validateColumn(article, fileName, where, byline, folder) {
-  only(article, ["publish", "title", "dek", "byline", "date", "slug", "category", "categoryClass", "tags", "body", "sources", "image"], where);
+  only(article, ["publish", "title", "dek", "byline", "date", "slug", "category", "categoryClass", "tags", "body", "sources", "image", "accentPhrase", "inArticleArt", "statCallout", "pullQuote"], where);
   str(article, "title", where);
   str(article, "dek", where);
   if (article.byline !== byline && !HOUSE_BYLINES.has(article.byline) && article.byline !== "Sean") fail(`${where}.byline must be "${byline}", "${houseByline(article.date)}" or "Sean"`);
@@ -1099,6 +1295,7 @@ function validateColumn(article, fileName, where, byline, folder) {
   if (!Array.isArray(article.sources)) fail(`${where}.sources must be an array`);
   article.sources.forEach((source, index) => validateColumnSource(source, `${where}.sources[${index}]`));
   if (article.image !== undefined) validateArticleImage(article.image, `${where}.image`);
+  validateStyleOneExtras(article, article.title, article.body.filter(isProseBlock).length, where);
   const isDraft = fileName.startsWith("_") || article.publish === false;
   if (folder === "culture" && !isDraft && (article.category === undefined || article.categoryClass === undefined)) {
     fail(`${where} needs category and categoryClass; they decide its section (see "Sections and categories" in README.md)`);
@@ -1234,8 +1431,9 @@ const POSTER_NOTE = "Posters are shown only to identify the films discussed. The
 
 // A styled entry figure (poster, title card or entry photo) that is followed by a one-item list, as in the
 // "Stocking stuffers" of the Top 10 Christmas movies, is wrapped with that list so the art stays beside its own entry.
-function renderColumnBlocks(blocks, prefix = "") {
+function renderColumnBlocks(blocks, prefix = "", extras = null) {
   const out = [];
+  let proseCount = 0;
   for (let i = 0; i < blocks.length; i++) {
     const block = blocks[i];
     const next = blocks[i + 1];
@@ -1248,6 +1446,10 @@ ${renderColumnBlock(next, prefix)}\
       continue;
     }
     out.push(renderColumnBlock(block, prefix));
+    if (isProseBlock(block)) {
+      proseCount++;
+      if (extras && extras.has(proseCount)) out.push(extras.get(proseCount));
+    }
   }
   return out.join("\
 ");
@@ -2981,6 +3183,8 @@ ${partial("notice-dismiss.js.html")}
 ${jsonLd || ""}
 <link rel="preload" href="${esc(prefix)}fonts/BarlowCondensed-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${esc(prefix)}fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
+${/class="wrap s1"/.test(main) ? `<link rel="preload" href="${esc(prefix)}fonts/PlayfairDisplay-normal-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${esc(prefix)}fonts/Newsreader-normal-400.woff2" as="font" type="font/woff2" crossorigin>` : ""}
 <link rel="stylesheet" href="${esc(prefix)}css/style.css">
 <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/*.xml","/*.pdf","/*.txt","/*.json","/search/*"]}}]},"eagerness":"moderate"}]}</script>
 ${partial("x-pixel.html")}
@@ -3100,7 +3304,7 @@ function renderEditionPage(edition, ctx) {
 <main id="top" class="wrap">
   ${body}
 </main>`;
-  const fine = `Issue No. ${number} · ${edition.dateDisplay}. ${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. The name is set in Barlow Condensed. ${TRADEMARK_LINE}`;
+  const fine = `Issue No. ${number} · ${edition.dateDisplay}. ${VISIT_NOTE} Fonts: Barlow Condensed, Inter, Playfair Display and Newsreader (SIL OFL), bundled locally. The name is set in Barlow Condensed. ${TRADEMARK_LINE}`;
   return renderDocument({
     title,
     description,
@@ -3151,7 +3355,7 @@ function renderArchivePage(editions, { prefix, potwIgnored, catalog = [], cultur
     main,
     showArchive: true,
     archivePage: true,
-    fine: `${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. The name is set in Barlow Condensed. ${TRADEMARK_LINE}`,
+    fine: `${VISIT_NOTE} Fonts: Barlow Condensed, Inter, Playfair Display and Newsreader (SIL OFL), bundled locally. The name is set in Barlow Condensed. ${TRADEMARK_LINE}`,
   });
 }
 
@@ -3188,7 +3392,7 @@ function pageShell(title, description, canonicalPath, prefix, body, showArchive,
     main: `${body}`,
     showArchive,
     archivePage: false,
-    fine: `${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. The name is set in Barlow Condensed. ${TRADEMARK_LINE}`,
+    fine: `${VISIT_NOTE} Fonts: Barlow Condensed, Inter, Playfair Display and Newsreader (SIL OFL), bundled locally. The name is set in Barlow Condensed. ${TRADEMARK_LINE}`,
     jsonLd,
     ogType,
     ogImage,
@@ -3359,19 +3563,27 @@ function renderReviewArticle(review, prefix) {
   const who = review.reader_review
     ? `Reader review, edited by The Stoner Post${review.byline ? `. ${review.byline}` : ""}`
     : review.byline;
-  const body = review.body.map((block) => renderColumnBlock(block)).join("\n");
+  const extras = buildS1Extras(review, prefix);
+  let proseCount = 0;
+  const body = review.body.map((block) => {
+    let html = renderColumnBlock(block);
+    if (isProseBlock(block)) {
+      proseCount++;
+      if (extras.has(proseCount)) html += "\n" + extras.get(proseCount);
+    }
+    return html;
+  }).join("\n");
   const sources = review.sources && review.sources.length
     ? `<h3>Sources</h3><ul>${review.sources.map((source) => renderColumnSource(source)).join("")}</ul>`
     : "";
-  return `<main id="top" class="wrap">${renderProgressBar()}${withGameRail(`<article class="column">
-    ${renderBreadcrumbs(articleTrail("review", review.title), prefix)}
-    <p class="week">The Weekly Burn · ${esc(REVIEW_CATEGORY_LABEL[review.category] || review.category)} · 21+</p>
-    <h1>${esc(review.title)}</h1>
-    <p class="dek">${esc(review.dek)}</p>
-    <p class="byline">${esc(who)}</p>
-    <p class="byline"><time datetime="${esc(review.date)}">${esc(formatLong(review.date))}</time></p>
+  const kicker = `The Weekly Burn · ${REVIEW_CATEGORY_LABEL[review.category] || review.category} · 21+`;
+  const opener = renderS1Opener({ crumbs: renderBreadcrumbs(articleTrail("review", review.title), prefix), kicker, headline: review.title, accent: review.accentPhrase, image: review.image, prefix });
+  return `<main id="top" class="wrap s1">${renderProgressBar()}${opener}<div class="s1-in">${withGameRail(`<article class="column s1-body">
+    ${renderS1Figcap(review.image)}
+    <p class="dek s1-dek">${esc(review.dek)}</p>
+    <p class="byline s1-by"><span>${esc(who)}</span><i></i><time datetime="${esc(review.date)}">${esc(formatLong(review.date))}</time></p>
     ${renderMetaRow(wordCount(`${review.title} ${review.dek} ${blocksText(review.body)}`), renderTopicChips(review.path, prefix))}
-    ${renderHero(review.image, prefix, { eager: true })}
+    <div class="s1-prose">
     <p>${esc(review.disclosure)}</p>
     <p class="strain-law">${esc(review.notice_21 || REVIEW_NOTICE)}</p>
     ${renderFacts(review.product, review.category)}
@@ -3379,11 +3591,13 @@ function renderReviewArticle(review, prefix) {
     ${renderRating(review.rating)}
     ${renderReviewPhotos(review.photos, prefix)}
     ${renderReviewAsk(prefix)}
+    </div>
+    ${renderS1ArtCredits(review)}
     ${sources}
     ${shareLink(prefix, review.path, review.title)}
     ${renderArticleCta(prefix)}
     ${renderKeepReading(review.path, prefix)}
-  </article>`, prefix, review.path)}
+  </article>`, prefix, review.path)}</div>
   </main>`;
 }
 
@@ -3433,29 +3647,32 @@ function renderColumnIndex(articles, folder, title, intro, prefix) {
 
 function renderArticle(article, prefix) {
   const withIds = withHeadingIds(article.body);
-  const paragraphs = renderColumnBlocks(withIds.blocks, prefix);
+  const extras = buildS1Extras(article, prefix);
+  const paragraphs = s1DropFirst(renderColumnBlocks(withIds.blocks, prefix, extras), withIds.blocks[0]);
   const kind = article.path.startsWith("/grow/") ? "grow" : "culture";
   const sources = article.sources.length
     ? `<ul>${article.sources.map((source) => renderColumnSource(source)).join("")}</ul>`
     : "";
   const tags = article.tags.map((tag) => `<span>${esc(tag)}</span>`).join(" ");
-  return `<main id="top" class="wrap">${renderProgressBar()}${withGameRail(`<article class="column">
-    ${renderBreadcrumbs(articleTrail(kind, article.title, article.categoryClass), prefix)}
-    <p class="week"><time datetime="${esc(article.date)}">${esc(formatLong(article.date))}</time></p>
-    <h1>${esc(article.title)}</h1>
-    <p class="dek">${esc(article.dek)}</p>
-    <p class="byline">By ${esc(article.byline)}</p>
+  const kicker = article.category || (kind === "grow" ? "Grow" : CULTURE_LIFESTYLE_NAME);
+  const opener = renderS1Opener({ crumbs: renderBreadcrumbs(articleTrail(kind, article.title, article.categoryClass), prefix), kicker, headline: article.title, accent: article.accentPhrase, image: article.image, prefix });
+  return `<main id="top" class="wrap s1">${renderProgressBar()}${opener}<div class="s1-in">${withGameRail(`<article class="column s1-body">
+    ${renderS1Figcap(article.image)}
+    <p class="dek s1-dek">${esc(article.dek)}</p>
+    <p class="byline s1-by"><span>By ${esc(article.byline)}</span><i></i><time datetime="${esc(article.date)}">${esc(formatLong(article.date))}</time></p>
     ${renderMetaRow(wordCount(`${article.title} ${article.dek} ${blocksText(article.body)}`), renderTopicChips(article.path, prefix))}
-    ${renderHero(article.image, prefix, { eager: true })}
     ${shareLink(prefix, article.path, article.title)}
     ${renderToc(withIds.toc)}
+    <div class="s1-prose">
     ${paragraphs}
+    </div>
+    ${renderS1ArtCredits(article)}
     <p class="tags">${tags}</p>
     <h3>Sources</h3>
     ${sources}
     ${renderArticleCta(prefix)}
     ${renderKeepReading(article.path, prefix)}
-  </article>`, prefix, article.path)}
+  </article>`, prefix, article.path)}</div>
   </main>`;
 }
 
@@ -3976,31 +4193,29 @@ function renderStoryArticle(story, prefix, all = []) {
   const updated = story.updated
     ? ` · Updated <time datetime="${esc(story.updated)}">${esc(formatLong(story.updated))}</time>`
     : "";
-  const hero = story.image ? renderHero(story.image, prefix, { eager: true }) : "";
   const clock = renderClock(story.clock);
   const extra = alsoHtml(story.also, { lead: false });
   const words = storyReadWords(story);
   const piece = ownPieceFor(story);
-  return `<main id="top" class="wrap">${renderProgressBar()}${withGameRail(`<article class="column">
-    ${renderBreadcrumbs(articleTrail("story", story.headline, story.categoryClass), prefix)}
-    <header class="article-head">
-      <span class="cat ${esc(story.categoryClass)}">${esc(story.category)}</span>
-      <h1>${inline(story.headline)}</h1>
-      <p class="dek">${inline(story.dek)}</p>
-      <p class="byline">By ${esc(storyCardByline(story))} · ${esc(story.published)}${updated}</p>
-      ${renderMetaRow(words, renderTopicChips(href, prefix))}
-    </header>
-    ${hero}
-    <div class="article-body">
-      ${paragraphs(story.body)}
+  const extras = buildS1Extras(story, prefix);
+  const accent = story.accentPhrase || (piece && piece.accentPhrase);
+  const opener = renderS1Opener({ crumbs: renderBreadcrumbs(articleTrail("story", story.headline, story.categoryClass), prefix), kicker: story.category, headline: story.headline, accent, image: story.image, prefix });
+  return `<main id="top" class="wrap s1">${renderProgressBar()}${opener}<div class="s1-in">${withGameRail(`<article class="column s1-body">
+    ${renderS1Figcap(story.image)}
+    <p class="dek s1-dek">${inline(story.dek)}</p>
+    <p class="byline s1-by">By ${esc(storyCardByline(story))} · ${esc(story.published)}${updated}</p>
+    ${renderMetaRow(words, renderTopicChips(href, prefix))}
+    <div class="article-body s1-prose">
+      ${s1Paragraphs(story.body, extras)}
       ${piece ? "" : storyLinkHtml(story.link)}
       ${extra}${clock}
     </div>
+    ${renderS1ArtCredits(story)}
     ${piece ? renderContinuation(story, piece, prefix) : ""}
     ${shareLink(prefix, href, story.headline)}
     ${renderArticleCta(prefix)}
     ${renderRelated(story, all, prefix)}
-  </article>`, prefix, href)}
+  </article>`, prefix, href)}</div>
   </main>`;
 }
 
@@ -5178,7 +5393,7 @@ function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture =
     topLeft: `<span><strong>404</strong> · Page not found</span>`,
     main: `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>Page not found</h2><p>That link does not match a page on The Stoner Post.</p></div><p><a class="src" href="/">Back to the front page</a> <a class="src" href="/search/">Search the site</a></p></section></main>`,
     showArchive,
-    fine: `${VISIT_NOTE} Fonts: Barlow Condensed and Inter (SIL OFL), bundled locally. The name is set in Barlow Condensed. ${TRADEMARK_LINE}`,
+    fine: `${VISIT_NOTE} Fonts: Barlow Condensed, Inter, Playfair Display and Newsreader (SIL OFL), bundled locally. The name is set in Barlow Condensed. ${TRADEMARK_LINE}`,
   }));
 
   assertOutput(outDir, editions, potw, { stories, reviews, culture, grow });
@@ -5448,7 +5663,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
       if (names[0] === "Neon Cube Blasters" || names[1] === "Neon Cube Blasters") fail("Story rail: Neon Cube Blasters must stay in the third row (Sean, Dec 8: OVERLAND and Melt Merge lead)");
       if (!(names.includes("OVERLAND") && names.includes("Melt Merge"))) fail("Story rail must list OVERLAND and Melt Merge in the two main slots");
     }
-    if (storyHtml.indexOf('<article class="column">') > storyHtml.indexOf('<aside class="house-ad game-rail"')) fail("Story rail must come after the article in reading order");
+    if (storyHtml.indexOf('<article class="column') > storyHtml.indexOf('<aside class="house-ad game-rail"')) fail("Story rail must come after the article in reading order");
     const canonical = ORIGIN + (stories[0].path || storyPath(stories[0]));
     if (!storyHtml.includes(`sharer.php?u=${encodeURIComponent(canonical)}`)) fail("Story page Facebook share is missing the canonical URL");
     const xHref = xIntent(canonical, stories[0].headline);
@@ -5678,7 +5893,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
       if (!fs.existsSync(path.join(outDir, item.image[key]))) fail(`${item.image[key]} was not copied into the site`);
     }
     const text = fs.readFileSync(path.join(outDir, file, "index.html"), "utf8");
-    if (!/<figure class="hero(?: hero-banner)?"/.test(text) || !text.includes(esc(item.image.alt))) fail(`/${file} is missing its hero image`);
+    if (!/<figure class="hero(?: hero-banner| s1-hero)?"/.test(text) || !(text.includes(esc(item.image.alt)) || (item.image.slider && text.includes(esc(item.image.slider.alt))))) fail(`/${file} is missing its hero image`);
     if (!text.includes(`<meta property="og:image" content="${ORIGIN}/${item.image.og}">`)) fail(`/${file} is missing its og:image`);
   }
 
