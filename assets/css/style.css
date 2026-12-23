@@ -1771,3 +1771,49 @@ main.s1 .column .share-row a:hover,main.s1 .column .share-row button:hover{color
 /* a list or heading right after the paragraph that sits beside a stat starts below it */
 main.s1 .s1-stat + p + :is(ul,ol,table,figure,blockquote){clear:both}
 main.s1 .s1-art + p + :is(ul,ol,table){clear:both}
+
+/* ======================================================================
+   Style #1 in light mode (Sean, Dec. 23, 2026): articles follow the site's Light/Dark switch.
+   Dark mode keeps the obsidian Style #1 look above unchanged. In light mode the page turns to warm paper
+   with ink text, and the neon accent becomes a deep leaf green so links, drop cap, stat and headings
+   keep strong contrast. The photo hero keeps its dark fade behind the white headline for readability.
+   ====================================================================== */
+html[data-theme="light"] main.s1{
+  --neon:#2f6b00; --obs:#fbf9f3; --obs2:#f4f1e6;
+  --paper:#fbf9f3; --text:#17191a; --muted:#555a55; --soft:#2f2f38;
+  --card:#ffffff; --card-warm:#fffdf4; --nav:#0d0d12;
+  --border:#0d0d12; --shadow:#0d0d12; --line:#d9d3c3;
+  --link:#2f6b00; --input:#ffffff; --focus:#5b2bd6;
+  --haze-text:#5b2bd6; --red-text:#d9072d;
+  --caveat:#fff3d9; --caveat-text:#7a4b00; --ok-bg:#e6f7ec; --ok-fg:#0b6a31; --ok-line:#98d7b0; --gapcard:#f1ecff;
+  background:var(--obs); color:var(--text);
+}
+/* hero: still dissolves, but into paper; headline sits on a dark scrim so it stays readable */
+html[data-theme="light"] .s1-open{background:#0b0d0c}
+html[data-theme="light"] .s1-open.no-img{background:radial-gradient(90% 120% at 15% 0,rgba(182,255,60,.12),transparent 60%),#0b0d0c}
+html[data-theme="light"] .s1-open .s1-hero img.s1-hero-img{background:#0b0d0c}
+html[data-theme="light"] .s1-kicker,html[data-theme="light"] .s1-h1 .g{color:#b6ff3c}
+html[data-theme="light"] .s1-kicker::before{background:#b6ff3c}
+html[data-theme="light"] .s1-age{border-color:#b6ff3c;color:#b6ff3c}
+/* body */
+html[data-theme="light"] main.s1 .s1-figcap{color:#555a55}
+html[data-theme="light"] main.s1 .column .s1-dek{color:#0d0d12}
+html[data-theme="light"] main.s1 .column .s1-by{border-color:#d9d3c3;color:#555a55}
+html[data-theme="light"] main.s1 .column .toc li{border-color:#d9d3c3;color:#555a55}
+html[data-theme="light"] main.s1 .column .toc a{color:#0d0d12}
+html[data-theme="light"] main.s1 .column .toc a:hover{color:#2f6b00}
+html[data-theme="light"] main.s1 :is(.s1-prose,.article-body,.cont-body) strong{color:#0d0d12}
+html[data-theme="light"] main.s1 .s1-prose h2,html[data-theme="light"] main.s1 .cont-body h2,html[data-theme="light"] main.s1 .article-body h2{color:#0d0d12}
+html[data-theme="light"] main.s1 .s1-prose h2::before,html[data-theme="light"] main.s1 .cont-body h2::before,html[data-theme="light"] main.s1 .article-body h2::before{background:#5aa300;box-shadow:none}
+html[data-theme="light"] main.s1 .s1-prose h3,html[data-theme="light"] main.s1 .cont-body h3{color:#0d0d12}
+html[data-theme="light"] main.s1 p.s1-drop::first-letter{text-shadow:none}
+html[data-theme="light"] main.s1 .column .tags span{background:#ffffff;color:#3d433d;border-color:#cfc9b8}
+html[data-theme="light"] main.s1 .s1-art-credit{color:#555a55}
+html[data-theme="light"] main.s1 .s1-art img{filter:drop-shadow(0 14px 18px rgba(40,36,20,.28))}
+html[data-theme="light"] main.s1 .s1-stat strong{text-shadow:none}
+html[data-theme="light"] main.s1 .s1-stat span{color:#0d0d12;border-top-color:#5aa300}
+/* pull quote: a deep green-black band so the glowing neon quote keeps its punch on a light page */
+html[data-theme="light"] main.s1 .s1-break::before{background:linear-gradient(180deg,#fbf9f3 0,rgba(11,13,12,.78) 16%,rgba(11,13,12,.8) 84%,#fbf9f3 100%)}
+html[data-theme="light"] main.s1 .s1-break blockquote{color:#b6ff3c}
+html[data-theme="light"] main.s1 .s1-break small{color:#e4eadf}
+html[data-theme="light"] main.s1 .column .share-row a:hover,html[data-theme="light"] main.s1 .column .share-row button:hover{color:#2f6b00}

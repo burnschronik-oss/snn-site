@@ -2446,6 +2446,25 @@
       "hostedDimensions": "1600x1200",
       "checked": "2026-12-23",
       "kind": "Munchies spot photo (Hodad's, San Diego)"
+    },
+    {
+      "article": "content/culture/2026-12-23-cannabis-tinctures-elixirs-mct-oil.json",
+      "slug": "cannabis-tinctures-elixirs-mct-oil",
+      "file": "assets/images/articles/photos/cannabis-tinctures-elixirs-mct-oil-hero.webp",
+      "author": "The Stoner Post",
+      "license": "Original AI-generated editorial illustration by The Stoner Post",
+      "originalDimensions": "1600x900",
+      "hostedDimensions": "1600x900",
+      "checked": "2026-12-23",
+      "kind": "AI-generated editorial illustration: amber glass tincture bottle with black rubber-bulb dropper on dark slate, glass pipette dripping golden oil, neon-green lit cannabis leaf in the background"
+    },
+    {
+      "article": "content/culture/2026-12-23-cannabis-tinctures-elixirs-mct-oil.json",
+      "slug": "cannabis-tinctures-elixirs-mct-oil-spot",
+      "file": "assets/images/articles/spot/cannabis-tinctures-elixirs-mct-oil-dropper.png",
+      "license": "Original AI-generated editorial illustration by The Stoner Post",
+      "kind": "Style #1 in-article spot art (transparent PNG amber dropper bottle and pipette). Original art, no third-party source.",
+      "checked": "2026-12-23"
     }
   ]
 }
