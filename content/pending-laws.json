@@ -1,0 +1,251 @@
+{
+  "checkedDate": "2026-12-23",
+  "disclaimer": "A bill being filed doesn't mean it will pass. Statuses and dates come from the linked sources on the day we checked. Information only, not legal advice. 21+.",
+  "categories": [
+    {
+      "id": "prefiled",
+      "label": "Pre-Filed 2027"
+    },
+    {
+      "id": "announced",
+      "label": "Announced"
+    },
+    {
+      "id": "committee",
+      "label": "In Committee"
+    },
+    {
+      "id": "onechamber",
+      "label": "Passed One Chamber"
+    },
+    {
+      "id": "ballot",
+      "label": "Ballot 2028"
+    },
+    {
+      "id": "rulemaking",
+      "label": "Rulemaking"
+    },
+    {
+      "id": "decided",
+      "label": "Decided Nov. 2026"
+    }
+  ],
+  "pending": [
+    {
+      "state": "Texas",
+      "code": "TX",
+      "category": "prefiled",
+      "statusLabel": "Pre-Filed 2027",
+      "bills": "HB 369, HB 362, SB 237",
+      "billNumbers": [
+        "HB 369",
+        "HB 362",
+        "SB 237"
+      ],
+      "summary": "Prefiled bills to legalize adult use. Adults 21+ could carry up to 2 oz (2.5 oz in the Senate bill) and grow at home, with a licensed market.",
+      "nextMilestone": "Session starts in January 2027",
+      "source": {
+        "name": "Marijuana Moment",
+        "url": "https://www.marijuanamoment.net/marijuana-would-be-legalized-statewide-in-texas-under-new-bills-filed-for-2027-session/",
+        "date": "2026-11-10"
+      },
+      "ticker": "HB 369, HB 362 and SB 237 would legalize adult use. Prefiled for 2027"
+    },
+    {
+      "state": "South Carolina",
+      "code": "SC",
+      "category": "prefiled",
+      "statusLabel": "Pre-Filed 2027",
+      "bills": "H. 3043, H. 3520, H. 3519, H. 3503",
+      "billNumbers": [
+        "H. 3043",
+        "H. 3520",
+        "H. 3519",
+        "H. 3503"
+      ],
+      "summary": "Prefiled bills: decriminalize up to 1 oz (H. 3043), a medical program (H. 3520), possession for PTSD veterans (H. 3519) and a hemp framework (H. 3503).",
+      "nextMilestone": "Session begins Jan. 12, 2027",
+      "nextDate": "2027-01-12",
+      "source": {
+        "name": "Marijuana Moment",
+        "url": "https://www.marijuanamoment.net/south-carolina-lawmakers-file-bills-to-decriminalize-marijuana-legalize-medical-cannabis-and-regulate-hemp-for-2027-session/",
+        "date": "2026-12-15"
+      },
+      "ticker": "H. 3043 decriminalization and H. 3520 medical bill prefiled. Session opens Jan. 12"
+    },
+    {
+      "state": "Utah",
+      "code": "UT",
+      "category": "prefiled",
+      "statusLabel": "Pre-Filed 2027",
+      "bills": "HB 143",
+      "billNumbers": [
+        "HB 143"
+      ],
+      "summary": "Would let licensed medical cannabis businesses trade across state lines with other medical-only states.",
+      "nextMilestone": "Takes effect May 5, 2027 if enacted",
+      "nextDate": "2027-05-05",
+      "source": {
+        "name": "Marijuana Moment",
+        "url": "https://www.marijuanamoment.net/utah-medical-marijuana-businesses-could-import-and-export-across-state-lines-under-new-bill-for-2027-session/",
+        "date": "2026-12-22"
+      },
+      "ticker": "HB 143 would allow medical cannabis trade across state lines. Effective May 5, 2027 if enacted"
+    },
+    {
+      "state": "New Hampshire",
+      "code": "NH",
+      "category": "announced",
+      "statusLabel": "Bill Requests Filed",
+      "bills": "Bill numbers not out yet",
+      "billNumbers": [],
+      "summary": "Bipartisan lawmakers asked staff to draft legalization bills. Democrats will control both chambers; Gov. Kelly Ayotte (R) is expected to object.",
+      "nextMilestone": "2027 session. Bill text not public yet",
+      "source": {
+        "name": "Marijuana Moment",
+        "url": "https://www.marijuanamoment.net/bipartisan-new-hampshire-lawmakers-file-marijuana-legalization-and-psychedelics-bill-requests-for-2027/",
+        "date": "2026-11-27"
+      },
+      "ticker": "Legalization bill requests filed. Democrats take both chambers in 2027"
+    },
+    {
+      "state": "Pennsylvania",
+      "code": "PA",
+      "category": "announced",
+      "statusLabel": "Announced",
+      "bills": "Bill numbers not out yet",
+      "billNumbers": [],
+      "summary": "Separate bipartisan House (Kinkead, Major) and Senate (Laughlin) legalization plans announced, under a new Democratic governing trifecta.",
+      "nextMilestone": "Bill text not public yet",
+      "source": {
+        "name": "Marijuana Moment",
+        "url": "https://www.marijuanamoment.net/bipartisan-pennsylvania-lawmakers-announce-separate-marijuana-legalization-plans-for-2027/",
+        "date": "2026-12-10"
+      },
+      "ticker": "Bipartisan House and Senate legalization plans announced"
+    },
+    {
+      "state": "Wisconsin",
+      "code": "WI",
+      "category": "announced",
+      "statusLabel": "Expected 2027",
+      "bills": "No bill filed yet",
+      "billNumbers": [],
+      "summary": "Democrats flipped both chambers. Incoming leaders call legalization a top priority and some Republicans say they are open to it.",
+      "nextMilestone": "No bill filed yet",
+      "source": {
+        "name": "Marijuana Moment",
+        "url": "https://www.marijuanamoment.net/wisconsin-democrats-and-republicans-talk-bipartisan-cooperation-on-marijuana-legalization/",
+        "date": "2026-11-23"
+      },
+      "ticker": "Democrats took both chambers. Legalization is a stated 2027 priority"
+    },
+    {
+      "state": "Florida",
+      "code": "FL",
+      "category": "ballot",
+      "statusLabel": "Ballot 2028",
+      "bills": "4 initiatives filed",
+      "billNumbers": [],
+      "summary": "Four adult-use initiatives are pending for 2028. The newest (Let Florida Vote III) allows 3 oz. None has qualified yet.",
+      "nextMilestone": "Needs 880,062 valid signatures",
+      "source": {
+        "name": "Forbes",
+        "url": "https://www.forbes.com/sites/ajherrington/2026/12/21/florida-group-files-new-marijuana-legalization-ballot-measure-for-2028/",
+        "date": "2026-12-21"
+      },
+      "ticker": "Four legalization initiatives filed for the 2028 ballot. None has qualified"
+    },
+    {
+      "state": "Virginia",
+      "code": "VA",
+      "category": "rulemaking",
+      "statusLabel": "Rulemaking",
+      "bills": "CCA retail regulations",
+      "billNumbers": [],
+      "summary": "Cannabis Control Authority approved retail rules on Dec. 16: first round capped at 163 stores.",
+      "nextMilestone": "First licenses by May 1. Sales start July 1, 2027",
+      "nextDate": "2027-07-01",
+      "source": {
+        "name": "Virginia Business",
+        "url": "https://virginiabusiness.com/virginia-cannabis-control-authority-approves-retail-marijuana-regulations-163-store-cap/",
+        "date": "2026-12-16"
+      },
+      "ticker": "Retail rules approved Dec. 16, 163 store cap. Sales start July 1, 2027"
+    },
+    {
+      "state": "Nebraska",
+      "code": "NE",
+      "category": "rulemaking",
+      "statusLabel": "Rulemaking",
+      "bills": "Medical Cannabis Commission rules",
+      "billNumbers": [],
+      "summary": "Gov. Jim Pillen approved amended fee regulations on Dec. 21. Dispensary and manufacturer licensing is still pending.",
+      "nextMilestone": "Commission meets Jan. 19, 2027",
+      "nextDate": "2027-01-19",
+      "source": {
+        "name": "Marijuana Moment",
+        "url": "https://www.marijuanamoment.net/nebraska-governor-approves-new-medical-marijuana-business-fees-but-action-on-dispensary-licensing-remains-pending/",
+        "date": "2026-12-21"
+      },
+      "ticker": "Medical cannabis fee rules approved Dec. 21. Commission meets Jan. 19"
+    },
+    {
+      "state": "California",
+      "code": "CA",
+      "category": "rulemaking",
+      "statusLabel": "Rulemaking",
+      "bills": "DCC-2026-01-R",
+      "billNumbers": [
+        "DCC-2026-01-R"
+      ],
+      "summary": "The Department of Cannabis Control proposed a new multipack category with testing, labeling and tracking rules.",
+      "nextMilestone": "Public comment closes Dec. 24, 2026",
+      "nextDate": "2026-12-24",
+      "source": {
+        "name": "CA Dept. of Cannabis Control",
+        "url": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-01-r-multipack-cannabis-goods/",
+        "date": "2026-12-23",
+        "dateKind": "read"
+      },
+      "ticker": "DCC multipack rules: public comment closes Dec. 24"
+    }
+  ],
+  "decided": [
+    {
+      "state": "Massachusetts",
+      "code": "MA",
+      "category": "decided",
+      "statusLabel": "Decided Nov. 3",
+      "bills": "Question 8",
+      "billNumbers": [
+        "Question 8"
+      ],
+      "summary": "Voters rejected a repeal of adult-use sales and home growing, about 76% to 24% (unofficial).",
+      "nextMilestone": "Adult-use sales stay legal",
+      "source": {
+        "name": "Marijuana Moment",
+        "url": "https://www.marijuanamoment.net/massachusetts-voters-decide-to-keep-marijuana-sales-legal-rejecting-ballot-measure-bring-back-criminalization/",
+        "date": "2026-11-04"
+      }
+    },
+    {
+      "state": "Idaho",
+      "code": "ID",
+      "category": "decided",
+      "statusLabel": "Decided Nov. 3",
+      "bills": "HJR 4",
+      "billNumbers": [
+        "HJR 4"
+      ],
+      "summary": "Voters rejected a constitutional change that would have let only the Legislature legalize marijuana, about 66% to 34% (unofficial).",
+      "nextMilestone": "Citizen initiatives stay possible",
+      "source": {
+        "name": "NORML",
+        "url": "https://norml.org/blog/2026/11/04/idaho-voters-reject-effort-hjr-4-to-ban-future-voter-initiated-marijuana-legalization-campaigns/",
+        "date": "2026-11-04"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<script>
+(function(){
+  var d = document.getElementById("ld"); if (!d) return;
+  var b = document.body;
+  b.classList.add("has-dock");
+  var x = d.querySelector("[data-ld-x]"), pinned = false;
+  try { pinned = localStorage.getItem("ld-min") === "1"; } catch (e) {}
+  function min(on) { d.classList.toggle("is-min", on); }
+  if (pinned) min(true);
+  x.addEventListener("click", function () { min(true); pinned = true; try { localStorage.setItem("ld-min", "1"); } catch (e) {} });
+  var last = window.scrollY;
+  window.addEventListener("scroll", function () {
+    var y = window.scrollY; if (pinned) return;
+    if (y > last + 8 && y > 500) min(true); else if (y < last - 8) min(false);
+    last = y;
+  }, { passive: true });
+  var f = document.querySelector("footer");
+  if (f && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (en) {
+      var on = en[0].isIntersecting;
+      d.classList.toggle("is-hidden", on);
+      b.classList.toggle("dock-off", on);
+    }, { threshold: 0.05 }).observe(f);
+  }
+})();
+</script>

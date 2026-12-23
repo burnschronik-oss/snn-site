@@ -74,6 +74,15 @@ The site opens in dark mode. A Light / Dark control in the header stores the cho
 - Code: `scripts/state-laws.js` (check and render) and `scripts/partials/state-map.js.html` (tap, menu, keyboard and the hemp toggle). The build fails if a state is missing, a state has no source, or a hemp entry has no dated source. `--self-test` proves the check catches a missing D.C. and a missing source.
 - The page carries a not-legal-advice line and the 21+ line. Keep both.
 
+## Pending laws (dock and tracker)
+
+Added Dec. 23, 2026. Data lives in `content/pending-laws.json`; code in `scripts/pending-laws.js`; styles at the end of `assets/css/style.css`; scripts in `scripts/partials/pending-dock.js.html` and `scripts/partials/pending-tracker.js.html`.
+
+- `pending` holds states with a bill, ballot measure or rule on the way. `decided` holds measures voters already settled (shown only under the "Decided Nov. 2026" filter). Every item needs `state`, `code`, `category`, `statusLabel`, `bills`, `billNumbers` (empty list when no bill number exists yet; never guess one), `summary`, `nextMilestone` (plus `nextDate` when it is a firm date), `ticker` (pending items) and `source` with `name`, an https `url` and a `date`. `dateKind: "read"` marks an agency page with no publish date (shown as "read" plus the date).
+- `checkedDate` is the day we opened every source. Update it only after re-checking all of them. The build fails on a missing field, an unknown state or a changed disclaimer.
+- The "Laws in your state" dock (bottom-right pill with the mini map and the "N states moving" count) is added to every page except `/state-laws/`. The count is the length of `pending`. The map colors come from `content/state-laws.json` (adult-use states) and the pending list. The build writes `images/us-laws-map-dark.svg` and `images/us-laws-map-light.svg` for it. It shrinks on scroll down, returns on scroll up, hides at the footer, and the x keeps it small (`localStorage` key `ld-min`). The TOP button lifts above it.
+- The tracker is the `#pending` section on `/state-laws/`, right above the A to Z list, with a jump chip near the top of the page.
+
 ## Sections and categories
 
 Set Dec. 15, 2026, after Sean found policy stories labeled Lifestyle & Culture and listed in two sections, and a seed-genetics explainer filed under Lifestyle. Every piece has **one** home section, and its label has to match it. `checkSections()` in `scripts/build.js` runs on every build and `--self-test`, and `assertOneSection()` checks the built section pages. Either one fails the build when a piece is filed wrong.

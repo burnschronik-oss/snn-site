@@ -12,11 +12,13 @@
 const fs = require("fs");
 const os = require("os");
 const path = require("path");
+const PENDING_LAWS = require("./pending-laws"); // Laws-in-your-state dock and pending laws tracker (Dec. 23, 2026). See "Pending laws" in README.md.
 const STATE_LAWS = require("./state-laws"); // State laws map (Dec. 17, 2026). See "State laws map" in README.md.
 const TOPIC_BADGES = require("./topic-badges"); // Option A compact illustrated topic badges (Dec. 20, 2026).
 const MENU_POSTERS = require("./menu-posters"); // Option D Wide Poster Stack for the Menu drawer (Dec. 20, 2026).
 
 const ROOT = path.resolve(__dirname, "..");
+let PENDING = null; // set in buildSite from content/pending-laws.json
 const ORIGIN = "https://thestonerpost.com";
 const DEFAULT_OG = "images/og-2026-12-v2.png"; // Dec. 8, 2026: new file name so X/Facebook fetch the card without ™ on the slogan. Older cards stay published.
 const DEFAULT_OG_ALT = "The Stoner Post, a daily 21+ cannabis magazine";
@@ -3143,6 +3145,8 @@ function renderDocument({ title, description, canonicalPath, prefix, topLeft, ma
     const h1Text = title === HOME_TITLE ? "The Stoner Post™: Top Shelf News for adults 21+" : String(title).replace(/\s+·\s+The Stoner Post$/, "");
     main = main.replace(/<main\b[^>]*>/, (open) => `${open}<h1 class="sr-only">${esc(h1Text)}</h1>`);
   }
+  // Floating "Laws in your state" dock: every page except /state-laws/ itself and redirect stubs.
+  const dockOn = Boolean(PENDING) && !redirectTo && canonicalPath !== "/state-laws/";
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -3236,6 +3240,7 @@ ${renderHouseAd("footer", prefix)}
     <p class="fine">${esc(fine)}</p>
   </div>
 </footer>
+${dockOn ? PENDING_LAWS.renderDock(PENDING, prefix) : ""}
 ${partial("gate.js.html")}
 ${partial("countdown.js.html")}
 ${giveawayPromoLive() ? partial("giveaway-promo.js.html") : ""}
@@ -3247,6 +3252,7 @@ ${partial("theme.js.html")}
 ${partial("house-ads.js.html")}
 ${partial("share.js.html")}
 ${partial("reader-tools.js.html")}
+${dockOn ? partial("pending-dock.js.html") : ""}
 ${partial("analytics.html")}
 </body>
 </html>
@@ -5094,6 +5100,11 @@ const WORLD_JS = '(function(){'
 function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture = [], grow = [], stories = [], reviews = [], outDir }) {
   fs.rmSync(outDir, { recursive: true, force: true });
   fs.mkdirSync(outDir, { recursive: true });
+  PENDING = PENDING_LAWS.loadPendingLaws(ROOT);
+  if (PENDING) {
+    const plProblems = PENDING_LAWS.pendingLawProblems(PENDING.data, PENDING.geo);
+    if (plProblems.length) fail("Pending laws:\n  " + plProblems.join("\n  "));
+  }
   const showArchive = editions.length > 1;
   const latest = editions[0];
   SITE_POOL = buildPool({ stories, culture, grow, reviews });
@@ -5147,7 +5158,12 @@ function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture =
   if (stateLaws) {
     const slProblems = STATE_LAWS.stateLawProblems(stateLaws.data, stateLaws.geo);
     if (slProblems.length) fail("State laws map:\n  " + slProblems.join("\n  "));
-    const slBody = STATE_LAWS.renderStateLawsPage(stateLaws, { prefix: sectionPrefix, shareHtml: shareLink(sectionPrefix, "/state-laws/", stateLaws.data.title) }).replace("</main>", "</main>" + partial("state-map.js.html"));
+    const slBody = STATE_LAWS.renderStateLawsPage(stateLaws, {
+      prefix: sectionPrefix,
+      shareHtml: shareLink(sectionPrefix, "/state-laws/", stateLaws.data.title),
+      pendingHtml: PENDING ? PENDING_LAWS.sprite(PENDING) + PENDING_LAWS.renderTracker(PENDING) : "",
+      jumpHtml: PENDING ? PENDING_LAWS.renderJump(PENDING) : "",
+    }).replace("</main>", "</main>" + partial("state-map.js.html") + (PENDING ? partial("pending-tracker.js.html") : ""));
     writeSection("state-laws", "Where Weed Is Legal: State Cannabis Laws Map | The Stoner Post", clip("Tap your state for its cannabis laws in plain words: adult use, medical, decriminalization, possession and home-grow limits, plus the states keeping their own hemp rules. Adults 21+."), slBody);
   }
   const popStories = catalog.filter((story) => story.categoryClass === "pop");
@@ -5296,6 +5312,10 @@ function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture =
   writeRedirectStubs(outDir, showArchive);
 
   copyDir(path.join(ROOT, "assets", "css"), path.join(outDir, "css"));
+  if (PENDING) {
+    fs.mkdirSync(path.join(outDir, "images"), { recursive: true });
+    for (const [name, svg] of Object.entries(PENDING_LAWS.dockMapFiles(PENDING))) fs.writeFileSync(path.join(outDir, "images", name), svg);
+  }
   copyFonts(path.join(outDir, "fonts"));
   const imageDest = path.join(outDir, potw.image);
   fs.mkdirSync(path.dirname(imageDest), { recursive: true });

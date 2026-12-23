@@ -147,7 +147,7 @@ function renderMap(data, geo) {
   return "<svg class=\"sl-svg\" viewBox=\"0 0 960 500\" xmlns=\"http://www.w3.org/2000/svg\" aria-labelledby=\"sl-map-t\" role=\"group\"><title id=\"sl-map-t\">Map of U.S. state cannabis laws. Select a state to see its rules.</title>" + defs + "<g class=\"sl-shapes\">" + paths + "</g><g class=\"sl-labels\" aria-hidden=\"true\">" + labels + "</g><g class=\"sl-callouts\">" + callouts + "</g></svg>";
 }
 
-function renderStateLawsPage({ data, geo }, { prefix, shareHtml }) {
+function renderStateLawsPage({ data, geo }, { prefix, shareHtml, pendingHtml, jumpHtml }) {
   const c = counts(data);
   const checked = shortDate(data.checked);
   const sorted = data.states.slice().sort((a, b) => a.name.localeCompare(b.name));
@@ -169,6 +169,7 @@ function renderStateLawsPage({ data, geo }, { prefix, shareHtml }) {
     "<p class=\"dek\">" + esc(data.dek) + "</p>" +
     "<p class=\"byline\">By " + esc(data.byline) + "</p>" +
     (shareHtml || "") +
+    (jumpHtml || "") +
     "<div class=\"sl-quick\">" + quick + "</div>" +
     "<p class=\"sl-legal\" role=\"note\">" + esc(data.legal) + " Adults 21+ only.</p>" +
     "<section class=\"sl-tool\" aria-label=\"State laws map\">" +
@@ -185,6 +186,7 @@ function renderStateLawsPage({ data, geo }, { prefix, shareHtml }) {
     "</section>" +
     "<section class=\"sl-hempsec\" id=\"hemp\"><h2>The states keeping their own hemp rules</h2><p>" + esc(data.hempIntro) + "</p><ol class=\"sl-hemplist\">" + hempList + "</ol>" +
       "<p class=\"sl-note\">" + esc(data.hempWatch) + " <a href=\"" + esc(data.hempWatchSource.href) + "\" rel=\"noopener\" target=\"_blank\">" + esc(data.hempWatchSource.label) + "</a> (" + esc(shortDate(data.hempWatchSource.date)) + ")</p></section>" +
+    (pendingHtml || "") +
     "<section id=\"sl-all\"><h2>Every state, A to Z</h2>" + groups + "<p class=\"sl-back\"><a href=\"#sl-map-top\">Back to the map</a></p></section>" +
     "<section class=\"sl-method\"><h2>How we checked</h2><p>Adult-use, medical and low-THC status for every state comes from the National Conference of State Legislatures tables. Possession and home-grow limits come from each state's own law or regulator where we could open it, and from the Marijuana Policy Project where we say so. Decriminalization comes from the Marijuana Policy Project's penalty table. Everything was checked " + esc(checked) + ". Spot something out of date? Email <a href=\"mailto:tips@thestonerpost.com\">tips@thestonerpost.com</a>.</p><p class=\"sl-credit\">Map shapes: U.S. Census Bureau cartographic boundary files (public domain), drawn by The Stoner Post. No outside map service, no tracking.</p></section>" +
   "</article></main>";
