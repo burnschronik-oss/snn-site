@@ -1,0 +1,1551 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-24",
+  "targetCount": 256,
+  "count": 96,
+  "categories": {
+    "socal-culture": 32,
+    "grow-cultivation": 32,
+    "policy-law": 28,
+    "science-lab": 4
+  },
+  "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
+  "items": [
+    {
+      "id": "lib-socal-coastal-palm",
+      "slug": "coastal-palm",
+      "category": "socal-culture",
+      "title": "California Coastal Palm",
+      "alt": "Editorial gouache illustration of a swaying California coastal palm tree.",
+      "path": "images/articles/spot/lib-socal-coastal-palm.png",
+      "tags": [
+        "socal",
+        "palm",
+        "coast",
+        "california"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-retro-surfboard",
+      "slug": "retro-surfboard",
+      "category": "socal-culture",
+      "title": "Twin-Fin Retro Surfboard",
+      "alt": "Editorial gouache illustration of a twin-fin retro surfboard with sunset and neon-green stripes.",
+      "path": "images/articles/spot/lib-socal-retro-surfboard.png",
+      "tags": [
+        "socal",
+        "surf",
+        "beach",
+        "california"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-vinyl-record",
+      "slug": "vinyl-record",
+      "category": "socal-culture",
+      "title": "Vinyl LP Record",
+      "alt": "Editorial gouache illustration of a vinyl LP record sliding out of its sleeve with a neon-green label.",
+      "path": "images/articles/spot/lib-socal-vinyl-record.png",
+      "tags": [
+        "music",
+        "vinyl",
+        "culture",
+        "retro"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-vintage-sunglasses",
+      "slug": "vintage-sunglasses",
+      "category": "socal-culture",
+      "title": "Tortoiseshell Sunglasses",
+      "alt": "Editorial gouache illustration of retro tortoiseshell sunglasses with green-tinted lenses.",
+      "path": "images/articles/spot/lib-socal-vintage-sunglasses.png",
+      "tags": [
+        "socal",
+        "style",
+        "sunglasses",
+        "culture"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-craft-glass-jar",
+      "slug": "craft-glass-jar",
+      "category": "socal-culture",
+      "title": "Craft Apothecary Jar",
+      "alt": "Editorial gouache illustration of a dark amber apothecary glass jar with cork stopper.",
+      "path": "images/articles/spot/lib-socal-craft-glass-jar.png",
+      "tags": [
+        "socal",
+        "craft",
+        "jar",
+        "dispensary"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-skate-deck",
+      "slug": "skate-deck",
+      "category": "socal-culture",
+      "title": "Cruiser Skate Deck",
+      "alt": "Editorial gouache illustration of a classic wooden cruiser skateboard deck.",
+      "path": "images/articles/spot/lib-socal-skate-deck.png",
+      "tags": [
+        "socal",
+        "skate",
+        "street",
+        "culture"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-ceramic-incense-holder",
+      "slug": "ceramic-incense-holder",
+      "category": "socal-culture",
+      "title": "Ceramic Incense Burner",
+      "alt": "Editorial gouache illustration of a speckled ceramic incense holder with a curling wisp of smoke.",
+      "path": "images/articles/spot/lib-socal-ceramic-incense-holder.png",
+      "tags": [
+        "culture",
+        "vibe",
+        "incense",
+        "ceramic"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-retro-boombox",
+      "slug": "retro-boombox",
+      "category": "socal-culture",
+      "title": "Retro 80s Boombox",
+      "alt": "Editorial gouache illustration of a vintage portable stereo boombox.",
+      "path": "images/articles/spot/lib-socal-retro-boombox.png",
+      "tags": [
+        "music",
+        "retro",
+        "boombox",
+        "culture"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-joshua-tree",
+      "slug": "joshua-tree",
+      "category": "socal-culture",
+      "title": "Mojave Joshua Tree",
+      "alt": "Editorial gouache illustration of a gnarled Mojave Joshua tree.",
+      "path": "images/articles/spot/lib-socal-joshua-tree.png",
+      "tags": [
+        "socal",
+        "desert",
+        "joshua-tree",
+        "california"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-lowrider-wheel",
+      "slug": "lowrider-wheel",
+      "category": "socal-culture",
+      "title": "Classic Chain Steering Wheel",
+      "alt": "Editorial gouache illustration of a classic chrome lowrider steering wheel.",
+      "path": "images/articles/spot/lib-socal-lowrider-wheel.png",
+      "tags": [
+        "socal",
+        "lowrider",
+        "la",
+        "cars"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-ceramic-ashtray",
+      "slug": "ceramic-ashtray",
+      "category": "socal-culture",
+      "title": "Mid-Century Ceramic Ashtray",
+      "alt": "Editorial gouache illustration of a sculptural mid-century glazed ceramic ashtray.",
+      "path": "images/articles/spot/lib-socal-ceramic-ashtray.png",
+      "tags": [
+        "culture",
+        "ceramic",
+        "lounge",
+        "vintage"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-brass-flip-lighter",
+      "slug": "brass-flip-lighter",
+      "category": "socal-culture",
+      "title": "Brushed Brass Flip Lighter",
+      "alt": "Editorial gouache illustration of an open brushed brass flip-top lighter with a warm flame.",
+      "path": "images/articles/spot/lib-socal-brass-flip-lighter.png",
+      "tags": [
+        "culture",
+        "lighter",
+        "brass",
+        "vintage"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-canvas-tote",
+      "slug": "canvas-tote",
+      "category": "socal-culture",
+      "title": "Heavy Canvas Market Tote",
+      "alt": "Editorial gouache illustration of a cream canvas tote bag with green botanical embroidery.",
+      "path": "images/articles/spot/lib-socal-canvas-tote.png",
+      "tags": [
+        "socal",
+        "lifestyle",
+        "tote",
+        "market"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-film-camera",
+      "slug": "film-camera",
+      "category": "socal-culture",
+      "title": "Vintage 35mm Film Camera",
+      "alt": "Editorial gouache illustration of a classic silver-and-black 35mm film camera.",
+      "path": "images/articles/spot/lib-socal-film-camera.png",
+      "tags": [
+        "culture",
+        "photography",
+        "retro",
+        "film"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-beach-umbrella",
+      "slug": "beach-umbrella",
+      "category": "socal-culture",
+      "title": "Striped Beach Umbrella",
+      "alt": "Editorial gouache illustration of a striped California beach umbrella tilted at an angle.",
+      "path": "images/articles/spot/lib-socal-beach-umbrella.png",
+      "tags": [
+        "socal",
+        "beach",
+        "summer",
+        "coast"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-cruiser-bike",
+      "slug": "cruiser-bike",
+      "category": "socal-culture",
+      "title": "Coastal Beach Cruiser Bike",
+      "alt": "Editorial gouache illustration of a mint-and-chrome coastal beach cruiser bicycle.",
+      "path": "images/articles/spot/lib-socal-cruiser-bike.png",
+      "tags": [
+        "socal",
+        "bike",
+        "coast",
+        "lifestyle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-neon-leaf-sign",
+      "slug": "neon-leaf-sign",
+      "category": "socal-culture",
+      "title": "Glowing Neon Leaf Sign",
+      "alt": "Editorial gouache illustration of a glowing neon-green glass tube botanical sign.",
+      "path": "images/articles/spot/lib-socal-neon-leaf-sign.png",
+      "tags": [
+        "socal",
+        "neon",
+        "nightlife",
+        "sign"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-agave-plant",
+      "slug": "agave-plant",
+      "category": "socal-culture",
+      "title": "Blue Agave Rosette",
+      "alt": "Editorial gouache illustration of a sculptural Southern California blue agave plant.",
+      "path": "images/articles/spot/lib-socal-agave-plant.png",
+      "tags": [
+        "socal",
+        "desert",
+        "plant",
+        "temecula"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-desert-sunset-arch",
+      "slug": "desert-sunset-arch",
+      "category": "socal-culture",
+      "title": "Desert Sunset Archway",
+      "alt": "Editorial gouache illustration of a terracotta desert adobe arch framing a golden sunset.",
+      "path": "images/articles/spot/lib-socal-desert-sunset-arch.png",
+      "tags": [
+        "socal",
+        "desert",
+        "sunset",
+        "architecture"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-lifeguard-tower",
+      "slug": "lifeguard-tower",
+      "category": "socal-culture",
+      "title": "SoCal Lifeguard Tower",
+      "alt": "Editorial gouache illustration of an iconic Southern California wooden beach lifeguard tower.",
+      "path": "images/articles/spot/lib-socal-lifeguard-tower.png",
+      "tags": [
+        "socal",
+        "beach",
+        "coast",
+        "san-diego"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-woven-rug",
+      "slug": "woven-rug",
+      "category": "socal-culture",
+      "title": "Baja Woven Blanket Roll",
+      "alt": "Editorial gouache illustration of a rolled colorful Baja woven blanket tied with leather straps.",
+      "path": "images/articles/spot/lib-socal-woven-rug.png",
+      "tags": [
+        "socal",
+        "camping",
+        "beach",
+        "craft"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-bamboo-wind-chime",
+      "slug": "bamboo-wind-chime",
+      "category": "socal-culture",
+      "title": "Bamboo Wind Chime",
+      "alt": "Editorial gouache illustration of a handcrafted bamboo wind chime.",
+      "path": "images/articles/spot/lib-socal-bamboo-wind-chime.png",
+      "tags": [
+        "socal",
+        "patio",
+        "chill",
+        "craft"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-succulent-pot",
+      "slug": "succulent-pot",
+      "category": "socal-culture",
+      "title": "Terracotta Succulent Pot",
+      "alt": "Editorial gouache illustration of a glazed terracotta pot overflowing with green succulents.",
+      "path": "images/articles/spot/lib-socal-succulent-pot.png",
+      "tags": [
+        "socal",
+        "plants",
+        "home",
+        "patio"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-vintage-camper-van",
+      "slug": "vintage-camper-van",
+      "category": "socal-culture",
+      "title": "Classic California Camper Van",
+      "alt": "Editorial gouache illustration of a vintage two-tone California coastal camper van.",
+      "path": "images/articles/spot/lib-socal-vintage-camper-van.png",
+      "tags": [
+        "socal",
+        "roadtrip",
+        "van",
+        "california"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-acoustic-ukulele",
+      "slug": "acoustic-ukulele",
+      "category": "socal-culture",
+      "title": "Mahogany Acoustic Ukulele",
+      "alt": "Editorial gouache illustration of a warm mahogany acoustic ukulele.",
+      "path": "images/articles/spot/lib-socal-acoustic-ukulele.png",
+      "tags": [
+        "music",
+        "beach",
+        "socal",
+        "acoustic"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-record-crate",
+      "slug": "record-crate",
+      "category": "socal-culture",
+      "title": "Wooden Vinyl Record Crate",
+      "alt": "Editorial gouache illustration of a slatted wooden crate packed with colorful vinyl record sleeves.",
+      "path": "images/articles/spot/lib-socal-record-crate.png",
+      "tags": [
+        "music",
+        "vinyl",
+        "culture",
+        "crate"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-retro-motel-key",
+      "slug": "retro-motel-key",
+      "category": "socal-culture",
+      "title": "Vintage Diamond Motel Key",
+      "alt": "Editorial gouache illustration of a vintage plastic diamond motel keychain with brass key.",
+      "path": "images/articles/spot/lib-socal-retro-motel-key.png",
+      "tags": [
+        "socal",
+        "roadtrip",
+        "retro",
+        "desert"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-coastal-cliff",
+      "slug": "coastal-cliff",
+      "category": "socal-culture",
+      "title": "Pacific Sea Stack Cliff",
+      "alt": "Editorial gouache illustration of a dramatic California coastal rock cliff with ocean spray.",
+      "path": "images/articles/spot/lib-socal-coastal-cliff.png",
+      "tags": [
+        "socal",
+        "coast",
+        "pacific",
+        "nature"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-hibiscus-flower",
+      "slug": "hibiscus-flower",
+      "category": "socal-culture",
+      "title": "Tropical Hibiscus Bloom",
+      "alt": "Editorial gouache illustration of a vibrant coral-and-gold California hibiscus flower.",
+      "path": "images/articles/spot/lib-socal-hibiscus-flower.png",
+      "tags": [
+        "socal",
+        "flower",
+        "botanical",
+        "summer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-terracotta-vase",
+      "slug": "terracotta-vase",
+      "category": "socal-culture",
+      "title": "Sculptural Terracotta Vase",
+      "alt": "Editorial gouache illustration of a hand-thrown terracotta amphora vase with dried eucalyptus.",
+      "path": "images/articles/spot/lib-socal-terracotta-vase.png",
+      "tags": [
+        "socal",
+        "home",
+        "ceramic",
+        "lifestyle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-wicker-chair",
+      "slug": "wicker-chair",
+      "category": "socal-culture",
+      "title": "Peacock Wicker Lounge Chair",
+      "alt": "Editorial gouache illustration of a bohemian woven rattan peacock chair.",
+      "path": "images/articles/spot/lib-socal-wicker-chair.png",
+      "tags": [
+        "socal",
+        "lounge",
+        "interior",
+        "culture"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-vintage-compass",
+      "slug": "vintage-compass",
+      "category": "socal-culture",
+      "title": "Brass Trail Compass",
+      "alt": "Editorial gouache illustration of an open antique brass pocket compass.",
+      "path": "images/articles/spot/lib-socal-vintage-compass.png",
+      "tags": [
+        "socal",
+        "outdoors",
+        "travel",
+        "adventure"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-brass-loupe",
+      "slug": "brass-loupe",
+      "category": "grow-cultivation",
+      "title": "Brass Jeweler's Loupe",
+      "alt": "Editorial gouache illustration of a folding brass jeweler's loupe for inspecting trichomes.",
+      "path": "images/articles/spot/lib-grow-brass-loupe.png",
+      "tags": [
+        "grow",
+        "trichomes",
+        "harvest",
+        "tools"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-trim-shears",
+      "slug": "trim-shears",
+      "category": "grow-cultivation",
+      "title": "Stainless Trim Shears",
+      "alt": "Editorial gouache illustration of spring-loaded stainless steel bud trimming shears.",
+      "path": "images/articles/spot/lib-grow-trim-shears.png",
+      "tags": [
+        "grow",
+        "trim",
+        "harvest",
+        "tools"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-digital-hygrometer",
+      "slug": "digital-hygrometer",
+      "category": "grow-cultivation",
+      "title": "Grow Room Hygrometer",
+      "alt": "Editorial gouache illustration of a compact black digital humidity and temperature meter.",
+      "path": "images/articles/spot/lib-grow-digital-hygrometer.png",
+      "tags": [
+        "grow",
+        "climate",
+        "curing",
+        "indoor"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-glass-curing-jar",
+      "slug": "glass-curing-jar",
+      "category": "grow-cultivation",
+      "title": "Flip-Top Glass Curing Jar",
+      "alt": "Editorial gouache illustration of a wire-bail glass curing jar with a rubber gasket.",
+      "path": "images/articles/spot/lib-grow-glass-curing-jar.png",
+      "tags": [
+        "grow",
+        "curing",
+        "storage",
+        "harvest"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-copper-watering-can",
+      "slug": "copper-watering-can",
+      "category": "grow-cultivation",
+      "title": "Long-Spout Copper Watering Can",
+      "alt": "Editorial gouache illustration of a gleaming long-spout copper watering can.",
+      "path": "images/articles/spot/lib-grow-copper-watering-can.png",
+      "tags": [
+        "grow",
+        "watering",
+        "garden",
+        "indoor"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-led-grow-light",
+      "slug": "led-grow-light",
+      "category": "grow-cultivation",
+      "title": "Full-Spectrum LED Grow Light",
+      "alt": "Editorial gouache illustration of a suspended aluminum bar-style LED grow light fixture.",
+      "path": "images/articles/spot/lib-grow-led-grow-light.png",
+      "tags": [
+        "grow",
+        "indoor",
+        "lighting",
+        "led"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-humidity-clone-dome",
+      "slug": "humidity-clone-dome",
+      "category": "grow-cultivation",
+      "title": "Propagator Clone Dome",
+      "alt": "Editorial gouache illustration of a clear plastic humidity propagation dome over green seedlings.",
+      "path": "images/articles/spot/lib-grow-humidity-clone-dome.png",
+      "tags": [
+        "grow",
+        "clones",
+        "seedlings",
+        "propagation"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-terracotta-planter",
+      "slug": "terracotta-planter",
+      "category": "grow-cultivation",
+      "title": "Classic Terracotta Planter",
+      "alt": "Editorial gouache illustration of a weathered terracotta flower pot filled with rich dark soil.",
+      "path": "images/articles/spot/lib-grow-terracotta-planter.png",
+      "tags": [
+        "grow",
+        "soil",
+        "organic",
+        "pot"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-soil-trowel",
+      "slug": "soil-trowel",
+      "category": "grow-cultivation",
+      "title": "Forged Garden Hand Trowel",
+      "alt": "Editorial gouache illustration of a forged steel garden trowel with a turned ash handle.",
+      "path": "images/articles/spot/lib-grow-soil-trowel.png",
+      "tags": [
+        "grow",
+        "soil",
+        "outdoor",
+        "tools"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-heirloom-seed-packet",
+      "slug": "heirloom-seed-packet",
+      "category": "grow-cultivation",
+      "title": "Kraft Heirloom Seed Packet",
+      "alt": "Editorial gouache illustration of a vintage kraft paper botanical seed packet with dark striped seeds.",
+      "path": "images/articles/spot/lib-grow-heirloom-seed-packet.png",
+      "tags": [
+        "grow",
+        "seeds",
+        "genetics",
+        "breeding"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-ph-meter",
+      "slug": "ph-meter",
+      "category": "grow-cultivation",
+      "title": "Digital Water pH Pen",
+      "alt": "Editorial gouache illustration of a handheld waterproof water pH testing pen.",
+      "path": "images/articles/spot/lib-grow-ph-meter.png",
+      "tags": [
+        "grow",
+        "water",
+        "hydro",
+        "nutrients"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-clip-grow-fan",
+      "slug": "clip-grow-fan",
+      "category": "grow-cultivation",
+      "title": "Oscillating Clip-On Fan",
+      "alt": "Editorial gouache illustration of a matte-black oscillating clip-on grow tent fan.",
+      "path": "images/articles/spot/lib-grow-clip-grow-fan.png",
+      "tags": [
+        "grow",
+        "airflow",
+        "indoor",
+        "tent"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-brass-plant-mister",
+      "slug": "brass-plant-mister",
+      "category": "grow-cultivation",
+      "title": "Vintage Brass Plant Mister",
+      "alt": "Editorial gouache illustration of a vintage glass and brass pump plant mister.",
+      "path": "images/articles/spot/lib-grow-brass-plant-mister.png",
+      "tags": [
+        "grow",
+        "foliar",
+        "garden",
+        "indoor"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-woven-harvest-basket",
+      "slug": "woven-harvest-basket",
+      "category": "grow-cultivation",
+      "title": "Woven Willow Harvest Basket",
+      "alt": "Editorial gouache illustration of a shallow woven willow garden harvest basket.",
+      "path": "images/articles/spot/lib-grow-woven-harvest-basket.png",
+      "tags": [
+        "grow",
+        "harvest",
+        "outdoor",
+        "craft"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-trellis-spool",
+      "slug": "trellis-spool",
+      "category": "grow-cultivation",
+      "title": "Jute Trellis Twine Spool",
+      "alt": "Editorial gouache illustration of a wooden spool of natural hemp trellis twine.",
+      "path": "images/articles/spot/lib-grow-trellis-spool.png",
+      "tags": [
+        "grow",
+        "training",
+        "scrog",
+        "outdoor"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-analog-thermometer",
+      "slug": "analog-thermometer",
+      "category": "grow-cultivation",
+      "title": "Brass Dial Thermometer",
+      "alt": "Editorial gouache illustration of a round brass wall-mount analog thermometer dial.",
+      "path": "images/articles/spot/lib-grow-analog-thermometer.png",
+      "tags": [
+        "grow",
+        "climate",
+        "greenhouse",
+        "temperature"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-amber-trichome-macro",
+      "slug": "amber-trichome-macro",
+      "category": "grow-cultivation",
+      "title": "Macro Amber Trichome Dome",
+      "alt": "Editorial gouache illustration of glowing translucent golden-amber botanical resin trichome stalks.",
+      "path": "images/articles/spot/lib-grow-amber-trichome-macro.png",
+      "tags": [
+        "grow",
+        "trichomes",
+        "resin",
+        "science"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-healthy-rootball",
+      "slug": "healthy-rootball",
+      "category": "grow-cultivation",
+      "title": "White Botanical Root System",
+      "alt": "Editorial gouache illustration of a healthy branching ivory-white botanical root system.",
+      "path": "images/articles/spot/lib-grow-healthy-rootball.png",
+      "tags": [
+        "grow",
+        "roots",
+        "living-soil",
+        "hydro"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-compost-bucket",
+      "slug": "compost-bucket",
+      "category": "grow-cultivation",
+      "title": "Enamel Living-Soil Compost Pail",
+      "alt": "Editorial gouache illustration of a sage-green enamel kitchen compost pail with a lid.",
+      "path": "images/articles/spot/lib-grow-compost-bucket.png",
+      "tags": [
+        "grow",
+        "organic",
+        "compost",
+        "living-soil"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-glass-greenhouse",
+      "slug": "glass-greenhouse",
+      "category": "grow-cultivation",
+      "title": "Victorian Glass Greenhouse",
+      "alt": "Editorial gouache illustration of a miniature iron-and-glass Victorian greenhouse glowing warmly.",
+      "path": "images/articles/spot/lib-grow-glass-greenhouse.png",
+      "tags": [
+        "grow",
+        "greenhouse",
+        "sun-grown",
+        "farm"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-pruning-secateurs",
+      "slug": "pruning-secateurs",
+      "category": "grow-cultivation",
+      "title": "Heavy Bypass Pruners",
+      "alt": "Editorial gouache illustration of heavy-duty steel bypass garden pruners.",
+      "path": "images/articles/spot/lib-grow-pruning-secateurs.png",
+      "tags": [
+        "grow",
+        "pruning",
+        "outdoor",
+        "tools"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-bamboo-stakes",
+      "slug": "bamboo-stakes",
+      "category": "grow-cultivation",
+      "title": "Bundled Bamboo Garden Stakes",
+      "alt": "Editorial gouache illustration of a tied bundle of natural bamboo plant support stakes.",
+      "path": "images/articles/spot/lib-grow-bamboo-stakes.png",
+      "tags": [
+        "grow",
+        "support",
+        "outdoor",
+        "farm"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-coco-coir-brick",
+      "slug": "coco-coir-brick",
+      "category": "grow-cultivation",
+      "title": "Pressed Coco Coir Brick",
+      "alt": "Editorial gouache illustration of a fibrous compressed coconut coir growing brick.",
+      "path": "images/articles/spot/lib-grow-coco-coir-brick.png",
+      "tags": [
+        "grow",
+        "coco",
+        "substrate",
+        "indoor"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-nutrient-dropper",
+      "slug": "nutrient-dropper",
+      "category": "grow-cultivation",
+      "title": "Amber Organic Nutrient Bottle",
+      "alt": "Editorial gouache illustration of a glass organic plant nutrient bottle with a measuring cap.",
+      "path": "images/articles/spot/lib-grow-nutrient-dropper.png",
+      "tags": [
+        "grow",
+        "nutrients",
+        "organic",
+        "feeding"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-drying-rack",
+      "slug": "drying-rack",
+      "category": "grow-cultivation",
+      "title": "Hanging Mesh Drying Rack",
+      "alt": "Editorial gouache illustration of a tiered hanging mesh herb drying rack.",
+      "path": "images/articles/spot/lib-grow-drying-rack.png",
+      "tags": [
+        "grow",
+        "drying",
+        "harvest",
+        "curing"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-carbon-filter",
+      "slug": "carbon-filter",
+      "category": "grow-cultivation",
+      "title": "Cylindrical Carbon Air Filter",
+      "alt": "Editorial gouache illustration of a perforated steel cylindrical grow-room carbon air filter.",
+      "path": "images/articles/spot/lib-grow-carbon-filter.png",
+      "tags": [
+        "grow",
+        "indoor",
+        "ventilation",
+        "tent"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-garden-gloves",
+      "slug": "garden-gloves",
+      "category": "grow-cultivation",
+      "title": "Leather & Canvas Grow Gloves",
+      "alt": "Editorial gouache illustration of a pair of sturdy leather and olive canvas gardening gloves.",
+      "path": "images/articles/spot/lib-grow-garden-gloves.png",
+      "tags": [
+        "grow",
+        "outdoor",
+        "farm",
+        "gear"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-wooden-plant-label",
+      "slug": "wooden-plant-label",
+      "category": "grow-cultivation",
+      "title": "Wooden Botanical Plant Marker",
+      "alt": "Editorial gouache illustration of a carved wooden garden row marker stake with a tiny leaf.",
+      "path": "images/articles/spot/lib-grow-wooden-plant-label.png",
+      "tags": [
+        "grow",
+        "strains",
+        "garden",
+        "genetics"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-rain-barrel",
+      "slug": "rain-barrel",
+      "category": "grow-cultivation",
+      "title": "Oak Rainwater Catch Barrel",
+      "alt": "Editorial gouache illustration of a banded oak rainwater barrel with a brass spigot.",
+      "path": "images/articles/spot/lib-grow-rain-barrel.png",
+      "tags": [
+        "grow",
+        "water",
+        "sustainable",
+        "outdoor"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-grower-sun-hat",
+      "slug": "grower-sun-hat",
+      "category": "grow-cultivation",
+      "title": "Woven Straw Grower Sun Hat",
+      "alt": "Editorial gouache illustration of a wide-brimmed woven straw California farm sun hat.",
+      "path": "images/articles/spot/lib-grow-grower-sun-hat.png",
+      "tags": [
+        "grow",
+        "outdoor",
+        "sun-grown",
+        "california"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-curing-lid-dial",
+      "slug": "curing-lid-dial",
+      "category": "grow-cultivation",
+      "title": "Hygrometer Mason Jar Lid",
+      "alt": "Editorial gouache illustration of a brushed metal mason jar lid with a built-in dial gauge.",
+      "path": "images/articles/spot/lib-grow-curing-lid-dial.png",
+      "tags": [
+        "grow",
+        "curing",
+        "storage",
+        "craft"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-glass-watering-globe",
+      "slug": "glass-watering-globe",
+      "category": "grow-cultivation",
+      "title": "Hand-Blown Glass Watering Globe",
+      "alt": "Editorial gouache illustration of an iridescent hand-blown glass self-watering bulb.",
+      "path": "images/articles/spot/lib-grow-glass-watering-globe.png",
+      "tags": [
+        "grow",
+        "watering",
+        "indoor",
+        "craft"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-wooden-gavel",
+      "slug": "wooden-gavel",
+      "category": "policy-law",
+      "title": "Walnut Judge's Gavel",
+      "alt": "Editorial gouache illustration of a polished walnut judge's gavel resting on a sound block.",
+      "path": "images/articles/spot/lib-policy-wooden-gavel.png",
+      "tags": [
+        "policy",
+        "courts",
+        "law",
+        "justice"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-balance-scales",
+      "slug": "balance-scales",
+      "category": "policy-law",
+      "title": "Brass Scales of Justice",
+      "alt": "Editorial gouache illustration of classic antique brass balance scales of justice.",
+      "path": "images/articles/spot/lib-policy-balance-scales.png",
+      "tags": [
+        "policy",
+        "law",
+        "courts",
+        "rights"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-courthouse-columns",
+      "slug": "courthouse-columns",
+      "category": "policy-law",
+      "title": "Marble Courthouse Facade",
+      "alt": "Editorial gouache illustration of neoclassical marble courthouse pillars and pediment.",
+      "path": "images/articles/spot/lib-policy-courthouse-columns.png",
+      "tags": [
+        "policy",
+        "supreme-court",
+        "government",
+        "law"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-ballot-box",
+      "slug": "ballot-box",
+      "category": "policy-law",
+      "title": "Enamel Voting Ballot Box",
+      "alt": "Editorial gouache illustration of a classic metal ballot box with a folded ballot slipping into the slot.",
+      "path": "images/articles/spot/lib-policy-ballot-box.png",
+      "tags": [
+        "policy",
+        "voting",
+        "ballot",
+        "election"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-capitol-dome",
+      "slug": "capitol-dome",
+      "category": "policy-law",
+      "title": "State Capitol Dome",
+      "alt": "Editorial gouache illustration of a classic white neoclassical state capitol dome.",
+      "path": "images/articles/spot/lib-policy-capitol-dome.png",
+      "tags": [
+        "policy",
+        "congress",
+        "legislature",
+        "capitol"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-legal-dossier",
+      "slug": "legal-dossier",
+      "category": "policy-law",
+      "title": "Manila Legal Case File",
+      "alt": "Editorial gouache illustration of a thick tabbed manila legal dossier tied with red string.",
+      "path": "images/articles/spot/lib-policy-legal-dossier.png",
+      "tags": [
+        "policy",
+        "legislation",
+        "courts",
+        "files"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-wax-sealed-bill",
+      "slug": "wax-sealed-bill",
+      "category": "policy-law",
+      "title": "Wax-Sealed Legislative Scroll",
+      "alt": "Editorial gouache illustration of a rolled parchment legislative bill sealed with neon-green wax.",
+      "path": "images/articles/spot/lib-policy-wax-sealed-bill.png",
+      "tags": [
+        "policy",
+        "bills",
+        "law",
+        "congress"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-press-microphone",
+      "slug": "press-microphone",
+      "category": "policy-law",
+      "title": "Broadcast Press Microphone",
+      "alt": "Editorial gouache illustration of a vintage chrome broadcast press microphone.",
+      "path": "images/articles/spot/lib-policy-press-microphone.png",
+      "tags": [
+        "policy",
+        "press",
+        "hearing",
+        "news"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-legislative-podium",
+      "slug": "legislative-podium",
+      "category": "policy-law",
+      "title": "Oak Legislative Podium",
+      "alt": "Editorial gouache illustration of a carved oak legislative lectern with twin gooseneck microphones.",
+      "path": "images/articles/spot/lib-policy-legislative-podium.png",
+      "tags": [
+        "policy",
+        "senate",
+        "hearing",
+        "speech"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-deadline-calendar",
+      "slug": "deadline-calendar",
+      "category": "policy-law",
+      "title": "Tear-Off Deadline Calendar",
+      "alt": "Editorial gouache illustration of a vintage desk tear-off calendar with a neon-green circled date.",
+      "path": "images/articles/spot/lib-policy-deadline-calendar.png",
+      "tags": [
+        "policy",
+        "deadline",
+        "schedule",
+        "effective-date"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-brass-padlock",
+      "slug": "brass-padlock",
+      "category": "policy-law",
+      "title": "Heavy Antique Brass Padlock",
+      "alt": "Editorial gouache illustration of an unlocked heavy antique brass padlock.",
+      "path": "images/articles/spot/lib-policy-brass-padlock.png",
+      "tags": [
+        "policy",
+        "enforcement",
+        "reform",
+        "compliance"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-constitution-scroll",
+      "slug": "constitution-scroll",
+      "category": "policy-law",
+      "title": "Open Parchment Charter",
+      "alt": "Editorial gouache illustration of an unfurled antique parchment charter scroll with decorative calligraphic lines.",
+      "path": "images/articles/spot/lib-policy-constitution-scroll.png",
+      "tags": [
+        "policy",
+        "federal",
+        "rights",
+        "law"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-magnifying-statute",
+      "slug": "magnifying-statute",
+      "category": "policy-law",
+      "title": "Magnifying Glass Over Document",
+      "alt": "Editorial gouache illustration of a brass magnifying glass hovering over fine print on paper.",
+      "path": "images/articles/spot/lib-policy-magnifying-statute.png",
+      "tags": [
+        "policy",
+        "investigation",
+        "audit",
+        "fine-print"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-vintage-typewriter",
+      "slug": "vintage-typewriter",
+      "category": "policy-law",
+      "title": "Classic Newsroom Typewriter",
+      "alt": "Editorial gouache illustration of a classic dark green manual newsroom typewriter with a sheet of paper.",
+      "path": "images/articles/spot/lib-policy-vintage-typewriter.png",
+      "tags": [
+        "policy",
+        "journalism",
+        "press",
+        "editorial"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-leather-briefcase",
+      "slug": "leather-briefcase",
+      "category": "policy-law",
+      "title": "Attorney Leather Briefcase",
+      "alt": "Editorial gouache illustration of a structured oxblood leather attorney briefcase with brass clasps.",
+      "path": "images/articles/spot/lib-policy-leather-briefcase.png",
+      "tags": [
+        "policy",
+        "lawyers",
+        "courts",
+        "lobbying"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-protest-megaphone",
+      "slug": "protest-megaphone",
+      "category": "policy-law",
+      "title": "Vintage Advocacy Megaphone",
+      "alt": "Editorial gouache illustration of a retro charcoal-and-neon-green handheld bullhorn megaphone.",
+      "path": "images/articles/spot/lib-policy-protest-megaphone.png",
+      "tags": [
+        "policy",
+        "activism",
+        "advocacy",
+        "reform"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-notary-seal-press",
+      "slug": "notary-seal-press",
+      "category": "policy-law",
+      "title": "Cast-Iron Notary Seal Press",
+      "alt": "Editorial gouache illustration of a vintage cast-iron desk notary embosser press.",
+      "path": "images/articles/spot/lib-policy-notary-seal-press.png",
+      "tags": [
+        "policy",
+        "licensing",
+        "official",
+        "permits"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-law-library-lamp",
+      "slug": "law-library-lamp",
+      "category": "policy-law",
+      "title": "Green Banker's Law Lamp",
+      "alt": "Editorial gouache illustration of an emerald-glass shade brass law library desk lamp.",
+      "path": "images/articles/spot/lib-policy-law-library-lamp.png",
+      "tags": [
+        "policy",
+        "research",
+        "law",
+        "desk"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-broken-chain-link",
+      "slug": "broken-chain-link",
+      "category": "policy-law",
+      "title": "Broken Iron Chain Link",
+      "alt": "Editorial gouache illustration of a heavy iron chain cleanly snapped open in the middle.",
+      "path": "images/articles/spot/lib-policy-broken-chain-link.png",
+      "tags": [
+        "policy",
+        "expungement",
+        "reform",
+        "justice"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-legislative-folders",
+      "slug": "legislative-folders",
+      "category": "policy-law",
+      "title": "Stacked Policy Binders",
+      "alt": "Editorial gouache illustration of a neat stack of color-coded policy binders and legal pads.",
+      "path": "images/articles/spot/lib-policy-legislative-folders.png",
+      "tags": [
+        "policy",
+        "regulations",
+        "rules",
+        "state"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-map-pinboard",
+      "slug": "map-pinboard",
+      "category": "policy-law",
+      "title": "State Map With Neon Pins",
+      "alt": "Editorial gouache illustration of a cork map board marked with glowing neon-green pushpins.",
+      "path": "images/articles/spot/lib-policy-map-pinboard.png",
+      "tags": [
+        "policy",
+        "states",
+        "50-state",
+        "tracker"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-senate-bell",
+      "slug": "senate-bell",
+      "category": "policy-law",
+      "title": "Brass Chamber Desk Bell",
+      "alt": "Editorial gouache illustration of an ornate antique brass legislative call bell.",
+      "path": "images/articles/spot/lib-policy-senate-bell.png",
+      "tags": [
+        "policy",
+        "session",
+        "legislature",
+        "vote"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-blue-mailbox",
+      "slug": "blue-mailbox",
+      "category": "policy-law",
+      "title": "Classic Corner Mail Collection Box",
+      "alt": "Editorial gouache illustration of a classic curved-top blue street mail collection box.",
+      "path": "images/articles/spot/lib-policy-blue-mailbox.png",
+      "tags": [
+        "policy",
+        "mail",
+        "hemp",
+        "shipping"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-state-border-sign",
+      "slug": "state-border-sign",
+      "category": "policy-law",
+      "title": "Highway State Border Post",
+      "alt": "Editorial gouache illustration of a blank green highway milepost sign beside desert grass.",
+      "path": "images/articles/spot/lib-policy-state-border-sign.png",
+      "tags": [
+        "policy",
+        "interstate",
+        "commerce",
+        "border"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-tax-ledger-pen",
+      "slug": "tax-ledger-pen",
+      "category": "policy-law",
+      "title": "Tax Schedule Ledger",
+      "alt": "Editorial gouache illustration of an open green-tinted tax accounting book with a red pencil.",
+      "path": "images/articles/spot/lib-policy-tax-ledger-pen.png",
+      "tags": [
+        "policy",
+        "280e",
+        "taxes",
+        "irs"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-voting-button-pin",
+      "slug": "voting-button-pin",
+      "category": "policy-law",
+      "title": "Enamel Civic Star Badge",
+      "alt": "Editorial gouache illustration of a round retro enamel civic star lapel pin.",
+      "path": "images/articles/spot/lib-policy-voting-button-pin.png",
+      "tags": [
+        "policy",
+        "election",
+        "voters",
+        "civic"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-hearing-clock",
+      "slug": "hearing-clock",
+      "category": "policy-law",
+      "title": "Marble Chamber Wall Clock",
+      "alt": "Editorial gouache illustration of an ornate brass-and-marble legislative chamber clock.",
+      "path": "images/articles/spot/lib-policy-hearing-clock.png",
+      "tags": [
+        "policy",
+        "deadline",
+        "session",
+        "delay"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-official-ribbon-seal",
+      "slug": "official-ribbon-seal",
+      "category": "policy-law",
+      "title": "Gold Certificate Ribbon Seal",
+      "alt": "Editorial gouache illustration of a crimped gold foil official seal with emerald silk ribbons.",
+      "path": "images/articles/spot/lib-policy-official-ribbon-seal.png",
+      "tags": [
+        "policy",
+        "license",
+        "approved",
+        "permit"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-erlenmeyer-flask",
+      "slug": "erlenmeyer-flask",
+      "category": "science-lab",
+      "title": "Bubbling Erlenmeyer Flask",
+      "alt": "Editorial gouache illustration of a glass Erlenmeyer flask filled with luminous neon-green liquid.",
+      "path": "images/articles/spot/lib-science-erlenmeyer-flask.png",
+      "tags": [
+        "science",
+        "lab",
+        "testing",
+        "chemistry"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-test-tube-rack",
+      "slug": "test-tube-rack",
+      "category": "science-lab",
+      "title": "Wooden Test Tube Rack",
+      "alt": "Editorial gouache illustration of a wooden rack holding four glass test tubes with golden and green extracts.",
+      "path": "images/articles/spot/lib-science-test-tube-rack.png",
+      "tags": [
+        "science",
+        "lab",
+        "cannabinoids",
+        "testing"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-glass-pipette",
+      "slug": "glass-pipette",
+      "category": "science-lab",
+      "title": "Glass Lab Pipette",
+      "alt": "Editorial gouache illustration of a graduated glass laboratory pipette releasing a golden droplet.",
+      "path": "images/articles/spot/lib-science-glass-pipette.png",
+      "tags": [
+        "science",
+        "dosing",
+        "lab",
+        "extract"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-glass-petri-dish",
+      "slug": "glass-petri-dish",
+      "category": "science-lab",
+      "title": "Botanical Petri Dish",
+      "alt": "Editorial gouache illustration of a glass petri dish containing a tiny green tissue-culture sprout.",
+      "path": "images/articles/spot/lib-science-glass-petri-dish.png",
+      "tags": [
+        "science",
+        "tissue-culture",
+        "genetics",
+        "lab"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    }
+  ]
+}
