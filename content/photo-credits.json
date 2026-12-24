@@ -2569,6 +2569,30 @@
       "license": "Original AI-generated editorial illustration by The Stoner Post",
       "kind": "Style #1 in-article spot art for the home batch section (transparent PNG countertop herbal infuser). Original art, no third-party source.",
       "checked": "2026-12-23"
+    },
+    {
+      "article": "content/stories/2026-12-23-trump-signs-2026-farm-bill-hemp-rules.json",
+      "slug": "trump-signs-2026-farm-bill-hemp-rules",
+      "file": "assets/images/articles/trump-signs-2026-farm-bill-hemp-rules-hero.webp",
+      "license": "Original AI-generated editorial illustration by The Stoner Post",
+      "kind": "hero illustration (parchment Farm Bill scroll with red correction marks, fountain pen, wax seal, gavel and hemp plants; no text, no people). Original art, no third-party source.",
+      "checked": "2026-12-23"
+    },
+    {
+      "article": "content/stories/2026-12-23-trump-signs-2026-farm-bill-hemp-rules.json",
+      "slug": "trump-signs-2026-farm-bill-hemp-rules-spot-scroll",
+      "file": "assets/images/articles/spot/farm-bill-signed-marked-scroll.png",
+      "license": "Original AI-generated editorial illustration by The Stoner Post",
+      "kind": "Style #1 transparent PNG spot illustration (parchment scroll with red proofreader marks, fountain pen and hemp leaf). Original art, no third-party source.",
+      "checked": "2026-12-23"
+    },
+    {
+      "article": "content/stories/2026-12-23-trump-signs-2026-farm-bill-hemp-rules.json",
+      "slug": "trump-signs-2026-farm-bill-hemp-rules-spot-gavel",
+      "file": "assets/images/articles/spot/farm-bill-gavel-hemp-test-tube.png",
+      "license": "Original AI-generated editorial illustration by The Stoner Post",
+      "kind": "Style #1 transparent PNG spot illustration (gavel, hemp plant and test tube). Original art, no third-party source.",
+      "checked": "2026-12-23"
     }
   ]
 }

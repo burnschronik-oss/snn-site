@@ -1964,3 +1964,13 @@ a.sl-jump b{color:#0d0d12}
 @media (max-width:640px){.pt-card header{flex-wrap:wrap}.pt-name{flex:1 1 calc(100% - 60px)}.pt-pill{order:3;margin-left:56px}.pt-chk{padding-left:0}.pt-mapbox{max-width:300px;margin:0 auto;width:100%}}
 .ld-link:focus-visible,.ld-x:focus-visible,.tk-pause:focus-visible,.pt-pills button:focus-visible,.pt-find:focus-visible,.sl-jump:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 @media print{.ld{display:none!important}}
+
+/* "Stoner Language" plain-English box on news stories (Sean, Dec. 23, 2026) */
+main.s1 .s1-stoner{clear:both;margin:4px 0 26px;padding:14px 18px 16px;border-left:4px solid var(--neon);border-radius:0 6px 6px 0;background:rgba(182,255,60,.07);box-shadow:inset 0 0 0 1px rgba(182,255,60,.18)}
+main.s1 .s1-stoner p{margin:0}
+main.s1 .s1-stoner .s1-stoner-h{margin:0 0 6px;font:800 13px/1.2 var(--disp);letter-spacing:.16em;text-transform:uppercase;color:var(--neon)}
+main.s1 .s1-stoner p:last-child{font-size:1.08em;line-height:1.5;color:#fff}
+html[data-theme="light"] main.s1 .s1-stoner{background:rgba(90,163,0,.09);box-shadow:inset 0 0 0 1px rgba(47,107,0,.22);border-left-color:#5aa300}
+html[data-theme="light"] main.s1 .s1-stoner .s1-stoner-h{color:#2f6b00}
+html[data-theme="light"] main.s1 .s1-stoner p:last-child{color:#17191a}
+@media (max-width:480px){main.s1 .s1-stoner{padding:12px 14px 13px;margin-bottom:22px}main.s1 .s1-stoner p:last-child{font-size:1.02em}}

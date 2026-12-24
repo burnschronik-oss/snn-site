@@ -1,0 +1,71 @@
+{
+  "slug": "trump-signs-2026-farm-bill-hemp-rules",
+  "position": 1,
+  "category": "Federal law · Hemp · Farm Bill",
+  "categoryClass": "fed",
+  "source": "White House / Marijuana Moment",
+  "published": "Dec. 23, 2026",
+  "headline": "Trump Signs the 2026 Farm Bill, Backwards Hemp Typo and All",
+  "dek": "The new law eases rules for hemp farmers, but the promised cushion for crops testing up to 1% total THC is written the wrong way around. Fixing it now takes another act of Congress.",
+  "stonerLanguage": "If you smoke or shop, not much changes for you: the Dec. 11 federal ban on most hemp THC gummies and drinks is still in effect, and this bill mostly changes rules for hemp farmers. One catch for growers, though: Congress wrote a key farmer protection backwards, and only Congress can fix it.",
+  "body": "President Donald Trump signed the Farm, Food, and National Security Act of 2026 into law on Wednesday, Dec. 23, the White House said. It is the first comprehensive five-year Farm Bill since his first term. The Senate passed it 88-9 last week, after the House cleared it 376-43 earlier this month, Marijuana Moment reported.\n\nFor hemp, the law rewrites the rules for growing the crop. It does not touch the separate federal ban on most hemp-derived THC products, which took effect Dec. 11 after a federal judge rejected an emergency bid to block it. And the Hemp Feed Coalition noted that the bill does not change the legal limit for hemp, which stays at 0.3% total THC.\n\nThe catch is the drafting error we flagged on Dec. 18. Under prior law, a negligent violation, which brings a corrective action plan but not criminal charges, meant producing cannabis with more than 0.3% delta-9 THC. Lawmakers meant to give farmers a 1% total THC cushion for crops that test hot. The signed text instead calls a negligent violation producing cannabis with a \"total tetrahydrocannabinol concentration (including tetrahydrocannabinolic acid) of not more than 1 percent in the plant.\"\n\nRead literally, that turns growing hemp at or below 1% total THC into the violation, and that range includes every crop that meets the legal 0.3% limit. Crops over 1%, which are still illegal, drop off the negligent-violation list. Regulators are unlikely to cite farmers growing legal hemp, since the rule only kicks in when a farmer negligently violated a plan. Still, the cushion for crops between 0.3% and 1% isn't in the statute. Congress passed the bill with the wording backwards, the president signed it, and now only a separate bill can fix it.\n\nThe Hemp Feed Coalition said it will push lawmakers for \"a technical fix to the 1 percent negligence clause\" and work with USDA on the rules that follow. Staff for the leaders of the House and Senate Agriculture Committees didn't respond to Marijuana Moment's requests for comment on the error.\n\nThe other hemp changes are easier to follow. Growers are split into two groups: those raising \"only industrial hemp\" and those growing it for \"any purpose other than industrial hemp.\" Farmers growing only industrial hemp can use visual inspections, performance-based sampling or certified seed instead of lab sampling and testing on every lot before harvest.\n\nState, tribal and USDA hemp plans can drop the federal 10-year ban on hemp industry participation for people with felony drug convictions. Anyone who knowingly grows a crop that doesn't match their industrial hemp designation is barred from a hemp license for five years. USDA, working with the DEA, is told to set up an accreditation process for hemp testing labs, and crop testing shifts from delta-9 THC only to total THC.\n\nThe product ban is a separate fight. Sen. Tim Sheehy, a Montana Republican, said this month that there's \"more to come here in the 120th Congress when we try to fix this problem.\" The Farm Bill signed today leaves that ban where it is. The Senate sent the bill to Trump after passing it on Dec. 18, as we covered on Dec. 19.",
+  "link": {
+    "href": "https://www.marijuanamoment.net/trump-signs-farm-bill-changing-hemp-crop-rules-as-industry-group-pledges-to-push-congress-for-technical-fix-to-drafting-error/",
+    "label": "Read at Marijuana Moment →"
+  },
+  "also": [
+    {
+      "href": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/",
+      "label": "White House fact sheet on the signing",
+      "prefix": "also:"
+    },
+    {
+      "href": "https://thestonerpost.com/news/2026/12/18/farm-bill-hemp-drafting-error-backwards/",
+      "label": "Our Dec. 18 story on the backwards wording",
+      "prefix": "earlier:"
+    },
+    {
+      "href": "https://thestonerpost.com/news/2026/12/19/senate-passes-farm-bill-hemp-rules/",
+      "label": "Our Dec. 19 story on Senate passage"
+    }
+  ],
+  "lead": true,
+  "accentPhrase": "Backwards Hemp Typo",
+  "image": {
+    "image": "images/articles/trump-signs-2026-farm-bill-hemp-rules-hero.webp",
+    "og": "images/articles/trump-signs-2026-farm-bill-hemp-rules-og.jpg",
+    "alt": "An unrolled parchment scroll on a dark wooden desk, marked with bold red strike-through scribbles and a red circle, with a fountain pen, a red wax seal and a gavel beside it, and tall green hemp plants behind.",
+    "caption": "Original AI-generated editorial illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/farm-bill-signed-marked-scroll.png",
+      "alt": "Illustration of a rolled parchment scroll tied with a green ribbon, covered in red proofreader marks, with a fountain pen and a hemp leaf, on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 3,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    },
+    {
+      "src": "images/articles/spot/farm-bill-gavel-hemp-test-tube.png",
+      "alt": "Illustration of a wooden judge's gavel on its sound block beside a green hemp plant and a glass test tube of green liquid, on a transparent background.",
+      "side": "left",
+      "shape": "auto",
+      "afterParagraph": 6,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    }
+  ],
+  "statCallout": {
+    "number": "88-9",
+    "label": "Senate vote that sent the Farm Bill to Trump last week",
+    "afterParagraph": 1
+  },
+  "pullQuote": {
+    "text": "a technical fix to the 1 percent negligence clause",
+    "kicker": "The Hemp Feed Coalition, per Marijuana Moment",
+    "afterParagraph": 5
+  },
+  "date": "2026-12-23"
+}

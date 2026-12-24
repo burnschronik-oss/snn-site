@@ -4,6 +4,13 @@
   "intro": "The day's biggest US cannabis news, plus SoCal craft, culture and grow, in one line each. Sources linked.",
   "items": [
     {
+      "text": "Trump Signs the 2026 Farm Bill, Backwards Hemp Typo and All",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/",
+      "source": "White House / Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/23/trump-signs-2026-farm-bill-hemp-rules/",
+      "tag": "Federal"
+    },
+    {
       "text": "Ice, Water and Pressure: Inside Southern California's Craft Solventless Hash and Rosin Scene",
       "url": "https://search.cannabis.ca.gov/",
       "source": "California DCC & Headset",
@@ -16,13 +23,6 @@
       "source": "Waste Management / UConn / USDA",
       "ours": "https://thestonerpost.com/culture/hemp-plastic-fact-check-biodegradable-hype-vs-science/",
       "tag": "Science"
-    },
-    {
-      "text": "Reschedule vs. Deschedule: What Schedule III Actually Changes, and What Stays Illegal",
-      "url": "https://www.congress.gov/crs-product/IF12715",
-      "source": "Congressional Research Service / DEA",
-      "ours": "https://thestonerpost.com/culture/reschedule-vs-deschedule-federal-marijuana-law-explained/",
-      "tag": "Federal"
     },
     {
       "text": "DEA Tells California It Won't Approve Any State Medical Marijuana Businesses Without Two Rule Changes",

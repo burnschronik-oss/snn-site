@@ -325,6 +325,14 @@ function buildS1Extras(item, prefix) {
   return map;
 }
 
+// "Stoner Language" box (Sean, Dec. 23, 2026): an optional 1-2 sentence plain-English "what this means for you"
+// note that sits right above the first paragraph of a news story.
+function renderStonerLanguage(story) {
+  if (!story.stonerLanguage) return "";
+  return `<aside class="s1-stoner" aria-label="Stoner Language"><p class="s1-stoner-h">Stoner Language</p><p>${inline(story.stonerLanguage)}</p></aside>
+      `;
+}
+
 function renderS1ArtCredits(item) {
   const lines = [];
   for (const art of item.inArticleArt || []) {
@@ -848,7 +856,7 @@ function sortStories(stories) {
 }
 
 function validateStoryFile(story, fileName, where) {
-  only(story, ["date", "slug", "lead", "position", "category", "categoryClass", "source", "published", "headline", "dek", "body", "link", "also", "clock", "updated", "image", "accentPhrase", "inArticleArt", "statCallout", "pullQuote"], where);
+  only(story, ["date", "slug", "lead", "position", "category", "categoryClass", "source", "published", "headline", "dek", "body", "link", "also", "clock", "updated", "image", "accentPhrase", "inArticleArt", "statCallout", "pullQuote", "stonerLanguage"], where);
   parseIso(story.date, `${where}.date`);
   const slug = str(story, "slug", where);
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) fail(`${where}.slug must be lowercase words separated by hyphens`);
@@ -867,6 +875,11 @@ function validateStoryFile(story, fileName, where) {
   str(story, "body", where);
   link(story.link, `${where}.link`);
   alsoLink(story.also, `${where}.also`);
+  if (story.stonerLanguage !== undefined) {
+    const sl = str(story, "stonerLanguage", where);
+    if (sl.replace(/\b(Dec|Jan|Feb|Mar|Apr|Aug|Sept|Sep|Oct|Nov|Mr|Mrs|Ms|Dr|Sen|Rep|Gov|St|vs|No)\./g, "$1").split(/(?<=[.!?])\s+/).filter(Boolean).length > 2) fail(`${where}.stonerLanguage must be 1 or 2 sentences`);
+    if (sl.length > 360) fail(`${where}.stonerLanguage must be 360 characters or fewer`);
+  }
   if (story.clock) validateClock(story.clock, `${where}.clock`);
   if (story.image !== undefined) validateArticleImage(story.image, `${where}.image`);
   validateStyleOneExtras(story, story.headline, String(story.body).split(/\n\n+/).filter((p) => p.trim()).length, where);
@@ -4257,7 +4270,7 @@ function renderStoryArticle(story, prefix, all = []) {
     <p class="byline s1-by">By ${esc(storyCardByline(story))} · ${esc(story.published)}${updated}</p>
     ${renderMetaRow(words, renderTopicChips(href, prefix))}
     <div class="article-body s1-prose">
-      ${s1Paragraphs(story.body, extras)}
+      ${renderStonerLanguage(story)}${s1Paragraphs(story.body, extras)}
       ${piece ? "" : storyLinkHtml(story.link)}
       ${extra}${clock}
     </div>
