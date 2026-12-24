@@ -1,0 +1,58 @@
+{
+  "slug": "socal-leads-california-december-2026-cannabis-license-growth",
+  "position": 1,
+  "lead": true,
+  "date": "2026-12-24",
+  "category": "Lifestyle & Culture · Craft Cannabis",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Feature, Dec. 24, 2026",
+  "headline": "Where California's Cannabis Map Is Growing: Southern California Leads the State's December License Surge",
+  "dek": "As California's active cannabis license total edges down to 7,488 on Dec. 24, five Southern California counties account for 27 of the 60 newly appearing licenses statewide this month, led by Ventura and Los Angeles.",
+  "body": "California's active cannabis license roll edged down to 7,488 on Dec. 24, 2026, yet five Southern California counties accounted for 27 of the 60 newly appearing licenses statewide this month, led by Ventura (10) and Los Angeles (9).\n\nWe break down the live December DCC county and city totals, the net rise in licensed distributors, and how SoCal's Type 4 nursery and craft infrastructure is deepening heading into 2027.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/socal-leads-california-december-2026-cannabis-license-growth/",
+    "label": "Read the full feature →"
+  },
+  "also": {
+    "href": "https://terravaulthq.com/licensees/ca/report/2026-12",
+    "label": "TerraVault Dec. 2026 CA DCC report",
+    "prefix": "source:"
+  },
+  "accentPhrase": "Southern California",
+  "image": {
+    "image": "images/articles/photos/socal-leads-california-december-2026-cannabis-license-growth-hero.webp",
+    "og": "images/articles/photos/socal-leads-california-december-2026-cannabis-license-growth-og.jpg",
+    "alt": "The Los Angeles skyline rising against a clear Southern California sky.",
+    "caption": "Downtown Los Angeles skyline. Los Angeles County holds 1,238 active California cannabis licenses as of Dec. 24, 2026. Photo by Grueslayer, CC BY-SA 4.0 via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900,
+    "credit": {
+      "author": "Grueslayer",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:USA_CA_Los_Angeles_Skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/small-farms-big-socal-craft-jar.png",
+      "alt": "A glass cannabis jar filled with trimmed green craft buds on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    }
+  ],
+  "statCallout": {
+    "number": "45%",
+    "label": "Share of Dec. 2026 new CA licenses in five SoCal counties",
+    "afterParagraph": 1
+  },
+  "pullQuote": {
+    "text": "While statewide license totals contract, Southern California is where nearly half of California's newest legal operators are planting their flags.",
+    "kicker": "The Stoner Post · SoCal Craft",
+    "afterParagraph": 2
+  }
+}

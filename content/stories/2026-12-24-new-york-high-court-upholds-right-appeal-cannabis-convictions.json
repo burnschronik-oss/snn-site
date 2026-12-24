@@ -1,0 +1,53 @@
+{
+  "slug": "new-york-high-court-upholds-right-appeal-cannabis-convictions",
+  "position": 6,
+  "date": "2026-12-24",
+  "category": "Courts · New York",
+  "categoryClass": "state",
+  "source": "NY Office of Cannabis Management",
+  "published": "Dec. 23, 2026",
+  "headline": "New York's Highest Court Upholds the Right to Appeal Reduced Cannabis Convictions",
+  "dek": "In People v. Keston Mayers, the New York Court of Appeals ruled that people seeking relief from pre-legalization marijuana convictions can appeal when a lower court grants only partial relief.",
+  "stonerLanguage": "If a lower New York court only downgraded an old marijuana felony instead of wiping it clean, the state's highest court just confirmed you have the legal right to appeal that decision.",
+  "body": "New York's highest court ruled in People v. Keston Mayers that people seeking post-legalization relief from old marijuana convictions under New York's Marijuana Regulation and Taxation Act (MRTA) have the right to appeal when a lower court replaces their conviction with a lesser offense instead of vacating it outright, the New York Office of Cannabis Management announced on Dec. 23.\n\nKeston Mayers pleaded guilty in Nassau County in 2017 to second-degree criminal possession of marijuana, a Class D felony, and completed his sentence in 2019. After MRTA created Criminal Procedure Law § 440.46-a in 2021, he moved to have the conviction cleared; a Nassau County judge instead substituted a Class E cannabis felony, and an intermediate appeals court dismissed his appeal in September 2025.\n\nFollowing oral arguments in November 2026, the New York Court of Appeals revived the appeal, clarifying on an issue of first impression that partial-relief orders under Penal Law Article 222 are appealable.",
+  "link": {
+    "href": "https://cannabis.ny.gov/news/new-yorks-highest-court-upholds-right-appeal-cannabis-convictions-under-article-222-penel-law",
+    "label": "Read at NY OCM →"
+  },
+  "also": {
+    "href": "https://www.law.com/newyorklawjournal/2026/12/23/ny-high-court-recognizes-right-to-appeal-reduced-marijuana-convictions/",
+    "label": "New York Law Journal coverage",
+    "prefix": "source:"
+  },
+  "accentPhrase": "Right to Appeal",
+  "image": {
+    "image": "images/articles/photos/new-york-high-court-upholds-right-appeal-cannabis-convictions-hero.webp",
+    "og": "images/articles/photos/new-york-high-court-upholds-right-appeal-cannabis-convictions-og.jpg",
+    "alt": "The neoclassical exterior of the New York State Court of Appeals Hall in Albany.",
+    "caption": "New York State Court of Appeals Hall in Albany. Photo by Tyler A. McNeil, CC BY-SA 4.0 via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900,
+    "credit": {
+      "author": "Tyler A. McNeil",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NYS_Court_of_Appeals_in_Albany,_New_York.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/reschedule-deschedule-gavel.png",
+      "alt": "Illustration of a judge's wooden gavel resting on a sound block on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    }
+  ],
+  "pullQuote": {
+    "text": "Individuals seeking relief from pre-legalization cannabis convictions have the right to appeal lower court decisions granting only partial relief.",
+    "kicker": "NY Office of Cannabis Management, Dec. 23, 2026",
+    "afterParagraph": 2
+  }
+}

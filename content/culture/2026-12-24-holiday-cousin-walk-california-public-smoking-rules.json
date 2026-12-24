@@ -1,0 +1,94 @@
+{
+  "title": "The Holiday 'Cousin Walk': How Stepping Outside Before Dinner Became a Ritual, and California's Rules for Taking One",
+  "dek": "Before you slip out the side door with your relatives on Christmas Eve, a quick look at why the holiday walk endured and what California Health and Safety Code § 11362.3 actually allows.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-24",
+  "slug": "holiday-cousin-walk-california-public-smoking-rules",
+  "category": "Lifestyle & Culture · Holidays",
+  "categoryClass": "life",
+  "tags": [
+    "holidays",
+    "christmas",
+    "california",
+    "culture",
+    "socal",
+    "etiquette"
+  ],
+  "accentPhrase": "Cousin Walk",
+  "image": {
+    "image": "images/articles/photos/holiday-cousin-walk-california-public-smoking-rules-hero.webp",
+    "og": "images/articles/photos/holiday-cousin-walk-california-public-smoking-rules-og.jpg",
+    "alt": "A residential neighborhood street glowing with festive Christmas lights at dusk.",
+    "caption": "Holiday lights along a neighborhood block at dusk. Photo by Rhododendrites, CC BY-SA 4.0 via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900,
+    "credit": {
+      "author": "Rhododendrites",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dyker_Lights_(62317).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/pets-holiday-stash-lockbox.png",
+      "alt": "A dark locking stash box beside a glass jar and tin on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    },
+    {
+      "src": "images/articles/spot/reschedule-state-federal-padlock.png",
+      "alt": "A heavy brass padlock beside a cannabis leaf on a transparent background.",
+      "side": "left",
+      "shape": "auto",
+      "section": 2,
+      "paragraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    }
+  ],
+  "statCallout": {
+    "number": "1,000 ft",
+    "label": "California buffer around schools when kids are present",
+    "afterParagraph": 3
+  },
+  "pullQuote": {
+    "text": "Legal cannabis in California still means private property with permission, not the sidewalk in front of the neighbors' lawn.",
+    "kicker": "California H&S Code § 11362.3",
+    "afterParagraph": 5
+  },
+  "body": [
+    "Every family has its own Christmas Eve choreography. Somewhere between the appetizer tray coming out and dinner hitting the table, two or three adult cousins make quiet eye contact across the living room, grab their jackets and announce they are stepping outside for some fresh air. The \"cousin walk\" started as a tongue-in-cheek meme about sneaking away from loud holiday kitchens, and even ten years into California legalization, the ritual has not disappeared. It just got a little less secretive and a lot better supplied.",
+    "Part of the appeal has nothing to do with hiding from anyone. Holiday gatherings pack three generations, barking dogs, competing playlists and oven heat into one house. Stepping out onto a cool Southern California patio for ten quiet minutes with a cousin you only see twice a year resets the whole evening. Still, because it is called a \"walk,\" plenty of adults forget where California's public-consumption law draws the line.",
+    {
+      "type": "h2",
+      "html": "What California law actually allows on Christmas Eve",
+      "glance": "H&S Code § 11362.3 bars smoking cannabis in public, on sidewalks, in cars and within 1,000 feet of schools."
+    },
+    "Under [California Health and Safety Code § 11362.3](https://california.public.law/codes/health_and_safety_code_section_11362.3), adult-use legalization applies to private property, not public streets. Taking a literal walk down a neighborhood sidewalk with a lit joint is still an infraction in California, even in cities with dozens of licensed dispensaries. The statute also bars smoking or ingesting cannabis anywhere tobacco smoking is prohibited, inside a parked or moving vehicle, or within 1,000 feet of a school, day care center or youth center while children are present.",
+    "That leaves one clear legal setting for a holiday session in California: private property where the owner or host is fine with it, and strictly among adults 21 and older. If you are visiting a relative's house or a rental, ask the host before lighting up on the back porch, because property owners and landlords retain full legal authority to prohibit smoking on their premises. And if anyone in the group plans to drive home after dessert, skip the session altogether or hand over the keys before the first puff. Driving under the influence of cannabis remains a DUI under California law.",
+    {
+      "type": "h2",
+      "html": "Four easy etiquette moves for mixed-company holidays",
+      "glance": "Lock your stash from kids and pets, step downwind of non-smokers, dose light and plan a safe ride."
+    },
+    "A smooth holiday session is mostly about basic hospitality. The Stoner Post™ put together a short checklist for keeping Christmas Eve relaxed for everyone in the house, smokers and non-smokers alike:",
+    {
+      "type": "ul",
+      "html": "<li><strong>Stay on private property with the host's nod:</strong> The backyard patio or side yard beats the front curb every time, both legally and out of respect for neighbors.</li><li><strong>Lock your stash back up:</strong> Holiday bags, coats on the guest bed and purses on the floor are magnets for curious kids and pets. Keep flower, vapes and edibles in a locked pouch or case.</li><li><strong>Dose for conversation, not the couch:</strong> Save the heavy concentrates for after everyone goes home; low-dose flower or a 2.5 mg to 5 mg edible lets you stay sharp at the dinner table.</li><li><strong>Never drive impaired:</strong> Set up a designated driver, stay the night or book a rideshare before you partake.</li>"
+    },
+    "The reason the cousin walk stuck around long after prohibition faded in California is simple: it is ten minutes of genuine catch-up away from the noise. Keep it on private property, keep it 21+, and keep the keys on the counter, and everybody gets back to the table in a better mood."
+  ],
+  "sources": [
+    {
+      "label": "California Health and Safety Code § 11362.3 (Restrictions on Public Cannabis Use)",
+      "href": "https://california.public.law/codes/health_and_safety_code_section_11362.3"
+    },
+    {
+      "label": "California Department of Cannabis Control: What's Legal for Adults 21+",
+      "href": "https://cannabis.ca.gov/consumers/whats-legal/"
+    }
+  ]
+}

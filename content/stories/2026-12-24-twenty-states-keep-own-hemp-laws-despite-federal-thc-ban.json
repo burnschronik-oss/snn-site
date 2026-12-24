@@ -1,0 +1,58 @@
+{
+  "slug": "twenty-states-keep-own-hemp-laws-despite-federal-thc-ban",
+  "position": 5,
+  "date": "2026-12-24",
+  "category": "State law · Hemp",
+  "categoryClass": "state",
+  "source": "The Marijuana Herald",
+  "published": "Dec. 23, 2026",
+  "headline": "At Least 20 States Keep Their Own Hemp Laws Alive Despite the Federal THC Ban",
+  "dek": "Two weeks after the Dec. 11 federal 0.4 mg per-container THC limit took effect, a growing block of states is maintaining independent intrastate hemp programs.",
+  "stonerLanguage": "Even though the federal government banned most hemp THC drinks and gummies on Dec. 11, at least 20 states are keeping their own state hemp rules on the books, creating a patchwork similar to state-legal marijuana.",
+  "body": "Nearly two weeks after sweeping federal restrictions on hemp-derived THC products took effect on Dec. 11, at least 20 states have maintained separate hemp statutes, signaled plans to preserve their own regulatory programs, or told retailers that state agencies will keep enforcing existing state law rather than the federal ban, The Marijuana Herald reported on Dec. 23.\n\nThat count is up from 13 states in the outlet's earlier review on Dec. 17. The federal restrictions, signed into law in November 2025, cap finished hemp-derived cannabinoid products at 0.4 milligrams of total THC (including THCA) per container and ban chemically converted cannabinoids, wiping out most commercial hemp-THC beverages, gummies and many full-spectrum CBD products under federal law.\n\nLaw firm Vicente LLP noted in its year-end analysis that states keeping independent programs are mirroring how state-legal marijuana markets operate alongside federal prohibition, though single-state hemp operators still face federal enforcement and banking risks.",
+  "link": {
+    "href": "https://themarijuanaherald.com/2026/12/at-least-20-states-are-maintaining-their-own-hemp-laws-despite-federal-thc-ban/",
+    "label": "Read at The Marijuana Herald →"
+  },
+  "also": {
+    "href": "https://vicentellp.com/insights/year-end-wrap-up-the-states-keeping-their-hemp-programs-and-the-risks-for-single-state-operators/",
+    "label": "Vicente LLP year-end analysis",
+    "prefix": "source:"
+  },
+  "accentPhrase": "20 States",
+  "image": {
+    "image": "images/articles/photos/twenty-states-keep-own-hemp-laws-despite-federal-thc-ban-hero.webp",
+    "og": "images/articles/photos/twenty-states-keep-own-hemp-laws-despite-federal-thc-ban-og.jpg",
+    "alt": "Rows of tall green industrial hemp plants growing outdoors in a field.",
+    "caption": "Industrial hemp field. File photo by Nabokov, Public domain via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900,
+    "credit": {
+      "author": "Nabokov",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hemp_plants-cannabis_sativa-field.JPG",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/farm-bill-signed-marked-scroll.png",
+      "alt": "Illustration of a legal parchment scroll with ink markings on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    }
+  ],
+  "statCallout": {
+    "number": "20",
+    "label": "States keeping separate hemp laws after Dec. 11 federal ban",
+    "afterParagraph": 2
+  },
+  "pullQuote": {
+    "text": "A growing number of states are maintaining independent hemp systems despite federal prohibition, mirroring state-legal marijuana.",
+    "kicker": "The Marijuana Herald, Dec. 23, 2026",
+    "afterParagraph": 3
+  }
+}

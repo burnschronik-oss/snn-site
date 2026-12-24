@@ -1,0 +1,47 @@
+{
+  "slug": "the-king-of-cannabis-luis-guzman-indie-crime-drama",
+  "position": 10,
+  "date": "2026-12-24",
+  "category": "Pop Culture",
+  "categoryClass": "pop",
+  "source": "High Times / FanBolt",
+  "published": "Dec. 21, 2026",
+  "headline": "Luis Guzmán and Charles Malik Whitfield Star in 'The King of Cannabis,' a 1990s Philly Underground Drama",
+  "dek": "Written and directed by Sixx King, the independent crime drama looks back at the pre-dispensary underground weed trade in 1990s Philadelphia.",
+  "body": "Veteran character actor Luis Guzmán stars alongside Charles Malik Whitfield and Alimi Ballard in \"The King of Cannabis,\" an independent 2026 crime drama written and directed by Sixx King and inspired by true events in 1990s Philadelphia, according to High Times and FanBolt.\n\nSet decades before licensed dispensaries opened across the East Coast, the film follows Russel Wade Jr. (played by King) and his circle juggling loyalty, ambition and law enforcement pressure in the underground marijuana trade, with Guzmán playing Julio Rivera. Following its October Philadelphia premiere and limited theatrical run, the indie drama has been drawing renewed year-end interest among cannabis film fans.",
+  "link": {
+    "href": "https://hightimes.com/news/king-of-cannabis-philadelphia-premiere/",
+    "label": "Read at High Times →"
+  },
+  "also": {
+    "href": "https://www.fanbolt.com/title/movie/1744632/the-king-of-cannabis/",
+    "label": "Cast details at FanBolt",
+    "prefix": "source:"
+  },
+  "accentPhrase": "The King of Cannabis",
+  "image": {
+    "image": "images/articles/photos/the-king-of-cannabis-luis-guzman-indie-crime-drama-hero.webp",
+    "og": "images/articles/photos/the-king-of-cannabis-luis-guzman-indie-crime-drama-og.jpg",
+    "alt": "A classic film production clapperboard displayed at a cinema museum.",
+    "caption": "File photo of a film production clapperboard. Photo by SunOfErat, CC BY-SA 4.0 via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900,
+    "credit": {
+      "author": "SunOfErat",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Filmmuseum_Berlin_-_Cinemeccanica,_Gangs_of_New_York_Clapperboard.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/rogan-rescheduling-microphone-leaf.png",
+      "alt": "Illustration of a studio microphone paired with a green cannabis leaf on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    }
+  ]
+}

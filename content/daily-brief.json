@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "title": "What You Need to Know Today",
-  "intro": "The day's biggest US cannabis news, plus SoCal craft, culture and grow, in one line each. Sources linked.",
+  "intro": "SoCal craft cannabis, holiday culture, home grow and the day's top US cannabis news, in one line each. Sources linked.",
   "items": [
     {
-      "text": "Trump Signs the 2026 Farm Bill, Backwards Hemp Typo and All",
-      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/",
-      "source": "White House / Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/23/trump-signs-2026-farm-bill-hemp-rules/",
-      "tag": "Federal"
-    },
-    {
-      "text": "Ice, Water and Pressure: Inside Southern California's Craft Solventless Hash and Rosin Scene",
-      "url": "https://search.cannabis.ca.gov/",
-      "source": "California DCC & Headset",
-      "ours": "https://thestonerpost.com/culture/socal-craft-solventless-hash-rosin-makers/",
+      "text": "Where California's Cannabis Map Is Growing: Southern California Leads the State's December License Surge",
+      "url": "https://terravaulthq.com/licensees/ca/report/2026-12",
+      "source": "California DCC / TerraVault",
+      "ours": "https://thestonerpost.com/culture/socal-leads-california-december-2026-cannabis-license-growth/",
       "tag": "Lifestyle & Culture"
     },
     {
-      "text": "Can Hemp Really Replace Every Plastic? Sorting Polymer Science From Viral Hype",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40753831/",
-      "source": "Waste Management / UConn / USDA",
-      "ours": "https://thestonerpost.com/culture/hemp-plastic-fact-check-biodegradable-hype-vs-science/",
-      "tag": "Science"
+      "text": "Follow Your Nose, Not the Sticker: Why Aroma Beats THC Percentage at SoCal Dispensaries",
+      "url": "https://www.earth.com/plants/smell-beats-strength-in-predicting-what-cannabis-people-choose/",
+      "source": "Oregon State / CU Boulder",
+      "ours": "https://thestonerpost.com/culture/follow-your-nose-aroma-vs-thc-percentage-socal-dispensaries/",
+      "tag": "Lifestyle & Culture"
     },
     {
-      "text": "DEA Tells California It Won't Approve Any State Medical Marijuana Businesses Without Two Rule Changes",
-      "url": "https://mailchi.mp/cannabis/federalreschedulingupdate12222026",
-      "source": "California DCC / Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/23/dea-california-medical-marijuana-registration-hold/",
-      "tag": "California"
+      "text": "USDA Delays DEA-Registered Hemp Testing Lab Rule for a Fifth Straight Year",
+      "url": "https://www.marijuanamoment.net/hemp-farmers-can-keep-using-labs-that-arent-dea-registered-for-another-year-usda-says-citing-setbacks-for-cannabis-testing-facilities/",
+      "source": "Marijuana Moment / USDA",
+      "ours": "https://thestonerpost.com/news/2026/12/24/usda-delays-dea-registered-hemp-testing-lab-rule-2027/",
+      "tag": "Federal"
     },
     {
-      "text": "Holiday Houseguests and Pets: How to Keep Your Stash and Edibles Away From Dogs and Cats This Week",
-      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/Cannabis-THC-intoxication-in-dogs",
-      "source": "Cornell Vet / ASPCA / CDPH",
-      "ours": "https://thestonerpost.com/culture/keeping-cannabis-away-from-dogs-cats-holiday-guests/",
-      "tag": "SoCal"
+      "text": "At Least 20 States Keep Their Own Hemp Laws Alive Despite the Federal THC Ban",
+      "url": "https://themarijuanaherald.com/2026/12/at-least-20-states-are-maintaining-their-own-hemp-laws-despite-federal-thc-ban/",
+      "source": "The Marijuana Herald",
+      "ours": "https://thestonerpost.com/news/2026/12/24/twenty-states-keep-own-hemp-laws-despite-federal-thc-ban/",
+      "tag": "State"
     },
     {
-      "text": "Feed the Soil, Not the Bottle: Living Soil and Organic Amendments for California Home Grows",
-      "url": "https://ucanr.edu/blog/fresno-gardening-green/article/boost-soil-health-tips-local-master-gardeners",
-      "source": "UC Master Gardeners / UC Davis",
-      "ours": "https://thestonerpost.com/grow/living-soil-organic-amendments-california-home-grows/",
+      "text": "New York's Highest Court Upholds the Right to Appeal Reduced Cannabis Convictions",
+      "url": "https://cannabis.ny.gov/news/new-yorks-highest-court-upholds-right-appeal-cannabis-convictions-under-article-222-penel-law",
+      "source": "NY OCM",
+      "ours": "https://thestonerpost.com/news/2026/12/24/new-york-high-court-upholds-right-appeal-cannabis-convictions/",
+      "tag": "Courts"
+    },
+    {
+      "text": "Curing Craft Flower Through SoCal's Dry Winter Air: Holding 60/60 When Santa Ana Winds Hit",
+      "url": "https://cannabis.ca.gov/consumers/whats-legal/",
+      "source": "California DCC",
+      "ours": "https://thestonerpost.com/grow/curing-craft-flower-socal-dry-winter-air-santa-ana-winds/",
       "tag": "Grow"
     },
     {
-      "text": "Joe Rogan Lays Into Republicans Over Weed and the Schedule III Setback on His Podcast",
-      "url": "https://www.mediaite.com/media/podcasts/doesnt-make-any-fcking-sense-joe-rogan-lays-into-republicans-for-being-totally-ignorant-on-one-major-issue-they-dismiss/",
-      "source": "Mediaite / The Comeback",
-      "ours": "https://thestonerpost.com/news/2026/12/23/joe-rogan-blasts-republicans-marijuana-rescheduling/",
+      "text": "From Woody Harrelson's 'Brothers' to Ethan Hawke's 'The Lowdown': The Stoniest TV Moments of 2026",
+      "url": "https://theothermagazines.com/film/bongs-joints-and-vapes-oh-my-the-stoniest-tv-moments-of-2026/",
+      "source": "The Other Magazine",
+      "ours": "https://thestonerpost.com/news/2026/12/24/stoniest-tv-streaming-moments-2026-brothers-lowdown-gentlemen/",
       "tag": "Pop Culture"
     }
   ]

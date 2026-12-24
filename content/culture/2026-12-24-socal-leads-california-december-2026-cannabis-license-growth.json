@@ -1,0 +1,132 @@
+{
+  "title": "Where California's Cannabis Map Is Growing: Southern California Leads the State's December License Surge",
+  "dek": "As California's active cannabis license total edges down to 7,488 on Dec. 24, five Southern California counties account for 27 of the 60 newly appearing licenses statewide this month, led by Ventura and Los Angeles.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-24",
+  "slug": "socal-leads-california-december-2026-cannabis-license-growth",
+  "category": "Lifestyle & Culture · Craft Cannabis",
+  "categoryClass": "life",
+  "tags": [
+    "socal",
+    "craft cannabis",
+    "california",
+    "dcc",
+    "los angeles",
+    "ventura",
+    "riverside",
+    "san diego"
+  ],
+  "accentPhrase": "Southern California",
+  "image": {
+    "image": "images/articles/photos/socal-leads-california-december-2026-cannabis-license-growth-hero.webp",
+    "og": "images/articles/photos/socal-leads-california-december-2026-cannabis-license-growth-og.jpg",
+    "alt": "The Los Angeles skyline rising against a clear Southern California sky.",
+    "caption": "Downtown Los Angeles skyline. Los Angeles County holds 1,238 active California cannabis licenses as of Dec. 24, 2026. Photo by Grueslayer, CC BY-SA 4.0 via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900,
+    "credit": {
+      "author": "Grueslayer",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:USA_CA_Los_Angeles_Skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/small-farms-big-socal-craft-jar.png",
+      "alt": "A glass cannabis jar filled with trimmed green craft buds on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    },
+    {
+      "src": "images/articles/spot/craft-bud-cutout-dec24.png",
+      "alt": "Close-up cutout of a trimmed green cannabis flower bud with orange pistils on a transparent background.",
+      "side": "left",
+      "shape": "auto",
+      "section": 2,
+      "paragraph": 1,
+      "credit": "File photo by Evan-Amos (Public domain) via Wikimedia Commons"
+    },
+    {
+      "src": "images/articles/spot/genetics-seedling-frost-pot.png",
+      "alt": "A young cannabis plant growing in a small terracotta pot on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "section": 4,
+      "paragraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    }
+  ],
+  "statCallout": {
+    "number": "45%",
+    "label": "Share of Dec. 2026 new CA licenses in five SoCal counties",
+    "afterParagraph": 3
+  },
+  "pullQuote": {
+    "text": "While statewide license totals contract, Southern California is where nearly half of California's newest legal operators are planting their flags.",
+    "kicker": "The Stoner Post · SoCal Craft",
+    "afterParagraph": 6
+  },
+  "body": [
+    "Spend a week reading headlines about California's legal cannabis market and you might assume the entire state is shrinking at the same pace. Pull the live Department of Cannabis Control license rolls on Christmas Eve, though, and a sharper split jumps off the map. Statewide, active licenses edged down to 7,488 on Dec. 24, 2026, compared with 7,499 at the start of the month and 7,531 at the end of October. Yet when you look at where brand-new licenses are actually showing up on the state's list this month, Southern California is carrying the growth.",
+    "According to [TerraVault's December 2026 California Cannabis License Report](https://terravaulthq.com/licensees/ca/report/2026-12), which reads the [California DCC public license database](https://search.cannabis.ca.gov/) every hour, 60 licenses appeared on the active list for the first time between Dec. 1 and Dec. 24 (59 of them issued in December 2026, per state issue dates), while 76 left the active list and five returned. Across the entire state, five Southern California counties accounted for 27 of those 60 newly appearing licenses, or 45% of all fresh entrants in California this month.",
+    {
+      "type": "h2",
+      "html": "Ventura and Los Angeles top the December new-license board",
+      "glance": "Ventura County (10) and Los Angeles County (9) led all 58 California counties for newly appearing licenses in December 2026."
+    },
+    "The Stoner Post™ has tracked Southern California's indoor warehouse clusters, coastal greenhouses and solventless wash rooms all week, and the December license turnover confirms that the region's buildout did not stall at year's end. Ventura County led every county in California with 10 newly appearing active licenses in December, followed immediately by Los Angeles County with nine. San Bernardino County added four, while Orange County and Riverside County each logged two.",
+    "Look at the statewide county leaderboard for total active licenses on Dec. 24, and four Southern California counties sit inside California's top ten, anchoring the market right alongside the legacy Emerald Triangle:",
+    {
+      "type": "ul",
+      "html": "<li><strong>Los Angeles County (#1 statewide):</strong> 1,238 active licenses, more than 370 ahead of second-place Humboldt County (865).</li><li><strong>Santa Barbara County (#3 statewide):</strong> 589 active licenses, driven by coastal mixed-light and outdoor cultivation.</li><li><strong>Riverside County (#6 statewide):</strong> 365 active licenses, spanning Inland Empire indoor grows, Coachella Valley facilities and retail hubs in Wildomar, Lake Elsinore and Palm Springs.</li><li><strong>San Bernardino County (#10 statewide):</strong> 229 active licenses, concentrated in Adelanto, Needles and industrial warehouse corridors.</li>"
+    },
+    "Zoom in to the city level and Southern California's density gets even louder. Five of the ten California cities with the most active cannabis licenses on Dec. 24 are in Southern California: Los Angeles leads the state with 160, Long Beach ranks fourth with 36, San Diego sixth with 33, Santa Ana eighth with 23 and Costa Mesa tenth with 18. For craft shoppers, that city-level concentration means fresh small-batch drops rarely sit in a regional warehouse for months before hitting a counter.",
+    {
+      "type": "h2",
+      "html": "Where the license churn is happening by business type",
+      "glance": "Cultivation lost 14 net licenses in December, while distributors gained five and microbusinesses held steady at 349."
+    },
+    "Not every link in California's supply chain moved in the same direction during December. Cultivation remained the largest category with 4,329 active licenses on Dec. 24, down a net 14 from Dec. 1 even as 35 new cultivation permits first appeared on the list. Retailers held virtually flat at 1,468 (down one net, with 11 newly appearing). Manufacturers slipped by one to 434, and microbusinesses held completely steady at 349 active licenses, with three new entrants offsetting exits.",
+    "The one category that posted net growth in December was distribution, climbing by five licenses to 867 active permits statewide, with 10 newly appearing on the state rolls. Under [California DCC regulations (4 CCR §15000.1)](https://terravaulthq.com/start/ca/nursery), every commercial transfer of cannabis or cannabis products between licensees must move through a licensed distributor, including compliance lab testing and tax collection. Adding distributors in Southern California matters directly to small-batch craft growers, because boutique farms without their own transport fleet live or die by reliable cold-chain distribution to coastal and Inland Empire shops.",
+    {
+      "type": "ul",
+      "html": "<li><strong>Cultivation:</strong> 4,329 active licenses on Dec. 24 (−14 net in December; 35 first seen).</li><li><strong>Retailer:</strong> 1,468 active licenses (−1 net; 11 first seen).</li><li><strong>Distributor:</strong> 867 active licenses (+5 net; 10 first seen).</li><li><strong>Manufacturer:</strong> 434 active licenses (−1 net; 1 first seen).</li><li><strong>Microbusiness:</strong> 349 active licenses (flat; 3 first seen).</li><li><strong>Event Organizer & Testing Lab:</strong> 23 event organizers and 18 licensed testing laboratories statewide.</li>"
+    },
+    {
+      "type": "h2",
+      "html": "Nurseries, clones and the craft genetics pipeline",
+      "glance": "California's Type 4 nursery license governs every legal clone and seed sold to commercial farms and retail counters."
+    },
+    "One corner of the cultivation rolls that rarely makes the front page is the Type 4 nursery permit. Under [DCC cultivation license rules](https://www.cannabis.ca.gov/applicants/license-types/cultivation-license-types/) and 4 CCR §16300, a nursery licensee propagates immature plants, clones, tissue-culture starts and seeds for other licensed cultivators and for licensed retailers. In California, a dispensary can legally sell clones or seeds to adults 21 and over only if those starts came from a licensed nursery and moved through a licensed distributor on Metrc track-and-trace.",
+    "For Southern California's craft scene, that nursery pipeline is where next spring's menu begins. Regional indoor growers in Los Angeles, Riverside and San Bernardino counties rely on clean, viroid-tested cuts to keep legacy SoCal profiles like OG Kush, Sour Diesel crosses and modern dessert hybrids vigorous without bringing pests into sealed rooms. When a small-batch brand drops a limited pheno-hunt eighth in San Diego or Orange County, the work usually started months earlier in a licensed nursery or a microbusiness's mother room.",
+    {
+      "type": "h2",
+      "html": "What the SoCal center of gravity means for local shoppers",
+      "glance": "Shorter supply lines in LA, Orange, Riverside and San Diego counties mean fresher harvest dates and wider craft selection."
+    },
+    "California's cannabis map still has wide local deserts. Cities like Temecula still prohibit brick-and-mortar storefronts, pushing adult shoppers in southwest Riverside County toward licensed shops in Wildomar, Lake Elsinore and Vista, or toward state-licensed delivery hubs operating out of nearby jurisdictions. Even with those local bans, the Dec. 24 license numbers show that Southern California's legal infrastructure is deepening rather than retreating.",
+    "Heading into 2027, that concentration gives SoCal consumers leverage. Flip the jar over at a licensed shop in San Diego, Santa Ana, Wildomar or Los Angeles and check the packaging date alongside the cultivator name. With 1,238 active licenses in Los Angeles County alone and fresh operators opening across Ventura and the Inland Empire this month, you do not have to settle for year-old flower shipped down the interstate. The Stoner Post will keep tracking the monthly DCC rolls as new craft licenses come online."
+  ],
+  "sources": [
+    {
+      "label": "TerraVault: California Cannabis Licenses, December 2026 (through Dec. 24, 2026)",
+      "href": "https://terravaulthq.com/licensees/ca/report/2026-12"
+    },
+    {
+      "label": "California DCC: Public License Search",
+      "href": "https://search.cannabis.ca.gov/"
+    },
+    {
+      "label": "California DCC: Cultivation License Types",
+      "href": "https://www.cannabis.ca.gov/applicants/license-types/cultivation-license-types/"
+    },
+    {
+      "label": "TerraVault: Licensed Nursery in California (4 CCR §16300 & §15000.1)",
+      "href": "https://terravaulthq.com/start/ca/nursery"
+    }
+  ]
+}

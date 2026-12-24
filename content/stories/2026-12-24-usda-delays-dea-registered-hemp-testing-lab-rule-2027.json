@@ -1,0 +1,53 @@
+{
+  "slug": "usda-delays-dea-registered-hemp-testing-lab-rule-2027",
+  "position": 4,
+  "date": "2026-12-24",
+  "category": "Federal law · Hemp",
+  "categoryClass": "fed",
+  "source": "Marijuana Moment / USDA",
+  "published": "Dec. 23, 2026",
+  "headline": "USDA Delays DEA-Registered Hemp Testing Lab Rule for a Fifth Straight Year",
+  "dek": "Hemp growers can keep using non-DEA-registered testing laboratories through Dec. 31, 2027, as USDA warns that registration setbacks could leave the 2027 season short on testing capacity.",
+  "stonerLanguage": "Hemp farmers get another full year to test their crops at regular state-approved labs instead of DEA-registered ones. It does not change the Dec. 11 federal ban on most hemp THC gummies and drinks.",
+  "body": "The U.S. Department of Agriculture's Agricultural Marketing Service announced that hemp farmers under the Domestic Hemp Production Program may continue testing crops at laboratories not registered with the Drug Enforcement Administration through Dec. 31, 2027, Marijuana Moment reported on Dec. 23. The previous extension was scheduled to expire at the end of December 2026.\n\nUSDA said state and tribal governments and third-party cannabis testing facilities reported setbacks finishing the DEA laboratory registration process, creating a risk of inadequate approved testing capacity for the 2027 growing season. Although the notice referred to the move as a second delay, Marijuana Moment noted it is the fifth consecutive year since December 2022 that USDA has put off enforcing the DEA lab rule.\n\nThe extension takes effect immediately without a notice-and-comment period and comes right alongside the 2026 Farm Bill signed Dec. 23, which directs USDA and DEA to build an accreditation process for hemp testing labs. Neither the USDA lab delay nor the Farm Bill alters the separate federal ban on most intoxicating hemp-derived THC products that took effect Dec. 11.",
+  "link": {
+    "href": "https://www.marijuanamoment.net/hemp-farmers-can-keep-using-labs-that-arent-dea-registered-for-another-year-usda-says-citing-setbacks-for-cannabis-testing-facilities/",
+    "label": "Read at Marijuana Moment →"
+  },
+  "accentPhrase": "Fifth Straight Year",
+  "image": {
+    "image": "images/articles/photos/usda-delays-dea-registered-hemp-testing-lab-rule-2027-hero.webp",
+    "og": "images/articles/photos/usda-delays-dea-registered-hemp-testing-lab-rule-2027-og.jpg",
+    "alt": "U.S. Department of Agriculture scientists and testing equipment in a federal agricultural facility.",
+    "caption": "U.S. Department of Agriculture file photo. Public domain via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900,
+    "credit": {
+      "author": "U.S. Department of Agriculture",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20110921-FAS-LSC-0356_-_Flickr_-_USDAgov.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/farm-bill-gavel-hemp-test-tube.png",
+      "alt": "Illustration of a wooden gavel beside a glass laboratory test tube and hemp leaf on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    }
+  ],
+  "statCallout": {
+    "number": "5th",
+    "label": "Straight year USDA has delayed DEA hemp lab enforcement",
+    "afterParagraph": 2
+  },
+  "pullQuote": {
+    "text": "USDA is concerned there will be inadequate approved hemp laboratory testing capacity for the 2027 growing season.",
+    "kicker": "USDA Agricultural Marketing Service notice",
+    "afterParagraph": 3
+  }
+}

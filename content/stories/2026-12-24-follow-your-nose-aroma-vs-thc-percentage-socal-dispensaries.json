@@ -1,0 +1,57 @@
+{
+  "slug": "follow-your-nose-aroma-vs-thc-percentage-socal-dispensaries",
+  "position": 2,
+  "date": "2026-12-24",
+  "category": "Lifestyle & Culture · Craft Cannabis",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Column, Dec. 24, 2026",
+  "headline": "Follow Your Nose, Not the Sticker: Why Aroma Beats THC Percentage at SoCal Dispensaries",
+  "dek": "Peer-reviewed sensory research from Oregon State University and clinical data from CU Boulder back up what craft growers have said for years: smell and freshness tell you far more than a 34% THC label.",
+  "body": "Oregon State University researchers built a 25-word cannabis aroma lexicon from 91 flower samples and found that smell, not raw THC percentage, drives how consumers judge quality. Meanwhile, a CU Boulder study in JAMA Psychiatry found concentrates doubled blood THC levels without making regular users proportionally more intoxicated.\n\nWe break down the science and four quick label-and-nose checks to use at Southern California dispensary counters.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/follow-your-nose-aroma-vs-thc-percentage-socal-dispensaries/",
+    "label": "Read the Thursday column →"
+  },
+  "also": {
+    "href": "https://www.earth.com/plants/smell-beats-strength-in-predicting-what-cannabis-people-choose/",
+    "label": "Oregon State aroma study",
+    "prefix": "source:"
+  },
+  "accentPhrase": "Follow Your Nose",
+  "image": {
+    "image": "images/articles/photos/follow-your-nose-aroma-vs-thc-percentage-socal-dispensaries-hero.webp",
+    "og": "images/articles/photos/follow-your-nose-aroma-vs-thc-percentage-socal-dispensaries-og.jpg",
+    "alt": "Macro photograph of a frosted green cannabis flower covered in glistening resin trichomes.",
+    "caption": "Macro view of cannabis trichomes, the resin glands that produce both cannabinoids and aromatic terpenes. File photo by Psychonaught, Public domain via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900,
+    "credit": {
+      "author": "Psychonaught",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marijuana_and_its_trichomes.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/craft-bud-cutout-dec24.png",
+      "alt": "Close-up cutout of a trimmed green cannabis flower bud with orange pistils on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "File photo by Evan-Amos (Public domain) via Wikimedia Commons"
+    }
+  ],
+  "statCallout": {
+    "number": "25",
+    "label": "Standard aroma terms in Oregon State's cannabis lexicon",
+    "afterParagraph": 1
+  },
+  "pullQuote": {
+    "text": "Judging cannabis solely by THC percentage is like judging wine or craft beer solely by alcohol by volume.",
+    "kicker": "Tom Shellhammer, Oregon State University",
+    "afterParagraph": 2
+  }
+}

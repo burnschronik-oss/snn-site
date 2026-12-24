@@ -1,0 +1,47 @@
+{
+  "slug": "stoniest-tv-streaming-moments-2026-brothers-lowdown-gentlemen",
+  "position": 9,
+  "date": "2026-12-24",
+  "category": "Pop Culture",
+  "categoryClass": "pop",
+  "source": "The Other Magazine",
+  "published": "Dec. 21, 2026",
+  "headline": "From Woody Harrelson's 'Brothers' to Ethan Hawke's 'The Lowdown': The Stoniest TV Moments of 2026",
+  "dek": "Apple TV, Hulu and Netflix leaned into everyday cannabis scenes this year, from bong rips with Matthew McConaughey to an underground British estate grow.",
+  "body": "Cannabis had a busy year on streaming television in 2026, according to a year-end roundup by Steve Bloom in The Other Magazine on Dec. 21. On Apple TV's comedy \"Brothers,\" Woody Harrelson smokes joints and takes bong rips across Season 1 alongside co-star Matthew McConaughey, who finally joins in during Episode 8.\n\nOver on Hulu, Ethan Hawke returned for Season 2 of \"The Lowdown\" as muckraking Tulsa journalist Lee Raybon Jr., constantly puffing an old-school cartridge vape pen that series creator Sterlin Harjo described as a modern nod to Jeff Bridges' character The Dude in \"The Big Lebowski.\" Meanwhile, Netflix's \"The Gentlemen\" Season 2 followed Theo James's Eddie Horniman trying to take control of the secret cannabis farm beneath his family estate alongside Ray Winstone's Bobby Glass.",
+  "link": {
+    "href": "https://theothermagazines.com/film/bongs-joints-and-vapes-oh-my-the-stoniest-tv-moments-of-2026/",
+    "label": "Read at The Other Magazine →"
+  },
+  "accentPhrase": "Stoniest TV Moments",
+  "image": {
+    "image": "images/articles/photos/stoniest-tv-streaming-moments-2026-brothers-lowdown-gentlemen-hero.webp",
+    "og": "images/articles/photos/stoniest-tv-streaming-moments-2026-brothers-lowdown-gentlemen-og.jpg",
+    "alt": "A classic Sony television set in a living room setting.",
+    "caption": "File photo of a television set. Public domain photo by Benutzer:Stilfehler via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900,
+    "credit": {
+      "author": "Benutzer:Stilfehler",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sony_Television_Set.JPG",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/owtlet-live-shopping-phone.png",
+      "alt": "Illustration of a screen with a green play button beside an amber glass jar on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    }
+  ],
+  "pullQuote": {
+    "text": "A modern shout-out to Jeff Bridges' character The Dude smoking joints in The Big Lebowski.",
+    "kicker": "Sterlin Harjo, creator of Hulu's 'The Lowdown'",
+    "afterParagraph": 2
+  }
+}

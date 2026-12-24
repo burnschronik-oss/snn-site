@@ -1,0 +1,57 @@
+{
+  "slug": "holiday-cousin-walk-california-public-smoking-rules",
+  "position": 3,
+  "date": "2026-12-24",
+  "category": "Lifestyle & Culture · Holidays",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Column, Dec. 24, 2026",
+  "headline": "The Holiday 'Cousin Walk': How Stepping Outside Before Dinner Became a Ritual, and California's Rules for Taking One",
+  "dek": "Before you slip out the side door with your relatives on Christmas Eve, a quick look at why the holiday walk endured and what California Health and Safety Code § 11362.3 actually allows.",
+  "body": "The pre-dinner \"cousin walk\" remains a Christmas Eve fixture across California, even ten years into legalization. Under California Health and Safety Code § 11362.3, though, smoking on a neighborhood sidewalk or within 1,000 feet of a school when children are present is still against the law.\n\nWe walk through where adult consumption is actually legal on Christmas Eve, plus four easy etiquette habits for mixed-company holiday gatherings.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/holiday-cousin-walk-california-public-smoking-rules/",
+    "label": "Read the column →"
+  },
+  "also": {
+    "href": "https://california.public.law/codes/health_and_safety_code_section_11362.3",
+    "label": "California H&S Code § 11362.3",
+    "prefix": "source:"
+  },
+  "accentPhrase": "Cousin Walk",
+  "image": {
+    "image": "images/articles/photos/holiday-cousin-walk-california-public-smoking-rules-hero.webp",
+    "og": "images/articles/photos/holiday-cousin-walk-california-public-smoking-rules-og.jpg",
+    "alt": "A residential neighborhood street glowing with festive Christmas lights at dusk.",
+    "caption": "Holiday lights along a neighborhood block at dusk. Photo by Rhododendrites, CC BY-SA 4.0 via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900,
+    "credit": {
+      "author": "Rhododendrites",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dyker_Lights_(62317).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/pets-holiday-stash-lockbox.png",
+      "alt": "A dark locking stash box beside a glass jar and tin on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    }
+  ],
+  "statCallout": {
+    "number": "1,000 ft",
+    "label": "California buffer around schools when kids are present",
+    "afterParagraph": 1
+  },
+  "pullQuote": {
+    "text": "Legal cannabis in California still means private property with permission, not the sidewalk in front of the neighbors' lawn.",
+    "kicker": "California H&S Code § 11362.3",
+    "afterParagraph": 2
+  }
+}

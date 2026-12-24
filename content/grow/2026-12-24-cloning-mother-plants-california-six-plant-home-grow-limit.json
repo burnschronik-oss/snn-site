@@ -1,0 +1,92 @@
+{
+  "title": "Cloning and Mother Plants Under California's Six-Plant Home Grow Limit",
+  "dek": "Prop 64 counts every living cannabis plant at your residence toward the six-plant cap, including rooted clones and mothers. Here is how to plan a legal perpetual rotation without going over.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-24",
+  "slug": "cloning-mother-plants-california-six-plant-home-grow-limit",
+  "tags": [
+    "grow",
+    "clones",
+    "california",
+    "home grow",
+    "genetics",
+    "law"
+  ],
+  "accentPhrase": "Six-Plant",
+  "image": {
+    "image": "images/articles/photos/cloning-mother-plants-california-six-plant-home-grow-limit-hero.webp",
+    "og": "images/articles/photos/cloning-mother-plants-california-six-plant-home-grow-limit-og.jpg",
+    "alt": "A healthy young green cannabis plant growing indoors in a small pot.",
+    "caption": "Every living cannabis plant counts toward California's six-plant residential limit. File photo by My 420 Tours, CC BY-SA 4.0 via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900,
+    "credit": {
+      "author": "My 420 Tours",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seedling_cannabis_plant.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/genetics-seedling-frost-pot.png",
+      "alt": "A young cannabis plant growing in a small terracotta pot on a transparent background.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    },
+    {
+      "src": "images/articles/spot/living-soil-cannabis-botanical.png",
+      "alt": "A lush green cannabis plant illustration on a transparent background.",
+      "side": "left",
+      "shape": "auto",
+      "section": 2,
+      "paragraph": 1,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    }
+  ],
+  "statCallout": {
+    "number": "6",
+    "label": "Max living cannabis plants per California residence",
+    "afterParagraph": 2
+  },
+  "pullQuote": {
+    "text": "Six living plants means six total, not six flowering plants plus a tray of ten rooted clones on the side.",
+    "kicker": "California H&S Code § 11362.2",
+    "afterParagraph": 5
+  },
+  "body": [
+    "Ask a new California home grower how many plants they are allowed to keep and almost everyone answers \"six\" without blinking. Where people trip up is the second half of the sentence: whether seedlings, rooted clones and vegetative mother plants count toward that six-plant ceiling. Under [California Health and Safety Code § 11362.1 and § 11362.2](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=11362.2.), the limit is six living cannabis plants per private residence, regardless of size or growth stage, and regardless of how many adults 21 and older live in the house.",
+    "That detail changes how you plan a home tent. In a commercial warehouse, growers keep dozens of mother plants and root entire trays of 50 cuttings at once. At home in California, keeping a single mother plant plus four flowering plants leaves you room for exactly one extra living plant, not a humidity dome full of twelve backups. All plants must also stay in a locked space that is not visible from a public place, and local city or county ordinances may require indoor cultivation or add local permit rules.",
+    {
+      "type": "h2",
+      "html": "Two clean rotations that stay inside six plants",
+      "glance": "Run a two-tent 2+2+2 cycle or skip a dedicated mother entirely by taking cuttings from vegging plants right before flipping to flower."
+    },
+    "You do not need a giant mother room to keep a favorite phenotype alive run after run. Two practical layouts work well inside California's six-plant cap:",
+    {
+      "type": "ul",
+      "html": "<li><strong>The no-mother relay (3 flowering + 3 vegging):</strong> Skip a dedicated mother plant altogether. Two weeks before you flip three vegetative plants into your flower tent, take one clean cutting from each plant after harvesting the previous flower batch, so your total living count never crosses six.</li><li><strong>The bonsai mother setup (1 mother + 2 clones + 3 flowering):</strong> Keep one small bonsai mother under gentle 18/6 LED light in a 1- or 2-gallon pot, root two cuts at a time, and flower three plants at a time. Prune the mother's canopy and roots every few months to keep it compact.</li>"
+    },
+    {
+      "type": "h2",
+      "html": "Clean tools and basic hygiene for home cuttings",
+      "glance": "Sterilize blades with 70% isopropyl alcohol between plants and keep humidity domes clean to avoid spreading pests or viroids."
+    },
+    "Cloning passes along everything inside the parent plant, both the great terpene profile and any hidden pathogens or pests. Always wipe pruning shears or razor blades with 70% isopropyl alcohol between plants, take cuttings from healthy lower-middle branches during the vegetative stage (never from stressed or pest-ridden foliage), and keep your propagation dome clean with warm, gentle light rather than blasting cuttings under full flower-tent intensity.",
+    "If you want to start from licensed genetics instead of rooting your own cuts, adults 21 and older in California can buy legal immature plants and clones directly from state-licensed dispensaries supplied by Type 4 licensed nurseries. Whatever route you take, count every living pot in the house before you root another tray, and keep the space locked and out of public view.",
+    "Running a dialed-in legal California home tent? Send us your setup and plant count strategy through our [Submit Your Grow form](https://thestonerpost.com/grow/#submit-your-grow)."
+  ],
+  "sources": [
+    {
+      "label": "California Health and Safety Code § 11362.2 (Personal Cultivation Limits)",
+      "href": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=11362.2."
+    },
+    {
+      "label": "California Department of Cannabis Control: What's Legal for Adults 21+",
+      "href": "https://cannabis.ca.gov/consumers/whats-legal/"
+    }
+  ]
+}
