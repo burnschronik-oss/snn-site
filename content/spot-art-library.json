@@ -2,14 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-24",
   "targetCount": 256,
-  "count": 192,
+  "count": 256,
   "categories": {
     "socal-culture": 32,
     "grow-cultivation": 32,
     "policy-law": 32,
     "science-lab": 32,
     "business-retail": 32,
-    "munchies-food": 32
+    "munchies-food": 32,
+    "pop-culture-gaming": 32,
+    "gear-accessories": 32
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -3081,6 +3083,1030 @@
         "edibles",
         "gummies",
         "sweet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-retro-crt-tv",
+      "slug": "retro-crt-tv",
+      "category": "pop-culture-gaming",
+      "title": "Retro CRT Television",
+      "alt": "Editorial gouache illustration of a boxy retro woodgrain CRT television glowing neon green.",
+      "path": "images/articles/spot/lib-pop-retro-crt-tv.png",
+      "tags": [
+        "pop-culture",
+        "tv",
+        "streaming",
+        "retro"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-game-controller",
+      "slug": "game-controller",
+      "category": "pop-culture-gaming",
+      "title": "Modern Wireless Game Controller",
+      "alt": "Editorial gouache illustration of a sleek matte-black wireless game controller with neon-green accents.",
+      "path": "images/articles/spot/lib-pop-game-controller.png",
+      "tags": [
+        "gaming",
+        "console",
+        "pop-culture",
+        "play"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-studio-headphones",
+      "slug": "studio-headphones",
+      "category": "pop-culture-gaming",
+      "title": "Over-Ear Studio Headphones",
+      "alt": "Editorial gouache illustration of classic coiled-cord over-ear studio monitor headphones.",
+      "path": "images/articles/spot/lib-pop-studio-headphones.png",
+      "tags": [
+        "music",
+        "podcasts",
+        "audio",
+        "pop-culture"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-popcorn-bucket",
+      "slug": "popcorn-bucket",
+      "category": "pop-culture-gaming",
+      "title": "Striped Cinema Popcorn Bucket",
+      "alt": "Editorial gouache illustration of a classic striped movie theater bucket overflowing with buttered popcorn.",
+      "path": "images/articles/spot/lib-pop-popcorn-bucket.png",
+      "tags": [
+        "movies",
+        "film",
+        "tv",
+        "pop-culture"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-movie-clapperboard",
+      "slug": "movie-clapperboard",
+      "category": "pop-culture-gaming",
+      "title": "Director's Film Clapperboard",
+      "alt": "Editorial gouache illustration of a black-and-white striped film director's clapperboard.",
+      "path": "images/articles/spot/lib-pop-movie-clapperboard.png",
+      "tags": [
+        "movies",
+        "film",
+        "hollywood",
+        "pop-culture"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-electric-guitar",
+      "slug": "electric-guitar",
+      "category": "pop-culture-gaming",
+      "title": "Sunburst Electric Guitar",
+      "alt": "Editorial gouache illustration of a vintage sunburst solid-body electric guitar.",
+      "path": "images/articles/spot/lib-pop-electric-guitar.png",
+      "tags": [
+        "music",
+        "rock",
+        "guitar",
+        "culture"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-analog-synth",
+      "slug": "analog-synth",
+      "category": "pop-culture-gaming",
+      "title": "Vintage Analog Synthesizer",
+      "alt": "Editorial gouache illustration of a compact walnut-sided analog keyboard synthesizer.",
+      "path": "images/articles/spot/lib-pop-analog-synth.png",
+      "tags": [
+        "music",
+        "synth",
+        "beats",
+        "electronic"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-comic-book-stack",
+      "slug": "comic-book-stack",
+      "category": "pop-culture-gaming",
+      "title": "Rolled Vintage Comic Book",
+      "alt": "Editorial gouache illustration of a colorful rolled retro comic book with bold halftone color blocks.",
+      "path": "images/articles/spot/lib-pop-comic-book-stack.png",
+      "tags": [
+        "comics",
+        "pop-culture",
+        "art",
+        "retro"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-lava-lamp",
+      "slug": "lava-lamp",
+      "category": "pop-culture-gaming",
+      "title": "Glowing Neon-Green Lava Lamp",
+      "alt": "Editorial gouache illustration of a classic silver-base lava lamp filled with glowing neon-green wax.",
+      "path": "images/articles/spot/lib-pop-lava-lamp.png",
+      "tags": [
+        "pop-culture",
+        "retro",
+        "vibe",
+        "lounge"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-arcade-joystick",
+      "slug": "arcade-joystick",
+      "category": "pop-culture-gaming",
+      "title": "Classic Arcade Fight Stick",
+      "alt": "Editorial gouache illustration of a retro arcade joystick box with a glossy green ball top and buttons.",
+      "path": "images/articles/spot/lib-pop-arcade-joystick.png",
+      "tags": [
+        "gaming",
+        "arcade",
+        "retro",
+        "play"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-studio-microphone",
+      "slug": "studio-microphone",
+      "category": "pop-culture-gaming",
+      "title": "Vintage Podcast Studio Mic",
+      "alt": "Editorial gouache illustration of a matte-black broadcast podcast microphone on a shock mount.",
+      "path": "images/articles/spot/lib-pop-studio-microphone.png",
+      "tags": [
+        "podcasts",
+        "comedy",
+        "music",
+        "media"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-dj-turntable",
+      "slug": "dj-turntable",
+      "category": "pop-culture-gaming",
+      "title": "Direct-Drive DJ Turntable",
+      "alt": "Editorial gouache illustration of a classic silver direct-drive DJ turntable with a spinning vinyl record.",
+      "path": "images/articles/spot/lib-pop-dj-turntable.png",
+      "tags": [
+        "music",
+        "dj",
+        "hip-hop",
+        "vinyl"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-film-projector",
+      "slug": "film-projector",
+      "category": "pop-culture-gaming",
+      "title": "Vintage 16mm Film Projector",
+      "alt": "Editorial gouache illustration of a classic charcoal 16mm cinema film projector with dual reels.",
+      "path": "images/articles/spot/lib-pop-film-projector.png",
+      "tags": [
+        "movies",
+        "indie-film",
+        "cinema",
+        "retro"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-cassette-player",
+      "slug": "cassette-player",
+      "category": "pop-culture-gaming",
+      "title": "Portable 90s Cassette Player",
+      "alt": "Editorial gouache illustration of a retro portable personal cassette player with orange foam headphones.",
+      "path": "images/articles/spot/lib-pop-cassette-player.png",
+      "tags": [
+        "music",
+        "90s",
+        "retro",
+        "nostalgia"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-guitar-amp",
+      "slug": "guitar-amp",
+      "category": "pop-culture-gaming",
+      "title": "Tweed Tube Guitar Amplifier",
+      "alt": "Editorial gouache illustration of a vintage tweed-covered tube guitar combo amplifier.",
+      "path": "images/articles/spot/lib-pop-guitar-amp.png",
+      "tags": [
+        "music",
+        "live-music",
+        "rock",
+        "sound"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-handheld-console",
+      "slug": "handheld-console",
+      "category": "pop-culture-gaming",
+      "title": "Modern Handheld Game Console",
+      "alt": "Editorial gouache illustration of a sleek modern wide handheld gaming console with glowing screen.",
+      "path": "images/articles/spot/lib-pop-handheld-console.png",
+      "tags": [
+        "gaming",
+        "switch",
+        "handheld",
+        "pop-culture"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-cinema-ticket-stub",
+      "slug": "cinema-ticket-stub",
+      "category": "pop-culture-gaming",
+      "title": "Vintage Cinema Ticket Stub",
+      "alt": "Editorial gouache illustration of a perforated vintage cream-and-green movie ticket stub.",
+      "path": "images/articles/spot/lib-pop-cinema-ticket-stub.png",
+      "tags": [
+        "movies",
+        "events",
+        "comedy",
+        "shows"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-drum-machine",
+      "slug": "drum-machine",
+      "category": "pop-culture-gaming",
+      "title": "Classic Beat-Maker Drum Machine",
+      "alt": "Editorial gouache illustration of a classic 16-pad sampler drum machine.",
+      "path": "images/articles/spot/lib-pop-drum-machine.png",
+      "tags": [
+        "music",
+        "hip-hop",
+        "beats",
+        "production"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-retro-computer",
+      "slug": "retro-computer",
+      "category": "pop-culture-gaming",
+      "title": "Beige 80s CRT Computer",
+      "alt": "Editorial gouache illustration of a charming retro beige desktop computer glowing neon green.",
+      "path": "images/articles/spot/lib-pop-retro-computer.png",
+      "tags": [
+        "gaming",
+        "tech",
+        "retro",
+        "internet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-3d-movie-glasses",
+      "slug": "3d-movie-glasses",
+      "category": "pop-culture-gaming",
+      "title": "Retro Red-and-Blue 3D Glasses",
+      "alt": "Editorial gouache illustration of classic cardboard red-and-cyan 3D movie glasses.",
+      "path": "images/articles/spot/lib-pop-3d-movie-glasses.png",
+      "tags": [
+        "movies",
+        "sci-fi",
+        "retro",
+        "pop-culture"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-mixtape-cassette",
+      "slug": "mixtape-cassette",
+      "category": "pop-culture-gaming",
+      "title": "Translucent Green Mixtape Cassette",
+      "alt": "Editorial gouache illustration of a translucent neon-green audio cassette tape.",
+      "path": "images/articles/spot/lib-pop-mixtape-cassette.png",
+      "tags": [
+        "music",
+        "mixtape",
+        "90s",
+        "culture"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-dice-pair",
+      "slug": "dice-pair",
+      "category": "pop-culture-gaming",
+      "title": "Translucent Emerald Gaming Dice",
+      "alt": "Editorial gouache illustration of a pair of translucent emerald-green polyhedral and six-sided dice.",
+      "path": "images/articles/spot/lib-pop-dice-pair.png",
+      "tags": [
+        "gaming",
+        "tabletop",
+        "games",
+        "chance"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-chess-knight",
+      "slug": "chess-knight",
+      "category": "pop-culture-gaming",
+      "title": "Carved Obsidian Chess Knight",
+      "alt": "Editorial gouache illustration of a sculpted dark obsidian and brass chess knight piece.",
+      "path": "images/articles/spot/lib-pop-chess-knight.png",
+      "tags": [
+        "games",
+        "strategy",
+        "culture",
+        "boardgames"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-scifi-paperback",
+      "slug": "scifi-paperback",
+      "category": "pop-culture-gaming",
+      "title": "Vintage Sci-Fi Paperback",
+      "alt": "Editorial gouache illustration of a dog-eared vintage paperback novel with a glowing green planet cover.",
+      "path": "images/articles/spot/lib-pop-scifi-paperback.png",
+      "tags": [
+        "books",
+        "sci-fi",
+        "reading",
+        "culture"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-concert-poster-tube",
+      "slug": "concert-poster-tube",
+      "category": "pop-culture-gaming",
+      "title": "Rolled Gig Poster Tube",
+      "alt": "Editorial gouache illustration of a kraft mailing tube with a vibrant psychedelic gig poster peeking out.",
+      "path": "images/articles/spot/lib-pop-concert-poster-tube.png",
+      "tags": [
+        "music",
+        "concerts",
+        "art",
+        "events"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-earbuds-case",
+      "slug": "earbuds-case",
+      "category": "pop-culture-gaming",
+      "title": "Matte Wireless Earbuds Case",
+      "alt": "Editorial gouache illustration of an open matte-black wireless earbuds charging case.",
+      "path": "images/articles/spot/lib-pop-earbuds-case.png",
+      "tags": [
+        "music",
+        "audio",
+        "tech",
+        "lifestyle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-studio-monitor-speaker",
+      "slug": "studio-monitor-speaker",
+      "category": "pop-culture-gaming",
+      "title": "Nearfield Studio Monitor Speaker",
+      "alt": "Editorial gouache illustration of a studio monitor speaker with a distinctive bright yellow-green cone.",
+      "path": "images/articles/spot/lib-pop-studio-monitor-speaker.png",
+      "tags": [
+        "music",
+        "studio",
+        "sound",
+        "hip-hop"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-stage-spotlight",
+      "slug": "stage-spotlight",
+      "category": "pop-culture-gaming",
+      "title": "Comedy Club Stage Spotlight",
+      "alt": "Editorial gouache illustration of a vintage black metal stage spotlight casting a soft warm glow.",
+      "path": "images/articles/spot/lib-pop-stage-spotlight.png",
+      "tags": [
+        "comedy",
+        "live",
+        "events",
+        "shows"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-festival-wristband",
+      "slug": "festival-wristband",
+      "category": "pop-culture-gaming",
+      "title": "Woven Music Festival Wristband",
+      "alt": "Editorial gouache illustration of a colorful woven fabric music festival wristband.",
+      "path": "images/articles/spot/lib-pop-festival-wristband.png",
+      "tags": [
+        "events",
+        "festivals",
+        "socal",
+        "music"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-streaming-remote",
+      "slug": "streaming-remote",
+      "category": "pop-culture-gaming",
+      "title": "Minimalist Streaming Remote",
+      "alt": "Editorial gouache illustration of a sleek anodized aluminum streaming TV remote.",
+      "path": "images/articles/spot/lib-pop-streaming-remote.png",
+      "tags": [
+        "tv",
+        "streaming",
+        "movies",
+        "chill"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-neon-disco-ball",
+      "slug": "neon-disco-ball",
+      "category": "pop-culture-gaming",
+      "title": "Sparkling Mirrored Disco Ball",
+      "alt": "Editorial gouache illustration of a gleaming mirrored disco ball reflecting emerald and gold glints.",
+      "path": "images/articles/spot/lib-pop-neon-disco-ball.png",
+      "tags": [
+        "nightlife",
+        "party",
+        "music",
+        "events"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-basketball-hoop-ball",
+      "slug": "basketball-hoop-ball",
+      "category": "pop-culture-gaming",
+      "title": "Classic Leather Basketball",
+      "alt": "Editorial gouache illustration of a pebbled vintage leather basketball.",
+      "path": "images/articles/spot/lib-pop-basketball-hoop-ball.png",
+      "tags": [
+        "sports",
+        "nba",
+        "athletes",
+        "pop-culture"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-handblown-glass-pipe",
+      "slug": "handblown-glass-pipe",
+      "category": "gear-accessories",
+      "title": "Hand-Blown Borosilicate Pipe",
+      "alt": "Editorial gouache illustration of an artisan swirled emerald-and-amber hand-blown glass pipe.",
+      "path": "images/articles/spot/lib-gear-handblown-glass-pipe.png",
+      "tags": [
+        "gear",
+        "glass",
+        "pipes",
+        "artisan"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-compact-dab-rig",
+      "slug": "compact-dab-rig",
+      "category": "gear-accessories",
+      "title": "Compact Glass Dab Rig",
+      "alt": "Editorial gouache illustration of a minimalist clear borosilicate glass concentrate rig with green accents.",
+      "path": "images/articles/spot/lib-gear-compact-dab-rig.png",
+      "tags": [
+        "gear",
+        "concentrates",
+        "rosin",
+        "glass"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-quartz-banger",
+      "slug": "quartz-banger",
+      "category": "gear-accessories",
+      "title": "Clear Quartz Banger Nail",
+      "alt": "Editorial gouache illustration of a clean bevel-top clear quartz banger nail.",
+      "path": "images/articles/spot/lib-gear-quartz-banger.png",
+      "tags": [
+        "gear",
+        "dabs",
+        "quartz",
+        "concentrates"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-carb-cap",
+      "slug": "carb-cap",
+      "category": "gear-accessories",
+      "title": "Artisan Glass Carb Cap",
+      "alt": "Editorial gouache illustration of a hand-blown swirled glass directional carb cap.",
+      "path": "images/articles/spot/lib-gear-carb-cap.png",
+      "tags": [
+        "gear",
+        "glass",
+        "concentrates",
+        "artisan"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-metal-rolling-tray",
+      "slug": "metal-rolling-tray",
+      "category": "gear-accessories",
+      "title": "Brushed Metal Rolling Tray",
+      "alt": "Editorial gouache illustration of a sleek brushed-brass and matte-black curved-edge rolling tray.",
+      "path": "images/articles/spot/lib-gear-metal-rolling-tray.png",
+      "tags": [
+        "gear",
+        "rolling",
+        "accessories",
+        "desk"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-four-piece-grinder",
+      "slug": "four-piece-grinder",
+      "category": "gear-accessories",
+      "title": "Anodized 4-Piece Herb Grinder",
+      "alt": "Editorial gouache illustration of a knurled anodized-aluminum herb grinder with lid slightly ajar.",
+      "path": "images/articles/spot/lib-gear-four-piece-grinder.png",
+      "tags": [
+        "gear",
+        "grinder",
+        "flower",
+        "review"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-preroll-cone-tube",
+      "slug": "preroll-cone-tube",
+      "category": "gear-accessories",
+      "title": "Glass Pre-Roll Travel Tube",
+      "alt": "Editorial gouache illustration of a clear glass pre-roll travel tube with a natural cork stopper.",
+      "path": "images/articles/spot/lib-gear-preroll-cone-tube.png",
+      "tags": [
+        "gear",
+        "prerolls",
+        "travel",
+        "portable"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-cedar-stash-box",
+      "slug": "cedar-stash-box",
+      "category": "gear-accessories",
+      "title": "Walnut & Cedar Stash Box",
+      "alt": "Editorial gouache illustration of an open dovetailed walnut stash box with brass hinges.",
+      "path": "images/articles/spot/lib-gear-cedar-stash-box.png",
+      "tags": [
+        "gear",
+        "storage",
+        "stash",
+        "craft"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-smellproof-pouch",
+      "slug": "smellproof-pouch",
+      "category": "gear-accessories",
+      "title": "Carbon-Lined Travel Pouch",
+      "alt": "Editorial gouache illustration of a rugged charcoal carbon-lined smell-proof zippered travel pouch.",
+      "path": "images/articles/spot/lib-gear-smellproof-pouch.png",
+      "tags": [
+        "gear",
+        "travel",
+        "storage",
+        "discreet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-handheld-torch",
+      "slug": "handheld-torch",
+      "category": "gear-accessories",
+      "title": "Compact Culinary Butane Torch",
+      "alt": "Editorial gouache illustration of a sleek matte-black and brass tabletop butane torch.",
+      "path": "images/articles/spot/lib-gear-handheld-torch.png",
+      "tags": [
+        "gear",
+        "torch",
+        "dabs",
+        "concentrates"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-chillum",
+      "slug": "glass-chillum",
+      "category": "gear-accessories",
+      "title": "Artisan Glass One-Hitter Chillum",
+      "alt": "Editorial gouache illustration of a pocket-sized swirled borosilicate glass chillum.",
+      "path": "images/articles/spot/lib-gear-glass-chillum.png",
+      "tags": [
+        "gear",
+        "portable",
+        "glass",
+        "minimal"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-hemp-wick-spool",
+      "slug": "hemp-wick-spool",
+      "category": "gear-accessories",
+      "title": "Beeswax Hemp Wick Spool",
+      "alt": "Editorial gouache illustration of a neat ball of beeswax-coated natural hemp wick twine.",
+      "path": "images/articles/spot/lib-gear-hemp-wick-spool.png",
+      "tags": [
+        "gear",
+        "hemp-wick",
+        "natural",
+        "flower"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-dry-herb-vaporizer",
+      "slug": "dry-herb-vaporizer",
+      "category": "gear-accessories",
+      "title": "Sleek Dry-Herb Vaporizer",
+      "alt": "Editorial gouache illustration of a pocket-sized anodized aluminum dry-herb vaporizer.",
+      "path": "images/articles/spot/lib-gear-dry-herb-vaporizer.png",
+      "tags": [
+        "gear",
+        "vape",
+        "vaporizer",
+        "review"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-wooden-dugout",
+      "slug": "wooden-dugout",
+      "category": "gear-accessories",
+      "title": "Turned Walnut Dugout Box",
+      "alt": "Editorial gouache illustration of a handcrafted striped walnut and maple wooden dugout box.",
+      "path": "images/articles/spot/lib-gear-wooden-dugout.png",
+      "tags": [
+        "gear",
+        "wood",
+        "portable",
+        "classic"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-silicone-dab-mat",
+      "slug": "silicone-dab-mat",
+      "category": "gear-accessories",
+      "title": "Circular Textured Dab Mat",
+      "alt": "Editorial gouache illustration of a round matte-charcoal silicone dab mat with neon-green concentric rings.",
+      "path": "images/articles/spot/lib-gear-silicone-dab-mat.png",
+      "tags": [
+        "gear",
+        "concentrates",
+        "desk",
+        "accessories"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-hardshell-travel-case",
+      "slug": "hardshell-travel-case",
+      "category": "gear-accessories",
+      "title": "Hardshell Protective Gear Case",
+      "alt": "Editorial gouache illustration of a rugged olive-drab hardshell protective gear case with latches.",
+      "path": "images/articles/spot/lib-gear-hardshell-travel-case.png",
+      "tags": [
+        "gear",
+        "travel",
+        "protection",
+        "glass"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-stainless-dab-tool",
+      "slug": "stainless-dab-tool",
+      "category": "gear-accessories",
+      "title": "Precision Stainless Dab Tool",
+      "alt": "Editorial gouache illustration of a knurled stainless steel and titanium concentrate scoop tool.",
+      "path": "images/articles/spot/lib-gear-stainless-dab-tool.png",
+      "tags": [
+        "gear",
+        "dabs",
+        "rosin",
+        "tools"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-bubbler",
+      "slug": "glass-bubbler",
+      "category": "gear-accessories",
+      "title": "Upright Hammer Glass Bubbler",
+      "alt": "Editorial gouache illustration of a clear and emerald borosilicate upright glass water bubbler.",
+      "path": "images/articles/spot/lib-gear-glass-bubbler.png",
+      "tags": [
+        "gear",
+        "glass",
+        "bubbler",
+        "water-pipe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-ceramic-rolling-bowl",
+      "slug": "ceramic-rolling-bowl",
+      "category": "gear-accessories",
+      "title": "Glazed Ceramic Prep Pinch Bowl",
+      "alt": "Editorial gouache illustration of a handmade stoneware pinch bowl with a small brass scoop.",
+      "path": "images/articles/spot/lib-gear-ceramic-rolling-bowl.png",
+      "tags": [
+        "gear",
+        "ceramic",
+        "tabletop",
+        "craft"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-pocket-ashtray",
+      "slug": "pocket-ashtray",
+      "category": "gear-accessories",
+      "title": "Brass Hinged Pocket Ashtray",
+      "alt": "Editorial gouache illustration of a round brushed-brass hinged pocket ashtray.",
+      "path": "images/articles/spot/lib-gear-pocket-ashtray.png",
+      "tags": [
+        "gear",
+        "travel",
+        "outdoors",
+        "etiquette"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-cleaning-brush-set",
+      "slug": "cleaning-brush-set",
+      "category": "gear-accessories",
+      "title": "Glass Maintenance Brush Set",
+      "alt": "Editorial gouache illustration of natural-bristle wire glass cleaning brushes and cotton swabs.",
+      "path": "images/articles/spot/lib-gear-cleaning-brush-set.png",
+      "tags": [
+        "gear",
+        "cleaning",
+        "maintenance",
+        "glass"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-ash-catcher",
+      "slug": "glass-ash-catcher",
+      "category": "gear-accessories",
+      "title": "Borosilicate Glass Ash Catcher",
+      "alt": "Editorial gouache illustration of a clear borosilicate glass percolator ash catcher attachment.",
+      "path": "images/articles/spot/lib-gear-glass-ash-catcher.png",
+      "tags": [
+        "gear",
+        "glass",
+        "bong",
+        "upgrade"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-brass-herb-scoop",
+      "slug": "brass-herb-scoop",
+      "category": "gear-accessories",
+      "title": "Miniature Brass Flower Scoop",
+      "alt": "Editorial gouache illustration of a sculpted miniature antique brass loading scoop.",
+      "path": "images/articles/spot/lib-gear-brass-herb-scoop.png",
+      "tags": [
+        "gear",
+        "tools",
+        "vape",
+        "brass"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-pocket-digital-scale",
+      "slug": "pocket-digital-scale",
+      "category": "gear-accessories",
+      "title": "Clamshell Pocket Digital Scale",
+      "alt": "Editorial gouache illustration of an open matte-black clamshell pocket digital gram scale.",
+      "path": "images/articles/spot/lib-gear-pocket-digital-scale.png",
+      "tags": [
+        "gear",
+        "scale",
+        "weights",
+        "dosing"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-uv-stash-jar",
+      "slug": "uv-stash-jar",
+      "category": "gear-accessories",
+      "title": "Ultraviolet Glass Stash Jar",
+      "alt": "Editorial gouache illustration of a sleek deep-violet UV-protective glass stash jar with matte lid.",
+      "path": "images/articles/spot/lib-gear-uv-stash-jar.png",
+      "tags": [
+        "gear",
+        "storage",
+        "freshness",
+        "flower"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-rolling-paper-booklet",
+      "slug": "rolling-paper-booklet",
+      "category": "gear-accessories",
+      "title": "Unbleached Rolling Paper Booklet",
+      "alt": "Editorial gouache illustration of a minimalist kraft unbleached rolling paper booklet with one paper peeking out.",
+      "path": "images/articles/spot/lib-gear-rolling-paper-booklet.png",
+      "tags": [
+        "gear",
+        "rolling",
+        "papers",
+        "classic"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-wood-pipe-stand",
+      "slug": "wood-pipe-stand",
+      "category": "gear-accessories",
+      "title": "Sculpted Walnut Pipe Stand",
+      "alt": "Editorial gouache illustration of a curved sculpted walnut wood tabletop pipe stand.",
+      "path": "images/articles/spot/lib-gear-wood-pipe-stand.png",
+      "tags": [
+        "gear",
+        "wood",
+        "display",
+        "craft"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-keychain-stash-capsule",
+      "slug": "keychain-stash-capsule",
+      "category": "gear-accessories",
+      "title": "Aluminum Keychain Capsule",
+      "alt": "Editorial gouache illustration of a waterproof anodized-green aluminum keychain stash capsule.",
+      "path": "images/articles/spot/lib-gear-keychain-stash-capsule.png",
+      "tags": [
+        "gear",
+        "edc",
+        "travel",
+        "portable"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-terp-pearls-dish",
+      "slug": "terp-pearls-dish",
+      "category": "gear-accessories",
+      "title": "Glowing Terp Pearls in Dish",
+      "alt": "Editorial gouache illustration of three glowing emerald and ruby glass terp pearls in a tiny quartz dish.",
+      "path": "images/articles/spot/lib-gear-terp-pearls-dish.png",
+      "tags": [
+        "gear",
+        "dabs",
+        "concentrates",
+        "quartz"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-humidity-pack",
+      "slug": "humidity-pack",
+      "category": "gear-accessories",
+      "title": "Two-Way Humidity Control Pack",
+      "alt": "Editorial gouache illustration of a crisp kraft-paper two-way humidity regulator pouch.",
+      "path": "images/articles/spot/lib-gear-humidity-pack.png",
+      "tags": [
+        "gear",
+        "storage",
+        "curing",
+        "freshness"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-gravity-infuser",
+      "slug": "glass-gravity-infuser",
+      "category": "gear-accessories",
+      "title": "Minimalist Glass Gravity Infuser",
+      "alt": "Editorial gouache illustration of a modern dual-chamber clear glass and black-anodized tabletop gravity infuser.",
+      "path": "images/articles/spot/lib-gear-glass-gravity-infuser.png",
+      "tags": [
+        "gear",
+        "gravity",
+        "tabletop",
+        "review"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-electric-erig",
+      "slug": "electric-erig",
+      "category": "gear-accessories",
+      "title": "Smart Portable E-Rig",
+      "alt": "Editorial gouache illustration of a sleek cone-topped portable electric concentrate rig with glowing base ring.",
+      "path": "images/articles/spot/lib-gear-electric-erig.png",
+      "tags": [
+        "gear",
+        "erig",
+        "concentrates",
+        "tech"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
