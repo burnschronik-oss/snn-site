@@ -2,12 +2,14 @@
   "version": 1,
   "updatedAt": "2026-12-24",
   "targetCount": 256,
-  "count": 96,
+  "count": 192,
   "categories": {
     "socal-culture": 32,
     "grow-cultivation": 32,
-    "policy-law": 28,
-    "science-lab": 4
+    "policy-law": 32,
+    "science-lab": 32,
+    "business-retail": 32,
+    "munchies-food": 32
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -1543,6 +1545,1542 @@
         "tissue-culture",
         "genetics",
         "lab"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-california-bear-emblem",
+      "slug": "california-bear-emblem",
+      "category": "policy-law",
+      "title": "California Bear Brass Medallion",
+      "alt": "Editorial gouache illustration of a sculpted antique brass California grizzly bear medallion.",
+      "path": "images/articles/spot/lib-policy-california-bear-emblem.png",
+      "tags": [
+        "policy",
+        "california",
+        "dcc",
+        "state"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-brass-fountain-pen",
+      "slug": "brass-fountain-pen",
+      "category": "policy-law",
+      "title": "Executive Brass Fountain Pen",
+      "alt": "Editorial gouache illustration of a lacquered black and gold fountain pen with an ornate nib.",
+      "path": "images/articles/spot/lib-policy-brass-fountain-pen.png",
+      "tags": [
+        "policy",
+        "signing",
+        "governor",
+        "bill"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-wooden-approval-stamp",
+      "slug": "wooden-approval-stamp",
+      "category": "policy-law",
+      "title": "Wooden Office Rubber Stamp",
+      "alt": "Editorial gouache illustration of a turned hardwood office stamp beside a neon-green ink pad.",
+      "path": "images/articles/spot/lib-policy-wooden-approval-stamp.png",
+      "tags": [
+        "policy",
+        "regulation",
+        "licensing",
+        "bureaucracy"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-statute-book",
+      "slug": "statute-book",
+      "category": "policy-law",
+      "title": "Leather-Bound Statute Volume",
+      "alt": "Editorial gouache illustration of a thick burgundy leather-bound law statute book with gold spine bands.",
+      "path": "images/articles/spot/lib-policy-statute-book.png",
+      "tags": [
+        "policy",
+        "law",
+        "statutes",
+        "courts"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-brass-microscope",
+      "slug": "brass-microscope",
+      "category": "science-lab",
+      "title": "Classic Lab Microscope",
+      "alt": "Editorial gouache illustration of a black-and-brass compound laboratory microscope.",
+      "path": "images/articles/spot/lib-science-brass-microscope.png",
+      "tags": [
+        "science",
+        "microscope",
+        "research",
+        "trichomes"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-terpene-molecule",
+      "slug": "terpene-molecule",
+      "category": "science-lab",
+      "title": "3D Terpene Molecule Model",
+      "alt": "Editorial gouache illustration of a 3D ball-and-stick molecular model with neon-green accents.",
+      "path": "images/articles/spot/lib-science-terpene-molecule.png",
+      "tags": [
+        "science",
+        "terpenes",
+        "molecules",
+        "chemistry"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-amber-dropper-bottle",
+      "slug": "amber-dropper-bottle",
+      "category": "science-lab",
+      "title": "Amber Tincture Dropper Bottle",
+      "alt": "Editorial gouache illustration of an amber glass tincture bottle with a glass pipette dropper.",
+      "path": "images/articles/spot/lib-science-amber-dropper-bottle.png",
+      "tags": [
+        "science",
+        "tincture",
+        "mct",
+        "infusion"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-mortar-pestle",
+      "slug": "mortar-pestle",
+      "category": "science-lab",
+      "title": "Ceramic Mortar & Pestle",
+      "alt": "Editorial gouache illustration of a heavy speckled ceramic mortar and pestle with crushed green herbs.",
+      "path": "images/articles/spot/lib-science-mortar-pestle.png",
+      "tags": [
+        "science",
+        "botanical",
+        "apothecaries",
+        "extraction"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-graduated-beaker",
+      "slug": "graduated-beaker",
+      "category": "science-lab",
+      "title": "Graduated Glass Beaker",
+      "alt": "Editorial gouache illustration of a graduated laboratory glass beaker with golden amber oil.",
+      "path": "images/articles/spot/lib-science-graduated-beaker.png",
+      "tags": [
+        "science",
+        "extraction",
+        "oil",
+        "lab"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-centrifuge-vial",
+      "slug": "centrifuge-vial",
+      "category": "science-lab",
+      "title": "Sample Centrifuge Vials",
+      "alt": "Editorial gouache illustration of two capped laboratory sample vials.",
+      "path": "images/articles/spot/lib-science-centrifuge-vial.png",
+      "tags": [
+        "science",
+        "coa",
+        "testing",
+        "samples"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-lab-notebook",
+      "slug": "lab-notebook",
+      "category": "science-lab",
+      "title": "Spiral Lab Research Notebook",
+      "alt": "Editorial gouache illustration of an open spiral-bound graph-paper lab notebook with molecular sketches.",
+      "path": "images/articles/spot/lib-science-lab-notebook.png",
+      "tags": [
+        "science",
+        "study",
+        "research",
+        "data"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-milligram-scale",
+      "slug": "milligram-scale",
+      "category": "science-lab",
+      "title": "Precision Milligram Scale",
+      "alt": "Editorial gouache illustration of a sleek brushed-steel digital precision milligram scale.",
+      "path": "images/articles/spot/lib-science-milligram-scale.png",
+      "tags": [
+        "science",
+        "dosing",
+        "accuracy",
+        "lab"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-lab-thermometer",
+      "slug": "lab-thermometer",
+      "category": "science-lab",
+      "title": "Glass Lab Thermometer",
+      "alt": "Editorial gouache illustration of a classic glass laboratory immersion thermometer.",
+      "path": "images/articles/spot/lib-science-lab-thermometer.png",
+      "tags": [
+        "science",
+        "decarb",
+        "temperature",
+        "lab"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-distillation-coil",
+      "slug": "distillation-coil",
+      "category": "science-lab",
+      "title": "Glass Distillation Condenser",
+      "alt": "Editorial gouache illustration of a coiled borosilicate glass Graham laboratory condenser.",
+      "path": "images/articles/spot/lib-science-distillation-coil.png",
+      "tags": [
+        "science",
+        "distillation",
+        "extraction",
+        "chemistry"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-chromatography-column",
+      "slug": "chromatography-column",
+      "category": "science-lab",
+      "title": "Glass Chromatography Column",
+      "alt": "Editorial gouache illustration of a vertical glass chromatography column showing separated color bands.",
+      "path": "images/articles/spot/lib-science-chromatography-column.png",
+      "tags": [
+        "science",
+        "testing",
+        "hplc",
+        "terpenes"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-safety-goggles",
+      "slug": "safety-goggles",
+      "category": "science-lab",
+      "title": "Clear Lab Safety Goggles",
+      "alt": "Editorial gouache illustration of retro-modern clear lab safety goggles with green trim.",
+      "path": "images/articles/spot/lib-science-safety-goggles.png",
+      "tags": [
+        "science",
+        "lab",
+        "safety",
+        "research"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-glass-funnel",
+      "slug": "glass-funnel",
+      "category": "science-lab",
+      "title": "Laboratory Filter Funnel",
+      "alt": "Editorial gouache illustration of a glass laboratory funnel lined with folded white filter paper.",
+      "path": "images/articles/spot/lib-science-glass-funnel.png",
+      "tags": [
+        "science",
+        "filtration",
+        "extraction",
+        "lab"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-bunsen-burner",
+      "slug": "bunsen-burner",
+      "category": "science-lab",
+      "title": "Brass Bunsen Burner",
+      "alt": "Editorial gouache illustration of a brass laboratory Bunsen burner with a crisp blue flame.",
+      "path": "images/articles/spot/lib-science-bunsen-burner.png",
+      "tags": [
+        "science",
+        "heat",
+        "chemistry",
+        "lab"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-botanical-press",
+      "slug": "botanical-press",
+      "category": "science-lab",
+      "title": "Wooden Botanical Leaf Press",
+      "alt": "Editorial gouache illustration of a strapped hardwood botanical herbarium press with a green leaf peeking out.",
+      "path": "images/articles/spot/lib-science-botanical-press.png",
+      "tags": [
+        "science",
+        "botany",
+        "plants",
+        "research"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-reagent-bottle",
+      "slug": "reagent-bottle",
+      "category": "science-lab",
+      "title": "Stoppered Glass Reagent Bottle",
+      "alt": "Editorial gouache illustration of a cobalt-blue glass laboratory reagent bottle with a ground glass stopper.",
+      "path": "images/articles/spot/lib-science-reagent-bottle.png",
+      "tags": [
+        "science",
+        "chemistry",
+        "storage",
+        "lab"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-analytical-balance",
+      "slug": "analytical-balance",
+      "category": "science-lab",
+      "title": "Antique Apothecary Balance",
+      "alt": "Editorial gouache illustration of a precision brass apothecary balance scale with tiny weights.",
+      "path": "images/articles/spot/lib-science-analytical-balance.png",
+      "tags": [
+        "science",
+        "measurement",
+        "pharmacology",
+        "weights"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-slide-box",
+      "slug": "slide-box",
+      "category": "science-lab",
+      "title": "Microscope Glass Slides",
+      "alt": "Editorial gouache illustration of a fanned stack of glass microscope slides with stained specimens.",
+      "path": "images/articles/spot/lib-science-slide-box.png",
+      "tags": [
+        "science",
+        "microscopy",
+        "biology",
+        "testing"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-lab-clipboard",
+      "slug": "lab-clipboard",
+      "category": "science-lab",
+      "title": "Lab COA Clipboard",
+      "alt": "Editorial gouache illustration of an aluminum lab clipboard holding a color-coded bar chart sheet.",
+      "path": "images/articles/spot/lib-science-lab-clipboard.png",
+      "tags": [
+        "science",
+        "coa",
+        "testing",
+        "report"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-stirring-rod",
+      "slug": "stirring-rod",
+      "category": "science-lab",
+      "title": "Glass Stirring Rod & Dish",
+      "alt": "Editorial gouache illustration of a porcelain evaporating dish with a glass stirring rod.",
+      "path": "images/articles/spot/lib-science-stirring-rod.png",
+      "tags": [
+        "science",
+        "extract",
+        "rosin",
+        "lab"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-desiccator-jar",
+      "slug": "desiccator-jar",
+      "category": "science-lab",
+      "title": "Glass Vacuum Desiccator",
+      "alt": "Editorial gouache illustration of a heavy domed glass laboratory vacuum desiccator jar.",
+      "path": "images/articles/spot/lib-science-desiccator-jar.png",
+      "tags": [
+        "science",
+        "preservation",
+        "curing",
+        "lab"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-oral-dispenser",
+      "slug": "oral-dispenser",
+      "category": "science-lab",
+      "title": "Graduated Glass Dosing Syringe",
+      "alt": "Editorial gouache illustration of a needleless graduated glass botanical oil dosing syringe.",
+      "path": "images/articles/spot/lib-science-oral-dispenser.png",
+      "tags": [
+        "science",
+        "rso",
+        "dosing",
+        "oil"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-essential-oil-vial",
+      "slug": "essential-oil-vial",
+      "category": "science-lab",
+      "title": "Terpene Essential Oil Vial",
+      "alt": "Editorial gouache illustration of a tiny dark glass terpene oil dram vial with a gold cap.",
+      "path": "images/articles/spot/lib-science-essential-oil-vial.png",
+      "tags": [
+        "science",
+        "terpenes",
+        "aroma",
+        "oils"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-lab-timer",
+      "slug": "lab-timer",
+      "category": "science-lab",
+      "title": "Mechanical Lab Stopwatch",
+      "alt": "Editorial gouache illustration of a classic chrome mechanical laboratory stopwatch.",
+      "path": "images/articles/spot/lib-science-lab-timer.png",
+      "tags": [
+        "science",
+        "timing",
+        "decarb",
+        "protocol"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-volumetric-flask",
+      "slug": "volumetric-flask",
+      "category": "science-lab",
+      "title": "Long-Neck Volumetric Flask",
+      "alt": "Editorial gouache illustration of a slender long-neck volumetric glass flask with glowing green liquid.",
+      "path": "images/articles/spot/lib-science-volumetric-flask.png",
+      "tags": [
+        "science",
+        "chemistry",
+        "precision",
+        "lab"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-specimen-jar",
+      "slug": "specimen-jar",
+      "category": "science-lab",
+      "title": "Botanical Specimen Bell Jar",
+      "alt": "Editorial gouache illustration of a clear glass bell jar protecting a lush green botanical sprig.",
+      "path": "images/articles/spot/lib-science-specimen-jar.png",
+      "tags": [
+        "science",
+        "botany",
+        "preservation",
+        "craft"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-dna-helix",
+      "slug": "dna-helix",
+      "category": "science-lab",
+      "title": "Botanical DNA Double Helix",
+      "alt": "Editorial gouache illustration of a stylized twisting DNA double helix in charcoal and neon green.",
+      "path": "images/articles/spot/lib-science-dna-helix.png",
+      "tags": [
+        "science",
+        "genetics",
+        "breeding",
+        "strains"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-brain-neuron-spark",
+      "slug": "brain-neuron-spark",
+      "category": "science-lab",
+      "title": "Endocannabinoid Synapse Illustration",
+      "alt": "Editorial gouache illustration of a luminous stylized botanical neuron synapse glowing in emerald and gold.",
+      "path": "images/articles/spot/lib-science-brain-neuron-spark.png",
+      "tags": [
+        "science",
+        "neuroscience",
+        "ecs",
+        "health"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-storefront-awning",
+      "slug": "storefront-awning",
+      "category": "business-retail",
+      "title": "Boutique Dispensary Awning",
+      "alt": "Editorial gouache illustration of a stylish forest-green and cream striped boutique storefront awning.",
+      "path": "images/articles/spot/lib-business-storefront-awning.png",
+      "tags": [
+        "business",
+        "retail",
+        "dispensary",
+        "storefront"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-delivery-van",
+      "slug": "delivery-van",
+      "category": "business-retail",
+      "title": "Clean SoCal Delivery Van",
+      "alt": "Editorial gouache illustration of a sleek modern matte-black and neon-green electric delivery van.",
+      "path": "images/articles/spot/lib-business-delivery-van.png",
+      "tags": [
+        "business",
+        "delivery",
+        "socal",
+        "retail"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-license-certificate",
+      "slug": "license-certificate",
+      "category": "business-retail",
+      "title": "Framed State License Certificate",
+      "alt": "Editorial gouache illustration of a walnut-framed state business license certificate with a green seal.",
+      "path": "images/articles/spot/lib-business-license-certificate.png",
+      "tags": [
+        "business",
+        "license",
+        "legal",
+        "compliance"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-brass-cash-register",
+      "slug": "brass-cash-register",
+      "category": "business-retail",
+      "title": "Vintage Brass Cash Register",
+      "alt": "Editorial gouache illustration of an ornate vintage brass retail cash register.",
+      "path": "images/articles/spot/lib-business-brass-cash-register.png",
+      "tags": [
+        "business",
+        "sales",
+        "revenue",
+        "retail"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-kraft-dispensary-bag",
+      "slug": "kraft-dispensary-bag",
+      "category": "business-retail",
+      "title": "Kraft Dispensary Carry Bag",
+      "alt": "Editorial gouache illustration of a crisp folded brown kraft paper retail bag with twisted handles.",
+      "path": "images/articles/spot/lib-business-kraft-dispensary-bag.png",
+      "tags": [
+        "business",
+        "dispensary",
+        "deals",
+        "shopping"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-exit-pouch",
+      "slug": "exit-pouch",
+      "category": "business-retail",
+      "title": "Matte Child-Resistant Exit Pouch",
+      "alt": "Editorial gouache illustration of a sleek matte-black zip-top dispensary exit pouch.",
+      "path": "images/articles/spot/lib-business-exit-pouch.png",
+      "tags": [
+        "business",
+        "packaging",
+        "retail",
+        "compliance"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-wooden-supply-crate",
+      "slug": "wooden-supply-crate",
+      "category": "business-retail",
+      "title": "Stamped Wholesale Supply Crate",
+      "alt": "Editorial gouache illustration of a slatted pine wholesale distribution crate.",
+      "path": "images/articles/spot/lib-business-wooden-supply-crate.png",
+      "tags": [
+        "business",
+        "wholesale",
+        "distribution",
+        "supply"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-hanging-price-tag",
+      "slug": "hanging-price-tag",
+      "category": "business-retail",
+      "title": "Boutique Deal Price Tag",
+      "alt": "Editorial gouache illustration of a thick cream hang tag with brass eyelet and neon-green string.",
+      "path": "images/articles/spot/lib-business-hanging-price-tag.png",
+      "tags": [
+        "business",
+        "deals",
+        "pricing",
+        "discounts"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-brass-shop-key",
+      "slug": "brass-shop-key",
+      "category": "business-retail",
+      "title": "Ornate Brass Storefront Key",
+      "alt": "Editorial gouache illustration of an ornate antique brass shop key with a leather fob.",
+      "path": "images/articles/spot/lib-business-brass-shop-key.png",
+      "tags": [
+        "business",
+        "opening",
+        "retail",
+        "ownership"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-retro-calculator",
+      "slug": "retro-calculator",
+      "category": "business-retail",
+      "title": "Retro Desktop Calculator",
+      "alt": "Editorial gouache illustration of a chunky retro cream-and-charcoal desk calculator.",
+      "path": "images/articles/spot/lib-business-retro-calculator.png",
+      "tags": [
+        "business",
+        "finance",
+        "margins",
+        "taxes"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-receipt-roll",
+      "slug": "receipt-roll",
+      "category": "business-retail",
+      "title": "Curled Paper Receipt Roll",
+      "alt": "Editorial gouache illustration of a curled thermal retail receipt strip with abstract line items.",
+      "path": "images/articles/spot/lib-business-receipt-roll.png",
+      "tags": [
+        "business",
+        "taxes",
+        "retail",
+        "sales"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-barcode-scanner",
+      "slug": "barcode-scanner",
+      "category": "business-retail",
+      "title": "Handheld Inventory Scanner",
+      "alt": "Editorial gouache illustration of a matte-black handheld retail barcode scanner with a green beam.",
+      "path": "images/articles/spot/lib-business-barcode-scanner.png",
+      "tags": [
+        "business",
+        "metrc",
+        "inventory",
+        "pos"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-shop-coffee-mug",
+      "slug": "shop-coffee-mug",
+      "category": "business-retail",
+      "title": "Ceramic Newsroom Coffee Mug",
+      "alt": "Editorial gouache illustration of a speckled stoneware coffee mug with rising steam.",
+      "path": "images/articles/spot/lib-business-shop-coffee-mug.png",
+      "tags": [
+        "business",
+        "work",
+        "founder",
+        "morning"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-accounting-ledger",
+      "slug": "accounting-ledger",
+      "category": "business-retail",
+      "title": "Hardcover Business Ledger",
+      "alt": "Editorial gouache illustration of a cloth-bound emerald hardcover accounting ledger book.",
+      "path": "images/articles/spot/lib-business-accounting-ledger.png",
+      "tags": [
+        "business",
+        "earnings",
+        "finance",
+        "books"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-open-door-sign",
+      "slug": "open-door-sign",
+      "category": "business-retail",
+      "title": "Hanging Wooden Shop Sign",
+      "alt": "Editorial gouache illustration of a hanging walnut-and-brass shop door plaque.",
+      "path": "images/articles/spot/lib-business-open-door-sign.png",
+      "tags": [
+        "business",
+        "open",
+        "retail",
+        "dispensary"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-glass-display-case",
+      "slug": "glass-display-case",
+      "category": "business-retail",
+      "title": "Boutique Glass Display Counter",
+      "alt": "Editorial gouache illustration of a walnut-and-glass retail display cabinet.",
+      "path": "images/articles/spot/lib-business-glass-display-case.png",
+      "tags": [
+        "business",
+        "dispensary",
+        "budtender",
+        "retail"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-shipping-box",
+      "slug": "shipping-box",
+      "category": "business-retail",
+      "title": "Kraft E-Commerce Parcel",
+      "alt": "Editorial gouache illustration of a taped brown kraft shipping parcel box with green packing tape.",
+      "path": "images/articles/spot/lib-business-shipping-box.png",
+      "tags": [
+        "business",
+        "shipping",
+        "merch",
+        "logistics"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-shopping-basket",
+      "slug": "shopping-basket",
+      "category": "business-retail",
+      "title": "Wire Retail Shopping Basket",
+      "alt": "Editorial gouache illustration of a matte-black wire retail shopping basket with wooden handles.",
+      "path": "images/articles/spot/lib-business-shopping-basket.png",
+      "tags": [
+        "business",
+        "shopping",
+        "retail",
+        "consumer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-name-badge",
+      "slug": "name-badge",
+      "category": "business-retail",
+      "title": "Budtender Lanyard Badge",
+      "alt": "Editorial gouache illustration of a woven green lanyard holding a sleek retail staff badge.",
+      "path": "images/articles/spot/lib-business-name-badge.png",
+      "tags": [
+        "business",
+        "jobs",
+        "budtender",
+        "industry"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-inventory-clipboard",
+      "slug": "inventory-clipboard",
+      "category": "business-retail",
+      "title": "Wooden Inventory Clipboard",
+      "alt": "Editorial gouache illustration of a walnut clipboard with a neat green-checked inventory list.",
+      "path": "images/articles/spot/lib-business-inventory-clipboard.png",
+      "tags": [
+        "business",
+        "operations",
+        "audit",
+        "inventory"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-coin-stack",
+      "slug": "coin-stack",
+      "category": "business-retail",
+      "title": "Stacked Gold & Brass Coins",
+      "alt": "Editorial gouache illustration of three ascending stacks of gleaming brass coins.",
+      "path": "images/articles/spot/lib-business-coin-stack.png",
+      "tags": [
+        "business",
+        "revenue",
+        "banking",
+        "finance"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-business-card-holder",
+      "slug": "business-card-holder",
+      "category": "business-retail",
+      "title": "Brass Business Card Stand",
+      "alt": "Editorial gouache illustration of a minimalist brass desk card holder with matte-black cards.",
+      "path": "images/articles/spot/lib-business-business-card-holder.png",
+      "tags": [
+        "business",
+        "networking",
+        "brands",
+        "b2b"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-shop-service-bell",
+      "slug": "shop-service-bell",
+      "category": "business-retail",
+      "title": "Chrome Counter Service Bell",
+      "alt": "Editorial gouache illustration of a gleaming chrome boutique counter service bell.",
+      "path": "images/articles/spot/lib-business-shop-service-bell.png",
+      "tags": [
+        "business",
+        "hospitality",
+        "retail",
+        "service"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-growth-arrow-chart",
+      "slug": "growth-arrow-chart",
+      "category": "business-retail",
+      "title": "Neon-Green Growth Trend Chart",
+      "alt": "Editorial gouache illustration of a sleek rising neon-green market trend arrow over subtle grid bars.",
+      "path": "images/articles/spot/lib-business-growth-arrow-chart.png",
+      "tags": [
+        "business",
+        "market",
+        "growth",
+        "stocks"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-packaging-tube",
+      "slug": "packaging-tube",
+      "category": "business-retail",
+      "title": "Matte Pre-Roll Packaging Tube",
+      "alt": "Editorial gouache illustration of a sleek matte-olive cylindrical retail packaging tube.",
+      "path": "images/articles/spot/lib-business-packaging-tube.png",
+      "tags": [
+        "business",
+        "packaging",
+        "brands",
+        "product"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-label-roll",
+      "slug": "label-roll",
+      "category": "business-retail",
+      "title": "Spool of Foil Brand Labels",
+      "alt": "Editorial gouache illustration of a roll of glossy emerald-and-gold round retail sticker labels.",
+      "path": "images/articles/spot/lib-business-label-roll.png",
+      "tags": [
+        "business",
+        "branding",
+        "compliance",
+        "labels"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-pos-tablet-stand",
+      "slug": "pos-tablet-stand",
+      "category": "business-retail",
+      "title": "Retail POS Tablet Stand",
+      "alt": "Editorial gouache illustration of a sleek aluminum countertop POS tablet stand.",
+      "path": "images/articles/spot/lib-business-pos-tablet-stand.png",
+      "tags": [
+        "business",
+        "tech",
+        "pos",
+        "dispensary"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-awning-lantern",
+      "slug": "awning-lantern",
+      "category": "business-retail",
+      "title": "Brass Storefront Wall Lantern",
+      "alt": "Editorial gouache illustration of a warm glowing brass-and-glass boutique storefront wall lantern.",
+      "path": "images/articles/spot/lib-business-awning-lantern.png",
+      "tags": [
+        "business",
+        "storefront",
+        "night",
+        "local"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-bank-vault-dial",
+      "slug": "bank-vault-dial",
+      "category": "business-retail",
+      "title": "Steel Safe Combination Dial",
+      "alt": "Editorial gouache illustration of a heavy brushed-steel bank safe combination dial.",
+      "path": "images/articles/spot/lib-business-bank-vault-dial.png",
+      "tags": [
+        "business",
+        "banking",
+        "safer",
+        "cash"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-handshake-emblem",
+      "slug": "handshake-emblem",
+      "category": "business-retail",
+      "title": "Deal-Making Handshake Vignette",
+      "alt": "Editorial gouache illustration of two sleeves meeting in a crisp editorial deal handshake.",
+      "path": "images/articles/spot/lib-business-handshake-emblem.png",
+      "tags": [
+        "business",
+        "merger",
+        "partnership",
+        "deal"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-megaphone-deal",
+      "slug": "megaphone-deal",
+      "category": "business-retail",
+      "title": "Retail Promo Pennant Flag",
+      "alt": "Editorial gouache illustration of a felt forest-green and neon-green triangular vintage pennant flag.",
+      "path": "images/articles/spot/lib-business-megaphone-deal.png",
+      "tags": [
+        "business",
+        "deals",
+        "socal-deals",
+        "promo"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-parcel-scale",
+      "slug": "parcel-scale",
+      "category": "business-retail",
+      "title": "Vintage Brass Parcel Scale",
+      "alt": "Editorial gouache illustration of a vintage mechanical countertop parcel scale.",
+      "path": "images/articles/spot/lib-business-parcel-scale.png",
+      "tags": [
+        "business",
+        "shipping",
+        "wholesale",
+        "retail"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-street-taco",
+      "slug": "street-taco",
+      "category": "munchies-food",
+      "title": "SoCal Carne Asada Street Taco",
+      "alt": "Editorial gouache illustration of a loaded SoCal street taco with cilantro, onion, and a lime wedge.",
+      "path": "images/articles/spot/lib-munchies-street-taco.png",
+      "tags": [
+        "munchies",
+        "tacos",
+        "socal",
+        "mexican"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-smash-burger",
+      "slug": "smash-burger",
+      "category": "munchies-food",
+      "title": "Double Cheese Smash Burger",
+      "alt": "Editorial gouache illustration of a juicy double smash burger with melted cheddar on a brioche bun.",
+      "path": "images/articles/spot/lib-munchies-smash-burger.png",
+      "tags": [
+        "munchies",
+        "burger",
+        "socal",
+        "dinner"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-steaming-ramen",
+      "slug": "steaming-ramen",
+      "category": "munchies-food",
+      "title": "Steaming Tonkotsu Ramen Bowl",
+      "alt": "Editorial gouache illustration of a ceramic bowl of steaming ramen with soft-boiled egg and chopsticks.",
+      "path": "images/articles/spot/lib-munchies-steaming-ramen.png",
+      "tags": [
+        "munchies",
+        "ramen",
+        "noodles",
+        "late-night"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-pink-glazed-donut",
+      "slug": "pink-glazed-donut",
+      "category": "munchies-food",
+      "title": "Pink Frosted Sprinkle Donut",
+      "alt": "Editorial gouache illustration of a glossy pink-glazed raised donut with colorful sprinkles.",
+      "path": "images/articles/spot/lib-munchies-pink-glazed-donut.png",
+      "tags": [
+        "munchies",
+        "donut",
+        "sweet",
+        "socal"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-boba-milk-tea",
+      "slug": "boba-milk-tea",
+      "category": "munchies-food",
+      "title": "Brown Sugar Boba Milk Tea",
+      "alt": "Editorial gouache illustration of an iced boba milk tea cup with dark tapioca pearls and wide straw.",
+      "path": "images/articles/spot/lib-munchies-boba-milk-tea.png",
+      "tags": [
+        "munchies",
+        "boba",
+        "drinks",
+        "socal"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-pepperoni-pizza-slice",
+      "slug": "pepperoni-pizza-slice",
+      "category": "munchies-food",
+      "title": "Crisp Pepperoni Pizza Slice",
+      "alt": "Editorial gouache illustration of a big folded New York-style pepperoni pizza slice with bubbling cheese.",
+      "path": "images/articles/spot/lib-munchies-pepperoni-pizza-slice.png",
+      "tags": [
+        "munchies",
+        "pizza",
+        "late-night",
+        "food"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-cinnamon-churros",
+      "slug": "cinnamon-churros",
+      "category": "munchies-food",
+      "title": "Warm Cinnamon Sugar Churros",
+      "alt": "Editorial gouache illustration of golden ridged churros dusted with cinnamon sugar and chocolate dip.",
+      "path": "images/articles/spot/lib-munchies-cinnamon-churros.png",
+      "tags": [
+        "munchies",
+        "churros",
+        "dessert",
+        "socal"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-iced-horchata",
+      "slug": "iced-horchata",
+      "category": "munchies-food",
+      "title": "Tall Glass of Iced Horchata",
+      "alt": "Editorial gouache illustration of a tall glass of creamy iced horchata with a cinnamon stick.",
+      "path": "images/articles/spot/lib-munchies-iced-horchata.png",
+      "tags": [
+        "munchies",
+        "horchata",
+        "drinks",
+        "socal"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-california-burrito",
+      "slug": "california-burrito",
+      "category": "munchies-food",
+      "title": "Foil-Wrapped California Burrito",
+      "alt": "Editorial gouache illustration of a hefty San Diego California burrito half-peeled from silver foil.",
+      "path": "images/articles/spot/lib-munchies-california-burrito.png",
+      "tags": [
+        "munchies",
+        "burrito",
+        "san-diego",
+        "socal"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-soft-serve-cone",
+      "slug": "soft-serve-cone",
+      "category": "munchies-food",
+      "title": "Matcha Swirl Soft-Serve Cone",
+      "alt": "Editorial gouache illustration of a tall swirled green-and-vanilla soft-serve ice cream cone.",
+      "path": "images/articles/spot/lib-munchies-soft-serve-cone.png",
+      "tags": [
+        "munchies",
+        "ice-cream",
+        "sweet",
+        "summer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-iced-caramel-latte",
+      "slug": "iced-caramel-latte",
+      "category": "munchies-food",
+      "title": "Iced Coffee & Cream Glass",
+      "alt": "Editorial gouache illustration of a layered iced espresso latte with swirling oat milk.",
+      "path": "images/articles/spot/lib-munchies-iced-caramel-latte.png",
+      "tags": [
+        "munchies",
+        "coffee",
+        "wake-and-bake",
+        "drinks"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-fudgy-brownie",
+      "slug": "fudgy-brownie",
+      "category": "munchies-food",
+      "title": "Fudgy Sea-Salt Chocolate Brownie",
+      "alt": "Editorial gouache illustration of a thick crackle-top chocolate brownie dusted with flaky sea salt.",
+      "path": "images/articles/spot/lib-munchies-fudgy-brownie.png",
+      "tags": [
+        "munchies",
+        "brownie",
+        "edibles",
+        "baking"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-waffle-fries",
+      "slug": "waffle-fries",
+      "category": "munchies-food",
+      "title": "Crispy Seasoned Waffle Fries",
+      "alt": "Editorial gouache illustration of a paper boat overflowing with crispy golden waffle fries.",
+      "path": "images/articles/spot/lib-munchies-waffle-fries.png",
+      "tags": [
+        "munchies",
+        "fries",
+        "crispy",
+        "snack"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-soft-pretzel",
+      "slug": "soft-pretzel",
+      "category": "munchies-food",
+      "title": "Twisted Salted Soft Pretzel",
+      "alt": "Editorial gouache illustration of a warm mahogany-brown soft pretzel studded with coarse salt.",
+      "path": "images/articles/spot/lib-munchies-soft-pretzel.png",
+      "tags": [
+        "munchies",
+        "pretzel",
+        "snack",
+        "salty"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-loaded-nachos",
+      "slug": "loaded-nachos",
+      "category": "munchies-food",
+      "title": "Loaded Jalapeno Nachos",
+      "alt": "Editorial gouache illustration of a crispy tortilla chip mound loaded with melted cheese, jalapenos, and salsa.",
+      "path": "images/articles/spot/lib-munchies-loaded-nachos.png",
+      "tags": [
+        "munchies",
+        "nachos",
+        "shareable",
+        "socal"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-steamed-bao-bun",
+      "slug": "steamed-bao-bun",
+      "category": "munchies-food",
+      "title": "Fluffy Pork Belly Bao Bun",
+      "alt": "Editorial gouache illustration of a pillowy white steamed bao bun stuffed with glazed pork belly and herbs.",
+      "path": "images/articles/spot/lib-munchies-steamed-bao-bun.png",
+      "tags": [
+        "munchies",
+        "bao",
+        "asian",
+        "street-food"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-iced-matcha",
+      "slug": "iced-matcha",
+      "category": "munchies-food",
+      "title": "Vibrant Iced Matcha Latte",
+      "alt": "Editorial gouache illustration of a vibrant emerald iced matcha latte in a ribbed glass.",
+      "path": "images/articles/spot/lib-munchies-iced-matcha.png",
+      "tags": [
+        "munchies",
+        "matcha",
+        "drinks",
+        "cafe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-dumpling-steamer",
+      "slug": "dumpling-steamer",
+      "category": "munchies-food",
+      "title": "Bamboo Dumpling Steamer",
+      "alt": "Editorial gouache illustration of an open woven bamboo steamer basket filled with pleated dumplings.",
+      "path": "images/articles/spot/lib-munchies-dumpling-steamer.png",
+      "tags": [
+        "munchies",
+        "dumplings",
+        "dim-sum",
+        "food"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-avocado-toast",
+      "slug": "avocado-toast",
+      "category": "munchies-food",
+      "title": "Sourdough Avocado Toast",
+      "alt": "Editorial gouache illustration of charred sourdough toast topped with fanned ripe avocado and chili flakes.",
+      "path": "images/articles/spot/lib-munchies-avocado-toast.png",
+      "tags": [
+        "munchies",
+        "brunch",
+        "socal",
+        "avocado"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-grilled-cheese",
+      "slug": "grilled-cheese",
+      "category": "munchies-food",
+      "title": "Golden Pull-Apart Grilled Cheese",
+      "alt": "Editorial gouache illustration of a toasted golden sourdough grilled cheese sandwich cut diagonally.",
+      "path": "images/articles/spot/lib-munchies-grilled-cheese.png",
+      "tags": [
+        "munchies",
+        "comfort-food",
+        "cheese",
+        "sandwich"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-spicy-chicken-sandwich",
+      "slug": "spicy-chicken-sandwich",
+      "category": "munchies-food",
+      "title": "Crispy Nashville Hot Chicken Sandwich",
+      "alt": "Editorial gouache illustration of a towering crispy spiced fried chicken sandwich with pickles.",
+      "path": "images/articles/spot/lib-munchies-spicy-chicken-sandwich.png",
+      "tags": [
+        "munchies",
+        "chicken",
+        "spicy",
+        "burger"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-carne-asada-fries",
+      "slug": "carne-asada-fries",
+      "category": "munchies-food",
+      "title": "Loaded Carne Asada Fries",
+      "alt": "Editorial gouache illustration of a tray of crispy fries loaded with carne asada, guacamole, and crema.",
+      "path": "images/articles/spot/lib-munchies-carne-asada-fries.png",
+      "tags": [
+        "munchies",
+        "socal",
+        "san-diego",
+        "fries"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-mango-chili-cup",
+      "slug": "mango-chili-cup",
+      "category": "munchies-food",
+      "title": "Chili-Lime Mangonada Cup",
+      "alt": "Editorial gouache illustration of a sunny mango-chili mangonada cup with a tamarind straw.",
+      "path": "images/articles/spot/lib-munchies-mango-chili-cup.png",
+      "tags": [
+        "munchies",
+        "socal",
+        "fruit",
+        "summer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-chocolate-chip-cookie",
+      "slug": "chocolate-chip-cookie",
+      "category": "munchies-food",
+      "title": "Warm Gooey Chocolate Chip Cookie",
+      "alt": "Editorial gouache illustration of a golden-brown chocolate chip cookie with melty dark chocolate chunks.",
+      "path": "images/articles/spot/lib-munchies-chocolate-chip-cookie.png",
+      "tags": [
+        "munchies",
+        "cookie",
+        "sweet",
+        "baking"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-diner-milkshake",
+      "slug": "diner-milkshake",
+      "category": "munchies-food",
+      "title": "Classic Diner Milkshake Glass",
+      "alt": "Editorial gouache illustration of a tall fluted diner milkshake glass topped with whipped cream and a cherry.",
+      "path": "images/articles/spot/lib-munchies-diner-milkshake.png",
+      "tags": [
+        "munchies",
+        "milkshake",
+        "diner",
+        "sweet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-elote-street-corn",
+      "slug": "elote-street-corn",
+      "category": "munchies-food",
+      "title": "Grilled Mexican Elote Corn",
+      "alt": "Editorial gouache illustration of charred Mexican street corn on a stick with cotija, chili, and lime.",
+      "path": "images/articles/spot/lib-munchies-elote-street-corn.png",
+      "tags": [
+        "munchies",
+        "elote",
+        "socal",
+        "street-food"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-mac-cheese-skillet",
+      "slug": "mac-cheese-skillet",
+      "category": "munchies-food",
+      "title": "Cast-Iron Mac & Cheese Skillet",
+      "alt": "Editorial gouache illustration of a miniature black cast-iron skillet bubbling with baked mac and cheese.",
+      "path": "images/articles/spot/lib-munchies-mac-cheese-skillet.png",
+      "tags": [
+        "munchies",
+        "comfort-food",
+        "cheese",
+        "dinner"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-cinnamon-roll",
+      "slug": "cinnamon-roll",
+      "category": "munchies-food",
+      "title": "Swirled Glazed Cinnamon Roll",
+      "alt": "Editorial gouache illustration of a warm spiral cinnamon roll dripping with thick vanilla icing.",
+      "path": "images/articles/spot/lib-munchies-cinnamon-roll.png",
+      "tags": [
+        "munchies",
+        "pastry",
+        "brunch",
+        "sweet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-key-lime-pie",
+      "slug": "key-lime-pie",
+      "category": "munchies-food",
+      "title": "Slice of Key Lime Pie",
+      "alt": "Editorial gouache illustration of a bright tangy slice of key lime pie on a graham crust.",
+      "path": "images/articles/spot/lib-munchies-key-lime-pie.png",
+      "tags": [
+        "munchies",
+        "pie",
+        "dessert",
+        "citrus"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-cold-brew-bottle",
+      "slug": "cold-brew-bottle",
+      "category": "munchies-food",
+      "title": "Stubby Cold Brew Coffee Bottle",
+      "alt": "Editorial gouache illustration of a stubby amber glass bottle of craft cold brew coffee.",
+      "path": "images/articles/spot/lib-munchies-cold-brew-bottle.png",
+      "tags": [
+        "munchies",
+        "coffee",
+        "drinks",
+        "craft"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-breakfast-burrito",
+      "slug": "breakfast-burrito",
+      "category": "munchies-food",
+      "title": "Halved SoCal Breakfast Burrito",
+      "alt": "Editorial gouache illustration of a toasted flour breakfast burrito sliced in half showing eggs and avocado.",
+      "path": "images/articles/spot/lib-munchies-breakfast-burrito.png",
+      "tags": [
+        "munchies",
+        "breakfast",
+        "socal",
+        "burrito"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-gourmet-gummy-cubes",
+      "slug": "gourmet-gummy-cubes",
+      "category": "munchies-food",
+      "title": "Sugar-Dusted Fruit Jelly Cubes",
+      "alt": "Editorial gouache illustration of three jewel-toned sugar-dusted artisan fruit jelly cubes.",
+      "path": "images/articles/spot/lib-munchies-gourmet-gummy-cubes.png",
+      "tags": [
+        "munchies",
+        "edibles",
+        "gummies",
+        "sweet"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
