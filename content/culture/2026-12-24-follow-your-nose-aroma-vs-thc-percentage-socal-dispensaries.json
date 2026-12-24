@@ -33,16 +33,16 @@
   },
   "inArticleArt": [
     {
-      "src": "images/articles/spot/craft-bud-cutout-dec24.png",
-      "alt": "Close-up cutout of a trimmed green cannabis flower bud with orange pistils on a transparent background.",
+      "src": "images/articles/spot/loupe-frosty-trichome-bud.png",
+      "alt": "A vintage brass jeweler's loupe magnifying a frosty cannabis bud covered in crystal trichomes.",
       "side": "right",
       "shape": "auto",
       "afterParagraph": 1,
-      "credit": "File photo by Evan-Amos (Public domain) via Wikimedia Commons"
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
     },
     {
-      "src": "images/articles/spot/rosin-cold-cure-jar-dabber.png",
-      "alt": "An open amber glass jar of pale golden cold-cured rosin with a steel dabber on a transparent background.",
+      "src": "images/articles/spot/terpene-dropper-vial-citrus-pine.png",
+      "alt": "An amber glass dropper vial of golden terpene oil beside a curl of orange peel and a pine sprig.",
       "side": "left",
       "shape": "auto",
       "section": 2,
@@ -50,13 +50,13 @@
       "credit": "Original AI-generated editorial illustration by The Stoner Post"
     },
     {
-      "src": "images/articles/spot/small-farms-big-socal-craft-jar.png",
-      "alt": "A glass cannabis jar filled with trimmed green craft buds on a transparent background.",
+      "src": "images/articles/spot/craft-bud-cutout-dec24.png",
+      "alt": "Close-up cutout of a trimmed green cannabis flower bud with orange pistils on a transparent background.",
       "side": "right",
       "shape": "auto",
       "section": 4,
       "paragraph": 1,
-      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+      "credit": "File photo by Evan-Amos (Public domain) via Wikimedia Commons"
     }
   ],
   "statCallout": {
@@ -67,7 +67,7 @@
   "pullQuote": {
     "text": "Judging cannabis solely by THC percentage is like judging wine or craft beer solely by alcohol by volume.",
     "kicker": "Tom Shellhammer, Oregon State University",
-    "afterParagraph": 6
+    "afterParagraph": 7
   },
   "body": [
     "Walk up to almost any Southern California dispensary counter on a Friday night and listen to the first question out of every third shopper's mouth: \"What's the highest THC you've got?\" For a decade, the legal market trained buyers to treat that single percentage on the sticker like an octane rating. Higher number, better jar. Except anyone who has ever opened a bone-dry, odorless 33% eighth and watched a loud, sticky 21% craft batch smoke circles around it already knows the sticker is telling half the story.",

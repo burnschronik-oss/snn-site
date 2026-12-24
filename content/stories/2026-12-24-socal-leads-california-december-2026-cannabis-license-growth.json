@@ -37,8 +37,8 @@
   },
   "inArticleArt": [
     {
-      "src": "images/articles/spot/small-farms-big-socal-craft-jar.png",
-      "alt": "A glass cannabis jar filled with trimmed green craft buds on a transparent background.",
+      "src": "images/articles/spot/socal-palm-greenhouse-map-pin.png",
+      "alt": "A California fan palm beside a small glass greenhouse dome with a neon-green map pin in front.",
       "side": "right",
       "shape": "auto",
       "afterParagraph": 1,
@@ -48,7 +48,7 @@
   "statCallout": {
     "number": "45%",
     "label": "Share of Dec. 2026 new CA licenses in five SoCal counties",
-    "afterParagraph": 1
+    "afterParagraph": 2
   },
   "pullQuote": {
     "text": "While statewide license totals contract, Southern California is where nearly half of California's newest legal operators are planting their flags.",

@@ -284,6 +284,30 @@ function validateStyleOneExtras(item, titleText, paragraphCount, where) {
     optionalStr(item.pullQuote, "kicker", at);
     after(item.pullQuote, at);
   }
+  checkSpotArtHasTextToWrap(item, where);
+}
+
+// Orphaned spot art guard (Sean, Dec. 24, 2026: a spot graphic sat alone above a pull quote with empty space beside it).
+// Spot art is a float placed right after its paragraph, so the text that wraps it is whatever comes next. If the next thing is a
+// pull quote or a stat callout on the same paragraph, a heading, or the end of the body, the float has nothing to wrap and sits
+// orphaned. The build fails so that placement gets fixed before it ships. Lists are fine: their items wrap the float.
+function checkSpotArtHasTextToWrap(item, where) {
+  if (!Array.isArray(item.inArticleArt) || !item.inArticleArt.length) return;
+  const blocks = Array.isArray(item.body)
+    ? item.body
+    : String(item.body || "").split(/\n\n+/).map((part) => part.trim()).filter(Boolean);
+  const proseIndex = [];
+  blocks.forEach((block, i) => { if (isProseBlock(block)) proseIndex.push(i); });
+  item.inArticleArt.forEach((art, index) => {
+    const at = `${where}.inArticleArt[${index}]`;
+    const n = art.afterParagraph;
+    if (!Number.isInteger(n)) return;
+    if (item.pullQuote && item.pullQuote.afterParagraph === n) fail(`${at} lands right before the pull quote (both after paragraph ${n}), so no text wraps beside it. Move the pull quote one paragraph later or the art earlier`);
+    if (item.statCallout && item.statCallout.afterParagraph === n) fail(`${at} lands right before the stat callout (both after paragraph ${n}), so no text wraps beside it. Move the stat callout one paragraph later or the art earlier`);
+    if (n >= proseIndex.length) fail(`${at} lands after the last paragraph, so no text wraps beside it. Use an earlier paragraph`);
+    const next = blocks[proseIndex[n - 1] + 1];
+    if (next && typeof next === "object" && (next.type === "h2" || next.type === "h3")) fail(`${at} is followed by a heading, so no text wraps beside it. Use an earlier paragraph`);
+  });
 }
 
 // shape-outside for a spot image: the traced silhouette from content/art-shapes.json (made by scripts/compute-art-shape.py),
