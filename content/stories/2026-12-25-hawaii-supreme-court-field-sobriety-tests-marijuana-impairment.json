@@ -1,0 +1,41 @@
+{
+  "slug": "hawaii-supreme-court-field-sobriety-tests-marijuana-impairment",
+  "position": 4,
+  "date": "2026-12-25",
+  "category": "Courts",
+  "categoryClass": "state",
+  "source": "The Marijuana Herald",
+  "published": "Dec. 23, 2026",
+  "headline": "Hawaii Supreme Court Rules Field Sobriety Tests Can't Establish Marijuana Impairment",
+  "dek": "In a 3–2 decision in Thedford v. Administrative Director of the Courts, justices found NHTSA alcohol roadside tests and DEC protocols lack scientific validation for cannabis.",
+  "stonerLanguage": "Hawaii's highest court ruled that police cannot use alcohol-style roadside balance tests to prove a driver is high on weed. The justices said the science simply isn't there, setting a major court precedent that defense attorneys nationwide are already eyeing.",
+  "body": "The Hawaii Supreme Court ruled 3 to 2 that standardized field sobriety tests cannot be used to establish probable cause for a marijuana-impaired driving arrest or to prove cannabis impairment at trial, according to The Marijuana Herald.\n\nIssued December 22 in Thedford v. Administrative Director of the Courts, the 42-page majority opinion written by Justice Todd Eddins reversed a Honolulu driver's two-year license revocation. The court found that both standardized roadside sobriety tests and Drug Evaluation and Classification (DEC) protocol exams lack the scientific validation required to show marijuana impairment.\n\nEddins noted that the National Highway Traffic Safety Administration designed standardized field sobriety tests specifically for alcohol, backed by six validation studies between 1977 and 1998, and that no comparable scientific study has validated those exercises for cannabis. The majority added that the DEC protocol may flag past drug consumption without measuring whether a driver is actually impaired behind the wheel.\n\nDriving high remains illegal in Hawaii and every other state, including California, where officers rely on totality-of-the-circumstances evidence. Still, a state supreme court formally tossing out alcohol roadside tests for cannabis puts fresh pressure on legislatures and police departments still leaning on 1970s booze science.",
+  "link": {
+    "href": "https://themarijuanaherald.com/2026/12/hawaii-supreme-court-rules-field-sobriety-tests-cannot-be-used-to-establish-marijuana-impairment/",
+    "label": "The Marijuana Herald →"
+  },
+  "accentPhrase": "Field Sobriety Tests",
+  "image": {
+    "image": "images/articles/hawaii-supreme-court-field-sobriety-tests-marijuana-impairment-hero.webp",
+    "og": "images/articles/hawaii-supreme-court-field-sobriety-tests-marijuana-impairment-og.jpg",
+    "alt": "Wooden courtroom gavel and brass balance scales beside a rain-slicked nighttime road stripe under warm amber streetlights.",
+    "caption": "Original AI-generated editorial illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-policy-balance-scales.png",
+      "alt": "Editorial gouache illustration of classic antique brass balance scales of justice.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "3-2",
+    "label": "Hawaii Supreme Court vote rejecting roadside tests",
+    "afterParagraph": 2
+  }
+}

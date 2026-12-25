@@ -1,0 +1,46 @@
+{
+  "slug": "california-cannabis-appellations-program-january-2027-socal-craft",
+  "position": 1,
+  "lead": true,
+  "date": "2026-12-25",
+  "category": "Lifestyle & Culture · Craft Cannabis",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Feature, Dec. 25, 2026",
+  "headline": "California's Wine-Style Cannabis Appellations Open Next Month: What Terroir Rules Mean for SoCal's Outdoor Craft Farms",
+  "dek": "CDFA plans to open cannabis appellation petitions on Jan. 12, 2027, giving outdoor, in-ground California growers a shot at legally protected regional names while shutting out indoor and greenhouse flower.",
+  "body": "California's Department of Food and Agriculture plans to open petitions for the Cannabis Appellations Program on January 12, 2027, finally launching the wine-style regional designations voters approved under Proposition 64.\n\nUnder Business and Professions Code Section 26063, only licensed outdoor farms growing mature flowering plants in the ground without structures or artificial light can qualify — a sharp split that locks out indoor warehouses and gives SoCal's coastal and hillside craft farms a new way to stand apart.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/california-cannabis-appellations-program-january-2027-socal-craft/",
+    "label": "Read the full feature →"
+  },
+  "also": {
+    "href": "https://www.cdfa.ca.gov/oars/cap/Submit_Petition.html",
+    "label": "CDFA Cannabis Appellations Program",
+    "prefix": "source:"
+  },
+  "accentPhrase": "Cannabis Appellations",
+  "image": {
+    "image": "images/articles/california-cannabis-appellations-program-january-2027-socal-craft-hero.webp",
+    "og": "images/articles/california-cannabis-appellations-program-january-2027-socal-craft-og.jpg",
+    "alt": "Sun-drenched Southern California hillside outdoor craft cannabis farm at golden hour with rows of flowering plants in living soil.",
+    "caption": "Original AI-generated editorial illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-socal-coastal-palm.png",
+      "alt": "Editorial gouache illustration of a swaying California coastal palm tree.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "476",
+    "label": "Active outdoor cannabis licenses in Southern California",
+    "afterParagraph": 2
+  }
+}

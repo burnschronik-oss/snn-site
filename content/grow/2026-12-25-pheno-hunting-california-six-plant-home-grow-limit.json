@@ -1,0 +1,82 @@
+{
+  "title": "Pheno Hunting Under California's Six-Plant Limit: How Home Growers Find a Keeper Cut Legally",
+  "dek": "Commercial breeders pop hundreds of seeds at once, but California adult home growers can still hunt standout phenotypes inside the legal six-plant cap with smart spacing, notes and a clean cloning workflow.",
+  "stonerLanguage": "You don't need a warehouse to pheno hunt in California. Pop four or five seeds at a time, take one labeled backup cut from each before flipping to flower, and stay strictly at or under six total plants so you can keep your favorite winner legally.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-25",
+  "slug": "pheno-hunting-california-six-plant-home-grow-limit",
+  "tags": [
+    "grow",
+    "pheno hunting",
+    "genetics",
+    "california",
+    "six plant limit",
+    "craft cannabis"
+  ],
+  "accentPhrase": "Six-Plant Limit",
+  "image": {
+    "image": "images/articles/pheno-hunting-california-six-plant-home-grow-limit-hero.webp",
+    "og": "images/articles/pheno-hunting-california-six-plant-home-grow-limit-og.jpg",
+    "alt": "Six distinct craft cannabis plants in black fabric pots inside a clean home grow tent under warm amber LED bar lights with a brass loupe on a stool.",
+    "caption": "Original AI-generated editorial illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-grow-brass-loupe.png",
+      "alt": "Editorial gouache illustration of a folding brass jeweler's loupe for inspecting trichomes.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-grow-trim-shears.png",
+      "alt": "Editorial gouache illustration of spring-loaded stainless steel bud trimming shears.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "section": 1,
+      "paragraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "6",
+    "label": "Max living cannabis plants per California residence",
+    "afterParagraph": 3
+  },
+  "pullQuote": {
+    "text": "Great home-grown craft weed rarely comes from guessing on one lucky seed, it comes from comparing sister plants side by side and keeping clean notes.",
+    "kicker": "The Stoner Post · Grow",
+    "afterParagraph": 5
+  },
+  "body": [
+    "Every time you pop a pack of seeds from the same cross, you are dealing with siblings, not identical twins. One plant might stretch tall with loud citrus-fuel aroma while the one next to it stays squat, finishes a week faster and smells like wet pine and sweet dough. Commercial craft farms hunt through dozens or hundreds of seedlings to lock down one signature keeper cut, a process growers call pheno hunting.",
+    "Home growers in California play by much tighter rules. Under [California's adult-use home cultivation law](https://cannabis.ca.gov/consumers/whats-legal/), adults 21 and older may grow up to six living cannabis plants per private residence at a time, kept in a locked space and out of public view. Because rooted clones count toward that six-plant total, hunting phenotypes at home takes a little planning so you never accidentally cross the legal line.",
+    "The cleanest legal approach is the small-batch staggered hunt. Instead of popping six seeds and taking six backups right away, which would immediately put you at twelve plants, start with three seedlings in veg. Label each pot clearly with a waterproof tag (for example, #1, #2 and #3) and log germination speed, stem vigor, node spacing and stem-rub aroma from week three onward.",
+    {
+      "type": "h2",
+      "html": "How to save your favorite cut without breaking the plant count",
+      "glance": "Run three flowering candidates alongside three rooted backups, or reveg a winning plant after harvest."
+    },
+    "When your three seed plants are big enough to top before flowering, take one clean backup cutting from each plant and match the label. Once those three cuttings root, you are holding exactly six living plants total: three flowering candidates and three small backups. As the flowering plants finish, dry and cure them separately in labeled jars so you can judge aroma, smoke smoothness and resin quality after a proper cure rather than guessing on harvest day.",
+    "Once you pick the clear winner from your cured jars, compost the two runner-up backups. That immediately frees up room under your six-plant cap to grow out your keeper cut or pop a fresh pair of seeds for your next round. Growers who prefer to flower all six slots at once can instead leave a few healthy lower popcorn buds and fan leaves on their favorite plant at harvest, switch it back to 18 hours of light and reveg it, slower, but 100 percent compliant with the six-plant limit.",
+    {
+      "type": "h2",
+      "html": "What to score in your pheno notebook",
+      "glance": "Track mold resistance, curing aroma and trim ease alongside bud density so your keeper actually fits your space."
+    },
+    "Do not chase frosty photos alone. In Southern California's warm inland summers and damp coastal mornings, a phenotype that resists powdery mildew, drinks evenly and holds its terpene punch three weeks into the jar will beat a finicky diva every single harvest. Keep your observations in a dedicated notebook, and when you find a standout California home-grow pheno you are proud of, share a photo and your setup notes on our [Submit Your Grow page](/grow/#submit-your-grow)."
+  ],
+  "sources": [
+    {
+      "label": "California Department of Cannabis Control, What's Legal (Home Cultivation)",
+      "href": "https://cannabis.ca.gov/consumers/whats-legal/"
+    },
+    {
+      "label": "University of California Agriculture and Natural Resources, Cannabis Production Resources",
+      "href": "https://ucanr.edu/"
+    }
+  ]
+}

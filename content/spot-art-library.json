@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "targetCount": 256,
   "count": 256,
   "categories": {
@@ -29,7 +29,7 @@
         "california"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
-      "lastUsed": null
+      "lastUsed": "2026-12-25"
     },
     {
       "id": "lib-socal-retro-surfboard",
@@ -45,7 +45,7 @@
         "california"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
-      "lastUsed": null
+      "lastUsed": "2026-12-25"
     },
     {
       "id": "lib-socal-vinyl-record",
@@ -541,7 +541,7 @@
         "tools"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
-      "lastUsed": null
+      "lastUsed": "2026-12-25"
     },
     {
       "id": "lib-grow-trim-shears",
@@ -557,7 +557,7 @@
         "tools"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
-      "lastUsed": null
+      "lastUsed": "2026-12-25"
     },
     {
       "id": "lib-grow-digital-hygrometer",
@@ -573,7 +573,7 @@
         "indoor"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
-      "lastUsed": null
+      "lastUsed": "2026-12-25"
     },
     {
       "id": "lib-grow-glass-curing-jar",
@@ -589,7 +589,7 @@
         "harvest"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
-      "lastUsed": null
+      "lastUsed": "2026-12-25"
     },
     {
       "id": "lib-grow-copper-watering-can",
@@ -1053,7 +1053,7 @@
         "justice"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
-      "lastUsed": null
+      "lastUsed": "2026-12-25"
     },
     {
       "id": "lib-policy-balance-scales",
@@ -1069,7 +1069,7 @@
         "rights"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
-      "lastUsed": null
+      "lastUsed": "2026-12-25"
     },
     {
       "id": "lib-policy-courthouse-columns",
@@ -1085,7 +1085,7 @@
         "law"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
-      "lastUsed": null
+      "lastUsed": "2026-12-25"
     },
     {
       "id": "lib-policy-ballot-box",
@@ -1501,7 +1501,7 @@
         "chemistry"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
-      "lastUsed": null
+      "lastUsed": "2026-12-25"
     },
     {
       "id": "lib-science-test-tube-rack",
@@ -2093,7 +2093,7 @@
         "retail"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
-      "lastUsed": null
+      "lastUsed": "2026-12-25"
     },
     {
       "id": "lib-business-license-certificate",
@@ -2109,7 +2109,7 @@
         "compliance"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
-      "lastUsed": null
+      "lastUsed": "2026-12-25"
     },
     {
       "id": "lib-business-brass-cash-register",
@@ -3133,7 +3133,7 @@
         "pop-culture"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
-      "lastUsed": null
+      "lastUsed": "2026-12-25"
     },
     {
       "id": "lib-pop-popcorn-bucket",
@@ -3149,7 +3149,7 @@
         "pop-culture"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
-      "lastUsed": null
+      "lastUsed": "2026-12-25"
     },
     {
       "id": "lib-pop-movie-clapperboard",

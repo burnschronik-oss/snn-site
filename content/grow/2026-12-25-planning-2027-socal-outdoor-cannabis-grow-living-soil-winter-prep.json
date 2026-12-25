@@ -1,0 +1,82 @@
+{
+  "title": "Planning Your 2027 SoCal Outdoor Grow in Late December: Living Soil Prep, Sun Mapping, and Spring Timing",
+  "dek": "Spring planting feels months away, but late December is the smartest time in Southern California to build living soil beds, track winter-to-summer sun angles and lock down your yard's privacy setup.",
+  "stonerLanguage": "Don't wait until April to scramble for bags of dirt. Prepping your SoCal raised beds with compost and cover crops in late December lets winter rain and microbes build rich living soil long before spring planting arrives.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-25",
+  "slug": "planning-2027-socal-outdoor-cannabis-grow-living-soil-winter-prep",
+  "tags": [
+    "grow",
+    "socal",
+    "outdoor",
+    "living soil",
+    "winter prep",
+    "california"
+  ],
+  "accentPhrase": "Living Soil Prep",
+  "image": {
+    "image": "images/articles/planning-2027-socal-outdoor-cannabis-grow-living-soil-winter-prep-hero.webp",
+    "og": "images/articles/planning-2027-socal-outdoor-cannabis-grow-living-soil-winter-prep-og.jpg",
+    "alt": "Raised cedar garden beds filled with rich dark living soil and emerald clover cover crop in a fenced Southern California backyard at golden morning light.",
+    "caption": "Original AI-generated editorial illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-grow-digital-hygrometer.png",
+      "alt": "Editorial gouache illustration of a compact black digital humidity and temperature meter.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-science-erlenmeyer-flask.png",
+      "alt": "Editorial gouache illustration of a glass Erlenmeyer flask filled with luminous neon-green liquid.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "section": 1,
+      "paragraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "14h+",
+    "label": "Daily spring daylight needed for outdoor clones",
+    "afterParagraph": 3
+  },
+  "pullQuote": {
+    "text": "Great outdoor craft flower starts in December when the beds look empty and the microbes are doing all the quiet work.",
+    "kicker": "The Stoner Post · Grow",
+    "afterParagraph": 5
+  },
+  "body": [
+    "Late December is the quietest week on the Southern California outdoor gardening calendar, which makes it the best time to get ahead of spring. While most backyard growers wait until April to haul bags of potting mix across the patio, soil builders know that organic amendments, compost and mineral inputs need months of moisture and microbial activity to break down into plant-ready nutrition.",
+    "Whether you are growing in Temecula's warm inland hills, a San Diego coastal canyon or an Orange County courtyard, winter rain is free help. Top-dressing raised beds or large fabric pots now with finished compost, worm castings and a cool-season cover crop like crimson clover or field peas protects bare soil from winter crusting, builds fungal networks and locks nitrogen in place for spring, as outlined in [UC Agriculture and Natural Resources cover-cropping guidance](https://ucanr.edu/).",
+    "Before you move a single yard of soil, double-check your backyard compliance under [California's home cultivation rules](https://cannabis.ca.gov/consumers/whats-legal/). Adults 21 and older may grow up to six plants per residence, and outdoor plants must sit in a locked area that is not visible from a public place. Check your city or county ordinance too, because some local Southern California jurisdictions restrict outdoor grows to enclosed greenhouses or indoor spaces.",
+    {
+      "type": "h2",
+      "html": "Map your sun angles and wind corridors now",
+      "glance": "Watch where winter shade falls, then account for how high the June sun climbs over fences and fruit trees."
+    },
+    "Take ten minutes on a clear December afternoon to watch how sunlight moves across your yard. Remember that the winter solstice sun sits low in the southern sky, so a south-facing fence that casts a long shadow at noon today will clear completely by May. Conversely, deciduous trees that look bare right now will leaf out thick by summer, so avoid placing permanent raised beds directly under a mulberry or liquidambar canopy.",
+    "Inland Empire and valley growers should also plan simple shade-cloth frames now rather than during a July heat wave. A 30 percent shade cloth over a basic hoop frame takes the brutal edge off 105-degree August afternoons without starving flowering tops of usable light.",
+    {
+      "type": "h2",
+      "html": "Set your 2027 spring calendar around daylight",
+      "glance": "Putting indoor clones outside too early in March or April can trigger premature flowering before the days stretch past 14 hours."
+    },
+    "Mark your calendar for late May if you plan to move rooted clones outdoors, or mid-April if you are starting photoperiod seeds from scratch. In Southern California, day length climbs past 14 hours in late May; setting mature clones outdoors in April under shorter days often tricks them into flowering early and then awkwardly revegging in June. Use the quiet weeks of January and February to tune drip irrigation timers and test your soil pH, and if you have a dialed-in SoCal backyard bed or winter setup to show off, send it in on our [Submit Your Grow page](/grow/#submit-your-grow)."
+  ],
+  "sources": [
+    {
+      "label": "California Department of Cannabis Control, What's Legal",
+      "href": "https://cannabis.ca.gov/consumers/whats-legal/"
+    },
+    {
+      "label": "University of California Agriculture and Natural Resources (UC ANR)",
+      "href": "https://ucanr.edu/"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "hawaii-governor-josh-green-mass-pardon-marijuana-convictions",
+  "position": 3,
+  "date": "2026-12-25",
+  "category": "State Law",
+  "categoryClass": "state",
+  "source": "Marijuana Moment",
+  "published": "Dec. 24, 2026",
+  "headline": "Hawaii Governor Issues Christmas Eve Mass Pardon for More Than 10,000 Marijuana and Low-Level Drug Convictions",
+  "dek": "Gov. Josh Green's blanket clemency covers convictions dating back to Jan. 1, 1973 for promoting a detrimental drug in the third degree, including marijuana possession.",
+  "stonerLanguage": "Hawaii's governor just wiped out low-level marijuana and Schedule V possession convictions for more than 10,000 people going back to 1973. Weed is still not recreationally legal in Hawaii, but thousands of residents can finally move past old criminal records.",
+  "body": "Hawaii Gov. Josh Green (D) issued a blanket pardon on Christmas Eve covering more than 10,000 people convicted of low-level marijuana and drug possession offenses dating back to January 1, 1973, according to Marijuana Moment.\n\nThe clemency order applies to convictions for promoting a detrimental drug in the third degree, which under Hawaii law covers knowingly possessing any amount of marijuana or a Schedule V substance. Green, a physician who won reelection last month, announced the move in a Dec. 24 press release and video after state lawmakers repeatedly stalled on sending a full adult-use legalization bill to his desk.\n\n\"Now the things I'm pardoning them for are not even crimes for the most part anymore, because the law has changed,\" Green said in the video. \"We're talking about lower level like marijuana crimes and so on. But I want people to move on with their lives and be really productive citizens.\"\n\nHawaii decriminalized possession of up to three grams of cannabis in 2020, reducing the penalty to a $130 fine, while maintaining a state medical marijuana program. Green's mass pardon does not legalize adult-use sales, leaving that fight for the 2027 legislative session in Honolulu, but it clears decades of old misdemeanor baggage for thousands of residents.",
+  "link": {
+    "href": "https://www.marijuanamoment.net/hawaii-governor-issues-mass-pardon-for-marijuana-possession-and-other-low-level-drug-convictions-giving-relief-to-more-than-10000-people/",
+    "label": "Marijuana Moment →"
+  },
+  "accentPhrase": "10,000",
+  "image": {
+    "image": "images/articles/hawaii-governor-josh-green-mass-pardon-marijuana-convictions-hero.webp",
+    "og": "images/articles/hawaii-governor-josh-green-mass-pardon-marijuana-convictions-og.jpg",
+    "alt": "Honolulu modernist colonnade and tropical palms at sunset with a blank parchment scroll and brass pen on a koa wood desk.",
+    "caption": "Original AI-generated editorial illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-policy-wooden-gavel.png",
+      "alt": "Editorial gouache illustration of a polished walnut judge's gavel resting on a sound block.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "10K+",
+    "label": "People covered by Hawaii's Dec. 24 blanket pardon",
+    "afterParagraph": 2
+  }
+}

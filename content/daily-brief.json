@@ -1,55 +1,48 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "title": "What You Need to Know Today",
   "intro": "SoCal craft cannabis, holiday culture, home grow and the day's top US cannabis news, in one line each. Sources linked.",
   "items": [
     {
-      "text": "Where California's Cannabis Map Is Growing: Southern California Leads the State's December License Surge",
-      "url": "https://terravaulthq.com/licensees/ca/report/2026-12",
-      "source": "California DCC / TerraVault",
-      "ours": "https://thestonerpost.com/culture/socal-leads-california-december-2026-cannabis-license-growth/",
-      "tag": "Lifestyle & Culture"
+      "text": "California's Wine-Style Cannabis Appellations Open Jan. 12, Putting SoCal Outdoor Craft Farms on the Map",
+      "url": "https://www.cdfa.ca.gov/oars/cap/Submit_Petition.html",
+      "source": "CDFA",
+      "ours": "https://thestonerpost.com/culture/california-cannabis-appellations-program-january-2027-socal-craft/",
+      "tag": "SoCal Craft"
     },
     {
-      "text": "Follow Your Nose, Not the Sticker: Why Aroma Beats THC Percentage at SoCal Dispensaries",
-      "url": "https://www.earth.com/plants/smell-beats-strength-in-predicting-what-cannabis-people-choose/",
-      "source": "Oregon State / CU Boulder",
-      "ours": "https://thestonerpost.com/culture/follow-your-nose-aroma-vs-thc-percentage-socal-dispensaries/",
-      "tag": "Lifestyle & Culture"
+      "text": "How Licensed Delivery Keeps Temecula, Murrieta and South OC Stocked With Legal Craft Flower",
+      "url": "https://cannabis.ca.gov/consumers/whats-legal/",
+      "source": "California DCC",
+      "ours": "https://thestonerpost.com/culture/socal-legal-cannabis-delivery-no-dispensary-cities-craft-flower/",
+      "tag": "SoCal Local"
     },
     {
-      "text": "USDA Delays DEA-Registered Hemp Testing Lab Rule for a Fifth Straight Year",
-      "url": "https://www.marijuanamoment.net/hemp-farmers-can-keep-using-labs-that-arent-dea-registered-for-another-year-usda-says-citing-setbacks-for-cannabis-testing-facilities/",
-      "source": "Marijuana Moment / USDA",
-      "ours": "https://thestonerpost.com/news/2026/12/24/usda-delays-dea-registered-hemp-testing-lab-rule-2027/",
-      "tag": "Federal"
+      "text": "Hawaii Governor Issues Christmas Eve Mass Pardon for Over 10,000 Marijuana and Drug Convictions",
+      "url": "https://www.marijuanamoment.net/hawaii-governor-issues-mass-pardon-for-marijuana-possession-and-other-low-level-drug-convictions-giving-relief-to-more-than-10000-people/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/25/hawaii-governor-josh-green-mass-pardon-marijuana-convictions/",
+      "tag": "State Law"
     },
     {
-      "text": "At Least 20 States Keep Their Own Hemp Laws Alive Despite the Federal THC Ban",
-      "url": "https://themarijuanaherald.com/2026/12/at-least-20-states-are-maintaining-their-own-hemp-laws-despite-federal-thc-ban/",
+      "text": "Hawaii Supreme Court Rules Field Sobriety Tests Can't Establish Marijuana Impairment",
+      "url": "https://themarijuanaherald.com/2026/12/hawaii-supreme-court-rules-field-sobriety-tests-cannot-be-used-to-establish-marijuana-impairment/",
       "source": "The Marijuana Herald",
-      "ours": "https://thestonerpost.com/news/2026/12/24/twenty-states-keep-own-hemp-laws-despite-federal-thc-ban/",
-      "tag": "State"
-    },
-    {
-      "text": "New York's Highest Court Upholds the Right to Appeal Reduced Cannabis Convictions",
-      "url": "https://cannabis.ny.gov/news/new-yorks-highest-court-upholds-right-appeal-cannabis-convictions-under-article-222-penel-law",
-      "source": "NY OCM",
-      "ours": "https://thestonerpost.com/news/2026/12/24/new-york-high-court-upholds-right-appeal-cannabis-convictions/",
+      "ours": "https://thestonerpost.com/news/2026/12/25/hawaii-supreme-court-field-sobriety-tests-marijuana-impairment/",
       "tag": "Courts"
     },
     {
-      "text": "Curing Craft Flower Through SoCal's Dry Winter Air: Holding 60/60 When Santa Ana Winds Hit",
+      "text": "Pheno Hunting Under California's Six-Plant Limit: How Home Growers Find a Keeper Cut Legally",
       "url": "https://cannabis.ca.gov/consumers/whats-legal/",
       "source": "California DCC",
-      "ours": "https://thestonerpost.com/grow/curing-craft-flower-socal-dry-winter-air-santa-ana-winds/",
+      "ours": "https://thestonerpost.com/grow/pheno-hunting-california-six-plant-home-grow-limit/",
       "tag": "Grow"
     },
     {
-      "text": "From Woody Harrelson's 'Brothers' to Ethan Hawke's 'The Lowdown': The Stoniest TV Moments of 2026",
-      "url": "https://theothermagazines.com/film/bongs-joints-and-vapes-oh-my-the-stoniest-tv-moments-of-2026/",
-      "source": "The Other Magazine",
-      "ours": "https://thestonerpost.com/news/2026/12/24/stoniest-tv-streaming-moments-2026-brothers-lowdown-gentlemen/",
+      "text": "Willie Nelson Launches Cannabis-Free 'Willie's Restore' Line Days After the Federal Hemp THC Ban",
+      "url": "https://www.thatericalper.com/2026/12/22/willie-nelson-launches-cannabis-free-willies-restore-line-inspired-by-his-stress-free-philosophy/",
+      "source": "That Eric Alper",
+      "ours": "https://thestonerpost.com/news/2026/12/25/willie-nelson-launches-cannabis-free-willies-restore-line/",
       "tag": "Pop Culture"
     }
   ]

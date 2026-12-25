@@ -1,0 +1,41 @@
+{
+  "slug": "new-york-bill-50-dollar-rewards-reporting-hemp-thc-drinks",
+  "position": 5,
+  "date": "2026-12-25",
+  "category": "State Law",
+  "categoryClass": "state",
+  "source": "Marijuana Moment",
+  "published": "Dec. 24, 2026",
+  "headline": "New York Bill Would Pay Residents $50 to Turn In Stores Selling Hemp THC Drinks",
+  "dek": "Assemblymember John Zaccaro Jr.'s proposal would set aside at least $25,000 from cannabis revenue to reward New Yorkers who send regulators photos of unlicensed hemp beverages.",
+  "stonerLanguage": "A newly filed New York bill would pay residents up to $50 a pop to snap photos of corner stores selling hemp THC drinks and send them to state regulators. It's a snapshot of how messy enforcement has gotten since the federal hemp THC ban kicked in this month.",
+  "body": "New York residents could earn up to $50 for photographing hemp-derived THC beverages on store shelves and reporting the shop to state regulators under a newly filed Assembly bill, according to Marijuana Moment.\n\nSponsored by Assemblymember John Zaccaro Jr. (D), the measure would create the New York State Illegal Cannabis Reward Program inside the Office of Cannabis Management (OCM), backed by at least $25,000 from the state's cannabis revenue fund, enough for 500 payouts. Tipsters would have to submit a photo of the drink, the store location, the date and time, and their own contact information, which regulators would keep confidential from the accused store.\n\nIn a quirky twist of Albany drafting, the bill covers only cannabinoid hemp beverages rather than unlicensed marijuana flower or vape shops more broadly, and payouts are not guaranteed: OCM would first have to verify a violation before forwarding the claim to the state comptroller, subject to appropriations. People could claim one $50 reward per offending store.\n\nThe proposal lands two weeks after the federal hemp THC cap took effect nationwide, leaving states scrambling to police corner-store coolers while licensed cannabis dispensaries complain about unregulated competition. Whether New Yorkers are eager to play $50 beverage bounty hunter for the state comptroller is another question entirely.",
+  "link": {
+    "href": "https://www.marijuanamoment.net/new-yorkers-could-get-50-rewards-for-narcing-on-stores-selling-hemp-thc-drinks-illegally-under-new-bill/",
+    "label": "Marijuana Moment →"
+  },
+  "accentPhrase": "$50",
+  "image": {
+    "image": "images/articles/new-york-bill-50-dollar-rewards-reporting-hemp-thc-drinks-hero.webp",
+    "og": "images/articles/new-york-bill-50-dollar-rewards-reporting-hemp-thc-drinks-og.jpg",
+    "alt": "Corner bodega glass cooler door glowing warm amber at night with unbranded emerald aluminum cans inside and a green paper bill beside a phone on a marble counter.",
+    "caption": "Original AI-generated editorial illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-policy-courthouse-columns.png",
+      "alt": "Editorial gouache illustration of neoclassical marble courthouse pillars and pediment.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "$50",
+    "label": "Proposed NY bounty per store selling hemp THC drinks",
+    "afterParagraph": 2
+  }
+}

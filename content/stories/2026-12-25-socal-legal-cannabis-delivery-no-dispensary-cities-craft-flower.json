@@ -1,0 +1,40 @@
+{
+  "slug": "socal-legal-cannabis-delivery-no-dispensary-cities-craft-flower",
+  "position": 2,
+  "date": "2026-12-25",
+  "category": "Lifestyle & Culture · SoCal Local",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "SoCal Local, Dec. 25, 2026",
+  "headline": "How Licensed Delivery Keeps SoCal's 'No-Dispensary' Cities Stocked With Craft Flower",
+  "dek": "Cities like Temecula, Murrieta and most of South Orange County still ban brick-and-mortar shops, yet California's state delivery rules let licensed operators bring small-batch craft weed straight to the front door.",
+  "body": "Cities like Temecula, Murrieta and much of South Orange County still ban brick-and-mortar dispensaries, yet California's state delivery rules let DCC-licensed retailers deliver legal craft flower directly to private residences.\n\nHere is how SoCal's Type 9 non-storefront delivery networks work, how to verify a C9 or C10 license in seconds, and what to check before ordering on a holiday weekend.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/socal-legal-cannabis-delivery-no-dispensary-cities-craft-flower/",
+    "label": "Read the guide →"
+  },
+  "also": {
+    "href": "https://cannabis.ca.gov/consumers/whats-legal/",
+    "label": "California DCC rules",
+    "prefix": "source:"
+  },
+  "accentPhrase": "No-Dispensary",
+  "image": {
+    "image": "images/articles/socal-legal-cannabis-delivery-no-dispensary-cities-craft-flower-hero.webp",
+    "og": "images/articles/socal-legal-cannabis-delivery-no-dispensary-cities-craft-flower-og.jpg",
+    "alt": "Unmarked dark charcoal delivery van parked on a palm-lined Southern California suburban street at twilight with a plain kraft bag on a porch rail.",
+    "caption": "Original AI-generated editorial illustration by The Stoner Post.",
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-business-delivery-van.png",
+      "alt": "Editorial gouache illustration of a sleek modern matte-black and neon-green electric delivery van.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ]
+}
