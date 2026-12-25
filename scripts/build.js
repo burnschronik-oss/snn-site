@@ -349,12 +349,59 @@ function buildS1Extras(item, prefix) {
   return map;
 }
 
-// "Stoner Language" box (Sean, Dec. 23, 2026): an optional 1-2 sentence plain-English "what this means for you"
-// note that sits right above the first paragraph of a news story.
+// "In Stoner Terms" box (Sean, Dec. 23, 2026; renamed from "Stoner Language" by Sean on Dec. 24, 2026): an optional
+// 1-2 sentence plain-English "what this means for you" note that sits right above the first paragraph of an article.
+// To change the label everywhere (for example back to "Stoner Language"), edit this one line.
+const STONER_TERMS_LABEL = "In Stoner Terms";
+// Required from this date on for every published article with more than 3 prose paragraphs (Sean, Dec. 24, 2026).
+const STONER_TERMS_REQUIRED_FROM = "2026-12-23";
+
 function renderStonerLanguage(story) {
-  if (!story.stonerLanguage) return "";
-  return `<aside class="s1-stoner" aria-label="Stoner Language"><p class="s1-stoner-h">Stoner Language</p><p>${inline(story.stonerLanguage)}</p></aside>
+  if (!story || !story.stonerLanguage) return "";
+  return `<aside class="s1-stoner" aria-label="${esc(STONER_TERMS_LABEL)}"><p class="s1-stoner-h">${esc(STONER_TERMS_LABEL)}</p><p>${inline(story.stonerLanguage)}</p></aside>
       `;
+}
+
+function validateStonerLanguage(item, where) {
+  if (item.stonerLanguage === undefined) return;
+  const sl = str(item, "stonerLanguage", where);
+  if (sl.replace(/\b(Dec|Jan|Feb|Mar|Apr|Aug|Sept|Sep|Oct|Nov|Mr|Mrs|Ms|Dr|Sen|Rep|Gov|St|vs|No)\./g, "$1").split(/(?<=[.!?])\s+/).filter(Boolean).length > 2) fail(`${where}.stonerLanguage must be 1 or 2 sentences`);
+  if (sl.length > 360) fail(`${where}.stonerLanguage must be 360 characters or fewer`);
+}
+
+function proseParagraphCount(item) {
+  if (typeof item.body === "string") return item.body.split(/\n\n+/).filter((part) => part.trim()).length;
+  return Array.isArray(item.body) ? item.body.filter(isProseBlock).length : 0;
+}
+
+// Returns a list of problems (empty when every article passes). A news stub of 3 paragraphs or fewer that links to one of
+// our own culture or grow pieces is covered by that piece, whose "In Stoner Terms" note the stub page shows at the top.
+function stonerTermsProblems({ stories = [], culture = [], grow = [], reviews = [] } = {}) {
+  const problems = [];
+  const pieces = new Map([...culture, ...grow].map((article) => [article.path, article]));
+  const check = (item, where, covered) => {
+    if (!item.date || item.date < STONER_TERMS_REQUIRED_FROM) return;
+    if (proseParagraphCount(item) <= 3) return;
+    if (item.stonerLanguage && String(item.stonerLanguage).trim()) return;
+    if (covered && covered.stonerLanguage && String(covered.stonerLanguage).trim()) return;
+    problems.push(`${where} is dated ${item.date} and runs ${proseParagraphCount(item)} paragraphs, so it needs a stonerLanguage ("${STONER_TERMS_LABEL}") note of 1-2 sentences`);
+  };
+  for (const story of stories) {
+    const own = ownPiecePath(story);
+    check(story, `content/stories/${story.date}-${story.slug}.json`, own ? pieces.get(own) : null);
+  }
+  for (const [folder, list] of [["culture", culture], ["grow", grow], ["reviews", reviews]]) {
+    for (const item of list) {
+      if (item.publish === false) continue;
+      check(item, `content/${folder}/${item.date}-${item.slug}.json`, null);
+    }
+  }
+  return problems;
+}
+
+function checkStonerTerms(content) {
+  const problems = stonerTermsProblems(content);
+  if (problems.length) fail(`"In Stoner Terms" check failed:\n- ${problems.join("\n- ")}`);
 }
 
 function renderS1ArtCredits(item) {
@@ -899,11 +946,7 @@ function validateStoryFile(story, fileName, where) {
   str(story, "body", where);
   link(story.link, `${where}.link`);
   alsoLink(story.also, `${where}.also`);
-  if (story.stonerLanguage !== undefined) {
-    const sl = str(story, "stonerLanguage", where);
-    if (sl.replace(/\b(Dec|Jan|Feb|Mar|Apr|Aug|Sept|Sep|Oct|Nov|Mr|Mrs|Ms|Dr|Sen|Rep|Gov|St|vs|No)\./g, "$1").split(/(?<=[.!?])\s+/).filter(Boolean).length > 2) fail(`${where}.stonerLanguage must be 1 or 2 sentences`);
-    if (sl.length > 360) fail(`${where}.stonerLanguage must be 360 characters or fewer`);
-  }
+  validateStonerLanguage(story, where);
   if (story.clock) validateClock(story.clock, `${where}.clock`);
   if (story.image !== undefined) validateArticleImage(story.image, `${where}.image`);
   validateStyleOneExtras(story, story.headline, String(story.body).split(/\n\n+/).filter((p) => p.trim()).length, where);
@@ -1006,7 +1049,7 @@ function reviewPath(review) {
 }
 
 function validateReview(review, fileName, where) {
-  only(review, ["publish", "title", "dek", "byline", "date", "slug", "section", "column", "category", "reader_review", "tags", "disclosure", "notice_21", "product", "rating", "body", "sources", "photos", "image", "accentPhrase", "inArticleArt", "statCallout", "pullQuote"], where);
+  only(review, ["publish", "title", "dek", "byline", "date", "slug", "section", "column", "category", "reader_review", "tags", "disclosure", "notice_21", "product", "rating", "body", "sources", "photos", "image", "accentPhrase", "inArticleArt", "statCallout", "pullQuote", "stonerLanguage"], where);
   str(review, "title", where);
   str(review, "dek", where);
   str(review, "byline", where);
@@ -1033,6 +1076,7 @@ function validateReview(review, fileName, where) {
   if (review.rating) validateReviewRating(review.rating, `${where}.rating`);
   if (review.photos !== undefined) validateReviewPhotos(review.photos, where);
   if (review.image !== undefined) validateArticleImage(review.image, `${where}.image`);
+  validateStonerLanguage(review, where);
   resolveArtSections(review, where);
   validateStyleOneExtras(review, review.title, review.body.filter(isProseBlock).length, where);
   review.path = reviewPath(review);
@@ -1342,7 +1386,7 @@ function loadColumns(folder, byline, includeDrafts) {
 }
 
 function validateColumn(article, fileName, where, byline, folder) {
-  only(article, ["publish", "title", "dek", "byline", "date", "slug", "category", "categoryClass", "tags", "body", "sources", "image", "accentPhrase", "inArticleArt", "statCallout", "pullQuote"], where);
+  only(article, ["publish", "title", "dek", "byline", "date", "slug", "category", "categoryClass", "tags", "body", "sources", "image", "accentPhrase", "inArticleArt", "statCallout", "pullQuote", "stonerLanguage"], where);
   str(article, "title", where);
   str(article, "dek", where);
   if (article.byline !== byline && !HOUSE_BYLINES.has(article.byline) && article.byline !== "Sean") fail(`${where}.byline must be "${byline}", "${houseByline(article.date)}" or "Sean"`);
@@ -1364,6 +1408,7 @@ function validateColumn(article, fileName, where, byline, folder) {
   if (!Array.isArray(article.sources)) fail(`${where}.sources must be an array`);
   article.sources.forEach((source, index) => validateColumnSource(source, `${where}.sources[${index}]`));
   if (article.image !== undefined) validateArticleImage(article.image, `${where}.image`);
+  validateStonerLanguage(article, where);
   resolveArtSections(article, where);
   validateStyleOneExtras(article, article.title, article.body.filter(isProseBlock).length, where);
   const isDraft = fileName.startsWith("_") || article.publish === false;
@@ -3658,6 +3703,7 @@ function renderReviewArticle(review, prefix) {
     <p class="byline s1-by"><span>${esc(who)}</span><i></i><time datetime="${esc(review.date)}">${esc(formatLong(review.date))}</time></p>
     ${renderMetaRow(wordCount(`${review.title} ${review.dek} ${blocksText(review.body)}`), renderTopicChips(review.path, prefix))}
     <div class="s1-prose">
+    ${renderStonerLanguage(review)}
     <p>${esc(review.disclosure)}</p>
     <p class="strain-law">${esc(review.notice_21 || REVIEW_NOTICE)}</p>
     ${renderFacts(review.product, review.category)}
@@ -3738,6 +3784,7 @@ function renderArticle(article, prefix) {
     ${shareLink(prefix, article.path, article.title)}
     ${renderToc(withIds.toc)}
     <div class="s1-prose">
+    ${renderStonerLanguage(article)}
     ${paragraphs}
     </div>
     ${renderS1ArtCredits(article)}
@@ -4294,7 +4341,7 @@ function renderStoryArticle(story, prefix, all = []) {
     <p class="byline s1-by">By ${esc(storyCardByline(story))} · ${esc(story.published)}${updated}</p>
     ${renderMetaRow(words, renderTopicChips(href, prefix))}
     <div class="article-body s1-prose">
-      ${renderStonerLanguage(story)}${s1Paragraphs(story.body, extras)}
+      ${renderStonerLanguage(story.stonerLanguage ? story : piece)}${s1Paragraphs(story.body, extras)}
       ${piece ? "" : storyLinkHtml(story.link)}
       ${extra}${clock}
     </div>
@@ -6154,6 +6201,25 @@ function selfTest(editions, potw, strain, recipe, culture, grow, stories, review
   const piece = { date: "2026-12-10", slug: "w", path: "/culture/w/", category: "Federal law · Feature", categoryClass: "fed", tags: [] };
   const stub = { date: "2026-12-10", slug: "w", category: "Lifestyle & Culture · Feature", categoryClass: "cult", link: { href: "https://thestonerpost.com/culture/w/" } };
   if (!sectionProblems({ stories: [stub], culture: [piece] }).some((p) => p.includes("make them match"))) fail("self-test: a stub labeled differently from its full piece passed the section check");
+  // "In Stoner Terms" (Sean, Dec. 24, 2026): from Dec. 23, 2026 on, every published article longer than 3 paragraphs needs the note.
+  if (stonerTermsProblems({ stories, culture, grow, reviews }).length) fail("self-test: the real content fails the In Stoner Terms check");
+  {
+    const four = "One paragraph here.\n\nTwo paragraph here.\n\nThree paragraph here.\n\nFour paragraph here.";
+    const longStory = { date: "2026-12-23", slug: "st-long", body: four, link: { href: "https://example.com/" } };
+    if (!stonerTermsProblems({ stories: [longStory] }).length) fail("self-test: a 4-paragraph Dec. 23 story without In Stoner Terms passed");
+    if (stonerTermsProblems({ stories: [{ ...longStory, stonerLanguage: "A plain note for readers." }] }).length) fail("self-test: a 4-paragraph story with In Stoner Terms failed");
+    if (stonerTermsProblems({ stories: [{ ...longStory, date: "2026-12-22" }] }).length) fail("self-test: a Dec. 22 story was held to the In Stoner Terms rule");
+    if (stonerTermsProblems({ stories: [{ ...longStory, body: "One.\n\nTwo.\n\nThree." }] }).length) fail("self-test: a 3-paragraph story was required to carry In Stoner Terms");
+    const longPiece = { date: "2026-12-24", slug: "st-piece", path: "/culture/st-piece/", body: ["a", "b", "c", "d", { type: "h2", html: "Head" }] };
+    if (!stonerTermsProblems({ culture: [longPiece] }).length) fail("self-test: a 4-paragraph culture piece without In Stoner Terms passed");
+    if (!stonerTermsProblems({ grow: [{ ...longPiece, path: "/grow/st-piece/" }] }).length) fail("self-test: a 4-paragraph grow piece without In Stoner Terms passed");
+    if (!stonerTermsProblems({ reviews: [{ ...longPiece, path: "/reviews/x/" }] }).length) fail("self-test: a 4-paragraph review without In Stoner Terms passed");
+    if (stonerTermsProblems({ reviews: [{ ...longPiece, publish: false }] }).length) fail("self-test: an unpublished review draft was held to the In Stoner Terms rule");
+    const stub = { date: "2026-12-24", slug: "st-piece", body: "One.\n\nTwo.", link: { href: "https://thestonerpost.com/culture/st-piece/" } };
+    if (stonerTermsProblems({ stories: [stub], culture: [{ ...longPiece, stonerLanguage: "The full piece explains it." }] }).length) fail("self-test: a stub covered by its full piece failed the In Stoner Terms check");
+    const label = renderStonerLanguage({ stonerLanguage: "A plain note for readers." });
+    if (!label.includes(`>${STONER_TERMS_LABEL}<`) || label.includes("Stoner Language")) fail("self-test: the callout label is not the current In Stoner Terms label");
+  }
   // The fixture is issue 1 (2026-12-02); later editions must not replace it.
   const base = editions.find((e) => e.date === "2026-12-02") || editions[editions.length - 1];
   const copy = JSON.parse(JSON.stringify(base));
@@ -6413,6 +6479,7 @@ async function main() {
   const stories = loadStories();
   const reviews = loadReviews(includeDrafts);
   checkSections({ stories, culture, grow });
+  checkStonerTerms({ stories, culture, grow, reviews });
   if (process.argv.includes("--self-test")) {
     selfTest(editions, potw, strain, recipe, culture, grow, stories, reviews);
     return;
