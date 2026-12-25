@@ -1005,26 +1005,34 @@ body.is-printing-recipe .recipe-photo{display:none !important}
 .hs-kickers .kicker{margin-bottom:14px}
 .hs-badge{display:inline-block;font:800 15px/1 var(--disp);letter-spacing:.14em;text-transform:uppercase;background:var(--lime);color:var(--ink);padding:7px 12px;transform:skewX(-12deg);margin-bottom:14px}
 .hs-slide .lead-x-link{padding-bottom:58px}
-.hs-controls{position:absolute;left:34px;bottom:var(--hs-credit, 56px);z-index:3;display:flex;align-items:center;gap:6px;padding:5px 6px;background:rgba(13,13,18,.72);border:2px solid rgba(255,255,255,.35);border-radius:999px}
-.hs-arrow,.hs-pause{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;border:2px solid #fff;background:transparent;color:#fff;cursor:pointer;padding:0}
-.hs-arrow svg,.hs-pause svg{fill:currentColor}
-.hs-arrow:hover,.hs-pause:hover{background:var(--lime);border-color:var(--lime);color:var(--ink)}
-.hs-arrow:focus-visible,.hs-pause:focus-visible,.hs-dot:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+/* Dec. 24, 2026 (Sean): modern slider controls. Frosted-glass circular arrows with thin chevrons,
+   and a frosted dock of segmented progress pills. The hero photo is always dark under its scrim, so the
+   glass stays dark in both light and dark mode. */
+.hs-controls{position:absolute;left:34px;bottom:var(--hs-credit, 56px);z-index:3;display:flex;align-items:center;gap:10px;padding:0;background:none;border:0}
+.hs-arrow,.hs-pause{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.18);background:rgba(11,13,12,.52);-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);color:#fff;cursor:pointer;padding:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 6px 18px rgba(0,0,0,.38);transition:border-color .28s cubic-bezier(.22,1,.36,1),box-shadow .28s cubic-bezier(.22,1,.36,1),color .28s cubic-bezier(.22,1,.36,1),background-color .28s cubic-bezier(.22,1,.36,1),transform .28s cubic-bezier(.22,1,.36,1)}
+.hs-pause{width:36px;height:36px;color:rgba(255,255,255,.86)}
+.hs-arrow svg{fill:none;stroke:currentColor;transition:transform .28s cubic-bezier(.22,1,.36,1)}
+.hs-pause svg{fill:currentColor}
+.hs-arrow:hover,.hs-pause:hover,.hs-arrow:focus-visible,.hs-pause:focus-visible{border-color:#b6ff3c;color:#b6ff3c;background:rgba(11,13,12,.62);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 0 18px rgba(182,255,60,.32),0 6px 18px rgba(0,0,0,.38)}
+.hs-prev:hover svg,.hs-prev:focus-visible svg{transform:translateX(-2px)}
+.hs-next:hover svg,.hs-next:focus-visible svg{transform:translateX(2px)}
+.hs-arrow:active,.hs-pause:active{transform:scale(.94)}
+.hs-arrow:focus-visible,.hs-pause:focus-visible,.hs-dot:focus-visible{outline:2px solid #b6ff3c;outline-offset:3px}
 .hs-pause .hs-ico-play{display:none}
 .hs-pause[aria-pressed="true"] .hs-ico-pause{display:none}
 .hs-pause[aria-pressed="true"] .hs-ico-play{display:block}
 .hs-pause[hidden]{display:none}
-.hs-dots{display:flex;align-items:center;gap:6px;padding:0 4px}
-.hs-dot{width:11px;height:11px;border-radius:50%;border:2px solid #fff;background:transparent;padding:0;cursor:pointer}
-.hs-dot.is-active{background:var(--lime);border-color:var(--lime)}
+.hs-dots{display:flex;align-items:center;gap:7px;height:36px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(11,13,12,.52);-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 6px 18px rgba(0,0,0,.38)}
+.hs-dot{position:relative;width:10px;height:5px;border-radius:999px;border:0;background:rgba(255,255,255,.42);padding:0;cursor:pointer;transition:width .38s cubic-bezier(.22,1,.36,1),background-color .3s ease,box-shadow .3s ease}
+.hs-dot::before{content:"";position:absolute;inset:-14px -5px}
+.hs-dot:hover{background:rgba(255,255,255,.8)}
+.hs-dot.is-active,.hs-dot.is-active:hover{width:32px;background:#b6ff3c;box-shadow:0 0 12px rgba(182,255,60,.55)}
 .hero-slider [hidden]{display:none !important}
-@media (prefers-reduced-motion:reduce){.hs-slide{transition:none}}
+@media (prefers-reduced-motion:reduce){.hs-slide{transition:none}.hs-arrow,.hs-pause,.hs-arrow svg,.hs-dot{transition:none}.hs-arrow:active,.hs-pause:active{transform:none}.hs-prev:hover svg,.hs-next:hover svg{transform:none}}
 @media (max-width:640px){
-  .hs-controls{left:18px;bottom:var(--hs-credit, 70px);gap:4px;padding:4px 5px}
+  .hs-controls{left:18px;bottom:var(--hs-credit, 70px)}
   .hs-slide .lead-x-link{padding-bottom:52px}
-  .hs-arrow,.hs-pause{width:32px;height:32px}
 }
-
 /* ---- Reader tools (preview, Dec. 11, 2026): skip link, search, crumbs, read time, jump list, keep reading, topics ---- */
 .skip-link{position:absolute;left:12px;top:-60px;z-index:10000;background:var(--lime);color:var(--ink);font:800 16px/1 var(--disp);letter-spacing:.06em;text-transform:uppercase;padding:12px 16px;border:3px solid var(--ink);border-radius:8px;text-decoration:none}
 .skip-link:focus{top:12px;outline:3px solid var(--focus);outline-offset:2px}
@@ -1185,13 +1193,13 @@ body.is-printing-recipe .recipe-photo{display:none !important}
 .column,.column li,.column p,.column a{overflow-wrap:anywhere}
 @media (max-width:800px){
   .mast-logo{display:flex;align-items:center;min-height:44px}
-  .hs-controls{gap:2px;padding:4px 6px}
-  .hs-arrow,.hs-pause{width:44px;height:44px}
-  .hs-dots{gap:0;padding:0}
-  .hs-dot{position:relative;width:24px;height:44px;border:0;background:transparent}
-  .hs-dot::before{content:"";position:absolute;left:50%;top:50%;width:11px;height:11px;margin:-5.5px 0 0 -5.5px;border-radius:50%;border:2px solid #fff;box-sizing:border-box}
-  .hs-dot.is-active{background:transparent}
-  .hs-dot.is-active::before{background:var(--lime);border-color:var(--lime)}
+  .hs-controls{gap:8px}
+  .hs-arrow{width:44px;height:44px}
+  .hs-pause{width:40px;height:40px}
+  .hs-dots{gap:8px;height:40px;padding:0 14px}
+  .hs-dot{width:10px;height:5px}
+  .hs-dot::before{inset:-18px -6px}
+  .hs-dot.is-active{width:32px}
   .notice-close{width:44px;height:44px}
   .house-ad-cta,body:has(.front-hero) .house-ad-cta{display:inline-flex;align-items:center;min-height:44px}
   a.src,.card a.src,.foot a.src,.sitelink a.src{display:inline-flex;align-items:center;min-height:44px}
@@ -1202,10 +1210,8 @@ body.is-printing-recipe .recipe-photo{display:none !important}
   input:not([type=checkbox]):not([type=radio]):not([type=file]),select,textarea{min-height:46px;font-size:16px}
   .check{min-height:44px;display:flex;align-items:center;gap:8px}
 }
-@media (max-width:640px){.hs-arrow,.hs-pause{width:44px;height:44px}}
 @media (max-width:800px){
   footer .follow a{min-width:44px;justify-content:center}
-  .hs-dot{width:28px}
   .src2 a{display:inline-flex;align-items:center;min-height:44px}
 }
 

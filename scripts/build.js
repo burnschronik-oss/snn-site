@@ -2680,9 +2680,9 @@ function renderHeroSlider(stories, lead, prefix) {
       ${items}
       </div>
       <div class="hs-controls" role="group" aria-label="Slide controls">
-        <button type="button" class="hs-arrow hs-prev" aria-label="Previous slide"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M10.5 2.5 5 8l5.5 5.5 1.4-1.4L7.8 8l4.1-4.1z"/></svg></button>
+        <button type="button" class="hs-arrow hs-prev" aria-label="Previous slide"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></button>
         <div class="hs-dots">${dots}</div>
-        <button type="button" class="hs-arrow hs-next" aria-label="Next slide"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="m5.5 2.5 5.5 5.5-5.5 5.5-1.4-1.4L8.2 8 4.1 3.9z"/></svg></button>
+        <button type="button" class="hs-arrow hs-next" aria-label="Next slide"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg></button>
         <button type="button" class="hs-pause" aria-label="Pause automatic slide rotation"><svg class="hs-ico-pause" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M4 2h3v12H4zm5 0h3v12H9z"/></svg><svg class="hs-ico-play" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M4 2l10 6-10 6z"/></svg></button>
       </div>
       <p class="sr hs-live" aria-live="polite"></p>
