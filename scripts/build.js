@@ -2161,17 +2161,16 @@ function renderNav(prefix, { showArchive, currentPath }) {
   MENU_POSTERS.resetClipSeq();
   const sections = [
     ["", "Front"],
+    // Dec. 25, 2026 (Sean): Reviews sits right after Front.
+    ["reviews/", "Reviews"],
     ["news/", "News"],
     // Dec. 17, 2026: the Around the World feature sits right after News, since it is half policy explainer.
     ...(WORLD ? [["around-the-world/", "World"]] : []),
     ["state-laws/", "State Laws"],
-    ["deals/", "Deals"],
-    ["munchies/", "Munchies"],
     ["local-vibe/", "Local Vibe"],
     ["culture/", CULTURE_LIFESTYLE_NAME],
     ["pop-culture/", "Pop Culture"],
     ["grow/", "Grow"],
-    ["reviews/", "Reviews"],
     ["strains/", "Strains"],
     ["recipes/", "Recipes"],
     ["photos/", "Photos"],
@@ -2188,6 +2187,15 @@ function renderNav(prefix, { showArchive, currentPath }) {
     current: false,
     extraAttr: ' rel="noopener" target="_blank"',
   }));
+  // Dec. 25, 2026 (Sean): Deals, then Munchies, go to the very end of the main menu, after Shop.
+  for (const [path, label] of [["deals/", "Deals"], ["munchies/", "Munchies"]]) {
+    links.push(MENU_POSTERS.renderPosterLink({
+      href: esc((prefix || "") + path),
+      label,
+      sectionPath: path,
+      current: navCurrent(path, currentPath),
+    }));
+  }
   const pin = pinnedLive();
   if (pin && pin.header) {
     const href = pinHref(pin, prefix);
