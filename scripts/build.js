@@ -3703,7 +3703,7 @@ function renderSectionHero({ slug, prefix, kicker, kickerSub, titleHtml, titleSm
   return '<section class="wb-hero" aria-labelledby="sec-title">'
     + '<img class="wb-bg" src="' + esc(p + "images/sections/" + slug + "-hero-banner.webp") + '" alt="" width="1600" height="600" fetchpriority="high" decoding="async">'
     + '<div class="wrap wb-hero-in">'
-    + '<div class="wb-lockup"><img class="wb-badge" src="' + esc(p + "images/sections/" + slug + "-badge.svg") + '" alt="" width="72" height="72" decoding="async">'
+    + '<div class="wb-lockup wb-lockup-noseal">'
     + '<p class="wb-kicker">' + esc(kicker) + '<span>' + esc(kickerSub) + '</span></p></div>'
     + '<h1 id="sec-title" class="wb-title' + (titleSmall ? " wb-title-sm" : "") + '">' + titleHtml + '</h1>'
     + '<div class="wb-rule" aria-hidden="true"><i></i><b></b></div>'
@@ -6360,11 +6360,10 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   for (const { slug, dir } of SECTION_SUBPAGE_ASSETS) {
     if (dir === "archive" && editions.length <= 1) continue;
     const bannerRel = "images/sections/" + slug + "-hero-banner.webp";
-    const badgeRel = "images/sections/" + slug + "-badge.svg";
     if (!fs.existsSync(path.join(outDir, bannerRel))) fail(bannerRel + " was not copied into the site");
-    if (!fs.existsSync(path.join(outDir, badgeRel))) fail(badgeRel + " was not copied into the site");
     const text = fs.readFileSync(path.join(outDir, dir, "index.html"), "utf8");
-    if (!text.includes(bannerRel) || !text.includes(badgeRel)) fail("/" + dir + "/ is missing its unified obsidian masthead banner or badge");
+    if (!text.includes(bannerRel)) fail("/" + dir + "/ is missing its unified obsidian masthead banner");
+    if (text.includes('class="wb-badge"')) fail("/" + dir + "/ shows the circular seal, which Sean kept for /reviews/ only");
   }
   for (const { item, file } of withImages) {
     for (const key of ["image", "og"]) {

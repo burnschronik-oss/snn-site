@@ -2135,3 +2135,6 @@ main.wb .wb-sub-body .deal,main.wb .wb-sub-body .vibe-card,main.wb .wb-sub-body 
 main.wb .wb-credit-foot{padding-bottom:16px}
 
 main.wb .wb-card-dek .river-dek{display:inline;margin:0;color:inherit;font:inherit}
+
+/* Section subpages without the circular seal (Sean, Dec. 26, 2026): kicker sits flush-left above the title. */
+.wb-lockup-noseal{gap:0}
