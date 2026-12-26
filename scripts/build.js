@@ -2666,7 +2666,6 @@ function renderHeroSlider(stories, lead, prefix) {
             <span class="lead-x-copy">
               <span class="hs-kickers">${badge}<span class="kicker">${esc(slide.kicker)}</span></span>
               <span class="lead-x-h">${inline(slide.headline)}</span>
-              ${slide.dek ? `<span class="lead-x-dek">${inline(slide.dek)}</span>` : ""}
               <span class="lead-x-by">${slide.by}</span>
             </span>
           </a>

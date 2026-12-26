@@ -1005,6 +1005,19 @@ body.is-printing-recipe .recipe-photo{display:none !important}
 .hs-kickers .kicker{margin-bottom:14px}
 .hs-badge{display:inline-block;font:800 15px/1 var(--disp);letter-spacing:.14em;text-transform:uppercase;background:var(--lime);color:var(--ink);padding:7px 12px;transform:skewX(-12deg);margin-bottom:14px}
 .hs-slide .lead-x-link{padding-bottom:58px}
+/* Dec. 25, 2026 (Sean): slider slides show the title only, no description, and the copy sits at the bottom
+   so the upper part of the hero art stays open. The scrim is clear across the top and only darkens behind the headline. */
+.hs-slide .lead-x-link{justify-content:flex-end}
+.hs-slide .lead-x-link::before{background:linear-gradient(180deg,rgba(13,13,18,0) 0%,rgba(13,13,18,0) 40%,rgba(13,13,18,.28) 56%,rgba(13,13,18,.72) 74%,rgba(13,13,18,.9) 100%)}
+.hs-slide .lead-x-copy{padding-top:0}
+.hs-slide .lead-x-h{font-size:clamp(32px,3vw,42px);line-height:.96;max-width:none;text-wrap:wrap}
+.hs-slide .lead-x-copy{width:100%;box-sizing:border-box}
+@media (max-width:760px){
+  .hs-slide .lead-x-link{min-height:660px}
+  .hs-slide .lead-x-h{font-size:28px;line-height:.98}
+  .hs-slide .hs-kickers .kicker,.hs-slide .hs-badge{margin-bottom:10px}
+  .hs-slide .lead-x-by{margin-top:10px}
+}
 /* Dec. 24, 2026 (Sean): modern slider controls. Frosted-glass circular arrows with thin chevrons,
    and a frosted dock of segmented progress pills. The hero photo is always dark under its scrim, so the
    glass stays dark in both light and dark mode. */
