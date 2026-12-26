@@ -1,0 +1,41 @@
+{
+  "slug": "trump-signs-farm-bill-hemp-rules-drafting-error-technical-fix",
+  "position": 5,
+  "date": "2026-12-26",
+  "category": "Federal Law",
+  "categoryClass": "fed",
+  "source": "Marijuana Moment",
+  "published": "Dec. 23, 2026",
+  "headline": "Trump Signs Farm Bill Overhauling Hemp Rules as Industry Pushes Congress to Fix a Drafting Error",
+  "dek": "The agricultural package passed the Senate 88-9 and eases rules for industrial hemp farmers, but advocates say a backwards drafting mistake now needs a technical correction on Capitol Hill.",
+  "stonerLanguage": "President Trump just signed the new Farm Bill to make life easier for industrial hemp farmers, but Congress accidentally wrote one of the farmer protections backwards. Hemp groups are already lobbying lawmakers for a quick technical fix in 2027.",
+  "body": "President Donald Trump has signed a sweeping Farm Bill into law that revises federal rules for industrial hemp producers, even as hemp industry advocates prepare to lobby Congress for a quick technical fix to an apparent drafting mistake buried in the final text, Marijuana Moment reported.\n\nThe measure reached the president's desk after clearing the Senate by an overwhelming 88-9 vote earlier this week. Supporters of industrial fiber and grain hemp pushed for provisions inside the package meant to trim paperwork and ease federal compliance burdens on licensed farmers who grow non-intoxicating crops.\n\nInstead of celebrating a clean win, industry groups flagged a glaring legislative typo after reviewing the enacted language: a key protection intended for hemp growers was drafted backwards in the statutory text. Trade representatives said they will press congressional agriculture committees for a technical correction bill once the new legislative session gets rolling.\n\nThe Farm Bill headache lands on top of an already chaotic month for hemp operators nationwide. Following Congress's separate federal crackdown on intoxicating hemp-derived THC products and the USDA's decision this week to delay its DEA-registered hemp testing lab mandate through December 2027, farmers and processors are entering the new year juggling conflicting federal timelines and patchwork state rules.",
+  "link": {
+    "href": "https://www.marijuanamoment.net/trump-signs-farm-bill-changing-hemp-crop-rules-as-industry-group-pledges-to-push-congress-for-technical-fix-to-drafting-error/",
+    "label": "Marijuana Moment →"
+  },
+  "accentPhrase": "Drafting Error",
+  "image": {
+    "image": "images/articles/trump-signs-farm-bill-hemp-rules-drafting-error-technical-fix-hero.webp",
+    "og": "images/articles/trump-signs-farm-bill-hemp-rules-drafting-error-technical-fix-og.jpg",
+    "alt": "Rows of green industrial hemp plants growing in a sunny agricultural field.",
+    "caption": "Representative photo: industrial hemp field. Photo by USDAgov, Public domain via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-policy-wax-sealed-bill.png",
+      "alt": "Editorial gouache illustration of a rolled parchment legislative bill sealed with neon-green wax.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "88-9",
+    "label": "Senate vote margin approving the 2026 Farm Bill package",
+    "afterParagraph": 2
+  }
+}

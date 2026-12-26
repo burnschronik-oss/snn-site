@@ -1,0 +1,46 @@
+{
+  "slug": "california-new-cannabis-laws-january-1-2027-coa-testing-labels",
+  "position": 3,
+  "date": "2026-12-26",
+  "category": "State Law",
+  "categoryClass": "state",
+  "source": "California Legislature / LawSignals",
+  "published": "Dec. 26, 2026",
+  "headline": "Four New California Cannabis Laws Take Effect Jan. 1, Including Customer Lab-Report Access and Tobacco-Shop Bans",
+  "dek": "Starting New Year's Day, California dispensaries must show product lab certificates on request under AB 1965, tobacco shops face steep fines for selling cannabinoids under AB 2250, and edibles gain new label warnings.",
+  "stonerLanguage": "Starting January 1, 2027, you can ask any licensed California dispensary to show you the lab test report for any jar or cart on the shelf. At the same time, smoke shops that sell cigarettes are legally banned from stocking cannabinoids, and edible packages must print the national Poison Help hotline.",
+  "body": "California leads the country with four new cannabis statutes taking effect on January 1, 2027, part of a wave of ten state-level cannabis and hemp measures kicking in on New Year's Day, according to bill text from the California Legislature and a December 2026 legislative tracker from LawSignals.\n\nFor everyday dispensary shoppers, the biggest change comes from Assembly Bill 1965 (Chapter 564, authored by Assemblymember LaShae Sharp-Collins). Beginning Jan. 1, licensed California cannabis retailers must provide customers with the official certificate of analysis (COA) for any cannabis product offered for retail sale upon request. The law also authorizes the Department of Cannabis Control to pull off-the-shelf retail products for independent verification testing and subjects licensed testing labs to performance audits aimed at curbing lab shopping and inflated potency numbers.\n\nA second law, Assembly Bill 2250, draws a hard wall between cigarette stores and cannabis. Starting Jan. 1, cigarette and tobacco retailers are prohibited from possessing, storing or selling any cannabis or cannabinoid products at licensed tobacco locations. First offenses carry civil penalties of $1,000 to $2,000 depending on retail value, escalating to $5,000–$10,000 fines and license revocation for repeat violations within five years.\n\nTwo more California bills reshape product packaging. Assembly Bill 2532 requires all edible cannabis products and cannabis beverages to display the toll-free national Poison Help hotline number on labels and inserts beginning Jan. 1, 2027, with multi-serving beverage serving lines and free measuring devices required by July 1, 2027. Assembly Bill 2249 also takes effect Jan. 1, setting up a statewide ban on cartoons, bubble fonts, candy references and child-appealing packaging that becomes operative on Jan. 1, 2028.\n\nOutside California, New Hampshire Senate Bill 624 takes effect Jan. 1, 2027 with a total ban on selling hemp-derived products containing any natural or synthetic THC — including delta-8, delta-9 and THCA, while Alaska Senate Bill 208 launches a new hemp micro-grower category and streamlines approved seed sourcing.",
+  "link": {
+    "href": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1965",
+    "label": "California AB 1965 Bill Text →"
+  },
+  "also": {
+    "href": "https://lawsignals.com/new-laws/2027/cannabis",
+    "label": "LawSignals 2027 Cannabis Tracker",
+    "prefix": "also:"
+  },
+  "accentPhrase": "Jan. 1",
+  "image": {
+    "image": "images/articles/california-new-cannabis-laws-january-1-2027-coa-testing-labels-hero.webp",
+    "og": "images/articles/california-new-cannabis-laws-january-1-2027-coa-testing-labels-og.jpg",
+    "alt": "The California State Capitol building viewed from Capitol Mall in Sacramento.",
+    "caption": "California State Capitol in Sacramento. Photo by Tony Webster, CC BY-SA 2.0 via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-policy-capitol-dome.png",
+      "alt": "Editorial gouache illustration of a classic white neoclassical state capitol dome.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "4",
+    "label": "New California cannabis laws taking effect Jan. 1, 2027",
+    "afterParagraph": 2
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "socal-licensed-cannabis-consumption-lounges-cafes-2027-guide",
+  "position": 2,
+  "date": "2026-12-26",
+  "category": "Lifestyle & Culture · SoCal Local",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Dec. 26, 2026",
+  "headline": "Where Adults 21+ Can Actually Visit a Licensed Cannabis Lounge in Southern California Heading Into 2027",
+  "dek": "Most Southern California cities still ban public smoking, but a growing cluster of licensed lounges from West Hollywood to Palm Springs and National City gives adults legal places to sit down and light up.",
+  "stonerLanguage": "You still cannot spark a joint at a normal bar or park in Southern California, but cities like West Hollywood, Palm Springs, Cathedral City and National City have licensed lounges where adults 21+ can legally consume on-site. Always verify current hours and local food rules before making the drive.",
+  "body": "Public smoking stays illegal on Southern California beaches, parks and sidewalks, leaving licensed on-site lounges as the only legal public hangout for adults 21 and older.\n\nFrom West Hollywood's Santa Monica Boulevard strip to Palm Springs' newly expanded AB 1775 cannabis cafe rules and National City's Sessions by the Bay, here is where Southern California's legal consumption scene stands heading into 2027.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/socal-licensed-cannabis-consumption-lounges-cafes-2027-guide/",
+    "label": "Read the SoCal lounge guide →"
+  },
+  "also": {
+    "href": "https://www.canorml.org/cannabis_consumption_lounges/",
+    "label": "Cal NORML Lounge Directory",
+    "prefix": "source:"
+  },
+  "accentPhrase": "Cannabis Lounge",
+  "image": {
+    "image": "images/articles/socal-licensed-cannabis-consumption-lounges-cafes-2027-guide-hero.webp",
+    "og": "images/articles/socal-licensed-cannabis-consumption-lounges-cafes-2027-guide-og.jpg",
+    "alt": "Palm trees lining Palm Canyon Drive in Palm Springs, California under blue desert skies.",
+    "caption": "Palm Canyon Drive in Palm Springs, home to several licensed cannabis lounges. Photo by Visitor7, CC BY-SA 3.0 via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-socal-vintage-sunglasses.png",
+      "alt": "Editorial gouache illustration of retro tortoiseshell sunglasses with green-tinted lenses.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ]
+}

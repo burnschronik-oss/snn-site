@@ -1,0 +1,92 @@
+{
+  "title": "Where Adults 21+ Can Actually Visit a Licensed Cannabis Lounge in Southern California Heading Into 2027",
+  "dek": "Most Southern California cities still ban public smoking, but a growing cluster of licensed lounges from West Hollywood to Palm Springs and National City gives adults legal places to sit down and light up.",
+  "stonerLanguage": "You still cannot spark a joint at a normal bar or park in Southern California, but cities like West Hollywood, Palm Springs, Cathedral City and National City have licensed lounges where adults 21+ can legally consume on-site. Always verify current hours and local food rules before making the drive.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-26",
+  "slug": "socal-licensed-cannabis-consumption-lounges-cafes-2027-guide",
+  "category": "Lifestyle & Culture · SoCal Local",
+  "categoryClass": "life",
+  "tags": [
+    "socal",
+    "consumption lounges",
+    "west hollywood",
+    "palm springs",
+    "san diego",
+    "ab 1775"
+  ],
+  "accentPhrase": "Cannabis Lounge",
+  "image": {
+    "image": "images/articles/socal-licensed-cannabis-consumption-lounges-cafes-2027-guide-hero.webp",
+    "og": "images/articles/socal-licensed-cannabis-consumption-lounges-cafes-2027-guide-og.jpg",
+    "alt": "Palm trees lining Palm Canyon Drive in Palm Springs, California under blue desert skies.",
+    "caption": "Palm Canyon Drive in Palm Springs, home to several licensed cannabis lounges. Photo by Visitor7, CC BY-SA 3.0 via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-socal-vintage-sunglasses.png",
+      "alt": "Editorial gouache illustration of retro tortoiseshell sunglasses with green-tinted lenses.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-gear-handblown-glass-pipe.png",
+      "alt": "Editorial gouache illustration of an artisan swirled emerald-and-amber hand-blown glass pipe.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "section": 2,
+      "paragraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "21+",
+    "label": "Strict age entry rule at licensed CA cannabis lounges",
+    "afterParagraph": 3
+  },
+  "pullQuote": {
+    "text": "State law opened the door to cannabis cafes, but your zip code still decides whether you get a lounge seat or a parking-lot warning.",
+    "kicker": "The Stoner Post · SoCal Local",
+    "afterParagraph": 4
+  },
+  "body": [
+    "Every time visitors fly into Los Angeles or San Diego, they ask the same question within ten minutes of leaving baggage claim: where are we actually allowed to smoke this? Under California law, public cannabis consumption remains illegal on sidewalks, beaches, parks and restaurant patios, and most hotels enforce strict no-smoking fines.",
+    "That leaves licensed on-site consumption lounges as the only real third place for cannabis outside a private home. While cities like Los Angeles proper have dragged their feet on local lounge permits, a handful of Southern California municipalities have leaned all the way in, creating genuine destination strips tracked by [California NORML's statewide consumption lounge directory](https://www.canorml.org/cannabis_consumption_lounges/).",
+    "Heading into 2027, California's [Assembly Bill 1775](https://www.canorml.org/cannabis_consumption_lounges/) cannabis cafe framework is also pushing desert and coastal cities to let licensed lounges prepare non-infused food and non-alcoholic drinks on site, bringing the experience closer to an actual neighborhood hangout instead of a bare smoking room.",
+    {
+      "type": "h2",
+      "html": "The four Southern California lounge hubs to know",
+      "glance": "West Hollywood, Palm Springs, Cathedral City and National City host the region's most active licensed consumption spaces."
+    },
+    "Instead of scattered one-offs, Southern California's legal lounge map breaks cleanly into four regional clusters. Each requires a valid government ID showing you are 21 or older, and most require you to purchase what you consume on site rather than bringing outside jars.",
+    {
+      "type": "ul",
+      "html": "<li><strong>West Hollywood:</strong> The OG hotspot for LA-area visitors, featuring established rooms including OG Cannabis Cafe on North La Brea Avenue, Pleasure Med on Santa Monica Boulevard and Private Reserve.</li><li><strong>Palm Springs:</strong> Easily the densest desert strip after the Palm Springs City Council unanimously passed an ordinance expanding local rules for AB 1775 cannabis cafes. Cal NORML lists multiple licensed stops including Reefer Madness Dispensary &amp; Lounge, Holland Pharms, Coachella Valley Green Dragon and Emerald &amp; Sage 2.</li><li><strong>Cathedral City &amp; Coachella:</strong> Just minutes down Highway 111 from Palm Springs, Cathedral City hosts The Vault Dispensary Lounge, Atomic Lab Lounge &amp; Cafe and Double Eye Dispensary &amp; Lounge, alongside Coachella Canna Club and Red Falcon Lounge &amp; Cafe in Coachella.</li><li><strong>San Diego County (National City):</strong> Sessions by the Bay at 700 Bay Marina Drive (state DCC retail license C10-0001553-LIC) runs a lounge and cafe calendar with comedy nights and events just south of downtown San Diego.</li>"
+    },
+    {
+      "type": "h2",
+      "html": "What to check before you head out",
+      "glance": "Confirm local reservations, rideshare plans and whether a venue allows flower smoking or concentrates only."
+    },
+    "Not every lounge runs on the same rules. Some spaces allow full flower combustion with table bongs and joints, while others restrict menus to vaporizers, edibles and THC beverages because of local HVAC permits. A few lounges, like Wheelhouse Lounge in Port Hueneme, open primarily for private bookings and ticketed events rather than daily walk-ins.",
+    "Before you drive across county lines, call ahead or check the venue's live calendar for table minimums, ventilation rules and food service hours. Most importantly, treat a cannabis lounge trip exactly like a brewery night: line up a designated driver or rideshare home, because driving impaired in California carries the exact same DUI penalties as alcohol."
+  ],
+  "sources": [
+    {
+      "label": "California NORML, Cannabis Consumption Lounges and Cafes in California",
+      "href": "https://www.canorml.org/cannabis_consumption_lounges/"
+    },
+    {
+      "label": "California Department of Cannabis Control, What's Legal",
+      "href": "https://cannabis.ca.gov/consumers/whats-legal/"
+    },
+    {
+      "label": "Sessions by the Bay Events Calendar",
+      "href": "https://sessionsbythebay.com/events"
+    }
+  ]
+}

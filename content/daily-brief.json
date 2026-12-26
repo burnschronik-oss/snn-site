@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "title": "What You Need to Know Today",
-  "intro": "SoCal craft cannabis, holiday culture, home grow and the day's top US cannabis news, in one line each. Sources linked.",
+  "intro": "SoCal craft rosin, legal lounges, California's Jan. 1 cannabis laws, home grow and pop culture, in one line each. Sources linked.",
   "items": [
     {
-      "text": "California's Wine-Style Cannabis Appellations Open Jan. 12, Putting SoCal Outdoor Craft Farms on the Map",
-      "url": "https://www.cdfa.ca.gov/oars/cap/Submit_Petition.html",
-      "source": "CDFA",
-      "ours": "https://thestonerpost.com/culture/california-cannabis-appellations-program-january-2027-socal-craft/",
+      "text": "California Live Rosin Averages $41.97/g Across 703 Shops as SoCal Craft Hashmakers Pull Ahead",
+      "url": "https://mrrosin.com/california",
+      "source": "Mr. Rosin",
+      "ours": "https://thestonerpost.com/culture/california-solventless-rosin-boom-42-dollar-gram-socal-craft-hash/",
       "tag": "SoCal Craft"
     },
     {
-      "text": "How Licensed Delivery Keeps Temecula, Murrieta and South OC Stocked With Legal Craft Flower",
-      "url": "https://cannabis.ca.gov/consumers/whats-legal/",
-      "source": "California DCC",
-      "ours": "https://thestonerpost.com/culture/socal-legal-cannabis-delivery-no-dispensary-cities-craft-flower/",
+      "text": "Where Adults 21+ Can Actually Visit a Licensed Cannabis Lounge in SoCal Heading Into 2027",
+      "url": "https://www.canorml.org/cannabis_consumption_lounges/",
+      "source": "Cal NORML",
+      "ours": "https://thestonerpost.com/culture/socal-licensed-cannabis-consumption-lounges-cafes-2027-guide/",
       "tag": "SoCal Local"
     },
     {
-      "text": "Hawaii Governor Issues Christmas Eve Mass Pardon for Over 10,000 Marijuana and Drug Convictions",
-      "url": "https://www.marijuanamoment.net/hawaii-governor-issues-mass-pardon-for-marijuana-possession-and-other-low-level-drug-convictions-giving-relief-to-more-than-10000-people/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/25/hawaii-governor-josh-green-mass-pardon-marijuana-convictions/",
+      "text": "Four New California Cannabis Laws Take Effect Jan. 1, Including Customer Lab-Report Access",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1965",
+      "source": "California Legislature",
+      "ours": "https://thestonerpost.com/news/2026/12/26/california-new-cannabis-laws-january-1-2027-coa-testing-labels/",
       "tag": "State Law"
     },
     {
-      "text": "Hawaii Supreme Court Rules Field Sobriety Tests Can't Establish Marijuana Impairment",
-      "url": "https://themarijuanaherald.com/2026/12/hawaii-supreme-court-rules-field-sobriety-tests-cannot-be-used-to-establish-marijuana-impairment/",
-      "source": "The Marijuana Herald",
-      "ours": "https://thestonerpost.com/news/2026/12/25/hawaii-supreme-court-field-sobriety-tests-marijuana-impairment/",
-      "tag": "Courts"
+      "text": "Researchers Are on Pace for a Record 4,300+ Cannabis Scientific Studies in 2026, NORML Says",
+      "url": "https://www.marijuanamoment.net/researchers-are-on-track-to-publish-a-record-number-of-marijuana-studies-this-year-norml-analysis-shows/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/26/record-number-marijuana-scientific-studies-2026-norml-analysis/",
+      "tag": "Science"
     },
     {
-      "text": "Pheno Hunting Under California's Six-Plant Limit: How Home Growers Find a Keeper Cut Legally",
+      "text": "Washing Homegrown Flower for Bubble Hash and Rosin: California's Legal Six-Plant Rules",
       "url": "https://cannabis.ca.gov/consumers/whats-legal/",
       "source": "California DCC",
-      "ours": "https://thestonerpost.com/grow/pheno-hunting-california-six-plant-home-grow-limit/",
+      "ours": "https://thestonerpost.com/grow/washing-homegrown-cannabis-bubble-hash-rosin-california-legal-rules/",
       "tag": "Grow"
     },
     {
-      "text": "Willie Nelson Launches Cannabis-Free 'Willie's Restore' Line Days After the Federal Hemp THC Ban",
-      "url": "https://www.thatericalper.com/2026/12/22/willie-nelson-launches-cannabis-free-willies-restore-line-inspired-by-his-stress-free-philosophy/",
-      "source": "That Eric Alper",
-      "ours": "https://thestonerpost.com/news/2026/12/25/willie-nelson-launches-cannabis-free-willies-restore-line/",
+      "text": "Chevy Chase's Wife Jayni Says the 'SNL' Alum Is 'Greatly Enjoying' His Medical Marijuana",
+      "url": "https://ew.com/chevy-chase-wife-shares-health-update-greatly-enjoying-his-medical-marijuana-12414100",
+      "source": "Entertainment Weekly",
+      "ours": "https://thestonerpost.com/news/2026/12/26/chevy-chase-wife-jayni-says-snl-alum-enjoying-medical-marijuana/",
       "tag": "Pop Culture"
     }
   ]

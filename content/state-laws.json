@@ -3,7 +3,7 @@
   "title": "Where Weed Is Legal: Tap Your State",
   "dek": "Every state's cannabis rules in plain words, plus the states that kept their own hemp rules after the federal THC ban hit on Dec. 11.",
   "byline": "Hunter S. Post",
-  "checked": "2026-12-16",
+  "checked": "2026-12-26",
   "quick": [
     "Adults 21 and over can legally have weed in 24 states and D.C. Another 17 states allow it only as medicine. Eight allow nothing stronger than low-THC or CBD products, and Idaho allows none of the above.",
     "Then there's hemp. Congress rewrote the federal definition of hemp, the ban on most hemp THC products took effect Dec. 11, 2026. A federal judge in Texas refused to pause it on Dec. 10, and that lawsuit is still going. Congress left the states to clean up the mess. At least 11 states have said they'll keep running their own hemp rules. One of them, Indiana, can't agree with itself."
@@ -81,7 +81,7 @@
       "code": "CA",
       "name": "California",
       "status": "adult",
-      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program. Starting Jan. 1, 2027, AB 1965 gives dispensary customers the right to see product lab COAs on request, AB 2250 bans tobacco retailers from selling cannabinoids, and AB 2532 adds Poison Help hotline label rules.",
       "possession": "Up to 28.5 grams of flower and 8 grams of concentrate.",
       "homeGrow": "Up to 6 living plants. Cities and counties can add their own rules.",
       "sources": [
@@ -96,6 +96,10 @@
         {
           "href": "https://www.cannabis.ca.gov/consumers/whats-legal/",
           "label": "California Department of Cannabis Control, What's legal"
+        },
+        {
+          "href": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1965",
+          "label": "California AB 1965 (effective Jan. 1, 2027)"
         }
       ]
     },
@@ -604,7 +608,7 @@
       "name": "New Hampshire",
       "status": "medical",
       "decrim": true,
-      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law.",
+      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law. Starting Jan. 1, 2027, Senate Bill 624 bans selling hemp-derived products containing any natural or synthetic THC.",
       "possession": "Not legal, but decriminalized: up to 3/4 ounce is a civil violation with a $100 fine for adults, per the Marijuana Policy Project.",
       "sources": [
         {
@@ -614,6 +618,10 @@
         {
           "href": "https://www.mpp.org/issues/decriminalization/state-laws-with-alternatives-to-incarceration-for-marijuana-possession/",
           "label": "Marijuana Policy Project, state possession penalty table"
+        },
+        {
+          "href": "https://lawsignals.com/new-laws/2027/cannabis",
+          "label": "New Hampshire SB 624 (effective Jan. 1, 2027, via LawSignals)"
         }
       ]
     },

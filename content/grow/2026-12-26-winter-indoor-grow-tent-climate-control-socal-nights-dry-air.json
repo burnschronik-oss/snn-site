@@ -1,0 +1,83 @@
+{
+  "title": "Winter Indoor Tent Climate Control in SoCal: Balancing Cold Nights and Dry Inland Air",
+  "dek": "Late December brings 40-degree inland nights and bone-dry desert air across Southern California. Here is how legal six-plant indoor growers keep root zones warm and humidity steady.",
+  "stonerLanguage": "SoCal winters are mild by Midwest standards, but 45-degree garage nights and dry Santa Ana air can still stall indoor cannabis plants. Flip your light schedule to run overnight, lift fabric pots off cold concrete and keep a small humidifier on a controller.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-26",
+  "slug": "winter-indoor-grow-tent-climate-control-socal-nights-dry-air",
+  "tags": [
+    "grow",
+    "indoor",
+    "socal",
+    "winter",
+    "climate control",
+    "vpd"
+  ],
+  "accentPhrase": "Winter Indoor",
+  "image": {
+    "image": "images/articles/winter-indoor-grow-tent-climate-control-socal-nights-dry-air-hero.webp",
+    "og": "images/articles/winter-indoor-grow-tent-climate-control-socal-nights-dry-air-og.jpg",
+    "alt": "Healthy green cannabis plants growing indoors under bright grow lights.",
+    "caption": "Representative photo: indoor cannabis cultivation. Photo by Cannabis Pictures, CC BY 2.0 via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-grow-led-grow-light.png",
+      "alt": "Editorial gouache illustration of a suspended aluminum bar-style LED grow light fixture.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-grow-humidity-clone-dome.png",
+      "alt": "Editorial gouache illustration of a clear plastic humidity propagation dome over green seedlings.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "section": 1,
+      "paragraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "68°F",
+    "label": "Ideal minimum root-zone floor for indoor nutrient uptake",
+    "afterParagraph": 3
+  },
+  "pullQuote": {
+    "text": "Running your LED bars at night turns Southern California's cheapest winter power window into free heat for your tent.",
+    "kicker": "The Stoner Post · Grow",
+    "afterParagraph": 5
+  },
+  "body": [
+    "Most Southern California indoor growers spend August fighting heat waves and running portable air conditioners until the electric bill looks like a car payment. Then late December rolls in, night lows in Temecula, Murrieta and the Inland Empire dip into the low 40s, and suddenly the exact same grow tent stalls out with purple stems, slow drinking and crispy leaf edges.",
+    "Operating legally under [California's six-plant private home cultivation limit](https://cannabis.ca.gov/consumers/whats-legal/) means most home gardens live in a spare bedroom, closet or locked garage rather than a commercial climate-controlled warehouse. In winter, those spaces swing sharply between warm sunny afternoons and chilly nights, especially when dry offshore winds pull indoor relative humidity below 30 percent.",
+    "Fixing winter tent swings rarely requires buying expensive HVAC gear. A few smart scheduling tweaks and cheap insulation moves keep your canopy cruising right through January.",
+    {
+      "type": "h2",
+      "html": "Run your lights at night and lift pots off concrete",
+      "glance": "Switching lights-on to 7 p.m.–7 a.m. flattens temperature swings and pairs with off-peak SoCal utility rates."
+    },
+    "The single easiest winter upgrade costs zero dollars: schedule your grow lights to run overnight. On a 12/12 flowering cycle, turning LEDs on from 7:00 p.m. to 7:00 a.m. uses your fixture's natural heat during the coldest hours of the night, then lets the tent rest in darkness during the mild SoCal afternoon. Bonus: Southern California Edison and SDG&E time-of-use plans charge significantly less outside the 4:00 p.m. to 9:00 p.m. peak window.",
+    "If your tent sits in a locked garage, never place fabric pots or plastic saucers directly on a bare concrete slab. Concrete acts like a giant ice pack in December, chilling root zones below 60 degrees Fahrenheit and locking out phosphorus and magnesium even when the canopy air thermometer reads 74 degrees. Slip a $15 sheet of rigid foam insulation board or a slotted plastic pallet underneath your tent floor to break the cold bridge.",
+    {
+      "type": "h2",
+      "html": "Taming dry Santa Ana air without causing bud rot",
+      "glance": "Aim for 55–65% RH in veg and 45–50% RH in late flower, adjusting exhaust fan speed down when inland air dries out."
+    },
+    "Inland SoCal winter air can drop below 20 percent relative humidity overnight, forcing young vegetative plants to transpire faster than their roots can drink. Dial your inline exhaust fan down to a low steady rumble instead of blasting warm, humid air out the window at full speed, and pair a clean ultrasonic humidifier filled with distilled or RO water to a basic digital hygrometer controller.",
+    "Once your plants enter mid-to-late flower, ease humidity back toward 45 to 50 percent and keep oscillating clip fans moving gently above and below the canopy so cold lights-off drops never trigger overnight dew point spikes inside dense colas. Running a dialed-in winter tent in SoCal right now? Share your setup and harvest progress on our [Submit Your Grow page](/grow/#submit-your-grow)."
+  ],
+  "sources": [
+    {
+      "label": "California Department of Cannabis Control, What's Legal (Home Cultivation)",
+      "href": "https://cannabis.ca.gov/consumers/whats-legal/"
+    },
+    {
+      "label": "University of California Integrated Pest Management (UC IPM) Resources",
+      "href": "https://ipm.ucanr.edu/"
+    }
+  ]
+}

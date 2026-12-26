@@ -1,0 +1,47 @@
+{
+  "slug": "california-solventless-rosin-boom-42-dollar-gram-socal-craft-hash",
+  "lead": true,
+  "position": 1,
+  "date": "2026-12-26",
+  "category": "Lifestyle & Culture · Craft Cannabis",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Dec. 26, 2026",
+  "headline": "California Live Rosin Averages $41.97 a Gram Across 703 Dispensaries as SoCal Craft Hashmakers Pull Ahead",
+  "dek": "Fresh December pricing data shows solventless live rosin in California running nearly $15 below the national average, while Type 6 mechanical extraction rules give small-batch SoCal hashmakers a cleaner lane.",
+  "stonerLanguage": "Live rosin in California now averages about $42 a gram across more than 700 licensed shops, nearly $15 cheaper than the national average. Because solventless hash needs only ice water, heat and pressure instead of a butane blast booth, small SoCal craft makers can compete head to head with giant extract labs.",
+  "body": "Live rosin in California now averages $41.97 per gram across 12,942 tracked products at 703 licensed dispensaries, according to December 26 market data from Mr. Rosin, making California the seventh-cheapest rosin market in the country and nearly $15 below the $56.71 national average.\n\nBecause California DCC Type 6 rules allow ice-water and mechanical rosin pressing without volatile hydrocarbon blast booths, small-batch Southern California craft hashmakers and growers have turned dispensary fridges into the most competitive corner of the state's legal weed market.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/california-solventless-rosin-boom-42-dollar-gram-socal-craft-hash/",
+    "label": "Read the full feature →"
+  },
+  "also": {
+    "href": "https://mrrosin.com/california",
+    "label": "Mr. Rosin California Price Tracker",
+    "prefix": "data:"
+  },
+  "accentPhrase": "$41.97 a Gram",
+  "image": {
+    "image": "images/articles/california-solventless-rosin-boom-42-dollar-gram-socal-craft-hash-hero.webp",
+    "og": "images/articles/california-solventless-rosin-boom-42-dollar-gram-socal-craft-hash-og.jpg",
+    "alt": "Close-up of pressed cannabis hashish resin blocks resting on a clean surface.",
+    "caption": "Representative photo: pressed cannabis hashish resin. Public domain via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-gear-compact-dab-rig.png",
+      "alt": "Editorial gouache illustration of a minimalist clear borosilicate glass concentrate rig with green accents.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "$42",
+    "label": "Avg. California live rosin price/gram across 703 shops",
+    "afterParagraph": 2
+  }
+}

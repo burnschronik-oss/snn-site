@@ -40,3 +40,6 @@ Drafted Dec. 4, 2026. Every idea is a lead, not a fact: re-verify each claim aga
 
 ## Used (Dec. 21)
 - Dec. 21: Southern California's licensed cultivation, indoor vs. outdoor by county (Lifestyle & Culture · Craft Cannabis feature, the lead; byline Hunter S. Post). Primary: DCC cultivation license types, DCC cultivation license fees, DCC public license data pulled Dec. 21, 2026 (data refreshed Dec. 20): 4,328 active cultivation licenses statewide; eight SoCal counties 1,214; SoCal indoor 503 (480 in LA, San Bernardino, Riverside), outdoor 476 (423 in Santa Barbara); Adelanto 97. Not from the idea list. Follow-up: city-level counts for Los Angeles specialty indoor; compare after appellations petitions open Jan. 12, 2027.
+
+## Used (Dec. 26)
+- Dec. 26: California's solventless rosin boom ($41.97/g average across 703 licensed California dispensaries and 12,942 SKUs per Mr. Rosin Dec. 26 data; California DCC Type 6 mechanical vs. Type 7 volatile manufacturing license rules under 4 CCR § 17006; SoCal craft hash scene). Lifestyle & Culture · Craft Cannabis feature, the lead; byline Hunter S. Post. No opinion piece (no new X bookmarks since Dec. 14).

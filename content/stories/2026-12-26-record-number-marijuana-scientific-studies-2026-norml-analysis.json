@@ -1,0 +1,41 @@
+{
+  "slug": "record-number-marijuana-scientific-studies-2026-norml-analysis",
+  "position": 4,
+  "date": "2026-12-26",
+  "category": "Science",
+  "categoryClass": "sci",
+  "source": "Marijuana Moment",
+  "published": "Dec. 25, 2026",
+  "headline": "Researchers Are on Track to Publish a Record Number of Cannabis Studies in 2026, NORML Analysis Shows",
+  "dek": "Scientists worldwide have published more than 4,300 cannabis-specific papers so far in 2026, marking the sixth consecutive year above 4,000 peer-reviewed studies.",
+  "stonerLanguage": "Scientists have already published more than 4,300 cannabis studies in 2026, putting this year on pace to break the all-time annual record. That makes it harder for anti-weed lawmakers to keep claiming there is not enough research on the plant.",
+  "body": "Scientists around the globe have published more than 4,300 cannabis-specific peer-reviewed papers so far in 2026, putting the year on track to set an all-time annual record for marijuana research, according to a December 25 analysis by NORML reported by Marijuana Moment.\n\nThis marks the sixth consecutive year in which international researchers have topped 4,000 published cannabis papers. If final late-December indexing holds, 2026 will surpass the previous single-year high set in 2022, when researchers also cleared the 4,300-paper mark.\n\n\"Despite the perception that marijuana has yet to be subject to adequate scientific scrutiny, scientists' interest in studying cannabis has increased exponentially in recent years, as has our understanding of the plant, its active constituents, their mechanisms of action, and their effects on both the user and upon society,\" NORML Deputy Director Paul Armentano said in the report.\n\nArmentano urged federal and state lawmakers to move past outdated talking points about what science supposedly does not know about cannabis and base policy decisions on the growing clinical and public-health literature. The research boom arrives at the end of a turbulent year for US cannabis science, following the federal government's move of medical marijuana to Schedule III in April 2026, a shift researchers expect will further ease university study bottlenecks in 2027.",
+  "link": {
+    "href": "https://www.marijuanamoment.net/researchers-are-on-track-to-publish-a-record-number-of-marijuana-studies-this-year-norml-analysis-shows/",
+    "label": "Marijuana Moment →"
+  },
+  "accentPhrase": "Record Number",
+  "image": {
+    "image": "images/articles/record-number-marijuana-scientific-studies-2026-norml-analysis-hero.webp",
+    "og": "images/articles/record-number-marijuana-scientific-studies-2026-norml-analysis-og.jpg",
+    "alt": "A laboratory technician working with scientific glassware and testing equipment.",
+    "caption": "Representative photo: laboratory researcher at work. Photo by Dan McCoy, Public domain (U.S. National Archives) via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-science-brass-microscope.png",
+      "alt": "Editorial gouache illustration of a black-and-brass compound laboratory microscope.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "4.3K",
+    "label": "Cannabis studies published worldwide so far in 2026",
+    "afterParagraph": 2
+  }
+}

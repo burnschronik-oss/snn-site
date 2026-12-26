@@ -1,9 +1,25 @@
 {
   "intro": "Concerts, music nights, cannabis events, theater, holiday and culture events across SoCal. We refresh the list every week. Each event is confirmed on the venue's or organizer's own page. Past events drop off automatically.",
-  "checked": "checked Dec. 25, 2026",
-  "updated": "2026-12-25",
+  "checked": "checked Dec. 26, 2026",
+  "updated": "2026-12-26",
   "empty": "New events are coming soon. Organizers can send tips to tips@thestonerpost.com.",
   "items": [
+    {
+      "name": "710 Labs Concentrate Deal Day at Cake House Point Loma",
+      "kind": "Cannabis · Brand Pop-Up",
+      "category": "cannabis",
+      "start": "2027-01-06",
+      "when": "Wed., Jan. 6, 2027, 3–5 p.m.",
+      "venue": "The Cake House Point Loma",
+      "city": "San Diego",
+      "area": "San Diego",
+      "hook": "710 Labs hosts an afternoon concentrate pop-up with 30% off listed concentrates during the two-hour window at Cake House Point Loma, per 710 Labs' events calendar. Adults 21+ with valid ID.",
+      "link": {
+        "href": "https://710labs.com/events",
+        "label": "710 Labs events calendar →"
+      },
+      "checked": "2026-12-26"
+    },
     {
       "name": "Highly Funny Comedy Night",
       "kind": "Cannabis lounge · Comedy",
@@ -165,22 +181,6 @@
       "link": {
         "href": "https://www.pechanga.com/entertain/pechanga-pow-wow",
         "label": "Pechanga event page →"
-      },
-      "checked": "2026-12-24"
-    },
-    {
-      "name": "Christmas Market OC at Old World Village",
-      "kind": "Holiday market · All ages",
-      "start": "2026-11-15",
-      "end": "2027-01-03",
-      "when": "Open daily through Sun., Jan. 3, 2027 (Mon–Thu 9 a.m.–9 p.m. this week; 'Christmas with Elvis' Wed. 5–8 p.m.)",
-      "venue": "Old World Village, 7561 Center Ave.",
-      "city": "Huntington Beach",
-      "area": "Orange County",
-      "hook": "Free-entry German-style holiday market with a bakery, deli, live entertainment and village train rides through Jan. 3, per the organizers. All ages; not a cannabis event.",
-      "link": {
-        "href": "https://www.christmasmarketoc.com/",
-        "label": "Christmas Market OC →"
       },
       "checked": "2026-12-24"
     },

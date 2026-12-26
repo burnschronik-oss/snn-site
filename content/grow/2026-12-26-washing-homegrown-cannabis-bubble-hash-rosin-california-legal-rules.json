@@ -1,0 +1,87 @@
+{
+  "title": "Washing Homegrown Flower for Bubble Hash and Rosin: What Legal California Home Growers Need to Know",
+  "dek": "California lets adults 21+ make non-volatile mechanical hash from their legal six-plant home harvest, as long as ice water and heat plates never cross into illegal hydrocarbon solvents.",
+  "stonerLanguage": "California home growers can legally turn their six-plant harvest into ice-water bubble hash or rosin at home because those methods use zero flammable solvents. Never touch butane or propane at home, which stays strictly illegal and dangerous.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-26",
+  "slug": "washing-homegrown-cannabis-bubble-hash-rosin-california-legal-rules",
+  "tags": [
+    "grow",
+    "bubble hash",
+    "rosin",
+    "solventless",
+    "california",
+    "home grow"
+  ],
+  "accentPhrase": "Bubble Hash",
+  "image": {
+    "image": "images/articles/washing-homegrown-cannabis-bubble-hash-rosin-california-legal-rules-hero.webp",
+    "og": "images/articles/washing-homegrown-cannabis-bubble-hash-rosin-california-legal-rules-og.jpg",
+    "alt": "Close-up of cured resinous cannabis flower covered in mature trichomes.",
+    "caption": "Representative photo: resinous cannabis flower. Photo by Anargratos, CC BY-SA 4.0 via Wikimedia Commons.",
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-grow-copper-watering-can.png",
+      "alt": "Editorial gouache illustration of a gleaming long-spout copper watering can.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-gear-quartz-banger.png",
+      "alt": "Editorial gouache illustration of a clean bevel-top clear quartz banger nail.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "section": 1,
+      "paragraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "0",
+    "label": "Flammable solvents allowed in CA home extraction",
+    "afterParagraph": 3
+  },
+  "pullQuote": {
+    "text": "Cold water separates ripe trichome heads gently; brute force just shreds green leaf into your hash bags.",
+    "kicker": "The Stoner Post · Grow",
+    "afterParagraph": 5
+  },
+  "body": [
+    "Every California home grower eventually ends up with a harvest problem that sounds great until trim jail hits: a freezer full of airy lower buds and sugar-coated trim that takes hours to manicure by hand. Turning that extra material into ice-water bubble hash or home-pressed flower rosin is one of the cleanest ways to turn a legal six-plant run into craft-grade stash.",
+    "Before you buy a set of micron mesh bags or a tabletop press, know the exact California legal line. Under [California's adult-use cannabis law](https://cannabis.ca.gov/consumers/whats-legal/) (Health and Safety Code Section 11362.1), adults 21 and older may grow up to six living plants per residence in a locked space out of public view and process their harvest using non-volatile, mechanical methods like dry sifting, ice-water washing and heated rosin pressing. Using volatile solvents like butane, propane or hexane to make hash oil at home is strictly illegal in California and carries felony chemical-extraction penalties.",
+    "Also keep possession rules in mind if you ever leave the house: while California lets adults keep the harvest from their six home plants securely at their private residence, the legal public carry limit for concentrated cannabis stays capped at 8 grams.",
+    {
+      "type": "h2",
+      "html": "Fresh-frozen vs. cured material for home washes",
+      "glance": "Fresh-frozen buds preserve bright live-resin terpenes, while properly dried trim is easier for first-time washers to handle."
+    },
+    "Commercial hashmakers love fresh-frozen harvests — bucking fan leaves off wet buds at chop day and sealing the flowers straight into a deep freezer, because it locks in bright volatile terpenes that evaporate during a normal dry. At home, fresh-frozen works best if you wash in a chilly room (under 55 degrees Fahrenheit, which is easy in a SoCal garage on a December morning) and use plenty of clean ice so the water stays hovering right around 33 degrees.",
+    "If it is your first wash, starting with dried, cured lower buds and sugar trim is far more forgiving. Dried trichome heads detach easily without clumping, give slightly higher visible returns and dry cleanly on parchment-lined cardboard inside a cool dark room or wine fridge without needing a $2,500 freeze dryer.",
+    {
+      "type": "h2",
+      "html": "Three simple habits that keep home hash clean",
+      "glance": "Pre-soak material gently, keep agitation smooth instead of violent, and collect your 73-to-120 micron bags separately."
+    },
+    "Great home bubble hash comes down to temperature and patience. Let dry material rehydrate in ice-cold water for 15 to 20 minutes before stirring so brittle leaves soften instead of shattering into green dust. Stir gently with a clean wooden paddle rather than blasting a paint mixer on high speed, and pull your 73-micron, 90-micron and 120-micron bags separately so you can keep the cleanest melt apart from food-grade 25-micron and 160-micron resin.",
+    "Whether you smoke your dry hash straight on top of a bowl or press it through a 37-micron rosin bag at 160 to 180 degrees Fahrenheit, keep detailed notes on which cultivars wash well in your garden. Have a killer legal California home harvest or hash run you want to show off? Drop your photos and garden notes on our [Submit Your Grow page](/grow/#submit-your-grow)."
+  ],
+  "sources": [
+    {
+      "label": "California Department of Cannabis Control, What's Legal (Home Cultivation)",
+      "href": "https://cannabis.ca.gov/consumers/whats-legal/"
+    },
+    {
+      "label": "California Health and Safety Code Section 11362.1",
+      "href": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=11362.1.&lawCode=HSC"
+    },
+    {
+      "label": "University of California Agriculture and Natural Resources, Cannabis Resources",
+      "href": "https://ucanr.edu/"
+    }
+  ]
+}
