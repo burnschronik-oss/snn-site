@@ -2160,7 +2160,7 @@ function navCurrent(path, canonicalPath) {
 function renderNav(prefix, { showArchive, currentPath }) {
   MENU_POSTERS.resetClipSeq();
   const sections = [
-    ["", "Front"],
+    ["", "Home"], // Dec. 25, 2026 (Sean): the homepage menu item is "Home", not "Front".
     // Dec. 25, 2026 (Sean): Reviews sits right after Front.
     ["reviews/", "Reviews"],
     ["news/", "News"],

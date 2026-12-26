@@ -150,19 +150,15 @@ function homegrow(main, shade, line, leaf, pot) {
 }
 
 function front(main, shade) {
+  // Dec. 25, 2026 (Sean): house icon for the Home menu tile, same flat geometric style as the other motifs.
+  // Drawn inside the tile's visible crop (about y 14-50 of the motif) so the roof and chimney are not cut off.
   const s = [];
-  s.push(`<path d="M8,4 L50,4 L56,10 L56,60 L8,60 Z" fill="${main}"/>`);
-  s.push(`<path d="M50,4 L50,10 L56,10 Z" fill="${shade}"/>`);
-  s.push(`<path d="M8,60 L56,60 L52,63 L4,63 Z" fill="${shade}" opacity=".55"/>`);
-  s.push(`<rect x="12" y="8.5" width="34" height="6" fill="${shade}"/>`);
-  s.push(`<rect x="12" y="16.5" width="40" height="1.2" fill="${shade}" opacity=".8"/>`);
-  s.push(`<rect x="12" y="20" width="25" height="4" fill="${shade}"/>`);
-  s.push(`<rect x="12" y="25.5" width="19" height="4" fill="${shade}"/>`);
-  s.push(`<rect x="40" y="20" width="12" height="9.5" fill="${shade}" opacity=".75"/>`);
-  for (const y of [33, 37, 41, 45, 49, 53]) {
-    s.push(`<rect x="12" y="${y}" width="17" height="1.8" fill="${shade}" opacity=".85"/>`);
-    s.push(`<rect x="33" y="${y}" width="19" height="1.8" fill="${shade}" opacity=".85"/>`);
-  }
+  s.push(`<rect x="42.5" y="16" width="6.5" height="12" fill="${main}"/>`);
+  s.push(`<path d="M32,13.5 L58,32 L53.2,32 L32,17.6 L10.8,32 L6,32 Z" fill="${main}"/>`);
+  s.push(`<path d="M13,30.5 L51,30.5 L51,50.5 L13,50.5 Z" fill="${main}"/>`);
+  s.push(`<rect x="17.5" y="34.5" width="8" height="7.5" rx="0.8" fill="${shade}" opacity=".85"/>`);
+  s.push(`<rect x="38.5" y="34.5" width="8" height="7.5" rx="0.8" fill="${shade}" opacity=".85"/>`);
+  s.push(`<path d="M28.2,50.5 L28.2,43.2 C28.2,41 29.9,39.6 32,39.6 C34.1,39.6 35.8,41 35.8,43.2 L35.8,50.5 Z" fill="${shade}" opacity=".9"/>`);
   return g(s);
 }
 
