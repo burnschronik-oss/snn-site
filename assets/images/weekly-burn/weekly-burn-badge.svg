@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="wbTitle">
+  <title id="wbTitle">The Weekly Burn seal</title>
+  <defs>
+    <!-- top arc, left to right over the top -->
+    <path id="wbTop" d="M 256,256 m -176,0 a 176,176 0 1,1 352,0" fill="none"/>
+    <!-- bottom arc, left to right under the bottom, upright letters -->
+    <path id="wbBot" d="M 42,256 A 214,214 0 0,0 470,256" fill="none"/>
+    <radialGradient id="wbCore" cx="50%" cy="38%" r="70%">
+      <stop offset="0" stop-color="#1c2129"/>
+      <stop offset="1" stop-color="#0d0d12"/>
+    </radialGradient>
+    <linearGradient id="wbFlame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8ff7a"/>
+      <stop offset="0.55" stop-color="#b6ff3c"/>
+      <stop offset="1" stop-color="#7fd61a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- outer hairline so the seal keeps an edge on light paper -->
+  <circle cx="256" cy="256" r="250" fill="#0d0d12"/>
+  <!-- neon lime ring band -->
+  <circle cx="256" cy="256" r="244" fill="#b6ff3c"/>
+  <!-- obsidian core -->
+  <circle cx="256" cy="256" r="150" fill="url(#wbCore)"/>
+  <circle cx="256" cy="256" r="150" fill="none" stroke="#0d0d12" stroke-width="6"/>
+  <circle cx="256" cy="256" r="140" fill="none" stroke="#b6ff3c" stroke-width="2.5" opacity=".55"/>
+
+  <!-- ring typography, obsidian ink on lime -->
+  <text font-family="Barlow Condensed" font-weight="800" font-size="62" letter-spacing="7" fill="#0d0d12">
+    <textPath xlink:href="#wbTop" href="#wbTop" startOffset="50%" text-anchor="middle">THE WEEKLY BURN</textPath>
+  </text>
+  <text font-family="Barlow Condensed" font-weight="800" font-size="50" letter-spacing="8" fill="#0d0d12">
+    <textPath xlink:href="#wbBot" href="#wbBot" startOffset="50%" text-anchor="middle">21+ &#183; FIRST-HAND</textPath>
+  </text>
+  <!-- side dots separating the two arcs -->
+  <circle cx="62" cy="256" r="8" fill="#0d0d12"/>
+  <circle cx="450" cy="256" r="8" fill="#0d0d12"/>
+
+  <!-- flame mark -->
+  <g transform="translate(256 214)">
+    <path d="M6,-92 C14,-52 50,-40 58,-2 C66,34 44,70 4,78 C-40,86 -70,56 -66,18 C-63,-8 -44,-22 -36,-46 C-30,-30 -22,-22 -12,-18 C-20,-44 -8,-68 6,-92 Z" fill="url(#wbFlame)"/>
+    <!-- inner ember tongue -->
+    <path d="M4,-30 C10,-8 28,-2 28,20 C28,42 14,56 -2,56 C-20,56 -32,42 -30,24 C-28,10 -18,4 -14,-8 C-10,0 -4,2 0,-2 C-4,-12 -2,-22 4,-30 Z" fill="#0d0d12" opacity=".88"/>
+    <path d="M2,-6 C6,6 14,10 14,22 C14,34 6,42 -2,42 C-11,42 -17,34 -16,24 C-15,16 -8,12 -6,4 C-4,8 -1,8 0,4 C-1,-1 0,-4 2,-6 Z" fill="#ffc61a"/>
+  </g>
+  <!-- WB monogram -->
+  <text x="256" y="372" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="74" letter-spacing="6" fill="#f3f0e6">WB</text>
+</svg>

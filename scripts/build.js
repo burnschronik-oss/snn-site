@@ -3634,30 +3634,110 @@ function renderReviewForm() {
   </section>`;
 }
 
+// The Weekly Burn /reviews/ landing redesign (Art Director spec, approved by Sean Dec. 25, 2026).
+function wbOverall(review) {
+  const v = review.rating ? review.rating.overall : undefined;
+  if (v === null || v === undefined || v === "") return null;
+  const n = Number(v);
+  return Number.isFinite(n) ? n : null;
+}
+
+function wbScoreText(n) {
+  return n.toFixed(2);
+}
+
+function wbThumb(review, prefix, eager) {
+  let html = review.image ? renderThumb(review.image, prefix) : renderThumbPlaceholder(prefix);
+  if (eager) html = html.replace(' loading="lazy"', ' loading="eager"');
+  return html;
+}
+
+function wbMeter(n) {
+  const segs = [0, 1, 2, 3, 4].map((i) => {
+    const v = Math.max(0, Math.min(1, n - i));
+    return `<i><u style="width:${Math.round(v * 100)}%"></u></i>`;
+  }).join("");
+  return `<div class="wb-meter" aria-hidden="true">${segs}<em>${wbScoreText(n)} / 5</em></div>`;
+}
+
 function renderReviewsIndex(reviews, prefix) {
-  const list = reviews.length
-    ? reviews.map((review) => {
-      const score = review.rating && review.rating.overall !== null && review.rating.overall !== undefined && review.rating.overall !== ""
-        ? `<span class="when">${esc(String(review.rating.overall))}/5</span>`
-        : "";
-      const who = review.reader_review ? "Reader review" : "Sean";
-      const text = `<span class="cat life">${esc(REVIEW_CATEGORY_LABEL[review.category] || review.category)}</span><strong>${esc(review.title)}</strong><span class="river-dek">${esc(review.dek)}</span><span class="when">${esc(who)} · <time datetime="${esc(review.date)}">${esc(formatLong(review.date))}</time> ${score}</span>`;
-      const href = esc((prefix || "") + review.path.replace(/^\//, ""));
-      const thumb = review.image ? renderThumb(review.image, prefix) : renderThumbPlaceholder(prefix);
-      return `<a class="river-item has-thumb" href="${href}">${thumb}<span class="river-text">${text}</span></a>`;
-    }).join("\n")
-    : `<p class="empty-col">Nothing filed in The Weekly Burn yet. The first review lands when Sean signs off.</p>`;
-  return `<main id="top" class="wrap">
-    <section class="sec" id="reviews">
-      <p class="week">The Weekly Burn · 21+</p>
-      <div class="sec-h"><h2>The Weekly Burn</h2><p>Weekly first-hand reviews by Sean, our Publisher &amp; Editor.</p></div>
-      <p>Brands, strains, and home-grow plants. Readers and brands can send something in. We do not promise a review or a score. We don't sell cannabis. This is not medical advice.</p>
-      <p class="strain-law">Purchased by The Stoner Post or legally grown. Disclosure every time. Licensed California retail only when a shop is involved. Sean has the final say. ${esc(REVIEW_NOTICE)}</p>
+  const p = prefix || "";
+  const hrefOf = (review) => esc(p + review.path.replace(/^\//, ""));
+  const catOf = (review) => esc(REVIEW_CATEGORY_LABEL[review.category] || review.category);
+  const whoOf = (review) => (review.reader_review ? "Reader review" : "Sean");
+
+  const hero = `<section class="wb-hero" aria-labelledby="wb-title">
+    <img class="wb-bg" src="${esc(p + "images/weekly-burn/weekly-burn-hero-banner.webp")}" alt="" width="1600" height="600" fetchpriority="high" decoding="async">
+    <div class="wrap wb-hero-in">
+      <div class="wb-lockup">
+        <img class="wb-badge" src="${esc(p + "images/weekly-burn/weekly-burn-badge.svg")}" alt="" width="72" height="72" decoding="async">
+        <p class="wb-kicker">The Review Column<span>First-hand reviews · Adults 21+</span></p>
+      </div>
+      <h1 id="wb-title" class="wb-title">The Weekly <em>Burn</em></h1>
+      <div class="wb-rule" aria-hidden="true"><i></i><b></b></div>
+      <p class="wb-byline">Weekly first-hand reviews by <strong>Sean</strong>, our Publisher &amp; Editor.</p>
       ${shareLink(prefix, "/reviews/", "The Weekly Burn")}
-      <section class="river" aria-label="Reviews">${list}</section>
+    </div>
+    <p class="wb-credit wb-credit-hero">Original AI-generated editorial illustration by The Stoner Post</p>
+  </section>`;
+
+  const standards = `<div class="wrap wb-standards-wrap"><details class="wb-standards">
+      <summary><span class="pill21">21+</span><span class="wb-standards-label">Editorial standards &amp; 21+ disclosure</span><span class="wb-more">Read</span></summary>
+      <div class="wb-standards-body">
+        <p>Brands, strains, and home-grow plants. Readers and brands can send something in. We do not promise a review or a score. We don't sell cannabis. This is not medical advice.</p>
+        <p class="strain-law">Purchased by The Stoner Post or legally grown. Disclosure every time. Licensed California retail only when a shop is involved. Sean has the final say. ${esc(REVIEW_NOTICE)}</p>
+      </div>
+    </details></div>`;
+
+  let feature = "";
+  let archive = "";
+  if (!reviews.length) {
+    feature = `<div class="wrap"><p class="empty-col">Nothing filed in The Weekly Burn yet. The first review lands when Sean signs off.</p></div>`;
+  } else {
+    const [latest, ...rest] = reviews;
+    const n = wbOverall(latest);
+    const href = hrefOf(latest);
+    const badge = n === null ? "" : `<span class="wb-score"><small>Overall</small><b>${wbScoreText(n)}<span> / 5</span></b></span>`;
+    feature = `<div class="wrap wb-latest">
+      <div class="wb-sec-label"><h2>Latest review</h2><i></i></div>
+      <article class="wb-feature${n === null ? " no-score" : ""}">
+        <div class="wb-feature-media"><a href="${href}" tabindex="-1" aria-hidden="true">${wbThumb(latest, prefix, true)}</a>${badge}</div>
+        <div class="wb-feature-body">
+          <p class="wb-meta"><span class="wb-pill">${catOf(latest)}</span><span class="wb-meta-when">${esc(whoOf(latest))} · <time datetime="${esc(latest.date)}">${esc(formatLong(latest.date))}</time></span></p>
+          <h3><a class="wb-feature-link" href="${href}">${esc(latest.title)}</a></h3>
+          <p class="wb-dek">${esc(latest.dek)}</p>
+          ${n === null ? "" : wbMeter(n)}
+          <a class="wb-cta" href="${href}">Read the review →</a>
+        </div>
+      </article>
+    </div>`;
+    if (rest.length) {
+      const cards = rest.map((review) => {
+        const sc = wbOverall(review);
+        const pill = sc === null
+          ? `<span class="wb-sp none">No score</span>`
+          : `<span class="wb-sp">${wbScoreText(sc)}<span> / 5</span></span>`;
+        return `<a class="wb-card" role="listitem" href="${hrefOf(review)}"><span class="wb-card-thumb">${wbThumb(review, prefix, false)}<span class="wb-card-score">${pill}</span></span><span class="wb-card-text"><span class="wb-card-top"><span class="wb-pill">${catOf(review)}</span><span class="wb-card-score-m">${pill}</span></span><strong>${esc(review.title)}</strong><span class="wb-card-who">${esc(whoOf(review))} · <time datetime="${esc(review.date)}">${esc(formatLong(review.date))}</time></span></span></a>`;
+      }).join("\n");
+      archive = `<div class="wrap wb-archive">
+      <div class="wb-sec-label"><h2>All reviews</h2><i></i><em>${rest.length} filed</em></div>
+      <div class="wb-grid" role="list">${cards}</div>
+    </div>`;
+    }
+  }
+
+  return `<main id="top" class="wb">
+    ${hero}
+    ${standards}
+    <section class="wb-body" id="reviews" aria-label="The Weekly Burn reviews">
+    ${feature}
+    ${archive}
+    <div class="wrap wb-tail">
       ${renderReviewAsk(prefix)}
+      <p class="wb-credit wb-credit-foot">Hero art: Original AI-generated editorial illustration by The Stoner Post</p>
+    </div>
     </section>
-    ${renderReviewForm()}
+    <div class="wrap wb-form">${renderReviewForm()}</div>
   </main>`;
 }
 
@@ -5472,6 +5552,8 @@ function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture =
   }
   const giveawayImages = path.join(ROOT, "assets", "images", "giveaway");
   if (fs.existsSync(giveawayImages)) copyDir(giveawayImages, path.join(outDir, "images", "giveaway"));
+  const weeklyBurnImages = path.join(ROOT, "assets", "images", "weekly-burn");
+  if (fs.existsSync(weeklyBurnImages)) copyDir(weeklyBurnImages, path.join(outDir, "images", "weekly-burn"));
   const houseAdsImages = path.join(ROOT, "assets", "images", "house-ads");
   if (fs.existsSync(houseAdsImages)) copyDir(houseAdsImages, path.join(outDir, "images", "house-ads"));
   for (const name of ["og.svg", "wordmark-compact-on-dark.svg", "wordmark-compact-on-light.svg"]) {
@@ -5564,7 +5646,7 @@ function assertOneSection(outDir, { stories = [], reviews = [], culture = [], gr
   for (const [key, dir] of Object.entries(pages)) {
     const html = fs.readFileSync(path.join(outDir, dir, "index.html"), "utf8");
     const set = new Set();
-    for (const m of html.matchAll(/class="river-item[^"]*" href="([^"]+)"/g)) set.add("/" + m[1].replace(/^(\.\.\/)+/, ""));
+    for (const m of html.matchAll(/class="(?:river-item[^"]*|wb-card|wb-feature-link)"(?: role="listitem")? href="([^"]+)"/g)) set.add("/" + m[1].replace(/^(\.\.\/)+/, ""));
     hrefsOn[key] = set;
   }
   const pieces = [];
@@ -5904,7 +5986,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (sitemap.includes(`${ORIGIN}/lifestyle/`)) fail("sitemap.xml should not list the redirected /lifestyle/ URL");
   const reviewsPage = fs.readFileSync(path.join(outDir, "reviews", "index.html"), "utf8");
   if (!reviewsPage.includes("The Weekly Burn")) fail("Reviews page is missing the column name");
-  if (!reviewsPage.includes("Weekly first-hand reviews by Sean, our Publisher &amp; Editor")) {
+  if (!reviewsPage.includes("Weekly first-hand reviews by Sean, our Publisher &amp; Editor") && !reviewsPage.includes("Weekly first-hand reviews by <strong>Sean</strong>, our Publisher &amp; Editor")) {
     fail("Reviews page is missing the updated Publisher &amp; Editor heading");
   }
   if (reviewsPage.includes("by Publisher Sean Burns")) fail("Reviews page still uses the old Publisher title");
