@@ -2985,13 +2985,21 @@ function renderVibePage(prefix) {
   const body = total
     ? groups.map((group) => renderVibeGroup(group, group.list, vibe.updated, prefix)).join("\n  ")
     : `<p class="empty-note">${esc(vibe.empty || "New events are coming soon. Send tips to tips@thestonerpost.com.")}</p>`;
-  return `<main id="top" class="wrap"><section class="sec events vibe-page" id="local-vibe" aria-labelledby="h-local-vibe">
-    <div class="sec-h"><h2 id="h-local-vibe">Local Vibe</h2><p>${esc(vibe.intro)}</p></div>
-  </section>${shareLink(prefix, "/local-vibe/", "The Stoner Post Local Vibe")}${renderHero(SITE.sectionImages["local-vibe"], prefix, { eager: true, banner: true })}
-  <p class="vibe-updated"><time datetime="${esc(vibe.updated)}">Updated ${esc(formatLong(vibe.updated))}</time> · Refreshed every week · ${esc(vibe.checked)}</p>
+  const hero = renderSectionHero({
+    slug: "local", prefix, kicker: "Southern California",
+    kickerSub: "Music, theater, culture & events · Adults 21+",
+    titleHtml: "Local <em>Vibe</em>",
+    subtitle: esc(vibe.intro),
+    sharePath: "/local-vibe/", shareTitle: "The Stoner Post Local Vibe",
+  });
+  const disc = renderSectionDisclosure({
+    label: "Weekly refresh · Updated " + formatLong(vibe.updated),
+    bodyHtml: '<p><time datetime="' + esc(vibe.updated) + '">Updated ' + esc(formatLong(vibe.updated)) + "</time> · Refreshed every week · " + esc(vibe.checked) + "</p>",
+  });
+  return `<main id="top" class="wb">${hero}${disc}<div class="wrap wb-sub-body events vibe-page" id="local-vibe"><span id="h-local-vibe" class="sr">Local Vibe</span>
   ${body}
   <aside class="vibe-rules"><p><strong>Adults 21+.</strong> The Stoner Post lists only lawful events and does not sell anything. Listings are independent editorial picks. The Stoner Post isn't affiliated with, sponsored by or endorsed by these venues or organizers. Follow each venue's rules, and don't consume cannabis at an event unless the venue allows it and the law permits it. We list a cannabis event only when it has a current state temporary event license or is at a DCC-licensed retailer that describes itself as a consumption lounge. Have an event for the list? Email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a>.</p></aside>
-  </main>`;
+  </div>${renderSectionCreditFoot()}</main>`;
 }
 
 function renderGlassDeal(item) {
@@ -3456,22 +3464,27 @@ function renderArchivePage(editions, { prefix, potwIgnored, catalog = [], cultur
     const column = culture.find((item) => item.slug === id);
     return column && column.image ? column.image : null;
   };
-  const items = editions.map((edition) => {
-    const image = leadImage(edition);
-    const thumb = image ? renderThumb(image, prefix) : renderThumbPlaceholder(prefix);
-    const text = `<span class="cat">Issue No. ${pad(edition.issue)}</span><strong>${inline(edition.topStories.lead.headline)}</strong><span class="when"><time datetime="${esc(edition.date)}">${esc(edition.weekday)}, ${esc(edition.dateDisplay)}</time></span>`;
-    return `<a class="river-item has-thumb" href="${prefix}editions/${edition.date}/">${thumb}<span class="river-text">${text}</span></a>`;
-  }).join("\n      ");
-  const main = `${renderTicker(latest.ticker, prefix)}
-<main id="top" class="wrap">
-  ${partial("notice.html")}
-  <section class="sec" aria-labelledby="h-arch">
-    <div class="sec-h"><h2 id="h-arch">Archive</h2><p>Every edition of The Stoner Post, newest first.</p></div>
-    <section class="river" aria-label="Archive">
-      ${items}
-    </section>
-  </section>
-</main>`;
+  const feedItems = editions.map((edition) => ({
+    date: edition.date,
+    href: esc(prefix + "editions/" + edition.date + "/"),
+    image: leadImage(edition),
+    category: esc("Issue No. " + pad(edition.issue)),
+    titleHtml: inline(edition.topStories.lead.headline),
+    dekHtml: edition.topStories.lead.dek ? inline(edition.topStories.lead.dek) : "",
+    metaHtml: '<time datetime="' + esc(edition.date) + '">' + esc(edition.weekday) + ", " + esc(edition.dateDisplay) + "</time>",
+  }));
+  const hero = renderSectionHero({
+    slug: "archive", prefix, kicker: "Back Issues",
+    kickerSub: editions.length + " daily editions · Adults 21+",
+    titleHtml: "Edition <em>Archive</em>",
+    subtitle: "Every daily edition of The Stoner Post, newest issue first.",
+    sharePath: "/archive/", shareTitle: "The Stoner Post Edition Archive",
+  });
+  const feed = renderSectionFeed({
+    items: feedItems, prefix, latestLabel: "Latest edition", archiveLabel: "All back issues",
+    unitSingular: "issue", unitPlural: "issues", ctaLabel: "Open edition", emptyText: "No editions archived yet.",
+  });
+  const main = renderTicker(latest.ticker, prefix) + '<main id="top" class="wb">' + hero + feed + renderSectionCreditFoot() + "</main>";
   return renderDocument({
     title: "The Stoner Post · Archive",
     description: SITE.archive,
@@ -3540,14 +3553,21 @@ function renderColumnRiverItem(article, prefix) {
 
 function renderCultureLifestylePage(stories, culture, prefix) {
   const items = [
-    ...cultureSectionColumns(culture).map((article) => ({ date: article.date, html: renderColumnRiverItem(article, prefix) })),
-    ...cultureLifestyleStories(stories).map((story) => ({ date: story.updated || story.date, html: renderRiverItem(story, prefix) })),
+    ...cultureSectionColumns(culture).map((article) => columnFeedItem(article, prefix)),
+    ...cultureLifestyleStories(stories).map((story) => storyFeedItem(story, prefix)),
   ].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
-  const list = items.length
-    ? items.map((item) => item.html).join("\n")
-    : `<p class="empty-col">Nothing filed in Lifestyle &amp; Culture yet. Columns, apparel, streetwear, gear, munchies, energy drinks, games, and events will land here.</p>`;
-  const intro = "Culture columns, plus apparel, streetwear, gear, munchies, energy drinks, games, and events. Newest first.";
-  return `<main id="top" class="wrap"><section class="sec" id="culture"><div class="sec-h"><h2>${esc(CULTURE_LIFESTYLE_NAME)}</h2><p>${esc(intro)}</p></div></section>${shareLink(prefix, "/culture/", "The Stoner Post Lifestyle & Culture")}<section class="river" aria-label="Lifestyle and culture">${list}</section></main>`;
+  const hero = renderSectionHero({
+    slug: "culture", prefix, kicker: "Lifestyle & Culture",
+    kickerSub: "Columns, gear, apparel & SoCal scenes · Adults 21+",
+    titleHtml: "Lifestyle &amp; <em>Culture</em>", titleSmall: true,
+    subtitle: "Culture columns, apparel, streetwear, gear, munchies, games, and events — newest first.",
+    sharePath: "/culture/", shareTitle: "The Stoner Post Lifestyle & Culture",
+  });
+  const feed = renderSectionFeed({
+    items, prefix, latestLabel: "Latest feature", archiveLabel: "All Lifestyle & Culture",
+    emptyText: "Nothing filed in Lifestyle & Culture yet. Columns, apparel, streetwear, gear, munchies, energy drinks, games, and events will land here.",
+  });
+  return '<main id="top" class="wb">' + hero + feed + renderSectionCreditFoot() + "</main>";
 }
 
 function presentFacts(product, category) {
@@ -3658,6 +3678,99 @@ function wbMeter(n) {
     return `<i><u style="width:${Math.round(v * 100)}%"></u></i>`;
   }).join("");
   return `<div class="wb-meter" aria-hidden="true">${segs}<em>${wbScoreText(n)} / 5</em></div>`;
+}
+
+// Unified flagship section subpage system (matching The Weekly Burn /reviews/ redesign, Dec. 26, 2026).
+const SECTION_SUBPAGE_ASSETS = [
+  { slug: "news", dir: "news" },
+  { slug: "world", dir: "around-the-world" },
+  { slug: "state-laws", dir: "state-laws" },
+  { slug: "local", dir: "local-vibe" },
+  { slug: "culture", dir: "culture" },
+  { slug: "pop-culture", dir: "pop-culture" },
+  { slug: "grow", dir: "grow" },
+  { slug: "strains", dir: "strains" },
+  { slug: "recipes", dir: "recipes" },
+  { slug: "photos", dir: "photos" },
+  { slug: "deals", dir: "deals" },
+  { slug: "munchies", dir: "munchies" },
+  { slug: "about", dir: "about" },
+  { slug: "archive", dir: "archive" },
+];
+
+function renderSectionHero({ slug, prefix, kicker, kickerSub, titleHtml, titleSmall = false, subtitle, sharePath, shareTitle }) {
+  const p = prefix || "";
+  return '<section class="wb-hero" aria-labelledby="sec-title">'
+    + '<img class="wb-bg" src="' + esc(p + "images/sections/" + slug + "-hero-banner.webp") + '" alt="" width="1600" height="600" fetchpriority="high" decoding="async">'
+    + '<div class="wrap wb-hero-in">'
+    + '<div class="wb-lockup"><img class="wb-badge" src="' + esc(p + "images/sections/" + slug + "-badge.svg") + '" alt="" width="72" height="72" decoding="async">'
+    + '<p class="wb-kicker">' + esc(kicker) + '<span>' + esc(kickerSub) + '</span></p></div>'
+    + '<h1 id="sec-title" class="wb-title' + (titleSmall ? " wb-title-sm" : "") + '">' + titleHtml + '</h1>'
+    + '<div class="wb-rule" aria-hidden="true"><i></i><b></b></div>'
+    + '<p class="wb-byline">' + subtitle + '</p>'
+    + (sharePath ? shareLink(prefix, sharePath, shareTitle) : "")
+    + '</div><p class="wb-credit wb-credit-hero">Original AI-generated editorial illustration by The Stoner Post</p></section>';
+}
+
+function renderSectionDisclosure({ label, bodyHtml, pill = "21+" }) {
+  return '<div class="wrap wb-standards-wrap"><details class="wb-standards">'
+    + '<summary><span class="pill21">' + esc(pill) + '</span><span class="wb-standards-label">' + esc(label) + '</span><span class="wb-more">Read</span></summary>'
+    + '<div class="wb-standards-body">' + bodyHtml + '</div></details></div>';
+}
+
+function renderSectionCreditFoot() {
+  return '<div class="wrap"><p class="wb-credit wb-credit-foot">Original AI-generated editorial illustration by The Stoner Post</p></div>';
+}
+
+function secThumb(image, prefix, eager) {
+  let html = image ? renderThumb(image, prefix) : renderThumbPlaceholder(prefix);
+  if (eager) html = html.replace(' loading="lazy"', ' loading="eager"');
+  return html;
+}
+
+function storyFeedItem(story, prefix) {
+  return {
+    date: story.updated || story.date,
+    href: esc(storyHref(story, prefix)),
+    image: story.image || null,
+    category: esc(story.category),
+    titleHtml: inline(story.headline),
+    dekHtml: inline(story.dek),
+    metaHtml: "By " + esc(storyCardByline(story)) + " · " + storyStamp(story),
+  };
+}
+
+function columnFeedItem(article, prefix) {
+  const isGrow = columnSection(article) === "grow";
+  const cat = isGrow ? "Grow" : (article.category || CULTURE_LIFESTYLE_NAME);
+  return {
+    date: article.date,
+    href: esc((prefix || "") + String(article.path).replace(/^\//, "")),
+    image: article.image || null,
+    category: esc(cat),
+    titleHtml: esc(article.title),
+    dekHtml: esc(article.dek),
+    metaHtml: "By " + esc(article.byline) + ' · <time datetime="' + esc(article.date) + '">' + esc(formatLong(article.date)) + "</time>",
+  };
+}
+
+function renderSectionFeed({ items, prefix, latestLabel = "Latest story", archiveLabel = "All stories", unitSingular = "story", unitPlural = "stories", ctaLabel = "Read the story", emptyText = "Nothing filed yet." }) {
+  if (!items.length) {
+    return '<div class="wrap wb-sub-body"><p class="empty-col">' + esc(emptyText) + "</p></div>";
+  }
+  const [latest, ...rest] = items;
+  const feature = '<div class="wrap wb-latest"><div class="wb-sec-label"><h2>' + esc(latestLabel) + "</h2><i></i></div>"
+    + '<article class="wb-feature no-score"><div class="wb-feature-media"><a href="' + latest.href + '" tabindex="-1" aria-hidden="true">' + secThumb(latest.image, prefix, true) + "</a></div>"
+    + '<div class="wb-feature-body"><p class="wb-meta"><span class="wb-pill">' + latest.category + '</span><span class="wb-meta-when">' + latest.metaHtml + "</span></p>"
+    + '<h3><a class="wb-feature-link" href="' + latest.href + '">' + latest.titleHtml + "</a></h3>"
+    + (latest.dekHtml ? '<p class="wb-dek">' + latest.dekHtml + "</p>" : "")
+    + '<a class="wb-cta" href="' + latest.href + '">' + esc(ctaLabel) + ' <span aria-hidden="true">&rarr;</span></a></div></article></div>';
+  const archive = rest.length
+    ? '<div class="wrap wb-archive"><div class="wb-sec-label"><h2>' + esc(archiveLabel) + "</h2><i></i><em>" + rest.length + " " + (rest.length === 1 ? esc(unitSingular) : esc(unitPlural)) + '</em></div><div class="wb-grid">'
+      + rest.map((item) => '<a class="wb-card" href="' + item.href + '"><span class="wb-card-thumb">' + secThumb(item.image, prefix, false) + '</span><span class="wb-card-text"><span class="wb-card-top"><span class="wb-pill">' + item.category + "</span></span><strong>" + item.titleHtml + "</strong>" + (item.dekHtml ? '<span class="wb-card-dek"><span class="river-dek">' + item.dekHtml + "</span></span>" : "") + '<span class="wb-card-who">' + item.metaHtml + "</span></span></a>").join("\n")
+      + "</div></div>"
+    : "";
+  return feature + archive;
 }
 
 function renderReviewsIndex(reviews, prefix) {
@@ -3809,23 +3922,43 @@ function renderReviewArticle(review, prefix) {
 }
 
 function renderPopCulturePage(stories, prefix) {
-  const pops = stories.filter((story) => story.categoryClass === "pop");
-  const list = pops.length
-    ? pops.map((story) => renderRiverItem(story, prefix)).join("\n")
-    : `<p class="empty-col">Nothing filed in Pop Culture yet.</p>`;
-  return `<main id="top" class="wrap"><section class="sec" id="pop-culture"><div class="sec-h"><h2>Pop Culture</h2><p>Cannabis in mainstream shows, movies, music, and celebrity news. Newest first. Sources linked. No stills.</p></div></section>${shareLink(prefix, "/pop-culture/", "The Stoner Post Pop Culture")}<section class="river" aria-label="Pop Culture stories">${list}</section></main>`;
+  const pops = stories.filter((story) => story.categoryClass === "pop").map((story) => storyFeedItem(story, prefix));
+  const hero = renderSectionHero({
+    slug: "pop-culture", prefix, kicker: "Screen & Sound",
+    kickerSub: "Film, TV, music & celebrity · Adults 21+",
+    titleHtml: "Pop <em>Culture</em>",
+    subtitle: "Cannabis in mainstream shows, movies, music, and celebrity news. Newest first. Sources linked.",
+    sharePath: "/pop-culture/", shareTitle: "The Stoner Post Pop Culture",
+  });
+  const feed = renderSectionFeed({
+    items: pops, prefix, latestLabel: "Latest in Pop Culture", archiveLabel: "All Pop Culture",
+    emptyText: "Nothing filed in Pop Culture yet.",
+  });
+  return '<main id="top" class="wb">' + hero + feed + renderSectionCreditFoot() + "</main>";
 }
 
 function renderNewsPage(stories, prefix, culture = []) {
-  // News lists policy, courts, business and science only. Pop Culture and Lifestyle & Culture pieces list in their own
-  // sections (Dec. 15, 2026). A news-section feature with no stub story is listed here directly.
   const stubbed = new Set(stories.map(ownPiecePath).filter(Boolean));
   const items = [
-    ...stories.filter((story) => NEWS_CLASSES.has(story.categoryClass)).map((story, i) => ({ date: story.date, i, html: renderRiverItem(story, prefix) })),
-    ...culture.filter((article) => columnSection(article) === "news" && !stubbed.has(article.path)).map((article) => ({ date: article.date, i: -1, html: renderColumnRiverItem(article, prefix) })),
+    ...stories.filter((story) => NEWS_CLASSES.has(story.categoryClass)).map((story, i) => ({ ...storyFeedItem(story, prefix), i })),
+    ...culture.filter((article) => columnSection(article) === "news" && !stubbed.has(article.path)).map((article) => ({ ...columnFeedItem(article, prefix), i: -1 })),
   ].sort((a, b) => (a.date !== b.date ? (a.date < b.date ? 1 : -1) : a.i - b.i));
-  const list = items.map((item) => item.html).join("\n");
-  return `<main id="top" class="wrap"><section class="sec" id="news"><div class="sec-h"><h2>News</h2><p>Federal and state policy, courts, business and science, newest first. Older pieces stay on this page.</p></div></section>${shareLink(prefix, "/news/", "The Stoner Post News")}<section class="river" aria-label="All stories">${list}</section></main>`;
+  const hero = renderSectionHero({
+    slug: "news", prefix, kicker: "US Cannabis Desk",
+    kickerSub: "Policy, courts, business & science · Adults 21+",
+    titleHtml: "US <em>News</em>",
+    subtitle: "Federal and state policy, courts, business and science — newest first, every source linked.",
+    sharePath: "/news/", shareTitle: "The Stoner Post News",
+  });
+  const disc = renderSectionDisclosure({
+    label: "Sourcing & newsroom standards",
+    bodyHtml: "<p>Every news story links its primary source and date checked. Older dispatches stay archived here in chronological order. For adults 21+. Not legal or medical advice.</p>",
+  });
+  const feed = renderSectionFeed({
+    items, prefix, latestLabel: "Latest dispatch", archiveLabel: "All US News",
+    emptyText: "No news dispatches filed yet.",
+  });
+  return '<main id="top" class="wb">' + hero + disc + feed + renderSectionCreditFoot() + "</main>";
 }
 
 function renderDealsPage(editions, prefix) {
@@ -3833,23 +3966,60 @@ function renderDealsPage(editions, prefix) {
   const intro = latest && latest.deals ? latest.deals.intro : "Licensed California retailers only.";
   const blocks = editions.map((edition, index) => index === 0
     ? renderDeals(liveDeals(edition), { skipHeader: true })
-    : `<section class="sec"><div class="sec-h"><h2>${esc(edition.dateDisplay)}</h2></div><div class="grid3">${edition.deals.items.map(renderDeal).join("")}</div></section>`).join("\n");
-  return `<main id="top" class="wrap"><section class="sec" id="deals-top"><div class="sec-h"><h2 id="h-deals">SoCal Deals</h2><p>${esc(intro)}</p></div></section>${shareLink(prefix, "/deals/", "The Stoner Post SoCal Deals")}${renderHero(SITE.sectionImages.deals, prefix, { eager: true, banner: true })}${blocks}${renderGlassDeals("glass-deals")}</main>`;
+    : '<section class="sec"><div class="sec-h"><h2>' + esc(edition.dateDisplay) + '</h2></div><div class="grid3">' + edition.deals.items.map(renderDeal).join("") + "</div></section>").join("\n");
+  const hero = renderSectionHero({
+    slug: "deals", prefix, kicker: "Southern California",
+    kickerSub: "Licensed retail & glass deals · Adults 21+",
+    titleHtml: "SoCal <em>Deals</em>",
+    subtitle: "Verified licensed California dispensary drops and glass-shop deals, checked daily.",
+    sharePath: "/deals/", shareTitle: "The Stoner Post SoCal Deals",
+  });
+  const disc = renderSectionDisclosure({
+    label: "Licensed retail & verification policy",
+    bodyHtml: "<p>" + esc(intro) + "</p><p>We list licensed, legal California retailers only and verify each drop with its checked date. We don't sell cannabis. Adults 21+ only.</p>",
+  });
+  return '<main id="top" class="wb">' + hero + disc + '<div class="wrap wb-sub-body" id="deals-top"><span id="h-deals" class="sr">SoCal Deals</span>' + blocks + renderGlassDeals("glass-deals") + "</div>" + renderSectionCreditFoot() + "</main>";
 }
 
 function renderMunchiesPage(editions, prefix) {
-  const blocks = editions.map((edition, index) => `<section class="sec"><div class="sec-h"><h2>${esc(edition.dateDisplay)}</h2></div>${renderFood(edition.foodDay, index === 0 ? "food-day" : `food-day-${edition.date}`, prefix)}${renderMunchies(edition.munchies, index === 0 ? "munchies" : `munchies-${edition.date}`, prefix)}</section>`).join("\n");
-  return `<main id="top" class="wrap"><section class="sec" id="munchies-index"><div class="sec-h"><h2>Munchies</h2><p>National Food Day and where to eat, newest edition first.</p></div></section>${shareLink(prefix, "/munchies/", "The Stoner Post Munchies")}${renderHero(SITE.sectionImages.munchies, prefix, { eager: true, banner: true })}${blocks}</main>`;
+  const blocks = editions.map((edition, index) => '<section class="sec"><div class="sec-h"><h2>' + esc(edition.dateDisplay) + "</h2></div>" + renderFood(edition.foodDay, index === 0 ? "food-day" : "food-day-" + edition.date, prefix) + renderMunchies(edition.munchies, index === 0 ? "munchies" : "munchies-" + edition.date, prefix) + "</section>").join("\n");
+  const hero = renderSectionHero({
+    slug: "munchies", prefix, kicker: "Late-Night Eats",
+    kickerSub: "National Food Day & SoCal stops · Adults 21+",
+    titleHtml: "SoCal <em>Munchies</em>",
+    subtitle: "National Food Day picks and the best places to eat while high in Southern California.",
+    sharePath: "/munchies/", shareTitle: "The Stoner Post Munchies",
+  });
+  const disc = renderSectionDisclosure({
+    label: "About our Munchies picks",
+    bodyHtml: "<p>Independent editorial picks across Temecula, Riverside County, San Diego, Orange County, and LA. No paid placements. Check current kitchen hours before heading out.</p>",
+  });
+  return '<main id="top" class="wb">' + hero + disc + '<div class="wrap wb-sub-body" id="munchies-index">' + blocks + "</div>" + renderSectionCreditFoot() + "</main>";
 }
 
 function renderColumnIndex(articles, folder, title, intro, prefix) {
-  // Same picture-card river as News, Lifestyle & Culture, Pop Culture and Reviews (Dec. 9, 2026).
-  const list = articles.length
-    ? `<section class="river" aria-label="${esc(title)}">
-    ${articles.map((article) => renderColumnRiverItem(article, prefix)).join("\n    ")}
-    </section>`
-    : `<p class="empty-col">Nothing filed yet. The ${esc(title)} writes under the house name, not a made-up person.</p>`;
-  return `<main id="top" class="wrap"><section class="sec"><div class="sec-h"><h2>${esc(title)}</h2><p>${esc(intro)}</p></div></section>${shareLink(prefix, `/${folder}/`, `The Stoner Post ${title}`)}${list}</main>`;
+  const items = articles.map((article) => columnFeedItem(article, prefix));
+  const isGrow = folder === "grow";
+  const hero = renderSectionHero({
+    slug: isGrow ? "grow" : folder, prefix,
+    kicker: isGrow ? "Home Grow Desk" : title,
+    kickerSub: isGrow ? "Cultivation guides & seasonal tips · Adults 21+" : "Editorial column · Adults 21+",
+    titleHtml: isGrow ? "Home <em>Grow</em>" : esc(title),
+    subtitle: isGrow ? "Weekly home-grow notes, soil setups, and cultivation guides from The Stoner Post Grow Desk." : esc(intro),
+    sharePath: "/" + folder + "/", shareTitle: "The Stoner Post " + title,
+  });
+  const disc = isGrow ? renderSectionDisclosure({
+    label: "Home-grow law & 21+ notice",
+    bodyHtml: "<p>" + esc(intro) + "</p>",
+  }) : "";
+  const feed = renderSectionFeed({
+    items, prefix, latestLabel: isGrow ? "Latest grow guide" : "Latest column",
+    archiveLabel: isGrow ? "All grow guides" : "All " + title,
+    unitSingular: isGrow ? "guide" : "story", unitPlural: isGrow ? "guides" : "stories",
+    ctaLabel: isGrow ? "Read the guide" : "Read the story",
+    emptyText: "Nothing filed yet. The " + title + " writes under the house name, not a made-up person.",
+  });
+  return '<main id="top" class="wb">' + hero + disc + feed + renderSectionCreditFoot() + "</main>";
 }
 
 function renderArticle(article, prefix) {
@@ -4459,7 +4629,18 @@ function columnArticleLd(article) {
 }
 
 function renderAbout(prefix) {
-  return `<main id="top" class="wrap"><section class="sec" id="about"><div class="sec-h"><h2>About The Stoner Post™</h2></div></section><article class="column">
+  const hero = renderSectionHero({
+    slug: "about", prefix, kicker: "Newsroom",
+    kickerSub: "Published by BurnsChronik Studios · Temecula, CA",
+    titleHtml: "About <em>The Post</em>",
+    subtitle: "Independent daily cannabis journalism, SoCal culture, and first-hand reviews for adults 21+.",
+    sharePath: "/about/", shareTitle: "About The Stoner Post",
+  });
+  const disc = renderSectionDisclosure({
+    label: "Editorial independence, 21+ policy & press kit",
+    bodyHtml: '<p>Published daily for adults 21+ with zero paid reviews and linked primary sources. See our <a href="' + esc((prefix || "") + "editorial-policy/") + '">Editorial &amp; Ethics Policy</a>, <a href="' + esc((prefix || "") + "media-kit/") + '">Press Kit</a>, and <a href="' + esc((prefix || "") + "contact/") + '">Contact</a> page.</p>',
+  });
+  return `<main id="top" class="wb">${hero}${disc}<div class="wrap wb-sub-body" id="about"><article class="column">
     <p class="dek">${esc(POSITIONING_LINE).replace("The Stoner Post", BRAND_TM)}</p>
     <p>The Stoner Post is published by BurnsChronik Studios in Temecula, California. Our slogan is ${esc(SLOGAN)}. It launched in December 2026.</p>
     <p>The Stoner Post covers US cannabis news: policy, legalization, business, science, and culture. It also covers licensed dispensary deals in Southern California, munchies, grow tips, culture and lifestyle, and pop culture.</p>
@@ -4481,7 +4662,7 @@ function renderAbout(prefix) {
     <p>News tips and corrections: <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a></p>
     <p>Business and brands: ${businessEmailLink()}. Press line: ${pressPhoneLink()}</p>
     ${shareLink(prefix, "/about/", "About The Stoner Post")}
-  </article></main>`;
+  </article></div>${renderSectionCreditFoot()}</main>`;
 }
 
 function renderMediaKit(prefix, data = {}) {
@@ -5256,13 +5437,18 @@ function renderWorldPage(prefix) {
     ["odd", "Only here", "The strangest rule we found in each country."],
     ["method", "How we checked", "Sources, dates and where the map comes from."],
   ];
-  const trail = [{ name: "Front", path: "/" }, { name: "Around the World" }];
-  return '<main id="top" class="wrap world">' + renderProgressBar() + '<article class="column">'
-    + renderBreadcrumbs(trail, prefix)
-    + '<p class="week"><time datetime="' + esc(data.date) + '">' + esc(formatLong(data.date)) + "</time></p>"
-    + "<h1>" + esc(data.title) + '</h1><p class="dek">' + esc(data.dek) + '</p><p class="byline">By ' + esc(data.byline) + "</p>"
-    + '<p class="muted w-checked">Laws checked ' + esc(worldDate(data.checked)) + ". For adults 21+. Not legal advice.</p>"
-    + shareLink(prefix, "/around-the-world/", data.title)
+  const hero = renderSectionHero({
+    slug: "world", prefix, kicker: "Global Guide",
+    kickerSub: checkedCount + " countries & " + regionCount + " regions · Adults 21+",
+    titleHtml: "Around the <em>World</em>", titleSmall: true,
+    subtitle: esc(data.dek),
+    sharePath: "/around-the-world/", shareTitle: data.title,
+  });
+  const disc = renderSectionDisclosure({
+    label: "Verification date & travel disclaimer",
+    bodyHtml: "<p>By " + esc(data.byline) + ' · Laws checked <time datetime="' + esc(data.checked) + '">' + esc(worldDate(data.checked)) + "</time>. For adults 21+. Not legal advice. Always check current national and local laws before traveling.</p>",
+  });
+  return '<main id="top" class="wb world">' + renderProgressBar() + hero + disc + '<div class="wrap wb-sub-body"><article class="column">'
     + '<nav class="toc" aria-label="In this story"><p class="toc-h">In this story</p><ol>' + toc.map(([id, label, note]) => '<li><a href="#' + id + '">' + esc(label) + '</a><span class="toc-note">' + esc(note) + "</span></li>").join("") + "</ol></nav>"
     + data.intro.map((p) => "<p>" + esc(p) + "</p>").join("")
     + "</article>"
@@ -5278,7 +5464,8 @@ function renderWorldPage(prefix) {
     + '<p class="muted">Every other country: laws not checked yet. We\'ll add more as we verify them.</p><p class="w-back"><a href="#map">Back to the map</a></p></section>'
     + '<section class="w-strains-sec" id="strains" aria-labelledby="ws-h"><h2 id="ws-h">Born somewhere: strains with a hometown</h2><ul class="w-strain-grid">' + strainCards + '</ul><p class="w-back"><a href="#map">Back to the map</a></p></section>'
     + '<section class="w-odd-sec column" id="odd" aria-labelledby="wo-h"><h2 id="wo-h">Only here</h2><ul>' + odd + "</ul></section>"
-    + '<section class="column w-method" id="method" aria-labelledby="wh-h"><h2 id="wh-h">How we checked</h2>' + data.method.map((p) => "<p>" + esc(p) + "</p>").join("") + "</section>"
+    + '<section class="column w-method" id="method" aria-labelledby="wh-h"><h2 id="wh-h">How we checked</h2>' + data.method.map((p) => "<p>" + esc(p) + "</p>").join("") + "</section></div>"
+    + renderSectionCreditFoot()
     + "<script>" + WORLD_JS + "<\/script></main>";
 }
 
@@ -5374,11 +5561,22 @@ function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture =
   if (stateLaws) {
     const slProblems = STATE_LAWS.stateLawProblems(stateLaws.data, stateLaws.geo);
     if (slProblems.length) fail("State laws map:\n  " + slProblems.join("\n  "));
+    const slHero = renderSectionHero({
+      slug: "state-laws", prefix: sectionPrefix, kicker: "50-State Tracker",
+      kickerSub: "Laws checked " + formatLong(stateLaws.data.checked) + " · Adults 21+",
+      titleHtml: "State <em>Laws</em>", subtitle: esc(stateLaws.data.dek),
+      sharePath: "/state-laws/", shareTitle: stateLaws.data.title,
+    });
+    const slDisc = renderSectionDisclosure({
+      label: "Legal disclaimer & verification sources",
+      bodyHtml: "<p>" + esc(stateLaws.data.legal) + " Adults 21+ only. Compiled by " + esc(stateLaws.data.byline) + " from NCSL, MPP, and state regulators.</p>",
+    });
     const slBody = STATE_LAWS.renderStateLawsPage(stateLaws, {
       prefix: sectionPrefix,
       shareHtml: shareLink(sectionPrefix, "/state-laws/", stateLaws.data.title),
       pendingHtml: PENDING ? PENDING_LAWS.sprite(PENDING) + PENDING_LAWS.renderTracker(PENDING) : "",
       jumpHtml: PENDING ? PENDING_LAWS.renderJump(PENDING) : "",
+      heroHtml: slHero, disclosureHtml: slDisc, creditFootHtml: renderSectionCreditFoot(),
     }).replace("</main>", "</main>" + partial("state-map.js.html") + (PENDING ? partial("pending-tracker.js.html") : ""));
     writeSection("state-laws", "Where Weed Is Legal: State Cannabis Laws Map | The Stoner Post", clip("Tap your state for its cannabis laws in plain words: adult use, medical, decriminalization, possession and home-grow limits, plus the states keeping their own hemp rules. Adults 21+."), slBody);
   }
@@ -5458,15 +5656,41 @@ function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture =
     ));
   }
   writeSection("munchies", "The Stoner Post Munchies", clip(`National Food Day and snack stops for ${latest.dateDisplay}. Adults 21+.`), renderMunchiesPage(editions, sectionPrefix), undefined, undefined, ogImageFor(SITE.sectionImages.munchies));
-  writeSection("strains", `The Stoner Post Strains · ${strain.strain}`, clip(`${strain.strain} is Strain of the Month. ${strain.blurb}`), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/strains/", "The Stoner Post Strains")}${renderStrain(strain, sectionPrefix)}${editions.map((edition, index) => `<section class="sec"><div class="sec-h"><h2>Picks · ${esc(edition.dateDisplay)}</h2></div>${renderPicks(edition, index === 0 ? "picks" : `picks-${edition.date}`)}</section>`).join("")}</main>`, undefined, undefined, strain.og ? ogImageFor({ og: strain.og.image, alt: strain.og.alt }) : undefined);
-  writeSection("recipes", `The Stoner Post Recipes · ${recipe.title}`, clip(recipe.intro), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/recipes/", recipe.title)}${renderRecipe(recipe, sectionPrefix)}${renderPastRecipes(pastRecipes, sectionPrefix)}</main>`);
+  const strainsHero = renderSectionHero({
+    slug: "strains", prefix: sectionPrefix, kicker: "Strain Spotlight",
+    kickerSub: "Genetics, terpene profiles & picks · Adults 21+",
+    titleHtml: "The <em>Strains</em>", subtitle: "Strain of the Month and editorial picks across every issue.",
+    sharePath: "/strains/", shareTitle: "The Stoner Post Strains",
+  });
+  const strainsDisc = renderSectionDisclosure({
+    label: "Editorial notice & no medical claims",
+    bodyHtml: "<p>Strain notes and editorial picks are for adults 21+ only. Effects vary by batch and person. We don't sell cannabis and make no medical claims.</p>",
+  });
+  writeSection("strains", "The Stoner Post Strains · " + strain.strain, clip(strain.strain + " is Strain of the Month. " + strain.blurb), '<main id="top" class="wb">' + strainsHero + strainsDisc + '<div class="wrap wb-sub-body">' + renderStrain(strain, sectionPrefix) + editions.map((edition, index) => '<section class="sec"><div class="sec-h"><h2>Picks · ' + esc(edition.dateDisplay) + "</h2></div>" + renderPicks(edition, index === 0 ? "picks" : "picks-" + edition.date) + "</section>").join("") + "</div>" + renderSectionCreditFoot() + "</main>", undefined, undefined, strain.og ? ogImageFor({ og: strain.og.image, alt: strain.og.alt }) : undefined);
+  const recipesHero = renderSectionHero({
+    slug: "recipes", prefix: sectionPrefix, kicker: "Infused Kitchen",
+    kickerSub: "Edibles, infusions & dosing guides · Adults 21+",
+    titleHtml: "Infused <em>Recipes</em>", subtitle: "Step-by-step cannabis cooking, infusions, and kitchen notes for adults 21+.",
+    sharePath: "/recipes/", shareTitle: recipe.title,
+  });
+  const recipesDisc = renderSectionDisclosure({
+    label: "Dosing & kitchen safety notice",
+    bodyHtml: "<p>For adults 21+ only. Start low and go slow with homemade edibles, label every batch clearly, and keep all infused foods locked away from kids and pets. Not medical advice.</p>",
+  });
+  writeSection("recipes", "The Stoner Post Recipes · " + recipe.title, clip(recipe.intro), '<main id="top" class="wb">' + recipesHero + recipesDisc + '<div class="wrap wb-sub-body">' + renderRecipe(recipe, sectionPrefix) + renderPastRecipes(pastRecipes, sectionPrefix) + "</div>" + renderSectionCreditFoot() + "</main>");
   for (const past of pastRecipes) {
     const pastPrefix = "../../";
-    writeSection(`recipes/${past.slug}`, `The Stoner Post Recipes · ${past.title}`, clip(past.intro), `<main id="top" class="wrap">${shareLink(pastPrefix, `/recipes/${past.slug}/`, past.title)}${renderPastRecipePage(past, pastPrefix)}</main>`);
+    writeSection("recipes/" + past.slug, "The Stoner Post Recipes · " + past.title, clip(past.intro), '<main id="top" class="wrap">' + shareLink(pastPrefix, "/recipes/" + past.slug + "/", past.title) + renderPastRecipePage(past, pastPrefix) + "</main>");
   }
-  writeSection("photos", `The Stoner Post Photos · ${potw.title}`, clip(potw.caption), `<main id="top" class="wrap">${shareLink(sectionPrefix, "/photos/", "The Stoner Post Picture of the Week")}${renderPicture(potw, sectionPrefix)}</main>`);
+  const photosHero = renderSectionHero({
+    slug: "photos", prefix: sectionPrefix, kicker: "Photography",
+    kickerSub: "Picture of the Week & visual dispatches · Adults 21+",
+    titleHtml: "The <em>Photos</em>", subtitle: "Picture of the Week, curated cannabis photography, and licensed visual dispatches.",
+    sharePath: "/photos/", shareTitle: "The Stoner Post Picture of the Week",
+  });
+  writeSection("photos", "The Stoner Post Photos · " + potw.title, clip(potw.caption), '<main id="top" class="wb">' + photosHero + '<div class="wrap wb-sub-body">' + renderPicture(potw, sectionPrefix) + "</div>" + renderSectionCreditFoot() + "</main>");
   const growIndex = renderColumnIndex(grow, "grow", "Grow", "Weekly home-grow notes from The Stoner Post Grow Desk. Adults 21+ only. Check your state and local law. California allows adults 21+ to grow up to six plants.", sectionPrefix);
-  writeSection("grow", "The Stoner Post Grow", grow[0] ? clip(grow[0].dek) : "Weekly Grow Tips from The Stoner Post Grow Desk for adults 21+. Nothing is filed yet.", growIndex.replace("</main>", `${renderGrowForm()}</main>`));
+  writeSection("grow", "The Stoner Post Grow", grow[0] ? clip(grow[0].dek) : "Weekly Grow Tips from The Stoner Post Grow Desk for adults 21+. Nothing is filed yet.", growIndex.replace('<div class="wrap"><p class="wb-credit wb-credit-foot">', '<div class="wrap wb-form">' + renderGrowForm() + '</div><div class="wrap"><p class="wb-credit wb-credit-foot">'));
   writeSection("about", "About The Stoner Post", POSITIONING_META, renderAbout(sectionPrefix));
   writeSection("media-kit", "The Stoner Post Press Kit", "Press kit for event organizers, PR teams, and brands: outlet description, masthead, press contact, coverage areas, recent coverage, and a downloadable media one-pager.", renderMediaKit(sectionPrefix, { reviews, culture, grow, stories }));
   writeSection("editorial-policy", "The Stoner Post Editorial and Ethics Policy", "Independence, sourcing, free-product disclosure, the 21+ policy, no medical claims, and how The Stoner Post handles corrections.", renderEditorialPolicy(sectionPrefix));
@@ -5554,6 +5778,8 @@ function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture =
   if (fs.existsSync(giveawayImages)) copyDir(giveawayImages, path.join(outDir, "images", "giveaway"));
   const weeklyBurnImages = path.join(ROOT, "assets", "images", "weekly-burn");
   if (fs.existsSync(weeklyBurnImages)) copyDir(weeklyBurnImages, path.join(outDir, "images", "weekly-burn"));
+  const sectionImages = path.join(ROOT, "assets", "images", "sections");
+  if (fs.existsSync(sectionImages)) copyDir(sectionImages, path.join(outDir, "images", "sections"));
   const houseAdsImages = path.join(ROOT, "assets", "images", "house-ads");
   if (fs.existsSync(houseAdsImages)) copyDir(houseAdsImages, path.join(outDir, "images", "house-ads"));
   for (const name of ["og.svg", "wordmark-compact-on-dark.svg", "wordmark-compact-on-light.svg"]) {
@@ -6124,7 +6350,21 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
     ...grow.map((item) => ({ item, file: item.path.replace(/^\//, "") })),
   ].filter(({ item }) => item.image);
   for (const section of ["deals", "munchies", "local-vibe"]) {
-    if (SITE.sectionImages[section]) withImages.push({ item: { image: SITE.sectionImages[section] }, file: `${section}/` });
+    if (SITE.sectionImages[section]) {
+      const ogRel = SITE.sectionImages[section].og;
+      if (!fs.existsSync(path.join(outDir, ogRel))) fail(ogRel + " was not copied into the site");
+      const text = fs.readFileSync(path.join(outDir, section, "index.html"), "utf8");
+      if (!text.includes('<meta property="og:image" content="' + ORIGIN + "/" + ogRel + '">')) fail("/" + section + "/ is missing its og:image");
+    }
+  }
+  for (const { slug, dir } of SECTION_SUBPAGE_ASSETS) {
+    if (dir === "archive" && editions.length <= 1) continue;
+    const bannerRel = "images/sections/" + slug + "-hero-banner.webp";
+    const badgeRel = "images/sections/" + slug + "-badge.svg";
+    if (!fs.existsSync(path.join(outDir, bannerRel))) fail(bannerRel + " was not copied into the site");
+    if (!fs.existsSync(path.join(outDir, badgeRel))) fail(badgeRel + " was not copied into the site");
+    const text = fs.readFileSync(path.join(outDir, dir, "index.html"), "utf8");
+    if (!text.includes(bannerRel) || !text.includes(badgeRel)) fail("/" + dir + "/ is missing its unified obsidian masthead banner or badge");
   }
   for (const { item, file } of withImages) {
     for (const key of ["image", "og"]) {

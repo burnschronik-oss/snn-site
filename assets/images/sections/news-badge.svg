@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="t-news">
+  <title id="t-news">US News seal</title>
+  <defs>
+    <path id="top-news" d="M 256,256 m -176,0 a 176,176 0 1,1 352,0" fill="none"/>
+    <path id="bot-news" d="M 42,256 A 214,214 0 0,0 470,256" fill="none"/>
+    <radialGradient id="gCore" cx="50%" cy="38%" r="70%">
+      <stop offset="0" stop-color="#1c2129"/>
+      <stop offset="1" stop-color="#0d0d12"/>
+    </radialGradient>
+    <linearGradient id="gAccent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8ff7a"/>
+      <stop offset="0.55" stop-color="#b6ff3c"/>
+      <stop offset="1" stop-color="#7fd61a"/>
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="250" fill="#0d0d12"/>
+  <circle cx="256" cy="256" r="244" fill="#b6ff3c"/>
+  <circle cx="256" cy="256" r="150" fill="url(#gCore)"/>
+  <circle cx="256" cy="256" r="150" fill="none" stroke="#0d0d12" stroke-width="6"/>
+  <circle cx="256" cy="256" r="140" fill="none" stroke="#b6ff3c" stroke-width="2.5" opacity=".55"/>
+  <text font-family="Barlow Condensed" font-weight="800" font-size="58" letter-spacing="6" fill="#0d0d12">
+    <textPath xlink:href="#top-news" href="#top-news" startOffset="50%" text-anchor="middle">US CANNABIS NEWS</textPath>
+  </text>
+  <text font-family="Barlow Condensed" font-weight="800" font-size="48" letter-spacing="7" fill="#0d0d12">
+    <textPath xlink:href="#bot-news" href="#bot-news" startOffset="50%" text-anchor="middle">21+ · DAILY DESK</textPath>
+  </text>
+  <circle cx="62" cy="256" r="8" fill="#0d0d12"/>
+  <circle cx="450" cy="256" r="8" fill="#0d0d12"/>
+  <g transform="translate(256 212)">
+    <rect x="-56" y="-48" width="112" height="84" rx="10" fill="none" stroke="url(#gAccent)" stroke-width="11"/>
+      <line x1="-36" y1="-22" x2="36" y2="-22" stroke="#b6ff3c" stroke-width="10" stroke-linecap="round"/>
+      <line x1="-36" y1="0" x2="36" y2="0" stroke="#f3f0e6" stroke-width="8" stroke-linecap="round"/>
+      <line x1="-36" y1="18" x2="14" y2="18" stroke="#f3f0e6" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <text x="256" y="372" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="72" letter-spacing="6" fill="#f3f0e6">NW</text>
+</svg>
