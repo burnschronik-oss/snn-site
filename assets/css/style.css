@@ -2138,3 +2138,49 @@ main.wb .wb-card-dek .river-dek{display:inline;margin:0;color:inherit;font:inher
 
 /* Section subpages without the circular seal (Sean, Dec. 26, 2026): kicker sits flush-left above the title. */
 .wb-lockup-noseal{gap:0}
+
+/* Weekly Burn score badge + score card */
+.wb-score-badge{display:grid;grid-template-columns:auto 1fr;grid-template-areas:"kicker num" "label num" "note num" "link num";column-gap:16px;align-items:center;margin:18px 0 6px;padding:14px 18px;border:2px solid #b6ff3c;border-radius:14px;background:linear-gradient(135deg,rgba(182,255,60,.14),rgba(182,255,60,.03));box-shadow:0 0 28px rgba(182,255,60,.18)}
+.wb-score-badge .wb-score-kicker{grid-area:kicker;font:800 11px/1.2 var(--disp);letter-spacing:.16em;text-transform:uppercase;color:#b6ff3c}
+.wb-score-badge .wb-score-label{grid-area:label;font:900 22px/1.1 var(--disp);letter-spacing:.02em;text-transform:uppercase;color:#fff;margin-top:2px}
+.wb-score-badge .wb-score-num{grid-area:num;justify-self:end;font:900 64px/.85 var(--serif-d, var(--disp));color:#b6ff3c;letter-spacing:-.03em;white-space:nowrap;text-shadow:0 0 26px rgba(182,255,60,.45)}
+.wb-score-badge .wb-score-num small{font:800 18px/1 var(--disp);color:#fff;margin-left:4px;letter-spacing:0}
+.wb-score-badge .wb-score-note{grid-area:note;font-size:13px;line-height:1.3;color:#c9cec9;margin-top:4px}
+.wb-score-badge .wb-score-link{grid-area:link;font:700 13px/1.3 var(--disp);color:#b6ff3c;text-decoration:underline;margin-top:4px;justify-self:start}
+.wb-score-card{clear:both;margin:22px 0 26px;padding:22px 20px 18px;border:2px solid #b6ff3c;border-radius:16px;background:linear-gradient(160deg,rgba(182,255,60,.12),rgba(182,255,60,.02) 60%);box-shadow:0 0 34px rgba(182,255,60,.16);text-align:center}
+.wb-score-card .wb-score-kicker{margin:0 0 6px;font:800 12px/1.2 var(--disp);letter-spacing:.16em;text-transform:uppercase;color:#b6ff3c}
+.wb-score-card h3{margin:0;font:900 26px/1.1 var(--disp);letter-spacing:.04em;text-transform:uppercase;color:#fff}
+.wb-score-card .wb-score-big{margin:6px 0 2px;padding-bottom:10px;font:900 112px/1.05 var(--serif-d, var(--disp));color:#b6ff3c;letter-spacing:-.04em;text-shadow:0 0 36px rgba(182,255,60,.45)}
+.wb-score-card .wb-score-big span{font:800 30px/1 var(--disp);color:#fff;margin-left:8px;letter-spacing:0}
+.wb-score-card .wb-score-note{clear:both;margin:34px 0 16px;font-size:15px;color:#d6dbd6}
+.wb-score-rows{margin:0;display:grid;gap:10px;text-align:left}
+.wb-score-row{display:grid;grid-template-columns:8.6rem 1fr;gap:12px;align-items:center;padding:6px 0;border-top:1px solid rgba(182,255,60,.18)}
+.wb-score-row dt{font:800 13px/1.2 var(--disp);letter-spacing:.08em;text-transform:uppercase;color:#e8ece8}
+.wb-score-row dd{margin:0;display:grid;grid-template-columns:1fr 2.6rem;gap:10px;align-items:center}
+.wb-score-row dd b{font:900 18px/1 var(--disp);color:#fff;text-align:right}
+.wb-bar{display:block;height:10px;border-radius:6px;background:rgba(255,255,255,.12);overflow:hidden}
+.wb-bar i{display:block;height:100%;border-radius:6px;background:#b6ff3c}
+.wb-score-total{border-top:2px solid #b6ff3c;margin-top:4px;padding-top:10px}
+.wb-score-total dt,.wb-score-total dd b{color:#b6ff3c;font-size:18px}
+.wb-score-total dd{grid-template-columns:1fr 2.6rem}
+html[data-theme="light"] .wb-score-badge{border-color:#3f7d00;background:linear-gradient(135deg,rgba(90,163,0,.14),rgba(90,163,0,.03));box-shadow:none}
+html[data-theme="light"] .wb-score-badge .wb-score-kicker,html[data-theme="light"] .wb-score-badge .wb-score-link{color:#2f6b00}
+html[data-theme="light"] .wb-score-badge .wb-score-label{color:#0d0d12}
+html[data-theme="light"] .wb-score-badge .wb-score-num{color:#2f6b00;text-shadow:none}
+html[data-theme="light"] .wb-score-badge .wb-score-num small{color:#0d0d12}
+html[data-theme="light"] .wb-score-badge .wb-score-note{color:#3d433d}
+html[data-theme="light"] .wb-score-card{border-color:#3f7d00;background:linear-gradient(160deg,rgba(90,163,0,.12),rgba(90,163,0,.02) 60%);box-shadow:none}
+html[data-theme="light"] .wb-score-card .wb-score-kicker{color:#2f6b00}
+html[data-theme="light"] .wb-score-card h3{color:#0d0d12}
+html[data-theme="light"] .wb-score-card .wb-score-big{color:#2f6b00;text-shadow:none}
+html[data-theme="light"] .wb-score-card .wb-score-big span{color:#0d0d12}
+html[data-theme="light"] .wb-score-card .wb-score-note{color:#3d433d}
+html[data-theme="light"] .wb-score-row{border-top-color:rgba(47,107,0,.22)}
+html[data-theme="light"] .wb-score-row dt{color:#1d221d}
+html[data-theme="light"] .wb-score-row dd b{color:#0d0d12}
+html[data-theme="light"] .wb-bar{background:rgba(0,0,0,.1)}
+html[data-theme="light"] .wb-bar i{background:#4c8f00}
+html[data-theme="light"] .wb-score-total{border-top-color:#3f7d00}
+html[data-theme="light"] .wb-score-total dt,html[data-theme="light"] .wb-score-total dd b{color:#2f6b00}
+@media (max-width:380px){.wb-score-badge{padding:12px 14px;column-gap:10px}.wb-score-badge .wb-score-num{font-size:54px}.wb-score-badge .wb-score-label{font-size:19px}.wb-score-row{grid-template-columns:7.4rem 1fr}}
+

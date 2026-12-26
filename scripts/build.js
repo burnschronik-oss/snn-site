@@ -1115,7 +1115,21 @@ function validateReviewPhotos(photos, where) {
 }
 
 function validateReviewRating(rating, where) {
-  only(rating, ["scale", "look", "nose", "flavor", "hydration", "burn", "feel", "high", "overall", "stage_label", "start", "vigor", "structure", "notes_to_date"], where);
+  only(rating, ["scale", "look", "nose", "flavor", "hydration", "burn", "feel", "high", "overall", "stage_label", "start", "vigor", "structure", "notes_to_date", "breakdown"], where);
+  if (rating.breakdown !== undefined) {
+    if (!Array.isArray(rating.breakdown) || rating.breakdown.length < 2) fail(`${where}.breakdown must list at least two category scores`);
+    rating.breakdown.forEach((row, index) => {
+      const at = `${where}.breakdown[${index}]`;
+      if (!row || typeof row !== "object" || Array.isArray(row)) fail(`${at} must be an object`);
+      only(row, ["label", "score"], at);
+      str(row, "label", at);
+      if (typeof row.score !== "number" || row.score < 1 || row.score > 5) fail(`${at}.score must be a number from 1 to 5`);
+    });
+    const avg = rating.breakdown.reduce((sum, row) => sum + row.score, 0) / rating.breakdown.length;
+    if (typeof rating.overall !== "number" || Math.abs(avg - rating.overall) > 1e-9) {
+      fail(`${where}.overall ${rating.overall} is not the true average of the breakdown (${avg})`);
+    }
+  }
   RATING_KEYS.forEach((key) => {
     const value = rating[key];
     if (value === undefined || value === null || value === "") return;
@@ -2653,9 +2667,32 @@ function heroSliderStories(stories, lead) {
   return [lead, ...stories.filter((story) => story.path !== lead.path)].slice(0, count);
 }
 
-function renderHeroSlider(stories, lead, prefix) {
+function heroReviewSlide(review, prefix) {
+  const pic = review.image ? sliderImageOf(review.image) : null;
+  return {
+    href: `${prefix || ""}${String(review.path || reviewPath(review)).replace(/^\//, "")}`,
+    path: review.path || reviewPath(review),
+    headline: review.title,
+    dek: "",
+    kicker: "The Weekly Burn",
+    by: `By ${esc(review.byline || "Sean")} · <time datetime="${esc(review.date)}">${esc(formatLong(review.date))}</time>`,
+    image: pic ? { src: pic.image, alt: pic.alt, width: pic.width, height: pic.height } : null,
+    credit: pic ? `${esc(pic.caption || "")}${pic.credit ? ` ${renderPhotoCredit(pic.credit)}` : ""}` : "",
+  };
+}
+
+function renderHeroSlider(stories, lead, prefix, reviews = []) {
   const ordered = heroSliderStories(stories, lead);
   const slides = ordered.map((story, index) => heroStorySlide(story, prefix, { eager: index === 0 }));
+  // Sean, Dec. 25, 2026: put The Weekly Burn on the homepage slider when Saturday's reviews are out.
+  const burnSlides = (reviews || [])
+    .filter((review) => review.date === "2026-12-26" && review.publish !== false)
+    .sort((a, b) => String(a.slug).localeCompare(String(b.slug)))
+    .map((review) => heroReviewSlide(review, prefix));
+  if (burnSlides.length) {
+    slides.unshift(...burnSlides);
+    slides.forEach((slide, index) => { slide.eager = index === 0; });
+  }
   const gift = pinnedLive();
   if (gift) slides.splice(Math.min(1, slides.length), 0, heroPinnedSlide(gift, prefix));
   const second = sliderSecondLive();
@@ -3142,7 +3179,7 @@ function renderRollingFront(stories, edition, ctx) {
   return `${partial("notice.html")}
   <div class="front-hero${brief ? "" : " no-brief"}">
   <section class="front-lead" aria-label="Lead story">
-    ${heroSliderOn() ? renderHeroSlider(stories, lead, prefix) : `${renderFrontLead(lead, prefix)}
+    ${heroSliderOn() ? renderHeroSlider(stories, lead, prefix, ctx.reviews || []) : `${renderFrontLead(lead, prefix)}
     ${shareLink(prefix || "./", lead.path, lead.headline)}`}
   </section>
   ${renderGiveawayBanner(prefix)}
@@ -3598,6 +3635,36 @@ function renderFacts(product, category) {
   return `<dl class="kit-facts review-facts">${rows.map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join("")}</dl>`;
 }
 
+
+// Prominent Weekly Burn score badge and breakdown card (Sean, Dec. 25, 2026: the overall score is always needed and must be the true average).
+function reviewScoreBreakdown(rating) {
+  return rating && Array.isArray(rating.breakdown) && rating.breakdown.length ? rating.breakdown : null;
+}
+
+function scoreNumber(n) {
+  const rounded = Math.round(Number(n) * 100) / 100;
+  if (Number.isInteger(rounded)) return rounded.toFixed(2);
+  const text = String(rounded);
+  return text.includes(".") && text.split(".")[1].length === 1 ? rounded.toFixed(2) : text;
+}
+
+function categoryScoreText(n) {
+  return Number.isInteger(n) ? String(n) : String(n);
+}
+
+function renderReviewScoreCard(rating, opts = {}) {
+  const rowsIn = reviewScoreBreakdown(rating);
+  if (!rowsIn) return "";
+  const avg = rowsIn.reduce((sum, row) => sum + row.score, 0) / rowsIn.length;
+  const two = (n) => Number(n).toFixed(2);
+  const countWord = rowsIn.length === 6 ? "six" : rowsIn.length === 5 ? "five" : String(rowsIn.length);
+  if (opts.badge) {
+    return `<aside class="wb-score-badge" aria-label="Overall score ${two(avg)} out of 5"><span class="wb-score-kicker">The Weekly Burn</span><span class="wb-score-label">Overall Score</span><span class="wb-score-num">${two(avg)}<small>/ 5</small></span><span class="wb-score-note">True average of my ${countWord} category scores</span><a class="wb-score-link" href="#score-card">See the breakdown</a></aside>`;
+  }
+  const rows = rowsIn.map((row) => `<div class="wb-score-row"><dt>${esc(row.label)}</dt><dd><span class="wb-bar" aria-hidden="true"><i style="width:${(row.score / 5) * 100}%"></i></span><b>${esc(categoryScoreText(row.score))}</b></dd></div>`).join("");
+  return `<aside class="rating-card wb-score-card" id="score-card"><p class="wb-score-kicker">The Weekly Burn score card</p><h3>Overall Score</h3><div class="overall wb-score-big">${two(avg)}<span>/ 5</span></div><p class="wb-score-note">Overall (average of the ${countWord}): ${two(avg)}/5</p><dl class="wb-score-rows">${rows}<div class="wb-score-row wb-score-total"><dt>Overall</dt><dd><b>${two(avg)}</b></dd></div></dl></aside>`;
+}
+
 function renderRating(rating) {
   if (!rating || rating.overall === null || rating.overall === undefined || rating.overall === "") {
     const stage = [];
@@ -3883,12 +3950,18 @@ function renderReviewArticle(review, prefix) {
     ? `Reader review, edited by The Stoner Post${review.byline ? `. ${review.byline}` : ""}`
     : review.byline;
   const extras = buildS1Extras(review, prefix);
+  const scoreCard = reviewScoreBreakdown(review.rating);
   let proseCount = 0;
+  let scorePlaced = false;
   const body = review.body.map((block) => {
     let html = renderColumnBlock(block);
     if (isProseBlock(block)) {
       proseCount++;
       if (extras.has(proseCount)) html += "\n" + extras.get(proseCount);
+    }
+    if (scoreCard && !scorePlaced && block && typeof block === "object" && block.type === "h2" && /^My .+ scores$/i.test(String(block.html || ""))) {
+      html += "\n" + renderReviewScoreCard(review.rating);
+      scorePlaced = true;
     }
     return html;
   }).join("\n");
@@ -3901,6 +3974,7 @@ function renderReviewArticle(review, prefix) {
     ${renderS1Figcap(review.image)}
     <p class="dek s1-dek">${esc(review.dek)}</p>
     <p class="byline s1-by"><span>${esc(who)}</span><i></i><time datetime="${esc(review.date)}">${esc(formatLong(review.date))}</time></p>
+    ${scoreCard ? renderReviewScoreCard(review.rating, { badge: true }) : ""}
     ${renderMetaRow(wordCount(`${review.title} ${review.dek} ${blocksText(review.body)}`), renderTopicChips(review.path, prefix))}
     <div class="s1-prose">
     ${renderStonerLanguage(review)}
@@ -3908,9 +3982,9 @@ function renderReviewArticle(review, prefix) {
     <p class="strain-law">${esc(review.notice_21 || REVIEW_NOTICE)}</p>
     ${renderFacts(review.product, review.category)}
     ${body}
-    ${renderRating(review.rating)}
+    ${scoreCard ? (scorePlaced ? "" : renderReviewScoreCard(review.rating)) : renderRating(review.rating)}
     ${renderReviewPhotos(review.photos, prefix)}
-    ${renderReviewAsk(prefix)}
+    ${blocksText(review.body).toLowerCase().includes("honestly review") ? "" : renderReviewAsk(prefix)}
     </div>
     ${renderS1ArtCredits(review)}
     ${sources}
