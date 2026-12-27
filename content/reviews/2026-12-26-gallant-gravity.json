@@ -24,7 +24,14 @@
     "alt": "The Gallant Gravity kit on dark studio slate: the gray box, the blue outer water container with its lid, and the clear borosilicate glass inner bottle.",
     "caption": "Photo: The Stoner Post (AI-edited studio photo based on our own unboxing photo)",
     "width": 1600,
-    "height": 900
+    "height": 900,
+    "slider": {
+      "image": "images/articles/photos/gallant-gravity-slider.webp",
+      "alt": "The Gallant Gravity kit on dark studio slate: the gray box, the blue outer water container with its lid, and the clear borosilicate glass inner bottle.",
+      "caption": "Photo: The Stoner Post (AI-edited studio photo based on our own unboxing photo)",
+      "width": 1780,
+      "height": 900
+    }
   },
   "rating": {
     "overall": 4.2,

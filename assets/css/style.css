@@ -1041,6 +1041,15 @@ body.is-printing-recipe .recipe-photo{display:none !important}
 .hs-dot:hover{background:rgba(255,255,255,.8)}
 .hs-dot.is-active,.hs-dot.is-active:hover{width:32px;background:#b6ff3c;box-shadow:0 0 12px rgba(182,255,60,.55)}
 .hero-slider [hidden]{display:none !important}
+/* Dec. 27, 2026 (Sean): center the two Weekly Burn slider photos on the product.
+   Mobile crops a narrow strip, so each slide gets its own focal point; desktop shows more of the frame. */
+.hs-slide .lead-x-link[href*="astronauts-space-milks/"] img{object-position:72% 50%}
+.hs-slide .lead-x-link[href*="gallant-gravity/"] img{object-position:73% 50%}
+@media (min-width:761px){
+  .hs-slide .lead-x-link[href*="astronauts-space-milks/"] img{object-position:100% 50%}
+  .hs-slide .lead-x-link[href*="gallant-gravity/"] img{object-position:88% 50%}
+}
+
 @media (prefers-reduced-motion:reduce){.hs-slide{transition:none}.hs-arrow,.hs-pause,.hs-arrow svg,.hs-dot{transition:none}.hs-arrow:active,.hs-pause:active{transform:none}.hs-prev:hover svg,.hs-next:hover svg{transform:none}}
 @media (max-width:640px){
   .hs-controls{left:18px;bottom:var(--hs-credit, 70px)}
