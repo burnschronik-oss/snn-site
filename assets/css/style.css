@@ -1044,7 +1044,7 @@ body.is-printing-recipe .recipe-photo{display:none !important}
 /* Dec. 27, 2026 (Sean): center the two Weekly Burn slider photos on the product.
    Mobile crops a narrow strip, so each slide gets its own focal point; desktop shows more of the frame. */
 .hs-slide .lead-x-link[href*="astronauts-space-milks/"] img{object-position:72% 50%}
-.hs-slide .lead-x-link[href*="gallant-gravity/"] img{object-position:73% 50%}
+.hs-slide .lead-x-link[href*="gallant-gravity/"] img{object-position:82% 50%}
 @media (min-width:761px){
   .hs-slide .lead-x-link[href*="astronauts-space-milks/"] img{object-position:100% 50%}
   .hs-slide .lead-x-link[href*="gallant-gravity/"] img{object-position:88% 50%}
