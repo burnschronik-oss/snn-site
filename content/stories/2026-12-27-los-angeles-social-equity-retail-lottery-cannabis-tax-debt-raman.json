@@ -1,0 +1,54 @@
+{
+  "slug": "los-angeles-social-equity-retail-lottery-cannabis-tax-debt-raman",
+  "lead": true,
+  "position": 1,
+  "date": "2026-12-27",
+  "category": "Lifestyle & Culture · SoCal Local",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Dec. 27, 2026",
+  "headline": "Los Angeles Picked 336 Social Equity Applicants for New Dispensary Licenses. The City's Tax Debt Problem Is Waiting for Them",
+  "dek": "The city's Dec. 4 lottery was only its third round of new retail storefront openings since 2017. The winners have two years to file, and they are walking into a market where more than 600 cannabis businesses owe City Hall nearly $394 million.",
+  "stonerLanguage": "Los Angeles just gave 336 social equity applicants a shot at opening a licensed dispensary, but the city's licensed shops are buried in back taxes and fighting unlicensed stores. Mayor Raman campaigned on cutting the city cannabis tax, so watch whether City Hall actually does it in 2027.",
+  "body": "On Dec. 4, the Los Angeles Department of Cannabis Regulation held a lottery and selected 336 Social Equity Individual Applicants for the chance to apply for a retail storefront license. DCR says it was only the third time since 2017 that the city released retail storefront application opportunities.\n\nThe selectees have up to two years to submit a pre-application. They would be entering a market where more than 600 cannabis business owners owed the city nearly $394 million in taxes as of October, according to the city's Office of Finance, as reported by LAist.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/los-angeles-social-equity-retail-lottery-cannabis-tax-debt-raman/",
+    "label": "Read the full feature →"
+  },
+  "also": {
+    "href": "https://cannabis.lacity.gov/articles/december-2026-news-bulletin-0",
+    "label": "L.A. Department of Cannabis Regulation",
+    "prefix": "source:"
+  },
+  "accentPhrase": "336 Social Equity Applicants",
+  "image": {
+    "image": "images/articles/los-angeles-social-equity-retail-lottery-cannabis-tax-debt-raman-hero.webp",
+    "og": "images/articles/los-angeles-social-equity-retail-lottery-cannabis-tax-debt-raman-og.jpg",
+    "alt": "The fountain and stone facade of Los Angeles City Hall in downtown Los Angeles.",
+    "caption": "Los Angeles City Hall in downtown Los Angeles. Photo by Levi Clancy, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Levi Clancy",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Los_Angeles_City_Hall,_Downtown_Los_Angeles,_California_07.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-business-storefront-awning.png",
+      "alt": "Editorial gouache illustration of a stylish forest-green and cream striped boutique storefront awning.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "336",
+    "label": "Social equity applicants picked in the Dec. 4 lottery",
+    "afterParagraph": 2
+  }
+}

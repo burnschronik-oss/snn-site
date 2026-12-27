@@ -1,0 +1,48 @@
+{
+  "slug": "california-dispensary-returns-holiday-gifts-defective-products",
+  "position": 3,
+  "date": "2026-12-27",
+  "category": "Lifestyle & Culture · Shopping",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Dec. 27, 2026",
+  "headline": "Got a Dud Holiday Weed Gift? What California Dispensaries Can and Can't Do About Returns",
+  "dek": "The week after Christmas is prime time for cracked carts and mystery eighths. California lets licensed shops take returns, but it bans them from reselling anything that comes back.",
+  "stonerLanguage": "If a holiday weed gift turns out to be broken, like a leaking cart, take it back to the shop you bought it from with the receipt and original packaging. California lets shops accept returns, but they can't put returned weed back on the shelf, so refunds and swaps are up to each store.",
+  "body": "California lets a licensed retailer accept customer returns of cannabis goods it previously sold, but the retailer shall not resell goods that come back, under Title 4, section 15410 of the California Code of Regulations.\n\nThat is why shop policies differ. We walk through what the rule says, what to bring back to the same store, and the lab-report request that starts Jan. 1.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/california-dispensary-returns-holiday-gifts-defective-products/",
+    "label": "Read the returns guide →"
+  },
+  "accentPhrase": "Dud Holiday Weed Gift",
+  "image": {
+    "image": "images/articles/california-dispensary-returns-holiday-gifts-defective-products-hero.webp",
+    "og": "images/articles/california-dispensary-returns-holiday-gifts-defective-products-og.jpg",
+    "alt": "Wrapped gift boxes stacked together.",
+    "caption": "Representative photo: wrapped gifts. Photo by ProjectManhattan, CC0 via Wikimedia Commons.",
+    "credit": {
+      "author": "ProjectManhattan",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gifts.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-business-receipt-roll.png",
+      "alt": "Editorial gouache illustration of a curled thermal retail receipt strip with abstract line items.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "also": {
+    "href": "https://www.law.cornell.edu/regulations/california/4-CCR-15410",
+    "label": "4 CCR section 15410",
+    "prefix": "source:"
+  }
+}

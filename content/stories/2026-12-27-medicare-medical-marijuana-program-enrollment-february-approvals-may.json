@@ -1,0 +1,53 @@
+{
+  "slug": "medicare-medical-marijuana-program-enrollment-february-approvals-may",
+  "position": 6,
+  "date": "2026-12-27",
+  "category": "Federal · Medicare",
+  "categoryClass": "fed",
+  "source": "The Marijuana Herald",
+  "published": "Dec. 27, 2026",
+  "headline": "Medicare Expects to Open Sign-Ups for Its Medical Marijuana Program in February, With Approvals by May",
+  "dek": "CMS says health organizations in its LEAD Model will get a two-month window in February and March 2027 to opt into offering state-licensed medical marijuana, which joins the program June 1.",
+  "stonerLanguage": "Medicare's plan to let some health groups give patients state-licensed medical marijuana starts taking shape in February, when those groups can sign up. Patients wouldn't buy it at a dispensary; a doctor in the program would provide it.",
+  "body": "The Centers for Medicare & Medicaid Services expects to start letting participating health organizations sign up for its expanded medical marijuana program in February, with approvals expected by May, The Marijuana Herald reported Sunday, citing updated federal guidance.\n\nOrganizations in Medicare's Long-term Enhanced ACO Design, or LEAD, Model would have a two-month window in February and March 2027 to opt in. \"CMS anticipates a February–March 2027 election window and plan approvals by May,\" the agency said. CMS confirmed on Dec. 22 that its existing hemp program will expand to include qualifying state-licensed medical marijuana products starting June 1, 2027.\n\nUnder the expanded program, participating organizations could provide eligible Medicare patients with up to $500 a year in qualifying hemp and medical marijuana products combined, at no cost to the patient. The organizations cover the cost themselves, and Medicare does not reimburse them directly. Groups already approved for hemp would have to submit a revised plan to add medical marijuana.\n\nPatients generally must be at least 18, and people who are pregnant or breastfeeding are not eligible. Inhalable products and products sold for recreational use are excluded, and all products must be independently tested. Products would come directly from a physician in a participating organization, so patients could not buy marijuana at a dispensary and send in receipts. The LEAD Model itself launches Jan. 1, 2027, starting with qualifying hemp products.",
+  "link": {
+    "href": "https://themarijuanaherald.com/2026/12/medicare-officials-expect-medical-marijuana-program-enrollment-to-open-in-february-with-approvals-by-may/",
+    "label": "The Marijuana Herald →"
+  },
+  "also": {
+    "href": "https://thestonerpost.com/news/2026/12/19/medicare-lead-model-medical-marijuana-june-2027/",
+    "label": "our earlier story",
+    "prefix": "background:"
+  },
+  "accentPhrase": "February",
+  "image": {
+    "image": "images/articles/medicare-medical-marijuana-program-enrollment-february-approvals-may-hero.webp",
+    "og": "images/articles/medicare-medical-marijuana-program-enrollment-february-approvals-may-og.jpg",
+    "alt": "The Hubert H. Humphrey Building, headquarters of the U.S. Department of Health and Human Services, near Capitol Hill in Washington, D.C.",
+    "caption": "The Hubert H. Humphrey Building, headquarters of the U.S. Department of Health and Human Services in Washington, D.C. (file photo). Photo by Carol M. Highsmith, public domain via Wikimedia Commons.",
+    "credit": {
+      "author": "Carol M. Highsmith",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hubert_H._Humphrey_Building,_located_at_the_foot_of_Capitol_Hill,_Washington,_D.C_LCCN2013634632.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-science-lab-clipboard.png",
+      "alt": "Editorial gouache illustration of an aluminum lab clipboard holding a color-coded bar chart sheet.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "$500",
+    "label": "Yearly product amount participating groups could provide",
+    "afterParagraph": 3
+  }
+}

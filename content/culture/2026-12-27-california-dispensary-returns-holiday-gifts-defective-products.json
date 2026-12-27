@@ -1,0 +1,105 @@
+{
+  "title": "Got a Dud Holiday Weed Gift? What California Dispensaries Can and Can't Do About Returns",
+  "dek": "The week after Christmas is prime time for cracked carts and mystery eighths. California lets licensed shops take returns, but it bans them from reselling anything that comes back.",
+  "stonerLanguage": "If a holiday weed gift turns out to be broken, like a leaking cart, take it back to the shop you bought it from with the receipt and original packaging. California lets shops accept returns, but they can't put returned weed back on the shelf, so refunds and swaps are up to each store.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-27",
+  "slug": "california-dispensary-returns-holiday-gifts-defective-products",
+  "category": "Lifestyle & Culture · Shopping",
+  "categoryClass": "life",
+  "tags": [
+    "socal",
+    "shopping",
+    "returns",
+    "dispensary",
+    "holidays",
+    "california"
+  ],
+  "accentPhrase": "Dud Holiday Weed Gift",
+  "body": [
+    "Somewhere in Southern California this weekend, somebody is holding a vape cartridge that won't hit, a gummy jar with a busted seal, or an eighth that smells like a hay bale. It was a gift, or it was a treat-yourself buy from the week before Christmas, and now the question is whether the dispensary will take it back.",
+    "The short answer is maybe. California's rules don't ban returns outright, but they make reselling returned cannabis illegal, which is why so many shops post \"all sales are final\" signs at the register.",
+    {
+      "type": "h2",
+      "html": "What the state rule actually says",
+      "glance": "Under 4 CCR section 15410, a licensed retailer may accept customer returns but shall not resell returned cannabis goods."
+    },
+    "The rule is [Title 4, section 15410 of the California Code of Regulations](https://www.law.cornell.edu/regulations/california/4-CCR-15410), \"Customer Return of Cannabis Goods.\" It defines a customer return as cannabis goods that a customer brings back to the licensed retailer they bought them from.",
+    "Two lines matter most. Subsection (b) says a licensed retailer \"may accept customer returns\" of cannabis goods it previously sold. Subsection (c) says a licensed retailer \"shall not resell cannabis goods that have been returned.\" Defective manufactured products that come back may be destroyed or sent back to the distributor the shop got them from.",
+    "So the state leaves the decision to the shop. A store can take your leaky cart back. It just can't turn around and sell that cart to the next person, which means every accepted return costs the shop money. That is why policies vary from store to store.",
+    {
+      "type": "h2",
+      "html": "How to give yourself the best shot",
+      "glance": "Bring the receipt and the original packaging back to the same licensed shop, and go sooner rather than later."
+    },
+    "Because the rule ties a return to the retailer that sold the product, take it back to the same shop, not a different location of a different chain. Bring the receipt. Bring the original packaging with the batch label still readable, so staff can match it to what they sold.",
+    "Go soon rather than waiting weeks. If you bought through delivery, check the retailer's own policy before making a trip.",
+    "Be reasonable about what counts as a problem. A cartridge that leaks, clogs or never worked, a broken seal, or flower that looks moldy are the kinds of defects shops tend to look at. Not liking the strain is not a defect, and most shops will tell you so.",
+    {
+      "type": "h2",
+      "html": "Starting Thursday, you can ask for the lab report",
+      "glance": "Beginning Jan. 1, 2027, California retailers must give customers a product's certificate of analysis on request."
+    },
+    "If the problem is quality rather than a broken part, there is a new tool coming. Starting Jan. 1, 2027, [California Assembly Bill 1965](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1965) requires licensed retailers to provide the certificate of analysis for a product when a customer asks. That lab report shows what testing found, including potency and contaminants.",
+    "It won't get you a refund by itself. But if a product seems off, asking for the COA is a fair, legal request, and it gives you something concrete to show the shop.",
+    "If the product works fine and you just don't want it, don't count on a return. Ask the shop what its policy is before you open the package."
+  ],
+  "sources": [
+    {
+      "label": "California Code of Regulations, Title 4, Section 15410 (Customer Return of Cannabis Goods)",
+      "href": "https://www.law.cornell.edu/regulations/california/4-CCR-15410"
+    },
+    {
+      "label": "California AB 1965 bill text",
+      "href": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1965"
+    },
+    {
+      "label": "California Department of Cannabis Control, What's Legal",
+      "href": "https://cannabis.ca.gov/consumers/whats-legal/"
+    }
+  ],
+  "image": {
+    "image": "images/articles/california-dispensary-returns-holiday-gifts-defective-products-hero.webp",
+    "og": "images/articles/california-dispensary-returns-holiday-gifts-defective-products-og.jpg",
+    "alt": "Wrapped gift boxes stacked together.",
+    "caption": "Representative photo: wrapped gifts. Photo by ProjectManhattan, CC0 via Wikimedia Commons.",
+    "credit": {
+      "author": "ProjectManhattan",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gifts.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-business-receipt-roll.png",
+      "alt": "Editorial gouache illustration of a curled thermal retail receipt strip with abstract line items.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-business-kraft-dispensary-bag.png",
+      "alt": "Editorial gouache illustration of a crisp folded brown kraft paper retail bag with twisted handles.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "section": 1,
+      "paragraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "0",
+    "label": "Returned cannabis goods a licensed retailer may resell",
+    "afterParagraph": 5
+  },
+  "pullQuote": {
+    "text": "A store can take your leaky cart back. It just can't turn around and sell that cart to the next person.",
+    "kicker": "The Stoner Post · Shopping",
+    "afterParagraph": 6
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "title": "Leggy Cannabis Seedlings in Winter: Why They Stretch and How to Save Them",
+  "dek": "Long, thin stems with big gaps between leaves usually mean a seedling isn't getting enough light. Better light stops more stretching, but it won't shrink a stem that already shot up.",
+  "stonerLanguage": "If a new cannabis seedling looks tall, skinny and floppy, it's usually reaching for more light. Move the light closer a little at a time, and when you repot, bury part of the stretched stem so the plant can stand up.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-27",
+  "slug": "leggy-cannabis-seedlings-winter-light-stretch",
+  "tags": [
+    "grow",
+    "seedlings",
+    "light",
+    "winter",
+    "home grow",
+    "indoor"
+  ],
+  "accentPhrase": "Why They Stretch",
+  "body": [
+    "Winter seedlings started on a windowsill, or under a lamp hung too high, often come up looking like bean sprouts: a long, thin stem, small leaves spaced far apart, and a lean toward the light.",
+    "That stretch is the plant trying to reach brighter light. It is common, and most leggy seedlings can still be saved if you catch it early.",
+    {
+      "type": "h2",
+      "html": "What makes seedlings stretch",
+      "glance": "Weak or distant light is the usual cause. Heat, a closed humidity dome and crowded trays can add to it."
+    },
+    "Leggy cannabis seedlings have long, thin stems with small leaves far apart, and they often lean or fall over, according to a [Kind Seed Co. guide published Oct. 15, 2026](https://kindseed.com/leggy-cannabis-seedlings/). The usual cause is too little light. Heat and crowding add to the problem.",
+    "University of Maryland Extension notes that natural light from a window is seldom enough for strong seedling growth, and that stems usually stretch and lean toward the light, the same guide says.",
+    "University of New Hampshire Extension explains why. A seed that sprouts in low light behaves as if it is under a canopy of competing leaves, so it stretches its stem to reach the sun.",
+    {
+      "type": "h2",
+      "html": "How to tell light is the problem",
+      "glance": "Seedlings that all lean the same way, or long bare stem between the seed leaves and the first true leaves, point to low light."
+    },
+    "Look at the angle. Seedlings that all lean the same way are chasing a light source. Look at the gaps. A long bare stem between the seed leaves and the first true leaves points to low light in the first days.",
+    "Check the edges of the tray. If edge plants stretch more than the middle, the light may not cover the whole tray. Put sprouts under light as soon as they break the soil, rather than leaving them in the dark for days.",
+    "Extension guidance for indoor seedlings, written for garden plants generally, gives starting distances: fluorescent tubes about 1 to 2 inches above seedlings in one University of Maryland recommendation, and LED fixtures about 8 to 12 inches away in Iowa State guidance, for 14 to 16 hours a day. Strong LEDs vary, so the maker's height chart is the better first setting.",
+    {
+      "type": "h2",
+      "html": "Fixing a stem that already stretched",
+      "glance": "More light stops further stretching. When you repot, bury part of the stretched stem so the seedling is sturdier."
+    },
+    "Once a stem has stretched, adding light will not shrink it back down, UNH Extension notes. Better light stops further stretch.",
+    "Move the light closer in small steps over a few days, and watch the leaves. Stretching means bring it closer. Pale, bleached or crispy tops mean back it off.",
+    "When you repot, most leggy seedlings can be helped by burying part of the stem, which gives the plant a shorter, sturdier top above the soil. Don't bury it so deep that the leaves sit under the soil.",
+    "Space crowded seedlings so they don't shade each other, and vent a warm, humid dome if growth looks soft and fast. Then keep checking the stem for a few days. If it stops getting longer and the leaves fill in, the light is doing its job."
+  ],
+  "sources": [
+    {
+      "label": "Kind Seed Co., Leggy Cannabis Seedlings: Causes and Quick Fixes (Oct. 15, 2026)",
+      "href": "https://kindseed.com/leggy-cannabis-seedlings/"
+    }
+  ],
+  "image": {
+    "image": "images/articles/leggy-cannabis-seedlings-winter-light-stretch-hero.webp",
+    "og": "images/articles/leggy-cannabis-seedlings-winter-light-stretch-og.jpg",
+    "alt": "Two small cannabis seedlings with green leaves growing in bare soil.",
+    "caption": "Young cannabis seedlings in soil. Photo by Mar11, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Mar11",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_born_Cannabis_plant.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-grow-terracotta-planter.png",
+      "alt": "Editorial gouache illustration of a weathered terracotta flower pot filled with rich dark soil.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-grow-healthy-rootball.png",
+      "alt": "Editorial gouache illustration of a healthy branching ivory-white botanical root system.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "section": 2,
+      "paragraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "14–16",
+    "label": "Hours of light per day in extension seedling guidance",
+    "afterParagraph": 9
+  },
+  "pullQuote": {
+    "text": "Once a stem has stretched, adding light will not shrink it back down.",
+    "kicker": "The Stoner Post · Grow",
+    "afterParagraph": 11
+  }
+}

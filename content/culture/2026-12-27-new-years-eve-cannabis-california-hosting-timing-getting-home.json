@@ -1,0 +1,108 @@
+{
+  "title": "New Year's Eve With Weed in California: A Low-Key Plan for Hosting, Timing and Getting Home",
+  "dek": "Thursday night is four days away. Here's how to plan a relaxed countdown at home, stay within California's rules on where you can use cannabis, and make sure nobody drives high.",
+  "stonerLanguage": "For New Year's Eve, keep it simple: use cannabis only on private property where the owner allows it, go slow with edibles because they take a while to kick in, and line up a sober ride before the party starts.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-27",
+  "slug": "new-years-eve-cannabis-california-hosting-timing-getting-home",
+  "category": "Lifestyle & Culture · Holidays",
+  "categoryClass": "life",
+  "tags": [
+    "socal",
+    "new year's eve",
+    "hosting",
+    "holidays",
+    "california",
+    "driving"
+  ],
+  "accentPhrase": "New Year's Eve",
+  "body": [
+    "New Year's Eve lands on Thursday this year, which means a long weekend for a lot of people and a lot of living-room countdowns across Southern California. If weed is part of your night, a little planning keeps it fun instead of messy.",
+    "None of this is complicated. It comes down to where you are, how fast things kick in, and how everyone gets home.",
+    {
+      "type": "h2",
+      "html": "Where you can legally light up",
+      "glance": "California allows cannabis use on private property, but not in public places, and property owners and landlords can ban it."
+    },
+    "The [California Department of Cannabis Control](https://cannabis.ca.gov/consumers/whats-legal/) says you can use cannabis on private property, but not in public places like restaurants or bars. You also can't smoke cannabis where smoking tobacco is illegal, or within 1,000 feet of a school, day care or youth center while kids are present.",
+    "Property owners can ban cannabis use on their property. If you're heading to a friend's apartment, the lease may say no smoking. Hotels mostly don't allow it either. If the party is at a vacation rental, check with the owner first.",
+    "That makes a house party the easy option for most people. If you want to be out, some cities have licensed lounges, but most Southern California cities don't, so check before you plan around one.",
+    {
+      "type": "h2",
+      "html": "Go slow, especially with edibles",
+      "glance": "Edibles can take a while to kick in, so start low and wait before having more, especially if people are also drinking."
+    },
+    "The classic New Year's mistake is taking an edible at 11, feeling nothing at 11:30, and taking another. Edibles take longer to kick in than smoking, and the effects last longer too. Start with a small amount and give it plenty of time before deciding you need more.",
+    "Check the label for THC per serving and per package. A chocolate bar can hold several servings, and splitting it \"evenly\" at a party rarely is.",
+    "Lots of people drink on New Year's Eve. Mixing alcohol and cannabis can make the effects stronger and harder to predict, so if you do both, go easier on each.",
+    {
+      "type": "h2",
+      "html": "Hosting without surprises",
+      "glance": "Keep cannabis away from kids and pets, label anything infused, and have water, snacks and a chill spot ready."
+    },
+    "If you're hosting, keep anything infused clearly labeled and separate from regular snacks, especially if family or neighbors drop by. Keep it away from kids and pets. Our [holiday guide to keeping cannabis away from dogs and cats](https://thestonerpost.com/culture/keeping-cannabis-away-from-dogs-cats-holiday-guests/) covers the basics.",
+    "Put out water and snacks, and have a quiet room or couch for anyone who overdid it. Nobody needs a lecture at midnight, just a place to sit.",
+    {
+      "type": "h2",
+      "html": "Getting home",
+      "glance": "Plan the ride before the party starts: a designated sober driver, a rideshare, or staying over."
+    },
+    "Driving under the influence of cannabis is illegal in California, and the DCC notes that police can pull you over for a sobriety test if they suspect impairment. Holiday weekends bring extra enforcement.",
+    "The DCC also says it's illegal to have an open container of cannabis while driving or riding in a vehicle. If cannabis is in the car, it has to be in a sealed package or container, or in the trunk.",
+    "Pick the designated sober driver before anyone lights up, or plan on a rideshare or a couch. The countdown is better when nobody is worried about the drive home."
+  ],
+  "sources": [
+    {
+      "label": "California Department of Cannabis Control, What's Legal",
+      "href": "https://cannabis.ca.gov/consumers/whats-legal/"
+    },
+    {
+      "label": "The Stoner Post, Holiday Houseguests and Pets",
+      "href": "https://thestonerpost.com/culture/keeping-cannabis-away-from-dogs-cats-holiday-guests/"
+    }
+  ],
+  "image": {
+    "image": "images/articles/new-years-eve-cannabis-california-hosting-timing-getting-home-hero.webp",
+    "og": "images/articles/new-years-eve-cannabis-california-hosting-timing-getting-home-og.jpg",
+    "alt": "Houses covered in holiday lights at night.",
+    "caption": "Holiday lights on a residential street. Photo by Rhododendrites, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Rhododendrites",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dyker_Lights_(62317).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-socal-neon-leaf-sign.png",
+      "alt": "Editorial gouache illustration of a glowing neon-green glass tube botanical sign.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-gear-smellproof-pouch.png",
+      "alt": "Editorial gouache illustration of a rugged charcoal carbon-lined smell-proof zippered travel pouch.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "section": 3,
+      "paragraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "21+",
+    "label": "Adult-use age for buying cannabis in California",
+    "afterParagraph": 3
+  },
+  "pullQuote": {
+    "text": "Pick the designated sober driver before anyone lights up, or plan on a rideshare or a couch.",
+    "kicker": "The Stoner Post · Holidays",
+    "afterParagraph": 12
+  }
+}

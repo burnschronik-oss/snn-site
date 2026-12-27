@@ -1,0 +1,48 @@
+{
+  "slug": "new-years-eve-cannabis-california-hosting-timing-getting-home",
+  "position": 5,
+  "date": "2026-12-27",
+  "category": "Lifestyle & Culture · Holidays",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Dec. 27, 2026",
+  "headline": "New Year's Eve With Weed in California: A Low-Key Plan for Hosting, Timing and Getting Home",
+  "dek": "Thursday night is four days away. Here's how to plan a relaxed countdown at home, stay within California's rules on where you can use cannabis, and make sure nobody drives high.",
+  "stonerLanguage": "For New Year's Eve, keep it simple: use cannabis only on private property where the owner allows it, go slow with edibles because they take a while to kick in, and line up a sober ride before the party starts.",
+  "body": "New Year's Eve is Thursday. California allows cannabis use on private property, but not in public places like restaurants or bars, and property owners can ban it.\n\nWe cover where you can legally use cannabis, why edibles need patience, and how to plan a sober ride home.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/new-years-eve-cannabis-california-hosting-timing-getting-home/",
+    "label": "Read the New Year's Eve guide →"
+  },
+  "accentPhrase": "New Year's Eve",
+  "image": {
+    "image": "images/articles/new-years-eve-cannabis-california-hosting-timing-getting-home-hero.webp",
+    "og": "images/articles/new-years-eve-cannabis-california-hosting-timing-getting-home-og.jpg",
+    "alt": "Houses covered in holiday lights at night.",
+    "caption": "Holiday lights on a residential street. Photo by Rhododendrites, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Rhododendrites",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dyker_Lights_(62317).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-socal-neon-leaf-sign.png",
+      "alt": "Editorial gouache illustration of a glowing neon-green glass tube botanical sign.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "also": {
+    "href": "https://cannabis.ca.gov/consumers/whats-legal/",
+    "label": "California DCC, What's Legal",
+    "prefix": "source:"
+  }
+}

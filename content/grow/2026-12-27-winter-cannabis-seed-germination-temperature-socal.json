@@ -1,0 +1,100 @@
+{
+  "title": "Winter Seed Starting in SoCal: Keep Cannabis Seeds Warm Enough to Sprout",
+  "dek": "Cold garage floors and chilly nights slow germination. Published cannabis and hemp studies put the sweet spot for the medium around 75 to 80°F, and below about 68°F seeds can stall.",
+  "stonerLanguage": "If your cannabis seeds aren't popping in winter, the dirt around them may just be too cold. Keep the soil or paper towel around 75 to 80°F, damp but not soaked, and most healthy seeds sprout in a few days.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-27",
+  "slug": "winter-cannabis-seed-germination-temperature-socal",
+  "tags": [
+    "grow",
+    "seeds",
+    "germination",
+    "winter",
+    "home grow",
+    "socal"
+  ],
+  "accentPhrase": "Warm Enough to Sprout",
+  "body": [
+    "Late December is when a lot of Southern California home growers start thinking about next season's seeds. The calendar says winter, but the bigger issue indoors is temperature right where the seed sits.",
+    "A seed on a cold garage floor or a windowsill can be several degrees colder than the air in the room. Germination depends on the temperature of the medium around the seed, not the thermostat across the room.",
+    {
+      "type": "h2",
+      "html": "The temperature range that works",
+      "glance": "Studies put optimal cannabis seed germination around 24 to 27°C (75 to 80°F). Below 20°C (68°F), sprouting slows sharply."
+    },
+    "Published germination studies on hemp and cannabis report optimal germination between roughly 20°C and 30°C, with a practical sweet spot around 24 to 27°C, or 75 to 80°F, according to a [Weedpedia guide to germination temperature](https://weedpedia.org/article/germination-temperature) that summarizes that research. Below 20°C, about 68°F, germination slows dramatically. Above 30°C, about 86°F, seeds risk damage to the embryo.",
+    "Speed changes with temperature too. At 25°C, viable cannabis seeds typically show a taproot within two to four days. At 17°C, the same seeds may take seven to 10 days or fail to germinate.",
+    "A stable warm start also helps a batch sprout together, often within a day or two of each other, which makes the next stage easier to manage.",
+    {
+      "type": "h2",
+      "html": "Damp, not soaked",
+      "glance": "Seeds need moisture and oxygen. A dripping-wet medium pushes oxygen out and raises the risk of rot."
+    },
+    "Cold is only half the winter problem. Seeds sitting in cold, wet medium are more vulnerable to damping-off pathogens that can kill the emerging root before it breaks the surface.",
+    "Aim for damp, not dripping. Too much water displaces the oxygen seeds need. Paper towel, plugs or soil can all work. Temperature and moisture matter more than the method.",
+    "If you plant in soil or a plug, set the seed about 5 to 10 millimeters deep. If you use paper towels, rest the seed between damp towels and keep them from drying out.",
+    {
+      "type": "h2",
+      "html": "A simple winter setup",
+      "glance": "Measure the medium, keep it off cold floors, and use gentle bottom heat if the space runs cool at night."
+    },
+    "Check the medium, not just the room. A cheap thermometer probe in the soil or next to the towel tells you more than the air temperature.",
+    "Keep trays off cold tile, concrete and garage floors. A seedling heat mat with a thermostat can hold the medium in range on cold nights, but don't let it cook the seeds past 30°C.",
+    "California allows adults 21 and older to grow up to six cannabis plants at home, and cities and counties can add their own rules, including requirements that grows stay indoors. Check local rules before you start a batch.",
+    "Once sprouts break the surface, light becomes the next thing to watch. A seedling that stretches toward a weak lamp is telling you it needs more light, which is a separate problem from a seed that never popped."
+  ],
+  "sources": [
+    {
+      "label": "Weedpedia, Germination Temperature (last checked Oct. 30, 2026)",
+      "href": "https://weedpedia.org/article/germination-temperature"
+    },
+    {
+      "label": "California Department of Cannabis Control, What's Legal",
+      "href": "https://cannabis.ca.gov/consumers/whats-legal/"
+    }
+  ],
+  "image": {
+    "image": "images/articles/winter-cannabis-seed-germination-temperature-socal-hero.webp",
+    "og": "images/articles/winter-cannabis-seed-germination-temperature-socal-og.jpg",
+    "alt": "About a dozen small, oval cannabis seeds scattered on a plain white surface.",
+    "caption": "Cannabis seeds (file photo). Photo by Rickproser, CC BY 3.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Rickproser",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indica_seeds.JPG",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-grow-heirloom-seed-packet.png",
+      "alt": "Editorial gouache illustration of a vintage kraft paper botanical seed packet with dark striped seeds.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-grow-analog-thermometer.png",
+      "alt": "Editorial gouache illustration of a round brass wall-mount analog thermometer dial.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "section": 1,
+      "paragraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "75–80°F",
+    "label": "Sweet spot for the medium around a germinating seed",
+    "afterParagraph": 4
+  },
+  "pullQuote": {
+    "text": "Germination depends on the temperature of the medium around the seed, not the thermostat across the room.",
+    "kicker": "The Stoner Post · Grow",
+    "afterParagraph": 4
+  }
+}

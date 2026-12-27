@@ -1,0 +1,48 @@
+{
+  "slug": "cnn-hemp-ban-layoffs-holiday-business-closures",
+  "position": 2,
+  "date": "2026-12-27",
+  "category": "Federal Law · Hemp",
+  "categoryClass": "fed",
+  "source": "CNN Business",
+  "published": "Dec. 27, 2026",
+  "headline": "Hemp Workers Are Spending the Holidays Out of a Job After the Federal THC Ban, CNN Reports",
+  "dek": "A stricter federal definition of hemp took effect at midnight on Dec. 11. CNN talked to workers who lost jobs right before Christmas, and Whitney Economics says nearly half of surveyed firms are closing or have closed.",
+  "stonerLanguage": "The federal hemp THC ban that started December 11 didn't just clear shelves. People who sold low-THC drinks, gummies and balms are out of work over the holidays, and a lot of small hemp shops say they're closing.",
+  "body": "The federal hemp THC ban that took effect at midnight on Dec. 11 has left workers in the hemp business looking for jobs over the holidays, CNN Business reported Sunday. The stricter definition of hemp made most plant-derived THC products federally illegal overnight, including many seltzers, tinctures, edibles and balms.\n\nThe change could shutter about 30,000 businesses and put 225,000 jobs at risk, according to estimates from Whitney Economics cited by CNN. In a flash survey of 878 respondents taken in the two weeks after the ban, the firm found nearly half are closing or have already closed, with an average projected layoff of 11.2 workers per firm. \"The outlook is actually worse than what we predicted,\" economist Beau Whitney told CNN.\n\nCNN profiled three people who lost work. Mark Peralta, 39, of Hudson County, New Jersey, sold low-THC seltzers to grocers and liquor stores in the Northeast for three years. \"It's a gut shot,\" he said, adding that he expects to lose his health insurance by the end of December. Mary Ray, 46, managed a 21+ hemp store in Birmingham, Alabama. Andrea Fernandez, 39, of Hialeah, Florida, handled compliance for a hemp cannabinoid company and said she hopes to \"pivot\" into another regulated business.\n\nBackers of the new rule say it closes a loophole in the 2018 Farm Bill that let intoxicating hemp products spread through gas stations and smoke shops. CNN noted that some hemp products can still be sold in some form in about a dozen states with their own hemp laws. Lawmakers who tried to replace the ban with regulations before it took effect say they plan to try again in the new Congress.",
+  "link": {
+    "href": "https://www.cnn.com/2026/12/27/economy/hemp-ban-laid-off-at-xmas",
+    "label": "CNN Business →"
+  },
+  "accentPhrase": "Out of a Job",
+  "image": {
+    "image": "images/articles/cnn-hemp-ban-layoffs-holiday-business-closures-hero.webp",
+    "og": "images/articles/cnn-hemp-ban-layoffs-holiday-business-closures-og.jpg",
+    "alt": "Rows of industrial hemp plants growing in a farm field.",
+    "caption": "Representative photo: industrial hemp field in Indiana. Photo by USDA NRCS, public domain via Wikimedia Commons.",
+    "credit": {
+      "author": "USDA NRCS",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indiana_Hemp_Farm_(20220623-NRCS-BJOC-107).jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-policy-deadline-calendar.png",
+      "alt": "Editorial gouache illustration of a vintage desk tear-off calendar with a neon-green circled date.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "225,000",
+    "label": "Jobs Whitney Economics says the hemp ban could put at risk",
+    "afterParagraph": 2
+  }
+}

@@ -1,48 +1,55 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": "What You Need to Know Today",
-  "intro": "SoCal craft rosin, legal lounges, California's Jan. 1 cannabis laws, home grow and pop culture, in one line each. Sources linked.",
+  "intro": "L.A.'s social equity lottery, hemp layoffs, holiday returns, Medicare sign-ups and pop culture, in one line each. Sources linked.",
   "items": [
     {
-      "text": "California Live Rosin Averages $41.97/g Across 703 Shops as SoCal Craft Hashmakers Pull Ahead",
-      "url": "https://mrrosin.com/california",
-      "source": "Mr. Rosin",
-      "ours": "https://thestonerpost.com/culture/california-solventless-rosin-boom-42-dollar-gram-socal-craft-hash/",
-      "tag": "SoCal Craft"
-    },
-    {
-      "text": "Where Adults 21+ Can Actually Visit a Licensed Cannabis Lounge in SoCal Heading Into 2027",
-      "url": "https://www.canorml.org/cannabis_consumption_lounges/",
-      "source": "Cal NORML",
-      "ours": "https://thestonerpost.com/culture/socal-licensed-cannabis-consumption-lounges-cafes-2027-guide/",
+      "text": "Los Angeles Picked 336 Social Equity Applicants for New Dispensary Licenses",
+      "url": "https://cannabis.lacity.gov/articles/december-2026-news-bulletin-0",
+      "source": "L.A. Dept. of Cannabis Regulation",
+      "ours": "https://thestonerpost.com/culture/los-angeles-social-equity-retail-lottery-cannabis-tax-debt-raman/",
       "tag": "SoCal Local"
     },
     {
-      "text": "Four New California Cannabis Laws Take Effect Jan. 1, Including Customer Lab-Report Access",
-      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1965",
-      "source": "California Legislature",
-      "ours": "https://thestonerpost.com/news/2026/12/26/california-new-cannabis-laws-january-1-2027-coa-testing-labels/",
-      "tag": "State Law"
+      "text": "Hemp Workers Are Spending the Holidays Out of a Job After the Federal THC Ban, CNN Reports",
+      "url": "https://www.cnn.com/2026/12/27/economy/hemp-ban-laid-off-at-xmas",
+      "source": "CNN Business",
+      "ours": "https://thestonerpost.com/news/2026/12/27/cnn-hemp-ban-layoffs-holiday-business-closures/",
+      "tag": "Federal"
     },
     {
-      "text": "Researchers Are on Pace for a Record 4,300+ Cannabis Scientific Studies in 2026, NORML Says",
-      "url": "https://www.marijuanamoment.net/researchers-are-on-track-to-publish-a-record-number-of-marijuana-studies-this-year-norml-analysis-shows/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/26/record-number-marijuana-scientific-studies-2026-norml-analysis/",
-      "tag": "Science"
+      "text": "Got a Dud Holiday Weed Gift? What California Dispensaries Can and Can't Do About Returns",
+      "url": "https://www.law.cornell.edu/regulations/california/4-CCR-15410",
+      "source": "California Code of Regulations",
+      "ours": "https://thestonerpost.com/culture/california-dispensary-returns-holiday-gifts-defective-products/",
+      "tag": "Lifestyle"
     },
     {
-      "text": "Washing Homegrown Flower for Bubble Hash and Rosin: California's Legal Six-Plant Rules",
-      "url": "https://cannabis.ca.gov/consumers/whats-legal/",
-      "source": "California DCC",
-      "ours": "https://thestonerpost.com/grow/washing-homegrown-cannabis-bubble-hash-rosin-california-legal-rules/",
+      "text": "Hemp Groups Float a 3-Milligram-Per-Serving THC Limit Through 2028",
+      "url": "https://themarijuanaherald.com/2026/12/hemp-industry-groups-unveil-proposal-to-allow-up-to-3-milligrams-of-thc-per-serving-through-2028-target-march-funding-deadline/",
+      "source": "The Marijuana Herald",
+      "ours": "https://thestonerpost.com/news/2026/12/27/hemp-groups-american-hemp-certainty-act-3-milligrams-proposal/",
+      "tag": "Federal"
+    },
+    {
+      "text": "Medicare Expects to Open Medical Marijuana Program Sign-Ups in February, Approvals by May",
+      "url": "https://themarijuanaherald.com/2026/12/medicare-officials-expect-medical-marijuana-program-enrollment-to-open-in-february-with-approvals-by-may/",
+      "source": "The Marijuana Herald",
+      "ours": "https://thestonerpost.com/news/2026/12/27/medicare-medical-marijuana-program-enrollment-february-approvals-may/",
+      "tag": "Federal"
+    },
+    {
+      "text": "Winter Seed Starting in SoCal: Keep Cannabis Seeds Warm Enough to Sprout",
+      "url": "https://weedpedia.org/article/germination-temperature",
+      "source": "Weedpedia",
+      "ours": "https://thestonerpost.com/grow/winter-cannabis-seed-germination-temperature-socal/",
       "tag": "Grow"
     },
     {
-      "text": "Chevy Chase's Wife Jayni Says the 'SNL' Alum Is 'Greatly Enjoying' His Medical Marijuana",
-      "url": "https://ew.com/chevy-chase-wife-shares-health-update-greatly-enjoying-his-medical-marijuana-12414100",
-      "source": "Entertainment Weekly",
-      "ours": "https://thestonerpost.com/news/2026/12/26/chevy-chase-wife-jayni-says-snl-alum-enjoying-medical-marijuana/",
+      "text": "Yung Gravy Tells High Times He Was in the Weed Game Before the Rap Game",
+      "url": "https://hightimes.com/news/yung-gravy-interview-joyrider-tour/",
+      "source": "High Times",
+      "ours": "https://thestonerpost.com/news/2026/12/27/yung-gravy-high-times-joyrider-tour-weed-before-rap/",
       "tag": "Pop Culture"
     }
   ]
