@@ -4947,19 +4947,18 @@ function encURI(value) {
 }
 
 function renderGiveaway(prefix) {
+  // Closed state for Monday, Dec. 28, 2026. Official Rules Section 11 (Publicity): no winner name, handle, city or state.
   const rules = esc((prefix || "") + "giveaway/rules/");
   const privacy = esc((prefix || "") + "privacy/");
-  const mailto = "mailto:" + XMAS.GA.email + "?subject=" + encURI(XMAS.GA.entrySubject);
-  return `<main id="top" class="wrap giveaway">
-    <p class="kicker">Christmas Giveaway · Adults 21+ · Free to enter</p>
-    <h1>The Stoner Post™ Christmas Giveaway</h1>
-    <p class="dek">One winner gets a prize pack: Gallant Gravity, Royal Queen Seeds papers, filter tips and grinder, plus Kanha and Stoner Post stickers. Free to enter, no purchase necessary, drawn December 28.</p>
-    <p class="giveaway-change">${XMAS.CHANGE_NOTE}</p>
-    <p class="giveaway-cta"><a class="btn" href="#enter">Enter free</a> <a class="btn alt" href="${rules}">Official Rules</a></p>
+  return `<main id="top" class="wrap giveaway giveaway-closed">
+    <p class="kicker">Christmas Giveaway 2026 · Adults 21+ · Closed</p>
+    <h1>That's a wrap: the Christmas Giveaway is closed.</h1>
+    <p class="dek">Entries closed Dec. 24. One winner was randomly drawn and has been notified by email. Check your inbox (and spam folder) if you entered. Thanks to everyone who tossed their name in the hat.</p>
+    <p class="giveaway-cta"><a class="btn" href="#newsletter">Join the newsletter</a> <a class="btn alt" href="${rules}">Official Rules</a></p>
     <figure class="giveaway-hero"><img src="${esc((prefix || "") + GIVEAWAY_ART.hero1200)}" srcset="${esc((prefix || "") + GIVEAWAY_ART.hero600)} 600w, ${esc((prefix || "") + GIVEAWAY_ART.hero1200)} 1200w" sizes="(max-width: 760px) 100vw, 720px" alt="${esc(GIVEAWAY_ART.alt)}" width="1200" height="630" fetchpriority="high" decoding="async"><figcaption>Prize images are illustrations; actual items may vary in appearance.</figcaption></figure>
-    <div class="giveaway-progress" aria-label="Giveaway close">
-      <p class="count">Help us reach 1,500 followers on X</p>
-      <p class="note">Either way, one winner will be drawn December 28. Entries close when @TheStonerPost on X reaches 1,500 followers or on December 24, 2026 at 11:59 p.m. Pacific Time, whichever comes first. Entries open on ${esc(XMAS.GA.startDisplay)}.</p>
+    <div class="giveaway-progress giveaway-status" aria-label="Giveaway status">
+      <p class="count"><span class="giveaway-closed-chip">Closed</span> Winner drawn and notified</p>
+      <p class="note">The Christmas Giveaway 2026 is closed, and nobody can enter anymore. The winner was picked in a random drawing and has been notified by email. Check your email if you entered. Under our Official Rules, we only share a winner's details with that winner's written OK, so we're keeping names off this page.</p>
     </div>
     <h2>The prize</h2>
     <div class="giveaway-prizes">
@@ -4969,22 +4968,16 @@ function renderGiveaway(prefix) {
       </article>
     </div>
     <p>The prize pack includes no cannabis. It ships by private carrier with adult signature required, so the winner will need photo ID that shows they are 21 or older.</p>
-    <h2>Who can enter</h2>
+    <h2>How it ran</h2>
     <p class="npn">${esc(XMAS.NPN)}</p>
-    <p>Open only to legal residents of ${esc(XMAS.ELIGIBLE_LIST)} who are 21 or older at entry. Void elsewhere and where prohibited. One base entry per person.</p>
-    <aside class="signup signup-home" id="enter" aria-label="Giveaway entry form">
-      <h2>Enter free</h2>
-      <p>Free to enter. Entering adds you to The Stoner Post newsletter; you can unsubscribe anytime and stay entered. Don't want the newsletter? Email <a href="${esc(mailto)}">${esc(XMAS.GA.email)}</a> with 'Christmas Giveaway Entry' and your full name, age and state. Same odds for both ways to enter. Two optional bonuses can add up to two extra entries (three in all). Details and the Reply Bonus are in the Official Rules.</p>
-      ${GIVEAWAY_KIT_SIGNUP}
-      <p class="signup-note">Enter your state on the form. By entering you confirm you are 21 or older and a legal resident of an eligible state. Check the email Kit sends you to confirm. Optional: add your X handle to claim the Reply Bonus. See <a href="${rules}">Official Rules, Section 5A</a>. <a href="${privacy}">See our Privacy page.</a></p>
+    <p>Entries opened ${esc(XMAS.GA.startDisplay)} and closed ${esc(XMAS.GA.close)}, or earlier if @TheStonerPost reached 1,500 followers on X. The drawing was set for December 28, 2026. The full entry terms, eligibility and winner rules stay posted in the <a href="${rules}">Official Rules</a>.</p>
+    <aside class="signup signup-home" id="newsletter" aria-label="Newsletter signup">
+      <h2>Want in on the next one?</h2>
+      <p>Missed this one, or just curious how it shook out? Join The Stoner Post newsletter. We'll send the day's stories and let you know when the next giveaway opens. Signing up now does not enter you in the Christmas Giveaway, which is closed.</p>
+      ${KIT_SIGNUP}
+      <p class="signup-note">21+ only. Unsubscribe anytime. <a href="${privacy}">See our Privacy page.</a></p>
     </aside>
-    <h2>Optional bonus entries (up to 2 extra entries; max 3 total per person)</h2>
-    <ul class="giveaway-bonus">
-      <li><strong>Social Bonus (+1 entry, limit 1 per person):</strong> After entering free above (or by email), do <strong>one</strong> of these during the entry period: (1) on X, follow @TheStonerPost, like, and repost (one repost only) any official giveaway post(s) designated by Sponsor (bonus entries already earned on our Dec. 15 X post still count even after it is unpinned); or (2) email <a href="mailto:tips@thestonerpost.com?subject=Christmas%20Giveaway%20Social%20Bonus">tips@thestonerpost.com</a> with the subject “Christmas Giveaway Social Bonus” (no social account needed). Nothing on Instagram or Facebook earns entries.</li>
-      <li><strong>Reply Bonus (+1 entry, limit 1 per person):</strong> Follow @TheStonerPost on X, like an official giveaway post designated by Sponsor, and reply with “The Stoner Post rules! #giveaway” tagging three friends 21+, or claim the same bonus with one free email to <a href="mailto:tips@thestonerpost.com?subject=Christmas%20Giveaway%20Bonus">tips@thestonerpost.com</a> (no X account needed). Any eligible entrant can use the email method.</li>
-      <li>Both bonuses are optional, checked by hand, and not needed to enter or win. Read the Official Rules for full terms.</li>
-    </ul>
-    <p><a href="${rules}">Read the Official Rules</a> for the drawing, winner notice, shipping and the full entry terms.</p>
+    <p>Questions about the giveaway? Email <a href="mailto:tips@thestonerpost.com">tips@thestonerpost.com</a>. <a href="${rules}">Read the Official Rules</a> for the drawing, winner notice, shipping and the full entry terms.</p>
     <p class="fineprint">Sponsor: BurnsChronik Studios, Temecula, California, publisher of The Stoner Post. Not sponsored, endorsed or administered by X, Instagram, Meta or Kit. Official Rules apply.</p>
   </main>`;
 }
@@ -5823,7 +5816,7 @@ function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture =
   writeSection("editorial-policy", "The Stoner Post Editorial and Ethics Policy", "Independence, sourcing, free-product disclosure, the 21+ policy, no medical claims, and how The Stoner Post handles corrections.", renderEditorialPolicy(sectionPrefix));
   writeSection("privacy", "The Stoner Post Privacy", "How The Stoner Post handles visits, photo and grow submissions, the newsletter, giveaway entries, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
   writeSection("contact", "Contact The Stoner Post", "News tips and corrections go to tips@thestonerpost.com. Business inquiries go to sean@thestonerpost.com. Adults 21+.", renderContact(sectionPrefix));
-  writeSection("giveaway", "The Stoner Post Christmas Giveaway", "Free to enter, adults 21+ in eligible states. One winner, drawn December 28, 2026. Official Rules apply.", renderGiveaway(sectionPrefix), undefined, undefined, { url: ORIGIN + "/" + GIVEAWAY_ART.og, alt: GIVEAWAY_ART.alt, width: 1200, height: 630 });
+  writeSection("giveaway", "Christmas Giveaway Closed", "The Christmas Giveaway 2026 is closed. The winner was randomly drawn and notified. Join the newsletter for the next giveaway. Adults 21+.", renderGiveaway(sectionPrefix), undefined, undefined, { url: ORIGIN + "/" + GIVEAWAY_ART.og, alt: GIVEAWAY_ART.alt, width: 1200, height: 630 });
   const giveawayRulesDir = path.join(outDir, "giveaway", "rules");
   fs.mkdirSync(giveawayRulesDir, { recursive: true });
   fs.writeFileSync(path.join(giveawayRulesDir, "index.html"), pageShell(
@@ -6399,7 +6392,9 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (privacyPage.includes("We do not share it except")) fail("Privacy page still has the old we-do-not-share line");
   const giveawayPage = fs.readFileSync(path.join(outDir, "giveaway", "index.html"), "utf8");
   const giveawayRulesPage = fs.readFileSync(path.join(outDir, "giveaway", "rules", "index.html"), "utf8");
-  if (!giveawayPage.includes(GIVEAWAY_KIT_SIGNUP)) fail("Giveaway page is missing its Kit form");
+  if (!giveawayPage.includes(KIT_SIGNUP)) fail("Closed giveaway page is missing the Kit newsletter signup");
+  if (giveawayPage.includes(GIVEAWAY_KIT_SIGNUP)) fail("Closed giveaway page still has the giveaway entry form");
+  if (/Enter free|id="enter"/.test(giveawayPage)) fail("Closed giveaway page still invites entries");
   if (!giveawayPage.includes("No purchase or payment of any kind is necessary")) fail("Giveaway page is missing the no-purchase line");
   if (!giveawayPage.includes("mailto:tips@thestonerpost.com")) fail("Giveaway page is missing the email entry");
   if (!giveawayRulesPage.includes("Limit one base entry per person via (a) or (b).")) fail("Official Rules are missing the Legal entry text");
@@ -6407,8 +6402,10 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   if (!giveawayRulesPage.includes("<h2>6. Prize</h2>")) fail("Official Rules section numbers shifted after 5A");
   for (const [name, html] of [["Giveaway page", giveawayPage], ["Official Rules", giveawayRulesPage]]) {
     if (/Likes, tags and activity on other platforms earn nothing/.test(html)) fail(name + " still says likes or tags earn nothing");
-    if (!html.includes("Rules updated Dec. 15, 2026")) fail(name + " is missing the Amendment 1 change note");
   }
+  // The closed landing page (Dec. 28, 2026) drops the entry-period change notes; the Official Rules keep them.
+  if (!giveawayRulesPage.includes("Rules updated Dec. 15, 2026")) fail("Official Rules is missing the Amendment 1 change note");
+  if (giveawayPage.includes("Base entry remains free")) fail("Closed giveaway page still says base entry is free");
   if (!giveawayRulesPage.includes("Persons using more than one X account, or more than one email address, will be disqualified.")) fail("Official Rules are missing the bonus text");
   if (!giveawayRulesPage.includes("adult signature required")) fail("Official Rules are missing the adult-signature shipping line");
   if (!giveawayRulesPage.includes("December 24, 2026")) fail("Official Rules are missing the Dec. 24 close");

@@ -2240,3 +2240,10 @@ html[data-theme="light"] main.adv .adv-wall{background:rgba(90,163,0,.07);border
 
 /* Legal polish line on /advertise/ eligibility (Dec. 27, 2026) */
 main.adv .adv-compliance{margin:12px 0 0;font-size:13px;line-height:1.5;color:var(--wb-muted)}
+
+/* Christmas giveaway closed state (Monday, Dec. 28, 2026) */
+.giveaway-closed .giveaway-status{border-left:8px solid var(--lime)}
+.giveaway-closed .giveaway-status .count{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.giveaway-closed-chip{display:inline-block;background:var(--lime);color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:4px 12px 3px;font:800 18px/1 var(--disp);letter-spacing:.08em;text-transform:uppercase}
+html[data-theme="light"] .giveaway-closed .giveaway-status{border-left-color:#5a9e00}
+.giveaway .kicker{color:#fff} /* kicker sits on the red skew band; --red-text matched the band in light mode */
