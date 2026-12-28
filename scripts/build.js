@@ -33,8 +33,8 @@ const BRAND_TM = "The Stoner Post™";
 const SLOGAN = "Top Shelf News"; // slogan without ™ (Sean, Dec 8, 2026: "remove the trademarks on News, leave on the post")
 // Positioning line (Sean, Dec. 10, 2026). About page only (Sean, Dec. 10, 10:10 PM: "only have it on our about page").
 // The About lead paragraph and the About meta / og / twitter description read from it.
-// To switch the ending to "with zero paid placements in our reviews and deals.", edit this one string.
-const POSITIONING_LINE = "The Stoner Post is a daily digital cannabis magazine for adults 21+, delivering no-nonsense national policy news, honest retail reviews, and verified SoCal deals with zero paid placements.";
+// Ending updated Dec. 27, 2026 (Sean approved): reviews, scores, and news coverage are never for sale; labeled sponsorships are allowed.
+const POSITIONING_LINE = "The Stoner Post is a daily digital cannabis magazine for adults 21+, delivering no-nonsense national policy news, honest retail reviews, and verified SoCal deals. Our reviews, scores, and news coverage are never for sale.";
 // Shorter search-result version (155 characters or less), built from the same ending so a one-line change above carries through.
 const POSITIONING_META = (() => {
   let meta = POSITIONING_LINE
@@ -42,6 +42,8 @@ const POSITIONING_META = (() => {
     .replace(" for adults 21+, delivering ", " for adults 21+: ");
   // Search snippets get cut around 155 to 160 characters. If the longer ending pushes past that, trim words that don't change the meaning.
   if (meta.length > 158) meta = meta.replace("Daily digital ", "Daily ").replace("no-nonsense ", "").replace("honest retail reviews, and", "honest retail reviews and");
+  // Keep the Dec. 27, 2026 ending whole inside the ~155-character search snippet.
+  if (meta.length > 158) meta = meta.replace("national policy news", "policy news").replace("Our reviews, scores,", "Reviews, scores,");
   return meta;
 })();
 const TRADEMARK_LINE = "The Stoner Post and Top Shelf News are trademarks of BurnsChronik Studios.";
@@ -4050,7 +4052,7 @@ function renderDealsPage(editions, prefix) {
   });
   const disc = renderSectionDisclosure({
     label: "Licensed retail & verification policy",
-    bodyHtml: "<p>" + esc(intro) + "</p><p>We list licensed, legal California retailers only and verify each drop with its checked date. We don't sell cannabis. Adults 21+ only.</p>",
+    bodyHtml: "<p>" + esc(intro) + "</p><p>We list licensed, legal California retailers only and verify each drop with its checked date. We don't sell cannabis. Adults 21+ only.</p><p>Some deals may be clearly labeled <strong>Sponsored</strong> Featured Deals from licensed retailers. A paid placement never changes our reviews, scores, or news coverage.</p>",
   });
   return '<main id="top" class="wb">' + hero + disc + '<div class="wrap wb-sub-body" id="deals-top"><span id="h-deals" class="sr">SoCal Deals</span>' + blocks + renderGlassDeals("glass-deals") + "</div>" + renderSectionCreditFoot() + "</main>";
 }
@@ -4712,7 +4714,7 @@ function renderAbout(prefix) {
   });
   const disc = renderSectionDisclosure({
     label: "Editorial independence, 21+ policy & press kit",
-    bodyHtml: '<p>Published daily for adults 21+ with zero paid reviews and linked primary sources. See our <a href="' + esc((prefix || "") + "editorial-policy/") + '">Editorial &amp; Ethics Policy</a>, <a href="' + esc((prefix || "") + "media-kit/") + '">Press Kit</a>, and <a href="' + esc((prefix || "") + "contact/") + '">Contact</a> page.</p>',
+    bodyHtml: '<p>Published daily for adults 21+ with linked primary sources. Weekly Burn scores, product reviews, and news coverage are never for sale. Clearly labeled sponsorships and disclosed affiliate links help fund The Stoner Post. See our <a href="' + esc((prefix || "") + "editorial-policy/") + '">Editorial &amp; Ethics Policy</a>, <a href="' + esc((prefix || "") + "media-kit/") + '">Press Kit</a>, and <a href="' + esc((prefix || "") + "contact/") + '">Contact</a> page.</p>',
   });
   return `<main id="top" class="wb">${hero}${disc}<div class="wrap wb-sub-body" id="about"><article class="column">
     <p class="dek">${esc(POSITIONING_LINE).replace("The Stoner Post", BRAND_TM)}</p>
@@ -4769,7 +4771,8 @@ function renderAdvertise(prefix) {
     + '<section class="adv-wall" aria-labelledby="adv-wall-h"><p class="adv-kicker">Editorial Independence</p><h2 id="adv-wall-h">Our Editorial Wall</h2>'
     + '<ul><li>Every paid placement is clearly labeled <strong>Sponsored</strong>.</li>'
     + '<li>We never sell Weekly Burn reviews, scores, or news coverage.</li>'
-    + '<li>Sponsors get zero say in our reporting or our ratings.</li></ul>'
+    + '<li>Sponsors get zero say in our reporting or our ratings.</li>'
+    + '<li>Clearly labeled sponsorships, including Featured Deals, and disclosed affiliate links help fund The Stoner Post.</li></ul>'
     + '<p class="adv-wall-foot">Paying us buys a labeled ad. It does not buy a good word. Read our <a href="' + esc(p + "editorial-policy/") + '">Editorial and Ethics Policy</a>.</p></section>'
     + '<section class="adv-sec adv-elig" aria-labelledby="adv-elig-h"><div class="wb-sec-label"><h2 id="adv-elig-h">Who Can Advertise</h2><i></i><em>21+ only</em></div>'
     + '<div class="adv-elig-grid">'
@@ -4852,8 +4855,11 @@ function renderEditorialPolicy(prefix) {
     <h3>Independence</h3>
     <ul>
       <li>Brands, retailers, and sponsors cannot buy, approve, or preview our coverage. A review is never promised to anyone.</li>
-      <li>We do not take payment for placements in Deals. Cannabis deals come from licensed California retailers only. Glass and head shop deals list accessories only, from legal storefronts, and are not cannabis sales. Each one shows the date we checked it and its expiry.</li>
-      <li>If we ever run sponsored content, it will be labeled as sponsored. House ads for BurnsChronik Studios games and apps are labeled as coming from our studio.</li>
+      <li>Weekly Burn scores, product reviews, and editorial and news coverage are never for sale. Advertisers and sponsors get zero say in our reporting or our ratings.</li>
+      <li>Clearly labeled sponsorships help fund The Stoner Post, including Featured Deals, newsletter sponsorships, site display sponsorships, and giveaway co-sponsorships. Giveaway co-sponsorships are open to non-cannabis brands only. Disclosed affiliate links help fund the site too.</li>
+      <li>Any paid placement is clearly labeled "Sponsored" wherever it appears. Every California cannabis advertiser, and every retailer in a SoCal Deals placement, must hold an active California DCC license, and we verify it.</li>
+      <li>Cannabis deals come from licensed California retailers only. Glass and head shop deals list accessories only, from legal storefronts, and are not cannabis sales. Each one shows the date we checked it and its expiry.</li>
+      <li>House ads for BurnsChronik Studios games and apps are labeled as coming from our studio.</li>
       <li>Sean Burns, Publisher &amp; Editor, is responsible for everything we publish.</li>
     </ul>
     <h3>Sourcing</h3>
