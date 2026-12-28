@@ -2196,14 +2196,7 @@ function renderNav(prefix, { showArchive, currentPath }) {
     const current = navCurrent(path, currentPath);
     return MENU_POSTERS.renderPosterLink({ href: esc(href), label: esc(label), sectionPath: path, current });
   });
-  links.push(MENU_POSTERS.renderPosterLink({
-    href: esc(MERCH_SHOP_URL),
-    label: "Shop",
-    sectionPath: "shop/",
-    current: false,
-    extraAttr: ' rel="noopener" target="_blank"',
-  }));
-  // Dec. 25, 2026 (Sean): Deals, then Munchies, go to the very end of the main menu, after Shop.
+  // Dec. 25, 2026 (Sean): Deals, then Munchies, go at the end of the main menu, after Shop.
   for (const [path, label] of [["deals/", "Deals"], ["munchies/", "Munchies"]]) {
     links.push(MENU_POSTERS.renderPosterLink({
       href: esc((prefix || "") + path),
@@ -2212,6 +2205,14 @@ function renderNav(prefix, { showArchive, currentPath }) {
       current: navCurrent(path, currentPath),
     }));
   }
+  // Dec. 28, 2026 (Sean): "Also move shop to the bottom." Shop is now the last main menu tile, after Deals and Munchies, right above More.
+  links.push(MENU_POSTERS.renderPosterLink({
+    href: esc(MERCH_SHOP_URL),
+    label: "Shop",
+    sectionPath: "shop/",
+    current: false,
+    extraAttr: ' rel="noopener" target="_blank"',
+  }));
   const pin = pinnedLive();
   if (pin && pin.header) {
     const href = pinHref(pin, prefix);
