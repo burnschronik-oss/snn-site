@@ -4714,7 +4714,7 @@ function renderAbout(prefix) {
   });
   const disc = renderSectionDisclosure({
     label: "Editorial independence, 21+ policy & press kit",
-    bodyHtml: '<p>Published daily for adults 21+ with linked primary sources. Weekly Burn scores, product reviews, and news coverage are never for sale. Clearly labeled sponsorships and disclosed affiliate links help fund The Stoner Post. See our <a href="' + esc((prefix || "") + "editorial-policy/") + '">Editorial &amp; Ethics Policy</a>, <a href="' + esc((prefix || "") + "media-kit/") + '">Press Kit</a>, and <a href="' + esc((prefix || "") + "contact/") + '">Contact</a> page.</p>',
+    bodyHtml: '<p>Published daily for adults 21+ with linked primary sources. Weekly Burn scores, product reviews, and news coverage are never for sale. Clearly labeled sponsorships help fund The Stoner Post. See our <a href="' + esc((prefix || "") + "editorial-policy/") + '">Editorial &amp; Ethics Policy</a>, <a href="' + esc((prefix || "") + "media-kit/") + '">Press Kit</a>, and <a href="' + esc((prefix || "") + "contact/") + '">Contact</a> page.</p>',
   });
   return `<main id="top" class="wb">${hero}${disc}<div class="wrap wb-sub-body" id="about"><article class="column">
     <p class="dek">${esc(POSITIONING_LINE).replace("The Stoner Post", BRAND_TM)}</p>
@@ -4758,8 +4758,8 @@ function renderAdvertise(prefix) {
   const options = [
     ["01", "Newsletter Sponsor", "A clearly labeled sponsor slot inside our daily email brief."],
     ["02", "Featured SoCal Deals Placement", "A highlighted licensed dispensary deal or drop in our Southern California Deals section. An active DCC license is required."],
-    ["03", "Site Display Sponsorship", "Direct banner placement on thestonerpost.com, without the restrictions mainstream ad networks put on cannabis."],
-    ["04", "Monthly Giveaway Co-Sponsor", "For non-cannabis brands only: accessories, glass, vaporizers, grow gear, merch, and lifestyle. Be the featured brand partner on a 21+ reader giveaway, alongside your prize gear. Cannabis brands and retailers cannot co-sponsor our giveaways."],
+    ["03", "Site Display Sponsorship", "Direct banner placement on thestonerpost.com. Cannabis ads still have to meet California advertising rules, including the advertiser's license number."],
+    ["04", "Monthly Giveaway Co-Sponsor", "For brands that do not hold a cannabis license: accessories, glass, vaporizers, grow gear, merch, and lifestyle. Be the featured brand partner on a 21+ reader giveaway, alongside your prize gear. No cannabis licensee may co-sponsor our giveaways, including a licensee that sells accessories, glass, vaporizers, or merch. Prizes from a co-sponsor cannot include cannabis or cannabis products."],
   ];
   const cards = options.map(([n, title, body]) => '<li class="adv-card"><span class="adv-num" aria-hidden="true">' + n + '</span><h3>' + title + '</h3><p>' + body + '</p><span class="adv-tag">Labeled Sponsored</span></li>').join("\n      ");
   const mail = "mailto:sean@thestonerpost.com?subject=Advertising%20Inquiry%20%E2%80%94%20The%20Stoner%20Post";
@@ -4772,14 +4772,14 @@ function renderAdvertise(prefix) {
     + '<ul><li>Every paid placement is clearly labeled <strong>Sponsored</strong>.</li>'
     + '<li>We never sell Weekly Burn reviews, scores, or news coverage.</li>'
     + '<li>Sponsors get zero say in our reporting or our ratings.</li>'
-    + '<li>Clearly labeled sponsorships, including Featured Deals, and disclosed affiliate links help fund The Stoner Post.</li></ul>'
+    + '<li>Clearly labeled sponsorships, including Featured Deals, help fund The Stoner Post.</li></ul>'
     + '<p class="adv-wall-foot">Paying us buys a labeled ad. It does not buy a good word. Read our <a href="' + esc(p + "editorial-policy/") + '">Editorial and Ethics Policy</a>.</p></section>'
     + '<section class="adv-sec adv-elig" aria-labelledby="adv-elig-h"><div class="wb-sec-label"><h2 id="adv-elig-h">Who Can Advertise</h2><i></i><em>21+ only</em></div>'
     + '<div class="adv-elig-grid">'
-    + '<div class="adv-elig-card"><h3>Licensed cannabis brands and retailers</h3><p>Brands, retailers, delivery services, and lounges that hold a current license in a state where cannabis is legal. California cannabis advertisers need an active DCC license, and we verify it with the <a href="https://search.cannabis.ca.gov/" rel="noopener" target="_blank">DCC license search</a> before anything runs. The same check applies to every SoCal Deals placement.</p></div>'
-    + '<div class="adv-elig-card"><h3>Legal 21+ gear and lifestyle brands</h3><p>Accessory, glass, vaporizer, grow-supply, merch, and lifestyle brands from anywhere in the U.S. are welcome.</p></div>'
+    + '<div class="adv-elig-card"><h3>Licensed cannabis brands and retailers</h3><p>Brands, retailers, delivery services, and lounges that hold a current license in a state where cannabis is legal. California cannabis advertisers need an active DCC license, and we verify it with the <a href="https://search.cannabis.ca.gov/" rel="noopener" target="_blank">DCC license search</a> before anything runs. The same check applies to every SoCal Deals placement. Every California cannabis advertisement we run, including a Featured SoCal Deals placement, must display the advertiser\'s DCC license number.</p></div>'
+    + '<div class="adv-elig-card"><h3>Legal 21+ gear and lifestyle brands</h3><p>Accessory, glass, vaporizer, grow-supply, merch, and lifestyle brands from anywhere in the U.S. are welcome, except seed sellers and brands selling intoxicating hemp or hemp-derived THC products. Grow-supply ads may not offer cannabis seeds.</p></div>'
     + '</div>'
-    + '<ul class="adv-no"><li><strong>Adults 21+ only.</strong> The Stoner Post is for adults 21 and older.</li><li><strong>No unlicensed operators.</strong></li><li><strong>No medical claims.</strong></li></ul></section>'
+    + '<ul class="adv-no"><li><strong>Adults 21+ only.</strong> The Stoner Post is for adults 21 and older.</li><li><strong>No unlicensed operators.</strong></li><li><strong>No medical claims.</strong></li><li><strong>No seed sellers. No intoxicating hemp or hemp-derived THC products.</strong></li></ul><p class="adv-compliance">Our age check and audience snapshot are not reliable, up-to-date audience composition data under California Business &amp; Professions Code § 26151(b); licensed California advertisers remain responsible for their own compliance before an ad runs.</p></section>'
     + '<section class="adv-cta" aria-labelledby="adv-cta-h"><p class="adv-kicker">Get in touch</p><h2 id="adv-cta-h">Ask for the rate card</h2>'
     + '<p>Email us and include your brand or dispensary name, your state cannabis license number if you have one, and which placement you are interested in. We will send our current rate card.</p>'
     + '<a class="adv-btn" href="' + mail + '">Email sean@thestonerpost.com</a>'
@@ -4856,7 +4856,7 @@ function renderEditorialPolicy(prefix) {
     <ul>
       <li>Brands, retailers, and sponsors cannot buy, approve, or preview our coverage. A review is never promised to anyone.</li>
       <li>Weekly Burn scores, product reviews, and editorial and news coverage are never for sale. Advertisers and sponsors get zero say in our reporting or our ratings.</li>
-      <li>Clearly labeled sponsorships help fund The Stoner Post, including Featured Deals, newsletter sponsorships, site display sponsorships, and giveaway co-sponsorships. Giveaway co-sponsorships are open to non-cannabis brands only. Disclosed affiliate links help fund the site too.</li>
+      <li>Clearly labeled sponsorships help fund The Stoner Post, including Featured Deals, newsletter sponsorships, site display sponsorships, and giveaway co-sponsorships. Giveaway co-sponsorships are open only to brands that do not hold a cannabis license. No cannabis licensee may co-sponsor a giveaway, including a licensee that sells accessories, glass, or merch.</li>
       <li>Any paid placement is clearly labeled "Sponsored" wherever it appears. Every California cannabis advertiser, and every retailer in a SoCal Deals placement, must hold an active California DCC license, and we verify it.</li>
       <li>Cannabis deals come from licensed California retailers only. Glass and head shop deals list accessories only, from legal storefronts, and are not cannabis sales. Each one shows the date we checked it and its expiry.</li>
       <li>House ads for BurnsChronik Studios games and apps are labeled as coming from our studio.</li>
