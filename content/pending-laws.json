@@ -1,5 +1,5 @@
 {
-  "checkedDate": "2026-12-23",
+  "checkedDate": "2026-12-28",
   "disclaimer": "A bill being filed doesn't mean it will pass. Statuses and dates come from the linked sources on the day we checked. Information only, not legal advice. 21+.",
   "categories": [
     {
@@ -44,13 +44,14 @@
         "SB 237"
       ],
       "summary": "Prefiled bills to legalize adult use. Adults 21+ could carry up to 2 oz (2.5 oz in the Senate bill) and grow at home, with a licensed market.",
-      "nextMilestone": "Session starts in January 2027",
+      "nextMilestone": "Session starts Jan. 12, 2027",
       "source": {
         "name": "Marijuana Moment",
         "url": "https://www.marijuanamoment.net/marijuana-would-be-legalized-statewide-in-texas-under-new-bills-filed-for-2027-session/",
         "date": "2026-11-10"
       },
-      "ticker": "HB 369, HB 362 and SB 237 would legalize adult use. Prefiled for 2027"
+      "ticker": "HB 369, HB 362 and SB 237 would legalize adult use. Prefiled for 2027",
+      "nextDate": "2027-01-12"
     },
     {
       "state": "South Carolina",
@@ -103,13 +104,14 @@
         "HB 192"
       ],
       "summary": "Bipartisan lawmakers asked staff to draft legalization bills. Democrats will control both chambers; Gov. Kelly Ayotte (R) is expected to object. Separately, HB 192 would let the state's medical cannabis centers trade across state lines and internationally if federal policy allows, and drop a required warning about federal gun rights.",
-      "nextMilestone": "2027 session. HB 192 details reported Dec. 26, 2026",
+      "nextMilestone": "Session opens Jan. 6, 2027. HB 192 is set for introduction that day",
       "source": {
         "name": "Marijuana Moment",
         "url": "https://www.marijuanamoment.net/new-hampshire-medical-marijuana-businesses-could-trade-across-state-and-national-borders-under-new-bill/",
         "date": "2026-12-26"
       },
-      "ticker": "Legalization bill requests filed. Democrats take both chambers in 2027"
+      "ticker": "Legalization bill requests filed. Democrats take both chambers in 2027",
+      "nextDate": "2027-01-06"
     },
     {
       "state": "Pennsylvania",
@@ -207,7 +209,7 @@
       "source": {
         "name": "CA Dept. of Cannabis Control",
         "url": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/dcc-2026-01-r-multipack-cannabis-goods/",
-        "date": "2026-12-23",
+        "date": "2026-12-28",
         "dateKind": "read"
       },
       "ticker": "DCC multipack rules: public comment closed Dec. 24; no final rule yet"
@@ -223,7 +225,7 @@
       "billNumbers": [
         "Question 8"
       ],
-      "summary": "Voters rejected a repeal of adult-use sales and home growing, about 76% to 24% (unofficial).",
+      "summary": "Voters rejected a repeal of adult-use sales and home growing, about 76% to 24% (certified).",
       "nextMilestone": "Adult-use sales stay legal",
       "source": {
         "name": "Marijuana Moment",
@@ -240,7 +242,7 @@
       "billNumbers": [
         "HJR 4"
       ],
-      "summary": "Voters rejected a constitutional change that would have let only the Legislature legalize marijuana, about 66% to 34% (unofficial).",
+      "summary": "Voters rejected a constitutional change that would have let only the Legislature legalize marijuana, about 66% to 34% (certified).",
       "nextMilestone": "Citizen initiatives stay possible",
       "source": {
         "name": "NORML",
