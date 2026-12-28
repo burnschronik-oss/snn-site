@@ -3311,7 +3311,7 @@ function renderDocument({ title, description, canonicalPath, prefix, topLeft, ma
     main = main.replace(/<main\b[^>]*>/, (open) => `${open}<h1 class="sr-only">${esc(h1Text)}</h1>`);
   }
   // Floating "Laws in your state" dock: every page except /state-laws/ itself and redirect stubs.
-  const dockOn = Boolean(PENDING) && !redirectTo && canonicalPath !== "/state-laws/";
+  const dockOn = Boolean(PENDING) && !redirectTo && canonicalPath !== "/state-laws/" && canonicalPath !== "/advertise/";
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -3400,7 +3400,7 @@ ${main}
 ${renderHouseAd("footer", prefix)}
 <footer>
   <div class="wrap">
-    ${partial("footer-cols.html").replace("{{LOGO_DARK}}", logoDark).replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{CONTACT_LINK}}", esc((prefix || "") + "contact/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/")).replaceAll("{{GIVEAWAY_LINK}}", esc((prefix || "") + "giveaway/")).replaceAll("{{POLICY_LINK}}", esc((prefix || "") + "editorial-policy/")).replaceAll("{{CULTURE_LINK}}", esc((prefix || "") + "culture/")).replaceAll("{{REVIEWS_LINK}}", esc((prefix || "") + "reviews/")).replaceAll("{{REVIEWS_SUBMIT_LINK}}", esc((prefix || "") + "reviews/#submit"))}
+    ${partial("footer-cols.html").replace("{{LOGO_DARK}}", logoDark).replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{CONTACT_LINK}}", esc((prefix || "") + "contact/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/")).replaceAll("{{ADVERTISE_LINK}}", esc((prefix || "") + "advertise/")).replaceAll("{{GIVEAWAY_LINK}}", esc((prefix || "") + "giveaway/")).replaceAll("{{POLICY_LINK}}", esc((prefix || "") + "editorial-policy/")).replaceAll("{{CULTURE_LINK}}", esc((prefix || "") + "culture/")).replaceAll("{{REVIEWS_LINK}}", esc((prefix || "") + "reviews/")).replaceAll("{{REVIEWS_SUBMIT_LINK}}", esc((prefix || "") + "reviews/#submit"))}
     ${renderSignup(prefix, "footer")}
     <p class="fine">${esc(fine)}</p>
   </div>
@@ -4739,6 +4739,51 @@ function renderAbout(prefix) {
   </article></div>${renderSectionCreditFoot()}</main>`;
 }
 
+function renderAdvertise(prefix) {
+  const p = prefix || "";
+  const hero = renderSectionHero({
+    slug: "advertise", prefix, kicker: "Advertise With Us · 21+",
+    kickerSub: "Media kit for licensed brands and retailers",
+    titleHtml: "Reach Southern California's <em>21+ Cannabis Readers</em>",
+    titleSmall: true,
+    subtitle: "The Stoner Post is a daily online cannabis magazine. We cover Temecula, Riverside County, San Diego, Orange County, and Los Angeles, plus national cannabis news.",
+    sharePath: "/advertise/", shareTitle: "Advertise With The Stoner Post",
+  });
+  const disc = renderSectionDisclosure({
+    label: "Rates, audience snapshot & 21+ policy",
+    bodyHtml: '<p>We keep rates and audience numbers current, so they live in a rate card we send by email instead of on this page. Write to <a href="mailto:sean@thestonerpost.com?subject=Advertising%20Inquiry%20%E2%80%94%20The%20Stoner%20Post">sean@thestonerpost.com</a> for the current rate card and audience snapshot. Every paid placement is labeled Sponsored. Adults 21+ only.</p>',
+  });
+  const options = [
+    ["01", "Daily Newsletter Sponsor", "A clearly labeled sponsor slot inside our daily email brief."],
+    ["02", "Featured SoCal Deals Placement", "A highlighted licensed dispensary deal or drop in our Southern California Deals section. An active DCC license is required."],
+    ["03", "Site Display Sponsorship", "Direct banner placement on thestonerpost.com, without the restrictions mainstream ad networks put on cannabis."],
+    ["04", "Monthly Giveaway Co-Sponsor", "Be the featured brand partner on a 21+ reader giveaway, alongside your prize gear."],
+  ];
+  const cards = options.map(([n, title, body]) => '<li class="adv-card"><span class="adv-num" aria-hidden="true">' + n + '</span><h3>' + title + '</h3><p>' + body + '</p><span class="adv-tag">Labeled Sponsored</span></li>').join("\n      ");
+  const mail = "mailto:sean@thestonerpost.com?subject=Advertising%20Inquiry%20%E2%80%94%20The%20Stoner%20Post";
+  return '<main id="top" class="wb adv">' + hero + disc
+    + '<div class="wrap adv-body">'
+    + '<section class="adv-sec" aria-labelledby="adv-options"><div class="wb-sec-label"><h2 id="adv-options">Sponsorship Options</h2><i></i><em>Four ways in</em></div>'
+    + '<ul class="adv-grid">\n      ' + cards + '\n    </ul>'
+    + '<p class="adv-rates">Pricing depends on the placement and the run. Email <a href="' + mail + '">sean@thestonerpost.com</a> and we will send the current rate card and audience snapshot.</p></section>'
+    + '<section class="adv-wall" aria-labelledby="adv-wall-h"><p class="adv-kicker">Editorial Independence</p><h2 id="adv-wall-h">Our Editorial Wall</h2>'
+    + '<ul><li>Every paid placement is clearly labeled <strong>Sponsored</strong>.</li>'
+    + '<li>We never sell Weekly Burn reviews, scores, or news coverage.</li>'
+    + '<li>Sponsors get zero say in our reporting or our ratings.</li></ul>'
+    + '<p class="adv-wall-foot">Paying us buys a labeled ad. It does not buy a good word. Read our <a href="' + esc(p + "editorial-policy/") + '">Editorial and Ethics Policy</a>.</p></section>'
+    + '<section class="adv-sec adv-elig" aria-labelledby="adv-elig-h"><div class="wb-sec-label"><h2 id="adv-elig-h">Who Can Advertise</h2><i></i><em>21+ only</em></div>'
+    + '<div class="adv-elig-grid">'
+    + '<div class="adv-elig-card"><h3>Licensed California cannabis businesses</h3><p>Retailers, delivery services, lounges, and brands. An active California DCC license is required, and we verify it with the <a href="https://search.cannabis.ca.gov/" rel="noopener" target="_blank">DCC license search</a> before anything runs.</p></div>'
+    + '<div class="adv-elig-card"><h3>Legal 21+ gear and grow brands</h3><p>Accessory, glass, vaporizer, and grow-supply brands are welcome.</p></div>'
+    + '</div>'
+    + '<ul class="adv-no"><li><strong>Adults 21+ only.</strong> The Stoner Post is for adults 21 and older.</li><li><strong>No unlicensed operators.</strong></li><li><strong>No medical claims.</strong></li></ul></section>'
+    + '<section class="adv-cta" aria-labelledby="adv-cta-h"><p class="adv-kicker">Get in touch</p><h2 id="adv-cta-h">Ask for the rate card</h2>'
+    + '<p>Email us and include your brand or dispensary name, your DCC license number if you have one, and which placement you are interested in. We will send our current rate card.</p>'
+    + '<a class="adv-btn" href="' + mail + '">Email sean@thestonerpost.com</a>'
+    + '<p class="adv-cta-mail">Or write to <a href="' + mail + '">sean@thestonerpost.com</a></p></section>'
+    + '</div>' + renderSectionCreditFoot() + '</main>';
+}
+
 function renderMediaKit(prefix, data = {}) {
   const p = prefix || "";
   const home = esc(p + "#newsletter");
@@ -5250,6 +5295,7 @@ function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], s
     ...(fs.existsSync(path.join(ROOT, "content", "state-laws.json")) ? [["/state-laws/", JSON.parse(fs.readFileSync(path.join(ROOT, "content", "state-laws.json"), "utf8")).checked]] : []),
     ["/about/", latest],
     ["/media-kit/", latest],
+    ["/advertise/", latest],
     ["/editorial-policy/", latest],
     ["/privacy/", latest],
     ["/contact/", latest],
@@ -5766,6 +5812,7 @@ function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture =
   const growIndex = renderColumnIndex(grow, "grow", "Grow", "Weekly home-grow notes from The Stoner Post Grow Desk. Adults 21+ only. Check your state and local law. California allows adults 21+ to grow up to six plants.", sectionPrefix);
   writeSection("grow", "The Stoner Post Grow", grow[0] ? clip(grow[0].dek) : "Weekly Grow Tips from The Stoner Post Grow Desk for adults 21+. Nothing is filed yet.", growIndex.replace('<div class="wrap"><p class="wb-credit wb-credit-foot">', '<div class="wrap wb-form">' + renderGrowForm() + '</div><div class="wrap"><p class="wb-credit wb-credit-foot">'));
   writeSection("about", "About The Stoner Post", POSITIONING_META, renderAbout(sectionPrefix));
+  writeSection("advertise", "Advertise With Us · The Stoner Post", "Advertise with The Stoner Post: labeled sponsorships in our daily newsletter, SoCal Deals, site banners, and reader giveaways for licensed California cannabis businesses and legal 21+ gear brands. Every paid placement is labeled Sponsored.", renderAdvertise(sectionPrefix));
   writeSection("media-kit", "The Stoner Post Press Kit", "Press kit for event organizers, PR teams, and brands: outlet description, masthead, press contact, coverage areas, recent coverage, and a downloadable media one-pager.", renderMediaKit(sectionPrefix, { reviews, culture, grow, stories }));
   writeSection("editorial-policy", "The Stoner Post Editorial and Ethics Policy", "Independence, sourcing, free-product disclosure, the 21+ policy, no medical claims, and how The Stoner Post handles corrections.", renderEditorialPolicy(sectionPrefix));
   writeSection("privacy", "The Stoner Post Privacy", "How The Stoner Post handles visits, photo and grow submissions, the newsletter, giveaway entries, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
