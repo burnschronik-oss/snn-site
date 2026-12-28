@@ -2693,7 +2693,8 @@ function renderHeroSlider(stories, lead, prefix, reviews = []) {
     .sort((a, b) => String(a.slug).localeCompare(String(b.slug)))
     .map((review) => heroReviewSlide(review, prefix));
   if (burnSlides.length) {
-    slides.unshift(...burnSlides);
+    // Sean, Dec. 28, 2026: today's lead stays slide 1; The Weekly Burn reviews follow as slides 2 and 3.
+    slides.splice(Math.min(1, slides.length), 0, ...burnSlides);
     slides.forEach((slide, index) => { slide.eager = index === 0; });
   }
   const gift = pinnedLive();
