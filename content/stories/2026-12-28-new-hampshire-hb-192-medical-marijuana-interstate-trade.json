@@ -1,0 +1,48 @@
+{
+  "slug": "new-hampshire-hb-192-medical-marijuana-interstate-trade",
+  "position": 4,
+  "date": "2026-12-28",
+  "category": "State Law · New Hampshire",
+  "categoryClass": "state",
+  "source": "Marijuana Moment",
+  "published": "Dec. 26, 2026",
+  "headline": "New Hampshire Bill Would Let Medical Marijuana Businesses Trade Across State Lines if Federal Policy Allows",
+  "dek": "HB 192 would let the state allow interstate and international cannabis commerce for its medical providers if federal law permits it. It would also drop required warnings to patients about federal penalties and gun rights.",
+  "stonerLanguage": "A New Hampshire bill would let the state's medical marijuana centers buy and sell across state lines, but only if the federal government allows that kind of trade. It would also stop the state from having to warn patients that a medical card doesn't protect them from federal gun rules.",
+  "body": "A New Hampshire lawmaker has filed a bill that would let the state's medical marijuana businesses buy and sell cannabis across state lines and internationally if federal policy allows it, Marijuana Moment reported Saturday. The bill, HB 192, is sponsored by Rep. Wendy Thomas.\n\nUnder the proposal, the state Department of Health and Human Services could adopt rules to permit and regulate cannabis commerce, \"including interstate purchases and sales and international imports and exports.\" That authority would only kick in if federal law or policy allows commerce between the state's alternative treatment centers and other businesses registered with or authorized by the Drug Enforcement Administration, or businesses lawfully authorized to import or export cannabis in other countries.\n\nCurrent law limits the nonprofit treatment centers to supplying registered patients, their caregivers, visiting patients from elsewhere and one another. HB 192 would add \"other businesses\" to that list, as long as the deals are allowed under the new commerce rules.\n\nThe bill would also change the statement the department must give patients and caregivers with their registry cards. Officials would no longer have to say that holding a state registry card \"does not protect a person from federal criminal penalties,\" or that using marijuana could lead federal agencies to deny the right to own, possess or purchase a firearm or ammunition. The bill wouldn't change any gun laws, only what the state is required to say about them. Patients would still be told they could lose certain employment rights, such as driving a commercial vehicle, and be unable to pass a security clearance.\n\nThe proposal follows federal moves this year. In April, the Trump administration moved marijuana products regulated by a state medical cannabis license to Schedule III. In October, the DEA granted an initial batch of federal registrations to more than 900 medical cannabis businesses. A Utah lawmaker has filed a similar import and export bill for 2027, and Vermont allows its governor to enter interstate commerce compacts if federal policy changes.\n\nIf enacted, HB 192 would take effect 60 days after passage. It's not clear how Gov. Kelly Ayotte, who opposes marijuana legalization, would act on it. Democrats will control both chambers in 2027, but they fell short of a two-thirds supermajority in the Senate, so overriding a veto would take Republican votes.",
+  "link": {
+    "href": "https://www.marijuanamoment.net/new-hampshire-medical-marijuana-businesses-could-trade-across-state-and-national-borders-under-new-bill/",
+    "label": "Marijuana Moment →"
+  },
+  "accentPhrase": "Across State Lines",
+  "image": {
+    "image": "images/articles/new-hampshire-hb-192-medical-marijuana-interstate-trade-hero.webp",
+    "og": "images/articles/new-hampshire-hb-192-medical-marijuana-interstate-trade-og.jpg",
+    "alt": "The New Hampshire State House in Concord, a granite building with a gold dome, with statues on the lawn in front.",
+    "caption": "The New Hampshire State House in Concord. Photo by Quintin Soloviev, CC BY 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Quintin Soloviev",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Hampshire_State_House.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-policy-state-border-sign.png",
+      "alt": "Editorial gouache illustration of a blank green highway milepost sign beside desert grass.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "900+",
+    "label": "Medical cannabis businesses given initial DEA registrations",
+    "afterParagraph": 4
+  }
+}

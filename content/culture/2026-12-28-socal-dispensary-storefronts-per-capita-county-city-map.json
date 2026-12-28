@@ -1,0 +1,160 @@
+{
+  "title": "Where SoCal's Dispensaries Actually Are: 693 Storefront Licenses, and a Wide Gap Between Riverside and Orange County",
+  "dek": "We counted every active storefront retail license in the state database. Southern California holds 693 of California's 1,278. Per person, Riverside County has more than three times as many as Orange County.",
+  "stonerLanguage": "Where you live in SoCal decides how close your nearest licensed dispensary is. Riverside County has the most storefronts per person, while Orange County and San Bernardino County have the fewest, because lots of their cities don't allow shops at all.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-28",
+  "slug": "socal-dispensary-storefronts-per-capita-county-city-map",
+  "category": "Lifestyle & Culture · SoCal Local",
+  "categoryClass": "life",
+  "tags": [
+    "socal",
+    "dispensaries",
+    "retail licenses",
+    "riverside county",
+    "orange county",
+    "los angeles",
+    "california"
+  ],
+  "accentPhrase": "a Wide Gap",
+  "body": [
+    "Ask someone in Temecula where the nearest dispensary is, and they'll probably name a shop in Wildomar or Lake Elsinore, one town over. Ask someone in Palm Springs, and they can usually name a few within a short drive. Both answers come from the same state law, applied very differently by each city.",
+    "To see how that plays out across the region, we pulled the Department of Cannabis Control's public license list on Dec. 28, 2026. The state had refreshed the data on Dec. 27. We counted every license marked Active with the license type \"Commercial - Retailer,\" the storefront dispensary license. Delivery-only retailers, which the state calls non-storefront, were counted separately.",
+    "The result is a map with clumps and blank spots. Southern California's eight counties hold 693 active storefront licenses, a little more than half of the 1,278 statewide. But those storefronts are spread very unevenly, and the spread has less to do with how many people live somewhere than with which local governments decided to allow shops.",
+    {
+      "type": "h2",
+      "html": "How we counted",
+      "glance": "Active storefront retailer licenses only, grouped by county and by the city or county that licenses each shop."
+    },
+    "A few ground rules kept the count honest. We left out the 190 active non-storefront retailer licenses statewide, because those are delivery businesses without a shop you can walk into. We also left out microbusinesses, which can include a storefront among other activities but carry a different license type. There are 118 active microbusiness licenses statewide that list storefront retail.",
+    "City names in the state data are messy. Some records spell a city in all caps, some say \"City of,\" and a handful list a person's name or leave the city blank. Where the listed jurisdiction was missing or clearly wrong, we used the city on the shop's premises address. We also separated shops licensed by a county, which sit in unincorporated areas, from shops licensed by a city, even when the mailing address uses a nearby city's name. That kept shops such as Cake House in Vista and Backpack Boyz in La Mesa in the right cities.",
+    "For population, we used the U.S. Census Bureau's county estimates for 2024, the latest full set. Dividing storefronts by population gives a rough rate per 100,000 residents. It is not a measure of how good the shops are, and it doesn't count delivery, which reaches plenty of cities that ban storefronts.",
+    {
+      "type": "h2",
+      "html": "The county scoreboard",
+      "glance": "Riverside County leads SoCal at 4.62 storefronts per 100,000 residents. San Bernardino County is lowest at 1.31."
+    },
+    "Los Angeles County has the most storefronts by far, with 363. Riverside County is second with 117, followed by San Diego County with 86 and Orange County with 46. San Bernardino County has 29, Ventura County 24, Santa Barbara County 20 and Imperial County 8.",
+    "Raw totals mostly follow population, so the per-person rates tell the more interesting story. Riverside County has 4.62 storefront licenses per 100,000 residents. Santa Barbara County is close behind at 4.50, and Imperial County sits at 4.40. Los Angeles County comes in at 3.72.",
+    "At the bottom are Orange County, with 1.45 per 100,000, and San Bernardino County, with 1.31. San Diego County lands in the middle at 2.61, and Ventura County at 2.87.",
+    {
+      "type": "ul",
+      "html": "<li><strong>Riverside County:</strong> 117 storefronts, 4.62 per 100,000 residents.</li><li><strong>Santa Barbara County:</strong> 20 storefronts, 4.50 per 100,000.</li><li><strong>Imperial County:</strong> 8 storefronts, 4.40 per 100,000.</li><li><strong>Los Angeles County:</strong> 363 storefronts, 3.72 per 100,000.</li><li><strong>Ventura County:</strong> 24 storefronts, 2.87 per 100,000.</li><li><strong>San Diego County:</strong> 86 storefronts, 2.61 per 100,000.</li><li><strong>Orange County:</strong> 46 storefronts, 1.45 per 100,000.</li><li><strong>San Bernardino County:</strong> 29 storefronts, 1.31 per 100,000.</li>"
+    },
+    "Across all eight counties, Southern California averages 3.09 storefronts per 100,000 residents. California as a whole averages 3.24. The rest of the state, outside those eight counties, averages 3.44. So the region is slightly below the statewide rate, even though it holds more than half the storefronts.",
+    {
+      "type": "h2",
+      "html": "Why the gaps exist: cities get to say no",
+      "glance": "State law lets each city and county decide whether to allow cannabis businesses, and county rules only cover unincorporated areas."
+    },
+    "The DCC puts it plainly on its page about [where cannabis businesses are allowed](https://cannabis.ca.gov/cannabis-laws/where-cannabis-businesses-are-allowed/): cannabis use is legal in California, but cities and counties can prohibit cannabis businesses like retail. The result, the agency says, is a patchwork.",
+    "County rules only apply to unincorporated areas, not to the cities inside the county. So a county can ban storefronts in its unincorporated territory while a city inside it allows them, or the other way around. Cities can also allow shops but cap how many licenses they hand out.",
+    "That local control is the main reason two neighboring counties can look so different. It also explains why some cities end up with clusters of shops while the towns around them have none.",
+    {
+      "type": "h2",
+      "html": "Los Angeles County: one city holds most of the shops",
+      "glance": "The city of Los Angeles accounts for 272 of the county's 363 storefront licenses."
+    },
+    "In Los Angeles County, the storefronts are heavily concentrated in the city of Los Angeles itself, which has 272 of the county's 363. Long Beach is next with 33, and West Hollywood has 11. After that, the numbers drop fast: El Monte has 6, Lynwood 5, and a string of smaller cities have one to four each.",
+    "Only 20 cities in the county show up with at least one active storefront license. For a county of nearly 9.8 million people, that's a short list. Many large cities in the county, including several in the South Bay and the San Gabriel Valley, don't appear at all.",
+    "The city of Los Angeles is also where the next wave of shops may come from. On Dec. 4, the city picked 336 social equity applicants in a lottery for the chance to apply for retail storefront licenses, as we [reported Sunday](https://thestonerpost.com/culture/los-angeles-social-equity-retail-lottery-cannabis-tax-debt-raman/). Those applicants have up to two years to file, so any new shops would arrive gradually.",
+    {
+      "type": "h2",
+      "html": "Orange County: 41 of 46 storefronts sit in two cities",
+      "glance": "Santa Ana has 23 storefront licenses and Costa Mesa has 18. Stanton has 4 and Laguna Woods has 1."
+    },
+    "Orange County is the starkest example of clustering. Of its 46 active storefront licenses, 23 are in Santa Ana and 18 are in Costa Mesa. Together that's 41, or about 89%. Stanton has 4, and Laguna Woods has 1.",
+    "Orange County has 34 cities and about 3.2 million residents. Most of those cities don't show a single active storefront license in the state data. Shoppers in much of South County and the coastal cities rely on delivery or drive to Santa Ana or Costa Mesa.",
+    {
+      "type": "h2",
+      "html": "Riverside County: spread out, with a desert cluster",
+      "glance": "Riverside County's 117 storefronts are spread across 18 places, and six Coachella Valley cities hold 43 of them."
+    },
+    "Riverside County looks different. Its 117 storefronts are spread across many cities, plus unincorporated areas licensed by the county. Moreno Valley leads the cities with 12, and Palm Springs and Cathedral City have 11 each. The city of Riverside has 6.",
+    "The desert adds up. Palm Springs, Cathedral City, Palm Desert, Indio, Desert Hot Springs and Coachella together hold 43 storefront licenses, more than a third of the county's total. Perris and Lake Elsinore have 7 each, and Palm Desert has 6. Corona, Wildomar, Jurupa Valley and Hemet have 5 each. Another 16 storefront licenses in the county are in unincorporated areas, licensed by Riverside County rather than a city.",
+    "Closer to home for us, Wildomar has 5 storefront licenses and Lake Elsinore has 7. Temecula and Murrieta don't allow storefront dispensaries, which is why our deals listings point readers to shops in those neighboring cities.",
+    {
+      "type": "h2",
+      "html": "San Diego, San Bernardino and the smaller counties",
+      "glance": "San Diego's storefronts cluster in a few cities, and Needles holds as many as the city of San Bernardino."
+    },
+    "In San Diego County, the city of San Diego has 33 of the county's 86 storefront licenses. Two more are in unincorporated areas. La Mesa has 15, Vista 11 and Chula Vista 7. Lemon Grove has 5, while Encinitas, National City and Santee have 4 each.",
+    "San Bernardino County has just 29 storefronts. The city of San Bernardino and Needles have 9 each, Adelanto has 6, Fontana 2, and Barstow 2. One more is in an unincorporated area near Fontana. It's an odd detail: Needles, a small desert town near the Arizona and Nevada borders, has as many storefront licenses as the county seat.",
+    "Ventura County's 24 storefronts are led by Oxnard with 10 and Port Hueneme with 6. In Santa Barbara County, Lompoc has 7, the city of Santa Barbara has 5 and Goleta has 3, with a few more in unincorporated areas. Imperial County's 8 include shops in El Centro, Imperial and Calexico, plus several in unincorporated communities such as Winterhaven.",
+    {
+      "type": "h2",
+      "html": "What the map means for shoppers",
+      "glance": "A low storefront count doesn't mean no legal access, because licensed delivery can reach cities that ban shops."
+    },
+    "If you live in a city with no storefronts, the state still allows licensed delivery. Cities and counties can ban physical shops, but they can't stop state-licensed retailers from delivering to private homes using public roads. That's why delivery menus matter so much in places like Temecula and much of Orange County, as we covered in our [guide to delivery in no-dispensary cities](https://thestonerpost.com/culture/socal-legal-cannabis-delivery-no-dispensary-cities-craft-flower/).",
+    "For craft brands, the map shapes where their products land. A small farm trying to get flower onto shelves has far more doors to knock on in Riverside County or the city of Los Angeles than in Orange County. Delivery can help close that gap, but shelf space still depends on where the storefronts are.",
+    "The counts will keep shifting as licenses renew, lapse or open. We'll keep an eye on the state data, especially once Los Angeles starts processing its lottery selectees and as cities revisit their local rules in 2027. For now, the clearest takeaway is simple: in Southern California, your nearest licensed shop depends a lot on which side of a city line you live on."
+  ],
+  "image": {
+    "image": "images/articles/socal-dispensary-storefronts-per-capita-county-city-map-hero.webp",
+    "og": "images/articles/socal-dispensary-storefronts-per-capita-county-city-map-og.jpg",
+    "alt": "The stone-and-stucco storefront of a cannabis dispensary in Palm Springs, with palm trees reflected in the glass doors.",
+    "caption": "File photo: a cannabis dispensary storefront in Palm Springs, one of the Coachella Valley cities with a cluster of licensed shops. Photo by Another Believer, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Another Believer",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palm_Springs,_CA,_2024_-_046.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-policy-map-pinboard.png",
+      "alt": "Editorial gouache illustration of a cork map board marked with glowing neon-green pushpins.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-business-glass-display-case.png",
+      "alt": "Editorial gouache illustration of a walnut-and-glass retail display cabinet.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "section": 5,
+      "paragraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-socal-joshua-tree.png",
+      "alt": "Editorial gouache illustration of a gnarled Mojave Joshua tree.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "section": 7,
+      "paragraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "693",
+    "label": "Active storefront licenses in SoCal's eight counties",
+    "afterParagraph": 3
+  },
+  "pullQuote": {
+    "text": "In Southern California, your nearest licensed shop depends a lot on which side of a city line you live on.",
+    "kicker": "The Stoner Post · SoCal Local",
+    "afterParagraph": 9
+  },
+  "sources": [
+    {
+      "label": "California Department of Cannabis Control, public license search (data refreshed Dec. 27, 2026; pulled Dec. 28, 2026)",
+      "href": "https://search.cannabis.ca.gov/"
+    },
+    {
+      "label": "California Department of Cannabis Control, Where cannabis businesses are allowed",
+      "href": "https://cannabis.ca.gov/cannabis-laws/where-cannabis-businesses-are-allowed/"
+    },
+    {
+      "label": "U.S. Census Bureau, county population estimates, Vintage 2024",
+      "href": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/counties/totals/co-est2024-alldata.csv"
+    }
+  ]
+}

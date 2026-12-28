@@ -1,0 +1,56 @@
+{
+  "slug": "audi-robles-puerto-rico-high-times-medicinal-cannabis-cup",
+  "position": 7,
+  "date": "2026-12-28",
+  "category": "Pop Culture",
+  "categoryClass": "pop",
+  "source": "High Times",
+  "published": "Dec. 27, 2026",
+  "headline": "Audi Robles Learned About Weed From High Times. Then He Hosted the Magazine's First Cannabis Cup in Puerto Rico",
+  "dek": "The Puerto Rican musician and podcast host bought imported copies of High Times at a Borders bookstore. On Dec. 5, he was master of ceremonies at the first High Times Medicinal Cannabis Cup in Puerto Rico, held in a 19th-century barracks in Old San Juan.",
+  "stonerLanguage": "A Puerto Rican musician who taught himself about cannabis from old High Times magazines ended up hosting the magazine's first Cannabis Cup on the island. Puerto Rico allows medical cannabis, but smoking the flower still isn't allowed there.",
+  "body": "\"If it made me feel so good, why is it illegal?\" That question has followed Audicio \"Audi\" Robles since the first time he tried cannabis as a young man in Puerto Rico, High Times wrote in a profile published Sunday. Robles, a musician who records as Auudi and hosts the cannabis podcast Dame la Verde, asked his family, and nobody had an answer.\n\nSo he went looking. The Borders bookstore on the island carried High Times, and he bought copies there and hunted for the magazine in airports when he traveled. \"It was really important for us to learn, not just about the plant, but about the culture around it,\" he told High Times.\n\nOn Saturday, Dec. 5, Robles was master of ceremonies at the first High Times Medicinal Cannabis Cup in Puerto Rico, held at the Cuartel de Ballajá, a 19th-century Spanish military barracks in Old San Juan. A few days before, he said the magazine \"was my forum for information. The first forum I ever found, and that's why it means so much to me that they came to Puerto Rico.\"\n\nPuerto Rico is a rum-drinking place, and Robles said he often had to explain why he preferred to smoke. The magazine, he said, \"was key so I could defend myself.\" His first dispensary visit wasn't at home. It was in Los Angeles, and he said that from that first visit, \"I understood that was what Puerto Rico needed.\"\n\nBack home, the rules are tighter. Puerto Rico has regulated medical cannabis since 2017 under Law 42, but adult use remains illegal, and patients aren't allowed to smoke the flower. \"Here there's a law that doesn't let you smoke,\" Robles said. \"To me it's stupid, but I understand it comes with people's evolution.\" He said the island still needs education about what's allowed.\n\nRobles also wrote a song about positive points of the plant, and local media began calling him when they needed someone to talk about cannabis. He pushes back on the lazy stoner stereotype and tells his own community to represent itself well. \"You have to educate yourself,\" he said.\n\nThe Cup put a 40-foot stage in the barracks, with performances by Farruko, Jon Z and Los Chinchillos del Caribe, and featured picas, races between hand-carved wooden horses. The quality of Puerto Rican cannabis was a big talking point, and grower Kyle Kushman, who judged, singled it out, High Times wrote. For Robles, hosting felt like payback for years of songs and interviews. \"You do something for a long time, and sometimes you don't see the results until a moment like this arrives,\" he said. High Times noted that quotes were translated from Spanish, and that the Cup was produced in Puerto Rico by CannaID Medical Center under license from High Times.",
+  "link": {
+    "href": "https://hightimes.com/culture/audi-robles-cannabis-puerto-rico-high-times-cup/",
+    "label": "High Times →"
+  },
+  "accentPhrase": "First Cannabis Cup in Puerto Rico",
+  "image": {
+    "image": "images/articles/audi-robles-puerto-rico-high-times-medicinal-cannabis-cup-hero.webp",
+    "og": "images/articles/audi-robles-puerto-rico-high-times-medicinal-cannabis-cup-og.jpg",
+    "alt": "The Ballajá Barracks in Old San Juan, Puerto Rico, lit in warm amber light at night.",
+    "caption": "The Ballajá Barracks in Old San Juan, Puerto Rico, at night. Photo by cavenaghi9, CC BY-SA 2.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "cavenaghi9",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ballaj%C3%A1_Barracks_in_Old_San_Juan,_Puerto_Rico_at_night.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-pop-stage-spotlight.png",
+      "alt": "Editorial gouache illustration of a vintage black metal stage spotlight casting a soft warm glow.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-socal-vinyl-record.png",
+      "alt": "Editorial gouache illustration of a vinyl LP record sliding out of its sleeve with a neon-green label.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "afterParagraph": 5
+    }
+  ],
+  "pullQuote": {
+    "text": "The magazine was my forum for information. The first forum I ever found.",
+    "kicker": "Audi Robles, via High Times",
+    "afterParagraph": 3
+  }
+}

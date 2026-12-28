@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "title": "What You Need to Know Today",
-  "intro": "L.A.'s social equity lottery, hemp layoffs, holiday returns, Medicare sign-ups and pop culture, in one line each. Sources linked.",
+  "intro": "Where SoCal's dispensaries are, New York's tax money mix-up, Michigan's testing lab, transplanting seedlings and a Puerto Rico Cannabis Cup, in one line each. Sources linked.",
   "items": [
     {
-      "text": "Los Angeles Picked 336 Social Equity Applicants for New Dispensary Licenses",
-      "url": "https://cannabis.lacity.gov/articles/december-2026-news-bulletin-0",
-      "source": "L.A. Dept. of Cannabis Regulation",
-      "ours": "https://thestonerpost.com/culture/los-angeles-social-equity-retail-lottery-cannabis-tax-debt-raman/",
+      "text": "SoCal Has 693 Dispensary Storefront Licenses, and Riverside County Has Far More per Person Than Orange County",
+      "url": "https://search.cannabis.ca.gov/",
+      "source": "California DCC license search",
+      "ours": "https://thestonerpost.com/culture/socal-dispensary-storefronts-per-capita-county-city-map/",
       "tag": "SoCal Local"
     },
     {
-      "text": "Hemp Workers Are Spending the Holidays Out of a Job After the Federal THC Ban, CNN Reports",
-      "url": "https://www.cnn.com/2026/12/27/economy/hemp-ban-laid-off-at-xmas",
-      "source": "CNN Business",
-      "ours": "https://thestonerpost.com/news/2026/12/27/cnn-hemp-ban-layoffs-holiday-business-closures/",
-      "tag": "Federal"
-    },
-    {
-      "text": "Got a Dud Holiday Weed Gift? What California Dispensaries Can and Can't Do About Returns",
-      "url": "https://www.law.cornell.edu/regulations/california/4-CCR-15410",
-      "source": "California Code of Regulations",
-      "ours": "https://thestonerpost.com/culture/california-dispensary-returns-holiday-gifts-defective-products/",
+      "text": "Orange County's Dispensary Map Is Tiny: 41 of Its 46 Storefront Licenses Are in Santa Ana and Costa Mesa",
+      "url": "https://search.cannabis.ca.gov/",
+      "source": "California DCC license search",
+      "ours": "https://thestonerpost.com/culture/orange-county-dispensary-storefronts-santa-ana-costa-mesa/",
       "tag": "Lifestyle"
     },
     {
-      "text": "Hemp Groups Float a 3-Milligram-Per-Serving THC Limit Through 2028",
-      "url": "https://themarijuanaherald.com/2026/12/hemp-industry-groups-unveil-proposal-to-allow-up-to-3-milligrams-of-thc-per-serving-through-2028-target-march-funding-deadline/",
-      "source": "The Marijuana Herald",
-      "ours": "https://thestonerpost.com/news/2026/12/27/hemp-groups-american-hemp-certainty-act-3-milligrams-proposal/",
-      "tag": "Federal"
+      "text": "Six Coachella Valley Cities Hold 43 of Riverside County's 117 Dispensary Storefront Licenses",
+      "url": "https://search.cannabis.ca.gov/",
+      "source": "California DCC license search",
+      "ours": "https://thestonerpost.com/culture/coachella-valley-desert-dispensary-cluster-riverside-county/",
+      "tag": "Lifestyle"
     },
     {
-      "text": "Medicare Expects to Open Medical Marijuana Program Sign-Ups in February, Approvals by May",
-      "url": "https://themarijuanaherald.com/2026/12/medicare-officials-expect-medical-marijuana-program-enrollment-to-open-in-february-with-approvals-by-may/",
-      "source": "The Marijuana Herald",
-      "ours": "https://thestonerpost.com/news/2026/12/27/medicare-medical-marijuana-program-enrollment-february-approvals-may/",
-      "tag": "Federal"
+      "text": "New York Counties Want the State to Fix How Marijuana Tax Money Reaches Towns With Dispensaries",
+      "url": "https://www.marijuanamoment.net/new-york-counties-want-governor-and-lawmakers-to-fix-marijuana-tax-system-so-communities-with-dispensaries-get-their-rightful-share-of-revenue/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/28/new-york-counties-marijuana-tax-distribution-dispensary-communities/",
+      "tag": "New York"
     },
     {
-      "text": "Winter Seed Starting in SoCal: Keep Cannabis Seeds Warm Enough to Sprout",
-      "url": "https://weedpedia.org/article/germination-temperature",
-      "source": "Weedpedia",
-      "ours": "https://thestonerpost.com/grow/winter-cannabis-seed-germination-temperature-socal/",
+      "text": "Michigan Gov. Whitmer Plans to Sign Bill Letting State Regulators Run a Marijuana Testing Lab",
+      "url": "https://www.marijuanamoment.net/michigan-governor-pledges-to-sign-marijuana-testing-bill-aimed-at-stopping-thc-potency-inflation-though-new-state-run-lab/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/28/michigan-whitmer-marijuana-reference-lab-testing-bill/",
+      "tag": "Michigan"
+    },
+    {
+      "text": "When to Transplant Cannabis Seedlings and Clones Into a Bigger Pot",
+      "url": "https://seedsupreme.com/blog/when-to-transplant-cannabis-seedlings",
+      "source": "Seed Supreme",
+      "ours": "https://thestonerpost.com/grow/when-to-transplant-cannabis-seedlings-clones-bigger-pot/",
       "tag": "Grow"
     },
     {
-      "text": "Yung Gravy Tells High Times He Was in the Weed Game Before the Rap Game",
-      "url": "https://hightimes.com/news/yung-gravy-interview-joyrider-tour/",
+      "text": "Audi Robles Hosted the First High Times Cannabis Cup in Puerto Rico After Learning From the Magazine",
+      "url": "https://hightimes.com/culture/audi-robles-cannabis-puerto-rico-high-times-cup/",
       "source": "High Times",
-      "ours": "https://thestonerpost.com/news/2026/12/27/yung-gravy-high-times-joyrider-tour-weed-before-rap/",
+      "ours": "https://thestonerpost.com/news/2026/12/28/audi-robles-puerto-rico-high-times-medicinal-cannabis-cup/",
       "tag": "Pop Culture"
     }
   ]

@@ -1,0 +1,114 @@
+{
+  "title": "Orange County's Dispensary Map Is Tiny: 41 of the County's 46 Storefront Licenses Are in Santa Ana and Costa Mesa",
+  "dek": "Orange County has 34 cities and about 3.2 million people, but its licensed dispensary storefronts are packed into a handful of them. Here's how the county's retail map ended up so lopsided.",
+  "stonerLanguage": "If you live in Orange County and want to walk into a licensed dispensary, you'll probably end up in Santa Ana or Costa Mesa, because almost all of the county's shops are there. If your city doesn't have one, licensed delivery can still bring an order to your door.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-28",
+  "slug": "orange-county-dispensary-storefronts-santa-ana-costa-mesa",
+  "category": "Lifestyle & Culture · SoCal Local",
+  "categoryClass": "life",
+  "tags": [
+    "socal",
+    "orange county",
+    "santa ana",
+    "costa mesa",
+    "dispensaries",
+    "delivery",
+    "california"
+  ],
+  "accentPhrase": "Santa Ana and Costa Mesa",
+  "body": [
+    "Orange County has a reputation for being buttoned up, and its cannabis retail map fits that image. The county has 34 cities and roughly 3.2 million residents, according to the Census Bureau's 2024 estimate. Yet the state license list shows just 46 active storefront dispensary licenses across the whole county.",
+    "We pulled the Department of Cannabis Control's public license data on Dec. 28, 2026, after the state refreshed it on Dec. 27. We counted licenses marked Active with the storefront retailer license type, and grouped them by the city where each shop sits.",
+    "Almost all of them are in two places. Santa Ana has 23 active storefront licenses, and Costa Mesa has 18. Together that's 41 of the county's 46, or about 89%. Stanton has 4, and Laguna Woods has 1.",
+    {
+      "type": "h2",
+      "html": "Why so few cities have shops",
+      "glance": "California lets each city decide whether to allow cannabis businesses, so neighboring towns can have very different rules."
+    },
+    "The reason is local control. The DCC explains that [cities and counties can prohibit cannabis businesses](https://cannabis.ca.gov/cannabis-laws/where-cannabis-businesses-are-allowed/), including retail, even though cannabis use is legal statewide. Each city writes its own rules, and those rules don't have to match the county's or the next city's.",
+    "Cities that do allow shops can also cap how many licenses they issue. That means a city can be open to cannabis retail on paper and still have only a few stores.",
+    "The result in Orange County is a short list. Anaheim, Irvine, Huntington Beach, Newport Beach and most of South County don't show an active storefront license in the state data. For people who live there, a walk-in dispensary usually means a drive.",
+    {
+      "type": "h2",
+      "html": "Santa Ana and Costa Mesa as the county's shop corridor",
+      "glance": "The two neighboring cities hold nearly nine in ten of Orange County's storefront licenses."
+    },
+    "Santa Ana and Costa Mesa sit next to each other in the middle of the county, close to the 55 and 405 freeways. That makes them a natural stop for shoppers coming from other parts of Orange County.",
+    "Santa Ana, the county seat, has the most storefronts of any Orange County city. Costa Mesa, just to the south, is close behind. Between them, they carry most of the county's walk-in cannabis retail.",
+    "Stanton, in the northern part of the county, has 4 storefront licenses. Laguna Woods, a small city in South County, has 1. Those are the only other Orange County cities with an active storefront license on the state list.",
+    {
+      "type": "h2",
+      "html": "Per person, Orange County is near the bottom in SoCal",
+      "glance": "Orange County has 1.45 storefront licenses per 100,000 residents, compared with 4.62 in Riverside County."
+    },
+    "Measured against population, Orange County has 1.45 storefront licenses per 100,000 residents. That's the second lowest among Southern California's eight counties. Only San Bernardino County is lower, at 1.31.",
+    "Riverside County, by contrast, has 4.62 per 100,000, and its shops are spread across many cities and unincorporated areas. Los Angeles County has 3.72. We broke down all eight counties in today's [feature on where SoCal's dispensaries are](https://thestonerpost.com/culture/socal-dispensary-storefronts-per-capita-county-city-map/).",
+    {
+      "type": "h2",
+      "html": "Delivery fills in the gaps",
+      "glance": "Cities can ban storefronts, but they can't stop licensed retailers from delivering to homes."
+    },
+    "A city without a dispensary isn't cut off from legal cannabis. State-licensed retailers can deliver to private homes, and local governments can't block those deliveries on public roads. That makes delivery a big part of how Orange County shoppers outside Santa Ana and Costa Mesa buy legal flower, vapes and edibles.",
+    "If you order delivery, check that the retailer is licensed. The DCC's license search lists active retailers, and licensed shops and delivery services are required to verify that customers are 21 or older, or 18 and older with a medical recommendation.",
+    "Orange County's map could change if more cities decide to allow storefronts. Until then, the county's walk-in cannabis scene stays concentrated in a small stretch of Santa Ana and Costa Mesa, with delivery covering much of the rest."
+  ],
+  "image": {
+    "image": "images/articles/orange-county-dispensary-storefronts-santa-ana-costa-mesa-hero.webp",
+    "og": "images/articles/orange-county-dispensary-storefronts-santa-ana-costa-mesa-og.jpg",
+    "alt": "A downtown Santa Ana street with a historic clock tower building, palm trees and storefronts under a cloudy sky.",
+    "caption": "Downtown Santa Ana, the Orange County city with the most licensed dispensary storefronts. Photo by Uzbekman24, CC BY 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Uzbekman24",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Santa_Ana.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-socal-lifeguard-tower.png",
+      "alt": "Editorial gouache illustration of an iconic Southern California wooden beach lifeguard tower.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-business-open-door-sign.png",
+      "alt": "Editorial gouache illustration of a hanging walnut-and-brass shop door plaque.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "section": 2,
+      "paragraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "41 of 46",
+    "label": "OC storefront licenses in Santa Ana and Costa Mesa",
+    "afterParagraph": 3
+  },
+  "pullQuote": {
+    "text": "Santa Ana has 23 active storefront licenses, and Costa Mesa has 18.",
+    "kicker": "The Stoner Post · SoCal Local",
+    "afterParagraph": 9
+  },
+  "sources": [
+    {
+      "label": "California Department of Cannabis Control, public license search (data refreshed Dec. 27, 2026; pulled Dec. 28, 2026)",
+      "href": "https://search.cannabis.ca.gov/"
+    },
+    {
+      "label": "California Department of Cannabis Control, Where cannabis businesses are allowed",
+      "href": "https://cannabis.ca.gov/cannabis-laws/where-cannabis-businesses-are-allowed/"
+    },
+    {
+      "label": "U.S. Census Bureau, county population estimates, Vintage 2024",
+      "href": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/counties/totals/co-est2024-alldata.csv"
+    }
+  ]
+}

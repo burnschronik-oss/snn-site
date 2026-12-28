@@ -1,0 +1,48 @@
+{
+  "slug": "orange-county-dispensary-storefronts-santa-ana-costa-mesa",
+  "position": 5,
+  "date": "2026-12-28",
+  "category": "Lifestyle & Culture · SoCal Local",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Dec. 28, 2026",
+  "headline": "Orange County's Dispensary Map Is Tiny: 41 of the County's 46 Storefront Licenses Are in Santa Ana and Costa Mesa",
+  "dek": "Orange County has 34 cities and about 3.2 million people, but its licensed dispensary storefronts are packed into a handful of them. Here's how the county's retail map ended up so lopsided.",
+  "stonerLanguage": "If you live in Orange County and want to walk into a licensed dispensary, you'll probably end up in Santa Ana or Costa Mesa, because almost all of the county's shops are there. If your city doesn't have one, licensed delivery can still bring an order to your door.",
+  "body": "Orange County has a reputation for being buttoned up, and its cannabis retail map fits that image. The county has 34 cities and roughly 3.2 million residents, according to the Census Bureau's 2024 estimate. Yet the state license list shows just 46 active storefront dispensary licenses across the whole county.\n\nAlmost all of them are in two places. Santa Ana has 23 active storefront licenses, and Costa Mesa has 18. Together that's 41 of the county's 46, or about 89%. Stanton has 4, and Laguna Woods has 1.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/orange-county-dispensary-storefronts-santa-ana-costa-mesa/",
+    "label": "Read the full column →"
+  },
+  "also": {
+    "href": "https://search.cannabis.ca.gov/",
+    "label": "California DCC license search",
+    "prefix": "source:"
+  },
+  "accentPhrase": "Santa Ana and Costa Mesa",
+  "image": {
+    "image": "images/articles/orange-county-dispensary-storefronts-santa-ana-costa-mesa-hero.webp",
+    "og": "images/articles/orange-county-dispensary-storefronts-santa-ana-costa-mesa-og.jpg",
+    "alt": "A downtown Santa Ana street with a historic clock tower building, palm trees and storefronts under a cloudy sky.",
+    "caption": "Downtown Santa Ana, the Orange County city with the most licensed dispensary storefronts. Photo by Uzbekman24, CC BY 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Uzbekman24",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Santa_Ana.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-socal-lifeguard-tower.png",
+      "alt": "Editorial gouache illustration of an iconic Southern California wooden beach lifeguard tower.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ]
+}

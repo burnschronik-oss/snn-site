@@ -1,0 +1,48 @@
+{
+  "slug": "michigan-whitmer-marijuana-reference-lab-testing-bill",
+  "position": 3,
+  "date": "2026-12-28",
+  "category": "State Law · Michigan",
+  "categoryClass": "state",
+  "source": "Marijuana Moment",
+  "published": "Dec. 27, 2026",
+  "headline": "Michigan Gov. Whitmer Plans to Sign Bill Letting State Regulators Run a Marijuana Testing Lab",
+  "dek": "SB 704 would let the Cannabis Regulatory Agency collect, transport and test marijuana, so it can double-check results from the state's 17 licensed private labs. The state lab is already built and staffed but couldn't start work under current law.",
+  "stonerLanguage": "Michigan is about to let its cannabis regulators test weed themselves, so they can check whether private labs are passing dirty products or exaggerating THC numbers. Shoppers should get more reliable labels out of it.",
+  "body": "Michigan Gov. Gretchen Whitmer says she will sign a bill that lets state regulators run their own marijuana testing laboratory, Marijuana Moment reported Sunday. The bill, SB 704 from Sen. Sam Singh, is one of 73 bipartisan bills the governor says she intends to enact.\n\nThe governor's office said the measure \"keeps Michiganders safe by allowing the establishment of a marijuana reference laboratory so that the Cannabis Regulatory Agency can directly test Michigan product.\" It said the lab \"will cut down on issues such as lacing and potency inflation, help Michigan compete in the larger market, and ensure safe, quality products.\"\n\nState law doesn't currently let the Cannabis Regulatory Agency accept or transport marijuana. That has kept a finished, fully staffed state lab from starting work. Under the bill, regulators could collect, transport, possess, test and research cannabis. Money for the project goes back to the fiscal year 2024 budget, which included $2.8 million. The lab has been ready for years, and the law just now caught up.\n\nThe Michigan House passed the bill last week, 92-8. The Senate approved it 34-1 in March, and it was formally presented to Whitmer on Monday. Because it amends the marijuana legalization law voters approved in 2018, it needed support from three-fourths of each chamber.\n\nLawmakers heard testimony that some cultivators threatened to switch labs unless noncompliant products got a passing grade, according to a Senate Fiscal Agency analysis. At a January hearing, CRA policy and legislative assistant Derek Sova said the state lab would help regulators keep tabs on testing at Michigan's 17 licensed private facilities. \"We are not looking to take over the responsibility of the testing ourselves,\" he said. He also raised \"lab shopping,\" where a grower sends the same product from lab to lab looking for a favorable result.\n\nWhitmer is set to leave office this week, with Gov.-elect Jocelyn Benson taking over on Jan. 1.",
+  "link": {
+    "href": "https://www.marijuanamoment.net/michigan-governor-pledges-to-sign-marijuana-testing-bill-aimed-at-stopping-thc-potency-inflation-though-new-state-run-lab/",
+    "label": "Marijuana Moment →"
+  },
+  "accentPhrase": "Marijuana Testing Lab",
+  "image": {
+    "image": "images/articles/michigan-whitmer-marijuana-reference-lab-testing-bill-hero.webp",
+    "og": "images/articles/michigan-whitmer-marijuana-reference-lab-testing-bill-og.jpg",
+    "alt": "The domed Michigan State Capitol in Lansing, seen behind green trees on the capitol lawn.",
+    "caption": "The Michigan State Capitol in Lansing. Photo by Terry Johnston, CC BY 2.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Terry Johnston",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michigan_Capitol_Lansing.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-science-test-tube-rack.png",
+      "alt": "Editorial gouache illustration of a wooden rack holding four glass test tubes with golden and green extracts.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "92-8",
+    "label": "Michigan House vote on the testing lab bill",
+    "afterParagraph": 3
+  }
+}

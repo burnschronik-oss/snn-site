@@ -1,0 +1,49 @@
+{
+  "slug": "socal-dispensary-storefronts-per-capita-county-city-map",
+  "lead": true,
+  "position": 1,
+  "date": "2026-12-28",
+  "category": "Lifestyle & Culture · SoCal Local",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Dec. 28, 2026",
+  "headline": "Where SoCal's Dispensaries Actually Are: 693 Storefront Licenses, and a Wide Gap Between Riverside and Orange County",
+  "dek": "We counted every active storefront retail license in the state database. Southern California holds 693 of California's 1,278. Per person, Riverside County has more than three times as many as Orange County.",
+  "stonerLanguage": "Where you live in SoCal decides how close your nearest licensed dispensary is. Riverside County has the most storefronts per person, while Orange County and San Bernardino County have the fewest, because lots of their cities don't allow shops at all.",
+  "body": "Ask someone in Temecula where the nearest dispensary is, and they'll probably name a shop in Wildomar or Lake Elsinore, one town over. Ask someone in Palm Springs, and they can usually name a few within a short drive. Both answers come from the same state law, applied very differently by each city.\n\nThe result is a map with clumps and blank spots. Southern California's eight counties hold 693 active storefront licenses, a little more than half of the 1,278 statewide. But those storefronts are spread very unevenly, and the spread has less to do with how many people live somewhere than with which local governments decided to allow shops.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/socal-dispensary-storefronts-per-capita-county-city-map/",
+    "label": "Read the full feature →"
+  },
+  "also": {
+    "href": "https://search.cannabis.ca.gov/",
+    "label": "California DCC license search",
+    "prefix": "source:"
+  },
+  "accentPhrase": "a Wide Gap",
+  "image": {
+    "image": "images/articles/socal-dispensary-storefronts-per-capita-county-city-map-hero.webp",
+    "og": "images/articles/socal-dispensary-storefronts-per-capita-county-city-map-og.jpg",
+    "alt": "The stone-and-stucco storefront of a cannabis dispensary in Palm Springs, with palm trees reflected in the glass doors.",
+    "caption": "File photo: a cannabis dispensary storefront in Palm Springs, one of the Coachella Valley cities with a cluster of licensed shops. Photo by Another Believer, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Another Believer",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palm_Springs,_CA,_2024_-_046.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-policy-map-pinboard.png",
+      "alt": "Editorial gouache illustration of a cork map board marked with glowing neon-green pushpins.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ]
+}

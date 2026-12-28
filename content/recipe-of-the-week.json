@@ -1,98 +1,65 @@
 {
- "weekOf": "2026-12-20",
- "title": "Double-Infused Peppermint Chocolate Crinkle Cookies",
- "intro": "Fudgy cocoa crinkle cookies made with cannabutter, rolled in powdered sugar until they crack, then topped with crushed candy canes and a glossy chocolate-peppermint drizzle made with infused MCT oil. You can keep the drizzle plain for a single-infusion batch; part 4 explains how. Double-infusion note: the dough and the drizzle can both carry cannabis, so one cookie can hold more than you'd guess from a regular infused cookie. For adults 21+ only, where legal. Potency varies a lot from batch to batch, especially with two infused fats. Start with a small piece of one cookie, or half, and wait at least 2 hours before having more. Label the container as infused and keep it away from kids, pets and holiday guests who don't know what's in it. Don't drive.",
+ "weekOf": "2026-12-28",
+ "title": "Brown Butter Chocolate Chip Cookies with Infused MCT Oil",
+ "intro": "Chewy chocolate chip cookies with browned butter, brown sugar and a little infused MCT oil stirred in with the vanilla. MCT oil is the carrier we like best for infusions, and here it folds straight into the dough. For adults 21+ only, where legal. Potency varies from batch to batch depending on the flower and the infusion. Start with a small piece of one cookie, or half, and wait at least 2 hours before having more. Label the container as infused and keep it away from kids, pets and anyone who doesn't know what's in it. Don't drive.",
  "parts": [
   {
-   "name": "1. Cannabutter",
-   "note": "You need 1/2 cup for the dough. Any extra keeps in the fridge, labeled, away from kids and pets.",
+   "name": "1. Infused MCT oil",
+   "note": "You need 2 tablespoons for the dough. Any extra keeps in a labeled jar, away from kids and pets.",
    "ingredients": [
-    "1/2 cup plus 2 tablespoons (141 g) unsalted butter",
-    "3.5 grams cannabis flower, ground",
-    "1/2 cup water"
+    "1/4 cup MCT oil",
+    "2 grams cannabis flower, ground"
    ],
    "steps": [
     "Heat the oven to 240°F (115°C). Spread the ground flower on a parchment-lined baking sheet and bake 40 minutes, stirring once, until it looks toasted, not black. That's the decarb.",
-    "Put the butter and water in a small saucepan on the lowest heat. When the butter melts, stir in the toasted flower.",
-    "Keep it at a bare shimmer, never a boil, for 45 to 60 minutes, stirring now and then.",
-    "Pour it through cheesecloth or a fine strainer into a heatproof measuring cup or jar. Let it drip, then press gently.",
-    "Chill until firm. If water settles underneath, lift the butter off and toss the water. Label it with the date and \"contains cannabis.\""
-   ]
-  },
-  {
-   "name": "2. Infused MCT oil (for the drizzle)",
-   "note": "Skip this part if you want a single-infusion batch, and use plain MCT oil or a teaspoon of plain butter in the drizzle instead.",
-   "ingredients": [
-    "1/4 cup MCT oil (or refined coconut oil)",
-    "1.5 grams cannabis flower, ground"
-   ],
-   "steps": [
-    "Decarb the flower the same way as above: 240°F (115°C) for 40 minutes, stirring once.",
     "Warm the MCT oil in a small saucepan on the lowest heat and stir in the toasted flower.",
     "Hold it at a bare simmer, never bubbling hard, for 45 minutes, stirring now and then.",
-    "Strain through cheesecloth into a small labeled jar. Label it with the date and \"contains cannabis.\""
+    "Strain through cheesecloth into a small jar. Label it with the date and \"contains cannabis.\""
    ]
   },
   {
-   "name": "3. The crinkle cookies",
+   "name": "2. The cookies",
    "pan": "Two baking sheets lined with parchment",
    "bake": "350°F (175°C), 10 to 12 minutes",
    "yield": "About 24 cookies",
    "ingredients": [
-    "1/2 cup (113 g) cannabutter, melted and slightly cooled",
-    "1 1/4 cups granulated sugar",
-    "2 large eggs",
+    "3/4 cup (170 g) unsalted butter",
+    "3/4 cup packed brown sugar",
+    "1/2 cup granulated sugar",
+    "1 large egg plus 1 egg yolk",
+    "2 tablespoons infused MCT oil, from part 1",
     "2 teaspoons vanilla extract",
-    "1 teaspoon peppermint extract",
-    "1 cup unsweetened cocoa powder",
-    "1 1/2 cups all-purpose flour",
-    "1 teaspoon baking powder",
-    "1/4 teaspoon salt",
-    "1/2 cup powdered sugar, for rolling",
-    "3 or 4 candy canes, crushed (about 1/3 cup)"
+    "1 3/4 cups all-purpose flour",
+    "1/2 teaspoon baking soda",
+    "3/4 teaspoon salt",
+    "1 1/2 cups semisweet chocolate chips",
+    "Flaky salt, optional, for the top"
    ],
    "steps": [
-    "Make the dough. In a large bowl, whisk the melted cannabutter and granulated sugar until combined. Whisk in the eggs one at a time, then the vanilla and peppermint extracts.",
-    "In another bowl, whisk the cocoa powder, flour, baking powder and salt. Stir the dry mix into the wet mix until no streaks of flour remain. The dough will be soft and sticky.",
-    "Cover the bowl and chill at least 4 hours, or overnight. Cold dough is much easier to roll.",
-    "Heat the oven to 350°F (175°C) and line two baking sheets with parchment. Put the powdered sugar in a shallow bowl.",
-    "Scoop the dough into balls about 1 1/4 inches across, roughly 1 tablespoon each. Roll each ball in powdered sugar until heavily coated.",
-    "Set the balls 2 inches apart on the sheets. Bake 10 to 12 minutes, until the tops crack and the edges look set. The centers will still look soft.",
-    "Let the cookies cool on the sheet for 5 minutes, then move them to a rack to cool completely before drizzling."
-   ]
-  },
-  {
-   "name": "4. Chocolate-peppermint drizzle and candy cane topping",
-   "note": "Single-infusion option: use 1 tablespoon plain MCT oil, or 1 teaspoon plain butter, in place of the infused MCT oil. The cookies still have cannabutter in the dough.",
-   "ingredients": [
-    "4 oz semisweet or dark chocolate, chopped",
-    "1 tablespoon infused MCT oil, from part 2 (or plain MCT oil or 1 teaspoon plain butter)",
-    "1/4 teaspoon peppermint extract",
-    "Crushed candy canes, from part 3"
-   ],
-   "steps": [
-    "Melt the chocolate with the MCT oil in a microwave in 20-second bursts, stirring between each, or in a heatproof bowl set over a pan of barely simmering water. Stir until smooth.",
-    "Stir in the peppermint extract.",
-    "Drizzle the chocolate over the cooled cookies with a spoon or a small zip-top bag with a corner snipped off.",
-    "While the drizzle is still wet, sprinkle crushed candy cane over the top.",
-    "Let the chocolate set at room temperature, about 30 minutes. Don't refrigerate unless your kitchen is very warm, since the fridge can dull the powdered sugar.",
-    "Store in a labeled, airtight container that says \"contains cannabis,\" away from anyone under 21, and away from kids, pets and holiday guests who don't know what's in them."
+    "Brown the butter. Melt it in a light-colored saucepan over medium heat, swirling, until the foam subsides and the bits on the bottom turn golden and smell nutty, about 5 to 7 minutes. Pour it into a large bowl and let it cool for 10 minutes.",
+    "Whisk the brown sugar and granulated sugar into the browned butter. Whisk in the egg and yolk, then the infused MCT oil and vanilla, until smooth.",
+    "In another bowl, whisk the flour, baking soda and salt. Stir the dry mix into the wet mix until just combined, then fold in the chocolate chips.",
+    "Cover and chill the dough for 30 minutes so the cookies spread less.",
+    "Heat the oven to 350°F (175°C) and line two baking sheets with parchment.",
+    "Scoop the dough into balls about 1 1/2 tablespoons each and set them 2 inches apart. Sprinkle a pinch of flaky salt on top if you like.",
+    "Bake 10 to 12 minutes, until the edges are golden and the centers still look slightly underdone.",
+    "Cool on the sheet for 5 minutes, then move to a rack. Store in a labeled, airtight container that says \"contains cannabis,\" away from anyone under 21, and away from kids and pets."
    ]
   }
  ],
  "image": {
-  "image": "images/recipes/peppermint-chocolate-crinkle-cookies-v2.webp",
-  "alt": "A stack of dark chocolate crinkle cookies coated in cracked powdered sugar, drizzled with glossy dark chocolate and sprinkled with crushed red-and-white candy canes, on a dark plate with warm holiday lights blurred behind.",
+  "image": "images/recipes/chocolate-chip-cookies-mct.webp",
+  "alt": "Golden chocolate chip cookies cooling on a wire rack, with chocolate chips on top.",
   "width": 1600,
   "height": 900,
-  "caption": "Representative photo, not from this recipe: AI-generated photo illustration of peppermint chocolate crinkle cookies.",
+  "caption": "Representative photo, not from this recipe: chocolate chip cookies. Photo by Kelly Hunter, CC BY 2.0 via Wikimedia Commons.",
   "representative": true,
   "credit": {
-   "label": "Image",
-   "author": "The Stoner Post",
-   "source": "The Stoner Post",
-   "sourceUrl": "https://thestonerpost.com/",
-   "license": "Original AI-generated photo illustration"
+   "author": "Kelly Hunter",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:109_365_-_Double_Choc_Chip_Cookies_(6343791094).jpg",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   }
  }
 }

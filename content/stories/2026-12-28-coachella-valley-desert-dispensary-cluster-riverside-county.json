@@ -1,0 +1,48 @@
+{
+  "slug": "coachella-valley-desert-dispensary-cluster-riverside-county",
+  "position": 6,
+  "date": "2026-12-28",
+  "category": "Lifestyle & Culture · SoCal Local",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Dec. 28, 2026",
+  "headline": "The Desert Has Its Own Dispensary Cluster: Six Coachella Valley Cities Hold 43 of Riverside County's 117 Storefront Licenses",
+  "dek": "Palm Springs, Cathedral City, Palm Desert, Indio, Desert Hot Springs and Coachella together account for more than a third of Riverside County's licensed dispensary storefronts.",
+  "stonerLanguage": "The Coachella Valley has a lot of licensed dispensaries for its size. Six desert cities hold 43 storefront licenses, more than a third of all of Riverside County's, so visitors and locals out there usually aren't far from a legal shop.",
+  "body": "Drive east on Interstate 10 past the windmills and into the Coachella Valley, and the cannabis map changes. Out in the desert, licensed dispensaries are a familiar sight along the main roads of several cities, from Palm Springs to Coachella.\n\nSix Coachella Valley cities hold a big share. Palm Springs has 11 storefront licenses and Cathedral City has 11. Palm Desert has 6, and Indio, Desert Hot Springs and Coachella have 5 each. That's 43 licenses, more than a third of the county's total.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/coachella-valley-desert-dispensary-cluster-riverside-county/",
+    "label": "Read the full column →"
+  },
+  "also": {
+    "href": "https://search.cannabis.ca.gov/",
+    "label": "California DCC license search",
+    "prefix": "source:"
+  },
+  "accentPhrase": "Its Own Dispensary Cluster",
+  "image": {
+    "image": "images/articles/coachella-valley-desert-dispensary-cluster-riverside-county-hero.webp",
+    "og": "images/articles/coachella-valley-desert-dispensary-cluster-riverside-county-og.jpg",
+    "alt": "Glass jars of cannabis flower on a dispensary shelf, with a jar labeled Super Lemon in the center.",
+    "caption": "Representative photo: jars of cannabis flower on a dispensary shelf in Denver, Colorado. Photo by My 420 Tours, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "My 420 Tours",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannabis_dispensary_strains.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-socal-desert-sunset-arch.png",
+      "alt": "Editorial gouache illustration of a terracotta desert adobe arch framing a golden sunset.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ]
+}

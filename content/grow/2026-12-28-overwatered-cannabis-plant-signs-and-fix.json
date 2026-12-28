@@ -1,0 +1,105 @@
+{
+  "title": "Overwatered Cannabis Plants: How to Tell, and How to Help Them Dry Out",
+  "dek": "Droopy leaves don't always mean a thirsty plant. If the leaves are firm and curling down and the pot still feels heavy, the roots may be sitting in too much water.",
+  "stonerLanguage": "If your weed plant droops but the pot is heavy and the soil is wet, you're probably watering too often. Stop watering, empty the saucer, get some air moving, and wait for the pot to get lighter before you water again.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-28",
+  "slug": "overwatered-cannabis-plant-signs-and-fix",
+  "tags": [
+    "grow",
+    "watering",
+    "overwatering",
+    "roots",
+    "home grow",
+    "winter"
+  ],
+  "accentPhrase": "How to Tell",
+  "body": [
+    "A drooping cannabis plant sends a lot of growers straight to the watering can. Sometimes that's right. But if the pot is still heavy and the soil is damp, more water is the last thing the roots need.",
+    "An overwatered cannabis plant is easy to misread, according to a Seeds Here Now guide [published Oct. 27, 2026](https://seedsherenow.com/overwatered-cannabis/). Fat, firm leaves curling down on a pot that still feels like a brick mean the roots are drowning, not thirsty.",
+    {
+      "type": "h2",
+      "html": "What too much water does to roots",
+      "glance": "Roots need oxygen as well as water. Soil that never dries leaves them short of air."
+    },
+    "Cannabis roots need water and oxygen from the medium. Watering fills the air pockets between soil particles, and as the plant drinks and excess water drains and evaporates, air moves back in.",
+    "When the medium never dries, roots sit in a low-oxygen environment. They can't take up water and nutrients efficiently, fine root hairs die back, and soggy conditions favor root rot organisms such as Pythium.",
+    "Overwatering is about frequency, not just volume. A thorough watering in a well-draining pot is fine. The trouble starts when you water again before air has returned. Small daily sips can do more harm than one deep drink every few days.",
+    {
+      "type": "h2",
+      "html": "Signs of an overwatered plant",
+      "glance": "Look for firm leaves curling down, slow growth, soil that stays wet, and a heavy pot."
+    },
+    "The classic sign is leaves that hang from their stems and curl downward along their length while still feeling thick and firm. Drooping that shows up shortly after watering and doesn't lift as the day goes on is a strong hint.",
+    "Growth can slow, and lower leaves may yellow because the plant isn't taking up nutrients well. Other clues include soil that stays damp several days after watering, algae or mold on the surface, a sour or musty smell, water sitting in the saucer, and tiny black fungus gnats.",
+    "Seedlings are the most common victims. A tiny root system in a big container can't drink fast enough to dry it out.",
+    {
+      "type": "h2",
+      "html": "Overwatered or underwatered?",
+      "glance": "Lift the pot. A heavy pot with damp soil points to too much water, while a light pot points to thirst."
+    },
+    "Both problems make a plant droop, so check before watering. Count the days since the last watering. Lift the pot. Push a finger into the medium. Check the saucer and drainage, and smell the soil.",
+    "A rootbound plant can droop and stall too, but its pot dries out fast instead of staying wet. Very dark leaves with tips that hook down can point to too much nitrogen.",
+    {
+      "type": "h2",
+      "html": "How to help an overwatered plant",
+      "glance": "Stop watering, empty saucers, improve airflow and drainage, and check the roots if the plant keeps declining."
+    },
+    "Hold off watering completely until the pot feels light and the medium is dry well below the surface. Empty saucers right away so the pot isn't soaking runoff back up.",
+    "To help the medium dry faster, set the pot on risers so air reaches the drainage holes, run a fan to move gentle air across the soil, and gently poke a few holes in the medium with a skewer, away from the main stem.",
+    "If the plant keeps declining after the medium dries, slide the root ball out and look. Healthy roots are white or cream and firm. Brown, slimy or mushy roots that smell bad point to root rot. Transplant into a well-draining pot with fresh, airy mix if drainage is poor or the roots are rotting.",
+    {
+      "type": "h2",
+      "html": "Keeping watering on track",
+      "glance": "Water by pot weight and feel, not by the calendar, and match the pot size to the plant."
+    },
+    "Lift the pot right after a thorough watering so you know what full feels like, then lift it each day. When it feels noticeably lighter and the top of the medium is dry, it's time to water again.",
+    "A small plant in a huge pot is the most common overwatering setup. Step up pot sizes as the plant grows, or water only around the stem until roots fill a big pot. Every container needs drainage holes, and saucers should be emptied after watering.",
+    "In winter, indoor grows in SoCal can dry more slowly when nights are cool, so the pot-weight check matters even more. Let the plant tell you when it's thirsty."
+  ],
+  "sources": [
+    {
+      "label": "Seeds Here Now, Overwatered Cannabis: Signs, Fixes, and Prevention (Oct. 27, 2026)",
+      "href": "https://seedsherenow.com/overwatered-cannabis/"
+    }
+  ],
+  "image": {
+    "image": "images/articles/overwatered-cannabis-plant-signs-and-fix-hero.webp",
+    "og": "images/articles/overwatered-cannabis-plant-signs-and-fix-og.jpg",
+    "alt": "A green cannabis plant in the vegetative stage, with fan leaves spread against a plain wall.",
+    "caption": "File photo: a cannabis plant in vegetative growth. Photo by J. Patrick Bedell, public domain via Wikimedia Commons.",
+    "credit": {
+      "author": "J. Patrick Bedell",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannabis-vegetative-growth-00003.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-grow-glass-watering-globe.png",
+      "alt": "Editorial gouache illustration of an iridescent hand-blown glass self-watering bulb.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-grow-rain-barrel.png",
+      "alt": "Editorial gouache illustration of a banded oak rainwater barrel with a brass spigot.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "section": 4,
+      "paragraph": 1
+    }
+  ],
+  "pullQuote": {
+    "text": "Overwatering is about frequency, not just volume.",
+    "kicker": "The Stoner Post · Grow",
+    "afterParagraph": 5
+  }
+}
