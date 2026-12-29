@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 2040,
+  "libraryCount": 2048,
   "targetCount": 2048,
-  "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch20Deferred for continuing after batch 20.",
-  "imageLimit": "Batch 20 in progress after 20 image-generation calls and added 64 pieces, library now 2040. Generate without reference images.",
+  "note": "Expansion complete. The library contains 2048 pieces, 256 in each of eight categories. done lists all expansion-list ids now in the library.",
+  "imageLimit": "Batch 20 finished after 20 image-generation calls and added 72 pieces, library now 2048. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -693,11 +693,12 @@
         "lib-policy-cast-iron-manhole-cover",
         "lib-policy-sealed-official-envelope",
         "lib-policy-municipal-water-turbine",
-        "lib-policy-public-monorail"
+        "lib-policy-public-monorail",
+        "lib-policy-historic-stone-pagoda"
       ],
-      "doneCount": 223,
-      "nextIndex": 101,
-      "nextId": "lib-policy-historic-stone-pagoda"
+      "doneCount": 224,
+      "nextIndex": null,
+      "nextId": null
     },
     "science-lab": {
       "done": [
@@ -922,11 +923,13 @@
         "lib-science-scientific-recovery-parachute",
         "lib-science-raw-jade-specimen",
         "lib-science-jupiter-planet-model",
-        "lib-science-human-liver-model"
+        "lib-science-human-liver-model",
+        "lib-science-irregular-asteroid-model",
+        "lib-science-human-shoulder-joint-model"
       ],
-      "doneCount": 222,
-      "nextIndex": 191,
-      "nextId": "lib-science-irregular-asteroid-model"
+      "doneCount": 224,
+      "nextIndex": null,
+      "nextId": null
     },
     "business-retail": {
       "done": [
@@ -1152,11 +1155,12 @@
         "lib-business-leather-coin-purse",
         "lib-business-blacksmith-forge",
         "lib-business-stacked-gold-ingots",
-        "lib-business-wooden-hat-blocks"
+        "lib-business-wooden-hat-blocks",
+        "lib-business-commercial-keg-dispenser"
       ],
-      "doneCount": 223,
-      "nextIndex": 154,
-      "nextId": "lib-business-commercial-keg-dispenser"
+      "doneCount": 224,
+      "nextIndex": null,
+      "nextId": null
     },
     "munchies-food": {
       "done": [
@@ -1382,11 +1386,12 @@
         "lib-munchies-grilled-sausages",
         "lib-munchies-chocolate-cupcake",
         "lib-munchies-roasted-cashews",
-        "lib-munchies-berry-yogurt-parfait"
+        "lib-munchies-berry-yogurt-parfait",
+        "lib-munchies-bread-pudding"
       ],
-      "doneCount": 223,
-      "nextIndex": 181,
-      "nextId": "lib-munchies-bread-pudding"
+      "doneCount": 224,
+      "nextIndex": null,
+      "nextId": null
     },
     "pop-culture-gaming": {
       "done": [
@@ -1611,11 +1616,13 @@
         "lib-pop-wizard-hat",
         "lib-pop-vampire-costume-cape",
         "lib-pop-wooden-painting-easel",
-        "lib-pop-rugby-ball"
+        "lib-pop-rugby-ball",
+        "lib-pop-ballet-tutu",
+        "lib-pop-vintage-pogo-stick"
       ],
-      "doneCount": 222,
-      "nextIndex": 221,
-      "nextId": "lib-pop-vintage-pogo-stick"
+      "doneCount": 224,
+      "nextIndex": null,
+      "nextId": null
     },
     "gear-accessories": {
       "done": [
@@ -1841,22 +1848,16 @@
         "lib-gear-brass-flashlight",
         "lib-gear-ceramic-cookie-jar",
         "lib-gear-leather-journal",
-        "lib-gear-ceramic-soap-dish"
+        "lib-gear-ceramic-soap-dish",
+        "lib-gear-wooden-shoe-trees"
       ],
-      "doneCount": 223,
-      "nextIndex": 215,
-      "nextId": "lib-gear-wooden-shoe-trees"
+      "doneCount": 224,
+      "nextIndex": null,
+      "nextId": null
     }
   },
-  "doneTotal": 1784,
-  "nextRoundRobin": [
-    "lib-policy-historic-stone-pagoda",
-    "lib-science-irregular-asteroid-model",
-    "lib-business-commercial-keg-dispenser",
-    "lib-munchies-bread-pudding",
-    "lib-pop-vintage-pogo-stick",
-    "lib-gear-wooden-shoe-trees"
-  ],
+  "doneTotal": 1792,
+  "nextRoundRobin": [],
   "batch5Deferred": {
     "skipped": {
       "socal-culture": [

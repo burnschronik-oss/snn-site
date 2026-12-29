@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 2040,
+  "count": 2048,
   "categories": {
     "socal-culture": 256,
     "grow-cultivation": 256,
-    "policy-law": 255,
-    "science-lab": 254,
-    "business-retail": 255,
-    "munchies-food": 255,
-    "pop-culture-gaming": 254,
-    "gear-accessories": 255
+    "policy-law": 256,
+    "science-lab": 256,
+    "business-retail": 256,
+    "munchies-food": 256,
+    "pop-culture-gaming": 256,
+    "gear-accessories": 256
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -31347,6 +31347,133 @@
         "wooden",
         "hat",
         "blocks"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-bread-pudding",
+      "slug": "bread-pudding",
+      "category": "munchies-food",
+      "title": "Bread Pudding",
+      "alt": "Editorial gouache illustration of a thick square portion of golden bread pudding with dark raisins and caramel sauce on a small green ceramic plate.",
+      "path": "images/articles/spot/lib-munchies-bread-pudding.png",
+      "tags": [
+        "munchies",
+        "bread",
+        "pudding"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-ballet-tutu",
+      "slug": "ballet-tutu",
+      "category": "pop-culture-gaming",
+      "title": "Ballet Tutu",
+      "alt": "Editorial gouache illustration of a dusty rose and terracotta theatrical ballet tutu with a fitted velvet bodice and layered stiff fabric skirt on a short stand.",
+      "path": "images/articles/spot/lib-pop-ballet-tutu.png",
+      "tags": [
+        "pop",
+        "ballet",
+        "tutu"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-wooden-shoe-trees",
+      "slug": "wooden-shoe-trees",
+      "category": "gear-accessories",
+      "title": "Wooden Shoe Trees",
+      "alt": "Editorial gouache illustration of a pair of polished walnut wooden shoe trees shaped like feet, each with a rounded brass knob at the heel.",
+      "path": "images/articles/spot/lib-gear-wooden-shoe-trees.png",
+      "tags": [
+        "gear",
+        "wooden",
+        "shoe",
+        "trees"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-historic-stone-pagoda",
+      "slug": "historic-stone-pagoda",
+      "category": "policy-law",
+      "title": "Historic Stone Pagoda",
+      "alt": "Editorial gouache illustration of a historic three tiered stone pagoda with broad curved terracotta roofs and a short rounded finial at the top.",
+      "path": "images/articles/spot/lib-policy-historic-stone-pagoda.png",
+      "tags": [
+        "policy",
+        "historic",
+        "stone",
+        "pagoda"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-commercial-keg-dispenser",
+      "slug": "commercial-keg-dispenser",
+      "category": "business-retail",
+      "title": "Commercial Keg Dispenser",
+      "alt": "Editorial gouache illustration of a squat dark brown metal beverage keg with broad brass hoops, a curved brass dispensing tap on top and a sturdy wooden support.",
+      "path": "images/articles/spot/lib-business-commercial-keg-dispenser.png",
+      "tags": [
+        "business",
+        "commercial",
+        "keg",
+        "dispenser"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-irregular-asteroid-model",
+      "slug": "irregular-asteroid-model",
+      "category": "science-lab",
+      "title": "Irregular Asteroid Model",
+      "alt": "Editorial gouache illustration of an irregular lumpy reddish brown asteroid model covered in deep round craters, supported by a short brass rod on a dark wooden base.",
+      "path": "images/articles/spot/lib-science-irregular-asteroid-model.png",
+      "tags": [
+        "science",
+        "irregular",
+        "asteroid",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-human-shoulder-joint-model",
+      "slug": "human-shoulder-joint-model",
+      "category": "science-lab",
+      "title": "Human Shoulder Joint Model",
+      "alt": "Editorial gouache illustration of an anatomical model of a human shoulder joint showing a cream colored triangular shoulder blade connected to the rounded upper arm bone with dark red ligaments, on a small wooden base.",
+      "path": "images/articles/spot/lib-science-human-shoulder-joint-model.png",
+      "tags": [
+        "science",
+        "human",
+        "shoulder",
+        "joint",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-vintage-pogo-stick",
+      "slug": "vintage-pogo-stick",
+      "category": "pop-culture-gaming",
+      "title": "Vintage Pogo Stick",
+      "alt": "Editorial gouache illustration of a vintage dark green metal pogo stick with thick horizontal padded handles, two short foot pegs and a heavy exposed bronze spring above the foot.",
+      "path": "images/articles/spot/lib-pop-vintage-pogo-stick.png",
+      "tags": [
+        "pop",
+        "vintage",
+        "pogo",
+        "stick"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
