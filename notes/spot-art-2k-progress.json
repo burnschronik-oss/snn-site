@@ -5,7 +5,7 @@
   "libraryCount": 584,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done.",
-  "imageLimit": "Batch 4 is in progress; each run is limited to 24 image-generation calls. Generate without reference images.",
+  "imageLimit": "Batch 4 finished after 24 image-generation calls and added 96 pieces, library now 584. Generate without reference images. Gear sheets in batch 4 were mixed across accessory types instead of following list order.",
   "categories": {
     "socal-culture": {
       "done": [
