@@ -2,7 +2,7 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 433,
+  "libraryCount": 449,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done.",
   "imageLimit": "Batch 3 is in progress; each run is limited to 24 image-generation calls.",
@@ -32,9 +32,10 @@
         "lib-socal-kayak",
         "lib-socal-paddleboard",
         "lib-socal-sailboat",
-        "lib-socal-fishing-boat"
+        "lib-socal-fishing-boat",
+        "lib-socal-anchor"
       ],
-      "doneCount": 24,
+      "doneCount": 25,
       "nextIndex": 20,
       "nextId": "lib-socal-wetsuit-hanging"
     },
@@ -64,11 +65,15 @@
         "lib-grow-light-timer",
         "lib-grow-smart-plug",
         "lib-grow-inline-fan",
-        "lib-grow-ducting"
+        "lib-grow-ducting",
+        "lib-grow-oscillating-fan",
+        "lib-grow-dehumidifier",
+        "lib-grow-humidifier",
+        "lib-grow-air-conditioner"
       ],
-      "doneCount": 25,
-      "nextIndex": 26,
-      "nextId": "lib-grow-oscillating-fan"
+      "doneCount": 29,
+      "nextIndex": 30,
+      "nextId": "lib-grow-co2-bag"
     },
     "policy-law": {
       "done": [
@@ -92,9 +97,13 @@
         "lib-policy-committee-report-blank",
         "lib-policy-judge-bench",
         "lib-policy-file-cabinet",
-        "lib-policy-ebony-gavel-stand"
+        "lib-policy-ebony-gavel-stand",
+        "lib-policy-drop-box",
+        "lib-policy-wax-seal-stamp",
+        "lib-policy-flag-pole-blank",
+        "lib-policy-press-podium"
       ],
-      "doneCount": 21,
+      "doneCount": 25,
       "nextIndex": 20,
       "nextId": "lib-policy-hearing-microphone"
     },
@@ -120,11 +129,15 @@
         "lib-science-homogenizer",
         "lib-science-sieve-stack",
         "lib-science-round-bottom-flask",
-        "lib-science-florence-flask"
+        "lib-science-florence-flask",
+        "lib-science-buchner-flask",
+        "lib-science-buchner-funnel",
+        "lib-science-thistle-funnel",
+        "lib-science-burette"
       ],
-      "doneCount": 21,
-      "nextIndex": 22,
-      "nextId": "lib-science-buchner-flask"
+      "doneCount": 25,
+      "nextIndex": 26,
+      "nextId": "lib-science-volumetric-pipette"
     },
     "business-retail": {
       "done": [
@@ -149,11 +162,14 @@
         "lib-business-inventory-shelf",
         "lib-business-stock-bin",
         "lib-business-parts-bin",
-        "lib-business-storage-rack"
+        "lib-business-storage-rack",
+        "lib-business-locker",
+        "lib-business-safe-small",
+        "lib-business-cash-box"
       ],
-      "doneCount": 22,
-      "nextIndex": 23,
-      "nextId": "lib-business-locker"
+      "doneCount": 25,
+      "nextIndex": 26,
+      "nextId": "lib-business-coin-counter"
     },
     "munchies-food": {
       "done": [
@@ -241,13 +257,13 @@
       "nextId": "lib-gear-glass-pipe-gandalf"
     }
   },
-  "doneTotal": 177,
+  "doneTotal": 193,
   "nextRoundRobin": [
     "lib-socal-wetsuit-hanging",
-    "lib-grow-oscillating-fan",
+    "lib-grow-co2-bag",
     "lib-policy-hearing-microphone",
-    "lib-science-buchner-flask",
-    "lib-business-locker",
+    "lib-science-volumetric-pipette",
+    "lib-business-coin-counter",
     "lib-munchies-pickle-jar",
     "lib-pop-scoreboard-blank",
     "lib-gear-glass-pipe-gandalf"

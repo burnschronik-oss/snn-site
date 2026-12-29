@@ -2,13 +2,13 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 433,
+  "count": 449,
   "categories": {
-    "socal-culture": 56,
-    "grow-cultivation": 57,
-    "policy-law": 53,
-    "science-lab": 53,
-    "business-retail": 54,
+    "socal-culture": 57,
+    "grow-cultivation": 61,
+    "policy-law": 57,
+    "science-lab": 57,
+    "business-retail": 57,
     "munchies-food": 54,
     "pop-culture-gaming": 53,
     "gear-accessories": 53
@@ -6824,6 +6824,247 @@
         "harbor",
         "fishing",
         "boat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-anchor",
+      "slug": "anchor",
+      "category": "socal-culture",
+      "title": "Ship Anchor",
+      "alt": "Editorial gouache illustration of a heavy iron ship anchor with rope.",
+      "path": "images/articles/spot/lib-socal-anchor.png",
+      "tags": [
+        "socal",
+        "ship",
+        "anchor"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-oscillating-fan",
+      "slug": "oscillating-fan",
+      "category": "grow-cultivation",
+      "title": "Oscillating Pedestal Fan",
+      "alt": "Editorial gouache illustration of an oscillating pedestal fan.",
+      "path": "images/articles/spot/lib-grow-oscillating-fan.png",
+      "tags": [
+        "grow",
+        "oscillating",
+        "pedestal",
+        "fan"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-dehumidifier",
+      "slug": "dehumidifier",
+      "category": "grow-cultivation",
+      "title": "Dehumidifier",
+      "alt": "Editorial gouache illustration of a small dehumidifier.",
+      "path": "images/articles/spot/lib-grow-dehumidifier.png",
+      "tags": [
+        "grow",
+        "dehumidifier"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-humidifier",
+      "slug": "humidifier",
+      "category": "grow-cultivation",
+      "title": "Humidifier",
+      "alt": "Editorial gouache illustration of a cool-mist humidifier.",
+      "path": "images/articles/spot/lib-grow-humidifier.png",
+      "tags": [
+        "grow",
+        "humidifier"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-air-conditioner",
+      "slug": "air-conditioner",
+      "category": "grow-cultivation",
+      "title": "Portable Air Conditioner",
+      "alt": "Editorial gouache illustration of a portable air conditioner unit.",
+      "path": "images/articles/spot/lib-grow-air-conditioner.png",
+      "tags": [
+        "grow",
+        "portable",
+        "air",
+        "conditioner"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-drop-box",
+      "slug": "drop-box",
+      "category": "policy-law",
+      "title": "Ballot Drop Box",
+      "alt": "Editorial gouache illustration of a ballot drop box with blank panels.",
+      "path": "images/articles/spot/lib-policy-drop-box.png",
+      "tags": [
+        "policy",
+        "ballot",
+        "drop",
+        "box"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-wax-seal-stamp",
+      "slug": "wax-seal-stamp",
+      "category": "policy-law",
+      "title": "Wax Seal Stamp",
+      "alt": "Editorial gouache illustration of a brass wax seal stamp with a plain face.",
+      "path": "images/articles/spot/lib-policy-wax-seal-stamp.png",
+      "tags": [
+        "policy",
+        "wax",
+        "seal",
+        "stamp"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-flag-pole-blank",
+      "slug": "flag-pole-blank",
+      "category": "policy-law",
+      "title": "Flagpole",
+      "alt": "Editorial gouache illustration of a flagpole with a plain flag and no emblem.",
+      "path": "images/articles/spot/lib-policy-flag-pole-blank.png",
+      "tags": [
+        "policy",
+        "flagpole"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-press-podium",
+      "slug": "press-podium",
+      "category": "policy-law",
+      "title": "Press Conference Podium",
+      "alt": "Editorial gouache illustration of a press conference podium with microphones and blank front.",
+      "path": "images/articles/spot/lib-policy-press-podium.png",
+      "tags": [
+        "policy",
+        "press",
+        "conference",
+        "podium"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-buchner-flask",
+      "slug": "buchner-flask",
+      "category": "science-lab",
+      "title": "Buchner Flask",
+      "alt": "Editorial gouache illustration of a Buchner filter flask.",
+      "path": "images/articles/spot/lib-science-buchner-flask.png",
+      "tags": [
+        "science",
+        "buchner",
+        "flask"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-buchner-funnel",
+      "slug": "buchner-funnel",
+      "category": "science-lab",
+      "title": "Buchner Funnel",
+      "alt": "Editorial gouache illustration of a Buchner funnel.",
+      "path": "images/articles/spot/lib-science-buchner-funnel.png",
+      "tags": [
+        "science",
+        "buchner",
+        "funnel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-thistle-funnel",
+      "slug": "thistle-funnel",
+      "category": "science-lab",
+      "title": "Powder Funnel",
+      "alt": "Editorial gouache illustration of a powder funnel.",
+      "path": "images/articles/spot/lib-science-thistle-funnel.png",
+      "tags": [
+        "science",
+        "powder",
+        "funnel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-burette",
+      "slug": "burette",
+      "category": "science-lab",
+      "title": "Burette",
+      "alt": "Editorial gouache illustration of a burette on a stand with no numbers.",
+      "path": "images/articles/spot/lib-science-burette.png",
+      "tags": [
+        "science",
+        "burette"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-locker",
+      "slug": "locker",
+      "category": "business-retail",
+      "title": "Storage Locker",
+      "alt": "Editorial gouache illustration of a storage locker.",
+      "path": "images/articles/spot/lib-business-locker.png",
+      "tags": [
+        "business",
+        "storage",
+        "locker"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-safe-small",
+      "slug": "safe-small",
+      "category": "business-retail",
+      "title": "Small Safe",
+      "alt": "Editorial gouache illustration of a small safe.",
+      "path": "images/articles/spot/lib-business-safe-small.png",
+      "tags": [
+        "business",
+        "small",
+        "safe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-cash-box",
+      "slug": "cash-box",
+      "category": "business-retail",
+      "title": "Cash Box",
+      "alt": "Editorial gouache illustration of a metal cash box.",
+      "path": "images/articles/spot/lib-business-cash-box.png",
+      "tags": [
+        "business",
+        "cash",
+        "box"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
