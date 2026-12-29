@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 883,
+  "count": 899,
   "categories": {
-    "socal-culture": 110,
-    "grow-cultivation": 110,
-    "policy-law": 111,
-    "science-lab": 111,
-    "business-retail": 110,
-    "munchies-food": 110,
-    "pop-culture-gaming": 111,
-    "gear-accessories": 110
+    "socal-culture": 112,
+    "grow-cultivation": 112,
+    "policy-law": 113,
+    "science-lab": 113,
+    "business-retail": 112,
+    "munchies-food": 112,
+    "pop-culture-gaming": 113,
+    "gear-accessories": 112
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -13714,6 +13714,255 @@
         "rattan",
         "peacock",
         "chair"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-dragonfly",
+      "slug": "dragonfly",
+      "category": "socal-culture",
+      "title": "Dragonfly",
+      "alt": "Editorial gouache illustration of a dragonfly.",
+      "path": "images/articles/spot/lib-socal-dragonfly.png",
+      "tags": [
+        "socal",
+        "dragonfly"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-watering-wand",
+      "slug": "watering-wand",
+      "category": "grow-cultivation",
+      "title": "Watering Wand",
+      "alt": "Editorial gouache illustration of a long watering wand.",
+      "path": "images/articles/spot/lib-grow-watering-wand.png",
+      "tags": [
+        "grow",
+        "watering",
+        "wand"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-lever-voting-machine",
+      "slug": "lever-voting-machine",
+      "category": "policy-law",
+      "title": "Lever Voting Machine",
+      "alt": "Editorial gouache illustration of a lever voting machine with blank levers.",
+      "path": "images/articles/spot/lib-policy-lever-voting-machine.png",
+      "tags": [
+        "policy",
+        "lever",
+        "voting",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-pressure-gauge",
+      "slug": "pressure-gauge",
+      "category": "science-lab",
+      "title": "Pressure Gauge",
+      "alt": "Editorial gouache illustration of a pressure gauge with blank dial.",
+      "path": "images/articles/spot/lib-science-pressure-gauge.png",
+      "tags": [
+        "science",
+        "pressure",
+        "gauge"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-cafe-table-condiment-caddy",
+      "slug": "cafe-table-condiment-caddy",
+      "category": "business-retail",
+      "title": "Cafe Condiment Caddy",
+      "alt": "Editorial gouache illustration of a metal cafe table condiment caddy holding a sugar bowl and a cloth napkin.",
+      "path": "images/articles/spot/lib-business-cafe-table-condiment-caddy.png",
+      "tags": [
+        "business",
+        "cafe",
+        "table",
+        "condiment",
+        "caddy"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-baked-potato",
+      "slug": "baked-potato",
+      "category": "munchies-food",
+      "title": "Baked Potato",
+      "alt": "Editorial gouache illustration of a baked potato.",
+      "path": "images/articles/spot/lib-munchies-baked-potato.png",
+      "tags": [
+        "munchies",
+        "baked",
+        "potato"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-fog-machine",
+      "slug": "fog-machine",
+      "category": "pop-culture-gaming",
+      "title": "Fog Machine",
+      "alt": "Editorial gouache illustration of a fog machine.",
+      "path": "images/articles/spot/lib-pop-fog-machine.png",
+      "tags": [
+        "pop",
+        "fog",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-moroccan-leather-pouf",
+      "slug": "moroccan-leather-pouf",
+      "category": "gear-accessories",
+      "title": "Moroccan Leather Pouf",
+      "alt": "Editorial gouache illustration of a round stitched terracotta Moroccan leather floor pouf with geometric embroidered panels.",
+      "path": "images/articles/spot/lib-gear-moroccan-leather-pouf.png",
+      "tags": [
+        "gear",
+        "moroccan",
+        "leather",
+        "pouf"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-red-tailed-hawk",
+      "slug": "red-tailed-hawk",
+      "category": "socal-culture",
+      "title": "Red-Tailed Hawk",
+      "alt": "Editorial gouache illustration of a red-tailed hawk perched.",
+      "path": "images/articles/spot/lib-socal-red-tailed-hawk.png",
+      "tags": [
+        "socal",
+        "red",
+        "tailed",
+        "hawk"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-tomato-cage",
+      "slug": "tomato-cage",
+      "category": "grow-cultivation",
+      "title": "Tomato Cage",
+      "alt": "Editorial gouache illustration of a wire tomato cage.",
+      "path": "images/articles/spot/lib-grow-tomato-cage.png",
+      "tags": [
+        "grow",
+        "tomato",
+        "cage"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-siren-light",
+      "slug": "siren-light",
+      "category": "policy-law",
+      "title": "Emergency Light Bar",
+      "alt": "Editorial gouache illustration of an emergency light bar with no text.",
+      "path": "images/articles/spot/lib-policy-siren-light.png",
+      "tags": [
+        "policy",
+        "emergency",
+        "light",
+        "bar"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-essential-oil-still",
+      "slug": "essential-oil-still",
+      "category": "science-lab",
+      "title": "Essential Oil Still",
+      "alt": "Editorial gouache illustration of a small essential oil still.",
+      "path": "images/articles/spot/lib-science-essential-oil-still.png",
+      "tags": [
+        "science",
+        "essential",
+        "oil",
+        "still"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-sidewalk-planter-barrel",
+      "slug": "sidewalk-planter-barrel",
+      "category": "business-retail",
+      "title": "Sidewalk Planter Barrel",
+      "alt": "Editorial gouache illustration of a wooden sidewalk planter barrel with flowers.",
+      "path": "images/articles/spot/lib-business-sidewalk-planter-barrel.png",
+      "tags": [
+        "business",
+        "sidewalk",
+        "planter",
+        "barrel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-roasted-vegetables",
+      "slug": "roasted-vegetables",
+      "category": "munchies-food",
+      "title": "Roasted Vegetables",
+      "alt": "Editorial gouache illustration of roasted vegetables.",
+      "path": "images/articles/spot/lib-munchies-roasted-vegetables.png",
+      "tags": [
+        "munchies",
+        "roasted",
+        "vegetables"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-festival-tent",
+      "slug": "festival-tent",
+      "category": "pop-culture-gaming",
+      "title": "Festival Tent",
+      "alt": "Editorial gouache illustration of a festival tent.",
+      "path": "images/articles/spot/lib-pop-festival-tent.png",
+      "tags": [
+        "pop",
+        "festival",
+        "tent"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-brass-three-arm-candelabra",
+      "slug": "brass-three-arm-candelabra",
+      "category": "gear-accessories",
+      "title": "Brass Candelabra",
+      "alt": "Editorial gouache illustration of an antique brass three-arm candelabra holding three lit beeswax taper candles.",
+      "path": "images/articles/spot/lib-gear-brass-three-arm-candelabra.png",
+      "tags": [
+        "gear",
+        "brass",
+        "three",
+        "arm",
+        "candelabra"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
