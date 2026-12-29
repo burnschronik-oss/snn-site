@@ -2,13 +2,13 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 552,
+  "count": 568,
   "categories": {
-    "socal-culture": 70,
+    "socal-culture": 74,
     "grow-cultivation": 73,
-    "policy-law": 70,
-    "science-lab": 69,
-    "business-retail": 70,
+    "policy-law": 74,
+    "science-lab": 73,
+    "business-retail": 74,
     "munchies-food": 70,
     "pop-culture-gaming": 65,
     "gear-accessories": 65
@@ -8652,6 +8652,251 @@
         "tabletop",
         "dab",
         "torch"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-seashell-conch",
+      "slug": "seashell-conch",
+      "category": "socal-culture",
+      "title": "Conch Shell",
+      "alt": "Editorial gouache illustration of a large spiral conch shell.",
+      "path": "images/articles/spot/lib-socal-seashell-conch.png",
+      "tags": [
+        "socal",
+        "conch",
+        "shell"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-abalone-shell",
+      "slug": "abalone-shell",
+      "category": "socal-culture",
+      "title": "Abalone Shell",
+      "alt": "Editorial gouache illustration of an iridescent abalone shell.",
+      "path": "images/articles/spot/lib-socal-abalone-shell.png",
+      "tags": [
+        "socal",
+        "abalone",
+        "shell"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-sea-urchin",
+      "slug": "sea-urchin",
+      "category": "socal-culture",
+      "title": "Sea Urchin",
+      "alt": "Editorial gouache illustration of a purple sea urchin.",
+      "path": "images/articles/spot/lib-socal-sea-urchin.png",
+      "tags": [
+        "socal",
+        "sea",
+        "urchin"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-hermit-crab",
+      "slug": "hermit-crab",
+      "category": "socal-culture",
+      "title": "Hermit Crab",
+      "alt": "Editorial gouache illustration of a hermit crab in a spiral shell.",
+      "path": "images/articles/spot/lib-socal-hermit-crab.png",
+      "tags": [
+        "socal",
+        "hermit",
+        "crab"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-civic-bronze-bell",
+      "slug": "civic-bronze-bell",
+      "category": "policy-law",
+      "title": "Civic Bronze Bell",
+      "alt": "Editorial gouache illustration of a large bronze civic bell suspended in a freestanding timber frame.",
+      "path": "images/articles/spot/lib-policy-civic-bronze-bell.png",
+      "tags": [
+        "policy",
+        "civic",
+        "bronze",
+        "bell"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-polling-station-canopy",
+      "slug": "polling-station-canopy",
+      "category": "policy-law",
+      "title": "Polling Station Canopy",
+      "alt": "Editorial gouache illustration of a dark green outdoor polling station canopy tent.",
+      "path": "images/articles/spot/lib-policy-polling-station-canopy.png",
+      "tags": [
+        "policy",
+        "polling",
+        "station",
+        "canopy"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-legislative-chamber-dais",
+      "slug": "legislative-chamber-dais",
+      "category": "policy-law",
+      "title": "Legislative Chamber Dais",
+      "alt": "Editorial gouache illustration of a curved wooden legislative dais with three high-backed burgundy chairs.",
+      "path": "images/articles/spot/lib-policy-legislative-chamber-dais.png",
+      "tags": [
+        "policy",
+        "legislative",
+        "chamber",
+        "dais"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-public-address-loudspeakers",
+      "slug": "public-address-loudspeakers",
+      "category": "policy-law",
+      "title": "Public Address Loudspeakers",
+      "alt": "Editorial gouache illustration of three metal public address horn loudspeakers mounted on a single pole.",
+      "path": "images/articles/spot/lib-policy-public-address-loudspeakers.png",
+      "tags": [
+        "policy",
+        "public",
+        "address",
+        "loudspeakers"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-test-tube-stopper",
+      "slug": "test-tube-stopper",
+      "category": "science-lab",
+      "title": "Stoppered Test Tube",
+      "alt": "Editorial gouache illustration of a stoppered test tube.",
+      "path": "images/articles/spot/lib-science-test-tube-stopper.png",
+      "tags": [
+        "science",
+        "stoppered",
+        "test",
+        "tube"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-culture-tube",
+      "slug": "culture-tube",
+      "category": "science-lab",
+      "title": "Culture Tube",
+      "alt": "Editorial gouache illustration of a culture tube.",
+      "path": "images/articles/spot/lib-science-culture-tube.png",
+      "tags": [
+        "science",
+        "culture",
+        "tube"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-nmr-tube",
+      "slug": "nmr-tube",
+      "category": "science-lab",
+      "title": "Sample Vial",
+      "alt": "Editorial gouache illustration of a small glass sample vial.",
+      "path": "images/articles/spot/lib-science-nmr-tube.png",
+      "tags": [
+        "science",
+        "sample",
+        "vial"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-autosampler-vial",
+      "slug": "autosampler-vial",
+      "category": "science-lab",
+      "title": "Autosampler Vial",
+      "alt": "Editorial gouache illustration of an autosampler vial with cap.",
+      "path": "images/articles/spot/lib-science-autosampler-vial.png",
+      "tags": [
+        "science",
+        "autosampler",
+        "vial"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-gift-box",
+      "slug": "gift-box",
+      "category": "business-retail",
+      "title": "Gift Box",
+      "alt": "Editorial gouache illustration of a gift box with ribbon.",
+      "path": "images/articles/spot/lib-business-gift-box.png",
+      "tags": [
+        "business",
+        "gift",
+        "box"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-gift-wrap",
+      "slug": "gift-wrap",
+      "category": "business-retail",
+      "title": "Wrapped Parcel",
+      "alt": "Editorial gouache illustration of a wrapped parcel with ribbon.",
+      "path": "images/articles/spot/lib-business-gift-wrap.png",
+      "tags": [
+        "business",
+        "wrapped",
+        "parcel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-ribbon-bow",
+      "slug": "ribbon-bow",
+      "category": "business-retail",
+      "title": "Ribbon Bow",
+      "alt": "Editorial gouache illustration of a ribbon bow.",
+      "path": "images/articles/spot/lib-business-ribbon-bow.png",
+      "tags": [
+        "business",
+        "ribbon",
+        "bow"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-tissue-paper",
+      "slug": "tissue-paper",
+      "category": "business-retail",
+      "title": "Tissue Paper",
+      "alt": "Editorial gouache illustration of tissue paper.",
+      "path": "images/articles/spot/lib-business-tissue-paper.png",
+      "tags": [
+        "business",
+        "tissue",
+        "paper"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

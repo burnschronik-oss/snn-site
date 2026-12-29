@@ -2,7 +2,7 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 552,
+  "libraryCount": 568,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done.",
   "imageLimit": "Batch 4 is in progress; each run is limited to 24 image-generation calls. Generate without reference images.",
@@ -46,11 +46,15 @@
         "lib-socal-gray-whale-tail",
         "lib-socal-sea-turtle",
         "lib-socal-garibaldi-fish",
-        "lib-socal-kelp-fronds"
+        "lib-socal-kelp-fronds",
+        "lib-socal-seashell-conch",
+        "lib-socal-abalone-shell",
+        "lib-socal-sea-urchin",
+        "lib-socal-hermit-crab"
       ],
-      "doneCount": 38,
-      "nextIndex": 39,
-      "nextId": "lib-socal-seashell-conch"
+      "doneCount": 42,
+      "nextIndex": 43,
+      "nextId": "lib-socal-tide-pool-anemone"
     },
     "grow-cultivation": {
       "done": [
@@ -139,11 +143,15 @@
         "lib-policy-civic-ceremonial-mace",
         "lib-policy-ballot-security-tote",
         "lib-policy-interpretation-headsets",
-        "lib-policy-courthouse-chandelier"
+        "lib-policy-courthouse-chandelier",
+        "lib-policy-civic-bronze-bell",
+        "lib-policy-polling-station-canopy",
+        "lib-policy-legislative-chamber-dais",
+        "lib-policy-public-address-loudspeakers"
       ],
-      "doneCount": 38,
-      "nextIndex": 39,
-      "nextId": "lib-policy-civic-bronze-bell"
+      "doneCount": 42,
+      "nextIndex": 43,
+      "nextId": "lib-policy-courthouse-water-pitcher"
     },
     "science-lab": {
       "done": [
@@ -183,11 +191,15 @@
         "lib-science-crucible-tongs",
         "lib-science-beaker-tongs",
         "lib-science-test-tube-holder",
-        "lib-science-test-tube-brush"
+        "lib-science-test-tube-brush",
+        "lib-science-test-tube-stopper",
+        "lib-science-culture-tube",
+        "lib-science-nmr-tube",
+        "lib-science-autosampler-vial"
       ],
-      "doneCount": 37,
-      "nextIndex": 38,
-      "nextId": "lib-science-test-tube-stopper"
+      "doneCount": 41,
+      "nextIndex": 42,
+      "nextId": "lib-science-hplc-vial"
     },
     "business-retail": {
       "done": [
@@ -228,11 +240,15 @@
         "lib-business-checkout-lane",
         "lib-business-shopping-bag-paper",
         "lib-business-shopping-bag-cloth",
-        "lib-business-gift-bag"
+        "lib-business-gift-bag",
+        "lib-business-gift-box",
+        "lib-business-gift-wrap",
+        "lib-business-ribbon-bow",
+        "lib-business-tissue-paper"
       ],
-      "doneCount": 38,
-      "nextIndex": 39,
-      "nextId": "lib-business-gift-box"
+      "doneCount": 42,
+      "nextIndex": 43,
+      "nextId": "lib-business-price-gun"
     },
     "munchies-food": {
       "done": [
@@ -360,13 +376,13 @@
       "nextId": "lib-gear-coin-sized-pocket-grinder"
     }
   },
-  "doneTotal": 296,
+  "doneTotal": 312,
   "nextRoundRobin": [
-    "lib-socal-seashell-conch",
+    "lib-socal-tide-pool-anemone",
     "lib-grow-plastic-nursery-pot",
-    "lib-policy-civic-bronze-bell",
-    "lib-science-test-tube-stopper",
-    "lib-business-gift-box",
+    "lib-policy-courthouse-water-pitcher",
+    "lib-science-hplc-vial",
+    "lib-business-price-gun",
     "lib-munchies-onion-rings",
     "lib-pop-pop-filter",
     "lib-gear-coin-sized-pocket-grinder"
