@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1462,
+  "count": 1478,
   "categories": {
-    "socal-culture": 183,
-    "grow-cultivation": 183,
-    "policy-law": 183,
-    "science-lab": 183,
-    "business-retail": 183,
-    "munchies-food": 182,
-    "pop-culture-gaming": 182,
-    "gear-accessories": 183
+    "socal-culture": 185,
+    "grow-cultivation": 185,
+    "policy-law": 185,
+    "science-lab": 185,
+    "business-retail": 185,
+    "munchies-food": 184,
+    "pop-culture-gaming": 184,
+    "gear-accessories": 185
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -22544,6 +22544,247 @@
         "construction",
         "tower",
         "crane"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-chocolate-souffle",
+      "slug": "chocolate-souffle",
+      "category": "munchies-food",
+      "title": "Chocolate Soufflé",
+      "alt": "Editorial gouache illustration of a risen dark chocolate soufflé in a fluted brown ceramic ramekin, with a cracked domed top.",
+      "path": "images/articles/spot/lib-munchies-chocolate-souffle.png",
+      "tags": [
+        "munchies",
+        "chocolate",
+        "souffle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-hot-air-balloon",
+      "slug": "hot-air-balloon",
+      "category": "pop-culture-gaming",
+      "title": "Hot Air Balloon",
+      "alt": "Editorial gouache illustration of a hot air balloon with a large envelope striped in muted terracotta, olive green and ochre, connected by ropes to a woven wicker basket.",
+      "path": "images/articles/spot/lib-pop-hot-air-balloon.png",
+      "tags": [
+        "pop",
+        "hot",
+        "air",
+        "balloon"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-ceramic-soup-tureen",
+      "slug": "ceramic-soup-tureen",
+      "category": "gear-accessories",
+      "title": "Ceramic Soup Tureen",
+      "alt": "Editorial gouache illustration of a large oval ceramic soup tureen with deep olive green glaze, two curved side handles and a domed lid topped with a brass knob.",
+      "path": "images/articles/spot/lib-gear-ceramic-soup-tureen.png",
+      "tags": [
+        "gear",
+        "ceramic",
+        "soup",
+        "tureen"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-california-condor",
+      "slug": "california-condor",
+      "category": "socal-culture",
+      "title": "California Condor",
+      "alt": "Editorial gouache illustration of a realistic California condor with both broad dark wings spread, showing pale gray underwing patches and a reddish orange featherless head.",
+      "path": "images/articles/spot/lib-socal-california-condor.png",
+      "tags": [
+        "socal",
+        "california",
+        "condor"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-eggplant",
+      "slug": "eggplant",
+      "category": "grow-cultivation",
+      "title": "Eggplant Plant",
+      "alt": "Editorial gouache illustration of a small eggplant plant with broad rough green leaves and several glossy deep purple eggplants, growing in a terracotta pot.",
+      "path": "images/articles/spot/lib-grow-eggplant.png",
+      "tags": [
+        "grow",
+        "eggplant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-municipal-fireboat",
+      "slug": "municipal-fireboat",
+      "category": "policy-law",
+      "title": "Municipal Fireboat",
+      "alt": "Editorial gouache illustration of a municipal fireboat with a deep red hull, a dark green cabin and two raised brass water cannons, floating on a small patch of dark teal water.",
+      "path": "images/articles/spot/lib-policy-municipal-fireboat.png",
+      "tags": [
+        "policy",
+        "municipal",
+        "fireboat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-tardigrade-model",
+      "slug": "tardigrade-model",
+      "category": "science-lab",
+      "title": "Tardigrade Model",
+      "alt": "Editorial gouache illustration of a scientific enlarged model of a tardigrade with a segmented barrel shaped body in muted olive and ochre and four pairs of short clawed legs.",
+      "path": "images/articles/spot/lib-science-tardigrade-model.png",
+      "tags": [
+        "science",
+        "tardigrade",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-scissor-lift",
+      "slug": "scissor-lift",
+      "category": "business-retail",
+      "title": "Scissor Lift",
+      "alt": "Editorial gouache illustration of a scissor lift painted dark orange, with crossed steel lifting arms, a raised railed platform and four small dark wheels.",
+      "path": "images/articles/spot/lib-business-scissor-lift.png",
+      "tags": [
+        "business",
+        "scissor",
+        "lift"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-crepes",
+      "slug": "crepes",
+      "category": "munchies-food",
+      "title": "Strawberry Crepes",
+      "alt": "Editorial gouache illustration of two thin golden brown crepes folded into triangles around red strawberries and a little dark chocolate spread, on a dark teal plate.",
+      "path": "images/articles/spot/lib-munchies-crepes.png",
+      "tags": [
+        "munchies",
+        "crepes"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-circus-tent",
+      "slug": "circus-tent",
+      "category": "pop-culture-gaming",
+      "title": "Circus Tent",
+      "alt": "Editorial gouache illustration of a large circus tent with alternating deep burgundy and warm tan fabric panels, a tall central peak and an open dark entrance.",
+      "path": "images/articles/spot/lib-pop-circus-tent.png",
+      "tags": [
+        "pop",
+        "circus",
+        "tent"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-tiered-serving-stand",
+      "slug": "tiered-serving-stand",
+      "category": "gear-accessories",
+      "title": "Tiered Serving Stand",
+      "alt": "Editorial gouache illustration of an empty three tier brass serving stand with round dark green ceramic plates that get smaller toward the top.",
+      "path": "images/articles/spot/lib-gear-tiered-serving-stand.png",
+      "tags": [
+        "gear",
+        "tiered",
+        "serving",
+        "stand"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-honeybee",
+      "slug": "honeybee",
+      "category": "socal-culture",
+      "title": "Honeybee",
+      "alt": "Editorial gouache illustration of a realistic honeybee resting on a small purple clover flower, with a fuzzy golden brown and black striped body, dark legs and translucent tan wings.",
+      "path": "images/articles/spot/lib-socal-honeybee.png",
+      "tags": [
+        "socal",
+        "honeybee"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-cabbage",
+      "slug": "cabbage",
+      "category": "grow-cultivation",
+      "title": "Garden Cabbage",
+      "alt": "Editorial gouache illustration of a whole round head of garden cabbage with tightly layered blue green leaves and loose outer leaves, rooted in a small mound of soil.",
+      "path": "images/articles/spot/lib-grow-cabbage.png",
+      "tags": [
+        "grow",
+        "cabbage"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-village-stone-well",
+      "slug": "village-stone-well",
+      "category": "policy-law",
+      "title": "Village Stone Well",
+      "alt": "Editorial gouache illustration of a round village well built from rough gray brown stones, with a wooden roof frame, a hand crank and a rope holding a wooden bucket.",
+      "path": "images/articles/spot/lib-policy-village-stone-well.png",
+      "tags": [
+        "policy",
+        "village",
+        "stone",
+        "well"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-bismuth-crystal",
+      "slug": "bismuth-crystal",
+      "category": "science-lab",
+      "title": "Bismuth Crystal",
+      "alt": "Editorial gouache illustration of an iridescent bismuth crystal with stepped square geometric terraces in muted gold, teal, copper and purple.",
+      "path": "images/articles/spot/lib-science-bismuth-crystal.png",
+      "tags": [
+        "science",
+        "bismuth",
+        "crystal"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-commercial-coffee-roaster",
+      "slug": "commercial-coffee-roaster",
+      "category": "business-retail",
+      "title": "Commercial Coffee Roaster",
+      "alt": "Editorial gouache illustration of a commercial coffee roaster with a horizontal dark green rotating drum, a brass hopper, a curved exhaust chimney and a wide cooling tray filled with brown coffee beans.",
+      "path": "images/articles/spot/lib-business-commercial-coffee-roaster.png",
+      "tags": [
+        "business",
+        "commercial",
+        "coffee",
+        "roaster"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
