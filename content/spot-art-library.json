@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1916,
+  "count": 1932,
   "categories": {
-    "socal-culture": 240,
-    "grow-cultivation": 240,
-    "policy-law": 240,
-    "science-lab": 239,
-    "business-retail": 240,
-    "munchies-food": 240,
-    "pop-culture-gaming": 238,
-    "gear-accessories": 239
+    "socal-culture": 242,
+    "grow-cultivation": 242,
+    "policy-law": 242,
+    "science-lab": 242,
+    "business-retail": 242,
+    "munchies-food": 242,
+    "pop-culture-gaming": 240,
+    "gear-accessories": 240
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -29435,6 +29435,254 @@
         "business",
         "butcher",
         "block"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-anatomical-foot-model",
+      "slug": "anatomical-foot-model",
+      "category": "science-lab",
+      "title": "Anatomical Foot Model",
+      "alt": "Editorial gouache illustration of a muted terracotta and ivory anatomical model of the muscles of a human foot on a low base.",
+      "path": "images/articles/spot/lib-science-anatomical-foot-model.png",
+      "tags": [
+        "science",
+        "anatomical",
+        "foot",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-open-wheel-racer",
+      "slug": "open-wheel-racer",
+      "category": "pop-culture-gaming",
+      "title": "Open Wheel Racing Car",
+      "alt": "Editorial gouache illustration of an unmarked forest green open wheel racing car with a low body and broad front wing.",
+      "path": "images/articles/spot/lib-pop-open-wheel-racer.png",
+      "tags": [
+        "pop",
+        "open",
+        "wheel",
+        "racer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-wooden-station-wagon",
+      "slug": "wooden-station-wagon",
+      "category": "socal-culture",
+      "title": "Wood Panel Station Wagon",
+      "alt": "Editorial gouache illustration of a vintage dark green station wagon with walnut side panels and rounded chrome bumpers.",
+      "path": "images/articles/spot/lib-socal-wooden-station-wagon.png",
+      "tags": [
+        "socal",
+        "wooden",
+        "station",
+        "wagon"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-chainsaw",
+      "slug": "chainsaw",
+      "category": "grow-cultivation",
+      "title": "Orchard Chainsaw",
+      "alt": "Editorial gouache illustration of an ochre and dark brown orchard chainsaw with a solid dark guard covering its guide bar.",
+      "path": "images/articles/spot/lib-grow-chainsaw.png",
+      "tags": [
+        "grow",
+        "chainsaw"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-cotton-candy-machine",
+      "slug": "cotton-candy-machine",
+      "category": "business-retail",
+      "title": "Commercial Cotton Candy Machine",
+      "alt": "Editorial gouache illustration of a commercial cotton candy machine with a wide round steel basin filled with fluffy pink spun sugar.",
+      "path": "images/articles/spot/lib-business-cotton-candy-machine.png",
+      "tags": [
+        "business",
+        "cotton",
+        "candy",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-cranberry-sauce",
+      "slug": "cranberry-sauce",
+      "category": "munchies-food",
+      "title": "Molded Cranberry Sauce",
+      "alt": "Editorial gouache illustration of a glossy dark red molded cylinder of cranberry sauce on a small brown ceramic plate.",
+      "path": "images/articles/spot/lib-munchies-cranberry-sauce.png",
+      "tags": [
+        "munchies",
+        "cranberry",
+        "sauce"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-hemp-yoga-blocks",
+      "slug": "hemp-yoga-blocks",
+      "category": "gear-accessories",
+      "title": "Hemp Covered Yoga Blocks",
+      "alt": "Editorial gouache illustration of two solid cork yoga blocks wrapped in woven olive hemp fabric, stacked in a staggered pair.",
+      "path": "images/articles/spot/lib-gear-hemp-yoga-blocks.png",
+      "tags": [
+        "gear",
+        "hemp",
+        "yoga",
+        "blocks"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-portable-toilet",
+      "slug": "portable-toilet",
+      "category": "policy-law",
+      "title": "Portable Public Toilet",
+      "alt": "Editorial gouache illustration of a compact dark green portable public toilet with a closed solid door and rounded roof.",
+      "path": "images/articles/spot/lib-policy-portable-toilet.png",
+      "tags": [
+        "policy",
+        "portable",
+        "toilet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-desert-rose-crystal",
+      "slug": "desert-rose-crystal",
+      "category": "science-lab",
+      "title": "Desert Rose Crystal",
+      "alt": "Editorial gouache illustration of a compact cluster of tan desert rose crystals with thick overlapping petal shaped formations.",
+      "path": "images/articles/spot/lib-science-desert-rose-crystal.png",
+      "tags": [
+        "science",
+        "desert",
+        "rose",
+        "crystal"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-lifeguard-rescue-buoy",
+      "slug": "lifeguard-rescue-buoy",
+      "category": "socal-culture",
+      "title": "Lifeguard Rescue Buoy",
+      "alt": "Editorial gouache illustration of an elongated rounded red lifeguard rescue buoy with a short thick shoulder strap curled beside it.",
+      "path": "images/articles/spot/lib-socal-lifeguard-rescue-buoy.png",
+      "tags": [
+        "socal",
+        "lifeguard",
+        "rescue",
+        "buoy"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-milk-can",
+      "slug": "milk-can",
+      "category": "grow-cultivation",
+      "title": "Farm Milk Can",
+      "alt": "Editorial gouache illustration of an antique galvanized steel farm milk can with a fitted lid and sturdy side handles.",
+      "path": "images/articles/spot/lib-grow-milk-can.png",
+      "tags": [
+        "grow",
+        "milk",
+        "can"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-space-capsule",
+      "slug": "space-capsule",
+      "category": "science-lab",
+      "title": "Space Reentry Capsule",
+      "alt": "Editorial gouache illustration of a conical space reentry capsule with a charred brown heat shield and a dull silver upper body.",
+      "path": "images/articles/spot/lib-science-space-capsule.png",
+      "tags": [
+        "science",
+        "space",
+        "capsule"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-hooded-hair-dryer",
+      "slug": "hooded-hair-dryer",
+      "category": "business-retail",
+      "title": "Hooded Salon Hair Dryer",
+      "alt": "Editorial gouache illustration of a vintage hooded salon hair dryer with a large rounded terracotta hood mounted on a short sturdy stand.",
+      "path": "images/articles/spot/lib-business-hooded-hair-dryer.png",
+      "tags": [
+        "business",
+        "hooded",
+        "hair",
+        "dryer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-beef-tostada",
+      "slug": "beef-tostada",
+      "category": "munchies-food",
+      "title": "Beef Tostada",
+      "alt": "Editorial gouache illustration of a crisp round corn tostada piled with seasoned beef, lettuce, avocado and tomato.",
+      "path": "images/articles/spot/lib-munchies-beef-tostada.png",
+      "tags": [
+        "munchies",
+        "beef",
+        "tostada"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-viking-helmet",
+      "slug": "viking-helmet",
+      "category": "pop-culture-gaming",
+      "title": "Viking Stage Helmet",
+      "alt": "Editorial gouache illustration of a theatrical bronze Viking helmet with two thick curved horns and riveted panels.",
+      "path": "images/articles/spot/lib-pop-viking-helmet.png",
+      "tags": [
+        "pop",
+        "viking",
+        "helmet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-public-school-desk",
+      "slug": "public-school-desk",
+      "category": "policy-law",
+      "title": "Public School Desk",
+      "alt": "Editorial gouache illustration of an old public school desk combining a wooden writing surface and an attached seat on a heavy iron frame.",
+      "path": "images/articles/spot/lib-policy-public-school-desk.png",
+      "tags": [
+        "policy",
+        "public",
+        "school",
+        "desk"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

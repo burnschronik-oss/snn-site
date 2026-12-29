@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1916,
+  "libraryCount": 1932,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch19Deferred for continuing after batch 19.",
-  "imageLimit": "Batch 19 in progress after 12 image-generation calls and added 32 pieces, library now 1916. Generate without reference images.",
+  "imageLimit": "Batch 19 in progress after 16 image-generation calls and added 48 pieces, library now 1932. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -216,11 +216,13 @@
         "lib-socal-snow-cone",
         "lib-socal-harbor-mooring-cleat",
         "lib-socal-mule-deer",
-        "lib-socal-spanish-roof-tiles"
+        "lib-socal-spanish-roof-tiles",
+        "lib-socal-wooden-station-wagon",
+        "lib-socal-lifeguard-rescue-buoy"
       ],
-      "doneCount": 208,
-      "nextIndex": 174,
-      "nextId": "lib-socal-wooden-station-wagon"
+      "doneCount": 210,
+      "nextIndex": 177,
+      "nextId": "lib-socal-outboard-motor"
     },
     "grow-cultivation": {
       "done": [
@@ -431,11 +433,13 @@
         "lib-grow-egg-incubator",
         "lib-grow-harvested-potatoes",
         "lib-grow-farm-mole",
-        "lib-grow-grasshopper"
+        "lib-grow-grasshopper",
+        "lib-grow-chainsaw",
+        "lib-grow-milk-can"
       ],
-      "doneCount": 208,
-      "nextIndex": 117,
-      "nextId": "lib-grow-milk-can"
+      "doneCount": 210,
+      "nextIndex": 118,
+      "nextId": "lib-grow-tobacco-plant"
     },
     "policy-law": {
       "done": [
@@ -646,11 +650,13 @@
         "lib-policy-royal-crown",
         "lib-policy-public-school-bus",
         "lib-policy-concrete-jersey-barrier",
-        "lib-policy-nuclear-cooling-tower"
+        "lib-policy-nuclear-cooling-tower",
+        "lib-policy-portable-toilet",
+        "lib-policy-public-school-desk"
       ],
-      "doneCount": 208,
-      "nextIndex": 91,
-      "nextId": "lib-policy-portable-toilet"
+      "doneCount": 210,
+      "nextIndex": 94,
+      "nextId": "lib-policy-military-tank"
     },
     "science-lab": {
       "done": [
@@ -860,11 +866,14 @@
         "lib-science-mri-scanner",
         "lib-science-ultrasound-machine",
         "lib-science-stethoscope",
-        "lib-science-anatomical-rib-cage"
+        "lib-science-anatomical-rib-cage",
+        "lib-science-anatomical-foot-model",
+        "lib-science-desert-rose-crystal",
+        "lib-science-space-capsule"
       ],
-      "doneCount": 207,
-      "nextIndex": 179,
-      "nextId": "lib-science-anatomical-foot-model"
+      "doneCount": 210,
+      "nextIndex": 182,
+      "nextId": "lib-science-laboratory-mouse"
     },
     "business-retail": {
       "done": [
@@ -1075,11 +1084,13 @@
         "lib-business-commercial-deep-fryer",
         "lib-business-car-wash-machine",
         "lib-business-tattoo-machine",
-        "lib-business-butcher-block"
+        "lib-business-butcher-block",
+        "lib-business-cotton-candy-machine",
+        "lib-business-hooded-hair-dryer"
       ],
-      "doneCount": 208,
-      "nextIndex": 136,
-      "nextId": "lib-business-cotton-candy-machine"
+      "doneCount": 210,
+      "nextIndex": 139,
+      "nextId": "lib-business-commercial-smoker"
     },
     "munchies-food": {
       "done": [
@@ -1290,11 +1301,13 @@
         "lib-munchies-dutch-baby",
         "lib-munchies-katsu-curry",
         "lib-munchies-potato-wedges",
-        "lib-munchies-oatmeal-bowl"
+        "lib-munchies-oatmeal-bowl",
+        "lib-munchies-cranberry-sauce",
+        "lib-munchies-beef-tostada"
       ],
-      "doneCount": 208,
-      "nextIndex": 93,
-      "nextId": "lib-munchies-cranberry-sauce"
+      "doneCount": 210,
+      "nextIndex": 96,
+      "nextId": "lib-munchies-chocolate-covered-strawberries"
     },
     "pop-culture-gaming": {
       "done": [
@@ -1503,11 +1516,13 @@
         "lib-pop-catchers-mask",
         "lib-pop-harmonium",
         "lib-pop-pedal-steel-guitar",
-        "lib-pop-monster-truck"
+        "lib-pop-monster-truck",
+        "lib-pop-open-wheel-racer",
+        "lib-pop-viking-helmet"
       ],
-      "doneCount": 206,
-      "nextIndex": 105,
-      "nextId": "lib-pop-open-wheel-racer"
+      "doneCount": 208,
+      "nextIndex": 106,
+      "nextId": "lib-pop-tackling-dummy"
     },
     "gear-accessories": {
       "done": [
@@ -1717,22 +1732,23 @@
         "lib-gear-hemp-beanie",
         "lib-gear-cigar-cutter",
         "lib-gear-fireplace-andirons",
-        "lib-gear-tea-cozy"
+        "lib-gear-tea-cozy",
+        "lib-gear-hemp-yoga-blocks"
       ],
-      "doneCount": 207,
+      "doneCount": 208,
       "nextIndex": 141,
       "nextId": "lib-gear-wooden-hash-mold"
     }
   },
-  "doneTotal": 1660,
+  "doneTotal": 1676,
   "nextRoundRobin": [
-    "lib-socal-wooden-station-wagon",
-    "lib-grow-milk-can",
-    "lib-policy-portable-toilet",
-    "lib-science-anatomical-foot-model",
-    "lib-business-cotton-candy-machine",
-    "lib-munchies-cranberry-sauce",
-    "lib-pop-open-wheel-racer",
+    "lib-socal-outboard-motor",
+    "lib-grow-tobacco-plant",
+    "lib-policy-military-tank",
+    "lib-science-laboratory-mouse",
+    "lib-business-commercial-smoker",
+    "lib-munchies-chocolate-covered-strawberries",
+    "lib-pop-tackling-dummy",
     "lib-gear-wooden-hash-mold"
   ],
   "batch5Deferred": {
@@ -3178,6 +3194,10 @@
       {
         "id": "lib-pop-tackling-dummy",
         "reason": "Tackling dummy reads as a generic brown leather bolster"
+      },
+      {
+        "id": "lib-gear-ceramic-candle-warmer",
+        "reason": "Candle warmer has a disconnected floating shade and an ambiguous form"
       }
     ],
     "note": "Suitable pending subjects were retained; unsuitable, generic or near-duplicate subjects were replaced with distinct objects. Earlier pending subjects remain in the subject list."
