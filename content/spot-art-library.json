@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1794,
+  "count": 1810,
   "categories": {
-    "socal-culture": 226,
-    "grow-cultivation": 223,
-    "policy-law": 222,
-    "science-lab": 225,
-    "business-retail": 224,
-    "munchies-food": 226,
-    "pop-culture-gaming": 222,
-    "gear-accessories": 226
+    "socal-culture": 228,
+    "grow-cultivation": 226,
+    "policy-law": 225,
+    "science-lab": 226,
+    "business-retail": 226,
+    "munchies-food": 228,
+    "pop-culture-gaming": 223,
+    "gear-accessories": 228
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -27583,6 +27583,250 @@
         "science",
         "virus",
         "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-flood-sandbags",
+      "slug": "flood-sandbags",
+      "category": "policy-law",
+      "title": "Flood Control Sandbags",
+      "alt": "Editorial gouache illustration of a low stacked barrier of plump tan canvas sandbags with folded ends.",
+      "path": "images/articles/spot/lib-policy-flood-sandbags.png",
+      "tags": [
+        "policy",
+        "flood",
+        "sandbags"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-hori-hori-knife",
+      "slug": "hori-hori-knife",
+      "category": "grow-cultivation",
+      "title": "Hori Hori Garden Knife",
+      "alt": "Editorial gouache illustration of a broad serrated hori hori garden knife with a dark steel blade and a walnut handle lying diagonally.",
+      "path": "images/articles/spot/lib-grow-hori-hori-knife.png",
+      "tags": [
+        "grow",
+        "hori",
+        "hori",
+        "knife"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-lucha-libre-mask",
+      "slug": "lucha-libre-mask",
+      "category": "pop-culture-gaming",
+      "title": "Lucha Libre Wrestling Mask",
+      "alt": "Editorial gouache illustration of a terracotta and olive green wrestling mask with smooth sculpted panels and a solid fabric form.",
+      "path": "images/articles/spot/lib-pop-lucha-libre-mask.png",
+      "tags": [
+        "pop",
+        "lucha",
+        "libre",
+        "mask"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-bronze-bull",
+      "slug": "bronze-bull",
+      "category": "business-retail",
+      "title": "Bronze Bull Statue",
+      "alt": "Editorial gouache illustration of a powerful bronze bull statue on a low rectangular stone base.",
+      "path": "images/articles/spot/lib-business-bronze-bull.png",
+      "tags": [
+        "business",
+        "bronze",
+        "bull"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-picnic-table",
+      "slug": "picnic-table",
+      "category": "socal-culture",
+      "title": "Wooden Picnic Table",
+      "alt": "Editorial gouache illustration of a weathered wooden picnic table with attached benches and solid thick legs.",
+      "path": "images/articles/spot/lib-socal-picnic-table.png",
+      "tags": [
+        "socal",
+        "wooden",
+        "picnic",
+        "table"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-sloppy-joe",
+      "slug": "sloppy-joe",
+      "category": "munchies-food",
+      "title": "Sloppy Joe Sandwich",
+      "alt": "Editorial gouache illustration of a soft round bun filled with chunky browned beef in thick reddish sauce.",
+      "path": "images/articles/spot/lib-munchies-sloppy-joe.png",
+      "tags": [
+        "munchies",
+        "sloppy",
+        "joe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-manual-coffee-grinder",
+      "slug": "manual-coffee-grinder",
+      "category": "gear-accessories",
+      "title": "Manual Coffee Grinder",
+      "alt": "Editorial gouache illustration of a traditional wooden box coffee grinder with a small front drawer and a brass hand crank.",
+      "path": "images/articles/spot/lib-gear-manual-coffee-grinder.png",
+      "tags": [
+        "gear",
+        "manual",
+        "coffee",
+        "grinder"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-municipal-dumpster",
+      "slug": "municipal-dumpster",
+      "category": "policy-law",
+      "title": "Municipal Dumpster",
+      "alt": "Editorial gouache illustration of a solid olive green municipal waste dumpster with closed dark brown lids and small black wheels.",
+      "path": "images/articles/spot/lib-policy-municipal-dumpster.png",
+      "tags": [
+        "policy",
+        "municipal",
+        "dumpster"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-farm-rooster",
+      "slug": "farm-rooster",
+      "category": "grow-cultivation",
+      "title": "Farm Rooster",
+      "alt": "Editorial gouache illustration of a sturdy farm rooster with rust red and dark green tail feathers and a red comb.",
+      "path": "images/articles/spot/lib-grow-farm-rooster.png",
+      "tags": [
+        "grow",
+        "farm",
+        "rooster"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-backhoe-loader",
+      "slug": "backhoe-loader",
+      "category": "business-retail",
+      "title": "Construction Backhoe Loader",
+      "alt": "Editorial gouache illustration of a compact ochre construction backhoe loader with a broad front bucket and a folded rear digging arm.",
+      "path": "images/articles/spot/lib-business-backhoe-loader.png",
+      "tags": [
+        "business",
+        "backhoe",
+        "loader"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-antibody-model",
+      "slug": "antibody-model",
+      "category": "science-lab",
+      "title": "Antibody Model",
+      "alt": "Editorial gouache illustration of a scientific model of a thick Y-shaped antibody molecule in muted ochre and terracotta.",
+      "path": "images/articles/spot/lib-science-antibody-model.png",
+      "tags": [
+        "science",
+        "antibody",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-bread-box",
+      "slug": "bread-box",
+      "category": "gear-accessories",
+      "title": "Wooden Bread Box",
+      "alt": "Editorial gouache illustration of a rounded walnut bread box with a closed curved roll-top front.",
+      "path": "images/articles/spot/lib-gear-bread-box.png",
+      "tags": [
+        "gear",
+        "bread",
+        "box"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-elephant-seal",
+      "slug": "elephant-seal",
+      "category": "socal-culture",
+      "title": "Elephant Seal",
+      "alt": "Editorial gouache illustration of a large brown northern elephant seal resting on its belly with a heavy folded neck and distinctive snout.",
+      "path": "images/articles/spot/lib-socal-elephant-seal.png",
+      "tags": [
+        "socal",
+        "elephant",
+        "seal"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-cherry-danish",
+      "slug": "cherry-danish",
+      "category": "munchies-food",
+      "title": "Cherry Danish Pastry",
+      "alt": "Editorial gouache illustration of a golden flaky Danish pastry folded around a glossy dark red cherry filling.",
+      "path": "images/articles/spot/lib-munchies-cherry-danish.png",
+      "tags": [
+        "munchies",
+        "cherry",
+        "danish"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-ceremonial-shovel",
+      "slug": "ceremonial-shovel",
+      "category": "policy-law",
+      "title": "Ceremonial Groundbreaking Shovel",
+      "alt": "Editorial gouache illustration of a polished brass ceremonial shovel with a broad spade and a walnut handle tied with a forest green ribbon, lying diagonally.",
+      "path": "images/articles/spot/lib-policy-ceremonial-shovel.png",
+      "tags": [
+        "policy",
+        "ceremonial",
+        "shovel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-farm-turkey",
+      "slug": "farm-turkey",
+      "category": "grow-cultivation",
+      "title": "Farm Turkey",
+      "alt": "Editorial gouache illustration of a bronze and brown farm turkey with a thick fan of overlapping tail feathers.",
+      "path": "images/articles/spot/lib-grow-farm-turkey.png",
+      "tags": [
+        "grow",
+        "farm",
+        "turkey"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
