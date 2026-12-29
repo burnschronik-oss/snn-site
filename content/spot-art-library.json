@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1322,
+  "count": 1335,
   "categories": {
-    "socal-culture": 166,
-    "grow-cultivation": 165,
-    "policy-law": 165,
-    "science-lab": 165,
-    "business-retail": 166,
-    "munchies-food": 165,
-    "pop-culture-gaming": 165,
-    "gear-accessories": 165
+    "socal-culture": 168,
+    "grow-cultivation": 166,
+    "policy-law": 166,
+    "science-lab": 166,
+    "business-retail": 168,
+    "munchies-food": 167,
+    "pop-culture-gaming": 167,
+    "gear-accessories": 167
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -20419,6 +20419,199 @@
         "public",
         "hand",
         "pump"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-bonsai",
+      "slug": "bonsai",
+      "category": "grow-cultivation",
+      "title": "Olive Bonsai Tree",
+      "alt": "Editorial gouache illustration of a mature miniature olive bonsai with a thick twisted trunk and dense pads of small green leaves, growing in a shallow rectangular dark brown ceramic tray.",
+      "path": "images/articles/spot/lib-grow-bonsai.png",
+      "tags": [
+        "grow",
+        "bonsai"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-chilaquiles",
+      "slug": "chilaquiles",
+      "category": "munchies-food",
+      "title": "Chilaquiles",
+      "alt": "Editorial gouache illustration of a dark brown ceramic bowl of chilaquiles with crisp tortilla pieces in red sauce, topped with crumbled cheese, sliced radishes and cilantro.",
+      "path": "images/articles/spot/lib-munchies-chilaquiles.png",
+      "tags": [
+        "munchies",
+        "chilaquiles"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-potters-wheel",
+      "slug": "potters-wheel",
+      "category": "gear-accessories",
+      "title": "Potters Wheel",
+      "alt": "Editorial gouache illustration of a traditional potter's wheel with a wooden frame, a round rotating top holding a half-shaped terracotta clay vessel, and a foot treadle below.",
+      "path": "images/articles/spot/lib-gear-potters-wheel.png",
+      "tags": [
+        "gear",
+        "potters",
+        "wheel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-zoetrope",
+      "slug": "zoetrope",
+      "category": "pop-culture-gaming",
+      "title": "Zoetrope",
+      "alt": "Editorial gouache illustration of an antique zoetrope with a dark green cylindrical drum pierced by vertical slits, mounted on a central pedestal and a round walnut base.",
+      "path": "images/articles/spot/lib-pop-zoetrope.png",
+      "tags": [
+        "pop",
+        "zoetrope"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-geology-hammer",
+      "slug": "geology-hammer",
+      "category": "science-lab",
+      "title": "Geological Hammer",
+      "alt": "Editorial gouache illustration of a geologist's rock hammer with a dark steel head featuring a flat striking face and a pointed pick, attached to a sturdy brown wooden handle.",
+      "path": "images/articles/spot/lib-science-geology-hammer.png",
+      "tags": [
+        "science",
+        "geology",
+        "hammer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-gumball-machine",
+      "slug": "gumball-machine",
+      "category": "business-retail",
+      "title": "Gumball Machine",
+      "alt": "Editorial gouache illustration of a vintage gumball machine with a round dark amber glass globe filled with muted multicolored gumballs, a terracotta metal base and a brass turning knob.",
+      "path": "images/articles/spot/lib-business-gumball-machine.png",
+      "tags": [
+        "business",
+        "gumball",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-dune-buggy",
+      "slug": "dune-buggy",
+      "category": "socal-culture",
+      "title": "Desert Dune Buggy",
+      "alt": "Editorial gouache illustration of an open off-road desert dune buggy with a terracotta body, exposed dark metal roll cage, round headlights and four large knobby tires.",
+      "path": "images/articles/spot/lib-socal-dune-buggy.png",
+      "tags": [
+        "socal",
+        "dune",
+        "buggy"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-prison-watchtower",
+      "slug": "prison-watchtower",
+      "category": "policy-law",
+      "title": "Watchtower",
+      "alt": "Editorial gouache illustration of a tall wooden prison watchtower with an enclosed observation cabin, a sloped dark roof, surrounding narrow balcony and four cross-braced timber legs.",
+      "path": "images/articles/spot/lib-policy-prison-watchtower.png",
+      "tags": [
+        "policy",
+        "prison",
+        "watchtower"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-watermelon-slices",
+      "slug": "watermelon-slices",
+      "category": "munchies-food",
+      "title": "Watermelon Slices",
+      "alt": "Editorial gouache illustration of two thick crescent-shaped slices of watermelon with red flesh, dark seeds and green striped rinds, leaning against each other.",
+      "path": "images/articles/spot/lib-munchies-watermelon-slices.png",
+      "tags": [
+        "munchies",
+        "watermelon",
+        "slices"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-cast-iron-cauldron",
+      "slug": "cast-iron-cauldron",
+      "category": "gear-accessories",
+      "title": "Cast Iron Cauldron",
+      "alt": "Editorial gouache illustration of a heavy round cast iron cauldron with three short legs, a wide open rim and a large arched iron handle, its dark surface warmed by subtle bronze highlights.",
+      "path": "images/articles/spot/lib-gear-cast-iron-cauldron.png",
+      "tags": [
+        "gear",
+        "cast",
+        "iron",
+        "cauldron"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-tabla-drums",
+      "slug": "tabla-drums",
+      "category": "pop-culture-gaming",
+      "title": "Tabla Drums",
+      "alt": "Editorial gouache illustration of a pair of Indian tabla drums, the taller right drum made of polished dark wood and the rounder left drum made of aged brass, both with dark tension straps and tan drumheads.",
+      "path": "images/articles/spot/lib-pop-tabla-drums.png",
+      "tags": [
+        "pop",
+        "tabla",
+        "drums"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-industrial-lathe",
+      "slug": "industrial-lathe",
+      "category": "business-retail",
+      "title": "Woodworking Lathe",
+      "alt": "Editorial gouache illustration of a woodworking lathe with a long dark green bed, a headstock motor, a tailstock and a turned wooden spindle held horizontally between them.",
+      "path": "images/articles/spot/lib-business-industrial-lathe.png",
+      "tags": [
+        "business",
+        "industrial",
+        "lathe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-eucalyptus-branch",
+      "slug": "eucalyptus-branch",
+      "category": "socal-culture",
+      "title": "Eucalyptus Branch",
+      "alt": "Editorial gouache illustration of a curved brown eucalyptus branch with silvery blue-green rounded and elongated leaves and several woody seed pods.",
+      "path": "images/articles/spot/lib-socal-eucalyptus-branch.png",
+      "tags": [
+        "socal",
+        "eucalyptus",
+        "branch"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
