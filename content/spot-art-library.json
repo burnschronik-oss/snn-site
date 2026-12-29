@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1557,
+  "count": 1573,
   "categories": {
-    "socal-culture": 195,
-    "grow-cultivation": 195,
-    "policy-law": 194,
-    "science-lab": 195,
-    "business-retail": 195,
-    "munchies-food": 194,
-    "pop-culture-gaming": 194,
-    "gear-accessories": 195
+    "socal-culture": 197,
+    "grow-cultivation": 197,
+    "policy-law": 196,
+    "science-lab": 197,
+    "business-retail": 196,
+    "munchies-food": 197,
+    "pop-culture-gaming": 197,
+    "gear-accessories": 196
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -23980,6 +23980,247 @@
         "business",
         "cargo",
         "barge"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-onigiri",
+      "slug": "onigiri",
+      "category": "munchies-food",
+      "title": "Onigiri",
+      "alt": "Editorial gouache illustration of three triangular rice balls with dark green seaweed wrapped around their lower halves, served on a round brown ceramic plate.",
+      "path": "images/articles/spot/lib-munchies-onigiri.png",
+      "tags": [
+        "munchies",
+        "onigiri"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-ancient-lyre",
+      "slug": "ancient-lyre",
+      "category": "pop-culture-gaming",
+      "title": "Ancient Lyre",
+      "alt": "Editorial gouache illustration of an ancient lyre with two curved upward wooden arms joined by a horizontal crossbar, several taut strings and a dark rounded sound box.",
+      "path": "images/articles/spot/lib-pop-ancient-lyre.png",
+      "tags": [
+        "pop",
+        "ancient",
+        "lyre"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-brass-bed",
+      "slug": "brass-bed",
+      "category": "gear-accessories",
+      "title": "Brass Bed",
+      "alt": "Editorial gouache illustration of a vintage brass bed with a curved headboard and footboard, covered with a rust brown quilt and two dark green pillows.",
+      "path": "images/articles/spot/lib-gear-brass-bed.png",
+      "tags": [
+        "gear",
+        "brass",
+        "bed"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-coastal-boathouse",
+      "slug": "coastal-boathouse",
+      "category": "socal-culture",
+      "title": "Coastal Boathouse",
+      "alt": "Editorial gouache illustration of a weathered coastal boathouse with dark teal wooden walls, a wide sloping brown roof and an open arched entrance leading into a short wooden dock.",
+      "path": "images/articles/spot/lib-socal-coastal-boathouse.png",
+      "tags": [
+        "socal",
+        "coastal",
+        "boathouse"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-flowering-orchid",
+      "slug": "flowering-orchid",
+      "category": "grow-cultivation",
+      "title": "Flowering Orchid",
+      "alt": "Editorial gouache illustration of a flowering orchid with arching green stems, broad glossy leaves and several deep burgundy blossoms in a low ceramic bowl.",
+      "path": "images/articles/spot/lib-grow-flowering-orchid.png",
+      "tags": [
+        "grow",
+        "flowering",
+        "orchid"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-civic-amphitheater",
+      "slug": "civic-amphitheater",
+      "category": "policy-law",
+      "title": "Civic Stone Amphitheater",
+      "alt": "Editorial gouache illustration of an open air civic stone amphitheater with semicircular stepped seating surrounding a low paved performance area.",
+      "path": "images/articles/spot/lib-policy-civic-amphitheater.png",
+      "tags": [
+        "policy",
+        "civic",
+        "amphitheater"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-bacteriophage-model",
+      "slug": "bacteriophage-model",
+      "category": "science-lab",
+      "title": "Bacteriophage Model",
+      "alt": "Editorial gouache illustration of a scientific model of a bacteriophage virus with a faceted olive green head, a short segmented body and several rigid brown legs, on a low wooden base.",
+      "path": "images/articles/spot/lib-science-bacteriophage-model.png",
+      "tags": [
+        "science",
+        "bacteriophage",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-beef-empanadas",
+      "slug": "beef-empanadas",
+      "category": "munchies-food",
+      "title": "Beef Empanadas",
+      "alt": "Editorial gouache illustration of three golden brown crescent shaped beef empanadas with crimped edges, one broken open to reveal savory meat filling, on a dark green plate.",
+      "path": "images/articles/spot/lib-munchies-beef-empanadas.png",
+      "tags": [
+        "munchies",
+        "beef",
+        "empanadas"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-handpan-drum",
+      "slug": "handpan-drum",
+      "category": "pop-culture-gaming",
+      "title": "Handpan Drum",
+      "alt": "Editorial gouache illustration of a bronze handpan drum with a rounded shallow body and several oval tone fields across its upper surface, resting on a low wooden stand.",
+      "path": "images/articles/spot/lib-pop-handpan-drum.png",
+      "tags": [
+        "pop",
+        "handpan",
+        "drum"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-giant-clam",
+      "slug": "giant-clam",
+      "category": "socal-culture",
+      "title": "Giant Clam",
+      "alt": "Editorial gouache illustration of a giant clam resting on a coastal rock, with thick ridged brown shells opened to reveal deep teal fleshy folds.",
+      "path": "images/articles/spot/lib-socal-giant-clam.png",
+      "tags": [
+        "socal",
+        "giant",
+        "clam"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-cotton-plant",
+      "slug": "cotton-plant",
+      "category": "grow-cultivation",
+      "title": "Cotton Plant",
+      "alt": "Editorial gouache illustration of a compact mature cotton plant with brown branching stems, broad green leaves and open tan bolls holding fluffy cream cotton fibers.",
+      "path": "images/articles/spot/lib-grow-cotton-plant.png",
+      "tags": [
+        "grow",
+        "cotton",
+        "plant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-water-treatment-plant",
+      "slug": "water-treatment-plant",
+      "category": "policy-law",
+      "title": "Water Treatment Plant",
+      "alt": "Editorial gouache illustration of a compact public water treatment facility with two circular concrete settling basins filled with teal water, metal walkways and connecting pipes.",
+      "path": "images/articles/spot/lib-policy-water-treatment-plant.png",
+      "tags": [
+        "policy",
+        "water",
+        "treatment",
+        "plant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-knee-joint-model",
+      "slug": "knee-joint-model",
+      "category": "science-lab",
+      "title": "Knee Joint Model",
+      "alt": "Editorial gouache illustration of an anatomical model of a human knee joint showing cream colored bones, reddish ligaments and dark connective tissue on a low wooden stand.",
+      "path": "images/articles/spot/lib-science-knee-joint-model.png",
+      "tags": [
+        "science",
+        "knee",
+        "joint",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-bench-vise",
+      "slug": "bench-vise",
+      "category": "business-retail",
+      "title": "Heavy Bench Vise",
+      "alt": "Editorial gouache illustration of a heavy cast iron workshop vise painted dark green, with broad steel jaws and a horizontal tightening handle, mounted on a thick wooden block.",
+      "path": "images/articles/spot/lib-business-bench-vise.png",
+      "tags": [
+        "business",
+        "bench",
+        "vise"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-tomato-bruschetta",
+      "slug": "tomato-bruschetta",
+      "category": "munchies-food",
+      "title": "Tomato Bruschetta",
+      "alt": "Editorial gouache illustration of several thick slices of toasted rustic bread topped with chopped red tomatoes and green basil leaves on a round wooden serving board.",
+      "path": "images/articles/spot/lib-munchies-tomato-bruschetta.png",
+      "tags": [
+        "munchies",
+        "tomato",
+        "bruschetta"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-mancala-board",
+      "slug": "mancala-board",
+      "category": "pop-culture-gaming",
+      "title": "Mancala Game",
+      "alt": "Editorial gouache illustration of a carved wooden mancala game board with two rows of oval hollows and larger end pits, filled with polished green, brown and amber stones.",
+      "path": "images/articles/spot/lib-pop-mancala-board.png",
+      "tags": [
+        "pop",
+        "mancala",
+        "board"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
