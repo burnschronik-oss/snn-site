@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1617,
+  "count": 1633,
   "categories": {
-    "socal-culture": 203,
-    "grow-cultivation": 203,
-    "policy-law": 202,
-    "science-lab": 202,
-    "business-retail": 201,
-    "munchies-food": 203,
-    "pop-culture-gaming": 203,
-    "gear-accessories": 200
+    "socal-culture": 204,
+    "grow-cultivation": 204,
+    "policy-law": 204,
+    "science-lab": 204,
+    "business-retail": 204,
+    "munchies-food": 204,
+    "pop-culture-gaming": 204,
+    "gear-accessories": 205
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -24894,6 +24894,252 @@
         "pop",
         "japanese",
         "koto"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-preroll-filling-machine",
+      "slug": "preroll-filling-machine",
+      "category": "gear-accessories",
+      "title": "Pre-Roll Filling Machine",
+      "alt": "Editorial gouache illustration of a compact wooden pre-roll filling machine with a metal lever, a shallow compartment of ground green herbs and a row of short brown paper cones held upright in its base.",
+      "path": "images/articles/spot/lib-gear-preroll-filling-machine.png",
+      "tags": [
+        "gear",
+        "preroll",
+        "filling",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-ceramic-incense-censer",
+      "slug": "ceramic-incense-censer",
+      "category": "gear-accessories",
+      "title": "Ceramic Incense Censer",
+      "alt": "Editorial gouache illustration of a round olive green ceramic incense censer on three short feet, with two loop handles and a pierced domed lid.",
+      "path": "images/articles/spot/lib-gear-ceramic-incense-censer.png",
+      "tags": [
+        "gear",
+        "ceramic",
+        "incense",
+        "censer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-harbor-tugboat",
+      "slug": "harbor-tugboat",
+      "category": "business-retail",
+      "title": "Harbor Tugboat",
+      "alt": "Editorial gouache illustration of a sturdy harbor tugboat with a deep red hull, dark green cabin, black tire bumpers and a short wide smokestack.",
+      "path": "images/articles/spot/lib-business-harbor-tugboat.png",
+      "tags": [
+        "business",
+        "harbor",
+        "tugboat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-antique-tinderbox",
+      "slug": "antique-tinderbox",
+      "category": "gear-accessories",
+      "title": "Antique Tinderbox",
+      "alt": "Editorial gouache illustration of an open antique dark iron tinderbox with a hinged lid, holding a gray flint stone and a curved steel striker.",
+      "path": "images/articles/spot/lib-gear-antique-tinderbox.png",
+      "tags": [
+        "gear",
+        "antique",
+        "tinderbox"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-oil-pumpjack",
+      "slug": "oil-pumpjack",
+      "category": "policy-law",
+      "title": "Oil Pumpjack",
+      "alt": "Editorial gouache illustration of a dark green oil pumpjack with a long pivoting beam, a curved horsehead end and heavy counterweights on a low base.",
+      "path": "images/articles/spot/lib-policy-oil-pumpjack.png",
+      "tags": [
+        "policy",
+        "oil",
+        "pumpjack"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-receptor-model",
+      "slug": "receptor-model",
+      "category": "science-lab",
+      "title": "Cell Receptor Model",
+      "alt": "Editorial gouache illustration of a three-dimensional scientific model of a cell membrane receptor, with olive green and brown protein helices embedded in a thick round section of terracotta membrane and a small cluster of connected brown spheres resting above it.",
+      "path": "images/articles/spot/lib-science-receptor-model.png",
+      "tags": [
+        "science",
+        "receptor",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-tow-truck",
+      "slug": "tow-truck",
+      "category": "business-retail",
+      "title": "Tow Truck",
+      "alt": "Editorial gouache illustration of an olive green tow truck with a rear lifting boom and heavy chains, without license plates or emblems.",
+      "path": "images/articles/spot/lib-business-tow-truck.png",
+      "tags": [
+        "business",
+        "tow",
+        "truck"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-chocolate-candy-mold",
+      "slug": "chocolate-candy-mold",
+      "category": "gear-accessories",
+      "title": "Chocolate Candy Mold",
+      "alt": "Editorial gouache illustration of a thick terracotta silicone candy mold with rounded cavities filled with dark brown chocolates and two finished chocolates beside it.",
+      "path": "images/articles/spot/lib-gear-chocolate-candy-mold.png",
+      "tags": [
+        "gear",
+        "chocolate",
+        "candy",
+        "mold"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-breeze-block",
+      "slug": "breeze-block",
+      "category": "socal-culture",
+      "title": "Breeze Block Wall",
+      "alt": "Editorial gouache illustration of a short low wall of warm terracotta concrete breeze blocks with open decorative geometric cutouts.",
+      "path": "images/articles/spot/lib-socal-breeze-block.png",
+      "tags": [
+        "socal",
+        "breeze",
+        "block",
+        "wall"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-hemp-fiber",
+      "slug": "hemp-fiber",
+      "category": "grow-cultivation",
+      "title": "Hemp Fiber",
+      "alt": "Editorial gouache illustration of a thick looped hank of coarse golden-brown hemp fibers tied together at the middle.",
+      "path": "images/articles/spot/lib-grow-hemp-fiber.png",
+      "tags": [
+        "grow",
+        "hemp",
+        "fiber"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-highway-interchange",
+      "slug": "highway-interchange",
+      "category": "policy-law",
+      "title": "Highway Interchange",
+      "alt": "Editorial gouache illustration of a miniature compact highway interchange with curved raised brown concrete roads crossing over one another on thick support pillars.",
+      "path": "images/articles/spot/lib-policy-highway-interchange.png",
+      "tags": [
+        "policy",
+        "highway",
+        "interchange"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-laboratory-sample-carousel",
+      "slug": "laboratory-sample-carousel",
+      "category": "science-lab",
+      "title": "Laboratory Sample Carousel",
+      "alt": "Editorial gouache illustration of a round laboratory sample carousel with rings of small amber glass vials around a dark green central hub.",
+      "path": "images/articles/spot/lib-science-laboratory-sample-carousel.png",
+      "tags": [
+        "science",
+        "laboratory",
+        "sample",
+        "carousel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-cardboard-baler",
+      "slug": "cardboard-baler",
+      "category": "business-retail",
+      "title": "Cardboard Baler",
+      "alt": "Editorial gouache illustration of a wide industrial cardboard baler with dark green metal doors open to show a tightly compressed block of brown cardboard.",
+      "path": "images/articles/spot/lib-business-cardboard-baler.png",
+      "tags": [
+        "business",
+        "cardboard",
+        "baler"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-tikka",
+      "slug": "tikka",
+      "category": "munchies-food",
+      "title": "Chicken Tikka",
+      "alt": "Editorial gouache illustration of a dark brown ceramic plate of charred red-orange chicken tikka pieces on short wooden skewers with green herbs and lime wedges.",
+      "path": "images/articles/spot/lib-munchies-tikka.png",
+      "tags": [
+        "munchies",
+        "tikka",
+        "plate"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-boxing-ring",
+      "slug": "boxing-ring",
+      "category": "pop-culture-gaming",
+      "title": "Boxing Ring",
+      "alt": "Editorial gouache illustration of a square boxing ring with a raised brown platform, three rows of dark red ropes and padded corner posts.",
+      "path": "images/articles/spot/lib-pop-boxing-ring.png",
+      "tags": [
+        "pop",
+        "boxing",
+        "ring"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-brass-tea-strainer",
+      "slug": "brass-tea-strainer",
+      "category": "gear-accessories",
+      "title": "Brass Tea Strainer",
+      "alt": "Editorial gouache illustration of a large round brass mesh tea strainer filled with dried green herbs, resting on a brown ceramic dish.",
+      "path": "images/articles/spot/lib-gear-brass-tea-strainer.png",
+      "tags": [
+        "gear",
+        "brass",
+        "tea",
+        "strainer"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
