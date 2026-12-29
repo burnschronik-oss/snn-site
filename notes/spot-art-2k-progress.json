@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1697,
+  "libraryCount": 1709,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch16Deferred for continuing after batch 16.",
-  "imageLimit": "Batch 16 in progress after 24 image-generation calls and added 80 pieces, library now 1697. Generate without reference images.",
+  "imageLimit": "Batch 16 finished after 24 image-generation calls and added 92 pieces, library now 1709. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -189,9 +189,10 @@
         "lib-socal-natural-tar-seep",
         "lib-socal-retro-googie-diner",
         "lib-socal-tumbleweed",
-        "lib-socal-desert-tarantula"
+        "lib-socal-desert-tarantula",
+        "lib-socal-ocean-wave"
       ],
-      "doneCount": 181,
+      "doneCount": 182,
       "nextIndex": 52,
       "nextId": "lib-socal-picnic-table"
     },
@@ -376,9 +377,11 @@
         "lib-grow-rotary-bud-trimmer",
         "lib-grow-aphid-infested-leaf",
         "lib-grow-seed-drill",
-        "lib-grow-coffee-plant-branch"
+        "lib-grow-coffee-plant-branch",
+        "lib-grow-irrigation-sluice-gate",
+        "lib-grow-shiitake-log"
       ],
-      "doneCount": 180,
+      "doneCount": 182,
       "nextIndex": 90,
       "nextId": "lib-grow-plant-ties"
     },
@@ -563,9 +566,10 @@
         "lib-policy-customs-baggage-scanner",
         "lib-policy-covered-public-market",
         "lib-policy-flood-control-levee",
-        "lib-policy-prison-transport-bus"
+        "lib-policy-prison-transport-bus",
+        "lib-policy-coastal-breakwater"
       ],
-      "doneCount": 180,
+      "doneCount": 181,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -750,9 +754,11 @@
         "lib-science-pyrite-crystals",
         "lib-science-dinosaur-egg-fossil",
         "lib-science-laboratory-wave-tank",
-        "lib-science-steam-engine-model"
+        "lib-science-steam-engine-model",
+        "lib-science-red-blood-cells",
+        "lib-science-plant-stomata-model"
       ],
-      "doneCount": 180,
+      "doneCount": 182,
       "nextIndex": 114,
       "nextId": "lib-science-inoculating-loop"
     },
@@ -937,9 +943,10 @@
         "lib-business-hydraulic-press",
         "lib-business-foundry-ladle",
         "lib-business-bottling-machine",
-        "lib-business-garment-press"
+        "lib-business-garment-press",
+        "lib-business-restaurant-booth"
       ],
-      "doneCount": 180,
+      "doneCount": 181,
       "nextIndex": 114,
       "nextId": "lib-business-bank-teller-counter"
     },
@@ -1124,9 +1131,11 @@
         "lib-munchies-mochi",
         "lib-munchies-grilled-octopus",
         "lib-munchies-tteokbokki",
-        "lib-munchies-biscuits-and-gravy"
+        "lib-munchies-biscuits-and-gravy",
+        "lib-munchies-bundt-cake",
+        "lib-munchies-sangria"
       ],
-      "doneCount": 180,
+      "doneCount": 182,
       "nextIndex": 65,
       "nextId": "lib-munchies-seven-layer-dip"
     },
@@ -1310,9 +1319,11 @@
         "lib-pop-football-helmet",
         "lib-pop-show-jumping-obstacle",
         "lib-pop-carrom-board",
-        "lib-pop-glass-harmonica"
+        "lib-pop-glass-harmonica",
+        "lib-pop-kora",
+        "lib-pop-harpsichord"
       ],
-      "doneCount": 179,
+      "doneCount": 181,
       "nextIndex": 86,
       "nextId": "lib-pop-teacup-ride"
     },
@@ -1498,14 +1509,15 @@
         "lib-gear-stone-metate",
         "lib-gear-hemp-espadrilles",
         "lib-gear-japanese-floor-chair",
-        "lib-gear-brass-charcoal-brazier"
+        "lib-gear-brass-charcoal-brazier",
+        "lib-gear-walnut-dab-tool-stand"
       ],
-      "doneCount": 181,
+      "doneCount": 182,
       "nextIndex": 97,
       "nextId": "lib-gear-carved-dresser"
     }
   },
-  "doneTotal": 1441,
+  "doneTotal": 1453,
   "nextRoundRobin": [
     "lib-socal-picnic-table",
     "lib-grow-plant-ties",
@@ -1817,7 +1829,7 @@
   },
   "suggestedNextRoundRobin": [
     "lib-socal-bmx-bike",
-    "lib-grow-par-meter",
+    "lib-grow-stainless-steel-rosin-mold",
     "lib-policy-public-defender-s-desk",
     "lib-science-culture-flask",
     "lib-business-bank-counter",

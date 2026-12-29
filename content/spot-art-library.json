@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1697,
+  "count": 1709,
   "categories": {
-    "socal-culture": 213,
-    "grow-cultivation": 212,
-    "policy-law": 212,
-    "science-lab": 212,
-    "business-retail": 212,
-    "munchies-food": 212,
-    "pop-culture-gaming": 211,
-    "gear-accessories": 213
+    "socal-culture": 214,
+    "grow-cultivation": 214,
+    "policy-law": 213,
+    "science-lab": 214,
+    "business-retail": 213,
+    "munchies-food": 214,
+    "pop-culture-gaming": 213,
+    "gear-accessories": 214
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -26121,6 +26121,188 @@
         "prison",
         "transport",
         "bus"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-red-blood-cells",
+      "slug": "red-blood-cells",
+      "category": "science-lab",
+      "title": "Red Blood Cells Model",
+      "alt": "Editorial gouache illustration of a magnified cluster of red blood cells shaped like round discs with sunken centers in muted brick red.",
+      "path": "images/articles/spot/lib-science-red-blood-cells.png",
+      "tags": [
+        "science",
+        "red",
+        "blood",
+        "cells"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-bundt-cake",
+      "slug": "bundt-cake",
+      "category": "munchies-food",
+      "title": "Bundt Cake",
+      "alt": "Editorial gouache illustration of a golden brown ring-shaped bundt cake with deep ridges and dark chocolate glaze on a brown ceramic plate.",
+      "path": "images/articles/spot/lib-munchies-bundt-cake.png",
+      "tags": [
+        "munchies",
+        "bundt",
+        "cake"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-kora",
+      "slug": "kora",
+      "category": "pop-culture-gaming",
+      "title": "Kora",
+      "alt": "Editorial gouache illustration of a West African kora with a large round gourd body covered in brown hide, a short upper neck and many parallel strings, lying at a slight angle.",
+      "path": "images/articles/spot/lib-pop-kora.png",
+      "tags": [
+        "pop",
+        "kora"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-walnut-dab-tool-stand",
+      "slug": "walnut-dab-tool-stand",
+      "category": "gear-accessories",
+      "title": "Walnut Dab Tool Stand",
+      "alt": "Editorial gouache illustration of a carved walnut stand with a wide rounded base holding several upright brass dab tools in separate slots.",
+      "path": "images/articles/spot/lib-gear-walnut-dab-tool-stand.png",
+      "tags": [
+        "gear",
+        "walnut",
+        "dab",
+        "tool",
+        "stand"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-ocean-wave",
+      "slug": "ocean-wave",
+      "category": "socal-culture",
+      "title": "Curling Ocean Wave",
+      "alt": "Editorial gouache illustration of a compact curling ocean wave in deep teal and olive green water with a crest of foamy spray and a small base of water.",
+      "path": "images/articles/spot/lib-socal-ocean-wave.png",
+      "tags": [
+        "socal",
+        "ocean",
+        "wave"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-irrigation-sluice-gate",
+      "slug": "irrigation-sluice-gate",
+      "category": "grow-cultivation",
+      "title": "Irrigation Sluice Gate",
+      "alt": "Editorial gouache illustration of a short stone irrigation channel with a wooden sluice gate partially raised and water flowing beneath it.",
+      "path": "images/articles/spot/lib-grow-irrigation-sluice-gate.png",
+      "tags": [
+        "grow",
+        "irrigation",
+        "sluice",
+        "gate"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-coastal-breakwater",
+      "slug": "coastal-breakwater",
+      "category": "policy-law",
+      "title": "Coastal Breakwater",
+      "alt": "Editorial gouache illustration of a curved coastal breakwater built from large brown boulders and four-legged concrete blocks, with teal water breaking against it.",
+      "path": "images/articles/spot/lib-policy-coastal-breakwater.png",
+      "tags": [
+        "policy",
+        "coastal",
+        "breakwater"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-plant-stomata-model",
+      "slug": "plant-stomata-model",
+      "category": "science-lab",
+      "title": "Plant Stomata Model",
+      "alt": "Editorial gouache illustration of a magnified thick section of a green leaf surface showing several pairs of raised curved guard cells surrounding dark open pores.",
+      "path": "images/articles/spot/lib-science-plant-stomata-model.png",
+      "tags": [
+        "science",
+        "plant",
+        "stomata",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-restaurant-booth",
+      "slug": "restaurant-booth",
+      "category": "business-retail",
+      "title": "Restaurant Booth",
+      "alt": "Editorial gouache illustration of a pair of facing restaurant booth seats upholstered in terracotta vinyl with a dark wooden table between them.",
+      "path": "images/articles/spot/lib-business-restaurant-booth.png",
+      "tags": [
+        "business",
+        "restaurant",
+        "booth"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-sangria",
+      "slug": "sangria",
+      "category": "munchies-food",
+      "title": "Sangria",
+      "alt": "Editorial gouache illustration of a round glass pitcher of dark red sangria filled with orange slices and apple pieces.",
+      "path": "images/articles/spot/lib-munchies-sangria.png",
+      "tags": [
+        "munchies",
+        "sangria"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-harpsichord",
+      "slug": "harpsichord",
+      "category": "pop-culture-gaming",
+      "title": "Harpsichord",
+      "alt": "Editorial gouache illustration of a wooden harpsichord with its olive green lid open, showing strings and a single keyboard, standing on three short turned legs.",
+      "path": "images/articles/spot/lib-pop-harpsichord.png",
+      "tags": [
+        "pop",
+        "harpsichord"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-shiitake-log",
+      "slug": "shiitake-log",
+      "category": "grow-cultivation",
+      "title": "Shiitake Log",
+      "alt": "Editorial gouache illustration of a short mossy wooden log covered with brown shiitake mushrooms growing from its side.",
+      "path": "images/articles/spot/lib-grow-shiitake-log.png",
+      "tags": [
+        "grow",
+        "shiitake",
+        "log"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
