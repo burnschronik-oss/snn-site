@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1858,
+  "libraryCount": 1874,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch18Deferred for continuing after batch 18.",
-  "imageLimit": "Batch 18 in progress after 20 image-generation calls and added 64 pieces, library now 1858. Generate without reference images.",
+  "imageLimit": "Batch 18 in progress after 24 image-generation calls and added 80 pieces, library now 1874. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -209,11 +209,13 @@
         "lib-socal-horned-lizard",
         "lib-socal-kit-fox",
         "lib-socal-jet-ski",
-        "lib-socal-gold-panning-pan"
+        "lib-socal-gold-panning-pan",
+        "lib-socal-cormorant",
+        "lib-socal-persimmons"
       ],
-      "doneCount": 201,
-      "nextIndex": 74,
-      "nextId": "lib-socal-cormorant"
+      "doneCount": 203,
+      "nextIndex": 92,
+      "nextId": "lib-socal-midcentury-kidney-table"
     },
     "grow-cultivation": {
       "done": [
@@ -416,9 +418,11 @@
         "lib-grow-pinecones",
         "lib-grow-blackberries",
         "lib-grow-clay-irrigation-olla",
-        "lib-grow-water-lily"
+        "lib-grow-water-lily",
+        "lib-grow-garden-slug",
+        "lib-grow-honeycomb"
       ],
-      "doneCount": 200,
+      "doneCount": 202,
       "nextIndex": 108,
       "nextId": "lib-grow-farm-feed-trough"
     },
@@ -623,9 +627,11 @@
         "lib-policy-concrete-culvert",
         "lib-policy-coal-pile",
         "lib-policy-oil-drum",
-        "lib-policy-two-way-radio"
+        "lib-policy-two-way-radio",
+        "lib-policy-bronze-statesman-bust",
+        "lib-policy-concrete-bollard"
       ],
-      "doneCount": 200,
+      "doneCount": 202,
       "nextIndex": 61,
       "nextId": "lib-policy-fire-hose-reel"
     },
@@ -830,9 +836,11 @@
         "lib-science-agate-specimen",
         "lib-science-dinosaur-tooth-fossil",
         "lib-science-comet-model",
-        "lib-science-space-suit"
+        "lib-science-space-suit",
+        "lib-science-voltaic-pile",
+        "lib-science-interlocking-gears"
       ],
-      "doneCount": 200,
+      "doneCount": 202,
       "nextIndex": 132,
       "nextId": "lib-science-rna-strand"
     },
@@ -1038,11 +1046,13 @@
         "lib-business-welding-helmet",
         "lib-business-jackhammer",
         "lib-business-lumber-stack",
-        "lib-business-soft-serve-machine"
+        "lib-business-soft-serve-machine",
+        "lib-business-floor-jack",
+        "lib-business-burlap-coffee-sacks"
       ],
-      "doneCount": 201,
-      "nextIndex": 126,
-      "nextId": "lib-business-floor-jack"
+      "doneCount": 203,
+      "nextIndex": 128,
+      "nextId": "lib-business-stack-of-bricks"
     },
     "munchies-food": {
       "done": [
@@ -1246,11 +1256,13 @@
         "lib-munchies-peach-cobbler",
         "lib-munchies-chocolate-truffles",
         "lib-munchies-seared-scallops",
-        "lib-munchies-chimichanga"
+        "lib-munchies-chimichanga",
+        "lib-munchies-club-sandwich",
+        "lib-munchies-chicken-nuggets"
       ],
-      "doneCount": 201,
-      "nextIndex": 77,
-      "nextId": "lib-munchies-club-sandwich"
+      "doneCount": 203,
+      "nextIndex": 80,
+      "nextId": "lib-munchies-chocolate-mousse"
     },
     "pop-culture-gaming": {
       "done": [
@@ -1451,9 +1463,11 @@
         "lib-pop-boxing-speed-bag",
         "lib-pop-treasure-chest",
         "lib-pop-tap-dancing-shoes",
-        "lib-pop-guiro"
+        "lib-pop-guiro",
+        "lib-pop-talking-drum",
+        "lib-pop-racing-flight-stick"
       ],
-      "doneCount": 198,
+      "doneCount": 200,
       "nextIndex": 86,
       "nextId": "lib-pop-castanets"
     },
@@ -1659,23 +1673,25 @@
         "lib-gear-walnut-nightstand",
         "lib-gear-hip-flask",
         "lib-gear-wooden-hatbox",
-        "lib-gear-pepper-mill"
+        "lib-gear-pepper-mill",
+        "lib-gear-pincushion",
+        "lib-gear-feather-duster"
       ],
-      "doneCount": 201,
-      "nextIndex": 135,
-      "nextId": "lib-gear-pincushion"
+      "doneCount": 203,
+      "nextIndex": 137,
+      "nextId": "lib-gear-hemp-beanie"
     }
   },
-  "doneTotal": 1602,
+  "doneTotal": 1618,
   "nextRoundRobin": [
-    "lib-socal-cormorant",
+    "lib-socal-midcentury-kidney-table",
     "lib-grow-farm-feed-trough",
     "lib-policy-fire-hose-reel",
     "lib-science-rna-strand",
-    "lib-business-floor-jack",
-    "lib-munchies-club-sandwich",
+    "lib-business-stack-of-bricks",
+    "lib-munchies-chocolate-mousse",
     "lib-pop-castanets",
-    "lib-gear-pincushion"
+    "lib-gear-hemp-beanie"
   ],
   "batch5Deferred": {
     "skipped": {
@@ -1977,14 +1993,14 @@
     "note": "Subjects not selected during batch 5 and left pending; some were skipped as duplicates or poor subjects, while others remain usable. Rejected items failed visual checks."
   },
   "suggestedNextRoundRobin": [
-    "lib-socal-volkswagen-style-bus",
-    "lib-grow-mylar-bag",
-    "lib-policy-archive-box",
-    "lib-science-peppercorn-vial",
-    "lib-business-brass-house-key-on-ring",
+    "lib-socal-snow-cone",
+    "lib-grow-harvest-branch",
+    "lib-policy-skeleton-key",
+    "lib-science-capsule",
+    "lib-business-printer-office",
     "lib-munchies-oatmeal-bowl",
-    "lib-pop-dj-headphones",
-    "lib-gear-bowl-slide-glass"
+    "lib-pop-speaker-cabinet",
+    "lib-gear-pre-roll-case"
   ],
   "batch6Deferred": {
     "skipped": {
@@ -3078,6 +3094,10 @@
       {
         "id": "lib-grow-farm-feed-trough",
         "reason": "Drawn as a round wooden bowl rather than a farm feed trough"
+      },
+      {
+        "id": "lib-pop-feather-boa",
+        "reason": "Leftover opaque pale background inside the center of the feather boa"
       }
     ],
     "note": "Suitable pending subjects were retained; unsuitable, generic or near-duplicate subjects were replaced with distinct objects. The roulette wheel is permanently dropped. Earlier pending subjects remain in the subject list."

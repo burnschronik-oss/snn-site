@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1858,
+  "count": 1874,
   "categories": {
-    "socal-culture": 233,
-    "grow-cultivation": 232,
-    "policy-law": 232,
-    "science-lab": 232,
-    "business-retail": 233,
-    "munchies-food": 233,
-    "pop-culture-gaming": 230,
-    "gear-accessories": 233
+    "socal-culture": 235,
+    "grow-cultivation": 234,
+    "policy-law": 234,
+    "science-lab": 234,
+    "business-retail": 235,
+    "munchies-food": 235,
+    "pop-culture-gaming": 232,
+    "gear-accessories": 235
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -28557,6 +28557,245 @@
         "soft",
         "serve",
         "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-talking-drum",
+      "slug": "talking-drum",
+      "category": "pop-culture-gaming",
+      "title": "Hourglass Talking Drum",
+      "alt": "Editorial gouache illustration of an hourglass-shaped wooden talking drum with two round drumheads connected by thick tan leather cords.",
+      "path": "images/articles/spot/lib-pop-talking-drum.png",
+      "tags": [
+        "pop",
+        "talking",
+        "drum"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-garden-slug",
+      "slug": "garden-slug",
+      "category": "grow-cultivation",
+      "title": "Garden Slug",
+      "alt": "Editorial gouache illustration of a thick brown garden slug crawling across a broad dark green leaf.",
+      "path": "images/articles/spot/lib-grow-garden-slug.png",
+      "tags": [
+        "grow",
+        "garden",
+        "slug"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-club-sandwich",
+      "slug": "club-sandwich",
+      "category": "munchies-food",
+      "title": "Club Sandwich",
+      "alt": "Editorial gouache illustration of a tall layered club sandwich cut into triangles with toasted bread, turkey, bacon and lettuce.",
+      "path": "images/articles/spot/lib-munchies-club-sandwich.png",
+      "tags": [
+        "munchies",
+        "club",
+        "sandwich"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-pincushion",
+      "slug": "pincushion",
+      "category": "gear-accessories",
+      "title": "Tomato Pincushion",
+      "alt": "Editorial gouache illustration of a plump terracotta fabric tomato pincushion with several brass-headed pins resting on a small wooden dish.",
+      "path": "images/articles/spot/lib-gear-pincushion.png",
+      "tags": [
+        "gear",
+        "pincushion"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-cormorant",
+      "slug": "cormorant",
+      "category": "socal-culture",
+      "title": "Pacific Cormorant",
+      "alt": "Editorial gouache illustration of a dark brown cormorant with folded wings and a long curved bill standing on a rounded coastal rock.",
+      "path": "images/articles/spot/lib-socal-cormorant.png",
+      "tags": [
+        "socal",
+        "cormorant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-bronze-statesman-bust",
+      "slug": "bronze-statesman-bust",
+      "category": "policy-law",
+      "title": "Bronze Statesman Bust",
+      "alt": "Editorial gouache illustration of a bronze bust of a serious adult statesman in a formal coat on a square stone pedestal.",
+      "path": "images/articles/spot/lib-policy-bronze-statesman-bust.png",
+      "tags": [
+        "policy",
+        "bronze",
+        "statesman",
+        "bust"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-voltaic-pile",
+      "slug": "voltaic-pile",
+      "category": "science-lab",
+      "title": "Voltaic Pile",
+      "alt": "Editorial gouache illustration of an early voltaic battery made of stacked copper and gray zinc disks separated by damp brown cloth.",
+      "path": "images/articles/spot/lib-science-voltaic-pile.png",
+      "tags": [
+        "science",
+        "voltaic",
+        "pile"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-floor-jack",
+      "slug": "floor-jack",
+      "category": "business-retail",
+      "title": "Hydraulic Floor Jack",
+      "alt": "Editorial gouache illustration of a low dark green hydraulic floor jack with small wheels and a raised lifting saddle.",
+      "path": "images/articles/spot/lib-business-floor-jack.png",
+      "tags": [
+        "business",
+        "floor",
+        "jack"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-racing-flight-stick",
+      "slug": "racing-flight-stick",
+      "category": "pop-culture-gaming",
+      "title": "Flight Simulator Controller",
+      "alt": "Editorial gouache illustration of a sturdy olive and dark brown flight simulator control stick mounted on a wide plain base.",
+      "path": "images/articles/spot/lib-pop-racing-flight-stick.png",
+      "tags": [
+        "pop",
+        "racing",
+        "flight",
+        "stick"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-honeycomb",
+      "slug": "honeycomb",
+      "category": "grow-cultivation",
+      "title": "Beeswax Honeycomb",
+      "alt": "Editorial gouache illustration of a chunky irregular piece of golden beeswax honeycomb with filled waxy cells.",
+      "path": "images/articles/spot/lib-grow-honeycomb.png",
+      "tags": [
+        "grow",
+        "honeycomb"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-concrete-bollard",
+      "slug": "concrete-bollard",
+      "category": "policy-law",
+      "title": "Cast Iron Street Bollard",
+      "alt": "Editorial gouache illustration of a short heavy cast iron street bollard with a rounded dome top and a wide circular base.",
+      "path": "images/articles/spot/lib-policy-concrete-bollard.png",
+      "tags": [
+        "policy",
+        "concrete",
+        "bollard"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-persimmons",
+      "slug": "persimmons",
+      "category": "socal-culture",
+      "title": "Persimmons",
+      "alt": "Editorial gouache illustration of two ripe orange persimmons with dark brown leafy caps resting together.",
+      "path": "images/articles/spot/lib-socal-persimmons.png",
+      "tags": [
+        "socal",
+        "persimmons"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-chicken-nuggets",
+      "slug": "chicken-nuggets",
+      "category": "munchies-food",
+      "title": "Chicken Tenders",
+      "alt": "Editorial gouache illustration of a small ceramic plate of golden crisp breaded chicken tenders beside a dollop of brown dipping sauce.",
+      "path": "images/articles/spot/lib-munchies-chicken-nuggets.png",
+      "tags": [
+        "munchies",
+        "chicken",
+        "nuggets"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-feather-duster",
+      "slug": "feather-duster",
+      "category": "gear-accessories",
+      "title": "Feather Duster",
+      "alt": "Editorial gouache illustration of a dense brown and rust feather duster with a short turned wooden handle lying diagonally.",
+      "path": "images/articles/spot/lib-gear-feather-duster.png",
+      "tags": [
+        "gear",
+        "feather",
+        "duster"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-interlocking-gears",
+      "slug": "interlocking-gears",
+      "category": "science-lab",
+      "title": "Interlocking Mechanical Gears",
+      "alt": "Editorial gouache illustration of a compact assembly of three thick interlocking brass and dark iron gears mounted on a wooden base.",
+      "path": "images/articles/spot/lib-science-interlocking-gears.png",
+      "tags": [
+        "science",
+        "interlocking",
+        "gears"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-burlap-coffee-sacks",
+      "slug": "burlap-coffee-sacks",
+      "category": "business-retail",
+      "title": "Burlap Coffee Sacks",
+      "alt": "Editorial gouache illustration of two plump burlap sacks, one open at the top and overflowing with roasted brown coffee beans.",
+      "path": "images/articles/spot/lib-business-burlap-coffee-sacks.png",
+      "tags": [
+        "business",
+        "burlap",
+        "coffee",
+        "sacks"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
