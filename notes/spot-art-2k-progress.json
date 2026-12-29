@@ -2,9 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 385,
+  "libraryCount": 401,
   "targetCount": 2048,
-  "note": "done lists subject ids present in the library from the 1,792-subject expansion list, including pilot pieces. nextIndex is the next n in that category list that is not done.",
+  "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done.",
+  "imageLimit": "This run stopped after 24 generateImage calls. The next call failed with: NotRunError: This run has reached its limit of 24 generateImage calls.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -24,11 +25,13 @@
         "lib-socal-beach-cooler",
         "lib-socal-sandcastle-bucket",
         "lib-socal-beach-cruiser-helmet",
-        "lib-socal-longboard-deck"
+        "lib-socal-longboard-deck",
+        "lib-socal-roller-skates",
+        "lib-socal-canoe-paddle"
       ],
-      "doneCount": 17,
-      "nextIndex": 18,
-      "nextId": "lib-socal-roller-skates"
+      "doneCount": 19,
+      "nextIndex": 19,
+      "nextId": "lib-socal-surf-wax-comb"
     },
     "grow-cultivation": {
       "done": [
@@ -47,11 +50,16 @@
         "lib-grow-rockwool-cube",
         "lib-grow-propagation-tray",
         "lib-grow-heat-mat",
-        "lib-grow-grow-tent-closed"
+        "lib-grow-grow-tent-closed",
+        "lib-grow-hps-lamp",
+        "lib-grow-cmh-bulb",
+        "lib-grow-fluorescent-fixture",
+        "lib-grow-light-reflector",
+        "lib-grow-light-hanger"
       ],
-      "doneCount": 16,
-      "nextIndex": 17,
-      "nextId": "lib-grow-hps-lamp"
+      "doneCount": 21,
+      "nextIndex": 22,
+      "nextId": "lib-grow-light-timer"
     },
     "policy-law": {
       "done": [
@@ -70,11 +78,13 @@
         "lib-policy-warrant-blank",
         "lib-policy-pardon-certificate-blank",
         "lib-policy-expungement-folder-blank",
-        "lib-policy-legislative-bill-blank"
+        "lib-policy-legislative-bill-blank",
+        "lib-policy-amendment-draft-blank",
+        "lib-policy-committee-report-blank"
       ],
-      "doneCount": 16,
-      "nextIndex": 17,
-      "nextId": "lib-policy-amendment-draft-blank"
+      "doneCount": 18,
+      "nextIndex": 19,
+      "nextId": "lib-policy-hearing-transcript-blank"
     },
     "science-lab": {
       "done": [
@@ -93,11 +103,12 @@
         "lib-science-lab-stool",
         "lib-science-lab-cart",
         "lib-science-reagent-shelf",
-        "lib-science-chemical-cabinet"
+        "lib-science-chemical-cabinet",
+        "lib-science-orbital-shaker"
       ],
-      "doneCount": 16,
-      "nextIndex": 17,
-      "nextId": "lib-science-orbital-shaker"
+      "doneCount": 17,
+      "nextIndex": 18,
+      "nextId": "lib-science-homogenizer"
     },
     "business-retail": {
       "done": [
@@ -116,11 +127,13 @@
         "lib-business-pallet",
         "lib-business-pallet-jack",
         "lib-business-forklift",
-        "lib-business-hand-truck"
+        "lib-business-hand-truck",
+        "lib-business-dolly-cart",
+        "lib-business-stockroom-cart"
       ],
-      "doneCount": 16,
-      "nextIndex": 17,
-      "nextId": "lib-business-dolly-cart"
+      "doneCount": 18,
+      "nextIndex": 19,
+      "nextId": "lib-business-inventory-shelf"
     },
     "munchies-food": {
       "done": [
@@ -139,11 +152,13 @@
         "lib-munchies-charcuterie-board",
         "lib-munchies-crackers",
         "lib-munchies-cheese-wedge",
-        "lib-munchies-jam-jar"
+        "lib-munchies-jam-jar",
+        "lib-munchies-peanut-butter-jar",
+        "lib-munchies-olives-bowl"
       ],
-      "doneCount": 16,
-      "nextIndex": 17,
-      "nextId": "lib-munchies-peanut-butter-jar"
+      "doneCount": 18,
+      "nextIndex": 18,
+      "nextId": "lib-munchies-syrup-bottle"
     },
     "pop-culture-gaming": {
       "done": [
@@ -162,11 +177,12 @@
         "lib-pop-baseball",
         "lib-pop-baseball-bat",
         "lib-pop-baseball-glove",
-        "lib-pop-tennis-racket"
+        "lib-pop-tennis-racket",
+        "lib-pop-bowling-ball"
       ],
-      "doneCount": 16,
-      "nextIndex": 17,
-      "nextId": "lib-pop-bowling-ball"
+      "doneCount": 17,
+      "nextIndex": 18,
+      "nextId": "lib-pop-bowling-pins"
     },
     "gear-accessories": {
       "done": [
@@ -185,13 +201,23 @@
         "lib-gear-kief-scraper",
         "lib-gear-glass-pipe-color-changing",
         "lib-gear-glass-pipe-wrap-rake",
-        "lib-gear-glass-pipe-frit"
+        "lib-gear-glass-pipe-frit",
+        "lib-gear-glass-pipe-dichro"
       ],
-      "doneCount": 16,
-      "nextIndex": 17,
-      "nextId": "lib-gear-glass-pipe-dichro"
+      "doneCount": 17,
+      "nextIndex": 18,
+      "nextId": "lib-gear-glass-pipe-uv"
     }
   },
-  "doneTotal": 129,
-  "order": "Trade Show Booth first, then replacements, then round-robin across categories from each nextIndex."
+  "doneTotal": 145,
+  "nextRoundRobin": [
+    "lib-socal-surf-wax-comb",
+    "lib-grow-light-timer",
+    "lib-policy-hearing-transcript-blank",
+    "lib-science-homogenizer",
+    "lib-business-inventory-shelf",
+    "lib-munchies-syrup-bottle",
+    "lib-pop-bowling-pins",
+    "lib-gear-glass-pipe-uv"
+  ]
 }

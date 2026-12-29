@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 385,
+  "count": 401,
   "categories": {
-    "socal-culture": 49,
-    "grow-cultivation": 48,
-    "policy-law": 48,
-    "science-lab": 48,
-    "business-retail": 48,
-    "munchies-food": 48,
-    "pop-culture-gaming": 48,
-    "gear-accessories": 48
+    "socal-culture": 51,
+    "grow-cultivation": 53,
+    "policy-law": 50,
+    "science-lab": 49,
+    "business-retail": 50,
+    "munchies-food": 50,
+    "pop-culture-gaming": 49,
+    "gear-accessories": 49
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -6084,6 +6084,251 @@
         "tide",
         "pool",
         "starfish"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-roller-skates",
+      "slug": "roller-skates",
+      "category": "socal-culture",
+      "title": "Retro Roller Skates",
+      "alt": "Editorial gouache illustration of a pair of retro quad roller skates.",
+      "path": "images/articles/spot/lib-socal-roller-skates.png",
+      "tags": [
+        "socal",
+        "retro",
+        "roller",
+        "skates"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-canoe-paddle",
+      "slug": "canoe-paddle",
+      "category": "socal-culture",
+      "title": "Wooden Canoe Paddle",
+      "alt": "Editorial gouache illustration of a varnished wooden canoe paddle.",
+      "path": "images/articles/spot/lib-socal-canoe-paddle.png",
+      "tags": [
+        "socal",
+        "wooden",
+        "canoe",
+        "paddle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-hps-lamp",
+      "slug": "hps-lamp",
+      "category": "grow-cultivation",
+      "title": "HPS Grow Lamp",
+      "alt": "Editorial gouache illustration of a hooded HPS grow lamp.",
+      "path": "images/articles/spot/lib-grow-hps-lamp.png",
+      "tags": [
+        "grow",
+        "hps",
+        "lamp"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-cmh-bulb",
+      "slug": "cmh-bulb",
+      "category": "grow-cultivation",
+      "title": "Ceramic Grow Bulb",
+      "alt": "Editorial gouache illustration of a ceramic metal halide grow bulb.",
+      "path": "images/articles/spot/lib-grow-cmh-bulb.png",
+      "tags": [
+        "grow",
+        "ceramic",
+        "bulb"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-fluorescent-fixture",
+      "slug": "fluorescent-fixture",
+      "category": "grow-cultivation",
+      "title": "Fluorescent Grow Fixture",
+      "alt": "Editorial gouache illustration of a fluorescent grow light fixture.",
+      "path": "images/articles/spot/lib-grow-fluorescent-fixture.png",
+      "tags": [
+        "grow",
+        "fluorescent",
+        "fixture"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-light-reflector",
+      "slug": "light-reflector",
+      "category": "grow-cultivation",
+      "title": "Grow Light Reflector",
+      "alt": "Editorial gouache illustration of a wing-style grow light reflector.",
+      "path": "images/articles/spot/lib-grow-light-reflector.png",
+      "tags": [
+        "grow",
+        "light",
+        "reflector"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-light-hanger",
+      "slug": "light-hanger",
+      "category": "grow-cultivation",
+      "title": "Rope Light Hanger",
+      "alt": "Editorial gouache illustration of a pair of rope ratchet light hangers.",
+      "path": "images/articles/spot/lib-grow-light-hanger.png",
+      "tags": [
+        "grow",
+        "rope",
+        "light",
+        "hanger"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-amendment-draft-blank",
+      "slug": "amendment-draft-blank",
+      "category": "policy-law",
+      "title": "Blank Amendment Draft",
+      "alt": "Editorial gouache illustration of a blank amendment draft with lines and no readable text.",
+      "path": "images/articles/spot/lib-policy-amendment-draft-blank.png",
+      "tags": [
+        "policy",
+        "amendment",
+        "draft"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-committee-report-blank",
+      "slug": "committee-report-blank",
+      "category": "policy-law",
+      "title": "Blank Committee Report",
+      "alt": "Editorial gouache illustration of a blank committee report with no readable text.",
+      "path": "images/articles/spot/lib-policy-committee-report-blank.png",
+      "tags": [
+        "policy",
+        "committee",
+        "report"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-orbital-shaker",
+      "slug": "orbital-shaker",
+      "category": "science-lab",
+      "title": "Orbital Shaker",
+      "alt": "Editorial gouache illustration of an orbital shaker.",
+      "path": "images/articles/spot/lib-science-orbital-shaker.png",
+      "tags": [
+        "science",
+        "orbital",
+        "shaker"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-dolly-cart",
+      "slug": "dolly-cart",
+      "category": "business-retail",
+      "title": "Utility Cart",
+      "alt": "Editorial gouache illustration of a utility cart.",
+      "path": "images/articles/spot/lib-business-dolly-cart.png",
+      "tags": [
+        "business",
+        "utility",
+        "cart"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-stockroom-cart",
+      "slug": "stockroom-cart",
+      "category": "business-retail",
+      "title": "Stockroom Cart",
+      "alt": "Editorial gouache illustration of a stockroom cart.",
+      "path": "images/articles/spot/lib-business-stockroom-cart.png",
+      "tags": [
+        "business",
+        "stockroom",
+        "cart"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-peanut-butter-jar",
+      "slug": "peanut-butter-jar",
+      "category": "munchies-food",
+      "title": "Peanut Butter Jar",
+      "alt": "Editorial gouache illustration of a peanut butter jar with blank label.",
+      "path": "images/articles/spot/lib-munchies-peanut-butter-jar.png",
+      "tags": [
+        "munchies",
+        "peanut",
+        "butter",
+        "jar"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-olives-bowl",
+      "slug": "olives-bowl",
+      "category": "munchies-food",
+      "title": "Bowl of Olives",
+      "alt": "Editorial gouache illustration of a bowl of olives.",
+      "path": "images/articles/spot/lib-munchies-olives-bowl.png",
+      "tags": [
+        "munchies",
+        "bowl",
+        "olives"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-bowling-ball",
+      "slug": "bowling-ball",
+      "category": "pop-culture-gaming",
+      "title": "Bowling Ball",
+      "alt": "Editorial gouache illustration of a bowling ball.",
+      "path": "images/articles/spot/lib-pop-bowling-ball.png",
+      "tags": [
+        "pop",
+        "bowling",
+        "ball"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-pipe-dichro",
+      "slug": "glass-pipe-dichro",
+      "category": "gear-accessories",
+      "title": "Dichroic Glass Pipe",
+      "alt": "Editorial gouache illustration of a dichroic glass pipe.",
+      "path": "images/articles/spot/lib-gear-glass-pipe-dichro.png",
+      "tags": [
+        "gear",
+        "dichroic",
+        "glass",
+        "pipe"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
