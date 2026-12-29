@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1085,
+  "count": 1101,
   "categories": {
-    "socal-culture": 136,
-    "grow-cultivation": 136,
-    "policy-law": 136,
-    "science-lab": 135,
-    "business-retail": 135,
-    "munchies-food": 136,
-    "pop-culture-gaming": 135,
-    "gear-accessories": 136
+    "socal-culture": 138,
+    "grow-cultivation": 138,
+    "policy-law": 138,
+    "science-lab": 137,
+    "business-retail": 137,
+    "munchies-food": 138,
+    "pop-culture-gaming": 137,
+    "gear-accessories": 138
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -16823,6 +16823,249 @@
         "gear",
         "fireplace",
         "bellows"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-denim-jacket",
+      "slug": "denim-jacket",
+      "category": "socal-culture",
+      "title": "Denim Jacket",
+      "alt": "Editorial gouache illustration of a faded blue denim jacket displayed upright and fully visible, with a pointed collar, copper buttons, two chest pockets and long sleeves.",
+      "path": "images/articles/spot/lib-socal-denim-jacket.png",
+      "tags": [
+        "socal",
+        "denim",
+        "jacket"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-hanging-drying-net",
+      "slug": "hanging-drying-net",
+      "category": "grow-cultivation",
+      "title": "Hanging Drying Net",
+      "alt": "Editorial gouache illustration of a cylindrical hanging drying net with three stacked circular tiers of dark olive-green mesh, suspended from a single top loop.",
+      "path": "images/articles/spot/lib-grow-hanging-drying-net.png",
+      "tags": [
+        "grow",
+        "hanging",
+        "drying",
+        "net"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-water-cooler",
+      "slug": "water-cooler",
+      "category": "policy-law",
+      "title": "Water Cooler",
+      "alt": "Editorial gouache illustration of a freestanding water cooler with a dark green metal cabinet, two brass dispensing taps and a large inverted blue-green tinted water bottle on top.",
+      "path": "images/articles/spot/lib-policy-water-cooler.png",
+      "tags": [
+        "policy",
+        "water",
+        "cooler"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-optical-prism",
+      "slug": "optical-prism",
+      "category": "science-lab",
+      "title": "Optical Prism on Stand",
+      "alt": "Editorial gouache illustration of a solid triangular glass prism with amber and teal internal reflections, clamped in a brass holder on a dark wooden base.",
+      "path": "images/articles/spot/lib-science-optical-prism.png",
+      "tags": [
+        "science",
+        "optical",
+        "prism"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-conveyor-belt",
+      "slug": "conveyor-belt",
+      "category": "business-retail",
+      "title": "Package Conveyor Belt",
+      "alt": "Editorial gouache illustration of a short industrial conveyor belt with a dark brown rubber belt, mustard-yellow metal frame and legs, carrying two plain brown cardboard parcels.",
+      "path": "images/articles/spot/lib-business-conveyor-belt.png",
+      "tags": [
+        "business",
+        "conveyor",
+        "belt"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-biryani",
+      "slug": "biryani",
+      "category": "munchies-food",
+      "title": "Chicken Biryani",
+      "alt": "Editorial gouache illustration of a shallow hammered copper serving bowl filled with fluffy saffron-yellow and brown rice, roasted chicken pieces, crispy fried onions and green herbs.",
+      "path": "images/articles/spot/lib-munchies-biryani.png",
+      "tags": [
+        "munchies",
+        "biryani"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-crank-card-shuffler",
+      "slug": "crank-card-shuffler",
+      "category": "pop-culture-gaming",
+      "title": "Crank Card Shuffler",
+      "alt": "Editorial gouache illustration of a vintage desktop crank card shuffler made of dark green metal with two sloping brass cradles and a wooden crank handle.",
+      "path": "images/articles/spot/lib-pop-crank-card-shuffler.png",
+      "tags": [
+        "pop",
+        "crank",
+        "card",
+        "shuffler"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-copper-samovar",
+      "slug": "copper-samovar",
+      "category": "gear-accessories",
+      "title": "Copper Samovar",
+      "alt": "Editorial gouache illustration of an ornate urn-shaped copper samovar with two curved side handles, a front dispensing tap and a small matching lid.",
+      "path": "images/articles/spot/lib-gear-copper-samovar.png",
+      "tags": [
+        "gear",
+        "copper",
+        "samovar"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-hawaiian-shirt",
+      "slug": "hawaiian-shirt",
+      "category": "socal-culture",
+      "title": "Hawaiian Shirt",
+      "alt": "Editorial gouache illustration of a short-sleeved terracotta Hawaiian shirt displayed upright and fully visible, with an open camp collar and a pattern of dark green tropical leaves.",
+      "path": "images/articles/spot/lib-socal-hawaiian-shirt.png",
+      "tags": [
+        "socal",
+        "hawaiian",
+        "shirt"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-chest-freezer",
+      "slug": "chest-freezer",
+      "category": "grow-cultivation",
+      "title": "Chest Freezer",
+      "alt": "Editorial gouache illustration of a closed horizontal chest freezer with a muted teal metal body, a dark brown lid handle and short feet.",
+      "path": "images/articles/spot/lib-grow-chest-freezer.png",
+      "tags": [
+        "grow",
+        "chest",
+        "freezer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-press-camera",
+      "slug": "press-camera",
+      "category": "policy-law",
+      "title": "Vintage Press Camera",
+      "alt": "Editorial gouache illustration of a vintage folding bellows press camera with a brown leather body, dark accordion bellows, a brass lens and a large round silver flash reflector attached to its side.",
+      "path": "images/articles/spot/lib-policy-press-camera.png",
+      "tags": [
+        "policy",
+        "press",
+        "camera"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-leydan-jar",
+      "slug": "leydan-jar",
+      "category": "science-lab",
+      "title": "Leyden Jar",
+      "alt": "Editorial gouache illustration of an antique Leyden jar, a dark green glass jar wrapped on its lower half with brass foil, with a wooden stopper and a brass rod ending in a round brass knob.",
+      "path": "images/articles/spot/lib-science-leydan-jar.png",
+      "tags": [
+        "science",
+        "leydan",
+        "jar"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-cargo-ship",
+      "slug": "cargo-ship",
+      "category": "business-retail",
+      "title": "Container Cargo Ship",
+      "alt": "Editorial gouache illustration of a large container cargo ship with a dark red lower hull and dark green upper hull, stacks of ochre, terracotta and olive shipping containers, and a brown bridge tower at the rear.",
+      "path": "images/articles/spot/lib-business-cargo-ship.png",
+      "tags": [
+        "business",
+        "cargo",
+        "ship"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-roasted-turkey-leg",
+      "slug": "roasted-turkey-leg",
+      "category": "munchies-food",
+      "title": "Roasted Turkey Leg",
+      "alt": "Editorial gouache illustration of a single roasted turkey leg with glossy golden-brown crispy skin and a clean protruding bone, resting on a small dark green ceramic plate.",
+      "path": "images/articles/spot/lib-munchies-roasted-turkey-leg.png",
+      "tags": [
+        "munchies",
+        "roasted",
+        "turkey",
+        "leg"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-jigsaw-puzzle",
+      "slug": "jigsaw-puzzle",
+      "category": "pop-culture-gaming",
+      "title": "Jigsaw Puzzle",
+      "alt": "Editorial gouache illustration of a partially completed jigsaw puzzle depicting a dark green pine forest and ochre mountains, with several loose thick interlocking pieces along one edge.",
+      "path": "images/articles/spot/lib-pop-jigsaw-puzzle.png",
+      "tags": [
+        "pop",
+        "jigsaw",
+        "puzzle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-leather-beanbag-chair",
+      "slug": "leather-beanbag-chair",
+      "category": "gear-accessories",
+      "title": "Leather Beanbag Chair",
+      "alt": "Editorial gouache illustration of a large slouchy cognac-brown leather beanbag chair with visible stitched panels and soft natural folds.",
+      "path": "images/articles/spot/lib-gear-leather-beanbag-chair.png",
+      "tags": [
+        "gear",
+        "leather",
+        "beanbag",
+        "chair"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
