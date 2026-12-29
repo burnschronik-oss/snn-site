@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 820,
+  "count": 836,
   "categories": {
-    "socal-culture": 103,
-    "grow-cultivation": 102,
-    "policy-law": 103,
-    "science-lab": 103,
-    "business-retail": 102,
-    "munchies-food": 102,
-    "pop-culture-gaming": 103,
-    "gear-accessories": 102
+    "socal-culture": 105,
+    "grow-cultivation": 104,
+    "policy-law": 105,
+    "science-lab": 105,
+    "business-retail": 104,
+    "munchies-food": 104,
+    "pop-culture-gaming": 105,
+    "gear-accessories": 104
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -12750,6 +12750,248 @@
         "socal",
         "brass",
         "trumpet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-wheat-sheaf",
+      "slug": "wheat-sheaf",
+      "category": "grow-cultivation",
+      "title": "Wheat Sheaf",
+      "alt": "Editorial gouache illustration of a sheaf of wheat.",
+      "path": "images/articles/spot/lib-grow-wheat-sheaf.png",
+      "tags": [
+        "grow",
+        "wheat",
+        "sheaf"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-satellite-truck",
+      "slug": "satellite-truck",
+      "category": "policy-law",
+      "title": "News Satellite Truck",
+      "alt": "Editorial gouache illustration of a television news satellite broadcast truck with a dish antenna on its roof.",
+      "path": "images/articles/spot/lib-policy-satellite-truck.png",
+      "tags": [
+        "policy",
+        "news",
+        "van"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-barometer",
+      "slug": "barometer",
+      "category": "science-lab",
+      "title": "Barometer",
+      "alt": "Editorial gouache illustration of a barometer with blank dial.",
+      "path": "images/articles/spot/lib-science-barometer.png",
+      "tags": [
+        "science",
+        "barometer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-server",
+      "slug": "server",
+      "category": "business-retail",
+      "title": "Server",
+      "alt": "Editorial gouache illustration of a server unit.",
+      "path": "images/articles/spot/lib-business-server.png",
+      "tags": [
+        "business",
+        "server"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-ravioli",
+      "slug": "ravioli",
+      "category": "munchies-food",
+      "title": "Ravioli",
+      "alt": "Editorial gouache illustration of ravioli.",
+      "path": "images/articles/spot/lib-munchies-ravioli.png",
+      "tags": [
+        "munchies",
+        "ravioli"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-banjo",
+      "slug": "banjo",
+      "category": "pop-culture-gaming",
+      "title": "Banjo",
+      "alt": "Editorial gouache illustration of a banjo.",
+      "path": "images/articles/spot/lib-pop-banjo.png",
+      "tags": [
+        "pop",
+        "banjo"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-folding-wooden-lap-tray",
+      "slug": "folding-wooden-lap-tray",
+      "category": "gear-accessories",
+      "title": "Folding Wooden Lap Tray",
+      "alt": "Editorial gouache illustration of a folding wooden bed tray with raised edges, cutout side handles and four short legs.",
+      "path": "images/articles/spot/lib-gear-folding-wooden-lap-tray.png",
+      "tags": [
+        "gear",
+        "folding",
+        "wooden",
+        "lap",
+        "tray"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-hot-rod",
+      "slug": "hot-rod",
+      "category": "socal-culture",
+      "title": "Vintage Hot Rod",
+      "alt": "Editorial gouache illustration of a vintage hot rod coupe, no badges or plates.",
+      "path": "images/articles/spot/lib-socal-hot-rod.png",
+      "tags": [
+        "socal",
+        "vintage",
+        "hot",
+        "rod"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-sunflower",
+      "slug": "sunflower",
+      "category": "grow-cultivation",
+      "title": "Sunflower",
+      "alt": "Editorial gouache illustration of a sunflower.",
+      "path": "images/articles/spot/lib-grow-sunflower.png",
+      "tags": [
+        "grow",
+        "sunflower"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-wooden-marching-drum",
+      "slug": "wooden-marching-drum",
+      "category": "policy-law",
+      "title": "Wooden Marching Drum",
+      "alt": "Editorial gouache illustration of a wooden marching drum with rope tensioning and a shoulder strap.",
+      "path": "images/articles/spot/lib-policy-wooden-marching-drum.png",
+      "tags": [
+        "policy",
+        "wooden",
+        "marching",
+        "drum"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-laminar-flow-hood",
+      "slug": "laminar-flow-hood",
+      "category": "science-lab",
+      "title": "Laminar Flow Hood",
+      "alt": "Editorial gouache illustration of a laminar flow hood.",
+      "path": "images/articles/spot/lib-science-laminar-flow-hood.png",
+      "tags": [
+        "science",
+        "laminar",
+        "flow",
+        "hood"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-wallet",
+      "slug": "wallet",
+      "category": "business-retail",
+      "title": "Leather Wallet",
+      "alt": "Editorial gouache illustration of a leather wallet.",
+      "path": "images/articles/spot/lib-business-wallet.png",
+      "tags": [
+        "business",
+        "leather",
+        "wallet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-roast-chicken",
+      "slug": "roast-chicken",
+      "category": "munchies-food",
+      "title": "Roast Chicken",
+      "alt": "Editorial gouache illustration of a roast chicken.",
+      "path": "images/articles/spot/lib-munchies-roast-chicken.png",
+      "tags": [
+        "munchies",
+        "roast",
+        "chicken"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-movie-camera",
+      "slug": "movie-camera",
+      "category": "pop-culture-gaming",
+      "title": "Movie Camera",
+      "alt": "Editorial gouache illustration of a movie camera.",
+      "path": "images/articles/spot/lib-pop-movie-camera.png",
+      "tags": [
+        "pop",
+        "movie",
+        "camera"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-front-accessory-cabinet",
+      "slug": "glass-front-accessory-cabinet",
+      "category": "gear-accessories",
+      "title": "Glass-Front Accessory Cabinet",
+      "alt": "Editorial gouache illustration of a tall narrow walnut display cabinet with an arched glass door and three empty interior shelves.",
+      "path": "images/articles/spot/lib-gear-glass-front-accessory-cabinet.png",
+      "tags": [
+        "gear",
+        "glass",
+        "front",
+        "accessory",
+        "cabinet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-skateboard-ramp",
+      "slug": "skateboard-ramp",
+      "category": "socal-culture",
+      "title": "Skate Ramp",
+      "alt": "Editorial gouache illustration of a wooden quarter-pipe skate ramp.",
+      "path": "images/articles/spot/lib-socal-skateboard-ramp.png",
+      "tags": [
+        "socal",
+        "skate",
+        "ramp"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
