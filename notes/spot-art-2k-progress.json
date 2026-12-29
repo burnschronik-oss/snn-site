@@ -2,7 +2,7 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 632,
+  "libraryCount": 648,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done.",
   "imageLimit": "Batch 5 is in progress; each run is limited to 24 image-generation calls.",
@@ -169,9 +169,14 @@
         "lib-policy-mobile-archive-shelves",
         "lib-policy-courtroom-chair",
         "lib-policy-fountain-pen-ink",
-        "lib-policy-ballot-transport-cart"
+        "lib-policy-ballot-transport-cart",
+        "lib-policy-courthouse-door",
+        "lib-policy-sealing-wax",
+        "lib-policy-wooden-card-catalog",
+        "lib-policy-jury-assembly-bench",
+        "lib-policy-diplomatic-armchairs"
       ],
-      "doneCount": 47,
+      "doneCount": 52,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -221,9 +226,13 @@
         "lib-science-vortex-mixer",
         "lib-science-magnetic-stirrer",
         "lib-science-heating-mantle",
-        "lib-science-water-bath"
+        "lib-science-water-bath",
+        "lib-science-incubator",
+        "lib-science-autoclave",
+        "lib-science-fume-hood",
+        "lib-science-glove-box"
       ],
-      "doneCount": 45,
+      "doneCount": 49,
       "nextIndex": 42,
       "nextId": "lib-science-hplc-vial"
     },
@@ -275,9 +284,14 @@
         "lib-business-price-gun",
         "lib-business-retail-shelf-divider",
         "lib-business-inflatable-advertising-balloon",
-        "lib-business-countertop-change-machine"
+        "lib-business-countertop-change-machine",
+        "lib-business-box-cutter",
+        "lib-business-loyalty-hole-punch",
+        "lib-business-gift-basket-with-bow",
+        "lib-business-label-maker",
+        "lib-business-bubble-wrap"
       ],
-      "doneCount": 47,
+      "doneCount": 52,
       "nextIndex": 44,
       "nextId": "lib-business-retail-tag-attacher"
     },
@@ -382,9 +396,11 @@
         "lib-pop-darkroom-enlarger",
         "lib-pop-light-meter-photo",
         "lib-pop-lens-camera",
-        "lib-pop-tripod-camera"
+        "lib-pop-tripod-camera",
+        "lib-pop-ring-light",
+        "lib-pop-boom-microphone"
       ],
-      "doneCount": 45,
+      "doneCount": 47,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -440,7 +456,7 @@
       "nextId": "lib-gear-bong-beaker-color"
     }
   },
-  "doneTotal": 376,
+  "doneTotal": 392,
   "nextRoundRobin": [
     "lib-socal-fire-pit-chairs",
     "lib-grow-ceramic-planter",

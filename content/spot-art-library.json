@@ -2,15 +2,15 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 632,
+  "count": 648,
   "categories": {
     "socal-culture": 83,
     "grow-cultivation": 81,
-    "policy-law": 79,
-    "science-lab": 77,
-    "business-retail": 79,
+    "policy-law": 84,
+    "science-lab": 81,
+    "business-retail": 84,
     "munchies-food": 80,
-    "pop-culture-gaming": 77,
+    "pop-culture-gaming": 79,
     "gear-accessories": 76
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
@@ -9881,6 +9881,251 @@
         "socal",
         "lawn",
         "flamingo"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-courthouse-door",
+      "slug": "courthouse-door",
+      "category": "policy-law",
+      "title": "Courthouse Door",
+      "alt": "Editorial gouache illustration of a heavy courthouse door.",
+      "path": "images/articles/spot/lib-policy-courthouse-door.png",
+      "tags": [
+        "policy",
+        "courthouse",
+        "door"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-box-cutter",
+      "slug": "box-cutter",
+      "category": "business-retail",
+      "title": "Box Cutter",
+      "alt": "Editorial gouache illustration of a box cutter.",
+      "path": "images/articles/spot/lib-business-box-cutter.png",
+      "tags": [
+        "business",
+        "box",
+        "cutter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-sealing-wax",
+      "slug": "sealing-wax",
+      "category": "policy-law",
+      "title": "Sealing Wax Sticks",
+      "alt": "Editorial gouache illustration of sealing wax sticks.",
+      "path": "images/articles/spot/lib-policy-sealing-wax.png",
+      "tags": [
+        "policy",
+        "sealing",
+        "wax",
+        "sticks"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-wooden-card-catalog",
+      "slug": "wooden-card-catalog",
+      "category": "policy-law",
+      "title": "Wooden Card Catalog",
+      "alt": "Editorial gouache illustration of an antique wooden catalog cabinet with many small drawers and brass pulls.",
+      "path": "images/articles/spot/lib-policy-wooden-card-catalog.png",
+      "tags": [
+        "policy",
+        "wooden",
+        "card",
+        "catalog"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-jury-assembly-bench",
+      "slug": "jury-assembly-bench",
+      "category": "policy-law",
+      "title": "Jury Assembly Bench",
+      "alt": "Editorial gouache illustration of a long wooden courtroom gallery bench with curved armrests.",
+      "path": "images/articles/spot/lib-policy-jury-assembly-bench.png",
+      "tags": [
+        "policy",
+        "jury",
+        "assembly",
+        "bench"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-diplomatic-armchairs",
+      "slug": "diplomatic-armchairs",
+      "category": "policy-law",
+      "title": "Diplomatic Armchairs",
+      "alt": "Editorial gouache illustration of two facing diplomatic armchairs with ornate carved frames and burgundy upholstery.",
+      "path": "images/articles/spot/lib-policy-diplomatic-armchairs.png",
+      "tags": [
+        "policy",
+        "diplomatic",
+        "armchairs"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-incubator",
+      "slug": "incubator",
+      "category": "science-lab",
+      "title": "Laboratory Incubator",
+      "alt": "Editorial gouache illustration of a laboratory incubator.",
+      "path": "images/articles/spot/lib-science-incubator.png",
+      "tags": [
+        "science",
+        "laboratory",
+        "incubator"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-autoclave",
+      "slug": "autoclave",
+      "category": "science-lab",
+      "title": "Autoclave",
+      "alt": "Editorial gouache illustration of a laboratory autoclave.",
+      "path": "images/articles/spot/lib-science-autoclave.png",
+      "tags": [
+        "science",
+        "autoclave"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-fume-hood",
+      "slug": "fume-hood",
+      "category": "science-lab",
+      "title": "Fume Hood",
+      "alt": "Editorial gouache illustration of a laboratory fume hood.",
+      "path": "images/articles/spot/lib-science-fume-hood.png",
+      "tags": [
+        "science",
+        "fume",
+        "hood"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-glove-box",
+      "slug": "glove-box",
+      "category": "science-lab",
+      "title": "Laboratory Glove Box",
+      "alt": "Editorial gouache illustration of a laboratory glove box.",
+      "path": "images/articles/spot/lib-science-glove-box.png",
+      "tags": [
+        "science",
+        "laboratory",
+        "glove",
+        "box"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-loyalty-hole-punch",
+      "slug": "loyalty-hole-punch",
+      "category": "business-retail",
+      "title": "Loyalty Hole Punch",
+      "alt": "Editorial gouache illustration of a handheld loyalty hole punch with a metal body, no logos.",
+      "path": "images/articles/spot/lib-business-loyalty-hole-punch.png",
+      "tags": [
+        "business",
+        "loyalty",
+        "hole",
+        "punch"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-gift-basket-with-bow",
+      "slug": "gift-basket-with-bow",
+      "category": "business-retail",
+      "title": "Gift Basket with Bow",
+      "alt": "Editorial gouache illustration of a wicker gift basket filled with wrapped treats and a large bow.",
+      "path": "images/articles/spot/lib-business-gift-basket-with-bow.png",
+      "tags": [
+        "business",
+        "gift",
+        "basket",
+        "bow"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-label-maker",
+      "slug": "label-maker",
+      "category": "business-retail",
+      "title": "Label Maker",
+      "alt": "Editorial gouache illustration of a handheld label maker with blank keys.",
+      "path": "images/articles/spot/lib-business-label-maker.png",
+      "tags": [
+        "business",
+        "label",
+        "maker"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-bubble-wrap",
+      "slug": "bubble-wrap",
+      "category": "business-retail",
+      "title": "Bubble Wrap",
+      "alt": "Editorial gouache illustration of a roll of bubble wrap.",
+      "path": "images/articles/spot/lib-business-bubble-wrap.png",
+      "tags": [
+        "business",
+        "bubble",
+        "wrap"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-ring-light",
+      "slug": "ring-light",
+      "category": "pop-culture-gaming",
+      "title": "Ring Light",
+      "alt": "Editorial gouache illustration of a ring light.",
+      "path": "images/articles/spot/lib-pop-ring-light.png",
+      "tags": [
+        "pop",
+        "ring",
+        "light"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-boom-microphone",
+      "slug": "boom-microphone",
+      "category": "pop-culture-gaming",
+      "title": "Boom Microphone",
+      "alt": "Editorial gouache illustration of a boom microphone.",
+      "path": "images/articles/spot/lib-pop-boom-microphone.png",
+      "tags": [
+        "pop",
+        "boom",
+        "microphone"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
