@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1494,
+  "count": 1510,
   "categories": {
-    "socal-culture": 187,
-    "grow-cultivation": 187,
-    "policy-law": 187,
-    "science-lab": 187,
-    "business-retail": 187,
-    "munchies-food": 186,
-    "pop-culture-gaming": 186,
-    "gear-accessories": 187
+    "socal-culture": 189,
+    "grow-cultivation": 189,
+    "policy-law": 189,
+    "science-lab": 189,
+    "business-retail": 189,
+    "munchies-food": 188,
+    "pop-culture-gaming": 188,
+    "gear-accessories": 189
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -23029,6 +23029,246 @@
         "business",
         "cargo",
         "airship"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-cooked-crab",
+      "slug": "cooked-crab",
+      "category": "munchies-food",
+      "title": "Steamed Crab",
+      "alt": "Editorial gouache illustration of a whole cooked orange red crab with a broad shell, two large claws and folded legs, served on a dark brown ceramic platter.",
+      "path": "images/articles/spot/lib-munchies-cooked-crab.png",
+      "tags": [
+        "munchies",
+        "cooked",
+        "crab"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-lacrosse-stick-helmet",
+      "slug": "lacrosse-stick-helmet",
+      "category": "pop-culture-gaming",
+      "title": "Lacrosse Stick and Helmet",
+      "alt": "Editorial gouache illustration of a wooden lacrosse stick resting diagonally against an olive green lacrosse helmet with a dark protective face cage.",
+      "path": "images/articles/spot/lib-pop-lacrosse-stick-helmet.png",
+      "tags": [
+        "pop",
+        "lacrosse",
+        "stick",
+        "helmet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-open-umbrella",
+      "slug": "open-umbrella",
+      "category": "gear-accessories",
+      "title": "Open Umbrella",
+      "alt": "Editorial gouache illustration of an open umbrella with a deep burgundy fabric canopy, dark wooden ribs and a curved walnut handle.",
+      "path": "images/articles/spot/lib-gear-open-umbrella.png",
+      "tags": [
+        "gear",
+        "open",
+        "umbrella"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-fig-branch",
+      "slug": "fig-branch",
+      "category": "socal-culture",
+      "title": "Fig Branch",
+      "alt": "Editorial gouache illustration of a woody fig branch with broad lobed green leaves, several deep purple figs and one fig cut open to show its red seeded interior.",
+      "path": "images/articles/spot/lib-socal-fig-branch.png",
+      "tags": [
+        "socal",
+        "fig",
+        "branch"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-fruit-picker-pole",
+      "slug": "fruit-picker-pole",
+      "category": "grow-cultivation",
+      "title": "Fruit Picker Pole",
+      "alt": "Editorial gouache illustration of a long wooden fruit picking pole ending in a wire basket lined with olive green fabric and holding one red apple.",
+      "path": "images/articles/spot/lib-grow-fruit-picker-pole.png",
+      "tags": [
+        "grow",
+        "fruit",
+        "picker",
+        "pole"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-wheelchair",
+      "slug": "wheelchair",
+      "category": "policy-law",
+      "title": "Wheelchair",
+      "alt": "Editorial gouache illustration of a manual wheelchair with dark olive seat upholstery, two large spoked rear wheels with hand rims and small front caster wheels.",
+      "path": "images/articles/spot/lib-policy-wheelchair.png",
+      "tags": [
+        "policy",
+        "wheelchair"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-butterfly-chrysalis",
+      "slug": "butterfly-chrysalis",
+      "category": "science-lab",
+      "title": "Butterfly Chrysalis",
+      "alt": "Editorial gouache illustration of a green and golden brown butterfly chrysalis hanging from a short curved brown twig with two olive green leaves.",
+      "path": "images/articles/spot/lib-science-butterfly-chrysalis.png",
+      "tags": [
+        "science",
+        "butterfly",
+        "chrysalis"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-industrial-robotic-arm",
+      "slug": "industrial-robotic-arm",
+      "category": "business-retail",
+      "title": "Industrial Robotic Arm",
+      "alt": "Editorial gouache illustration of an industrial robotic arm painted muted burnt orange, with several articulated joints and a two finger metal gripper, mounted on a dark steel base.",
+      "path": "images/articles/spot/lib-business-industrial-robotic-arm.png",
+      "tags": [
+        "business",
+        "industrial",
+        "robotic",
+        "arm"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-dosa",
+      "slug": "dosa",
+      "category": "munchies-food",
+      "title": "Masala Dosa",
+      "alt": "Editorial gouache illustration of a long thin golden brown crispy dosa rolled into a tapered cylinder, with yellow potato filling visible at one end and a small bowl of dark green chutney.",
+      "path": "images/articles/spot/lib-munchies-dosa.png",
+      "tags": [
+        "munchies",
+        "dosa"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-wooden-sled",
+      "slug": "wooden-sled",
+      "category": "pop-culture-gaming",
+      "title": "Wooden Sled",
+      "alt": "Editorial gouache illustration of a classic wooden sled with reddish brown slats, curved dark green steel runners and a short loop of brown rope.",
+      "path": "images/articles/spot/lib-pop-wooden-sled.png",
+      "tags": [
+        "pop",
+        "wooden",
+        "sled"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-ceramic-beer-stein",
+      "slug": "ceramic-beer-stein",
+      "category": "gear-accessories",
+      "title": "Ceramic Beer Stein",
+      "alt": "Editorial gouache illustration of a tall brown stoneware beer mug with carved relief ridges, a thick handle and a hinged pewter lid.",
+      "path": "images/articles/spot/lib-gear-ceramic-beer-stein.png",
+      "tags": [
+        "gear",
+        "ceramic",
+        "beer",
+        "stein"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-seahorse",
+      "slug": "seahorse",
+      "category": "socal-culture",
+      "title": "Seahorse",
+      "alt": "Editorial gouache illustration of a realistic golden brown seahorse standing upright, with a ridged body, a long tubular snout, small fins and a tightly curled tail.",
+      "path": "images/articles/spot/lib-socal-seahorse.png",
+      "tags": [
+        "socal",
+        "seahorse"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-sheep",
+      "slug": "sheep",
+      "category": "grow-cultivation",
+      "title": "Woolly Sheep",
+      "alt": "Editorial gouache illustration of a realistic standing sheep with a thick coat of warm tan wool, a dark brown face and dark brown legs.",
+      "path": "images/articles/spot/lib-grow-sheep.png",
+      "tags": [
+        "grow",
+        "sheep"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-triumphal-arch",
+      "slug": "triumphal-arch",
+      "category": "policy-law",
+      "title": "Triumphal Arch",
+      "alt": "Editorial gouache illustration of a monumental triumphal arch built of warm sandstone, with one tall central arched opening and simple molded cornices.",
+      "path": "images/articles/spot/lib-policy-triumphal-arch.png",
+      "tags": [
+        "policy",
+        "triumphal",
+        "arch"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-cloud-chamber",
+      "slug": "cloud-chamber",
+      "category": "science-lab",
+      "title": "Cloud Chamber",
+      "alt": "Editorial gouache illustration of a laboratory cloud chamber with a wide cylindrical glass vessel, a dark interior showing several fine pale particle trails and a heavy brass base.",
+      "path": "images/articles/spot/lib-science-cloud-chamber.png",
+      "tags": [
+        "science",
+        "cloud",
+        "chamber"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-commercial-dishwasher",
+      "slug": "commercial-dishwasher",
+      "category": "business-retail",
+      "title": "Commercial Dishwasher",
+      "alt": "Editorial gouache illustration of a commercial stainless steel dishwasher with its rectangular hood raised, revealing a rack of dark green plates and brown ceramic cups.",
+      "path": "images/articles/spot/lib-business-commercial-dishwasher.png",
+      "tags": [
+        "business",
+        "commercial",
+        "dishwasher"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

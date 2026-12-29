@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1494,
+  "libraryCount": 1510,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch14Deferred for continuing after batch 14.",
-  "imageLimit": "Batch 14 in progress after 16 image-generation calls and added 64 pieces, library now 1494. Generate without reference images.",
+  "imageLimit": "Batch 14 in progress after 20 image-generation calls and added 80 pieces, library now 1510. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -163,9 +163,11 @@
         "lib-socal-california-condor",
         "lib-socal-honeybee",
         "lib-socal-windsurfing-rig",
-        "lib-socal-midcentury-swimming-pool"
+        "lib-socal-midcentury-swimming-pool",
+        "lib-socal-fig-branch",
+        "lib-socal-seahorse"
       ],
-      "doneCount": 155,
+      "doneCount": 157,
       "nextIndex": 49,
       "nextId": "lib-socal-fire-pit-chairs"
     },
@@ -325,9 +327,11 @@
         "lib-grow-eggplant",
         "lib-grow-cabbage",
         "lib-grow-broadfork",
-        "lib-grow-staghorn-fern"
+        "lib-grow-staghorn-fern",
+        "lib-grow-fruit-picker-pole",
+        "lib-grow-sheep"
       ],
-      "doneCount": 155,
+      "doneCount": 157,
       "nextIndex": 79,
       "nextId": "lib-grow-watering-can-plastic"
     },
@@ -487,9 +491,11 @@
         "lib-policy-municipal-fireboat",
         "lib-policy-village-stone-well",
         "lib-policy-railway-station",
-        "lib-policy-aerial-cable-car"
+        "lib-policy-aerial-cable-car",
+        "lib-policy-wheelchair",
+        "lib-policy-triumphal-arch"
       ],
-      "doneCount": 155,
+      "doneCount": 157,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -649,9 +655,11 @@
         "lib-science-tardigrade-model",
         "lib-science-bismuth-crystal",
         "lib-science-periscope",
-        "lib-science-observatory"
+        "lib-science-observatory",
+        "lib-science-butterfly-chrysalis",
+        "lib-science-cloud-chamber"
       ],
-      "doneCount": 155,
+      "doneCount": 157,
       "nextIndex": 71,
       "nextId": "lib-science-astrolabe"
     },
@@ -811,9 +819,11 @@
         "lib-business-scissor-lift",
         "lib-business-commercial-coffee-roaster",
         "lib-business-circular-table-saw",
-        "lib-business-cargo-airship"
+        "lib-business-cargo-airship",
+        "lib-business-industrial-robotic-arm",
+        "lib-business-commercial-dishwasher"
       ],
-      "doneCount": 155,
+      "doneCount": 157,
       "nextIndex": 67,
       "nextId": "lib-business-invoice-spike-on-base"
     },
@@ -972,9 +982,11 @@
         "lib-munchies-chocolate-souffle",
         "lib-munchies-crepes",
         "lib-munchies-pineapple",
-        "lib-munchies-grilled-lamb-chops"
+        "lib-munchies-grilled-lamb-chops",
+        "lib-munchies-cooked-crab",
+        "lib-munchies-dosa"
       ],
-      "doneCount": 154,
+      "doneCount": 156,
       "nextIndex": 43,
       "nextId": "lib-munchies-fried-chicken"
     },
@@ -1133,9 +1145,11 @@
         "lib-pop-hot-air-balloon",
         "lib-pop-circus-tent",
         "lib-pop-suit-of-armor",
-        "lib-pop-ballet-pointe-shoes"
+        "lib-pop-ballet-pointe-shoes",
+        "lib-pop-lacrosse-stick-helmet",
+        "lib-pop-wooden-sled"
       ],
-      "doneCount": 154,
+      "doneCount": 156,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -1295,14 +1309,16 @@
         "lib-gear-ceramic-soup-tureen",
         "lib-gear-tiered-serving-stand",
         "lib-gear-brass-ceiling-fan",
-        "lib-gear-rattan-laundry-hamper"
+        "lib-gear-rattan-laundry-hamper",
+        "lib-gear-open-umbrella",
+        "lib-gear-ceramic-beer-stein"
       ],
-      "doneCount": 155,
+      "doneCount": 157,
       "nextIndex": 87,
       "nextId": "lib-gear-doob-tube-plastic"
     }
   },
-  "doneTotal": 1238,
+  "doneTotal": 1254,
   "nextRoundRobin": [
     "lib-socal-fire-pit-chairs",
     "lib-grow-watering-can-plastic",
