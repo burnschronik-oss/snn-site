@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 992,
+  "count": 1007,
   "categories": {
-    "socal-culture": 124,
-    "grow-cultivation": 123,
-    "policy-law": 125,
-    "science-lab": 125,
-    "business-retail": 123,
-    "munchies-food": 124,
-    "pop-culture-gaming": 124,
-    "gear-accessories": 124
+    "socal-culture": 126,
+    "grow-cultivation": 125,
+    "policy-law": 127,
+    "science-lab": 126,
+    "business-retail": 125,
+    "munchies-food": 126,
+    "pop-culture-gaming": 126,
+    "gear-accessories": 126
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -15393,6 +15393,239 @@
         "science",
         "glass",
         "manifold"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-nasturtium",
+      "slug": "nasturtium",
+      "category": "grow-cultivation",
+      "title": "Nasturtium Flowers",
+      "alt": "Editorial gouache illustration of nasturtium flowers.",
+      "path": "images/articles/spot/lib-grow-nasturtium.png",
+      "tags": [
+        "grow",
+        "nasturtium",
+        "flowers"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-staff-locker-key-cabinet",
+      "slug": "staff-locker-key-cabinet",
+      "category": "business-retail",
+      "title": "Staff Locker Key Cabinet",
+      "alt": "Editorial gouache illustration of a small wall-mounted key cabinet with rows of hooks and keys.",
+      "path": "images/articles/spot/lib-business-staff-locker-key-cabinet.png",
+      "tags": [
+        "business",
+        "staff",
+        "locker",
+        "key",
+        "cabinet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-pocket-knife",
+      "slug": "pocket-knife",
+      "category": "socal-culture",
+      "title": "Folding Pocket Knife",
+      "alt": "Editorial gouache illustration of a folding pocket knife.",
+      "path": "images/articles/spot/lib-socal-pocket-knife.png",
+      "tags": [
+        "socal",
+        "folding",
+        "pocket",
+        "knife"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-pho-bowl",
+      "slug": "pho-bowl",
+      "category": "munchies-food",
+      "title": "Pho Bowl",
+      "alt": "Editorial gouache illustration of a bowl of pho.",
+      "path": "images/articles/spot/lib-munchies-pho-bowl.png",
+      "tags": [
+        "munchies",
+        "pho",
+        "bowl"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-softbox-light",
+      "slug": "softbox-light",
+      "category": "pop-culture-gaming",
+      "title": "Softbox Light",
+      "alt": "Editorial gouache illustration of a softbox studio light.",
+      "path": "images/articles/spot/lib-pop-softbox-light.png",
+      "tags": [
+        "pop",
+        "softbox",
+        "light"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-antique-travel-trunk",
+      "slug": "antique-travel-trunk",
+      "category": "gear-accessories",
+      "title": "Antique Travel Trunk",
+      "alt": "Editorial gouache illustration of a closed antique travel trunk with a domed dark green leather top, wooden slats, brass corner guards and brass latches.",
+      "path": "images/articles/spot/lib-gear-antique-travel-trunk.png",
+      "tags": [
+        "gear",
+        "antique",
+        "travel",
+        "trunk"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-courtroom-bar-rail",
+      "slug": "courtroom-bar-rail",
+      "category": "policy-law",
+      "title": "Courtroom Bar Rail",
+      "alt": "Editorial gouache illustration of a polished oak courtroom bar railing with a swinging gate.",
+      "path": "images/articles/spot/lib-policy-courtroom-bar-rail.png",
+      "tags": [
+        "policy",
+        "courtroom",
+        "bar",
+        "rail"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-ring-stand",
+      "slug": "ring-stand",
+      "category": "science-lab",
+      "title": "Ring Stand",
+      "alt": "Editorial gouache illustration of a ring stand with clamp.",
+      "path": "images/articles/spot/lib-science-ring-stand.png",
+      "tags": [
+        "science",
+        "ring",
+        "stand"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-basil-plant",
+      "slug": "basil-plant",
+      "category": "grow-cultivation",
+      "title": "Basil Plant",
+      "alt": "Editorial gouache illustration of a potted basil plant.",
+      "path": "images/articles/spot/lib-grow-basil-plant.png",
+      "tags": [
+        "grow",
+        "basil",
+        "plant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-leather-contract-portfolio",
+      "slug": "leather-contract-portfolio",
+      "category": "business-retail",
+      "title": "Leather Contract Portfolio",
+      "alt": "Editorial gouache illustration of a leather contract portfolio with a strap closure.",
+      "path": "images/articles/spot/lib-business-leather-contract-portfolio.png",
+      "tags": [
+        "business",
+        "leather",
+        "contract",
+        "portfolio"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-crab-trap",
+      "slug": "crab-trap",
+      "category": "socal-culture",
+      "title": "Crab Trap",
+      "alt": "Editorial gouache illustration of a wire crab trap.",
+      "path": "images/articles/spot/lib-socal-crab-trap.png",
+      "tags": [
+        "socal",
+        "crab",
+        "trap"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-curry-bowl",
+      "slug": "curry-bowl",
+      "category": "munchies-food",
+      "title": "Curry Bowl",
+      "alt": "Editorial gouache illustration of a bowl of curry with rice.",
+      "path": "images/articles/spot/lib-munchies-curry-bowl.png",
+      "tags": [
+        "munchies",
+        "curry",
+        "bowl"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-gaming-chair",
+      "slug": "gaming-chair",
+      "category": "pop-culture-gaming",
+      "title": "Gaming Chair",
+      "alt": "Editorial gouache illustration of a gaming chair.",
+      "path": "images/articles/spot/lib-pop-gaming-chair.png",
+      "tags": [
+        "pop",
+        "gaming",
+        "chair"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-fireplace-tool-set",
+      "slug": "fireplace-tool-set",
+      "category": "gear-accessories",
+      "title": "Fireplace Tool Set",
+      "alt": "Editorial gouache illustration of a freestanding antique brass fireplace tool stand with a round base holding a poker, tongs, shovel and brush.",
+      "path": "images/articles/spot/lib-gear-fireplace-tool-set.png",
+      "tags": [
+        "gear",
+        "fireplace",
+        "tool",
+        "set"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-safe-deposit-box",
+      "slug": "safe-deposit-box",
+      "category": "policy-law",
+      "title": "Safe Deposit Box",
+      "alt": "Editorial gouache illustration of a safe deposit box.",
+      "path": "images/articles/spot/lib-policy-safe-deposit-box.png",
+      "tags": [
+        "policy",
+        "safe",
+        "deposit",
+        "box"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
