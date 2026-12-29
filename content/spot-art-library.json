@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1306,
+  "count": 1322,
   "categories": {
-    "socal-culture": 163,
-    "grow-cultivation": 163,
-    "policy-law": 163,
-    "science-lab": 163,
-    "business-retail": 164,
-    "munchies-food": 163,
-    "pop-culture-gaming": 164,
-    "gear-accessories": 163
+    "socal-culture": 166,
+    "grow-cultivation": 165,
+    "policy-law": 165,
+    "science-lab": 165,
+    "business-retail": 166,
+    "munchies-food": 165,
+    "pop-culture-gaming": 165,
+    "gear-accessories": 165
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -20177,6 +20177,248 @@
         "key",
         "cutting",
         "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-straw-fedora",
+      "slug": "straw-fedora",
+      "category": "socal-culture",
+      "title": "Straw Fedora",
+      "alt": "Editorial gouache illustration of a woven tan straw Panama hat with a pinched crown, a moderately wide curved brim and a dark brown ribbon band.",
+      "path": "images/articles/spot/lib-socal-straw-fedora.png",
+      "tags": [
+        "socal",
+        "straw",
+        "fedora"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-stone-aqueduct",
+      "slug": "stone-aqueduct",
+      "category": "policy-law",
+      "title": "Stone Aqueduct",
+      "alt": "Editorial gouache illustration of a short section of an ancient stone aqueduct with two tiers of rounded arches, built from warm tan and brown masonry.",
+      "path": "images/articles/spot/lib-policy-stone-aqueduct.png",
+      "tags": [
+        "policy",
+        "stone",
+        "aqueduct"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-mushroom-cluster",
+      "slug": "mushroom-cluster",
+      "category": "grow-cultivation",
+      "title": "Garden Mushrooms",
+      "alt": "Editorial gouache illustration of a cluster of realistic brown porcini and golden chanterelle mushrooms growing from a compact mound of dark moss and soil.",
+      "path": "images/articles/spot/lib-grow-mushroom-cluster.png",
+      "tags": [
+        "grow",
+        "mushroom",
+        "cluster"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-baklava",
+      "slug": "baklava",
+      "category": "munchies-food",
+      "title": "Baklava",
+      "alt": "Editorial gouache illustration of a small cluster of diamond-shaped baklava pastries with many thin golden layers of flaky pastry and chopped green pistachios, on a brass-colored dish.",
+      "path": "images/articles/spot/lib-munchies-baklava.png",
+      "tags": [
+        "munchies",
+        "baklava"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-wine-rack",
+      "slug": "wine-rack",
+      "category": "gear-accessories",
+      "title": "Wooden Wine Rack",
+      "alt": "Editorial gouache illustration of a standing diamond-pattern walnut wine rack holding several dark green and brown unlabeled wine bottles horizontally.",
+      "path": "images/articles/spot/lib-gear-wine-rack.png",
+      "tags": [
+        "gear",
+        "wine",
+        "rack"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-foucault-pendulum",
+      "slug": "foucault-pendulum",
+      "category": "science-lab",
+      "title": "Laboratory Pendulum",
+      "alt": "Editorial gouache illustration of a physics pendulum apparatus with a tall dark wooden arched frame, a wide base and a heavy brass bob suspended from a thin cord over a curved wooden backing.",
+      "path": "images/articles/spot/lib-science-foucault-pendulum.png",
+      "tags": [
+        "science",
+        "foucault",
+        "pendulum"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-shoe-shine-stand",
+      "slug": "shoe-shine-stand",
+      "category": "business-retail",
+      "title": "Shoe Shine Stand",
+      "alt": "Editorial gouache illustration of a traditional wooden shoe shine stand with an raised burgundy leather seat, steps leading up to a platform and two brass footrests.",
+      "path": "images/articles/spot/lib-business-shoe-shine-stand.png",
+      "tags": [
+        "business",
+        "shoe",
+        "shine",
+        "stand"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-farmers-market-stall",
+      "slug": "farmers-market-stall",
+      "category": "socal-culture",
+      "title": "Farmers Market Stall",
+      "alt": "Editorial gouache illustration of a rustic wooden farmers market stall with a striped terracotta and olive canopy and tiered wooden bins filled with oranges and leafy greens.",
+      "path": "images/articles/spot/lib-socal-farmers-market-stall.png",
+      "tags": [
+        "socal",
+        "farmers",
+        "market",
+        "stall"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-wooden-irrigation-waterwheel",
+      "slug": "wooden-irrigation-waterwheel",
+      "category": "grow-cultivation",
+      "title": "Wooden Irrigation Waterwheel",
+      "alt": "Editorial gouache illustration of a rustic wooden irrigation waterwheel with broad paddles around its rim, a central axle and a sturdy timber support frame on stone footings.",
+      "path": "images/articles/spot/lib-grow-wooden-irrigation-waterwheel.png",
+      "tags": [
+        "grow",
+        "wooden",
+        "irrigation",
+        "waterwheel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-smores",
+      "slug": "smores",
+      "category": "munchies-food",
+      "title": "Smores",
+      "alt": "Editorial gouache illustration of a single tall s'more made of two square golden graham crackers enclosing a toasted marshmallow and a thick layer of melted dark chocolate.",
+      "path": "images/articles/spot/lib-munchies-smores.png",
+      "tags": [
+        "munchies",
+        "smores"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-canopy-daybed",
+      "slug": "canopy-daybed",
+      "category": "gear-accessories",
+      "title": "Canopy Daybed",
+      "alt": "Editorial gouache illustration of a four-poster wooden daybed with tall carved walnut posts, a burgundy and olive fabric canopy, and deep burgundy cushions on a low mattress.",
+      "path": "images/articles/spot/lib-gear-canopy-daybed.png",
+      "tags": [
+        "gear",
+        "canopy",
+        "daybed"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-curling-stone",
+      "slug": "curling-stone",
+      "category": "pop-culture-gaming",
+      "title": "Curling Stone",
+      "alt": "Editorial gouache illustration of a granite curling stone with a rounded gray-brown body and a curved terracotta handle attached to its top.",
+      "path": "images/articles/spot/lib-pop-curling-stone.png",
+      "tags": [
+        "pop",
+        "curling",
+        "stone"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-tuning-fork",
+      "slug": "tuning-fork",
+      "category": "science-lab",
+      "title": "Resonating Tuning Fork",
+      "alt": "Editorial gouache illustration of a large antique brass two-pronged tuning fork mounted upright on a rectangular hollow walnut resonance box.",
+      "path": "images/articles/spot/lib-science-tuning-fork.png",
+      "tags": [
+        "science",
+        "tuning",
+        "fork"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-janitor-cart",
+      "slug": "janitor-cart",
+      "category": "business-retail",
+      "title": "Janitorial Cleaning Cart",
+      "alt": "Editorial gouache illustration of a commercial janitorial cleaning cart with dark green shelves, a hanging canvas waste bag, a side bucket, a mop standing upright and four wheels.",
+      "path": "images/articles/spot/lib-business-janitor-cart.png",
+      "tags": [
+        "business",
+        "janitor",
+        "cart"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-lowrider-bicycle",
+      "slug": "lowrider-bicycle",
+      "category": "socal-culture",
+      "title": "Lowrider Bicycle",
+      "alt": "Editorial gouache illustration of a distinctive lowrider bicycle with a long curved burgundy frame, very tall twisted brass handlebars, a long banana saddle and spoked wheels.",
+      "path": "images/articles/spot/lib-socal-lowrider-bicycle.png",
+      "tags": [
+        "socal",
+        "lowrider",
+        "bicycle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-public-hand-pump",
+      "slug": "public-hand-pump",
+      "category": "policy-law",
+      "title": "Village Hand Water Pump",
+      "alt": "Editorial gouache illustration of an antique cast iron village hand water pump painted dark green, with a long curved operating lever, a projecting spout and a round stone base.",
+      "path": "images/articles/spot/lib-policy-public-hand-pump.png",
+      "tags": [
+        "policy",
+        "public",
+        "hand",
+        "pump"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
