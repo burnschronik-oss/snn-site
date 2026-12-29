@@ -1,17 +1,17 @@
 {
   "version": 1,
   "updatedAt": "2026-12-29",
-  "targetCount": 256,
-  "count": 256,
+  "targetCount": 2048,
+  "count": 319,
   "categories": {
-    "socal-culture": 32,
-    "grow-cultivation": 32,
-    "policy-law": 32,
-    "science-lab": 32,
-    "business-retail": 32,
-    "munchies-food": 32,
-    "pop-culture-gaming": 32,
-    "gear-accessories": 32
+    "socal-culture": 40,
+    "grow-cultivation": 40,
+    "policy-law": 40,
+    "science-lab": 40,
+    "business-retail": 39,
+    "munchies-food": 40,
+    "pop-culture-gaming": 40,
+    "gear-accessories": 40
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -4107,6 +4107,972 @@
         "erig",
         "concentrates",
         "tech"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-beach-bonfire-ring",
+      "slug": "beach-bonfire-ring",
+      "category": "socal-culture",
+      "title": "Beach Bonfire Ring",
+      "alt": "Editorial gouache illustration of a weathered wooden beach bonfire ring filled with stacked driftwood logs.",
+      "path": "images/articles/spot/lib-socal-beach-bonfire-ring.png",
+      "tags": [
+        "socal",
+        "beach",
+        "bonfire",
+        "ring"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-pier-fishing-rod",
+      "slug": "pier-fishing-rod",
+      "category": "socal-culture",
+      "title": "Pier Fishing Rod and Tackle Box",
+      "alt": "Editorial gouache illustration of a red-and-white banded pier fishing rod leaning on a vintage brass tackle box.",
+      "path": "images/articles/spot/lib-socal-pier-fishing-rod.png",
+      "tags": [
+        "socal",
+        "pier",
+        "fishing",
+        "rod",
+        "tackle",
+        "box"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-drive-in-speaker",
+      "slug": "drive-in-speaker",
+      "category": "socal-culture",
+      "title": "Drive-In Movie Speaker",
+      "alt": "Editorial gouache illustration of a vintage drive-in movie speaker mounted on a wooden post.",
+      "path": "images/articles/spot/lib-socal-drive-in-speaker.png",
+      "tags": [
+        "socal",
+        "drive",
+        "in",
+        "movie",
+        "speaker"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-sage-bundle",
+      "slug": "sage-bundle",
+      "category": "socal-culture",
+      "title": "White Sage Bundle",
+      "alt": "Editorial gouache illustration of a bundle of dried white sage tied with twine.",
+      "path": "images/articles/spot/lib-socal-sage-bundle.png",
+      "tags": [
+        "socal",
+        "white",
+        "sage",
+        "bundle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-lighthouse",
+      "slug": "lighthouse",
+      "category": "socal-culture",
+      "title": "Coastal Lighthouse",
+      "alt": "Editorial gouache illustration of a classic coastal lighthouse.",
+      "path": "images/articles/spot/lib-socal-lighthouse.png",
+      "tags": [
+        "socal",
+        "coastal",
+        "lighthouse"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-lowrider-car",
+      "slug": "lowrider-car",
+      "category": "socal-culture",
+      "title": "Classic Lowrider Car",
+      "alt": "Editorial gouache illustration of a classic customized lowrider car with chrome wire wheels, no badges or plates.",
+      "path": "images/articles/spot/lib-socal-lowrider-car.png",
+      "tags": [
+        "socal",
+        "classic",
+        "lowrider",
+        "car"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-taco-cart",
+      "slug": "taco-cart",
+      "category": "socal-culture",
+      "title": "Street Taco Cart",
+      "alt": "Editorial gouache illustration of a street taco cart with a small umbrella and blank panels.",
+      "path": "images/articles/spot/lib-socal-taco-cart.png",
+      "tags": [
+        "socal",
+        "street",
+        "taco",
+        "cart"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-cactus-saguaro",
+      "slug": "cactus-saguaro",
+      "category": "socal-culture",
+      "title": "Saguaro Cactus",
+      "alt": "Editorial gouache illustration of a tall saguaro cactus.",
+      "path": "images/articles/spot/lib-socal-cactus-saguaro.png",
+      "tags": [
+        "socal",
+        "saguaro",
+        "cactus"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-seedling-tray",
+      "slug": "seedling-tray",
+      "category": "grow-cultivation",
+      "title": "Seedling Starter Tray",
+      "alt": "Editorial gouache illustration of a plastic seedling starter tray with small green seedlings.",
+      "path": "images/articles/spot/lib-grow-seedling-tray.png",
+      "tags": [
+        "grow",
+        "seedling",
+        "starter",
+        "tray"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-grow-tent",
+      "slug": "grow-tent",
+      "category": "grow-cultivation",
+      "title": "Indoor Grow Tent",
+      "alt": "Editorial gouache illustration of a small indoor grow tent with the door open showing plants.",
+      "path": "images/articles/spot/lib-grow-grow-tent.png",
+      "tags": [
+        "grow",
+        "indoor",
+        "tent"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-grow-bag",
+      "slug": "grow-bag",
+      "category": "grow-cultivation",
+      "title": "Fabric Grow Bag",
+      "alt": "Editorial gouache illustration of a fabric grow bag with a leafy plant.",
+      "path": "images/articles/spot/lib-grow-grow-bag.png",
+      "tags": [
+        "grow",
+        "fabric",
+        "bag"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-compost-tumbler",
+      "slug": "compost-tumbler",
+      "category": "grow-cultivation",
+      "title": "Compost Tumbler",
+      "alt": "Editorial gouache illustration of a compost tumbler on a stand.",
+      "path": "images/articles/spot/lib-grow-compost-tumbler.png",
+      "tags": [
+        "grow",
+        "compost",
+        "tumbler"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-hash-press",
+      "slug": "hash-press",
+      "category": "grow-cultivation",
+      "title": "Rosin Press",
+      "alt": "Editorial gouache illustration of a small rosin press, no logos.",
+      "path": "images/articles/spot/lib-grow-hash-press.png",
+      "tags": [
+        "grow",
+        "rosin",
+        "press"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-bubble-bags",
+      "slug": "bubble-bags",
+      "category": "grow-cultivation",
+      "title": "Bubble Hash Bags",
+      "alt": "Editorial gouache illustration of a set of mesh bubble hash bags.",
+      "path": "images/articles/spot/lib-grow-bubble-bags.png",
+      "tags": [
+        "grow",
+        "bubble",
+        "hash",
+        "bags"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-whole-plant",
+      "slug": "whole-plant",
+      "category": "grow-cultivation",
+      "title": "Potted Mature Plant",
+      "alt": "Editorial gouache illustration of a mature leafy plant in a pot.",
+      "path": "images/articles/spot/lib-grow-whole-plant.png",
+      "tags": [
+        "grow",
+        "potted",
+        "mature",
+        "plant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-soil-moisture-meter",
+      "slug": "soil-moisture-meter",
+      "category": "grow-cultivation",
+      "title": "Soil Moisture Meter",
+      "alt": "Editorial gouache illustration of a soil moisture meter probe.",
+      "path": "images/articles/spot/lib-grow-soil-moisture-meter.png",
+      "tags": [
+        "grow",
+        "soil",
+        "moisture",
+        "meter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-lady-justice-statue",
+      "slug": "lady-justice-statue",
+      "category": "policy-law",
+      "title": "Lady Justice Statue",
+      "alt": "Editorial gouache illustration of a small Lady Justice statue with scales and sword, blindfolded.",
+      "path": "images/articles/spot/lib-policy-lady-justice-statue.png",
+      "tags": [
+        "policy",
+        "lady",
+        "justice",
+        "statue"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-voting-booth",
+      "slug": "voting-booth",
+      "category": "policy-law",
+      "title": "Voting Booth",
+      "alt": "Editorial gouache illustration of a voting booth with curtain.",
+      "path": "images/articles/spot/lib-policy-voting-booth.png",
+      "tags": [
+        "policy",
+        "voting",
+        "booth"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-jail-bars",
+      "slug": "jail-bars",
+      "category": "policy-law",
+      "title": "Jail Cell Bars",
+      "alt": "Editorial gouache illustration of iron jail cell bars.",
+      "path": "images/articles/spot/lib-policy-jail-bars.png",
+      "tags": [
+        "policy",
+        "jail",
+        "cell",
+        "bars"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-handcuffs",
+      "slug": "handcuffs",
+      "category": "policy-law",
+      "title": "Handcuffs",
+      "alt": "Editorial gouache illustration of a pair of handcuffs.",
+      "path": "images/articles/spot/lib-policy-handcuffs.png",
+      "tags": [
+        "policy",
+        "handcuffs"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-ballot",
+      "slug": "ballot",
+      "category": "policy-law",
+      "title": "Blank Ballot",
+      "alt": "Editorial gouache illustration of a blank paper ballot with empty boxes and no text.",
+      "path": "images/articles/spot/lib-policy-ballot.png",
+      "tags": [
+        "policy",
+        "ballot"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-city-hall",
+      "slug": "city-hall",
+      "category": "policy-law",
+      "title": "City Hall Building",
+      "alt": "Editorial gouache illustration of a city hall building with columns.",
+      "path": "images/articles/spot/lib-policy-city-hall.png",
+      "tags": [
+        "policy",
+        "city",
+        "hall",
+        "building"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-hourglass",
+      "slug": "hourglass",
+      "category": "policy-law",
+      "title": "Hourglass",
+      "alt": "Editorial gouache illustration of an hourglass.",
+      "path": "images/articles/spot/lib-policy-hourglass.png",
+      "tags": [
+        "policy",
+        "hourglass"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-newspaper",
+      "slug": "newspaper",
+      "category": "policy-law",
+      "title": "Folded Newspaper",
+      "alt": "Editorial gouache illustration of a folded newspaper with blank columns and no readable text.",
+      "path": "images/articles/spot/lib-policy-newspaper.png",
+      "tags": [
+        "policy",
+        "folded",
+        "newspaper"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-hplc-machine",
+      "slug": "hplc-machine",
+      "category": "science-lab",
+      "title": "HPLC Instrument",
+      "alt": "Editorial gouache illustration of an HPLC instrument with blank display.",
+      "path": "images/articles/spot/lib-science-hplc-machine.png",
+      "tags": [
+        "science",
+        "hplc",
+        "instrument"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-rotary-evaporator",
+      "slug": "rotary-evaporator",
+      "category": "science-lab",
+      "title": "Rotary Evaporator",
+      "alt": "Editorial gouache illustration of a rotary evaporator.",
+      "path": "images/articles/spot/lib-science-rotary-evaporator.png",
+      "tags": [
+        "science",
+        "rotary",
+        "evaporator"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-graduated-cylinder",
+      "slug": "graduated-cylinder",
+      "category": "science-lab",
+      "title": "Graduated Cylinder",
+      "alt": "Editorial gouache illustration of a graduated cylinder with no numbers.",
+      "path": "images/articles/spot/lib-science-graduated-cylinder.png",
+      "tags": [
+        "science",
+        "graduated",
+        "cylinder"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-centrifuge",
+      "slug": "centrifuge",
+      "category": "science-lab",
+      "title": "Laboratory Centrifuge",
+      "alt": "Editorial gouache illustration of a laboratory centrifuge with blank display.",
+      "path": "images/articles/spot/lib-science-centrifuge.png",
+      "tags": [
+        "science",
+        "laboratory",
+        "centrifuge"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-molecule-model-ball",
+      "slug": "molecule-model-ball",
+      "category": "science-lab",
+      "title": "Ball-and-Stick Molecule",
+      "alt": "Editorial gouache illustration of a ball-and-stick molecule model.",
+      "path": "images/articles/spot/lib-science-molecule-model-ball.png",
+      "tags": [
+        "science",
+        "ball",
+        "stick",
+        "molecule"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-tincture-bottle",
+      "slug": "tincture-bottle",
+      "category": "science-lab",
+      "title": "Tincture Bottle",
+      "alt": "Editorial gouache illustration of a tincture bottle with blank label.",
+      "path": "images/articles/spot/lib-science-tincture-bottle.png",
+      "tags": [
+        "science",
+        "tincture",
+        "bottle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-agar-plate",
+      "slug": "agar-plate",
+      "category": "science-lab",
+      "title": "Agar Plate",
+      "alt": "Editorial gouache illustration of an agar plate with colonies.",
+      "path": "images/articles/spot/lib-science-agar-plate.png",
+      "tags": [
+        "science",
+        "agar",
+        "plate"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-separatory-funnel",
+      "slug": "separatory-funnel",
+      "category": "science-lab",
+      "title": "Separatory Funnel",
+      "alt": "Editorial gouache illustration of a separatory funnel on a stand.",
+      "path": "images/articles/spot/lib-science-separatory-funnel.png",
+      "tags": [
+        "science",
+        "separatory",
+        "funnel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-storefront",
+      "slug": "storefront",
+      "category": "business-retail",
+      "title": "Small Storefront",
+      "alt": "Editorial gouache illustration of a small storefront with blank sign and no text.",
+      "path": "images/articles/spot/lib-business-storefront.png",
+      "tags": [
+        "business",
+        "small",
+        "storefront"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-warehouse-shelves",
+      "slug": "warehouse-shelves",
+      "category": "business-retail",
+      "title": "Warehouse Shelves",
+      "alt": "Editorial gouache illustration of warehouse shelves with boxes.",
+      "path": "images/articles/spot/lib-business-warehouse-shelves.png",
+      "tags": [
+        "business",
+        "warehouse",
+        "shelves"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-delivery-truck",
+      "slug": "delivery-truck",
+      "category": "business-retail",
+      "title": "Delivery Truck",
+      "alt": "Editorial gouache illustration of a box delivery truck with blank sides, no logos.",
+      "path": "images/articles/spot/lib-business-delivery-truck.png",
+      "tags": [
+        "business",
+        "delivery",
+        "truck"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-payment-terminal",
+      "slug": "payment-terminal",
+      "category": "business-retail",
+      "title": "Payment Terminal",
+      "alt": "Editorial gouache illustration of a payment terminal with blank screen, no logos.",
+      "path": "images/articles/spot/lib-business-payment-terminal.png",
+      "tags": [
+        "business",
+        "payment",
+        "terminal"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-shopping-cart",
+      "slug": "shopping-cart",
+      "category": "business-retail",
+      "title": "Shopping Cart",
+      "alt": "Editorial gouache illustration of a shopping cart.",
+      "path": "images/articles/spot/lib-business-shopping-cart.png",
+      "tags": [
+        "business",
+        "shopping",
+        "cart"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-cash-drawer",
+      "slug": "cash-drawer",
+      "category": "business-retail",
+      "title": "Cash Drawer",
+      "alt": "Editorial gouache illustration of an open cash drawer.",
+      "path": "images/articles/spot/lib-business-cash-drawer.png",
+      "tags": [
+        "business",
+        "cash",
+        "drawer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-packaging-box",
+      "slug": "packaging-box",
+      "category": "business-retail",
+      "title": "Product Packaging Box",
+      "alt": "Editorial gouache illustration of a product packaging box with blank label.",
+      "path": "images/articles/spot/lib-business-packaging-box.png",
+      "tags": [
+        "business",
+        "product",
+        "packaging",
+        "box"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-pepperoni-pizza-whole",
+      "slug": "pepperoni-pizza-whole",
+      "category": "munchies-food",
+      "title": "Whole Pepperoni Pizza",
+      "alt": "Editorial gouache illustration of a whole pepperoni pizza.",
+      "path": "images/articles/spot/lib-munchies-pepperoni-pizza-whole.png",
+      "tags": [
+        "munchies",
+        "whole",
+        "pepperoni",
+        "pizza"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-cheeseburger",
+      "slug": "cheeseburger",
+      "category": "munchies-food",
+      "title": "Cheeseburger",
+      "alt": "Editorial gouache illustration of a cheeseburger.",
+      "path": "images/articles/spot/lib-munchies-cheeseburger.png",
+      "tags": [
+        "munchies",
+        "cheeseburger"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-hot-dog",
+      "slug": "hot-dog",
+      "category": "munchies-food",
+      "title": "Hot Dog",
+      "alt": "Editorial gouache illustration of a hot dog with mustard.",
+      "path": "images/articles/spot/lib-munchies-hot-dog.png",
+      "tags": [
+        "munchies",
+        "hot",
+        "dog"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-french-fries",
+      "slug": "french-fries",
+      "category": "munchies-food",
+      "title": "French Fries",
+      "alt": "Editorial gouache illustration of a carton of french fries.",
+      "path": "images/articles/spot/lib-munchies-french-fries.png",
+      "tags": [
+        "munchies",
+        "french",
+        "fries"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-chicken-wings",
+      "slug": "chicken-wings",
+      "category": "munchies-food",
+      "title": "Chicken Wings",
+      "alt": "Editorial gouache illustration of chicken wings.",
+      "path": "images/articles/spot/lib-munchies-chicken-wings.png",
+      "tags": [
+        "munchies",
+        "chicken",
+        "wings"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-burrito-bowl",
+      "slug": "burrito-bowl",
+      "category": "munchies-food",
+      "title": "Burrito Bowl",
+      "alt": "Editorial gouache illustration of a burrito bowl.",
+      "path": "images/articles/spot/lib-munchies-burrito-bowl.png",
+      "tags": [
+        "munchies",
+        "burrito",
+        "bowl"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-ice-cream-sundae",
+      "slug": "ice-cream-sundae",
+      "category": "munchies-food",
+      "title": "Ice Cream Sundae",
+      "alt": "Editorial gouache illustration of an ice cream sundae.",
+      "path": "images/articles/spot/lib-munchies-ice-cream-sundae.png",
+      "tags": [
+        "munchies",
+        "ice",
+        "cream",
+        "sundae"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-cheese-board",
+      "slug": "cheese-board",
+      "category": "munchies-food",
+      "title": "Cheese Board",
+      "alt": "Editorial gouache illustration of a cheese board with cheese, crackers and grapes.",
+      "path": "images/articles/spot/lib-munchies-cheese-board.png",
+      "tags": [
+        "munchies",
+        "cheese",
+        "board"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-arcade-cabinet",
+      "slug": "arcade-cabinet",
+      "category": "pop-culture-gaming",
+      "title": "Arcade Cabinet",
+      "alt": "Editorial gouache illustration of an arcade cabinet with blank screen and blank marquee.",
+      "path": "images/articles/spot/lib-pop-arcade-cabinet.png",
+      "tags": [
+        "pop",
+        "arcade",
+        "cabinet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-pinball-machine",
+      "slug": "pinball-machine",
+      "category": "pop-culture-gaming",
+      "title": "Pinball Machine",
+      "alt": "Editorial gouache illustration of a pinball machine with blank backglass.",
+      "path": "images/articles/spot/lib-pop-pinball-machine.png",
+      "tags": [
+        "pop",
+        "pinball",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-console-retro",
+      "slug": "console-retro",
+      "category": "pop-culture-gaming",
+      "title": "Retro Game Console",
+      "alt": "Editorial gouache illustration of a retro game console, no logos.",
+      "path": "images/articles/spot/lib-pop-console-retro.png",
+      "tags": [
+        "pop",
+        "retro",
+        "game",
+        "console"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-game-cartridge",
+      "slug": "game-cartridge",
+      "category": "pop-culture-gaming",
+      "title": "Game Cartridge",
+      "alt": "Editorial gouache illustration of a retro game cartridge with blank label.",
+      "path": "images/articles/spot/lib-pop-game-cartridge.png",
+      "tags": [
+        "pop",
+        "game",
+        "cartridge"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-vhs-tape",
+      "slug": "vhs-tape",
+      "category": "pop-culture-gaming",
+      "title": "VHS Tape",
+      "alt": "Editorial gouache illustration of a VHS tape with blank label.",
+      "path": "images/articles/spot/lib-pop-vhs-tape.png",
+      "tags": [
+        "pop",
+        "vhs",
+        "tape"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-drum-kit",
+      "slug": "drum-kit",
+      "category": "pop-culture-gaming",
+      "title": "Drum Kit",
+      "alt": "Editorial gouache illustration of a drum kit.",
+      "path": "images/articles/spot/lib-pop-drum-kit.png",
+      "tags": [
+        "pop",
+        "drum",
+        "kit"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-chess-board",
+      "slug": "chess-board",
+      "category": "pop-culture-gaming",
+      "title": "Chess Board",
+      "alt": "Editorial gouache illustration of a chess board with pieces.",
+      "path": "images/articles/spot/lib-pop-chess-board.png",
+      "tags": [
+        "pop",
+        "chess",
+        "board"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-concert-poster-blank",
+      "slug": "concert-poster-blank",
+      "category": "pop-culture-gaming",
+      "title": "Blank Concert Poster",
+      "alt": "Editorial gouache illustration of a blank concert poster.",
+      "path": "images/articles/spot/lib-pop-concert-poster-blank.png",
+      "tags": [
+        "pop",
+        "concert",
+        "poster"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-beaker-bong",
+      "slug": "beaker-bong",
+      "category": "gear-accessories",
+      "title": "Beaker Bong",
+      "alt": "Editorial gouache illustration of a glass beaker bong.",
+      "path": "images/articles/spot/lib-gear-beaker-bong.png",
+      "tags": [
+        "gear",
+        "beaker",
+        "bong"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-straight-tube-bong",
+      "slug": "straight-tube-bong",
+      "category": "gear-accessories",
+      "title": "Straight Tube Bong",
+      "alt": "Editorial gouache illustration of a straight tube glass bong.",
+      "path": "images/articles/spot/lib-gear-straight-tube-bong.png",
+      "tags": [
+        "gear",
+        "straight",
+        "tube",
+        "bong"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-dab-rig-recycler",
+      "slug": "dab-rig-recycler",
+      "category": "gear-accessories",
+      "title": "Recycler Dab Rig",
+      "alt": "Editorial gouache illustration of a recycler dab rig.",
+      "path": "images/articles/spot/lib-gear-dab-rig-recycler.png",
+      "tags": [
+        "gear",
+        "recycler",
+        "dab",
+        "rig"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-vape-pen",
+      "slug": "vape-pen",
+      "category": "gear-accessories",
+      "title": "Vape Pen",
+      "alt": "Editorial gouache illustration of a vape pen, no logos.",
+      "path": "images/articles/spot/lib-gear-vape-pen.png",
+      "tags": [
+        "gear",
+        "vape",
+        "pen"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-wooden-pipe",
+      "slug": "wooden-pipe",
+      "category": "gear-accessories",
+      "title": "Wooden Pipe",
+      "alt": "Editorial gouache illustration of a wooden smoking pipe.",
+      "path": "images/articles/spot/lib-gear-wooden-pipe.png",
+      "tags": [
+        "gear",
+        "wooden",
+        "pipe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-rolling-machine",
+      "slug": "rolling-machine",
+      "category": "gear-accessories",
+      "title": "Rolling Machine",
+      "alt": "Editorial gouache illustration of a rolling machine.",
+      "path": "images/articles/spot/lib-gear-rolling-machine.png",
+      "tags": [
+        "gear",
+        "rolling",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-sherlock-pipe",
+      "slug": "glass-sherlock-pipe",
+      "category": "gear-accessories",
+      "title": "Sherlock Glass Pipe",
+      "alt": "Editorial gouache illustration of a sherlock-style glass pipe.",
+      "path": "images/articles/spot/lib-gear-glass-sherlock-pipe.png",
+      "tags": [
+        "gear",
+        "sherlock",
+        "glass",
+        "pipe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-pipe-sidecar",
+      "slug": "glass-pipe-sidecar",
+      "category": "gear-accessories",
+      "title": "Sidecar Glass Pipe",
+      "alt": "Editorial gouache illustration of a sidecar glass pipe.",
+      "path": "images/articles/spot/lib-gear-glass-pipe-sidecar.png",
+      "tags": [
+        "gear",
+        "sidecar",
+        "glass",
+        "pipe"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
