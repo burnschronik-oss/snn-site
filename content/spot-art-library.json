@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 915,
+  "count": 931,
   "categories": {
-    "socal-culture": 114,
-    "grow-cultivation": 114,
-    "policy-law": 115,
-    "science-lab": 115,
-    "business-retail": 114,
-    "munchies-food": 114,
-    "pop-culture-gaming": 115,
-    "gear-accessories": 114
+    "socal-culture": 117,
+    "grow-cultivation": 116,
+    "policy-law": 117,
+    "science-lab": 117,
+    "business-retail": 115,
+    "munchies-food": 116,
+    "pop-culture-gaming": 117,
+    "gear-accessories": 116
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -14208,6 +14208,254 @@
         "gear",
         "copper",
         "hookah"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-brass-ship-wheel",
+      "slug": "brass-ship-wheel",
+      "category": "socal-culture",
+      "title": "Brass Ship Wheel",
+      "alt": "Editorial gouache illustration of a wooden ship helm wheel with brass hub and handles.",
+      "path": "images/articles/spot/lib-socal-brass-ship-wheel.png",
+      "tags": [
+        "socal",
+        "brass",
+        "ship",
+        "wheel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-hoe",
+      "slug": "hoe",
+      "category": "grow-cultivation",
+      "title": "Garden Hoe",
+      "alt": "Editorial gouache illustration of a garden hoe.",
+      "path": "images/articles/spot/lib-grow-hoe.png",
+      "tags": [
+        "grow",
+        "garden",
+        "hoe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-town-square-fountain",
+      "slug": "town-square-fountain",
+      "category": "policy-law",
+      "title": "Town Square Fountain",
+      "alt": "Editorial gouache illustration of a tiered stone fountain from a town square.",
+      "path": "images/articles/spot/lib-policy-town-square-fountain.png",
+      "tags": [
+        "policy",
+        "town",
+        "square",
+        "fountain"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-crystal-lattice-model",
+      "slug": "crystal-lattice-model",
+      "category": "science-lab",
+      "title": "Crystal Lattice Model",
+      "alt": "Editorial gouache illustration of a ball-and-stick crystal lattice model on a small stand.",
+      "path": "images/articles/spot/lib-science-crystal-lattice-model.png",
+      "tags": [
+        "science",
+        "crystal",
+        "lattice",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-poutine",
+      "slug": "poutine",
+      "category": "munchies-food",
+      "title": "Poutine",
+      "alt": "Editorial gouache illustration of poutine.",
+      "path": "images/articles/spot/lib-munchies-poutine.png",
+      "tags": [
+        "munchies",
+        "poutine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-theater-mask",
+      "slug": "theater-mask",
+      "category": "pop-culture-gaming",
+      "title": "Theater Masks",
+      "alt": "Editorial gouache illustration of comedy and tragedy theater masks.",
+      "path": "images/articles/spot/lib-pop-theater-mask.png",
+      "tags": [
+        "pop",
+        "theater",
+        "masks"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-herbal-oil-infuser",
+      "slug": "herbal-oil-infuser",
+      "category": "gear-accessories",
+      "title": "Herbal Oil Infuser",
+      "alt": "Editorial gouache illustration of a tabletop herbal oil infuser appliance with a dark green rounded base, a stainless steel infusion jug and a closed lid.",
+      "path": "images/articles/spot/lib-gear-herbal-oil-infuser.png",
+      "tags": [
+        "gear",
+        "herbal",
+        "oil",
+        "infuser"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-stacked-stone-trail-cairn",
+      "slug": "stacked-stone-trail-cairn",
+      "category": "socal-culture",
+      "title": "Stacked Stone Trail Cairn",
+      "alt": "Editorial gouache illustration of a stacked stone trail cairn of balanced river rocks.",
+      "path": "images/articles/spot/lib-socal-stacked-stone-trail-cairn.png",
+      "tags": [
+        "socal",
+        "stacked",
+        "stone",
+        "trail",
+        "cairn"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-lavender-plant",
+      "slug": "lavender-plant",
+      "category": "grow-cultivation",
+      "title": "Lavender Plant",
+      "alt": "Editorial gouache illustration of a potted lavender plant.",
+      "path": "images/articles/spot/lib-grow-lavender-plant.png",
+      "tags": [
+        "grow",
+        "lavender",
+        "plant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-microfilm",
+      "slug": "microfilm",
+      "category": "policy-law",
+      "title": "Microfilm Reel",
+      "alt": "Editorial gouache illustration of a microfilm reel.",
+      "path": "images/articles/spot/lib-policy-microfilm.png",
+      "tags": [
+        "policy",
+        "microfilm",
+        "reel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-chloroplast",
+      "slug": "chloroplast",
+      "category": "science-lab",
+      "title": "Chloroplast Model",
+      "alt": "Editorial gouache illustration of a three-dimensional cutaway model of a chloroplast.",
+      "path": "images/articles/spot/lib-science-chloroplast.png",
+      "tags": [
+        "science",
+        "chloroplast"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-shop-door-bell",
+      "slug": "shop-door-bell",
+      "category": "business-retail",
+      "title": "Shop Door Bell",
+      "alt": "Editorial gouache illustration of a brass shop door bell mounted above a door frame.",
+      "path": "images/articles/spot/lib-business-shop-door-bell.png",
+      "tags": [
+        "business",
+        "shop",
+        "door",
+        "bell"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-lobster-roll",
+      "slug": "lobster-roll",
+      "category": "munchies-food",
+      "title": "Lobster Roll",
+      "alt": "Editorial gouache illustration of a lobster roll.",
+      "path": "images/articles/spot/lib-munchies-lobster-roll.png",
+      "tags": [
+        "munchies",
+        "lobster",
+        "roll"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-comedy-club-stool",
+      "slug": "comedy-club-stool",
+      "category": "pop-culture-gaming",
+      "title": "Comedy Club Stool",
+      "alt": "Editorial gouache illustration of a comedy club stool.",
+      "path": "images/articles/spot/lib-pop-comedy-club-stool.png",
+      "tags": [
+        "pop",
+        "comedy",
+        "club",
+        "stool"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-woven-throw-blanket-basket",
+      "slug": "woven-throw-blanket-basket",
+      "category": "gear-accessories",
+      "title": "Woven Blanket Basket",
+      "alt": "Editorial gouache illustration of a low round wicker basket holding a folded rust-red and olive wool throw blanket.",
+      "path": "images/articles/spot/lib-gear-woven-throw-blanket-basket.png",
+      "tags": [
+        "gear",
+        "woven",
+        "throw",
+        "blanket",
+        "basket"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-hiking-boots",
+      "slug": "hiking-boots",
+      "category": "socal-culture",
+      "title": "Hiking Boots",
+      "alt": "Editorial gouache illustration of a pair of leather hiking boots.",
+      "path": "images/articles/spot/lib-socal-hiking-boots.png",
+      "tags": [
+        "socal",
+        "hiking",
+        "boots"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

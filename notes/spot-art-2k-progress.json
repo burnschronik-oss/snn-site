@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 915,
+  "libraryCount": 931,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch8Deferred for continuing after batch 8.",
-  "imageLimit": "Batch 8 in progress: 12 image-generation calls used, 48 pieces added. Generate without reference images.",
+  "imageLimit": "Batch 8 in progress: 20 image-generation calls used, 64 pieces added. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -90,9 +90,12 @@
         "lib-socal-dragonfly",
         "lib-socal-red-tailed-hawk",
         "lib-socal-binoculars",
-        "lib-socal-telescope"
+        "lib-socal-telescope",
+        "lib-socal-brass-ship-wheel",
+        "lib-socal-stacked-stone-trail-cairn",
+        "lib-socal-hiking-boots"
       ],
-      "doneCount": 82,
+      "doneCount": 85,
       "nextIndex": 49,
       "nextId": "lib-socal-fire-pit-chairs"
     },
@@ -179,9 +182,11 @@
         "lib-grow-watering-wand",
         "lib-grow-tomato-cage",
         "lib-grow-hedge-shears",
-        "lib-grow-spade"
+        "lib-grow-spade",
+        "lib-grow-hoe",
+        "lib-grow-lavender-plant"
       ],
-      "doneCount": 82,
+      "doneCount": 84,
       "nextIndex": 43,
       "nextId": "lib-grow-ceramic-planter"
     },
@@ -269,9 +274,11 @@
         "lib-policy-lever-voting-machine",
         "lib-policy-siren-light",
         "lib-policy-police-cap",
-        "lib-policy-courthouse-iron-gate"
+        "lib-policy-courthouse-iron-gate",
+        "lib-policy-town-square-fountain",
+        "lib-policy-microfilm"
       ],
-      "doneCount": 83,
+      "doneCount": 85,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -359,9 +366,11 @@
         "lib-science-pressure-gauge",
         "lib-science-essential-oil-still",
         "lib-science-stopcock",
-        "lib-science-stereo-microscope"
+        "lib-science-stereo-microscope",
+        "lib-science-crystal-lattice-model",
+        "lib-science-chloroplast"
       ],
-      "doneCount": 83,
+      "doneCount": 85,
       "nextIndex": 42,
       "nextId": "lib-science-hplc-vial"
     },
@@ -448,9 +457,10 @@
         "lib-business-cafe-table-condiment-caddy",
         "lib-business-sidewalk-planter-barrel",
         "lib-business-shop-awning-bracket",
-        "lib-business-parcel-delivery-cage-cart"
+        "lib-business-parcel-delivery-cage-cart",
+        "lib-business-shop-door-bell"
       ],
-      "doneCount": 82,
+      "doneCount": 83,
       "nextIndex": 44,
       "nextId": "lib-business-retail-tag-attacher"
     },
@@ -537,9 +547,11 @@
         "lib-munchies-baked-potato",
         "lib-munchies-roasted-vegetables",
         "lib-munchies-asparagus",
-        "lib-munchies-broccoli"
+        "lib-munchies-broccoli",
+        "lib-munchies-poutine",
+        "lib-munchies-lobster-roll"
       ],
-      "doneCount": 82,
+      "doneCount": 84,
       "nextIndex": 42,
       "nextId": "lib-munchies-chicken-tenders"
     },
@@ -627,9 +639,11 @@
         "lib-pop-fog-machine",
         "lib-pop-festival-tent",
         "lib-pop-stage-monitor-wedge",
-        "lib-pop-cinema-seat"
+        "lib-pop-cinema-seat",
+        "lib-pop-theater-mask",
+        "lib-pop-comedy-club-stool"
       ],
-      "doneCount": 83,
+      "doneCount": 85,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -716,14 +730,16 @@
         "lib-gear-moroccan-leather-pouf",
         "lib-gear-brass-three-arm-candelabra",
         "lib-gear-cane-folding-privacy-screen",
-        "lib-gear-copper-hookah"
+        "lib-gear-copper-hookah",
+        "lib-gear-herbal-oil-infuser",
+        "lib-gear-woven-throw-blanket-basket"
       ],
-      "doneCount": 82,
+      "doneCount": 84,
       "nextIndex": 38,
       "nextId": "lib-gear-dab-rig-color"
     }
   },
-  "doneTotal": 659,
+  "doneTotal": 675,
   "nextRoundRobin": [
     "lib-socal-fire-pit-chairs",
     "lib-grow-ceramic-planter",
@@ -1097,7 +1113,16 @@
         "lib-science-aroma-wheel"
       ]
     },
-    "rejected": [],
+    "rejected": [
+      {
+        "id": "lib-business-semi-truck",
+        "reason": "Small badge above the front grille appears to contain lettering"
+      },
+      {
+        "id": "lib-pop-reading-glasses",
+        "reason": "Tinted lenses make these look like sunglasses, similar to the existing vintage sunglasses"
+      }
+    ],
     "note": "Selected subjects continue after batch 7, with earlier pending subjects used for categories near the end of their lists. Twelve near-duplicate gear variants were replaced with distinct objects. Earlier pending subjects remain in the subject list."
   }
 }
