@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1773,
+  "count": 1789,
   "categories": {
-    "socal-culture": 223,
-    "grow-cultivation": 221,
-    "policy-law": 219,
-    "science-lab": 222,
-    "business-retail": 222,
-    "munchies-food": 224,
-    "pop-culture-gaming": 219,
-    "gear-accessories": 223
+    "socal-culture": 225,
+    "grow-cultivation": 222,
+    "policy-law": 221,
+    "science-lab": 224,
+    "business-retail": 224,
+    "munchies-food": 226,
+    "pop-culture-gaming": 222,
+    "gear-accessories": 225
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -27268,6 +27268,246 @@
       "tags": [
         "munchies",
         "okonomiyaki"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-chinese-checkers",
+      "slug": "chinese-checkers",
+      "category": "pop-culture-gaming",
+      "title": "Chinese Checkers",
+      "alt": "Editorial gouache illustration of a wooden star-shaped Chinese checkers board with colored glass marbles set into its holes.",
+      "path": "images/articles/spot/lib-pop-chinese-checkers.png",
+      "tags": [
+        "pop",
+        "chinese",
+        "checkers"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-embroidery-hoop",
+      "slug": "embroidery-hoop",
+      "category": "gear-accessories",
+      "title": "Embroidery Hoop",
+      "alt": "Editorial gouache illustration of a round wooden embroidery hoop holding muted ochre fabric stitched with a green leafy branch, set in a small wooden base.",
+      "path": "images/articles/spot/lib-gear-embroidery-hoop.png",
+      "tags": [
+        "gear",
+        "embroidery",
+        "hoop"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-convertible-car",
+      "slug": "convertible-car",
+      "category": "socal-culture",
+      "title": "Convertible Car",
+      "alt": "Editorial gouache illustration of a vintage terracotta convertible car with its dark brown soft top folded down and cream leather seats.",
+      "path": "images/articles/spot/lib-socal-convertible-car.png",
+      "tags": [
+        "socal",
+        "convertible",
+        "car"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-polygraph-machine",
+      "slug": "polygraph-machine",
+      "category": "policy-law",
+      "title": "Polygraph Machine",
+      "alt": "Editorial gouache illustration of a vintage tabletop polygraph machine with a wooden housing, recording pens over a wavy-line chart and attached fabric cuffs.",
+      "path": "images/articles/spot/lib-policy-polygraph-machine.png",
+      "tags": [
+        "policy",
+        "polygraph",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-sundial",
+      "slug": "sundial",
+      "category": "science-lab",
+      "title": "Brass Sundial",
+      "alt": "Editorial gouache illustration of an antique brass sundial with a triangular gnomon mounted on a round stone pedestal, without numerals or markings.",
+      "path": "images/articles/spot/lib-science-sundial.png",
+      "tags": [
+        "science",
+        "sundial"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-teardrop-camper",
+      "slug": "teardrop-camper",
+      "category": "socal-culture",
+      "title": "Teardrop Camper",
+      "alt": "Editorial gouache illustration of a small rounded teardrop camping trailer painted mustard yellow, with an open wooden rear kitchen hatch.",
+      "path": "images/articles/spot/lib-socal-teardrop-camper.png",
+      "tags": [
+        "socal",
+        "teardrop",
+        "camper"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-farm-wagon",
+      "slug": "farm-wagon",
+      "category": "grow-cultivation",
+      "title": "Farm Wagon",
+      "alt": "Editorial gouache illustration of a wooden farm wagon with four iron-rimmed wheels loaded with freshly cut green grass.",
+      "path": "images/articles/spot/lib-grow-farm-wagon.png",
+      "tags": [
+        "grow",
+        "farm",
+        "wagon"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-parking-wheel-clamp",
+      "slug": "parking-wheel-clamp",
+      "category": "policy-law",
+      "title": "Parking Wheel Clamp",
+      "alt": "Editorial gouache illustration of a heavy mustard yellow wheel clamp locked around a black rubber tire and metal rim.",
+      "path": "images/articles/spot/lib-policy-parking-wheel-clamp.png",
+      "tags": [
+        "policy",
+        "parking",
+        "wheel",
+        "clamp"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-branching-coral",
+      "slug": "branching-coral",
+      "category": "science-lab",
+      "title": "Branching Coral",
+      "alt": "Editorial gouache illustration of a branching coral specimen in muted terracotta and ochre colors attached to a small rocky base.",
+      "path": "images/articles/spot/lib-science-branching-coral.png",
+      "tags": [
+        "science",
+        "branching",
+        "coral"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-slushie-machine",
+      "slug": "slushie-machine",
+      "category": "business-retail",
+      "title": "Slushie Machine",
+      "alt": "Editorial gouache illustration of a commercial slushie machine with two clear tanks filled with red and green frozen drinks and dispensing handles.",
+      "path": "images/articles/spot/lib-business-slushie-machine.png",
+      "tags": [
+        "business",
+        "slushie",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-funnel-cake",
+      "slug": "funnel-cake",
+      "category": "munchies-food",
+      "title": "Funnel Cake",
+      "alt": "Editorial gouache illustration of a golden fried funnel cake made of tangled crisp batter ribbons, lightly dusted with powdered sugar.",
+      "path": "images/articles/spot/lib-munchies-funnel-cake.png",
+      "tags": [
+        "munchies",
+        "funnel",
+        "cake"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-yo-yo",
+      "slug": "yo-yo",
+      "category": "pop-culture-gaming",
+      "title": "Wooden Yo-Yo",
+      "alt": "Editorial gouache illustration of a polished walnut yo-yo with a dark green rim and a short length of string wound around its center.",
+      "path": "images/articles/spot/lib-pop-yo-yo.png",
+      "tags": [
+        "pop",
+        "yo",
+        "yo"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-window-seat",
+      "slug": "window-seat",
+      "category": "gear-accessories",
+      "title": "Window Seat",
+      "alt": "Editorial gouache illustration of a low wooden window seat with storage drawers beneath a thick deep terracotta cushion and two side cushions.",
+      "path": "images/articles/spot/lib-gear-window-seat.png",
+      "tags": [
+        "gear",
+        "window",
+        "seat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-construction-trencher",
+      "slug": "construction-trencher",
+      "category": "business-retail",
+      "title": "Construction Trencher",
+      "alt": "Editorial gouache illustration of a small mustard yellow construction trencher on tracks with a long toothed digging arm extending from the back.",
+      "path": "images/articles/spot/lib-business-construction-trencher.png",
+      "tags": [
+        "business",
+        "construction",
+        "trencher"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-hot-pot",
+      "slug": "hot-pot",
+      "category": "munchies-food",
+      "title": "Divided Hot Pot",
+      "alt": "Editorial gouache illustration of a divided copper hot pot with red spicy broth on one side and pale golden broth on the other, filled with mushrooms and greens.",
+      "path": "images/articles/spot/lib-munchies-hot-pot.png",
+      "tags": [
+        "munchies",
+        "hot",
+        "pot"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-opera-glasses",
+      "slug": "opera-glasses",
+      "category": "pop-culture-gaming",
+      "title": "Opera Glasses",
+      "alt": "Editorial gouache illustration of a pair of ornate brass opera glasses with dark green enamel barrels and a short central handle.",
+      "path": "images/articles/spot/lib-pop-opera-glasses.png",
+      "tags": [
+        "pop",
+        "opera",
+        "glasses"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
