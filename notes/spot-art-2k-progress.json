@@ -2,7 +2,7 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 600,
+  "libraryCount": 616,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done.",
   "imageLimit": "Batch 5 is in progress; each run is limited to 24 image-generation calls.",
@@ -159,9 +159,10 @@
         "lib-policy-courthouse-water-pitcher",
         "lib-policy-mobile-archive-shelves",
         "lib-policy-courtroom-chair",
-        "lib-policy-fountain-pen-ink"
+        "lib-policy-fountain-pen-ink",
+        "lib-policy-ballot-transport-cart"
       ],
-      "doneCount": 46,
+      "doneCount": 47,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -207,9 +208,13 @@
         "lib-science-test-tube-stopper",
         "lib-science-culture-tube",
         "lib-science-nmr-tube",
-        "lib-science-autosampler-vial"
+        "lib-science-autosampler-vial",
+        "lib-science-vortex-mixer",
+        "lib-science-magnetic-stirrer",
+        "lib-science-heating-mantle",
+        "lib-science-water-bath"
       ],
-      "doneCount": 41,
+      "doneCount": 45,
       "nextIndex": 42,
       "nextId": "lib-science-hplc-vial"
     },
@@ -256,11 +261,16 @@
         "lib-business-gift-box",
         "lib-business-gift-wrap",
         "lib-business-ribbon-bow",
-        "lib-business-tissue-paper"
+        "lib-business-tissue-paper",
+        "lib-business-tape-dispenser",
+        "lib-business-price-gun",
+        "lib-business-retail-shelf-divider",
+        "lib-business-inflatable-advertising-balloon",
+        "lib-business-countertop-change-machine"
       ],
-      "doneCount": 42,
-      "nextIndex": 43,
-      "nextId": "lib-business-price-gun"
+      "doneCount": 47,
+      "nextIndex": 44,
+      "nextId": "lib-business-retail-tag-attacher"
     },
     "munchies-food": {
       "done": [
@@ -305,9 +315,10 @@
         "lib-munchies-onion-rings",
         "lib-munchies-tater-tots",
         "lib-munchies-mozzarella-sticks",
-        "lib-munchies-fish-and-chips"
+        "lib-munchies-fish-and-chips",
+        "lib-munchies-trail-mix"
       ],
-      "doneCount": 42,
+      "doneCount": 43,
       "nextIndex": 42,
       "nextId": "lib-munchies-chicken-tenders"
     },
@@ -353,9 +364,13 @@
         "lib-pop-guitar-stand",
         "lib-pop-metronome",
         "lib-pop-music-stand",
-        "lib-pop-conductor-podium"
+        "lib-pop-conductor-podium",
+        "lib-pop-darkroom-enlarger",
+        "lib-pop-light-meter-photo",
+        "lib-pop-lens-camera",
+        "lib-pop-tripod-camera"
       ],
-      "doneCount": 41,
+      "doneCount": 45,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -401,22 +416,23 @@
         "lib-gear-ceramic-wick-holder",
         "lib-gear-pipe-case",
         "lib-gear-lidded-ashtray",
-        "lib-gear-lighter-torch-single"
+        "lib-gear-lighter-torch-single",
+        "lib-gear-large-herb-grinder-with-crank"
       ],
-      "doneCount": 41,
-      "nextIndex": 28,
-      "nextId": "lib-gear-large-herb-grinder-with-crank"
+      "doneCount": 42,
+      "nextIndex": 32,
+      "nextId": "lib-gear-bong-beaker-color"
     }
   },
-  "doneTotal": 344,
+  "doneTotal": 360,
   "nextRoundRobin": [
     "lib-socal-adirondack-chair",
     "lib-grow-ceramic-planter",
     "lib-policy-law-books-stack",
     "lib-science-hplc-vial",
-    "lib-business-price-gun",
+    "lib-business-retail-tag-attacher",
     "lib-munchies-chicken-tenders",
     "lib-pop-film-canister",
-    "lib-gear-large-herb-grinder-with-crank"
+    "lib-gear-bong-beaker-color"
   ]
 }

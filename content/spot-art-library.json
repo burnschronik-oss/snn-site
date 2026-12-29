@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 600,
+  "count": 616,
   "categories": {
     "socal-culture": 78,
     "grow-cultivation": 77,
-    "policy-law": 78,
-    "science-lab": 73,
-    "business-retail": 74,
-    "munchies-food": 74,
-    "pop-culture-gaming": 73,
-    "gear-accessories": 73
+    "policy-law": 79,
+    "science-lab": 77,
+    "business-retail": 79,
+    "munchies-food": 75,
+    "pop-culture-gaming": 77,
+    "gear-accessories": 74
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -9392,6 +9392,255 @@
         "ink",
         "bottle",
         "pen"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-trail-mix",
+      "slug": "trail-mix",
+      "category": "munchies-food",
+      "title": "Trail Mix",
+      "alt": "Editorial gouache illustration of a bowl of trail mix.",
+      "path": "images/articles/spot/lib-munchies-trail-mix.png",
+      "tags": [
+        "munchies",
+        "trail",
+        "mix"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-ballot-transport-cart",
+      "slug": "ballot-transport-cart",
+      "category": "policy-law",
+      "title": "Ballot Transport Cart",
+      "alt": "Editorial gouache illustration of a metal ballot transport cart with a locked lid and wheels.",
+      "path": "images/articles/spot/lib-policy-ballot-transport-cart.png",
+      "tags": [
+        "policy",
+        "ballot",
+        "transport",
+        "cart"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-tape-dispenser",
+      "slug": "tape-dispenser",
+      "category": "business-retail",
+      "title": "Tape Dispenser",
+      "alt": "Editorial gouache illustration of a tape dispenser.",
+      "path": "images/articles/spot/lib-business-tape-dispenser.png",
+      "tags": [
+        "business",
+        "tape",
+        "dispenser"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-vortex-mixer",
+      "slug": "vortex-mixer",
+      "category": "science-lab",
+      "title": "Vortex Mixer",
+      "alt": "Editorial gouache illustration of a vortex mixer.",
+      "path": "images/articles/spot/lib-science-vortex-mixer.png",
+      "tags": [
+        "science",
+        "vortex",
+        "mixer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-magnetic-stirrer",
+      "slug": "magnetic-stirrer",
+      "category": "science-lab",
+      "title": "Magnetic Stirrer",
+      "alt": "Editorial gouache illustration of a magnetic stirrer hot plate with blank controls.",
+      "path": "images/articles/spot/lib-science-magnetic-stirrer.png",
+      "tags": [
+        "science",
+        "magnetic",
+        "stirrer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-heating-mantle",
+      "slug": "heating-mantle",
+      "category": "science-lab",
+      "title": "Heating Mantle",
+      "alt": "Editorial gouache illustration of a heating mantle.",
+      "path": "images/articles/spot/lib-science-heating-mantle.png",
+      "tags": [
+        "science",
+        "heating",
+        "mantle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-water-bath",
+      "slug": "water-bath",
+      "category": "science-lab",
+      "title": "Laboratory Water Bath",
+      "alt": "Editorial gouache illustration of a laboratory water bath.",
+      "path": "images/articles/spot/lib-science-water-bath.png",
+      "tags": [
+        "science",
+        "laboratory",
+        "water",
+        "bath"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-price-gun",
+      "slug": "price-gun",
+      "category": "business-retail",
+      "title": "Price Tag Gun",
+      "alt": "Editorial gouache illustration of a price tag gun.",
+      "path": "images/articles/spot/lib-business-price-gun.png",
+      "tags": [
+        "business",
+        "price",
+        "tag",
+        "gun"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-retail-shelf-divider",
+      "slug": "retail-shelf-divider",
+      "category": "business-retail",
+      "title": "Retail Shelf Divider",
+      "alt": "Editorial gouache illustration of a clear acrylic retail shelf divider on a short shelf section.",
+      "path": "images/articles/spot/lib-business-retail-shelf-divider.png",
+      "tags": [
+        "business",
+        "retail",
+        "shelf",
+        "divider"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-inflatable-advertising-balloon",
+      "slug": "inflatable-advertising-balloon",
+      "category": "business-retail",
+      "title": "Inflatable Advertising Balloon",
+      "alt": "Editorial gouache illustration of a large plain inflatable advertising balloon on a tether, no text.",
+      "path": "images/articles/spot/lib-business-inflatable-advertising-balloon.png",
+      "tags": [
+        "business",
+        "inflatable",
+        "advertising",
+        "balloon"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-countertop-change-machine",
+      "slug": "countertop-change-machine",
+      "category": "business-retail",
+      "title": "Countertop Change Machine",
+      "alt": "Editorial gouache illustration of a small countertop coin change machine, no numbers or logos.",
+      "path": "images/articles/spot/lib-business-countertop-change-machine.png",
+      "tags": [
+        "business",
+        "countertop",
+        "change",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-darkroom-enlarger",
+      "slug": "darkroom-enlarger",
+      "category": "pop-culture-gaming",
+      "title": "Darkroom Enlarger",
+      "alt": "Editorial gouache illustration of a darkroom enlarger.",
+      "path": "images/articles/spot/lib-pop-darkroom-enlarger.png",
+      "tags": [
+        "pop",
+        "darkroom",
+        "enlarger"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-light-meter-photo",
+      "slug": "light-meter-photo",
+      "category": "pop-culture-gaming",
+      "title": "Photographic Light Meter",
+      "alt": "Editorial gouache illustration of a photographic light meter with blank dial.",
+      "path": "images/articles/spot/lib-pop-light-meter-photo.png",
+      "tags": [
+        "pop",
+        "photographic",
+        "light",
+        "meter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-lens-camera",
+      "slug": "lens-camera",
+      "category": "pop-culture-gaming",
+      "title": "Camera Lens",
+      "alt": "Editorial gouache illustration of a camera lens, no logos.",
+      "path": "images/articles/spot/lib-pop-lens-camera.png",
+      "tags": [
+        "pop",
+        "camera",
+        "lens"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-tripod-camera",
+      "slug": "tripod-camera",
+      "category": "pop-culture-gaming",
+      "title": "Camera Tripod",
+      "alt": "Editorial gouache illustration of a camera tripod.",
+      "path": "images/articles/spot/lib-pop-tripod-camera.png",
+      "tags": [
+        "pop",
+        "camera",
+        "tripod"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-large-herb-grinder-with-crank",
+      "slug": "large-herb-grinder-with-crank",
+      "category": "gear-accessories",
+      "title": "Large Herb Grinder with Crank",
+      "alt": "Editorial gouache illustration of a large herb grinder with a folding crank handle on top.",
+      "path": "images/articles/spot/lib-gear-large-herb-grinder-with-crank.png",
+      "tags": [
+        "gear",
+        "large",
+        "herb",
+        "grinder",
+        "crank"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
