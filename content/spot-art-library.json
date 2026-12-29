@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1842,
+  "count": 1858,
   "categories": {
-    "socal-culture": 231,
-    "grow-cultivation": 230,
-    "policy-law": 229,
-    "science-lab": 230,
-    "business-retail": 231,
-    "munchies-food": 232,
-    "pop-culture-gaming": 228,
-    "gear-accessories": 231
+    "socal-culture": 233,
+    "grow-cultivation": 232,
+    "policy-law": 232,
+    "science-lab": 232,
+    "business-retail": 233,
+    "munchies-food": 233,
+    "pop-culture-gaming": 230,
+    "gear-accessories": 233
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -28314,6 +28314,249 @@
         "munchies",
         "seared",
         "scallops"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-wooden-hatbox",
+      "slug": "wooden-hatbox",
+      "category": "gear-accessories",
+      "title": "Round Wooden Hatbox",
+      "alt": "Editorial gouache illustration of a closed round olive green wooden hatbox with a fitted lid and a brown leather carrying handle.",
+      "path": "images/articles/spot/lib-gear-wooden-hatbox.png",
+      "tags": [
+        "gear",
+        "wooden",
+        "hatbox"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-jet-ski",
+      "slug": "jet-ski",
+      "category": "socal-culture",
+      "title": "Personal Watercraft",
+      "alt": "Editorial gouache illustration of a compact terracotta and cream personal watercraft with solid handlebars and a dark brown seat.",
+      "path": "images/articles/spot/lib-socal-jet-ski.png",
+      "tags": [
+        "socal",
+        "jet",
+        "ski"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-coal-pile",
+      "slug": "coal-pile",
+      "category": "policy-law",
+      "title": "Lump Coal Supply",
+      "alt": "Editorial gouache illustration of a compact pile of irregular black coal lumps with muted gray highlights.",
+      "path": "images/articles/spot/lib-policy-coal-pile.png",
+      "tags": [
+        "policy",
+        "coal",
+        "pile"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-comet-model",
+      "slug": "comet-model",
+      "category": "science-lab",
+      "title": "Comet Model",
+      "alt": "Editorial gouache illustration of a scientific model of an irregular dark rocky comet with a thick sweeping opaque amber tail.",
+      "path": "images/articles/spot/lib-science-comet-model.png",
+      "tags": [
+        "science",
+        "comet",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-clay-irrigation-olla",
+      "slug": "clay-irrigation-olla",
+      "category": "grow-cultivation",
+      "title": "Clay Irrigation Olla",
+      "alt": "Editorial gouache illustration of a rounded unglazed terracotta irrigation olla with a narrow neck and a fitted clay lid.",
+      "path": "images/articles/spot/lib-grow-clay-irrigation-olla.png",
+      "tags": [
+        "grow",
+        "clay",
+        "irrigation",
+        "olla"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-tap-dancing-shoes",
+      "slug": "tap-dancing-shoes",
+      "category": "pop-culture-gaming",
+      "title": "Tap Dancing Shoes",
+      "alt": "Editorial gouache illustration of a pair of dark brown leather tap dancing shoes with low heels and metal toe plates.",
+      "path": "images/articles/spot/lib-pop-tap-dancing-shoes.png",
+      "tags": [
+        "pop",
+        "tap",
+        "dancing",
+        "shoes"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-lumber-stack",
+      "slug": "lumber-stack",
+      "category": "business-retail",
+      "title": "Stacked Construction Lumber",
+      "alt": "Editorial gouache illustration of a neat stack of thick cut timber planks resting on short wooden supports.",
+      "path": "images/articles/spot/lib-business-lumber-stack.png",
+      "tags": [
+        "business",
+        "lumber",
+        "stack"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-oil-drum",
+      "slug": "oil-drum",
+      "category": "policy-law",
+      "title": "Steel Oil Drum",
+      "alt": "Editorial gouache illustration of a closed unmarked dark red steel oil drum with raised horizontal reinforcing ridges.",
+      "path": "images/articles/spot/lib-policy-oil-drum.png",
+      "tags": [
+        "policy",
+        "oil",
+        "drum"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-chimichanga",
+      "slug": "chimichanga",
+      "category": "munchies-food",
+      "title": "Crispy Chimichanga",
+      "alt": "Editorial gouache illustration of a crisp golden fried chimichanga cut open to show shredded beef and melted cheese.",
+      "path": "images/articles/spot/lib-munchies-chimichanga.png",
+      "tags": [
+        "munchies",
+        "chimichanga"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-pepper-mill",
+      "slug": "pepper-mill",
+      "category": "gear-accessories",
+      "title": "Wooden Pepper Mill",
+      "alt": "Editorial gouache illustration of a short curved walnut pepper mill with a turned body and a small brass knob on top.",
+      "path": "images/articles/spot/lib-gear-pepper-mill.png",
+      "tags": [
+        "gear",
+        "pepper",
+        "mill"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-gold-panning-pan",
+      "slug": "gold-panning-pan",
+      "category": "socal-culture",
+      "title": "Gold Panning Pan",
+      "alt": "Editorial gouache illustration of a dark steel gold panning pan containing brown gravel and a few small golden nuggets.",
+      "path": "images/articles/spot/lib-socal-gold-panning-pan.png",
+      "tags": [
+        "socal",
+        "gold",
+        "panning",
+        "pan"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-water-lily",
+      "slug": "water-lily",
+      "category": "grow-cultivation",
+      "title": "Water Lily",
+      "alt": "Editorial gouache illustration of a pale pink water lily resting on a broad solid green lily pad.",
+      "path": "images/articles/spot/lib-grow-water-lily.png",
+      "tags": [
+        "grow",
+        "water",
+        "lily"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-guiro",
+      "slug": "guiro",
+      "category": "pop-culture-gaming",
+      "title": "Carved Wooden Guiro",
+      "alt": "Editorial gouache illustration of a stubby brown gourd guiro with deep carved ridges resting beside its short wooden scraper.",
+      "path": "images/articles/spot/lib-pop-guiro.png",
+      "tags": [
+        "pop",
+        "guiro"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-space-suit",
+      "slug": "space-suit",
+      "category": "science-lab",
+      "title": "Astronaut Space Suit",
+      "alt": "Editorial gouache illustration of a bulky tan and olive astronaut space suit with a closed helmet and an opaque dark gold visor.",
+      "path": "images/articles/spot/lib-science-space-suit.png",
+      "tags": [
+        "science",
+        "space",
+        "suit"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-two-way-radio",
+      "slug": "two-way-radio",
+      "category": "policy-law",
+      "title": "Public Safety Walkie-Talkie",
+      "alt": "Editorial gouache illustration of a chunky black handheld public safety two-way radio with a short thick antenna and a solid dark front panel.",
+      "path": "images/articles/spot/lib-policy-two-way-radio.png",
+      "tags": [
+        "policy",
+        "two",
+        "way",
+        "radio"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-soft-serve-machine",
+      "slug": "soft-serve-machine",
+      "category": "business-retail",
+      "title": "Commercial Soft Serve Machine",
+      "alt": "Editorial gouache illustration of a stainless steel commercial soft serve dispenser with two dark brown dispensing handles and a solid drip tray.",
+      "path": "images/articles/spot/lib-business-soft-serve-machine.png",
+      "tags": [
+        "business",
+        "soft",
+        "serve",
+        "machine"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

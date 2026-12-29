@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1842,
+  "libraryCount": 1858,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch18Deferred for continuing after batch 18.",
-  "imageLimit": "Batch 18 in progress after 16 image-generation calls and added 48 pieces, library now 1842. Generate without reference images.",
+  "imageLimit": "Batch 18 in progress after 20 image-generation calls and added 64 pieces, library now 1858. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -207,11 +207,13 @@
         "lib-socal-elephant-seal",
         "lib-socal-spiny-lobster",
         "lib-socal-horned-lizard",
-        "lib-socal-kit-fox"
+        "lib-socal-kit-fox",
+        "lib-socal-jet-ski",
+        "lib-socal-gold-panning-pan"
       ],
-      "doneCount": 199,
-      "nextIndex": 71,
-      "nextId": "lib-socal-jet-ski"
+      "doneCount": 201,
+      "nextIndex": 74,
+      "nextId": "lib-socal-cormorant"
     },
     "grow-cultivation": {
       "done": [
@@ -412,9 +414,11 @@
         "lib-grow-ginger-rhizome",
         "lib-grow-tulip-bulbs",
         "lib-grow-pinecones",
-        "lib-grow-blackberries"
+        "lib-grow-blackberries",
+        "lib-grow-clay-irrigation-olla",
+        "lib-grow-water-lily"
       ],
-      "doneCount": 198,
+      "doneCount": 200,
       "nextIndex": 108,
       "nextId": "lib-grow-farm-feed-trough"
     },
@@ -616,9 +620,12 @@
         "lib-policy-royal-throne",
         "lib-policy-public-park-bench",
         "lib-policy-civic-time-capsule",
-        "lib-policy-concrete-culvert"
+        "lib-policy-concrete-culvert",
+        "lib-policy-coal-pile",
+        "lib-policy-oil-drum",
+        "lib-policy-two-way-radio"
       ],
-      "doneCount": 197,
+      "doneCount": 200,
       "nextIndex": 61,
       "nextId": "lib-policy-fire-hose-reel"
     },
@@ -821,9 +828,11 @@
         "lib-science-anatomical-kidney-model",
         "lib-science-anatomical-stomach-model",
         "lib-science-agate-specimen",
-        "lib-science-dinosaur-tooth-fossil"
+        "lib-science-dinosaur-tooth-fossil",
+        "lib-science-comet-model",
+        "lib-science-space-suit"
       ],
-      "doneCount": 198,
+      "doneCount": 200,
       "nextIndex": 132,
       "nextId": "lib-science-rna-strand"
     },
@@ -1027,11 +1036,13 @@
         "lib-business-commercial-ice-machine",
         "lib-business-beer-tap-tower",
         "lib-business-welding-helmet",
-        "lib-business-jackhammer"
+        "lib-business-jackhammer",
+        "lib-business-lumber-stack",
+        "lib-business-soft-serve-machine"
       ],
-      "doneCount": 199,
-      "nextIndex": 124,
-      "nextId": "lib-business-lumber-stack"
+      "doneCount": 201,
+      "nextIndex": 126,
+      "nextId": "lib-business-floor-jack"
     },
     "munchies-food": {
       "done": [
@@ -1234,11 +1245,12 @@
         "lib-munchies-beef-stew",
         "lib-munchies-peach-cobbler",
         "lib-munchies-chocolate-truffles",
-        "lib-munchies-seared-scallops"
+        "lib-munchies-seared-scallops",
+        "lib-munchies-chimichanga"
       ],
-      "doneCount": 200,
-      "nextIndex": 74,
-      "nextId": "lib-munchies-chimichanga"
+      "doneCount": 201,
+      "nextIndex": 77,
+      "nextId": "lib-munchies-club-sandwich"
     },
     "pop-culture-gaming": {
       "done": [
@@ -1437,9 +1449,11 @@
         "lib-pop-flying-disc",
         "lib-pop-medicine-ball",
         "lib-pop-boxing-speed-bag",
-        "lib-pop-treasure-chest"
+        "lib-pop-treasure-chest",
+        "lib-pop-tap-dancing-shoes",
+        "lib-pop-guiro"
       ],
-      "doneCount": 196,
+      "doneCount": 198,
       "nextIndex": 86,
       "nextId": "lib-pop-castanets"
     },
@@ -1643,23 +1657,25 @@
         "lib-gear-bread-box",
         "lib-gear-hemp-floor-cushion",
         "lib-gear-walnut-nightstand",
-        "lib-gear-hip-flask"
+        "lib-gear-hip-flask",
+        "lib-gear-wooden-hatbox",
+        "lib-gear-pepper-mill"
       ],
-      "doneCount": 199,
-      "nextIndex": 132,
-      "nextId": "lib-gear-wooden-hatbox"
+      "doneCount": 201,
+      "nextIndex": 135,
+      "nextId": "lib-gear-pincushion"
     }
   },
-  "doneTotal": 1586,
+  "doneTotal": 1602,
   "nextRoundRobin": [
-    "lib-socal-jet-ski",
+    "lib-socal-cormorant",
     "lib-grow-farm-feed-trough",
     "lib-policy-fire-hose-reel",
     "lib-science-rna-strand",
-    "lib-business-lumber-stack",
-    "lib-munchies-chimichanga",
+    "lib-business-floor-jack",
+    "lib-munchies-club-sandwich",
     "lib-pop-castanets",
-    "lib-gear-wooden-hatbox"
+    "lib-gear-pincushion"
   ],
   "batch5Deferred": {
     "skipped": {
