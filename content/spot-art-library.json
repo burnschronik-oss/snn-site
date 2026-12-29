@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1649,
+  "count": 1665,
   "categories": {
-    "socal-culture": 206,
-    "grow-cultivation": 206,
-    "policy-law": 206,
-    "science-lab": 206,
-    "business-retail": 206,
-    "munchies-food": 206,
-    "pop-culture-gaming": 206,
-    "gear-accessories": 207
+    "socal-culture": 208,
+    "grow-cultivation": 208,
+    "policy-law": 208,
+    "science-lab": 208,
+    "business-retail": 208,
+    "munchies-food": 208,
+    "pop-culture-gaming": 208,
+    "gear-accessories": 209
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -25388,6 +25388,247 @@
         "velvet",
         "smoking",
         "cap"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-muscle-car",
+      "slug": "muscle-car",
+      "category": "socal-culture",
+      "title": "Muscle Car",
+      "alt": "Editorial gouache illustration of a vintage dark green muscle car coupe with a long hood and chrome bumpers, without license plates or emblems.",
+      "path": "images/articles/spot/lib-socal-muscle-car.png",
+      "tags": [
+        "socal",
+        "classic",
+        "muscle",
+        "car"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-hempcrete-blocks",
+      "slug": "hempcrete-blocks",
+      "category": "grow-cultivation",
+      "title": "Hempcrete Blocks",
+      "alt": "Editorial gouache illustration of a small stack of rough hempcrete building blocks with exposed fibrous plant fragments in a brown binder.",
+      "path": "images/articles/spot/lib-grow-hempcrete-blocks.png",
+      "tags": [
+        "grow",
+        "hempcrete",
+        "blocks"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-asphalt-paver",
+      "slug": "asphalt-paver",
+      "category": "policy-law",
+      "title": "Asphalt Paver",
+      "alt": "Editorial gouache illustration of a terracotta asphalt paving machine with dark caterpillar tracks, a rear hopper and a wide paving plate.",
+      "path": "images/articles/spot/lib-policy-asphalt-paver.png",
+      "tags": [
+        "policy",
+        "asphalt",
+        "paver"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-amber-insect-inclusion",
+      "slug": "amber-insect-inclusion",
+      "category": "science-lab",
+      "title": "Amber Insect Fossil",
+      "alt": "Editorial gouache illustration of a large translucent chunk of golden amber with a small preserved dark insect trapped inside.",
+      "path": "images/articles/spot/lib-science-amber-insect-inclusion.png",
+      "tags": [
+        "science",
+        "amber",
+        "insect",
+        "inclusion"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-glassblowing-bench",
+      "slug": "glassblowing-bench",
+      "category": "business-retail",
+      "title": "Glassblowing Bench",
+      "alt": "Editorial gouache illustration of a wooden glassblowing bench with long side arms and a metal blowpipe resting across it, with a rounded amber glass vessel at the end of the pipe.",
+      "path": "images/articles/spot/lib-business-glassblowing-bench.png",
+      "tags": [
+        "business",
+        "glassblowing",
+        "bench"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-conchas",
+      "slug": "conchas",
+      "category": "munchies-food",
+      "title": "Conchas",
+      "alt": "Editorial gouache illustration of two round Mexican concha sweet breads with curved shell-patterned tops, one dusty pink and one chocolate brown, on a dark green ceramic plate.",
+      "path": "images/articles/spot/lib-munchies-conchas.png",
+      "tags": [
+        "munchies",
+        "conchas"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-handbells",
+      "slug": "handbells",
+      "category": "pop-culture-gaming",
+      "title": "Handbells",
+      "alt": "Editorial gouache illustration of a set of brass handbells of different sizes with dark brown handles, grouped closely together.",
+      "path": "images/articles/spot/lib-pop-handbells.png",
+      "tags": [
+        "pop",
+        "handbells"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-hookah-charcoal-stove",
+      "slug": "hookah-charcoal-stove",
+      "category": "gear-accessories",
+      "title": "Hookah Charcoal Stove",
+      "alt": "Editorial gouache illustration of a small round electric hookah charcoal stove with a dark brown metal body, a coiled heating element and several glowing charcoal cubes on top.",
+      "path": "images/articles/spot/lib-gear-hookah-charcoal-stove.png",
+      "tags": [
+        "gear",
+        "hookah",
+        "charcoal",
+        "stove"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-outrigger-canoe",
+      "slug": "outrigger-canoe",
+      "category": "socal-culture",
+      "title": "Outrigger Canoe",
+      "alt": "Editorial gouache illustration of a varnished wooden outrigger canoe connected by two crossbeams to a parallel wooden float.",
+      "path": "images/articles/spot/lib-socal-outrigger-canoe.png",
+      "tags": [
+        "socal",
+        "outrigger",
+        "canoe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-farm-goat",
+      "slug": "farm-goat",
+      "category": "grow-cultivation",
+      "title": "Farm Goat",
+      "alt": "Editorial gouache illustration of a realistic brown and cream goat with short curved horns standing on a small patch of grass.",
+      "path": "images/articles/spot/lib-grow-farm-goat.png",
+      "tags": [
+        "grow",
+        "farm",
+        "goat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-mobility-scooter",
+      "slug": "mobility-scooter",
+      "category": "policy-law",
+      "title": "Mobility Scooter",
+      "alt": "Editorial gouache illustration of an olive green four-wheeled mobility scooter with a padded brown seat, handlebars and a small front basket.",
+      "path": "images/articles/spot/lib-policy-mobility-scooter.png",
+      "tags": [
+        "policy",
+        "mobility",
+        "scooter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-mitochondrion-model",
+      "slug": "mitochondrion-model",
+      "category": "science-lab",
+      "title": "Mitochondrion Model",
+      "alt": "Editorial gouache illustration of a cutaway scientific model of an oval mitochondrion with a thick terracotta outer membrane and folded olive green inner membranes.",
+      "path": "images/articles/spot/lib-science-mitochondrion-model.png",
+      "tags": [
+        "science",
+        "mitochondrion",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-commercial-generator",
+      "slug": "commercial-generator",
+      "category": "business-retail",
+      "title": "Commercial Generator",
+      "alt": "Editorial gouache illustration of a portable commercial generator with an olive green housing inside a dark tubular metal frame, small wheels and a pull handle.",
+      "path": "images/articles/spot/lib-business-commercial-generator.png",
+      "tags": [
+        "business",
+        "commercial",
+        "generator"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-pupusas",
+      "slug": "pupusas",
+      "category": "munchies-food",
+      "title": "Pupusas",
+      "alt": "Editorial gouache illustration of two thick round golden pupusas, one opened to reveal melted cheese and beans, beside a small brown bowl of red salsa.",
+      "path": "images/articles/spot/lib-munchies-pupusas.png",
+      "tags": [
+        "munchies",
+        "pupusas"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-football-helmet",
+      "slug": "football-helmet",
+      "category": "pop-culture-gaming",
+      "title": "Football Helmet",
+      "alt": "Editorial gouache illustration of a dark olive green American football helmet with a brown metal face mask and no logos.",
+      "path": "images/articles/spot/lib-pop-football-helmet.png",
+      "tags": [
+        "pop",
+        "football",
+        "helmet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-yerba-mate-gourd",
+      "slug": "yerba-mate-gourd",
+      "category": "gear-accessories",
+      "title": "Yerba Mate Gourd",
+      "alt": "Editorial gouache illustration of a rounded dark brown mate gourd with a brass rim, filled with green yerba leaves and fitted with a curved brass straw.",
+      "path": "images/articles/spot/lib-gear-yerba-mate-gourd.png",
+      "tags": [
+        "gear",
+        "yerba",
+        "mate",
+        "gourd"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
