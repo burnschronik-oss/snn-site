@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1290,
+  "libraryCount": 1306,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch12Deferred for continuing after batch 12.",
-  "imageLimit": "Batch 12 in progress after 20 image-generation calls and added 48 pieces, library now 1290. Generate without reference images.",
+  "imageLimit": "Batch 12 in progress after 24 image-generation calls and added 64 pieces, library now 1306. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -137,9 +137,11 @@
         "lib-socal-rattlesnake",
         "lib-socal-barrel-cactus",
         "lib-socal-lasso",
-        "lib-socal-pomegranate"
+        "lib-socal-pomegranate",
+        "lib-socal-bongo-drums",
+        "lib-socal-vineyard-row"
       ],
-      "doneCount": 129,
+      "doneCount": 131,
       "nextIndex": 49,
       "nextId": "lib-socal-fire-pit-chairs"
     },
@@ -273,9 +275,11 @@
         "lib-grow-scarecrow",
         "lib-grow-wooden-plow",
         "lib-grow-reel-lawn-mower",
-        "lib-grow-aloe-vera"
+        "lib-grow-aloe-vera",
+        "lib-grow-stone-birdbath",
+        "lib-grow-garden-lawn-roller"
       ],
-      "doneCount": 129,
+      "doneCount": 131,
       "nextIndex": 43,
       "nextId": "lib-grow-ceramic-planter"
     },
@@ -409,9 +413,11 @@
         "lib-policy-public-telephone-booth",
         "lib-policy-city-tram",
         "lib-policy-fire-engine",
-        "lib-policy-suspension-bridge"
+        "lib-policy-suspension-bridge",
+        "lib-policy-barristers-wig",
+        "lib-policy-public-water-tower"
       ],
-      "doneCount": 129,
+      "doneCount": 131,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -545,9 +551,11 @@
         "lib-science-volcano-model",
         "lib-science-seismograph",
         "lib-science-fossil-fish",
-        "lib-science-satellite"
+        "lib-science-satellite",
+        "lib-science-moon-model",
+        "lib-science-wimshurst-machine"
       ],
-      "doneCount": 129,
+      "doneCount": 131,
       "nextIndex": 61,
       "nextId": "lib-science-nitrile-gloves"
     },
@@ -682,9 +690,11 @@
         "lib-business-deli-slicer",
         "lib-business-espresso-machine",
         "lib-business-loading-dock",
-        "lib-business-cargo-helicopter"
+        "lib-business-cargo-helicopter",
+        "lib-business-blacksmith-anvil",
+        "lib-business-key-cutting-machine"
       ],
-      "doneCount": 130,
+      "doneCount": 132,
       "nextIndex": 67,
       "nextId": "lib-business-invoice-spike-on-base"
     },
@@ -818,9 +828,11 @@
         "lib-munchies-eclair",
         "lib-munchies-paella",
         "lib-munchies-eggs-benedict",
-        "lib-munchies-roasted-artichoke"
+        "lib-munchies-roasted-artichoke",
+        "lib-munchies-cannoli",
+        "lib-munchies-baked-lobster"
       ],
-      "doneCount": 129,
+      "doneCount": 131,
       "nextIndex": 43,
       "nextId": "lib-munchies-fried-chicken"
     },
@@ -955,9 +967,11 @@
         "lib-pop-hurdy-gurdy",
         "lib-pop-double-bass",
         "lib-pop-boxing-gloves",
-        "lib-pop-pipe-organ"
+        "lib-pop-pipe-organ",
+        "lib-pop-fencing-equipment",
+        "lib-pop-skee-ball"
       ],
-      "doneCount": 130,
+      "doneCount": 132,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -1091,14 +1105,16 @@
         "lib-gear-porch-swing",
         "lib-gear-aquarium",
         "lib-gear-cuckoo-clock",
-        "lib-gear-wardrobe-armoire"
+        "lib-gear-wardrobe-armoire",
+        "lib-gear-cocktail-shaker",
+        "lib-gear-siphon-coffee-maker"
       ],
-      "doneCount": 129,
+      "doneCount": 131,
       "nextIndex": 75,
       "nextId": "lib-gear-kief-box"
     }
   },
-  "doneTotal": 1034,
+  "doneTotal": 1050,
   "nextRoundRobin": [
     "lib-socal-fire-pit-chairs",
     "lib-grow-ceramic-planter",
@@ -1959,6 +1975,14 @@
       {
         "id": "lib-science-astrolabe",
         "reason": "The brass rim contains engraved markings that resemble letters or digits"
+      },
+      {
+        "id": "lib-pop-roulette-wheel",
+        "reason": "The roulette wheel contains digits around its ring"
+      },
+      {
+        "id": "lib-policy-wheelchair-ramp",
+        "reason": "The requested accessibility ramp was drawn as a flight of stone stairs"
       }
     ],
     "note": "Selected subjects start from the batch 11 suggestions. Suitable suggested subjects were retained; unsuitable, generic or near-duplicate subjects were replaced with distinct objects. Other pending subjects were used and earlier pending subjects remain in the subject list."

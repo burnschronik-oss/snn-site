@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1290,
+  "count": 1306,
   "categories": {
-    "socal-culture": 161,
-    "grow-cultivation": 161,
-    "policy-law": 161,
-    "science-lab": 161,
-    "business-retail": 162,
-    "munchies-food": 161,
-    "pop-culture-gaming": 162,
-    "gear-accessories": 161
+    "socal-culture": 163,
+    "grow-cultivation": 163,
+    "policy-law": 163,
+    "science-lab": 163,
+    "business-retail": 164,
+    "munchies-food": 163,
+    "pop-culture-gaming": 164,
+    "gear-accessories": 163
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -19934,6 +19934,249 @@
         "business",
         "cargo",
         "helicopter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-bongo-drums",
+      "slug": "bongo-drums",
+      "category": "socal-culture",
+      "title": "Bongo Drums",
+      "alt": "Editorial gouache illustration of a pair of connected wooden bongo drums with warm walnut shells, tan drumheads and antique brass tuning brackets.",
+      "path": "images/articles/spot/lib-socal-bongo-drums.png",
+      "tags": [
+        "socal",
+        "bongo",
+        "drums"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-barristers-wig",
+      "slug": "barristers-wig",
+      "category": "policy-law",
+      "title": "Barristers Wig",
+      "alt": "Editorial gouache illustration of a traditional cream-colored barrister's wig with tightly layered horizontal curls and longer curled sides, displayed on a dark wooden stand.",
+      "path": "images/articles/spot/lib-policy-barristers-wig.png",
+      "tags": [
+        "policy",
+        "barristers",
+        "wig"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-stone-birdbath",
+      "slug": "stone-birdbath",
+      "category": "grow-cultivation",
+      "title": "Stone Garden Birdbath",
+      "alt": "Editorial gouache illustration of a weathered stone garden birdbath with a wide shallow basin filled with dark teal water, supported by a sculpted pedestal on a square base.",
+      "path": "images/articles/spot/lib-grow-stone-birdbath.png",
+      "tags": [
+        "grow",
+        "stone",
+        "birdbath"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-cannoli",
+      "slug": "cannoli",
+      "category": "munchies-food",
+      "title": "Cannoli",
+      "alt": "Editorial gouache illustration of three crisp golden-brown cannoli tubes filled with creamy ricotta and dotted with dark chocolate chips, resting together on a small terracotta plate.",
+      "path": "images/articles/spot/lib-munchies-cannoli.png",
+      "tags": [
+        "munchies",
+        "cannoli"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-cocktail-shaker",
+      "slug": "cocktail-shaker",
+      "category": "gear-accessories",
+      "title": "Cocktail Shaker",
+      "alt": "Editorial gouache illustration of a tall antique brass cocktail shaker with a fitted cap, standing beside a dark amber coupe glass, both arranged on a small round walnut tray.",
+      "path": "images/articles/spot/lib-gear-cocktail-shaker.png",
+      "tags": [
+        "gear",
+        "cocktail",
+        "shaker"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-fencing-equipment",
+      "slug": "fencing-equipment",
+      "category": "pop-culture-gaming",
+      "title": "Fencing Mask and Foil",
+      "alt": "Editorial gouache illustration of an adult fencing helmet with a dark metal mesh face guard and a padded dark green bib, resting on a small wooden stand with a slender fencing foil leaning against it.",
+      "path": "images/articles/spot/lib-pop-fencing-equipment.png",
+      "tags": [
+        "pop",
+        "fencing",
+        "equipment"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-moon-model",
+      "slug": "moon-model",
+      "category": "science-lab",
+      "title": "Lunar Globe",
+      "alt": "Editorial gouache illustration of a realistic textured gray-brown globe of the moon covered in craters, mounted on a short antique brass axis and a round wooden base.",
+      "path": "images/articles/spot/lib-science-moon-model.png",
+      "tags": [
+        "science",
+        "moon",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-blacksmith-anvil",
+      "slug": "blacksmith-anvil",
+      "category": "business-retail",
+      "title": "Blacksmith Anvil",
+      "alt": "Editorial gouache illustration of a heavy blacksmith anvil with a long pointed horn, a flat dark steel top and a sturdy base mounted on a thick wooden stump.",
+      "path": "images/articles/spot/lib-business-blacksmith-anvil.png",
+      "tags": [
+        "business",
+        "blacksmith",
+        "anvil"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-vineyard-row",
+      "slug": "vineyard-row",
+      "category": "socal-culture",
+      "title": "Vineyard Trellis Row",
+      "alt": "Editorial gouache illustration of a short row of three mature grapevines growing along wooden posts and wires, with green foliage and dark purple grape clusters on a strip of brown earth.",
+      "path": "images/articles/spot/lib-socal-vineyard-row.png",
+      "tags": [
+        "socal",
+        "vineyard",
+        "row"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-public-water-tower",
+      "slug": "public-water-tower",
+      "category": "policy-law",
+      "title": "Municipal Water Tower",
+      "alt": "Editorial gouache illustration of a municipal water tower with a large cylindrical olive steel tank, a conical roof, four tall steel legs with cross braces and a narrow ladder.",
+      "path": "images/articles/spot/lib-policy-public-water-tower.png",
+      "tags": [
+        "policy",
+        "public",
+        "water",
+        "tower"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-garden-lawn-roller",
+      "slug": "garden-lawn-roller",
+      "category": "grow-cultivation",
+      "title": "Garden Lawn Roller",
+      "alt": "Editorial gouache illustration of a vintage garden lawn roller with a heavy horizontal dark green cylindrical drum, a brass frame and a long wooden pulling handle.",
+      "path": "images/articles/spot/lib-grow-garden-lawn-roller.png",
+      "tags": [
+        "grow",
+        "garden",
+        "lawn",
+        "roller"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-baked-lobster",
+      "slug": "baked-lobster",
+      "category": "munchies-food",
+      "title": "Cooked Lobster",
+      "alt": "Editorial gouache illustration of a whole cooked lobster with a bright red-orange shell, large claws, antennae and a curved tail, resting on a shallow dark brown oval serving dish.",
+      "path": "images/articles/spot/lib-munchies-baked-lobster.png",
+      "tags": [
+        "munchies",
+        "baked",
+        "lobster"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-siphon-coffee-maker",
+      "slug": "siphon-coffee-maker",
+      "category": "gear-accessories",
+      "title": "Siphon Coffee Maker",
+      "alt": "Editorial gouache illustration of a siphon coffee maker with a lower dark brown glass bulb, an upper amber glass chamber connected by a central tube, a small burner beneath and a black metal stand.",
+      "path": "images/articles/spot/lib-gear-siphon-coffee-maker.png",
+      "tags": [
+        "gear",
+        "siphon",
+        "coffee",
+        "maker"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-skee-ball",
+      "slug": "skee-ball",
+      "category": "pop-culture-gaming",
+      "title": "Skee Ball Machine",
+      "alt": "Editorial gouache illustration of a vintage wooden skee ball alley with a long narrow lane curving upward toward several circular scoring targets, and two dark brown balls in the return channel.",
+      "path": "images/articles/spot/lib-pop-skee-ball.png",
+      "tags": [
+        "pop",
+        "skee",
+        "ball"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-wimshurst-machine",
+      "slug": "wimshurst-machine",
+      "category": "science-lab",
+      "title": "Wimshurst Machine",
+      "alt": "Editorial gouache illustration of a vintage Wimshurst electrostatic generator with two large vertical dark amber disks covered in radial brass strips, a side crank, two brass discharge spheres and a wooden base.",
+      "path": "images/articles/spot/lib-science-wimshurst-machine.png",
+      "tags": [
+        "science",
+        "wimshurst",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-key-cutting-machine",
+      "slug": "key-cutting-machine",
+      "category": "business-retail",
+      "title": "Key Cutting Machine",
+      "alt": "Editorial gouache illustration of a vintage countertop key cutting machine with a forest-green metal body, two parallel sliding clamps, a circular cutting wheel and a small side lever.",
+      "path": "images/articles/spot/lib-business-key-cutting-machine.png",
+      "tags": [
+        "business",
+        "key",
+        "cutting",
+        "machine"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
