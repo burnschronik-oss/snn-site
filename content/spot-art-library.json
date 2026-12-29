@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1180,
+  "count": 1196,
   "categories": {
-    "socal-culture": 148,
-    "grow-cultivation": 147,
-    "policy-law": 147,
-    "science-lab": 148,
-    "business-retail": 148,
-    "munchies-food": 147,
-    "pop-culture-gaming": 148,
-    "gear-accessories": 147
+    "socal-culture": 150,
+    "grow-cultivation": 148,
+    "policy-law": 150,
+    "science-lab": 150,
+    "business-retail": 150,
+    "munchies-food": 149,
+    "pop-culture-gaming": 150,
+    "gear-accessories": 149
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -18272,6 +18272,250 @@
         "wine",
         "grape",
         "cluster"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-security-metal-detector",
+      "slug": "security-metal-detector",
+      "category": "policy-law",
+      "title": "Security Metal Detector",
+      "alt": "Editorial gouache illustration of a freestanding walk-through courthouse security metal detector shaped like a thick rectangular arch, in dark bronze with two wide supporting feet.",
+      "path": "images/articles/spot/lib-policy-security-metal-detector.png",
+      "tags": [
+        "policy",
+        "security",
+        "metal",
+        "detector"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-irrigation-pivot",
+      "slug": "irrigation-pivot",
+      "category": "grow-cultivation",
+      "title": "Center Pivot Irrigation Tower",
+      "alt": "Editorial gouache illustration of a single section of an agricultural center pivot irrigation system, with a long dark galvanized horizontal pipe carried by an A-frame tower on two large wheels and several hanging sprinkler drops.",
+      "path": "images/articles/spot/lib-grow-irrigation-pivot.png",
+      "tags": [
+        "grow",
+        "irrigation",
+        "pivot"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-sushi-rolls",
+      "slug": "sushi-rolls",
+      "category": "munchies-food",
+      "title": "Sushi Rolls",
+      "alt": "Editorial gouache illustration of six thick sushi maki rolls with dark green seaweed outside, tan rice and visible avocado and salmon centers, arranged on a dark wooden serving board.",
+      "path": "images/articles/spot/lib-munchies-sushi-rolls.png",
+      "tags": [
+        "munchies",
+        "sushi",
+        "rolls"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-copper-kettle",
+      "slug": "copper-kettle",
+      "category": "gear-accessories",
+      "title": "Copper Whistling Kettle",
+      "alt": "Editorial gouache illustration of a rounded hammered copper stovetop kettle with a curved spout, a small whistle cap and a dark wooden arched handle.",
+      "path": "images/articles/spot/lib-gear-copper-kettle.png",
+      "tags": [
+        "gear",
+        "copper",
+        "kettle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-hockey-goal",
+      "slug": "hockey-goal",
+      "category": "pop-culture-gaming",
+      "title": "Ice Hockey Goal",
+      "alt": "Editorial gouache illustration of a single ice hockey goal with a terracotta-red tubular frame and a taut dark brown rear net.",
+      "path": "images/articles/spot/lib-pop-hockey-goal.png",
+      "tags": [
+        "pop",
+        "hockey",
+        "goal"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-emergency-safety-shower",
+      "slug": "emergency-safety-shower",
+      "category": "science-lab",
+      "title": "Laboratory Emergency Shower",
+      "alt": "Editorial gouache illustration of a freestanding laboratory emergency safety shower with deep olive-green pipes, a wide brass overhead shower head, a pull triangle and a lower eyewash basin.",
+      "path": "images/articles/spot/lib-science-emergency-safety-shower.png",
+      "tags": [
+        "science",
+        "emergency",
+        "safety",
+        "shower"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-pallet-stretch-wrapper",
+      "slug": "pallet-stretch-wrapper",
+      "category": "business-retail",
+      "title": "Pallet Stretch Wrapper",
+      "alt": "Editorial gouache illustration of an industrial pallet stretch-wrapping machine with a round dark green turntable, a tall vertical mast and a side carriage holding a roll of tan film.",
+      "path": "images/articles/spot/lib-business-pallet-stretch-wrapper.png",
+      "tags": [
+        "business",
+        "pallet",
+        "stretch",
+        "wrapper"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-bougainvillea",
+      "slug": "bougainvillea",
+      "category": "socal-culture",
+      "title": "Bougainvillea Arch",
+      "alt": "Editorial gouache illustration of a dense climbing bougainvillea with deep green leaves and masses of muted magenta bracts growing over a small curved dark wooden garden trellis.",
+      "path": "images/articles/spot/lib-socal-bougainvillea.png",
+      "tags": [
+        "socal",
+        "bougainvillea",
+        "branch"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-parking-meter",
+      "slug": "parking-meter",
+      "category": "policy-law",
+      "title": "Parking Meter",
+      "alt": "Editorial gouache illustration of a vintage double-headed municipal parking meter with two dark green metal housings and small dark plain windows, mounted on a single cast-iron post.",
+      "path": "images/articles/spot/lib-policy-parking-meter.png",
+      "tags": [
+        "policy",
+        "parking",
+        "meter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-tempura-shrimp",
+      "slug": "tempura-shrimp",
+      "category": "munchies-food",
+      "title": "Tempura Shrimp",
+      "alt": "Editorial gouache illustration of four large shrimp coated in crisp golden tempura batter with their reddish tails exposed, served on a small oval terracotta plate.",
+      "path": "images/articles/spot/lib-munchies-tempura-shrimp.png",
+      "tags": [
+        "munchies",
+        "tempura",
+        "shrimp"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-terrarium",
+      "slug": "glass-terrarium",
+      "category": "gear-accessories",
+      "title": "Geometric Glass Terrarium",
+      "alt": "Editorial gouache illustration of a faceted geometric tabletop terrarium with dark brass framing and smoky panels, containing dark soil, moss and several small reddish succulents.",
+      "path": "images/articles/spot/lib-gear-glass-terrarium.png",
+      "tags": [
+        "gear",
+        "glass",
+        "terrarium"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-dominoes",
+      "slug": "dominoes",
+      "category": "pop-culture-gaming",
+      "title": "Dominoes",
+      "alt": "Editorial gouache illustration of five thick dark walnut domino tiles with cream-colored dot pips, two standing and leaning together and three lying flat.",
+      "path": "images/articles/spot/lib-pop-dominoes.png",
+      "tags": [
+        "pop",
+        "dominoes"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-crookes-radiometer",
+      "slug": "crookes-radiometer",
+      "category": "science-lab",
+      "title": "Crookes Radiometer",
+      "alt": "Editorial gouache illustration of a Crookes radiometer with a thick smoky amber glass bulb on a dark wooden base, containing four dark and bronze vanes on a central vertical spindle.",
+      "path": "images/articles/spot/lib-science-crookes-radiometer.png",
+      "tags": [
+        "science",
+        "crookes",
+        "radiometer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-retail-security-gates",
+      "slug": "retail-security-gates",
+      "category": "business-retail",
+      "title": "Retail Security Gates",
+      "alt": "Editorial gouache illustration of a pair of freestanding retail anti-theft security pedestals joined at their bases, each a tall narrow arch with a dark bronze frame and smoky amber central panel.",
+      "path": "images/articles/spot/lib-business-retail-security-gates.png",
+      "tags": [
+        "business",
+        "retail",
+        "security",
+        "gates"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-citrus-juicer",
+      "slug": "citrus-juicer",
+      "category": "socal-culture",
+      "title": "Ceramic Citrus Juicer",
+      "alt": "Editorial gouache illustration of a handmade deep mustard ceramic citrus reamer with a tall ribbed central cone, a wide juice basin and a side pouring spout.",
+      "path": "images/articles/spot/lib-socal-citrus-juicer.png",
+      "tags": [
+        "socal",
+        "citrus",
+        "juicer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-public-drinking-fountain",
+      "slug": "public-drinking-fountain",
+      "category": "policy-law",
+      "title": "Public Drinking Fountain",
+      "alt": "Editorial gouache illustration of a freestanding cast-iron public drinking fountain in dark forest green, with a wide lower basin, a smaller upper basin and brass spouts.",
+      "path": "images/articles/spot/lib-policy-public-drinking-fountain.png",
+      "tags": [
+        "policy",
+        "public",
+        "drinking",
+        "fountain"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
