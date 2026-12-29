@@ -2,7 +2,7 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 804,
+  "libraryCount": 820,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch7Deferred for continuing after batch 7.",
   "imageLimit": "Batch 7 is in progress; each run is limited to 24 image-generation calls.",
@@ -77,9 +77,11 @@
         "lib-socal-palm-springs-door",
         "lib-socal-midcentury-lamp",
         "lib-socal-butterfly-chair",
-        "lib-socal-adobe-fireplace"
+        "lib-socal-adobe-fireplace",
+        "lib-socal-accordion",
+        "lib-socal-trumpet"
       ],
-      "doneCount": 69,
+      "doneCount": 71,
       "nextIndex": 49,
       "nextId": "lib-socal-fire-pit-chairs"
     },
@@ -152,9 +154,11 @@
         "lib-grow-marigold",
         "lib-grow-straw-bale",
         "lib-grow-cold-frame",
-        "lib-grow-loppers"
+        "lib-grow-loppers",
+        "lib-grow-seed-spreader",
+        "lib-grow-rake"
       ],
-      "doneCount": 68,
+      "doneCount": 70,
       "nextIndex": 43,
       "nextId": "lib-grow-ceramic-planter"
     },
@@ -228,9 +232,11 @@
         "lib-policy-liberty-torch-sculpture",
         "lib-policy-executive-desk",
         "lib-policy-desk-globe",
-        "lib-policy-brass-armillary-sphere"
+        "lib-policy-brass-armillary-sphere",
+        "lib-policy-surveyor-transit-on-tripod",
+        "lib-policy-printing-press"
       ],
-      "doneCount": 69,
+      "doneCount": 71,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -304,9 +310,11 @@
         "lib-science-gc-machine",
         "lib-science-electron-microscope",
         "lib-science-brain-model",
-        "lib-science-glass-bell-jar-with-fern"
+        "lib-science-glass-bell-jar-with-fern",
+        "lib-science-laboratory-spectroscope",
+        "lib-science-liquid-nitrogen-dewar"
       ],
-      "doneCount": 69,
+      "doneCount": 71,
       "nextIndex": 42,
       "nextId": "lib-science-hplc-vial"
     },
@@ -379,9 +387,11 @@
         "lib-business-time-clock",
         "lib-business-staff-break-room-coffee-urn",
         "lib-business-conference-room-projector",
-        "lib-business-office-chair"
+        "lib-business-office-chair",
+        "lib-business-copier",
+        "lib-business-telephone-desk"
       ],
-      "doneCount": 68,
+      "doneCount": 70,
       "nextIndex": 44,
       "nextId": "lib-business-retail-tag-attacher"
     },
@@ -454,9 +464,11 @@
         "lib-munchies-sub-sandwich",
         "lib-munchies-hummus",
         "lib-munchies-nigiri",
-        "lib-munchies-poke-bowl"
+        "lib-munchies-poke-bowl",
+        "lib-munchies-spring-rolls",
+        "lib-munchies-naan"
       ],
-      "doneCount": 68,
+      "doneCount": 70,
       "nextIndex": 42,
       "nextId": "lib-munchies-chicken-tenders"
     },
@@ -530,9 +542,11 @@
         "lib-pop-kazoo",
         "lib-pop-clarinet",
         "lib-pop-claw-machine-pop",
-        "lib-pop-racing-wheel"
+        "lib-pop-racing-wheel",
+        "lib-pop-radio-vintage",
+        "lib-pop-violin"
       ],
-      "doneCount": 69,
+      "doneCount": 71,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -605,14 +619,16 @@
         "lib-gear-padded-bong-travel-case",
         "lib-gear-herb-mill",
         "lib-gear-walnut-lounge-side-table",
-        "lib-gear-multi-drawer-herb-chest"
+        "lib-gear-multi-drawer-herb-chest",
+        "lib-gear-hemp-crossbody-satchel",
+        "lib-gear-wheeled-accessory-cart"
       ],
-      "doneCount": 68,
+      "doneCount": 70,
       "nextIndex": 38,
       "nextId": "lib-gear-dab-rig-color"
     }
   },
-  "doneTotal": 548,
+  "doneTotal": 564,
   "nextRoundRobin": [
     "lib-socal-fire-pit-chairs",
     "lib-grow-ceramic-planter",

@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 804,
+  "count": 820,
   "categories": {
-    "socal-culture": 101,
-    "grow-cultivation": 100,
-    "policy-law": 101,
-    "science-lab": 101,
-    "business-retail": 100,
-    "munchies-food": 100,
-    "pop-culture-gaming": 101,
-    "gear-accessories": 100
+    "socal-culture": 103,
+    "grow-cultivation": 102,
+    "policy-law": 103,
+    "science-lab": 103,
+    "business-retail": 102,
+    "munchies-food": 102,
+    "pop-culture-gaming": 103,
+    "gear-accessories": 102
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -12508,6 +12508,248 @@
         "adobe",
         "corner",
         "fireplace"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-seed-spreader",
+      "slug": "seed-spreader",
+      "category": "grow-cultivation",
+      "title": "Seed Spreader",
+      "alt": "Editorial gouache illustration of a handheld seed spreader.",
+      "path": "images/articles/spot/lib-grow-seed-spreader.png",
+      "tags": [
+        "grow",
+        "seed",
+        "spreader"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-surveyor-transit-on-tripod",
+      "slug": "surveyor-transit-on-tripod",
+      "category": "policy-law",
+      "title": "Surveyor Transit on Tripod",
+      "alt": "Editorial gouache illustration of a brass surveyor transit instrument on a wooden tripod.",
+      "path": "images/articles/spot/lib-policy-surveyor-transit-on-tripod.png",
+      "tags": [
+        "policy",
+        "surveyor",
+        "transit",
+        "tripod"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-laboratory-spectroscope",
+      "slug": "laboratory-spectroscope",
+      "category": "science-lab",
+      "title": "Laboratory Spectroscope",
+      "alt": "Editorial gouache illustration of a brass laboratory spectroscope on a tripod base.",
+      "path": "images/articles/spot/lib-science-laboratory-spectroscope.png",
+      "tags": [
+        "science",
+        "laboratory",
+        "spectroscope"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-copier",
+      "slug": "copier",
+      "category": "business-retail",
+      "title": "Office Copier",
+      "alt": "Editorial gouache illustration of an office copier with blank panels.",
+      "path": "images/articles/spot/lib-business-copier.png",
+      "tags": [
+        "business",
+        "office",
+        "copier"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-spring-rolls",
+      "slug": "spring-rolls",
+      "category": "munchies-food",
+      "title": "Spring Rolls",
+      "alt": "Editorial gouache illustration of spring rolls.",
+      "path": "images/articles/spot/lib-munchies-spring-rolls.png",
+      "tags": [
+        "munchies",
+        "spring",
+        "rolls"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-radio-vintage",
+      "slug": "radio-vintage",
+      "category": "pop-culture-gaming",
+      "title": "Vintage Radio",
+      "alt": "Editorial gouache illustration of a vintage radio with blank dial.",
+      "path": "images/articles/spot/lib-pop-radio-vintage.png",
+      "tags": [
+        "pop",
+        "vintage",
+        "radio"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-hemp-crossbody-satchel",
+      "slug": "hemp-crossbody-satchel",
+      "category": "gear-accessories",
+      "title": "Hemp Crossbody Satchel",
+      "alt": "Editorial gouache illustration of a rust-colored hemp canvas crossbody satchel with a rounded flap, front pocket and brass clasp.",
+      "path": "images/articles/spot/lib-gear-hemp-crossbody-satchel.png",
+      "tags": [
+        "gear",
+        "hemp",
+        "crossbody",
+        "satchel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-accordion",
+      "slug": "accordion",
+      "category": "socal-culture",
+      "title": "Accordion",
+      "alt": "Editorial gouache illustration of a vintage piano accordion.",
+      "path": "images/articles/spot/lib-socal-accordion.png",
+      "tags": [
+        "socal",
+        "accordion"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-rake",
+      "slug": "rake",
+      "category": "grow-cultivation",
+      "title": "Garden Rake",
+      "alt": "Editorial gouache illustration of a garden rake.",
+      "path": "images/articles/spot/lib-grow-rake.png",
+      "tags": [
+        "grow",
+        "garden",
+        "rake"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-printing-press",
+      "slug": "printing-press",
+      "category": "policy-law",
+      "title": "Printing Press",
+      "alt": "Editorial gouache illustration of a vintage printing press.",
+      "path": "images/articles/spot/lib-policy-printing-press.png",
+      "tags": [
+        "policy",
+        "printing",
+        "press"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-liquid-nitrogen-dewar",
+      "slug": "liquid-nitrogen-dewar",
+      "category": "science-lab",
+      "title": "Liquid Nitrogen Dewar",
+      "alt": "Editorial gouache illustration of a liquid nitrogen dewar.",
+      "path": "images/articles/spot/lib-science-liquid-nitrogen-dewar.png",
+      "tags": [
+        "science",
+        "liquid",
+        "nitrogen",
+        "dewar"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-telephone-desk",
+      "slug": "telephone-desk",
+      "category": "business-retail",
+      "title": "Desk Telephone",
+      "alt": "Editorial gouache illustration of a desk telephone.",
+      "path": "images/articles/spot/lib-business-telephone-desk.png",
+      "tags": [
+        "business",
+        "desk",
+        "telephone"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-naan",
+      "slug": "naan",
+      "category": "munchies-food",
+      "title": "Naan Bread",
+      "alt": "Editorial gouache illustration of naan bread.",
+      "path": "images/articles/spot/lib-munchies-naan.png",
+      "tags": [
+        "munchies",
+        "naan",
+        "bread"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-violin",
+      "slug": "violin",
+      "category": "pop-culture-gaming",
+      "title": "Violin",
+      "alt": "Editorial gouache illustration of a violin.",
+      "path": "images/articles/spot/lib-pop-violin.png",
+      "tags": [
+        "pop",
+        "violin"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-wheeled-accessory-cart",
+      "slug": "wheeled-accessory-cart",
+      "category": "gear-accessories",
+      "title": "Wheeled Accessory Cart",
+      "alt": "Editorial gouache illustration of a two-tier brass and walnut wheeled lounge cart with curved handles and empty trays.",
+      "path": "images/articles/spot/lib-gear-wheeled-accessory-cart.png",
+      "tags": [
+        "gear",
+        "wheeled",
+        "accessory",
+        "cart"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-trumpet",
+      "slug": "trumpet",
+      "category": "socal-culture",
+      "title": "Brass Trumpet",
+      "alt": "Editorial gouache illustration of a brass trumpet.",
+      "path": "images/articles/spot/lib-socal-trumpet.png",
+      "tags": [
+        "socal",
+        "brass",
+        "trumpet"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
