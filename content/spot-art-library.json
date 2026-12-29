@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1228,
+  "count": 1242,
   "categories": {
-    "socal-culture": 154,
-    "grow-cultivation": 153,
-    "policy-law": 154,
-    "science-lab": 153,
-    "business-retail": 154,
-    "munchies-food": 153,
-    "pop-culture-gaming": 154,
-    "gear-accessories": 153
+    "socal-culture": 156,
+    "grow-cultivation": 154,
+    "policy-law": 155,
+    "science-lab": 155,
+    "business-retail": 156,
+    "munchies-food": 155,
+    "pop-culture-gaming": 156,
+    "gear-accessories": 155
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -19001,6 +19001,222 @@
         "grow",
         "chamomile",
         "flowers"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-risotto",
+      "slug": "risotto",
+      "category": "munchies-food",
+      "title": "Mushroom Risotto",
+      "alt": "Editorial gouache illustration of creamy mushroom risotto with sliced browned mushrooms and a few green herbs, served in a wide shallow terracotta bowl.",
+      "path": "images/articles/spot/lib-munchies-risotto.png",
+      "tags": [
+        "munchies",
+        "risotto"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-folding-hand-fan",
+      "slug": "folding-hand-fan",
+      "category": "gear-accessories",
+      "title": "Folding Hand Fan",
+      "alt": "Editorial gouache illustration of a large open folding hand fan with dark walnut ribs and deep burgundy fabric panels painted with abstract gold foliage.",
+      "path": "images/articles/spot/lib-gear-folding-hand-fan.png",
+      "tags": [
+        "gear",
+        "folding",
+        "hand",
+        "fan"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-golf-bag",
+      "slug": "golf-bag",
+      "category": "pop-culture-gaming",
+      "title": "Golf Bag",
+      "alt": "Editorial gouache illustration of an olive-green canvas golf bag with brown leather pockets and several wooden and steel golf clubs protruding from the top.",
+      "path": "images/articles/spot/lib-pop-golf-bag.png",
+      "tags": [
+        "pop",
+        "golf",
+        "bag"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-camera-obscura",
+      "slug": "camera-obscura",
+      "category": "science-lab",
+      "title": "Camera Obscura",
+      "alt": "Editorial gouache illustration of an antique portable wooden camera obscura with a brass lens protruding from the front, a hinged dark green hood and walnut panels.",
+      "path": "images/articles/spot/lib-science-camera-obscura.png",
+      "tags": [
+        "science",
+        "camera",
+        "obscura"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-armored-transport-truck",
+      "slug": "armored-transport-truck",
+      "category": "business-retail",
+      "title": "Armored Transport Truck",
+      "alt": "Editorial gouache illustration of a generic armored transport truck with a squat boxy dark olive body, small side windows and heavy black wheels, completely unmarked.",
+      "path": "images/articles/spot/lib-business-armored-transport-truck.png",
+      "tags": [
+        "business",
+        "armored",
+        "transport",
+        "truck"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-cruiser-motorcycle",
+      "slug": "cruiser-motorcycle",
+      "category": "socal-culture",
+      "title": "Cruiser Motorcycle",
+      "alt": "Editorial gouache illustration of a generic vintage cruiser motorcycle in deep forest green with a brown leather seat, dark engine details and two spoked wheels, completely unbranded.",
+      "path": "images/articles/spot/lib-socal-cruiser-motorcycle.png",
+      "tags": [
+        "socal",
+        "cruiser",
+        "motorcycle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-courthouse-revolving-bookcase",
+      "slug": "courthouse-revolving-bookcase",
+      "category": "policy-law",
+      "title": "Revolving Library Bookcase",
+      "alt": "Editorial gouache illustration of an antique revolving walnut library bookcase with four open tiers filled with closed dark green, burgundy and brown books, on a heavy circular base.",
+      "path": "images/articles/spot/lib-policy-courthouse-revolving-bookcase.png",
+      "tags": [
+        "policy",
+        "courthouse",
+        "revolving",
+        "bookcase"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-comfrey",
+      "slug": "comfrey",
+      "category": "grow-cultivation",
+      "title": "Comfrey Plant",
+      "alt": "Editorial gouache illustration of a comfrey plant with large rough broad dark green leaves and hanging clusters of muted purple tubular bell flowers, with a thick root at its base.",
+      "path": "images/articles/spot/lib-grow-comfrey.png",
+      "tags": [
+        "grow",
+        "comfrey",
+        "plant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-shawarma-spit",
+      "slug": "shawarma-spit",
+      "category": "munchies-food",
+      "title": "Shawarma Spit",
+      "alt": "Editorial gouache illustration of a vertical shawarma rotisserie with a tall cone of layered browned meat on a metal spit, a dark bronze heating panel behind it and a round drip tray at the base.",
+      "path": "images/articles/spot/lib-munchies-shawarma-spit.png",
+      "tags": [
+        "munchies",
+        "shawarma",
+        "spit"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-brass-fire-screen",
+      "slug": "brass-fire-screen",
+      "category": "gear-accessories",
+      "title": "Brass Fireplace Screen",
+      "alt": "Editorial gouache illustration of a freestanding three-panel folding fireplace screen with arched antique brass frames and dark bronze fine mesh.",
+      "path": "images/articles/spot/lib-gear-brass-fire-screen.png",
+      "tags": [
+        "gear",
+        "brass",
+        "fire",
+        "screen"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-magic-top-hat",
+      "slug": "magic-top-hat",
+      "category": "pop-culture-gaming",
+      "title": "Magician Top Hat",
+      "alt": "Editorial gouache illustration of an adult stage magician's tall black top hat standing upright beside a slender dark wooden magic wand with brass tips, the two objects touching.",
+      "path": "images/articles/spot/lib-pop-magic-top-hat.png",
+      "tags": [
+        "pop",
+        "magic",
+        "top",
+        "hat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-kipp-gas-generator",
+      "slug": "kipp-gas-generator",
+      "category": "science-lab",
+      "title": "Kipp Gas Generator",
+      "alt": "Editorial gouache illustration of a Kipp gas generator made of three stacked opaque-looking dark amber glass bulbs, with a long upper funnel, a side stopcock and a dark wooden supporting base.",
+      "path": "images/articles/spot/lib-science-kipp-gas-generator.png",
+      "tags": [
+        "science",
+        "kipp",
+        "gas",
+        "generator"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-warehouse-gantry-crane",
+      "slug": "warehouse-gantry-crane",
+      "category": "business-retail",
+      "title": "Warehouse Gantry Crane",
+      "alt": "Editorial gouache illustration of an industrial warehouse gantry crane with mustard-yellow steel beams, two supporting legs and a hanging chain hoist with a large dark hook.",
+      "path": "images/articles/spot/lib-business-warehouse-gantry-crane.png",
+      "tags": [
+        "business",
+        "warehouse",
+        "gantry",
+        "crane"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-yucca",
+      "slug": "yucca",
+      "category": "socal-culture",
+      "title": "Flowering Yucca",
+      "alt": "Editorial gouache illustration of a desert yucca plant with a dense rosette of stiff blue-green sword-shaped leaves and one tall central stalk bearing clusters of cream bell-shaped flowers, rooted in a small mound of soil.",
+      "path": "images/articles/spot/lib-socal-yucca.png",
+      "tags": [
+        "socal",
+        "yucca",
+        "plant"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
