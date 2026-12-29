@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1212,
+  "libraryCount": 1228,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch11Deferred for continuing after batch 11.",
-  "imageLimit": "Batch 11 in progress after 20 image-generation calls and added 64 pieces, library now 1212. Generate without reference images.",
+  "imageLimit": "Batch 11 in progress after 24 image-generation calls and added 80 pieces, library now 1228. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -128,9 +128,11 @@
         "lib-socal-bougainvillea",
         "lib-socal-citrus-juicer",
         "lib-socal-houseplant-monstera",
-        "lib-socal-fiddle-leaf-fig"
+        "lib-socal-fiddle-leaf-fig",
+        "lib-socal-mission-bell",
+        "lib-socal-great-blue-heron"
       ],
-      "doneCount": 120,
+      "doneCount": 122,
       "nextIndex": 49,
       "nextId": "lib-socal-fire-pit-chairs"
     },
@@ -254,9 +256,11 @@
         "lib-grow-irrigation-pivot",
         "lib-grow-garden-scythe",
         "lib-grow-honeybee-smoker",
-        "lib-grow-yarrow"
+        "lib-grow-yarrow",
+        "lib-grow-mint-plant",
+        "lib-grow-chamomile"
       ],
-      "doneCount": 119,
+      "doneCount": 121,
       "nextIndex": 43,
       "nextId": "lib-grow-ceramic-planter"
     },
@@ -381,9 +385,11 @@
         "lib-policy-parking-meter",
         "lib-policy-public-drinking-fountain",
         "lib-policy-civic-bandstand",
-        "lib-policy-traffic-light"
+        "lib-policy-traffic-light",
+        "lib-policy-bus-stop-shelter",
+        "lib-policy-memorial-obelisk"
       ],
-      "doneCount": 120,
+      "doneCount": 122,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -507,9 +513,11 @@
         "lib-science-radio-telescope",
         "lib-science-emergency-safety-shower",
         "lib-science-crookes-radiometer",
-        "lib-science-bacterium-model"
+        "lib-science-bacterium-model",
+        "lib-science-hand-skeleton-model",
+        "lib-science-meteorite"
       ],
-      "doneCount": 119,
+      "doneCount": 121,
       "nextIndex": 42,
       "nextId": "lib-science-gold-leaf-electroscope"
     },
@@ -634,11 +642,13 @@
         "lib-business-pallet-stretch-wrapper",
         "lib-business-retail-security-gates",
         "lib-business-garment-steamer",
-        "lib-business-refrigerated-display-case"
+        "lib-business-refrigerated-display-case",
+        "lib-business-office-binding-machine",
+        "lib-business-escalator"
       ],
-      "doneCount": 120,
-      "nextIndex": 55,
-      "nextId": "lib-business-office-binding-machine"
+      "doneCount": 122,
+      "nextIndex": 58,
+      "nextId": "lib-business-armored-transport-truck"
     },
     "munchies-food": {
       "done": [
@@ -760,9 +770,11 @@
         "lib-munchies-sushi-rolls",
         "lib-munchies-tempura-shrimp",
         "lib-munchies-ceviche",
-        "lib-munchies-pumpkin-pie"
+        "lib-munchies-pumpkin-pie",
+        "lib-munchies-lemon-meringue-pie",
+        "lib-munchies-caramel-popcorn"
       ],
-      "doneCount": 119,
+      "doneCount": 121,
       "nextIndex": 42,
       "nextId": "lib-munchies-chicken-tenders"
     },
@@ -887,9 +899,11 @@
         "lib-pop-hockey-goal",
         "lib-pop-dominoes",
         "lib-pop-concert-stage",
-        "lib-pop-pool-table"
+        "lib-pop-pool-table",
+        "lib-pop-sitar",
+        "lib-pop-theremin"
       ],
-      "doneCount": 120,
+      "doneCount": 122,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -1013,23 +1027,25 @@
         "lib-gear-copper-kettle",
         "lib-gear-glass-terrarium",
         "lib-gear-wooden-floor-loom",
-        "lib-gear-japanese-tea-table"
+        "lib-gear-japanese-tea-table",
+        "lib-gear-spinning-wheel",
+        "lib-gear-porcelain-pitcher-basin"
       ],
-      "doneCount": 119,
-      "nextIndex": 67,
-      "nextId": "lib-gear-spinning-wheel"
+      "doneCount": 121,
+      "nextIndex": 70,
+      "nextId": "lib-gear-folding-hand-fan"
     }
   },
-  "doneTotal": 956,
+  "doneTotal": 972,
   "nextRoundRobin": [
     "lib-socal-fire-pit-chairs",
     "lib-grow-ceramic-planter",
     "lib-policy-law-books-stack",
     "lib-science-gold-leaf-electroscope",
-    "lib-business-office-binding-machine",
+    "lib-business-armored-transport-truck",
     "lib-munchies-chicken-tenders",
     "lib-pop-film-canister",
-    "lib-gear-spinning-wheel"
+    "lib-gear-folding-hand-fan"
   ],
   "batch5Deferred": {
     "skipped": {

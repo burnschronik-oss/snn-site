@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1212,
+  "count": 1228,
   "categories": {
-    "socal-culture": 152,
-    "grow-cultivation": 151,
-    "policy-law": 152,
-    "science-lab": 151,
-    "business-retail": 152,
-    "munchies-food": 151,
-    "pop-culture-gaming": 152,
-    "gear-accessories": 151
+    "socal-culture": 154,
+    "grow-cultivation": 153,
+    "policy-law": 154,
+    "science-lab": 153,
+    "business-retail": 154,
+    "munchies-food": 153,
+    "pop-culture-gaming": 154,
+    "gear-accessories": 153
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -18758,6 +18758,248 @@
       "tags": [
         "grow",
         "yarrow",
+        "flowers"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-lemon-meringue-pie",
+      "slug": "lemon-meringue-pie",
+      "category": "munchies-food",
+      "title": "Lemon Meringue Pie",
+      "alt": "Editorial gouache illustration of a whole lemon meringue pie with a tall layer of toasted cream-colored meringue peaks, one slice removed to reveal the bright golden lemon filling, in a dark green pie dish.",
+      "path": "images/articles/spot/lib-munchies-lemon-meringue-pie.png",
+      "tags": [
+        "munchies",
+        "lemon",
+        "meringue",
+        "pie"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-spinning-wheel",
+      "slug": "spinning-wheel",
+      "category": "gear-accessories",
+      "title": "Wooden Spinning Wheel",
+      "alt": "Editorial gouache illustration of an antique wooden spinning wheel with a large spoked wheel, a small spindle assembly and a three-legged dark walnut base.",
+      "path": "images/articles/spot/lib-gear-spinning-wheel.png",
+      "tags": [
+        "gear",
+        "spinning",
+        "wheel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-sitar",
+      "slug": "sitar",
+      "category": "pop-culture-gaming",
+      "title": "Sitar",
+      "alt": "Editorial gouache illustration of an Indian sitar with a large rounded dark brown gourd body and a very long neck with curved brass frets.",
+      "path": "images/articles/spot/lib-pop-sitar.png",
+      "tags": [
+        "pop",
+        "sitar"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-hand-skeleton-model",
+      "slug": "hand-skeleton-model",
+      "category": "science-lab",
+      "title": "Hand Skeleton Model",
+      "alt": "Editorial gouache illustration of a realistic anatomical model of an adult human hand and wrist skeleton in warm ivory, mounted upright on a small brass rod and dark wooden base.",
+      "path": "images/articles/spot/lib-science-hand-skeleton-model.png",
+      "tags": [
+        "science",
+        "hand",
+        "skeleton",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-office-binding-machine",
+      "slug": "office-binding-machine",
+      "category": "business-retail",
+      "title": "Desktop Binding Machine",
+      "alt": "Editorial gouache illustration of a heavy desktop spiral binding machine with a dark forest-green metal body, a long punching lever and a row of small metal fingers holding a black spiral binding coil.",
+      "path": "images/articles/spot/lib-business-office-binding-machine.png",
+      "tags": [
+        "business",
+        "office",
+        "binding",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-mission-bell",
+      "slug": "mission-bell",
+      "category": "socal-culture",
+      "title": "Mission Bell",
+      "alt": "Editorial gouache illustration of a weathered bronze California mission bell hanging within a single arched tan adobe bell wall with a terracotta tiled cap.",
+      "path": "images/articles/spot/lib-socal-mission-bell.png",
+      "tags": [
+        "socal",
+        "mission",
+        "bell"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-bus-stop-shelter",
+      "slug": "bus-stop-shelter",
+      "category": "policy-law",
+      "title": "Public Bus Shelter",
+      "alt": "Editorial gouache illustration of a public bus stop shelter with a flat dark green roof, smoky bronze side panels, a wooden bench inside and open front.",
+      "path": "images/articles/spot/lib-policy-bus-stop-shelter.png",
+      "tags": [
+        "policy",
+        "bus",
+        "stop",
+        "shelter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-mint-plant",
+      "slug": "mint-plant",
+      "category": "grow-cultivation",
+      "title": "Mint Plant",
+      "alt": "Editorial gouache illustration of a bushy mint plant with upright stems and pairs of serrated green leaves, growing from a compact clump of dark soil and exposed roots.",
+      "path": "images/articles/spot/lib-grow-mint-plant.png",
+      "tags": [
+        "grow",
+        "mint",
+        "plant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-caramel-popcorn",
+      "slug": "caramel-popcorn",
+      "category": "munchies-food",
+      "title": "Caramel Corn",
+      "alt": "Editorial gouache illustration of a heaped glossy mound of amber caramel corn in a small dark teal ceramic bowl.",
+      "path": "images/articles/spot/lib-munchies-caramel-popcorn.png",
+      "tags": [
+        "munchies",
+        "caramel",
+        "popcorn"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-porcelain-pitcher-basin",
+      "slug": "porcelain-pitcher-basin",
+      "category": "gear-accessories",
+      "title": "Ceramic Washstand",
+      "alt": "Editorial gouache illustration of a vintage wooden washstand holding a wide mustard-glazed ceramic basin and a matching round-bellied water pitcher.",
+      "path": "images/articles/spot/lib-gear-porcelain-pitcher-basin.png",
+      "tags": [
+        "gear",
+        "porcelain",
+        "pitcher",
+        "basin"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-theremin",
+      "slug": "theremin",
+      "category": "pop-culture-gaming",
+      "title": "Theremin",
+      "alt": "Editorial gouache illustration of a vintage theremin consisting of a small walnut wooden box mounted on a tall tripod, a vertical brass antenna on one side and a horizontal loop antenna on the other.",
+      "path": "images/articles/spot/lib-pop-theremin.png",
+      "tags": [
+        "pop",
+        "theremin"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-meteorite",
+      "slug": "meteorite",
+      "category": "science-lab",
+      "title": "Iron Meteorite",
+      "alt": "Editorial gouache illustration of a rugged dark bronze-brown iron meteorite with deep thumbprint-like surface depressions, displayed on a low dark wooden museum stand.",
+      "path": "images/articles/spot/lib-science-meteorite.png",
+      "tags": [
+        "science",
+        "meteorite"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-escalator",
+      "slug": "escalator",
+      "category": "business-retail",
+      "title": "Shopping Center Escalator",
+      "alt": "Editorial gouache illustration of a short section of a shopping center escalator with dark metal steps, smoky amber side panels, black handrails and brass landing platforms.",
+      "path": "images/articles/spot/lib-business-escalator.png",
+      "tags": [
+        "business",
+        "escalator"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-great-blue-heron",
+      "slug": "great-blue-heron",
+      "category": "socal-culture",
+      "title": "Great Blue Heron",
+      "alt": "Editorial gouache illustration of a realistic great blue heron standing on a small dark coastal rock, with long slender legs, a curved neck, blue-gray feathers and a long ochre beak.",
+      "path": "images/articles/spot/lib-socal-great-blue-heron.png",
+      "tags": [
+        "socal",
+        "great",
+        "blue",
+        "heron"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-memorial-obelisk",
+      "slug": "memorial-obelisk",
+      "category": "policy-law",
+      "title": "Memorial Obelisk",
+      "alt": "Editorial gouache illustration of a tall four-sided warm gray granite memorial obelisk with a pointed pyramidal top, standing on a stepped square stone base.",
+      "path": "images/articles/spot/lib-policy-memorial-obelisk.png",
+      "tags": [
+        "policy",
+        "memorial",
+        "obelisk"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-chamomile",
+      "slug": "chamomile",
+      "category": "grow-cultivation",
+      "title": "Chamomile Plant",
+      "alt": "Editorial gouache illustration of a chamomile plant with feathery green foliage and several daisy-like flowers with cream petals and raised golden centers, rooted in a small clump of soil.",
+      "path": "images/articles/spot/lib-grow-chamomile.png",
+      "tags": [
+        "grow",
+        "chamomile",
         "flowers"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
