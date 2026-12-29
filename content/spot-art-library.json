@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 726,
+  "count": 742,
   "categories": {
-    "socal-culture": 91,
-    "grow-cultivation": 91,
-    "policy-law": 91,
-    "science-lab": 91,
-    "business-retail": 90,
-    "munchies-food": 91,
-    "pop-culture-gaming": 91,
-    "gear-accessories": 90
+    "socal-culture": 93,
+    "grow-cultivation": 94,
+    "policy-law": 93,
+    "science-lab": 93,
+    "business-retail": 92,
+    "munchies-food": 92,
+    "pop-culture-gaming": 93,
+    "gear-accessories": 92
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -11311,6 +11311,246 @@
         "socal",
         "bighorn",
         "sheep"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-vacuum-sealer",
+      "slug": "vacuum-sealer",
+      "category": "grow-cultivation",
+      "title": "Vacuum Sealer",
+      "alt": "Editorial gouache illustration of a vacuum sealer machine, no logos.",
+      "path": "images/articles/spot/lib-grow-vacuum-sealer.png",
+      "tags": [
+        "grow",
+        "vacuum",
+        "sealer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-city-planning-model",
+      "slug": "city-planning-model",
+      "category": "policy-law",
+      "title": "City Planning Model",
+      "alt": "Editorial gouache illustration of a detailed miniature architectural model of a downtown civic plaza.",
+      "path": "images/articles/spot/lib-policy-city-planning-model.png",
+      "tags": [
+        "policy",
+        "city",
+        "planning",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-mass-spectrometer",
+      "slug": "mass-spectrometer",
+      "category": "science-lab",
+      "title": "Mass Spectrometer",
+      "alt": "Editorial gouache illustration of a mass spectrometer with blank display.",
+      "path": "images/articles/spot/lib-science-mass-spectrometer.png",
+      "tags": [
+        "science",
+        "mass",
+        "spectrometer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-drone-delivery",
+      "slug": "drone-delivery",
+      "category": "business-retail",
+      "title": "Delivery Drone",
+      "alt": "Editorial gouache illustration of a delivery drone with a small package.",
+      "path": "images/articles/spot/lib-business-drone-delivery.png",
+      "tags": [
+        "business",
+        "delivery",
+        "drone"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-kebab",
+      "slug": "kebab",
+      "category": "munchies-food",
+      "title": "Kebab Skewer",
+      "alt": "Editorial gouache illustration of a kebab skewer.",
+      "path": "images/articles/spot/lib-munchies-kebab.png",
+      "tags": [
+        "munchies",
+        "kebab",
+        "skewer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-ocarina",
+      "slug": "ocarina",
+      "category": "pop-culture-gaming",
+      "title": "Ocarina",
+      "alt": "Editorial gouache illustration of an ocarina.",
+      "path": "images/articles/spot/lib-pop-ocarina.png",
+      "tags": [
+        "pop",
+        "ocarina"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-ultrasonic-cleaner",
+      "slug": "ultrasonic-cleaner",
+      "category": "gear-accessories",
+      "title": "Ultrasonic Accessory Cleaner",
+      "alt": "Editorial gouache illustration of an open tabletop ultrasonic accessory cleaner with its lid raised and a wire basket inside.",
+      "path": "images/articles/spot/lib-gear-ultrasonic-cleaner.png",
+      "tags": [
+        "gear",
+        "ultrasonic",
+        "cleaner"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-cowboy-boots",
+      "slug": "cowboy-boots",
+      "category": "socal-culture",
+      "title": "Cowboy Boots",
+      "alt": "Editorial gouache illustration of a pair of tooled leather cowboy boots.",
+      "path": "images/articles/spot/lib-socal-cowboy-boots.png",
+      "tags": [
+        "socal",
+        "cowboy",
+        "boots"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-garden-fork",
+      "slug": "garden-fork",
+      "category": "grow-cultivation",
+      "title": "Garden Fork",
+      "alt": "Editorial gouache illustration of a garden fork.",
+      "path": "images/articles/spot/lib-grow-garden-fork.png",
+      "tags": [
+        "grow",
+        "garden",
+        "fork"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-courthouse-brass-door-knocker",
+      "slug": "courthouse-brass-door-knocker",
+      "category": "policy-law",
+      "title": "Courthouse Brass Door Knocker",
+      "alt": "Editorial gouache illustration of an ornate brass courthouse door knocker on a wooden door panel.",
+      "path": "images/articles/spot/lib-policy-courthouse-brass-door-knocker.png",
+      "tags": [
+        "policy",
+        "courthouse",
+        "brass",
+        "door",
+        "knocker"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-refractometer",
+      "slug": "refractometer",
+      "category": "science-lab",
+      "title": "Refractometer",
+      "alt": "Editorial gouache illustration of a handheld refractometer.",
+      "path": "images/articles/spot/lib-science-refractometer.png",
+      "tags": [
+        "science",
+        "refractometer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-bicycle-courier",
+      "slug": "bicycle-courier",
+      "category": "business-retail",
+      "title": "Courier Bicycle",
+      "alt": "Editorial gouache illustration of a courier bicycle with a delivery bag.",
+      "path": "images/articles/spot/lib-business-bicycle-courier.png",
+      "tags": [
+        "business",
+        "courier",
+        "bicycle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-flute",
+      "slug": "flute",
+      "category": "pop-culture-gaming",
+      "title": "Flute",
+      "alt": "Editorial gouache illustration of a flute.",
+      "path": "images/articles/spot/lib-pop-flute.png",
+      "tags": [
+        "pop",
+        "flute"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-standing-pedestal-ashtray",
+      "slug": "standing-pedestal-ashtray",
+      "category": "gear-accessories",
+      "title": "Standing Pedestal Ashtray",
+      "alt": "Editorial gouache illustration of a tall freestanding antique brass pedestal ashtray with a wide flared bowl and a round floor base.",
+      "path": "images/articles/spot/lib-gear-standing-pedestal-ashtray.png",
+      "tags": [
+        "gear",
+        "standing",
+        "pedestal",
+        "ashtray"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-cowboy-hat",
+      "slug": "cowboy-hat",
+      "category": "socal-culture",
+      "title": "Cowboy Hat",
+      "alt": "Editorial gouache illustration of a felt cowboy hat.",
+      "path": "images/articles/spot/lib-socal-cowboy-hat.png",
+      "tags": [
+        "socal",
+        "cowboy",
+        "hat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-anemometer",
+      "slug": "anemometer",
+      "category": "grow-cultivation",
+      "title": "Anemometer",
+      "alt": "Editorial gouache illustration of a handheld anemometer.",
+      "path": "images/articles/spot/lib-grow-anemometer.png",
+      "tags": [
+        "grow",
+        "anemometer"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
