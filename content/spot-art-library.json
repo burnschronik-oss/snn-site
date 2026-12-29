@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1478,
+  "count": 1494,
   "categories": {
-    "socal-culture": 185,
-    "grow-cultivation": 185,
-    "policy-law": 185,
-    "science-lab": 185,
-    "business-retail": 185,
-    "munchies-food": 184,
-    "pop-culture-gaming": 184,
-    "gear-accessories": 185
+    "socal-culture": 187,
+    "grow-cultivation": 187,
+    "policy-law": 187,
+    "science-lab": 187,
+    "business-retail": 187,
+    "munchies-food": 186,
+    "pop-culture-gaming": 186,
+    "gear-accessories": 187
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -22785,6 +22785,250 @@
         "commercial",
         "coffee",
         "roaster"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-pineapple",
+      "slug": "pineapple",
+      "category": "munchies-food",
+      "title": "Pineapple",
+      "alt": "Editorial gouache illustration of a whole ripe pineapple with a rough golden brown diamond patterned rind and a tall crown of long pointed green leaves.",
+      "path": "images/articles/spot/lib-munchies-pineapple.png",
+      "tags": [
+        "munchies",
+        "pineapple"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-suit-of-armor",
+      "slug": "suit-of-armor",
+      "category": "pop-culture-gaming",
+      "title": "Suit of Armor",
+      "alt": "Editorial gouache illustration of a full suit of medieval steel armor with a closed helmet, broad shoulder plates and articulated legs, standing on a dark wooden base.",
+      "path": "images/articles/spot/lib-pop-suit-of-armor.png",
+      "tags": [
+        "pop",
+        "suit",
+        "of",
+        "armor"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-brass-ceiling-fan",
+      "slug": "brass-ceiling-fan",
+      "category": "gear-accessories",
+      "title": "Brass Ceiling Fan",
+      "alt": "Editorial gouache illustration of a vintage brass ceiling fan with four broad dark walnut blades and a short mounting rod.",
+      "path": "images/articles/spot/lib-gear-brass-ceiling-fan.png",
+      "tags": [
+        "gear",
+        "brass",
+        "ceiling",
+        "fan"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-windsurfing-rig",
+      "slug": "windsurfing-rig",
+      "category": "socal-culture",
+      "title": "Windsurfing Rig",
+      "alt": "Editorial gouache illustration of a windsurfing rig with a long dark teal board, an upright mast, a curved boom and a full triangular sail in burnt orange and warm tan.",
+      "path": "images/articles/spot/lib-socal-windsurfing-rig.png",
+      "tags": [
+        "socal",
+        "windsurfing",
+        "rig"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-broadfork",
+      "slug": "broadfork",
+      "category": "grow-cultivation",
+      "title": "Broadfork",
+      "alt": "Editorial gouache illustration of a broad garden broadfork with two upright wooden handles joined by a steel crossbar and five long slightly curved dark steel tines.",
+      "path": "images/articles/spot/lib-grow-broadfork.png",
+      "tags": [
+        "grow",
+        "broadfork"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-railway-station",
+      "slug": "railway-station",
+      "category": "policy-law",
+      "title": "Railway Station",
+      "alt": "Editorial gouache illustration of a historic brick railway station with a large arched glass and iron roof, two stone towers and short sections of railway track in front.",
+      "path": "images/articles/spot/lib-policy-railway-station.png",
+      "tags": [
+        "policy",
+        "railway",
+        "station"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-periscope",
+      "slug": "periscope",
+      "category": "science-lab",
+      "title": "Periscope",
+      "alt": "Editorial gouache illustration of a tall brass periscope with offset upper and lower angled boxes, dark rectangular lenses and a sturdy dark green metal mount.",
+      "path": "images/articles/spot/lib-science-periscope.png",
+      "tags": [
+        "science",
+        "periscope"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-circular-table-saw",
+      "slug": "circular-table-saw",
+      "category": "business-retail",
+      "title": "Circular Table Saw",
+      "alt": "Editorial gouache illustration of a woodworking table saw with a dark green cabinet, a flat gray metal top, a partly exposed circular saw blade and a side fence.",
+      "path": "images/articles/spot/lib-business-circular-table-saw.png",
+      "tags": [
+        "business",
+        "circular",
+        "table",
+        "saw"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-grilled-lamb-chops",
+      "slug": "grilled-lamb-chops",
+      "category": "munchies-food",
+      "title": "Grilled Lamb Chops",
+      "alt": "Editorial gouache illustration of three grilled lamb chops with long exposed bones and dark grill marks, arranged on a round wooden board with a sprig of rosemary.",
+      "path": "images/articles/spot/lib-munchies-grilled-lamb-chops.png",
+      "tags": [
+        "munchies",
+        "grilled",
+        "lamb",
+        "chops"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-ballet-pointe-shoes",
+      "slug": "ballet-pointe-shoes",
+      "category": "pop-culture-gaming",
+      "title": "Ballet Pointe Shoes",
+      "alt": "Editorial gouache illustration of a pair of satin ballet pointe shoes in muted dusty rose, with long ribbons loosely trailing beside them.",
+      "path": "images/articles/spot/lib-pop-ballet-pointe-shoes.png",
+      "tags": [
+        "pop",
+        "ballet",
+        "pointe",
+        "shoes"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-rattan-laundry-hamper",
+      "slug": "rattan-laundry-hamper",
+      "category": "gear-accessories",
+      "title": "Rattan Laundry Hamper",
+      "alt": "Editorial gouache illustration of a tall oval rattan laundry hamper with two woven side handles and a hinged lid, slightly open to reveal folded rust brown and olive green fabric.",
+      "path": "images/articles/spot/lib-gear-rattan-laundry-hamper.png",
+      "tags": [
+        "gear",
+        "rattan",
+        "laundry",
+        "hamper"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-midcentury-swimming-pool",
+      "slug": "midcentury-swimming-pool",
+      "category": "socal-culture",
+      "title": "Midcentury Swimming Pool",
+      "alt": "Editorial gouache illustration of a kidney shaped midcentury swimming pool with muted turquoise water, warm tan stone coping and a curved brass entry ladder.",
+      "path": "images/articles/spot/lib-socal-midcentury-swimming-pool.png",
+      "tags": [
+        "socal",
+        "midcentury",
+        "swimming",
+        "pool"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-staghorn-fern",
+      "slug": "staghorn-fern",
+      "category": "grow-cultivation",
+      "title": "Staghorn Fern",
+      "alt": "Editorial gouache illustration of a staghorn fern mounted on a rough vertical piece of brown bark, with wide forked green fronds shaped like antlers.",
+      "path": "images/articles/spot/lib-grow-staghorn-fern.png",
+      "tags": [
+        "grow",
+        "staghorn",
+        "fern"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-aerial-cable-car",
+      "slug": "aerial-cable-car",
+      "category": "policy-law",
+      "title": "Aerial Cable Car",
+      "alt": "Editorial gouache illustration of an aerial cable car cabin painted dark red with warm brass trim, suspended from a thick steel cable between two short support towers.",
+      "path": "images/articles/spot/lib-policy-aerial-cable-car.png",
+      "tags": [
+        "policy",
+        "aerial",
+        "cable",
+        "car"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-observatory",
+      "slug": "observatory",
+      "category": "science-lab",
+      "title": "Astronomical Observatory",
+      "alt": "Editorial gouache illustration of an astronomical observatory building with a round warm stone base, a dark green copper dome and a wide open slit revealing a brass telescope.",
+      "path": "images/articles/spot/lib-science-observatory.png",
+      "tags": [
+        "science",
+        "observatory"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-cargo-airship",
+      "slug": "cargo-airship",
+      "category": "business-retail",
+      "title": "Cargo Airship",
+      "alt": "Editorial gouache illustration of a large cargo airship with an elongated warm brown fabric envelope, tail fins, small engines and an attached dark green cargo gondola.",
+      "path": "images/articles/spot/lib-business-cargo-airship.png",
+      "tags": [
+        "business",
+        "cargo",
+        "airship"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
