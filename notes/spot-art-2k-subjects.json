@@ -6408,8 +6408,8 @@
         "slug": "tool-caddy",
         "title": "Garden Tool Caddy",
         "category": "grow-cultivation",
-        "prompt": "a garden tool caddy with tools",
-        "alt": "Editorial gouache illustration of a garden tool caddy with tools.",
+        "prompt": "a wooden garden tool caddy holding a hand cultivator and a dibber",
+        "alt": "Editorial gouache illustration of a wooden garden tool caddy holding a hand cultivator and a dibber.",
         "tags": [
           "grow",
           "garden",
@@ -8836,10 +8836,10 @@
         "n": 125,
         "id": "lib-policy-post-office-box",
         "slug": "post-office-box",
-        "title": "Post Office Box",
+        "title": "Post Office Box Bank",
         "category": "policy-law",
-        "prompt": "a post office box door with blank plate",
-        "alt": "Editorial gouache illustration of a post office box door with blank plate.",
+        "prompt": "a bank of antique brass post office boxes with small glass windows",
+        "alt": "Editorial gouache illustration of a bank of antique brass post office boxes with small glass windows.",
         "tags": [
           "policy",
           "post",
@@ -9796,8 +9796,8 @@
         "slug": "civic-loving-cup-trophy",
         "title": "Civic Loving Cup Trophy",
         "category": "policy-law",
-        "prompt": "a polished silver two-handled loving cup trophy on a wooden base, no engraving",
-        "alt": "Editorial gouache illustration of a polished silver two-handled loving cup trophy on a wooden base, no engraving.",
+        "prompt": "an antique brass two-handled civic loving cup trophy on a wooden base",
+        "alt": "Editorial gouache illustration of an antique brass two-handled civic loving cup trophy on a wooden base.",
         "tags": [
           "policy",
           "civic",
@@ -10268,8 +10268,8 @@
         "slug": "wooden-soapbox",
         "title": "Wooden Soapbox",
         "category": "policy-law",
-        "prompt": "a weathered wooden speaker's soapbox with metal corner brackets",
-        "alt": "Editorial gouache illustration of a weathered wooden speaker's soapbox with metal corner brackets.",
+        "prompt": "a weathered wooden standing box with metal corner brackets",
+        "alt": "Editorial gouache illustration of a weathered wooden standing box with metal corner brackets.",
         "tags": [
           "policy",
           "wooden",
@@ -12469,8 +12469,8 @@
         "slug": "leaf-cross-section",
         "title": "Leaf Cross Section",
         "category": "science-lab",
-        "prompt": "a leaf cross section illustration",
-        "alt": "Editorial gouache illustration of a leaf cross section illustration.",
+        "prompt": "a three-dimensional cutaway model of a section of a leaf",
+        "alt": "Editorial gouache illustration of a three-dimensional cutaway model of a section of a leaf.",
         "tags": [
           "science",
           "leaf",
@@ -12560,10 +12560,10 @@
         "n": 145,
         "id": "lib-science-chloroplast",
         "slug": "chloroplast",
-        "title": "Chloroplast",
+        "title": "Chloroplast Model",
         "category": "science-lab",
-        "prompt": "a chloroplast illustration",
-        "alt": "Editorial gouache illustration of a chloroplast illustration.",
+        "prompt": "a three-dimensional cutaway model of a chloroplast",
+        "alt": "Editorial gouache illustration of a three-dimensional cutaway model of a chloroplast.",
         "tags": [
           "science",
           "chloroplast"
@@ -13057,8 +13057,8 @@
         "slug": "aroma-sample-stand",
         "title": "Aroma Sample Stand",
         "category": "science-lab",
-        "prompt": "a rotating wooden aroma sample stand holding small glass sniffing jars",
-        "alt": "Editorial gouache illustration of a rotating wooden aroma sample stand holding small glass sniffing jars.",
+        "prompt": "a two-tier rotating wooden aroma sample stand holding small glass sniffing jars",
+        "alt": "Editorial gouache illustration of a two-tier rotating wooden aroma sample stand holding small glass sniffing jars.",
         "tags": [
           "science",
           "aroma",
@@ -16978,8 +16978,8 @@
         "slug": "counter-brochure-carousel",
         "title": "Counter Brochure Carousel",
         "category": "business-retail",
-        "prompt": "a rotating counter carousel with tiered pockets, no text",
-        "alt": "Editorial gouache illustration of a rotating counter carousel with tiered pockets, no text.",
+        "prompt": "a rotating walnut countertop carousel holding folded brochures",
+        "alt": "Editorial gouache illustration of a rotating walnut countertop carousel holding folded brochures.",
         "tags": [
           "business",
           "counter",
@@ -17027,8 +17027,8 @@
         "slug": "mail-sorting-cubby",
         "title": "Mail Sorting Cubby",
         "category": "business-retail",
-        "prompt": "a wooden mail sorting cubby with pigeonhole compartments",
-        "alt": "Editorial gouache illustration of a wooden mail sorting cubby with pigeonhole compartments.",
+        "prompt": "a freestanding wooden mail sorting cabinet with open compartments",
+        "alt": "Editorial gouache illustration of a freestanding wooden mail sorting cabinet with open compartments.",
         "tags": [
           "business",
           "mail",
@@ -17182,10 +17182,10 @@
         "n": 220,
         "id": "lib-business-cafe-table-condiment-caddy",
         "slug": "cafe-table-condiment-caddy",
-        "title": "Cafe Table Condiment Caddy",
+        "title": "Cafe Condiment Caddy",
         "category": "business-retail",
-        "prompt": "a metal cafe table caddy holding shakers and napkins",
-        "alt": "Editorial gouache illustration of a metal cafe table caddy holding shakers and napkins.",
+        "prompt": "a metal cafe table condiment caddy holding a sugar bowl and a cloth napkin",
+        "alt": "Editorial gouache illustration of a metal cafe table condiment caddy holding a sugar bowl and a cloth napkin.",
         "tags": [
           "business",
           "cafe",
@@ -17249,10 +17249,10 @@
         "n": 224,
         "id": "lib-business-shop-awning-bracket",
         "slug": "shop-awning-bracket",
-        "title": "Shop Awning Bracket",
+        "title": "Shop Awning on Iron Brackets",
         "category": "business-retail",
-        "prompt": "a wrought-iron shop awning bracket with a rolled canvas awning",
-        "alt": "Editorial gouache illustration of a wrought-iron shop awning bracket with a rolled canvas awning.",
+        "prompt": "a striped canvas shop awning supported by iron brackets",
+        "alt": "Editorial gouache illustration of a striped canvas shop awning supported by iron brackets.",
         "tags": [
           "business",
           "shop",
@@ -26584,17 +26584,17 @@
       },
       {
         "n": 163,
-        "id": "lib-gear-corn-cob-pipe",
-        "slug": "corn-cob-pipe",
-        "title": "Corn Cob Pipe",
+        "id": "lib-gear-leather-lounge-recliner",
+        "slug": "leather-lounge-recliner",
+        "title": "Leather Lounge Recliner",
         "category": "gear-accessories",
-        "prompt": "a corn cob pipe",
-        "alt": "Editorial gouache illustration of a corn cob pipe.",
+        "prompt": "a tufted cognac brown leather lounge recliner with wide padded arms and short wooden feet",
+        "alt": "Editorial gouache illustration of a tufted cognac brown leather lounge recliner with wide padded arms and short wooden feet.",
         "tags": [
           "gear",
-          "corn",
-          "cob",
-          "pipe"
+          "leather",
+          "lounge",
+          "recliner"
         ],
         "pilot": false
       },
@@ -26615,17 +26615,17 @@
       },
       {
         "n": 165,
-        "id": "lib-gear-ashtray-with-cork-knocker",
-        "slug": "ashtray-with-cork-knocker",
-        "title": "Ashtray with Cork Knocker",
+        "id": "lib-gear-rattan-peacock-chair",
+        "slug": "rattan-peacock-chair",
+        "title": "Rattan Peacock Chair",
         "category": "gear-accessories",
-        "prompt": "a round ashtray with a cork knocker in the center",
-        "alt": "Editorial gouache illustration of a round ashtray with a cork knocker in the center.",
+        "prompt": "a rattan peacock lounge chair with a tall fan-shaped woven back and a dark green seat cushion",
+        "alt": "Editorial gouache illustration of a rattan peacock lounge chair with a tall fan-shaped woven back and a dark green seat cushion.",
         "tags": [
           "gear",
-          "ashtray",
-          "cork",
-          "knocker"
+          "rattan",
+          "peacock",
+          "chair"
         ],
         "pilot": false
       },
@@ -26647,155 +26647,164 @@
       },
       {
         "n": 167,
-        "id": "lib-gear-one-hitter-bat",
-        "slug": "one-hitter-bat",
-        "title": "One-Hitter Bat",
+        "id": "lib-gear-moroccan-leather-pouf",
+        "slug": "moroccan-leather-pouf",
+        "title": "Moroccan Leather Pouf",
         "category": "gear-accessories",
-        "prompt": "a one-hitter bat",
-        "alt": "Editorial gouache illustration of a one-hitter bat.",
+        "prompt": "a round stitched terracotta Moroccan leather floor pouf with geometric embroidered panels",
+        "alt": "Editorial gouache illustration of a round stitched terracotta Moroccan leather floor pouf with geometric embroidered panels.",
         "tags": [
           "gear",
-          "one",
-          "hitter",
-          "bat"
+          "moroccan",
+          "leather",
+          "pouf"
         ],
         "pilot": false
       },
       {
         "n": 168,
-        "id": "lib-gear-glass-blunt",
-        "slug": "glass-blunt",
-        "title": "Glass Blunt",
+        "id": "lib-gear-brass-three-arm-candelabra",
+        "slug": "brass-three-arm-candelabra",
+        "title": "Brass Candelabra",
         "category": "gear-accessories",
-        "prompt": "a glass blunt tube",
-        "alt": "Editorial gouache illustration of a glass blunt tube.",
+        "prompt": "an antique brass three-arm candelabra holding three lit beeswax taper candles",
+        "alt": "Editorial gouache illustration of an antique brass three-arm candelabra holding three lit beeswax taper candles.",
         "tags": [
           "gear",
-          "glass",
-          "blunt"
+          "brass",
+          "three",
+          "arm",
+          "candelabra"
         ],
         "pilot": false
       },
       {
         "n": 169,
-        "id": "lib-gear-chillum-stone",
-        "slug": "chillum-stone",
-        "title": "Stone Chillum",
+        "id": "lib-gear-cane-folding-privacy-screen",
+        "slug": "cane-folding-privacy-screen",
+        "title": "Cane Folding Privacy Screen",
         "category": "gear-accessories",
-        "prompt": "a stone chillum",
-        "alt": "Editorial gouache illustration of a stone chillum.",
+        "prompt": "a freestanding three-panel folding walnut room divider with woven cane panels arranged in a zigzag",
+        "alt": "Editorial gouache illustration of a freestanding three-panel folding walnut room divider with woven cane panels arranged in a zigzag.",
         "tags": [
           "gear",
-          "stone",
-          "chillum"
+          "cane",
+          "folding",
+          "privacy",
+          "screen"
         ],
         "pilot": false
       },
       {
         "n": 170,
-        "id": "lib-gear-bubbler-mini",
-        "slug": "bubbler-mini",
-        "title": "Mini Glass Bubbler",
+        "id": "lib-gear-copper-hookah",
+        "slug": "copper-hookah",
+        "title": "Copper Hookah",
         "category": "gear-accessories",
-        "prompt": "a mini glass bubbler",
-        "alt": "Editorial gouache illustration of a mini glass bubbler.",
+        "prompt": "a hookah with a bulbous ribbed teal glass base, a tall copper stem and one flexible dark brown hose",
+        "alt": "Editorial gouache illustration of a hookah with a bulbous ribbed teal glass base, a tall copper stem and one flexible dark brown hose.",
         "tags": [
           "gear",
-          "mini",
-          "glass",
-          "bubbler"
+          "copper",
+          "hookah"
         ],
         "pilot": false
       },
       {
         "n": 171,
-        "id": "lib-gear-recycler-bong",
-        "slug": "recycler-bong",
-        "title": "Recycler Bong",
+        "id": "lib-gear-herbal-oil-infuser",
+        "slug": "herbal-oil-infuser",
+        "title": "Herbal Oil Infuser",
         "category": "gear-accessories",
-        "prompt": "a recycler glass bong",
-        "alt": "Editorial gouache illustration of a recycler glass bong.",
+        "prompt": "a tabletop herbal oil infuser appliance with a dark green rounded base, a stainless steel infusion jug and a closed lid",
+        "alt": "Editorial gouache illustration of a tabletop herbal oil infuser appliance with a dark green rounded base, a stainless steel infusion jug and a closed lid.",
         "tags": [
           "gear",
-          "recycler",
-          "bong"
+          "herbal",
+          "oil",
+          "infuser"
         ],
         "pilot": false
       },
       {
         "n": 172,
-        "id": "lib-gear-percolator-bong",
-        "slug": "percolator-bong",
-        "title": "Percolator Bong",
+        "id": "lib-gear-woven-throw-blanket-basket",
+        "slug": "woven-throw-blanket-basket",
+        "title": "Woven Blanket Basket",
         "category": "gear-accessories",
-        "prompt": "a glass bong with percolator",
-        "alt": "Editorial gouache illustration of a glass bong with percolator.",
+        "prompt": "a low round wicker basket holding a folded rust-red and olive wool throw blanket",
+        "alt": "Editorial gouache illustration of a low round wicker basket holding a folded rust-red and olive wool throw blanket.",
         "tags": [
           "gear",
-          "percolator",
-          "bong"
+          "woven",
+          "throw",
+          "blanket",
+          "basket"
         ],
         "pilot": false
       },
       {
         "n": 173,
-        "id": "lib-gear-mini-bong",
-        "slug": "mini-bong",
-        "title": "Mini Bong",
+        "id": "lib-gear-velvet-smoking-jacket",
+        "slug": "velvet-smoking-jacket",
+        "title": "Velvet Smoking Jacket",
         "category": "gear-accessories",
-        "prompt": "a mini glass bong",
-        "alt": "Editorial gouache illustration of a mini glass bong.",
+        "prompt": "a burgundy velvet smoking jacket with dark shawl lapels and a tied waist sash, displayed on a wooden hanger",
+        "alt": "Editorial gouache illustration of a burgundy velvet smoking jacket with dark shawl lapels and a tied waist sash, displayed on a wooden hanger.",
         "tags": [
           "gear",
-          "mini",
-          "bong"
+          "velvet",
+          "smoking",
+          "jacket"
         ],
         "pilot": false
       },
       {
         "n": 174,
-        "id": "lib-gear-bong-bowl",
-        "slug": "bong-bowl",
-        "title": "Glass Bong Bowl",
+        "id": "lib-gear-ceramic-aroma-oil-warmer",
+        "slug": "ceramic-aroma-oil-warmer",
+        "title": "Ceramic Aroma Oil Warmer",
         "category": "gear-accessories",
-        "prompt": "a glass bong bowl",
-        "alt": "Editorial gouache illustration of a glass bong bowl.",
+        "prompt": "a bulbous mustard-yellow ceramic aroma oil warmer with a shallow dish on top and an arched opening containing a lit tealight",
+        "alt": "Editorial gouache illustration of a bulbous mustard-yellow ceramic aroma oil warmer with a shallow dish on top and an arched opening containing a lit tealight.",
         "tags": [
           "gear",
-          "glass",
-          "bong",
-          "bowl"
+          "ceramic",
+          "aroma",
+          "oil",
+          "warmer"
         ],
         "pilot": false
       },
       {
         "n": 175,
-        "id": "lib-gear-downstem",
-        "slug": "downstem",
-        "title": "Glass Downstem",
+        "id": "lib-gear-leather-lounge-slippers",
+        "slug": "leather-lounge-slippers",
+        "title": "Leather Lounge Slippers",
         "category": "gear-accessories",
-        "prompt": "a glass downstem",
-        "alt": "Editorial gouache illustration of a glass downstem.",
+        "prompt": "a pair of deep brown leather closed-toe lounge slippers with dark green velvet uppers",
+        "alt": "Editorial gouache illustration of a pair of deep brown leather closed-toe lounge slippers with dark green velvet uppers.",
         "tags": [
           "gear",
-          "glass",
-          "downstem"
+          "leather",
+          "lounge",
+          "slippers"
         ],
         "pilot": false
       },
       {
         "n": 176,
-        "id": "lib-gear-carb-cap-bubble",
-        "slug": "carb-cap-bubble",
-        "title": "Bubble Carb Cap",
+        "id": "lib-gear-walnut-valet-stand",
+        "slug": "walnut-valet-stand",
+        "title": "Walnut Valet Stand",
         "category": "gear-accessories",
-        "prompt": "a bubble carb cap",
-        "alt": "Editorial gouache illustration of a bubble carb cap.",
+        "prompt": "a freestanding walnut clothing valet stand with a curved shoulder hanger on top, a small accessory tray and a horizontal lower bar",
+        "alt": "Editorial gouache illustration of a freestanding walnut clothing valet stand with a curved shoulder hanger on top, a small accessory tray and a horizontal lower bar.",
         "tags": [
           "gear",
-          "bubble",
-          "carb",
-          "cap"
+          "walnut",
+          "valet",
+          "stand"
         ],
         "pilot": false
       },
@@ -29136,6 +29145,78 @@
       "oldTitle": "Metal Lighter Case",
       "newId": "lib-gear-glassware-drying-stand",
       "reason": "Batch 7: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-corn-cob-pipe",
+      "oldTitle": "Corn Cob Pipe",
+      "newId": "lib-gear-leather-lounge-recliner",
+      "reason": "Batch 8: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-ashtray-with-cork-knocker",
+      "oldTitle": "Ashtray with Cork Knocker",
+      "newId": "lib-gear-rattan-peacock-chair",
+      "reason": "Batch 8: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-one-hitter-bat",
+      "oldTitle": "One-Hitter Bat",
+      "newId": "lib-gear-moroccan-leather-pouf",
+      "reason": "Batch 8: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-glass-blunt",
+      "oldTitle": "Glass Blunt",
+      "newId": "lib-gear-brass-three-arm-candelabra",
+      "reason": "Batch 8: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-chillum-stone",
+      "oldTitle": "Stone Chillum",
+      "newId": "lib-gear-cane-folding-privacy-screen",
+      "reason": "Batch 8: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-bubbler-mini",
+      "oldTitle": "Mini Glass Bubbler",
+      "newId": "lib-gear-copper-hookah",
+      "reason": "Batch 8: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-recycler-bong",
+      "oldTitle": "Recycler Bong",
+      "newId": "lib-gear-herbal-oil-infuser",
+      "reason": "Batch 8: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-percolator-bong",
+      "oldTitle": "Percolator Bong",
+      "newId": "lib-gear-woven-throw-blanket-basket",
+      "reason": "Batch 8: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-mini-bong",
+      "oldTitle": "Mini Bong",
+      "newId": "lib-gear-velvet-smoking-jacket",
+      "reason": "Batch 8: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-bong-bowl",
+      "oldTitle": "Glass Bong Bowl",
+      "newId": "lib-gear-ceramic-aroma-oil-warmer",
+      "reason": "Batch 8: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-downstem",
+      "oldTitle": "Glass Downstem",
+      "newId": "lib-gear-leather-lounge-slippers",
+      "reason": "Batch 8: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-carb-cap-bubble",
+      "oldTitle": "Bubble Carb Cap",
+      "newId": "lib-gear-walnut-valet-stand",
+      "reason": "Batch 8: near-duplicate gear variant replaced with a distinct 3D object"
     }
   ]
 }

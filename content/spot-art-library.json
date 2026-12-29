@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 867,
+  "count": 883,
   "categories": {
-    "socal-culture": 108,
-    "grow-cultivation": 108,
-    "policy-law": 109,
-    "science-lab": 109,
-    "business-retail": 108,
-    "munchies-food": 108,
-    "pop-culture-gaming": 109,
-    "gear-accessories": 108
+    "socal-culture": 110,
+    "grow-cultivation": 110,
+    "policy-law": 111,
+    "science-lab": 111,
+    "business-retail": 110,
+    "munchies-food": 110,
+    "pop-culture-gaming": 111,
+    "gear-accessories": 110
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -13471,6 +13471,249 @@
         "glassware",
         "drying",
         "stand"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-hummingbird",
+      "slug": "hummingbird",
+      "category": "socal-culture",
+      "title": "Hummingbird",
+      "alt": "Editorial gouache illustration of a hummingbird hovering.",
+      "path": "images/articles/spot/lib-socal-hummingbird.png",
+      "tags": [
+        "socal",
+        "hummingbird"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-window-planter",
+      "slug": "window-planter",
+      "category": "grow-cultivation",
+      "title": "Window Box Planter",
+      "alt": "Editorial gouache illustration of a window box planter with herbs.",
+      "path": "images/articles/spot/lib-grow-window-planter.png",
+      "tags": [
+        "grow",
+        "window",
+        "box",
+        "planter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-wooden-soapbox",
+      "slug": "wooden-soapbox",
+      "category": "policy-law",
+      "title": "Wooden Soapbox",
+      "alt": "Editorial gouache illustration of a weathered wooden standing box with metal corner brackets.",
+      "path": "images/articles/spot/lib-policy-wooden-soapbox.png",
+      "tags": [
+        "policy",
+        "wooden",
+        "soapbox"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-aroma-sample-stand",
+      "slug": "aroma-sample-stand",
+      "category": "science-lab",
+      "title": "Aroma Sample Stand",
+      "alt": "Editorial gouache illustration of a two-tier rotating wooden aroma sample stand holding small glass sniffing jars.",
+      "path": "images/articles/spot/lib-science-aroma-sample-stand.png",
+      "tags": [
+        "science",
+        "aroma",
+        "sample",
+        "stand"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-counter-brochure-carousel",
+      "slug": "counter-brochure-carousel",
+      "category": "business-retail",
+      "title": "Counter Brochure Carousel",
+      "alt": "Editorial gouache illustration of a rotating walnut countertop carousel holding folded brochures.",
+      "path": "images/articles/spot/lib-business-counter-brochure-carousel.png",
+      "tags": [
+        "business",
+        "counter",
+        "brochure",
+        "carousel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-meatloaf",
+      "slug": "meatloaf",
+      "category": "munchies-food",
+      "title": "Meatloaf",
+      "alt": "Editorial gouache illustration of meatloaf.",
+      "path": "images/articles/spot/lib-munchies-meatloaf.png",
+      "tags": [
+        "munchies",
+        "meatloaf"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-cello",
+      "slug": "cello",
+      "category": "pop-culture-gaming",
+      "title": "Cello",
+      "alt": "Editorial gouache illustration of a cello.",
+      "path": "images/articles/spot/lib-pop-cello.png",
+      "tags": [
+        "pop",
+        "cello"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-leather-lounge-recliner",
+      "slug": "leather-lounge-recliner",
+      "category": "gear-accessories",
+      "title": "Leather Lounge Recliner",
+      "alt": "Editorial gouache illustration of a tufted cognac brown leather lounge recliner with wide padded arms and short wooden feet.",
+      "path": "images/articles/spot/lib-gear-leather-lounge-recliner.png",
+      "tags": [
+        "gear",
+        "leather",
+        "lounge",
+        "recliner"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-monarch-butterfly",
+      "slug": "monarch-butterfly",
+      "category": "socal-culture",
+      "title": "Monarch Butterfly",
+      "alt": "Editorial gouache illustration of a monarch butterfly.",
+      "path": "images/articles/spot/lib-socal-monarch-butterfly.png",
+      "tags": [
+        "socal",
+        "monarch",
+        "butterfly"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-compost-pile",
+      "slug": "compost-pile",
+      "category": "grow-cultivation",
+      "title": "Compost Pile",
+      "alt": "Editorial gouache illustration of a garden compost pile with a pitchfork.",
+      "path": "images/articles/spot/lib-grow-compost-pile.png",
+      "tags": [
+        "grow",
+        "compost",
+        "pile"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-courthouse-umbrella-stand",
+      "slug": "courthouse-umbrella-stand",
+      "category": "policy-law",
+      "title": "Courthouse Umbrella Stand",
+      "alt": "Editorial gouache illustration of a hammered brass courthouse umbrella stand holding two closed black umbrellas.",
+      "path": "images/articles/spot/lib-policy-courthouse-umbrella-stand.png",
+      "tags": [
+        "policy",
+        "courthouse",
+        "umbrella",
+        "stand"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-extraction-vessel",
+      "slug": "extraction-vessel",
+      "category": "science-lab",
+      "title": "Extraction Vessel",
+      "alt": "Editorial gouache illustration of a stainless extraction vessel.",
+      "path": "images/articles/spot/lib-science-extraction-vessel.png",
+      "tags": [
+        "science",
+        "extraction",
+        "vessel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-mail-sorting-cubby",
+      "slug": "mail-sorting-cubby",
+      "category": "business-retail",
+      "title": "Mail Sorting Cubby",
+      "alt": "Editorial gouache illustration of a freestanding wooden mail sorting cabinet with open compartments.",
+      "path": "images/articles/spot/lib-business-mail-sorting-cubby.png",
+      "tags": [
+        "business",
+        "mail",
+        "sorting",
+        "cubby"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-mashed-potatoes",
+      "slug": "mashed-potatoes",
+      "category": "munchies-food",
+      "title": "Mashed Potatoes",
+      "alt": "Editorial gouache illustration of mashed potatoes.",
+      "path": "images/articles/spot/lib-munchies-mashed-potatoes.png",
+      "tags": [
+        "munchies",
+        "mashed",
+        "potatoes"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-mandolin",
+      "slug": "mandolin",
+      "category": "pop-culture-gaming",
+      "title": "Mandolin",
+      "alt": "Editorial gouache illustration of a mandolin.",
+      "path": "images/articles/spot/lib-pop-mandolin.png",
+      "tags": [
+        "pop",
+        "mandolin"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-rattan-peacock-chair",
+      "slug": "rattan-peacock-chair",
+      "category": "gear-accessories",
+      "title": "Rattan Peacock Chair",
+      "alt": "Editorial gouache illustration of a rattan peacock lounge chair with a tall fan-shaped woven back and a dark green seat cushion.",
+      "path": "images/articles/spot/lib-gear-rattan-peacock-chair.png",
+      "tags": [
+        "gear",
+        "rattan",
+        "peacock",
+        "chair"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
