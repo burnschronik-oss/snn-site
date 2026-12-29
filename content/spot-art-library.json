@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1510,
+  "count": 1525,
   "categories": {
-    "socal-culture": 189,
-    "grow-cultivation": 189,
-    "policy-law": 189,
-    "science-lab": 189,
-    "business-retail": 189,
-    "munchies-food": 188,
-    "pop-culture-gaming": 188,
-    "gear-accessories": 189
+    "socal-culture": 191,
+    "grow-cultivation": 191,
+    "policy-law": 191,
+    "science-lab": 190,
+    "business-retail": 190,
+    "munchies-food": 191,
+    "pop-culture-gaming": 191,
+    "gear-accessories": 190
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -23269,6 +23269,227 @@
         "business",
         "commercial",
         "dishwasher"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-bananas",
+      "slug": "bananas",
+      "category": "munchies-food",
+      "title": "Bunch of Bananas",
+      "alt": "Editorial gouache illustration of a curved bunch of ripe yellow bananas with a few brown speckles and a thick dark green brown stem.",
+      "path": "images/articles/spot/lib-munchies-bananas.png",
+      "tags": [
+        "munchies",
+        "bananas"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-kettlebell",
+      "slug": "kettlebell",
+      "category": "pop-culture-gaming",
+      "title": "Kettlebell",
+      "alt": "Editorial gouache illustration of a heavy black cast iron kettlebell with a rounded body and a thick arched handle.",
+      "path": "images/articles/spot/lib-pop-kettlebell.png",
+      "tags": [
+        "pop",
+        "kettlebell"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-wooden-footstool",
+      "slug": "wooden-footstool",
+      "category": "gear-accessories",
+      "title": "Tufted Leather Footstool",
+      "alt": "Editorial gouache illustration of a round tufted footstool upholstered in dark rust brown leather, standing on four short turned wooden legs.",
+      "path": "images/articles/spot/lib-gear-wooden-footstool.png",
+      "tags": [
+        "gear",
+        "wooden",
+        "footstool"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-burro",
+      "slug": "burro",
+      "category": "socal-culture",
+      "title": "Burro",
+      "alt": "Editorial gouache illustration of a realistic gray brown desert burro standing on all four legs, with long upright ears, a dark short mane and a pale muzzle.",
+      "path": "images/articles/spot/lib-socal-burro.png",
+      "tags": [
+        "socal",
+        "burro"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-rhubarb",
+      "slug": "rhubarb",
+      "category": "grow-cultivation",
+      "title": "Rhubarb Plant",
+      "alt": "Editorial gouache illustration of a rhubarb plant with very large crinkled dark green leaves and thick deep red stalks growing from a mound of dark soil.",
+      "path": "images/articles/spot/lib-grow-rhubarb.png",
+      "tags": [
+        "grow",
+        "rhubarb"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-solar-panel",
+      "slug": "solar-panel",
+      "category": "policy-law",
+      "title": "Solar Panel",
+      "alt": "Editorial gouache illustration of a ground mounted tilted dark blue green solar panel on angled steel frames, set on a low patch of dry grass.",
+      "path": "images/articles/spot/lib-policy-solar-panel.png",
+      "tags": [
+        "policy",
+        "solar",
+        "panel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-electric-motor",
+      "slug": "electric-motor",
+      "category": "science-lab",
+      "title": "Cutaway Electric Motor",
+      "alt": "Editorial gouache illustration of a cutaway educational model of an electric motor showing copper wire windings, a central steel rotor and a dark green housing on a wooden base.",
+      "path": "images/articles/spot/lib-science-electric-motor.png",
+      "tags": [
+        "science",
+        "electric",
+        "motor"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-baggage-tug",
+      "slug": "baggage-tug",
+      "category": "business-retail",
+      "title": "Baggage Tug",
+      "alt": "Editorial gouache illustration of a small airport baggage tug painted olive green, pulling an open trailer stacked with brown and rust colored suitcases.",
+      "path": "images/articles/spot/lib-business-baggage-tug.png",
+      "tags": [
+        "business",
+        "baggage",
+        "tug"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-escargots",
+      "slug": "escargots",
+      "category": "munchies-food",
+      "title": "Escargots",
+      "alt": "Editorial gouache illustration of a dark green ceramic serving dish with six round wells, each holding a brown escargot in golden garlic butter with chopped green herbs.",
+      "path": "images/articles/spot/lib-munchies-escargots.png",
+      "tags": [
+        "munchies",
+        "escargots"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-hammered-dulcimer",
+      "slug": "hammered-dulcimer",
+      "category": "pop-culture-gaming",
+      "title": "Hammered Dulcimer",
+      "alt": "Editorial gouache illustration of a trapezoidal wooden hammered dulcimer with many parallel strings and two small wooden bridges, accompanied by two slender wooden hammers.",
+      "path": "images/articles/spot/lib-pop-hammered-dulcimer.png",
+      "tags": [
+        "pop",
+        "hammered",
+        "dulcimer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-beach-volleyball-net",
+      "slug": "beach-volleyball-net",
+      "category": "socal-culture",
+      "title": "Beach Volleyball Net",
+      "alt": "Editorial gouache illustration of a beach volleyball net of dark brown mesh stretched between two tall weathered wooden posts, anchored in a small mound of tan sand.",
+      "path": "images/articles/spot/lib-socal-beach-volleyball-net.png",
+      "tags": [
+        "socal",
+        "beach",
+        "volleyball",
+        "net"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-garden-birdhouse",
+      "slug": "garden-birdhouse",
+      "category": "grow-cultivation",
+      "title": "Garden Birdhouse",
+      "alt": "Editorial gouache illustration of a rustic wooden garden birdhouse with a round entrance hole and a small perch, covered by a steep dark green shingled roof and mounted on a short post.",
+      "path": "images/articles/spot/lib-grow-garden-birdhouse.png",
+      "tags": [
+        "grow",
+        "garden",
+        "birdhouse"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-horse-drawn-carriage",
+      "slug": "horse-drawn-carriage",
+      "category": "policy-law",
+      "title": "Horse Drawn Carriage",
+      "alt": "Editorial gouache illustration of a dark green enclosed wooden carriage with large spoked wheels, drawn by a brown horse in a plain leather harness.",
+      "path": "images/articles/spot/lib-policy-horse-drawn-carriage.png",
+      "tags": [
+        "policy",
+        "horse",
+        "drawn",
+        "carriage"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-jalapeno-poppers",
+      "slug": "jalapeno-poppers",
+      "category": "munchies-food",
+      "title": "Jalapeño Poppers",
+      "alt": "Editorial gouache illustration of four breaded golden jalapeño poppers on a small dark teal plate, one cut open to show green pepper and melted orange cheese.",
+      "path": "images/articles/spot/lib-munchies-jalapeno-poppers.png",
+      "tags": [
+        "munchies",
+        "jalapeno",
+        "poppers"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-trapeze",
+      "slug": "trapeze",
+      "category": "pop-culture-gaming",
+      "title": "Trapeze",
+      "alt": "Editorial gouache illustration of a circus trapeze with a smooth horizontal wooden bar suspended by two thick ropes attached to a horizontal wooden support frame.",
+      "path": "images/articles/spot/lib-pop-trapeze.png",
+      "tags": [
+        "pop",
+        "trapeze"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

@@ -8851,17 +8851,16 @@
       },
       {
         "n": 128,
-        "id": "lib-policy-solar-panel-array",
-        "slug": "solar-panel-array",
-        "title": "Solar Panel Array",
+        "id": "lib-policy-solar-panel",
+        "slug": "solar-panel",
+        "title": "Solar Panel",
         "category": "policy-law",
-        "prompt": "a ground mounted row of tilted dark blue green solar panels on angled steel frames, set on a low patch of dry grass",
-        "alt": "Editorial gouache illustration of a ground mounted row of tilted dark blue green solar panels on angled steel frames, set on a low patch of dry grass.",
+        "prompt": "a ground mounted tilted dark blue green solar panel on angled steel frames, set on a low patch of dry grass",
+        "alt": "Editorial gouache illustration of a ground mounted tilted dark blue green solar panel on angled steel frames, set on a low patch of dry grass.",
         "tags": [
           "policy",
           "solar",
-          "panel",
-          "array"
+          "panel"
         ],
         "pilot": false
       },
@@ -31550,6 +31549,12 @@
       "oldTitle": "Twenty-Sided Die",
       "newId": "lib-pop-trapeze",
       "reason": "Batch 14: unsuitable, generic or near-duplicate subject replaced with a distinct object"
+    },
+    {
+      "oldId": "lib-policy-solar-panel-array",
+      "oldTitle": "Solar Panel Array",
+      "newId": "lib-policy-solar-panel",
+      "reason": "Batch 14: renamed so the id and slug match the object drawn"
     }
   ]
 }
