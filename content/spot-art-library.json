@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 449,
+  "count": 465,
   "categories": {
-    "socal-culture": 57,
+    "socal-culture": 59,
     "grow-cultivation": 61,
-    "policy-law": 57,
+    "policy-law": 58,
     "science-lab": 57,
-    "business-retail": 57,
-    "munchies-food": 54,
-    "pop-culture-gaming": 53,
-    "gear-accessories": 53
+    "business-retail": 58,
+    "munchies-food": 58,
+    "pop-culture-gaming": 57,
+    "gear-accessories": 57
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -7065,6 +7065,253 @@
         "business",
         "cash",
         "box"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-coin-counter",
+      "slug": "coin-counter",
+      "category": "business-retail",
+      "title": "Coin Tray",
+      "alt": "Editorial gouache illustration of a coin tray.",
+      "path": "images/articles/spot/lib-business-coin-counter.png",
+      "tags": [
+        "business",
+        "coin",
+        "tray"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-pickle-jar",
+      "slug": "pickle-jar",
+      "category": "munchies-food",
+      "title": "Pickle Jar",
+      "alt": "Editorial gouache illustration of a pickle jar with blank label.",
+      "path": "images/articles/spot/lib-munchies-pickle-jar.png",
+      "tags": [
+        "munchies",
+        "pickle",
+        "jar"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-salt-shaker",
+      "slug": "salt-shaker",
+      "category": "munchies-food",
+      "title": "Salt Shaker",
+      "alt": "Editorial gouache illustration of a salt shaker.",
+      "path": "images/articles/spot/lib-munchies-salt-shaker.png",
+      "tags": [
+        "munchies",
+        "salt",
+        "shaker"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-pepper-shaker",
+      "slug": "pepper-shaker",
+      "category": "munchies-food",
+      "title": "Pepper Shaker",
+      "alt": "Editorial gouache illustration of a pepper shaker.",
+      "path": "images/articles/spot/lib-munchies-pepper-shaker.png",
+      "tags": [
+        "munchies",
+        "pepper",
+        "shaker"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-scoreboard-blank",
+      "slug": "scoreboard-blank",
+      "category": "pop-culture-gaming",
+      "title": "Blank Scoreboard",
+      "alt": "Editorial gouache illustration of a blank scoreboard with no numbers.",
+      "path": "images/articles/spot/lib-pop-scoreboard-blank.png",
+      "tags": [
+        "pop",
+        "scoreboard"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-ticket-sports-blank",
+      "slug": "ticket-sports-blank",
+      "category": "pop-culture-gaming",
+      "title": "Blank Sports Ticket",
+      "alt": "Editorial gouache illustration of a blank sports ticket.",
+      "path": "images/articles/spot/lib-pop-ticket-sports-blank.png",
+      "tags": [
+        "pop",
+        "sports",
+        "ticket"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-pennant-sports-blank",
+      "slug": "pennant-sports-blank",
+      "category": "pop-culture-gaming",
+      "title": "Blank Sports Pennant",
+      "alt": "Editorial gouache illustration of a blank sports pennant.",
+      "path": "images/articles/spot/lib-pop-pennant-sports-blank.png",
+      "tags": [
+        "pop",
+        "sports",
+        "pennant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-movie-reel-can",
+      "slug": "movie-reel-can",
+      "category": "pop-culture-gaming",
+      "title": "Film Reel Can",
+      "alt": "Editorial gouache illustration of a film reel can with blank label.",
+      "path": "images/articles/spot/lib-pop-movie-reel-can.png",
+      "tags": [
+        "pop",
+        "film",
+        "reel",
+        "can"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-surf-leash",
+      "slug": "surf-leash",
+      "category": "socal-culture",
+      "title": "Coiled Surf Leash",
+      "alt": "Editorial gouache illustration of a coiled surfboard leash.",
+      "path": "images/articles/spot/lib-socal-surf-leash.png",
+      "tags": [
+        "socal",
+        "coiled",
+        "surf",
+        "leash"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-hearing-microphone",
+      "slug": "hearing-microphone",
+      "category": "policy-law",
+      "title": "Hearing Room Microphone",
+      "alt": "Editorial gouache illustration of a gooseneck hearing room microphone.",
+      "path": "images/articles/spot/lib-policy-hearing-microphone.png",
+      "tags": [
+        "policy",
+        "hearing",
+        "room",
+        "microphone"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-pickle-spear",
+      "slug": "pickle-spear",
+      "category": "munchies-food",
+      "title": "Pickle Spear",
+      "alt": "Editorial gouache illustration of a pickle spear.",
+      "path": "images/articles/spot/lib-munchies-pickle-spear.png",
+      "tags": [
+        "munchies",
+        "pickle",
+        "spear"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-pipe-gandalf",
+      "slug": "glass-pipe-gandalf",
+      "category": "gear-accessories",
+      "title": "Long Curved Glass Pipe",
+      "alt": "Editorial gouache illustration of a long curved glass pipe.",
+      "path": "images/articles/spot/lib-gear-glass-pipe-gandalf.png",
+      "tags": [
+        "gear",
+        "long",
+        "curved",
+        "glass",
+        "pipe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-pipe-clear",
+      "slug": "glass-pipe-clear",
+      "category": "gear-accessories",
+      "title": "Clear Glass Pipe",
+      "alt": "Editorial gouache illustration of a clear glass pipe.",
+      "path": "images/articles/spot/lib-gear-glass-pipe-clear.png",
+      "tags": [
+        "gear",
+        "clear",
+        "glass",
+        "pipe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-pipe-amber",
+      "slug": "glass-pipe-amber",
+      "category": "gear-accessories",
+      "title": "Amber Glass Pipe",
+      "alt": "Editorial gouache illustration of an amber glass pipe.",
+      "path": "images/articles/spot/lib-gear-glass-pipe-amber.png",
+      "tags": [
+        "gear",
+        "amber",
+        "glass",
+        "pipe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-pipe-green",
+      "slug": "glass-pipe-green",
+      "category": "gear-accessories",
+      "title": "Green Glass Pipe",
+      "alt": "Editorial gouache illustration of a green glass pipe.",
+      "path": "images/articles/spot/lib-gear-glass-pipe-green.png",
+      "tags": [
+        "gear",
+        "green",
+        "glass",
+        "pipe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-life-ring",
+      "slug": "life-ring",
+      "category": "socal-culture",
+      "title": "Life Ring",
+      "alt": "Editorial gouache illustration of a red-and-white life ring buoy.",
+      "path": "images/articles/spot/lib-socal-life-ring.png",
+      "tags": [
+        "socal",
+        "life",
+        "ring"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

@@ -2,7 +2,7 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 449,
+  "libraryCount": 465,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done.",
   "imageLimit": "Batch 3 is in progress; each run is limited to 24 image-generation calls.",
@@ -33,9 +33,11 @@
         "lib-socal-paddleboard",
         "lib-socal-sailboat",
         "lib-socal-fishing-boat",
-        "lib-socal-anchor"
+        "lib-socal-anchor",
+        "lib-socal-surf-leash",
+        "lib-socal-life-ring"
       ],
-      "doneCount": 25,
+      "doneCount": 27,
       "nextIndex": 20,
       "nextId": "lib-socal-wetsuit-hanging"
     },
@@ -101,11 +103,12 @@
         "lib-policy-drop-box",
         "lib-policy-wax-seal-stamp",
         "lib-policy-flag-pole-blank",
-        "lib-policy-press-podium"
+        "lib-policy-press-podium",
+        "lib-policy-hearing-microphone"
       ],
-      "doneCount": 25,
-      "nextIndex": 20,
-      "nextId": "lib-policy-hearing-microphone"
+      "doneCount": 26,
+      "nextIndex": 27,
+      "nextId": "lib-policy-scales-feather"
     },
     "science-lab": {
       "done": [
@@ -165,11 +168,12 @@
         "lib-business-storage-rack",
         "lib-business-locker",
         "lib-business-safe-small",
-        "lib-business-cash-box"
+        "lib-business-cash-box",
+        "lib-business-coin-counter"
       ],
-      "doneCount": 25,
-      "nextIndex": 26,
-      "nextId": "lib-business-coin-counter"
+      "doneCount": 26,
+      "nextIndex": 27,
+      "nextId": "lib-business-coin-roll"
     },
     "munchies-food": {
       "done": [
@@ -194,11 +198,15 @@
         "lib-munchies-syrup-bottle",
         "lib-munchies-ketchup-bottle",
         "lib-munchies-mustard-bottle",
-        "lib-munchies-hot-sauce-bottle"
+        "lib-munchies-hot-sauce-bottle",
+        "lib-munchies-pickle-jar",
+        "lib-munchies-salt-shaker",
+        "lib-munchies-pepper-shaker",
+        "lib-munchies-pickle-spear"
       ],
-      "doneCount": 22,
-      "nextIndex": 22,
-      "nextId": "lib-munchies-pickle-jar"
+      "doneCount": 26,
+      "nextIndex": 27,
+      "nextId": "lib-munchies-cheese-pizza-slice"
     },
     "pop-culture-gaming": {
       "done": [
@@ -222,11 +230,15 @@
         "lib-pop-bowling-pins",
         "lib-pop-billiard-balls",
         "lib-pop-dartboard",
-        "lib-pop-ping-pong-paddle"
+        "lib-pop-ping-pong-paddle",
+        "lib-pop-scoreboard-blank",
+        "lib-pop-ticket-sports-blank",
+        "lib-pop-pennant-sports-blank",
+        "lib-pop-movie-reel-can"
       ],
-      "doneCount": 21,
-      "nextIndex": 22,
-      "nextId": "lib-pop-scoreboard-blank"
+      "doneCount": 25,
+      "nextIndex": 26,
+      "nextId": "lib-pop-movie-poster-blank"
     },
     "gear-accessories": {
       "done": [
@@ -250,22 +262,26 @@
         "lib-gear-glass-pipe-uv",
         "lib-gear-glass-pipe-silver-fumed",
         "lib-gear-glass-pipe-mini",
-        "lib-gear-glass-pipe-long"
+        "lib-gear-glass-pipe-long",
+        "lib-gear-glass-pipe-gandalf",
+        "lib-gear-glass-pipe-clear",
+        "lib-gear-glass-pipe-amber",
+        "lib-gear-glass-pipe-green"
       ],
-      "doneCount": 21,
-      "nextIndex": 22,
-      "nextId": "lib-gear-glass-pipe-gandalf"
+      "doneCount": 25,
+      "nextIndex": 26,
+      "nextId": "lib-gear-glass-pipe-blue"
     }
   },
-  "doneTotal": 193,
+  "doneTotal": 209,
   "nextRoundRobin": [
     "lib-socal-wetsuit-hanging",
     "lib-grow-co2-bag",
-    "lib-policy-hearing-microphone",
+    "lib-policy-scales-feather",
     "lib-science-volumetric-pipette",
-    "lib-business-coin-counter",
-    "lib-munchies-pickle-jar",
-    "lib-pop-scoreboard-blank",
-    "lib-gear-glass-pipe-gandalf"
+    "lib-business-coin-roll",
+    "lib-munchies-cheese-pizza-slice",
+    "lib-pop-movie-poster-blank",
+    "lib-gear-glass-pipe-blue"
   ]
 }
