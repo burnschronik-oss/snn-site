@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1709,
+  "count": 1725,
   "categories": {
-    "socal-culture": 214,
-    "grow-cultivation": 214,
-    "policy-law": 213,
-    "science-lab": 214,
-    "business-retail": 213,
-    "munchies-food": 214,
-    "pop-culture-gaming": 213,
-    "gear-accessories": 214
+    "socal-culture": 216,
+    "grow-cultivation": 216,
+    "policy-law": 215,
+    "science-lab": 216,
+    "business-retail": 215,
+    "munchies-food": 216,
+    "pop-culture-gaming": 215,
+    "gear-accessories": 216
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -26303,6 +26303,250 @@
         "grow",
         "shiitake",
         "log"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-bmx-bike",
+      "slug": "bmx-bike",
+      "category": "socal-culture",
+      "title": "BMX Bike",
+      "alt": "Editorial gouache illustration of a compact forest green BMX bicycle with small wheels, curved handlebars and metal axle pegs.",
+      "path": "images/articles/spot/lib-socal-bmx-bike.png",
+      "tags": [
+        "socal",
+        "bmx",
+        "bike"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-aeroponic-tower",
+      "slug": "aeroponic-tower",
+      "category": "grow-cultivation",
+      "title": "Aeroponic Grow Tower",
+      "alt": "Editorial gouache illustration of a compact vertical aeroponic tower with staggered pockets holding small leafy greens and a round reservoir at its base.",
+      "path": "images/articles/spot/lib-grow-aeroponic-tower.png",
+      "tags": [
+        "grow",
+        "aeroponic",
+        "tower"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-accessibility-stairlift",
+      "slug": "accessibility-stairlift",
+      "category": "policy-law",
+      "title": "Accessibility Stairlift",
+      "alt": "Editorial gouache illustration of an accessibility stairlift with a burgundy seat mounted on a rail beside a short section of wooden stairs.",
+      "path": "images/articles/spot/lib-policy-accessibility-stairlift.png",
+      "tags": [
+        "policy",
+        "accessibility",
+        "stairlift"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-human-skull-model",
+      "slug": "human-skull-model",
+      "category": "science-lab",
+      "title": "Human Skull Model",
+      "alt": "Editorial gouache illustration of an anatomical model of an ivory human skull with warm tan shading resting on a small dark wooden base.",
+      "path": "images/articles/spot/lib-science-human-skull-model.png",
+      "tags": [
+        "science",
+        "human",
+        "skull",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-commercial-kitchen-range",
+      "slug": "commercial-kitchen-range",
+      "category": "business-retail",
+      "title": "Commercial Kitchen Range",
+      "alt": "Editorial gouache illustration of a stainless steel commercial restaurant range with several gas burners, blue flames and two oven doors.",
+      "path": "images/articles/spot/lib-business-commercial-kitchen-range.png",
+      "tags": [
+        "business",
+        "commercial",
+        "kitchen",
+        "range"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-philly-cheesesteak",
+      "slug": "philly-cheesesteak",
+      "category": "munchies-food",
+      "title": "Philly Cheesesteak",
+      "alt": "Editorial gouache illustration of a Philly cheesesteak sandwich in a split crusty roll filled with sliced beef, green peppers and melted golden cheese.",
+      "path": "images/articles/spot/lib-munchies-philly-cheesesteak.png",
+      "tags": [
+        "munchies",
+        "philly",
+        "cheesesteak"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-swing-ride",
+      "slug": "swing-ride",
+      "category": "pop-culture-gaming",
+      "title": "Swing Ride",
+      "alt": "Editorial gouache illustration of a compact amusement park swing ride with a striped terracotta canopy and chairs swinging outward on chains.",
+      "path": "images/articles/spot/lib-pop-swing-ride.png",
+      "tags": [
+        "pop",
+        "swing",
+        "ride"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-rock-salt-lamp",
+      "slug": "rock-salt-lamp",
+      "category": "gear-accessories",
+      "title": "Rock Salt Lamp",
+      "alt": "Editorial gouache illustration of a rough amber rock salt lamp glowing softly on a small dark wooden base.",
+      "path": "images/articles/spot/lib-gear-rock-salt-lamp.png",
+      "tags": [
+        "gear",
+        "rock",
+        "salt",
+        "lamp"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-fuel-pump",
+      "slug": "fuel-pump",
+      "category": "business-retail",
+      "title": "Fuel Pump",
+      "alt": "Editorial gouache illustration of a vintage dark red fuel pump with a rounded top, a plain round window and a black hose with a nozzle.",
+      "path": "images/articles/spot/lib-business-fuel-pump.png",
+      "tags": [
+        "business",
+        "fuel",
+        "pump"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-cracked-coconut",
+      "slug": "cracked-coconut",
+      "category": "munchies-food",
+      "title": "Cracked Coconut",
+      "alt": "Editorial gouache illustration of a brown hairy coconut broken open beside a half showing thick creamy white flesh.",
+      "path": "images/articles/spot/lib-munchies-cracked-coconut.png",
+      "tags": [
+        "munchies",
+        "cracked",
+        "coconut"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-melodica",
+      "slug": "melodica",
+      "category": "pop-culture-gaming",
+      "title": "Melodica",
+      "alt": "Editorial gouache illustration of a dark green melodica with a row of cream and dark keys and a curved mouthpiece tube.",
+      "path": "images/articles/spot/lib-pop-melodica.png",
+      "tags": [
+        "pop",
+        "melodica"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-vintage-toaster",
+      "slug": "vintage-toaster",
+      "category": "gear-accessories",
+      "title": "Vintage Toaster",
+      "alt": "Editorial gouache illustration of a rounded vintage terracotta toaster with two slices of golden brown toast rising from its slots.",
+      "path": "images/articles/spot/lib-gear-vintage-toaster.png",
+      "tags": [
+        "gear",
+        "vintage",
+        "toaster"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-surfboard-rack",
+      "slug": "surfboard-rack",
+      "category": "socal-culture",
+      "title": "Surfboard Rack",
+      "alt": "Editorial gouache illustration of a low freestanding wooden beach rack holding short surfboards painted terracotta, olive and mustard.",
+      "path": "images/articles/spot/lib-socal-surfboard-rack.png",
+      "tags": [
+        "socal",
+        "surfboard",
+        "rack"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-wood-chipper",
+      "slug": "wood-chipper",
+      "category": "grow-cultivation",
+      "title": "Wood Chipper",
+      "alt": "Editorial gouache illustration of a compact terracotta garden wood chipper on wheels, with a wide feed hopper and a curved discharge chute.",
+      "path": "images/articles/spot/lib-grow-wood-chipper.png",
+      "tags": [
+        "grow",
+        "wood",
+        "chipper"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-civil-warning-siren",
+      "slug": "civil-warning-siren",
+      "category": "policy-law",
+      "title": "Civil Warning Siren",
+      "alt": "Editorial gouache illustration of a civic warning siren with several flared metal horns arranged around a central drum on a short support.",
+      "path": "images/articles/spot/lib-policy-civil-warning-siren.png",
+      "tags": [
+        "policy",
+        "civil",
+        "warning",
+        "siren"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-flower-anatomy-model",
+      "slug": "flower-anatomy-model",
+      "category": "science-lab",
+      "title": "Flower Anatomy Model",
+      "alt": "Editorial gouache illustration of a cutaway teaching model of a terracotta flower showing its petals, stamens and central pistil on a wooden base.",
+      "path": "images/articles/spot/lib-science-flower-anatomy-model.png",
+      "tags": [
+        "science",
+        "flower",
+        "anatomy",
+        "model"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
