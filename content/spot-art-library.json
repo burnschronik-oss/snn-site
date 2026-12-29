@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 664,
+  "count": 678,
   "categories": {
     "socal-culture": 84,
     "grow-cultivation": 85,
-    "policy-law": 84,
-    "science-lab": 81,
-    "business-retail": 84,
+    "policy-law": 85,
+    "science-lab": 85,
+    "business-retail": 85,
     "munchies-food": 85,
-    "pop-culture-gaming": 81,
-    "gear-accessories": 80
+    "pop-culture-gaming": 85,
+    "gear-accessories": 84
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -10372,6 +10372,220 @@
         "ceramic",
         "garden",
         "fountain"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-mayor-s-chain-of-office",
+      "slug": "mayor-s-chain-of-office",
+      "category": "policy-law",
+      "title": "Mayor's Chain of Office",
+      "alt": "Editorial gouache illustration of a plain polished brass chain of office displayed on a burgundy velvet stand.",
+      "path": "images/articles/spot/lib-policy-mayor-s-chain-of-office.png",
+      "tags": [
+        "policy",
+        "mayor",
+        "s",
+        "chain",
+        "of",
+        "office"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-delivery-scooter",
+      "slug": "delivery-scooter",
+      "category": "business-retail",
+      "title": "Delivery Scooter",
+      "alt": "Editorial gouache illustration of a delivery scooter with blank box, no logos.",
+      "path": "images/articles/spot/lib-business-delivery-scooter.png",
+      "tags": [
+        "business",
+        "delivery",
+        "scooter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-eyewash-station",
+      "slug": "eyewash-station",
+      "category": "science-lab",
+      "title": "Eyewash Station",
+      "alt": "Editorial gouache illustration of an eyewash station.",
+      "path": "images/articles/spot/lib-science-eyewash-station.png",
+      "tags": [
+        "science",
+        "eyewash",
+        "station"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-fire-extinguisher",
+      "slug": "fire-extinguisher",
+      "category": "science-lab",
+      "title": "Fire Extinguisher",
+      "alt": "Editorial gouache illustration of a fire extinguisher with blank label.",
+      "path": "images/articles/spot/lib-science-fire-extinguisher.png",
+      "tags": [
+        "science",
+        "fire",
+        "extinguisher"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-vacuum-pump",
+      "slug": "vacuum-pump",
+      "category": "science-lab",
+      "title": "Vacuum Pump",
+      "alt": "Editorial gouache illustration of a vacuum pump.",
+      "path": "images/articles/spot/lib-science-vacuum-pump.png",
+      "tags": [
+        "science",
+        "vacuum",
+        "pump"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-alcohol-lamp",
+      "slug": "alcohol-lamp",
+      "category": "science-lab",
+      "title": "Spirit Lamp",
+      "alt": "Editorial gouache illustration of a spirit lamp.",
+      "path": "images/articles/spot/lib-science-alcohol-lamp.png",
+      "tags": [
+        "science",
+        "spirit",
+        "lamp"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-cowbell",
+      "slug": "cowbell",
+      "category": "pop-culture-gaming",
+      "title": "Cowbell",
+      "alt": "Editorial gouache illustration of a cowbell.",
+      "path": "images/articles/spot/lib-pop-cowbell.png",
+      "tags": [
+        "pop",
+        "cowbell"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-triangle-instrument",
+      "slug": "triangle-instrument",
+      "category": "pop-culture-gaming",
+      "title": "Musical Triangle",
+      "alt": "Editorial gouache illustration of a musical triangle.",
+      "path": "images/articles/spot/lib-pop-triangle-instrument.png",
+      "tags": [
+        "pop",
+        "musical",
+        "triangle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-cajon",
+      "slug": "cajon",
+      "category": "pop-culture-gaming",
+      "title": "Cajon Drum",
+      "alt": "Editorial gouache illustration of a cajon drum.",
+      "path": "images/articles/spot/lib-pop-cajon.png",
+      "tags": [
+        "pop",
+        "cajon",
+        "drum"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-xylophone",
+      "slug": "xylophone",
+      "category": "pop-culture-gaming",
+      "title": "Xylophone",
+      "alt": "Editorial gouache illustration of a xylophone.",
+      "path": "images/articles/spot/lib-pop-xylophone.png",
+      "tags": [
+        "pop",
+        "xylophone"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-dab-induction-heater",
+      "slug": "dab-induction-heater",
+      "category": "gear-accessories",
+      "title": "Dab Induction Heater",
+      "alt": "Editorial gouache illustration of a dab induction heater cup on a small base station, no logos.",
+      "path": "images/articles/spot/lib-gear-dab-induction-heater.png",
+      "tags": [
+        "gear",
+        "dab",
+        "induction",
+        "heater"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-smell-proof-backpack",
+      "slug": "smell-proof-backpack",
+      "category": "gear-accessories",
+      "title": "Smell-Proof Backpack",
+      "alt": "Editorial gouache illustration of a smell-proof backpack with blank front.",
+      "path": "images/articles/spot/lib-gear-smell-proof-backpack.png",
+      "tags": [
+        "gear",
+        "smell",
+        "proof",
+        "backpack"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-ash-snuffer",
+      "slug": "ash-snuffer",
+      "category": "gear-accessories",
+      "title": "Ash Snuffer",
+      "alt": "Editorial gouache illustration of a small ash snuffer.",
+      "path": "images/articles/spot/lib-gear-ash-snuffer.png",
+      "tags": [
+        "gear",
+        "ash",
+        "snuffer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-hanging-pocket-scale",
+      "slug": "hanging-pocket-scale",
+      "category": "gear-accessories",
+      "title": "Hanging Pocket Scale",
+      "alt": "Editorial gouache illustration of a small hanging pocket scale with a hook and tray, no numbers.",
+      "path": "images/articles/spot/lib-gear-hanging-pocket-scale.png",
+      "tags": [
+        "gear",
+        "hanging",
+        "pocket",
+        "scale"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
