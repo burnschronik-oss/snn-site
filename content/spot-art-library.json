@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 648,
+  "count": 664,
   "categories": {
-    "socal-culture": 83,
-    "grow-cultivation": 81,
+    "socal-culture": 84,
+    "grow-cultivation": 85,
     "policy-law": 84,
     "science-lab": 81,
     "business-retail": 84,
-    "munchies-food": 80,
-    "pop-culture-gaming": 79,
-    "gear-accessories": 76
+    "munchies-food": 85,
+    "pop-culture-gaming": 81,
+    "gear-accessories": 80
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -10126,6 +10126,252 @@
         "pop",
         "boom",
         "microphone"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-field-recorder",
+      "slug": "field-recorder",
+      "category": "pop-culture-gaming",
+      "title": "Field Recorder",
+      "alt": "Editorial gouache illustration of a field audio recorder with blank display.",
+      "path": "images/articles/spot/lib-pop-field-recorder.png",
+      "tags": [
+        "pop",
+        "field",
+        "recorder"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-drum-throne",
+      "slug": "drum-throne",
+      "category": "pop-culture-gaming",
+      "title": "Drum Throne",
+      "alt": "Editorial gouache illustration of a drum throne.",
+      "path": "images/articles/spot/lib-pop-drum-throne.png",
+      "tags": [
+        "pop",
+        "drum",
+        "throne"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-sifter-box-gear",
+      "slug": "sifter-box-gear",
+      "category": "gear-accessories",
+      "title": "Herb Sifter Box",
+      "alt": "Editorial gouache illustration of an herb sifter box.",
+      "path": "images/articles/spot/lib-gear-sifter-box-gear.png",
+      "tags": [
+        "gear",
+        "herb",
+        "sifter",
+        "box"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-humidor-small",
+      "slug": "humidor-small",
+      "category": "gear-accessories",
+      "title": "Small Humidor",
+      "alt": "Editorial gouache illustration of a small wooden humidor.",
+      "path": "images/articles/spot/lib-gear-humidor-small.png",
+      "tags": [
+        "gear",
+        "small",
+        "humidor"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-match-striker-jar",
+      "slug": "match-striker-jar",
+      "category": "gear-accessories",
+      "title": "Match Striker Jar",
+      "alt": "Editorial gouache illustration of a ceramic match striker jar filled with wooden matches.",
+      "path": "images/articles/spot/lib-gear-match-striker-jar.png",
+      "tags": [
+        "gear",
+        "match",
+        "striker",
+        "jar"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-herb-pouch-leather",
+      "slug": "herb-pouch-leather",
+      "category": "gear-accessories",
+      "title": "Leather Herb Pouch",
+      "alt": "Editorial gouache illustration of a leather herb pouch.",
+      "path": "images/articles/spot/lib-gear-herb-pouch-leather.png",
+      "tags": [
+        "gear",
+        "leather",
+        "herb",
+        "pouch"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-chile-relleno",
+      "slug": "chile-relleno",
+      "category": "munchies-food",
+      "title": "Chile Relleno",
+      "alt": "Editorial gouache illustration of a chile relleno.",
+      "path": "images/articles/spot/lib-munchies-chile-relleno.png",
+      "tags": [
+        "munchies",
+        "chile",
+        "relleno"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-pozole",
+      "slug": "pozole",
+      "category": "munchies-food",
+      "title": "Pozole Bowl",
+      "alt": "Editorial gouache illustration of a bowl of pozole.",
+      "path": "images/articles/spot/lib-munchies-pozole.png",
+      "tags": [
+        "munchies",
+        "pozole",
+        "bowl"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-guacamole",
+      "slug": "guacamole",
+      "category": "munchies-food",
+      "title": "Guacamole and Chips",
+      "alt": "Editorial gouache illustration of guacamole with chips.",
+      "path": "images/articles/spot/lib-munchies-guacamole.png",
+      "tags": [
+        "munchies",
+        "guacamole",
+        "chips"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-queso-dip",
+      "slug": "queso-dip",
+      "category": "munchies-food",
+      "title": "Queso Dip",
+      "alt": "Editorial gouache illustration of a bowl of queso dip.",
+      "path": "images/articles/spot/lib-munchies-queso-dip.png",
+      "tags": [
+        "munchies",
+        "queso",
+        "dip"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-worm-bin",
+      "slug": "worm-bin",
+      "category": "grow-cultivation",
+      "title": "Worm Compost Bin",
+      "alt": "Editorial gouache illustration of a worm compost bin with trays.",
+      "path": "images/articles/spot/lib-grow-worm-bin.png",
+      "tags": [
+        "grow",
+        "worm",
+        "compost",
+        "bin"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-reverse-osmosis",
+      "slug": "reverse-osmosis",
+      "category": "grow-cultivation",
+      "title": "Reverse Osmosis Unit",
+      "alt": "Editorial gouache illustration of a small reverse osmosis water filter unit.",
+      "path": "images/articles/spot/lib-grow-reverse-osmosis.png",
+      "tags": [
+        "grow",
+        "reverse",
+        "osmosis",
+        "unit"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-hose-nozzle",
+      "slug": "hose-nozzle",
+      "category": "grow-cultivation",
+      "title": "Hose Spray Nozzle",
+      "alt": "Editorial gouache illustration of a hose spray nozzle.",
+      "path": "images/articles/spot/lib-grow-hose-nozzle.png",
+      "tags": [
+        "grow",
+        "hose",
+        "spray",
+        "nozzle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-sprinkler-head",
+      "slug": "sprinkler-head",
+      "category": "grow-cultivation",
+      "title": "Garden Sprinkler",
+      "alt": "Editorial gouache illustration of a garden sprinkler head.",
+      "path": "images/articles/spot/lib-grow-sprinkler-head.png",
+      "tags": [
+        "grow",
+        "garden",
+        "sprinkler"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-pancakes",
+      "slug": "pancakes",
+      "category": "munchies-food",
+      "title": "Pancakes",
+      "alt": "Editorial gouache illustration of a stack of pancakes with syrup.",
+      "path": "images/articles/spot/lib-munchies-pancakes.png",
+      "tags": [
+        "munchies",
+        "pancakes"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-garden-gnome",
+      "slug": "garden-gnome",
+      "category": "socal-culture",
+      "title": "Ceramic Garden Fountain",
+      "alt": "Editorial gouache illustration of a small tiered ceramic garden fountain.",
+      "path": "images/articles/spot/lib-socal-garden-gnome.png",
+      "tags": [
+        "socal",
+        "ceramic",
+        "garden",
+        "fountain"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
