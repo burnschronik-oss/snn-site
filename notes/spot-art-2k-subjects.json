@@ -834,8 +834,8 @@
       },
       {
         "n": 54,
-        "id": "lib-socal-garden-gnome",
-        "slug": "garden-gnome",
+        "id": "lib-socal-ceramic-garden-fountain",
+        "slug": "ceramic-garden-fountain",
         "title": "Ceramic Garden Fountain",
         "category": "socal-culture",
         "prompt": "a small tiered ceramic garden fountain",
@@ -24494,98 +24494,99 @@
       },
       {
         "n": 32,
-        "id": "lib-gear-bong-beaker-color",
-        "slug": "bong-beaker-color",
-        "title": "Colored Beaker Bong",
+        "id": "lib-gear-ultrasonic-cleaner",
+        "slug": "ultrasonic-cleaner",
+        "title": "Ultrasonic Accessory Cleaner",
         "category": "gear-accessories",
-        "prompt": "a colored glass beaker bong",
-        "alt": "Editorial gouache illustration of a colored glass beaker bong.",
+        "prompt": "an open tabletop ultrasonic accessory cleaner with its lid raised and a wire basket inside",
+        "alt": "Editorial gouache illustration of an open tabletop ultrasonic accessory cleaner with its lid raised and a wire basket inside.",
         "tags": [
           "gear",
-          "colored",
-          "beaker",
-          "bong"
+          "ultrasonic",
+          "cleaner"
         ],
         "pilot": false
       },
       {
         "n": 33,
-        "id": "lib-gear-bong-straight-color",
-        "slug": "bong-straight-color",
-        "title": "Colored Straight Tube Bong",
+        "id": "lib-gear-standing-pedestal-ashtray",
+        "slug": "standing-pedestal-ashtray",
+        "title": "Standing Pedestal Ashtray",
         "category": "gear-accessories",
-        "prompt": "a colored straight tube glass bong",
-        "alt": "Editorial gouache illustration of a colored straight tube glass bong.",
+        "prompt": "a tall freestanding antique brass pedestal ashtray with a wide flared bowl and a round floor base",
+        "alt": "Editorial gouache illustration of a tall freestanding antique brass pedestal ashtray with a wide flared bowl and a round floor base.",
         "tags": [
           "gear",
-          "colored",
-          "straight",
-          "tube",
-          "bong"
+          "standing",
+          "pedestal",
+          "ashtray"
         ],
         "pilot": false
       },
       {
         "n": 34,
-        "id": "lib-gear-bong-mini-color",
-        "slug": "bong-mini-color",
-        "title": "Colored Mini Bong",
+        "id": "lib-gear-leather-accessory-tool-roll",
+        "slug": "leather-accessory-tool-roll",
+        "title": "Leather Accessory Tool Roll",
         "category": "gear-accessories",
-        "prompt": "a colored mini glass bong",
-        "alt": "Editorial gouache illustration of a colored mini glass bong.",
+        "prompt": "a partially unrolled brown leather accessory tool roll with stitched loops holding several small brass tools",
+        "alt": "Editorial gouache illustration of a partially unrolled brown leather accessory tool roll with stitched loops holding several small brass tools.",
         "tags": [
           "gear",
-          "colored",
-          "mini",
-          "bong"
+          "leather",
+          "accessory",
+          "tool",
+          "roll"
         ],
         "pilot": false
       },
       {
         "n": 35,
-        "id": "lib-gear-bong-ice-catcher",
-        "slug": "bong-ice-catcher",
-        "title": "Ice Catcher Bong",
+        "id": "lib-gear-hemp-canvas-waist-pack",
+        "slug": "hemp-canvas-waist-pack",
+        "title": "Hemp Canvas Waist Pack",
         "category": "gear-accessories",
-        "prompt": "a glass bong with an ice catcher",
-        "alt": "Editorial gouache illustration of a glass bong with an ice catcher.",
+        "prompt": "an olive hemp canvas waist pack with brass buckles and a zipped front compartment",
+        "alt": "Editorial gouache illustration of an olive hemp canvas waist pack with brass buckles and a zipped front compartment.",
         "tags": [
           "gear",
-          "ice",
-          "catcher",
-          "bong"
+          "hemp",
+          "canvas",
+          "waist",
+          "pack"
         ],
         "pilot": false
       },
       {
         "n": 36,
-        "id": "lib-gear-bong-honeycomb-perc",
-        "slug": "bong-honeycomb-perc",
-        "title": "Honeycomb Percolator Bong",
+        "id": "lib-gear-tabletop-air-purifier",
+        "slug": "tabletop-air-purifier",
+        "title": "Tabletop Air Purifier",
         "category": "gear-accessories",
-        "prompt": "a glass bong with a honeycomb percolator",
-        "alt": "Editorial gouache illustration of a glass bong with a honeycomb percolator.",
+        "prompt": "a compact cylindrical tabletop air purifier with walnut slats and a dark mesh top",
+        "alt": "Editorial gouache illustration of a compact cylindrical tabletop air purifier with walnut slats and a dark mesh top.",
         "tags": [
           "gear",
-          "honeycomb",
-          "percolator",
-          "bong"
+          "tabletop",
+          "air",
+          "purifier"
         ],
         "pilot": false
       },
       {
         "n": 37,
-        "id": "lib-gear-dab-rig-mini",
-        "slug": "dab-rig-mini",
-        "title": "Mini Dab Rig",
+        "id": "lib-gear-wall-mounted-accessory-rack",
+        "slug": "wall-mounted-accessory-rack",
+        "title": "Wall-Mounted Accessory Rack",
         "category": "gear-accessories",
-        "prompt": "a mini glass dab rig",
-        "alt": "Editorial gouache illustration of a mini glass dab rig.",
+        "prompt": "a curved walnut wall shelf with three brass hooks and a lower rail for hanging adult accessories",
+        "alt": "Editorial gouache illustration of a curved walnut wall shelf with three brass hooks and a lower rail for hanging adult accessories.",
         "tags": [
           "gear",
-          "mini",
-          "dab",
-          "rig"
+          "wall",
+          "mounted",
+          "accessory",
+          "rack"
         ],
         "pilot": false
       },
@@ -29036,6 +29037,42 @@
       "newId": "lib-pop-wooden-card-dealer-shoe",
       "newTitle": "Wooden Card Dealer Shoe",
       "reason": "Batch 4 cleanup: blank flat paper/card/poster, failed subject, or plain pipe variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-bong-beaker-color",
+      "oldTitle": "Colored Beaker Bong",
+      "newId": "lib-gear-ultrasonic-cleaner",
+      "reason": "Batch 6: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-bong-straight-color",
+      "oldTitle": "Colored Straight Tube Bong",
+      "newId": "lib-gear-standing-pedestal-ashtray",
+      "reason": "Batch 6: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-bong-mini-color",
+      "oldTitle": "Colored Mini Bong",
+      "newId": "lib-gear-leather-accessory-tool-roll",
+      "reason": "Batch 6: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-bong-ice-catcher",
+      "oldTitle": "Ice Catcher Bong",
+      "newId": "lib-gear-hemp-canvas-waist-pack",
+      "reason": "Batch 6: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-bong-honeycomb-perc",
+      "oldTitle": "Honeycomb Percolator Bong",
+      "newId": "lib-gear-tabletop-air-purifier",
+      "reason": "Batch 6: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-dab-rig-mini",
+      "oldTitle": "Mini Dab Rig",
+      "newId": "lib-gear-wall-mounted-accessory-rack",
+      "reason": "Batch 6: near-duplicate gear variant replaced with a distinct 3D object"
     }
   ]
 }

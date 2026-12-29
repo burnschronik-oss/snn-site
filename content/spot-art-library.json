@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 678,
+  "count": 694,
   "categories": {
-    "socal-culture": 84,
-    "grow-cultivation": 85,
-    "policy-law": 85,
-    "science-lab": 85,
-    "business-retail": 85,
-    "munchies-food": 85,
-    "pop-culture-gaming": 85,
-    "gear-accessories": 84
+    "socal-culture": 87,
+    "grow-cultivation": 87,
+    "policy-law": 87,
+    "science-lab": 87,
+    "business-retail": 86,
+    "munchies-food": 87,
+    "pop-culture-gaming": 87,
+    "gear-accessories": 86
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -10361,12 +10361,12 @@
       "lastUsed": null
     },
     {
-      "id": "lib-socal-garden-gnome",
-      "slug": "garden-gnome",
+      "id": "lib-socal-ceramic-garden-fountain",
+      "slug": "ceramic-garden-fountain",
       "category": "socal-culture",
       "title": "Ceramic Garden Fountain",
       "alt": "Editorial gouache illustration of a small tiered ceramic garden fountain.",
-      "path": "images/articles/spot/lib-socal-garden-gnome.png",
+      "path": "images/articles/spot/lib-socal-ceramic-garden-fountain.png",
       "tags": [
         "socal",
         "ceramic",
@@ -10586,6 +10586,251 @@
         "hanging",
         "pocket",
         "scale"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-prickly-pear",
+      "slug": "prickly-pear",
+      "category": "socal-culture",
+      "title": "Prickly Pear Cactus",
+      "alt": "Editorial gouache illustration of a prickly pear cactus with red fruit.",
+      "path": "images/articles/spot/lib-socal-prickly-pear.png",
+      "tags": [
+        "socal",
+        "prickly",
+        "pear",
+        "cactus"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-soil-scoop",
+      "slug": "soil-scoop",
+      "category": "grow-cultivation",
+      "title": "Metal Soil Scoop",
+      "alt": "Editorial gouache illustration of a metal soil scoop.",
+      "path": "images/articles/spot/lib-grow-soil-scoop.png",
+      "tags": [
+        "grow",
+        "metal",
+        "soil",
+        "scoop"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-prison-key-ring",
+      "slug": "prison-key-ring",
+      "category": "policy-law",
+      "title": "Prison Key Ring",
+      "alt": "Editorial gouache illustration of a large iron key ring with old keys.",
+      "path": "images/articles/spot/lib-policy-prison-key-ring.png",
+      "tags": [
+        "policy",
+        "prison",
+        "key",
+        "ring"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-bunsen-tripod",
+      "slug": "bunsen-tripod",
+      "category": "science-lab",
+      "title": "Tripod Stand",
+      "alt": "Editorial gouache illustration of a laboratory tripod stand.",
+      "path": "images/articles/spot/lib-science-bunsen-tripod.png",
+      "tags": [
+        "science",
+        "tripod",
+        "stand"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-waffles",
+      "slug": "waffles",
+      "category": "munchies-food",
+      "title": "Waffles",
+      "alt": "Editorial gouache illustration of waffles with butter.",
+      "path": "images/articles/spot/lib-munchies-waffles.png",
+      "tags": [
+        "munchies",
+        "waffles"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-djembe",
+      "slug": "djembe",
+      "category": "pop-culture-gaming",
+      "title": "Djembe Drum",
+      "alt": "Editorial gouache illustration of a djembe drum.",
+      "path": "images/articles/spot/lib-pop-djembe.png",
+      "tags": [
+        "pop",
+        "djembe",
+        "drum"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-dab-station",
+      "slug": "dab-station",
+      "category": "gear-accessories",
+      "title": "Dab Station Organizer",
+      "alt": "Editorial gouache illustration of a dab station organizer with slots for tools.",
+      "path": "images/articles/spot/lib-gear-dab-station.png",
+      "tags": [
+        "gear",
+        "dab",
+        "station",
+        "organizer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-ocotillo",
+      "slug": "ocotillo",
+      "category": "socal-culture",
+      "title": "Ocotillo Plant",
+      "alt": "Editorial gouache illustration of an ocotillo plant with red blooms.",
+      "path": "images/articles/spot/lib-socal-ocotillo.png",
+      "tags": [
+        "socal",
+        "ocotillo",
+        "plant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-praying-mantis",
+      "slug": "praying-mantis",
+      "category": "grow-cultivation",
+      "title": "Praying Mantis",
+      "alt": "Editorial gouache illustration of a praying mantis.",
+      "path": "images/articles/spot/lib-grow-praying-mantis.png",
+      "tags": [
+        "grow",
+        "praying",
+        "mantis"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-patrol-car",
+      "slug": "patrol-car",
+      "category": "policy-law",
+      "title": "Generic Patrol Car",
+      "alt": "Editorial gouache illustration of a generic black-and-white patrol car with no markings, badges or text.",
+      "path": "images/articles/spot/lib-policy-patrol-car.png",
+      "tags": [
+        "policy",
+        "generic",
+        "patrol",
+        "car"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-muffle-furnace",
+      "slug": "muffle-furnace",
+      "category": "science-lab",
+      "title": "Laboratory Furnace",
+      "alt": "Editorial gouache illustration of a small laboratory furnace.",
+      "path": "images/articles/spot/lib-science-muffle-furnace.png",
+      "tags": [
+        "science",
+        "laboratory",
+        "furnace"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-retail-counter-bell-jar",
+      "slug": "retail-counter-bell-jar",
+      "category": "business-retail",
+      "title": "Retail Counter Bell Jar",
+      "alt": "Editorial gouache illustration of a glass counter bell jar covering a small product display.",
+      "path": "images/articles/spot/lib-business-retail-counter-bell-jar.png",
+      "tags": [
+        "business",
+        "retail",
+        "counter",
+        "bell",
+        "jar"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-popcorn-bowl",
+      "slug": "popcorn-bowl",
+      "category": "munchies-food",
+      "title": "Bowl of Popcorn",
+      "alt": "Editorial gouache illustration of a bowl of popcorn.",
+      "path": "images/articles/spot/lib-munchies-popcorn-bowl.png",
+      "tags": [
+        "munchies",
+        "bowl",
+        "popcorn"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-kalimba",
+      "slug": "kalimba",
+      "category": "pop-culture-gaming",
+      "title": "Kalimba",
+      "alt": "Editorial gouache illustration of a kalimba.",
+      "path": "images/articles/spot/lib-pop-kalimba.png",
+      "tags": [
+        "pop",
+        "kalimba"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-lighter-electric",
+      "slug": "lighter-electric",
+      "category": "gear-accessories",
+      "title": "Electric Lighter",
+      "alt": "Editorial gouache illustration of an electric arc lighter, no logos.",
+      "path": "images/articles/spot/lib-gear-lighter-electric.png",
+      "tags": [
+        "gear",
+        "electric",
+        "lighter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-desert-tortoise",
+      "slug": "desert-tortoise",
+      "category": "socal-culture",
+      "title": "Desert Tortoise",
+      "alt": "Editorial gouache illustration of a desert tortoise.",
+      "path": "images/articles/spot/lib-socal-desert-tortoise.png",
+      "tags": [
+        "socal",
+        "desert",
+        "tortoise"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
