@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1335,
+  "count": 1351,
   "categories": {
-    "socal-culture": 168,
-    "grow-cultivation": 166,
-    "policy-law": 166,
-    "science-lab": 166,
-    "business-retail": 168,
-    "munchies-food": 167,
-    "pop-culture-gaming": 167,
-    "gear-accessories": 167
+    "socal-culture": 169,
+    "grow-cultivation": 169,
+    "policy-law": 169,
+    "science-lab": 169,
+    "business-retail": 169,
+    "munchies-food": 169,
+    "pop-culture-gaming": 169,
+    "gear-accessories": 168
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -20612,6 +20612,250 @@
         "socal",
         "eucalyptus",
         "branch"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-lunar-lander",
+      "slug": "lunar-lander",
+      "category": "science-lab",
+      "title": "Lunar Lander",
+      "alt": "Editorial gouache illustration of a scientific lunar lander with an angular dark metal upper cabin, a golden brown foil covered lower section, four splayed landing legs and round footpads.",
+      "path": "images/articles/spot/lib-science-lunar-lander.png",
+      "tags": [
+        "science",
+        "lunar",
+        "lander"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-public-library-building",
+      "slug": "public-library-building",
+      "category": "policy-law",
+      "title": "Public Library Building",
+      "alt": "Editorial gouache illustration of a grand public library building of warm gray stone with tall arched windows, a broad entrance staircase and a green copper roof.",
+      "path": "images/articles/spot/lib-policy-public-library-building.png",
+      "tags": [
+        "policy",
+        "public",
+        "library",
+        "building"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-thyme-plant",
+      "slug": "thyme-plant",
+      "category": "grow-cultivation",
+      "title": "Thyme Plant",
+      "alt": "Editorial gouache illustration of a low spreading thyme plant with tiny dark green leaves on many thin woody stems, growing in a shallow scalloped terracotta bowl.",
+      "path": "images/articles/spot/lib-grow-thyme-plant.png",
+      "tags": [
+        "grow",
+        "thyme",
+        "plant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-wooden-marionette",
+      "slug": "wooden-marionette",
+      "category": "pop-culture-gaming",
+      "title": "Wooden Theater Marionette",
+      "alt": "Editorial gouache illustration of an antique carved wooden theater marionette depicting a mature bearded man in a burgundy coat and brown trousers, suspended by strings from a wooden control bar.",
+      "path": "images/articles/spot/lib-pop-wooden-marionette.png",
+      "tags": [
+        "pop",
+        "wooden",
+        "marionette"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-anatomical-heart-model",
+      "slug": "anatomical-heart-model",
+      "category": "science-lab",
+      "title": "Anatomical Heart Model",
+      "alt": "Editorial gouache illustration of a realistic anatomical model of a human heart in muted red and brown, with curved vessels rising from the top, mounted on a small walnut base.",
+      "path": "images/articles/spot/lib-science-anatomical-heart-model.png",
+      "tags": [
+        "science",
+        "anatomical",
+        "heart",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-garbage-truck",
+      "slug": "garbage-truck",
+      "category": "policy-law",
+      "title": "Municipal Garbage Truck",
+      "alt": "Editorial gouache illustration of a municipal garbage truck with a plain dark green cab and a large boxy olive rear body, a slanted rear compactor and black wheels.",
+      "path": "images/articles/spot/lib-policy-garbage-truck.png",
+      "tags": [
+        "policy",
+        "garbage",
+        "truck"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-farm-silo",
+      "slug": "farm-silo",
+      "category": "grow-cultivation",
+      "title": "Farm Silo",
+      "alt": "Editorial gouache illustration of a tall agricultural grain silo made of weathered ochre wooden staves with dark iron bands and a domed dark green roof.",
+      "path": "images/articles/spot/lib-grow-farm-silo.png",
+      "tags": [
+        "grow",
+        "farm",
+        "silo"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-pecan-pie",
+      "slug": "pecan-pie",
+      "category": "munchies-food",
+      "title": "Pecan Pie",
+      "alt": "Editorial gouache illustration of a thick slice of pecan pie with a golden brown flaky crust, dark glossy caramel filling and whole toasted pecan halves embedded across the top.",
+      "path": "images/articles/spot/lib-munchies-pecan-pie.png",
+      "tags": [
+        "munchies",
+        "pecan",
+        "pie"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-sauna-bucket-ladle",
+      "slug": "sauna-bucket-ladle",
+      "category": "gear-accessories",
+      "title": "Sauna Bucket and Ladle",
+      "alt": "Editorial gouache illustration of a small wooden sauna bucket with dark metal bands and a long handled wooden ladle resting inside it.",
+      "path": "images/articles/spot/lib-gear-sauna-bucket-ladle.png",
+      "tags": [
+        "gear",
+        "sauna",
+        "bucket",
+        "ladle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-archery-target",
+      "slug": "archery-target",
+      "category": "pop-culture-gaming",
+      "title": "Archery Target",
+      "alt": "Editorial gouache illustration of a round archery target made of straw with concentric muted terracotta, ochre and forest green rings, mounted on a wooden tripod with two feathered arrows embedded in it.",
+      "path": "images/articles/spot/lib-pop-archery-target.png",
+      "tags": [
+        "pop",
+        "archery",
+        "target"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-amethyst-geode",
+      "slug": "amethyst-geode",
+      "category": "science-lab",
+      "title": "Amethyst Geode",
+      "alt": "Editorial gouache illustration of an opened amethyst geode with a rough dark brown outer rock and a hollow interior lined with pointed muted purple crystals.",
+      "path": "images/articles/spot/lib-science-amethyst-geode.png",
+      "tags": [
+        "science",
+        "amethyst",
+        "geode"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-factory-building",
+      "slug": "factory-building",
+      "category": "business-retail",
+      "title": "Industrial Factory",
+      "alt": "Editorial gouache illustration of an old industrial factory building of reddish brick with a sawtooth roof, rows of dark windows and two tall tapered brick smokestacks.",
+      "path": "images/articles/spot/lib-business-factory-building.png",
+      "tags": [
+        "business",
+        "factory",
+        "building"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-live-oak",
+      "slug": "live-oak",
+      "category": "socal-culture",
+      "title": "Coast Live Oak",
+      "alt": "Editorial gouache illustration of a sprawling coast live oak tree with a thick gnarled trunk, low twisting branches and a broad dense canopy of dark olive leaves.",
+      "path": "images/articles/spot/lib-socal-live-oak.png",
+      "tags": [
+        "socal",
+        "coast",
+        "live",
+        "oak"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-street-sweeper",
+      "slug": "street-sweeper",
+      "category": "policy-law",
+      "title": "Street Sweeper",
+      "alt": "Editorial gouache illustration of a compact municipal street sweeper with an ochre body, a dark enclosed cabin and two large round sweeping brushes beneath its front corners.",
+      "path": "images/articles/spot/lib-policy-street-sweeper.png",
+      "tags": [
+        "policy",
+        "street",
+        "sweeper"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-farm-barn",
+      "slug": "farm-barn",
+      "category": "grow-cultivation",
+      "title": "Red Farm Barn",
+      "alt": "Editorial gouache illustration of a traditional farm barn painted muted brick red, with a tall gambrel roof, dark shingles and large double wooden doors with diagonal cross braces.",
+      "path": "images/articles/spot/lib-grow-farm-barn.png",
+      "tags": [
+        "grow",
+        "farm",
+        "barn"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-beef-wellington",
+      "slug": "beef-wellington",
+      "category": "munchies-food",
+      "title": "Beef Wellington",
+      "alt": "Editorial gouache illustration of a whole beef Wellington pastry roast in golden brown baked puff pastry, with one cut end revealing pink beef and dark mushroom filling.",
+      "path": "images/articles/spot/lib-munchies-beef-wellington.png",
+      "tags": [
+        "munchies",
+        "beef",
+        "wellington"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

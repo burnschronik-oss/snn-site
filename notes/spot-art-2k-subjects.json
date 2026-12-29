@@ -1996,8 +1996,8 @@
         "slug": "live-oak",
         "title": "Coast Live Oak",
         "category": "socal-culture",
-        "prompt": "a spreading coast live oak tree",
-        "alt": "Editorial gouache illustration of a spreading coast live oak tree.",
+        "prompt": "a sprawling coast live oak tree with a thick gnarled trunk, low twisting branches and a broad dense canopy of dark olive leaves",
+        "alt": "Editorial gouache illustration of a sprawling coast live oak tree with a thick gnarled trunk, low twisting branches and a broad dense canopy of dark olive leaves.",
         "tags": [
           "socal",
           "coast",
@@ -2053,12 +2053,12 @@
       },
       {
         "n": 133,
-        "id": "lib-socal-manzanita",
-        "slug": "manzanita",
+        "id": "lib-socal-manzanita-branch",
+        "slug": "manzanita-branch",
         "title": "Manzanita Branch",
         "category": "socal-culture",
-        "prompt": "a manzanita branch with red bark",
-        "alt": "Editorial gouache illustration of a manzanita branch with red bark.",
+        "prompt": "a twisting manzanita branch with smooth reddish-brown bark, rounded gray-green leaves and clusters of tiny dusky pink bell flowers",
+        "alt": "Editorial gouache illustration of a twisting manzanita branch with smooth reddish-brown bark, rounded gray-green leaves and clusters of tiny dusky pink bell flowers.",
         "tags": [
           "socal",
           "manzanita",
@@ -2070,10 +2070,10 @@
         "n": 134,
         "id": "lib-socal-toyon-berries",
         "slug": "toyon-berries",
-        "title": "Toyon Berries",
+        "title": "Toyon Berry Branch",
         "category": "socal-culture",
-        "prompt": "a toyon branch with red berries",
-        "alt": "Editorial gouache illustration of a toyon branch with red berries.",
+        "prompt": "a woody toyon branch with dark green serrated leaves and dense rounded clusters of bright red berries",
+        "alt": "Editorial gouache illustration of a woody toyon branch with dark green serrated leaves and dense rounded clusters of bright red berries.",
         "tags": [
           "socal",
           "toyon",
@@ -2215,47 +2215,46 @@
       },
       {
         "n": 144,
-        "id": "lib-socal-sunset-sun",
-        "slug": "sunset-sun",
-        "title": "Setting Sun",
+        "id": "lib-socal-california-quail",
+        "slug": "california-quail",
+        "title": "California Quail",
         "category": "socal-culture",
-        "prompt": "a stylized setting sun with rays",
-        "alt": "Editorial gouache illustration of a stylized setting sun with rays.",
+        "prompt": "a realistic California quail standing on a small brown rock, with a curved black head plume, gray chest and brown patterned wings",
+        "alt": "Editorial gouache illustration of a realistic California quail standing on a small brown rock, with a curved black head plume, gray chest and brown patterned wings.",
         "tags": [
           "socal",
-          "setting",
-          "sun"
+          "california",
+          "quail"
         ],
         "pilot": false
       },
       {
         "n": 145,
-        "id": "lib-socal-crescent-moon-stars",
-        "slug": "crescent-moon-stars",
-        "title": "Crescent Moon and Stars",
+        "id": "lib-socal-manta-ray",
+        "slug": "manta-ray",
+        "title": "Manta Ray",
         "category": "socal-culture",
-        "prompt": "a crescent moon with small stars",
-        "alt": "Editorial gouache illustration of a crescent moon with small stars.",
+        "prompt": "a realistic manta ray with broad dark brown upper wings, cream underside edges, two curled head fins and a long slender tail",
+        "alt": "Editorial gouache illustration of a realistic manta ray with broad dark brown upper wings, cream underside edges, two curled head fins and a long slender tail.",
         "tags": [
           "socal",
-          "crescent",
-          "moon",
-          "stars"
+          "manta",
+          "ray"
         ],
         "pilot": false
       },
       {
         "n": 146,
-        "id": "lib-socal-rainbow",
-        "slug": "rainbow",
-        "title": "Rainbow Arc",
+        "id": "lib-socal-beach-shower",
+        "slug": "beach-shower",
+        "title": "Outdoor Beach Shower",
         "category": "socal-culture",
-        "prompt": "a rainbow arc",
-        "alt": "Editorial gouache illustration of a rainbow arc.",
+        "prompt": "a freestanding outdoor beach shower with tall weathered wooden planks, a curved copper pipe and a wide shower head above a slatted wooden floor",
+        "alt": "Editorial gouache illustration of a freestanding outdoor beach shower with tall weathered wooden planks, a curved copper pipe and a wide shower head above a slatted wooden floor.",
         "tags": [
           "socal",
-          "rainbow",
-          "arc"
+          "beach",
+          "shower"
         ],
         "pilot": false
       },
@@ -2448,17 +2447,16 @@
       },
       {
         "n": 159,
-        "id": "lib-socal-campfire-mug",
-        "slug": "campfire-mug",
-        "title": "Enamel Camp Mug",
+        "id": "lib-socal-sea-otter",
+        "slug": "sea-otter",
+        "title": "Sea Otter",
         "category": "socal-culture",
-        "prompt": "a speckled enamel camp mug",
-        "alt": "Editorial gouache illustration of a speckled enamel camp mug.",
+        "prompt": "a realistic brown sea otter with a pale tan face, resting upright and holding a small dark shell against its chest",
+        "alt": "Editorial gouache illustration of a realistic brown sea otter with a pale tan face, resting upright and holding a small dark shell against its chest.",
         "tags": [
           "socal",
-          "enamel",
-          "camp",
-          "mug"
+          "sea",
+          "otter"
         ],
         "pilot": false
       },
@@ -2495,16 +2493,17 @@
       },
       {
         "n": 162,
-        "id": "lib-socal-fishing-reel",
-        "slug": "fishing-reel",
-        "title": "Fishing Reel",
+        "id": "lib-socal-spanish-mission-building",
+        "slug": "spanish-mission-building",
+        "title": "Spanish Colonial Mission",
         "category": "socal-culture",
-        "prompt": "a vintage fishing reel",
-        "alt": "Editorial gouache illustration of a vintage fishing reel.",
+        "prompt": "a Spanish colonial mission building with warm ochre stucco walls, a red clay tile roof, an arched wooden doorway and a curved bell gable holding dark bronze bells",
+        "alt": "Editorial gouache illustration of a Spanish colonial mission building with warm ochre stucco walls, a red clay tile roof, an arched wooden doorway and a curved bell gable holding dark bronze bells.",
         "tags": [
           "socal",
-          "fishing",
-          "reel"
+          "spanish",
+          "mission",
+          "building"
         ],
         "pilot": false
       },
@@ -2586,16 +2585,17 @@
       },
       {
         "n": 168,
-        "id": "lib-socal-frisbee",
-        "slug": "frisbee",
-        "title": "Flying Disc",
+        "id": "lib-socal-midcentury-desert-house",
+        "slug": "midcentury-desert-house",
+        "title": "Midcentury Desert House",
         "category": "socal-culture",
-        "prompt": "a flying disc",
-        "alt": "Editorial gouache illustration of a flying disc.",
+        "prompt": "a low midcentury desert house with a flat wide overhanging roof, warm walnut walls, ochre stone panels and dark teal glass windows",
+        "alt": "Editorial gouache illustration of a low midcentury desert house with a flat wide overhanging roof, warm walnut walls, ochre stone panels and dark teal glass windows.",
         "tags": [
           "socal",
-          "flying",
-          "disc"
+          "midcentury",
+          "desert",
+          "house"
         ],
         "pilot": false
       },
@@ -2924,16 +2924,15 @@
       },
       {
         "n": 190,
-        "id": "lib-socal-birkenstock",
-        "slug": "birkenstock",
-        "title": "Leather Sandals",
+        "id": "lib-socal-bobcat",
+        "slug": "bobcat",
+        "title": "Bobcat",
         "category": "socal-culture",
-        "prompt": "a pair of leather sandals",
-        "alt": "Editorial gouache illustration of a pair of leather sandals.",
+        "prompt": "a realistic tawny bobcat sitting upright on a sandstone ledge, with tufted ears, spotted fur and a short black-tipped tail",
+        "alt": "Editorial gouache illustration of a realistic tawny bobcat sitting upright on a sandstone ledge, with tufted ears, spotted fur and a short black-tipped tail.",
         "tags": [
           "socal",
-          "leather",
-          "sandals"
+          "bobcat"
         ],
         "pilot": false
       },
@@ -3346,10 +3345,10 @@
         "n": 217,
         "id": "lib-socal-mission-style-chair",
         "slug": "mission-style-chair",
-        "title": "Mission Oak Chair",
+        "title": "Mission Style Chair",
         "category": "socal-culture",
-        "prompt": "a mission oak chair",
-        "alt": "Editorial gouache illustration of a mission oak chair.",
+        "prompt": "a sturdy oak armchair with straight square arms, a high back of vertical wooden slats and a dark olive leather seat cushion",
+        "alt": "Editorial gouache illustration of a sturdy oak armchair with straight square arms, a high back of vertical wooden slats and a dark olive leather seat cushion.",
         "tags": [
           "socal",
           "mission",
@@ -4118,17 +4117,16 @@
       },
       {
         "n": 43,
-        "id": "lib-grow-ceramic-planter",
-        "slug": "ceramic-planter",
-        "title": "Glazed Ceramic Planter",
+        "id": "lib-grow-farm-silo",
+        "slug": "farm-silo",
+        "title": "Farm Silo",
         "category": "grow-cultivation",
-        "prompt": "a glazed ceramic planter with a plant",
-        "alt": "Editorial gouache illustration of a glazed ceramic planter with a plant.",
+        "prompt": "a tall agricultural grain silo made of weathered ochre wooden staves with dark iron bands and a domed dark green roof",
+        "alt": "Editorial gouache illustration of a tall agricultural grain silo made of weathered ochre wooden staves with dark iron bands and a domed dark green roof.",
         "tags": [
           "grow",
-          "glazed",
-          "ceramic",
-          "planter"
+          "farm",
+          "silo"
         ],
         "pilot": false
       },
@@ -4242,17 +4240,16 @@
       },
       {
         "n": 51,
-        "id": "lib-grow-row-cover-hoops",
-        "slug": "row-cover-hoops",
-        "title": "Row Cover Hoops",
+        "id": "lib-grow-farm-barn",
+        "slug": "farm-barn",
+        "title": "Red Farm Barn",
         "category": "grow-cultivation",
-        "prompt": "wire garden hoops with row cover fabric",
-        "alt": "Editorial gouache illustration of wire garden hoops with row cover fabric.",
+        "prompt": "a traditional farm barn painted muted brick red, with a tall gambrel roof, dark shingles and large double wooden doors with diagonal cross braces",
+        "alt": "Editorial gouache illustration of a traditional farm barn painted muted brick red, with a tall gambrel roof, dark shingles and large double wooden doors with diagonal cross braces.",
         "tags": [
           "grow",
-          "row",
-          "cover",
-          "hoops"
+          "farm",
+          "barn"
         ],
         "pilot": false
       },
@@ -4351,17 +4348,16 @@
       },
       {
         "n": 58,
-        "id": "lib-grow-soil-test-kit",
-        "slug": "soil-test-kit",
-        "title": "Soil Test Kit",
+        "id": "lib-grow-combine-harvester",
+        "slug": "combine-harvester",
+        "title": "Combine Harvester",
         "category": "grow-cultivation",
-        "prompt": "a soil test kit with small vials, blank labels",
-        "alt": "Editorial gouache illustration of a soil test kit with small vials, blank labels.",
+        "prompt": "an agricultural combine harvester painted muted mustard yellow, with a wide front cutting header, an enclosed dark cabin, large rear wheels and a side unloading chute",
+        "alt": "Editorial gouache illustration of an agricultural combine harvester painted muted mustard yellow, with a wide front cutting header, an enclosed dark cabin, large rear wheels and a side unloading chute.",
         "tags": [
           "grow",
-          "soil",
-          "test",
-          "kit"
+          "combine",
+          "harvester"
         ],
         "pilot": false
       },
@@ -4475,33 +4471,31 @@
       },
       {
         "n": 66,
-        "id": "lib-grow-nutrient-bottle-trio",
-        "slug": "nutrient-bottle-trio",
-        "title": "Nutrient Bottle Trio",
+        "id": "lib-grow-pitcher-plant",
+        "slug": "pitcher-plant",
+        "title": "Pitcher Plant",
         "category": "grow-cultivation",
-        "prompt": "three nutrient bottles with blank labels",
-        "alt": "Editorial gouache illustration of three nutrient bottles with blank labels.",
+        "prompt": "a cluster of tall trumpet pitcher plants with tubular green and burgundy veined bodies and curved hoods, growing from a mound of dark moss",
+        "alt": "Editorial gouache illustration of a cluster of tall trumpet pitcher plants with tubular green and burgundy veined bodies and curved hoods, growing from a mound of dark moss.",
         "tags": [
           "grow",
-          "nutrient",
-          "bottle",
-          "trio"
+          "pitcher",
+          "plant"
         ],
         "pilot": false
       },
       {
         "n": 67,
-        "id": "lib-grow-measuring-cup",
-        "slug": "measuring-cup",
-        "title": "Graduated Measuring Cup",
+        "id": "lib-grow-blueberry-bush",
+        "slug": "blueberry-bush",
+        "title": "Blueberry Bush",
         "category": "grow-cultivation",
-        "prompt": "a graduated measuring cup with no numbers",
-        "alt": "Editorial gouache illustration of a graduated measuring cup with no numbers.",
+        "prompt": "a compact blueberry bush with dense oval green leaves and many clusters of dark blue berries, rooted in a small mound of brown soil",
+        "alt": "Editorial gouache illustration of a compact blueberry bush with dense oval green leaves and many clusters of dark blue berries, rooted in a small mound of brown soil.",
         "tags": [
           "grow",
-          "graduated",
-          "measuring",
-          "cup"
+          "blueberry",
+          "bush"
         ],
         "pilot": false
       },
@@ -4522,47 +4516,46 @@
       },
       {
         "n": 69,
-        "id": "lib-grow-ec-meter",
-        "slug": "ec-meter",
-        "title": "EC Meter",
+        "id": "lib-grow-garden-snail",
+        "slug": "garden-snail",
+        "title": "Garden Snail",
         "category": "grow-cultivation",
-        "prompt": "an EC conductivity meter pen with blank display",
-        "alt": "Editorial gouache illustration of an EC conductivity meter pen with blank display.",
+        "prompt": "a realistic garden snail with a large spiraled brown and ochre shell and extended eye stalks, crawling over a broad curled green leaf",
+        "alt": "Editorial gouache illustration of a realistic garden snail with a large spiraled brown and ochre shell and extended eye stalks, crawling over a broad curled green leaf.",
         "tags": [
           "grow",
-          "ec",
-          "meter"
+          "garden",
+          "snail"
         ],
         "pilot": false
       },
       {
         "n": 70,
-        "id": "lib-grow-tds-meter",
-        "slug": "tds-meter",
-        "title": "TDS Meter",
+        "id": "lib-grow-topiary-spiral",
+        "slug": "topiary-spiral",
+        "title": "Spiral Topiary",
         "category": "grow-cultivation",
-        "prompt": "a TDS meter with blank display",
-        "alt": "Editorial gouache illustration of a TDS meter with blank display.",
+        "prompt": "a neatly clipped evergreen topiary shrub shaped into a rising spiral, planted in a square dark brown wooden planter",
+        "alt": "Editorial gouache illustration of a neatly clipped evergreen topiary shrub shaped into a rising spiral, planted in a square dark brown wooden planter.",
         "tags": [
           "grow",
-          "tds",
-          "meter"
+          "topiary",
+          "spiral"
         ],
         "pilot": false
       },
       {
         "n": 71,
-        "id": "lib-grow-water-filter",
-        "slug": "water-filter",
-        "title": "Inline Water Filter",
+        "id": "lib-grow-chicken-coop",
+        "slug": "chicken-coop",
+        "title": "Wooden Chicken Coop",
         "category": "grow-cultivation",
-        "prompt": "an inline water filter cartridge",
-        "alt": "Editorial gouache illustration of an inline water filter cartridge.",
+        "prompt": "a small raised wooden chicken coop with olive green siding, a sloped shingle roof, a nesting box on the side and a slatted ramp leading to a small doorway",
+        "alt": "Editorial gouache illustration of a small raised wooden chicken coop with olive green siding, a sloped shingle roof, a nesting box on the side and a slatted ramp leading to a small doorway.",
         "tags": [
           "grow",
-          "inline",
-          "water",
-          "filter"
+          "chicken",
+          "coop"
         ],
         "pilot": false
       },
@@ -4615,49 +4608,48 @@
       },
       {
         "n": 75,
-        "id": "lib-grow-drip-emitter",
-        "slug": "drip-emitter",
-        "title": "Drip Irrigation Emitter",
+        "id": "lib-grow-rubber-garden-boots",
+        "slug": "rubber-garden-boots",
+        "title": "Garden Rubber Boots",
         "category": "grow-cultivation",
-        "prompt": "a drip irrigation emitter with tubing",
-        "alt": "Editorial gouache illustration of a drip irrigation emitter with tubing.",
+        "prompt": "a pair of tall dark forest green rubber garden boots with thick brown soles and a little dried brown mud around the toes",
+        "alt": "Editorial gouache illustration of a pair of tall dark forest green rubber garden boots with thick brown soles and a little dried brown mud around the toes.",
         "tags": [
           "grow",
-          "drip",
-          "irrigation",
-          "emitter"
+          "rubber",
+          "garden",
+          "boots"
         ],
         "pilot": false
       },
       {
         "n": 76,
-        "id": "lib-grow-drip-line",
-        "slug": "drip-line",
-        "title": "Drip Irrigation Line",
+        "id": "lib-grow-splitting-axe-log",
+        "slug": "splitting-axe-log",
+        "title": "Splitting Axe and Log",
         "category": "grow-cultivation",
-        "prompt": "a coiled drip irrigation line",
-        "alt": "Editorial gouache illustration of a coiled drip irrigation line.",
+        "prompt": "a heavy firewood splitting axe with a dark steel head and an ash wood handle, embedded in the top of a thick chopped oak log",
+        "alt": "Editorial gouache illustration of a heavy firewood splitting axe with a dark steel head and an ash wood handle, embedded in the top of a thick chopped oak log.",
         "tags": [
           "grow",
-          "drip",
-          "irrigation",
-          "line"
+          "splitting",
+          "axe",
+          "log"
         ],
         "pilot": false
       },
       {
         "n": 77,
-        "id": "lib-grow-irrigation-timer",
-        "slug": "irrigation-timer",
-        "title": "Hose Irrigation Timer",
+        "id": "lib-grow-garden-toad",
+        "slug": "garden-toad",
+        "title": "Garden Toad",
         "category": "grow-cultivation",
-        "prompt": "a hose-end irrigation timer with blank dial",
-        "alt": "Editorial gouache illustration of a hose-end irrigation timer with blank dial.",
+        "prompt": "a realistic brown and olive garden toad with bumpy skin and golden eyes, sitting on a rough mossy stone",
+        "alt": "Editorial gouache illustration of a realistic brown and olive garden toad with bumpy skin and golden eyes, sitting on a rough mossy stone.",
         "tags": [
           "grow",
-          "hose",
-          "irrigation",
-          "timer"
+          "garden",
+          "toad"
         ],
         "pilot": false
       },
@@ -6597,10 +6589,10 @@
         "n": 203,
         "id": "lib-grow-nettle",
         "slug": "nettle",
-        "title": "Nettle Plant",
+        "title": "Stinging Nettle",
         "category": "grow-cultivation",
-        "prompt": "a nettle plant",
-        "alt": "Editorial gouache illustration of a nettle plant.",
+        "prompt": "an upright stinging nettle plant with several square stems, paired pointed serrated green leaves and dangling small green flower clusters on a mound of soil",
+        "alt": "Editorial gouache illustration of an upright stinging nettle plant with several square stems, paired pointed serrated green leaves and dangling small green flower clusters on a mound of soil.",
         "tags": [
           "grow",
           "nettle",
@@ -6719,8 +6711,8 @@
         "slug": "thyme-plant",
         "title": "Thyme Plant",
         "category": "grow-cultivation",
-        "prompt": "a potted thyme plant",
-        "alt": "Editorial gouache illustration of a potted thyme plant.",
+        "prompt": "a low spreading thyme plant with tiny dark green leaves on many thin woody stems, growing in a shallow scalloped terracotta bowl",
+        "alt": "Editorial gouache illustration of a low spreading thyme plant with tiny dark green leaves on many thin woody stems, growing in a shallow scalloped terracotta bowl.",
         "tags": [
           "grow",
           "thyme",
@@ -9579,46 +9571,47 @@
       },
       {
         "n": 174,
-        "id": "lib-policy-council-chamber",
-        "slug": "council-chamber",
-        "title": "Council Chamber",
+        "id": "lib-policy-public-library-building",
+        "slug": "public-library-building",
+        "title": "Public Library Building",
         "category": "policy-law",
-        "prompt": "a city council chamber with empty seats",
-        "alt": "Editorial gouache illustration of a city council chamber with empty seats.",
+        "prompt": "a grand public library building of warm gray stone with tall arched windows, a broad entrance staircase and a green copper roof",
+        "alt": "Editorial gouache illustration of a grand public library building of warm gray stone with tall arched windows, a broad entrance staircase and a green copper roof.",
         "tags": [
           "policy",
-          "council",
-          "chamber"
+          "public",
+          "library",
+          "building"
         ],
         "pilot": false
       },
       {
         "n": 175,
-        "id": "lib-policy-meeting-table",
-        "slug": "meeting-table",
-        "title": "Meeting Table",
+        "id": "lib-policy-garbage-truck",
+        "slug": "garbage-truck",
+        "title": "Municipal Garbage Truck",
         "category": "policy-law",
-        "prompt": "a round meeting table with chairs",
-        "alt": "Editorial gouache illustration of a round meeting table with chairs.",
+        "prompt": "a municipal garbage truck with a plain dark green cab and a large boxy olive rear body, a slanted rear compactor and black wheels",
+        "alt": "Editorial gouache illustration of a municipal garbage truck with a plain dark green cab and a large boxy olive rear body, a slanted rear compactor and black wheels.",
         "tags": [
           "policy",
-          "meeting",
-          "table"
+          "garbage",
+          "truck"
         ],
         "pilot": false
       },
       {
         "n": 176,
-        "id": "lib-policy-conference-table",
-        "slug": "conference-table",
-        "title": "Conference Table",
+        "id": "lib-policy-street-sweeper",
+        "slug": "street-sweeper",
+        "title": "Street Sweeper",
         "category": "policy-law",
-        "prompt": "a conference table",
-        "alt": "Editorial gouache illustration of a conference table.",
+        "prompt": "a compact municipal street sweeper with an ochre body, a dark enclosed cabin and two large round sweeping brushes beneath its front corners",
+        "alt": "Editorial gouache illustration of a compact municipal street sweeper with an ochre body, a dark enclosed cabin and two large round sweeping brushes beneath its front corners.",
         "tags": [
           "policy",
-          "conference",
-          "table"
+          "street",
+          "sweeper"
         ],
         "pilot": false
       },
@@ -9685,63 +9678,63 @@
       },
       {
         "n": 181,
-        "id": "lib-policy-notary-stamp",
-        "slug": "notary-stamp",
-        "title": "Notary Stamp",
+        "id": "lib-policy-covered-wooden-bridge",
+        "slug": "covered-wooden-bridge",
+        "title": "Covered Wooden Bridge",
         "category": "policy-law",
-        "prompt": "a notary stamp with a plain face",
-        "alt": "Editorial gouache illustration of a notary stamp with a plain face.",
+        "prompt": "a historic covered wooden bridge with weathered reddish brown walls, a dark pitched roof, an open entrance and supporting stone abutments",
+        "alt": "Editorial gouache illustration of a historic covered wooden bridge with weathered reddish brown walls, a dark pitched roof, an open entrance and supporting stone abutments.",
         "tags": [
           "policy",
-          "notary",
-          "stamp"
+          "covered",
+          "wooden",
+          "bridge"
         ],
         "pilot": false
       },
       {
         "n": 182,
-        "id": "lib-policy-notary-seal-embossing-stamp",
-        "slug": "notary-seal-embossing-stamp",
-        "title": "Notary Seal Embossing Stamp",
+        "id": "lib-policy-passenger-ferry",
+        "slug": "passenger-ferry",
+        "title": "Passenger Ferry",
         "category": "policy-law",
-        "prompt": "a handheld notary embossing stamp with a long lever, no text",
-        "alt": "Editorial gouache illustration of a handheld notary embossing stamp with a long lever, no text.",
+        "prompt": "a double-deck passenger ferry with a dark green hull, cream upper decks with rows of dark windows and a single terracotta smokestack",
+        "alt": "Editorial gouache illustration of a double-deck passenger ferry with a dark green hull, cream upper decks with rows of dark windows and a single terracotta smokestack.",
         "tags": [
           "policy",
-          "notary",
-          "seal",
-          "embossing",
-          "stamp"
+          "passenger",
+          "ferry"
         ],
         "pilot": false
       },
       {
         "n": 183,
-        "id": "lib-policy-witness-signature",
-        "slug": "witness-signature",
-        "title": "Witness Seal",
+        "id": "lib-policy-railway-crossing-gate",
+        "slug": "railway-crossing-gate",
+        "title": "Railway Crossing Gate",
         "category": "policy-law",
-        "prompt": "a plain embossed seal",
-        "alt": "Editorial gouache illustration of a plain embossed seal.",
+        "prompt": "a railway crossing with a short section of tracks, a wooden gate arm striped in terracotta and cream lowered across the crossing, and a mechanical gate post",
+        "alt": "Editorial gouache illustration of a railway crossing with a short section of tracks, a wooden gate arm striped in terracotta and cream lowered across the crossing, and a mechanical gate post.",
         "tags": [
           "policy",
-          "witness",
-          "seal"
+          "railway",
+          "crossing",
+          "gate"
         ],
         "pilot": false
       },
       {
         "n": 184,
-        "id": "lib-policy-embosser",
-        "slug": "embosser",
-        "title": "Handheld Embosser",
+        "id": "lib-policy-fire-station",
+        "slug": "fire-station",
+        "title": "Fire Station",
         "category": "policy-law",
-        "prompt": "a handheld embosser",
-        "alt": "Editorial gouache illustration of a handheld embosser.",
+        "prompt": "a two-story brick fire station with two tall arched garage doors painted dark red, a brass corner awning and a square brick tower",
+        "alt": "Editorial gouache illustration of a two-story brick fire station with two tall arched garage doors painted dark red, a brass corner awning and a square brick tower.",
         "tags": [
           "policy",
-          "handheld",
-          "embosser"
+          "fire",
+          "station"
         ],
         "pilot": false
       },
@@ -9899,16 +9892,16 @@
       },
       {
         "n": 195,
-        "id": "lib-policy-tax-calculator",
-        "slug": "tax-calculator",
-        "title": "Tax Calculator",
+        "id": "lib-policy-transmission-tower",
+        "slug": "transmission-tower",
+        "title": "Electricity Transmission Tower",
         "category": "policy-law",
-        "prompt": "a calculator with blank keys",
-        "alt": "Editorial gouache illustration of a calculator with blank keys.",
+        "prompt": "a tall steel lattice electricity transmission tower with wide crossarms and hanging dark ceramic insulators",
+        "alt": "Editorial gouache illustration of a tall steel lattice electricity transmission tower with wide crossarms and hanging dark ceramic insulators.",
         "tags": [
           "policy",
-          "tax",
-          "calculator"
+          "transmission",
+          "tower"
         ],
         "pilot": false
       },
@@ -10081,32 +10074,32 @@
       },
       {
         "n": 207,
-        "id": "lib-policy-alarm-clock",
-        "slug": "alarm-clock",
-        "title": "Alarm Clock",
+        "id": "lib-policy-subway-entrance",
+        "slug": "subway-entrance",
+        "title": "Subway Entrance",
         "category": "policy-law",
-        "prompt": "an alarm clock with blank face",
-        "alt": "Editorial gouache illustration of an alarm clock with blank face.",
+        "prompt": "an old public subway entrance with stairs descending into darkness, enclosed by curved dark green wrought iron railings and two amber globe lamps",
+        "alt": "Editorial gouache illustration of an old public subway entrance with stairs descending into darkness, enclosed by curved dark green wrought iron railings and two amber globe lamps.",
         "tags": [
           "policy",
-          "alarm",
-          "clock"
+          "subway",
+          "entrance"
         ],
         "pilot": false
       },
       {
         "n": 208,
-        "id": "lib-policy-courthouse-regulator-clock",
-        "slug": "courthouse-regulator-clock",
-        "title": "Courthouse Regulator Clock",
+        "id": "lib-policy-double-decker-bus",
+        "slug": "double-decker-bus",
+        "title": "Double Decker Bus",
         "category": "policy-law",
-        "prompt": "a tall wooden courthouse regulator wall clock with a pendulum, blank face with no numbers",
-        "alt": "Editorial gouache illustration of a tall wooden courthouse regulator wall clock with a pendulum, blank face with no numbers.",
+        "prompt": "a vintage double decker city bus painted muted brick red, with two rows of dark windows, rounded roof and black wheels",
+        "alt": "Editorial gouache illustration of a vintage double decker city bus painted muted brick red, with two rows of dark windows, rounded roof and black wheels.",
         "tags": [
           "policy",
-          "courthouse",
-          "regulator",
-          "clock"
+          "double",
+          "decker",
+          "bus"
         ],
         "pilot": false
       },
@@ -10129,16 +10122,16 @@
       },
       {
         "n": 210,
-        "id": "lib-policy-stopwatch",
-        "slug": "stopwatch",
-        "title": "Sand Timer",
+        "id": "lib-policy-hydroelectric-dam",
+        "slug": "hydroelectric-dam",
+        "title": "Concrete Hydroelectric Dam",
         "category": "policy-law",
-        "prompt": "a small sand timer",
-        "alt": "Editorial gouache illustration of a small sand timer.",
+        "prompt": "a massive curved concrete hydroelectric dam spanning between two rocky brown cliffs, with stepped buttresses and a small powerhouse at its base",
+        "alt": "Editorial gouache illustration of a massive curved concrete hydroelectric dam spanning between two rocky brown cliffs, with stepped buttresses and a small powerhouse at its base.",
         "tags": [
           "policy",
-          "sand",
-          "timer"
+          "hydroelectric",
+          "dam"
         ],
         "pilot": false
       },
@@ -10297,16 +10290,17 @@
       },
       {
         "n": 221,
-        "id": "lib-policy-voting-machine",
-        "slug": "voting-machine",
-        "title": "Voting Machine",
+        "id": "lib-policy-canal-lock-gates",
+        "slug": "canal-lock-gates",
+        "title": "Canal Lock Gates",
         "category": "policy-law",
-        "prompt": "a voting machine with blank screen",
-        "alt": "Editorial gouache illustration of a voting machine with blank screen.",
+        "prompt": "a canal lock with two heavy dark wooden miter gates closed between stone walls, long horizontal wooden balance beams and dark teal water in the basin",
+        "alt": "Editorial gouache illustration of a canal lock with two heavy dark wooden miter gates closed between stone walls, long horizontal wooden balance beams and dark teal water in the basin.",
         "tags": [
           "policy",
-          "voting",
-          "machine"
+          "canal",
+          "lock",
+          "gates"
         ],
         "pilot": false
       },
@@ -10344,16 +10338,17 @@
       },
       {
         "n": 224,
-        "id": "lib-policy-optical-scan-ballot",
-        "slug": "optical-scan-ballot",
-        "title": "Ballot Scanner",
+        "id": "lib-policy-bronze-eagle-statue",
+        "slug": "bronze-eagle-statue",
+        "title": "Bronze Eagle Statue",
         "category": "policy-law",
-        "prompt": "a ballot scanner with blank panels",
-        "alt": "Editorial gouache illustration of a ballot scanner with blank panels.",
+        "prompt": "a dark bronze civic statue of an eagle with outstretched wings, perched on a squared granite pedestal",
+        "alt": "Editorial gouache illustration of a dark bronze civic statue of an eagle with outstretched wings, perched on a squared granite pedestal.",
         "tags": [
           "policy",
-          "ballot",
-          "scanner"
+          "bronze",
+          "eagle",
+          "statue"
         ],
         "pilot": false
       }
@@ -11271,16 +11266,16 @@
       },
       {
         "n": 61,
-        "id": "lib-science-nitrile-gloves",
-        "slug": "nitrile-gloves",
-        "title": "Nitrile Gloves",
+        "id": "lib-science-stirling-engine",
+        "slug": "stirling-engine",
+        "title": "Stirling Engine",
         "category": "science-lab",
-        "prompt": "a pair of nitrile gloves",
-        "alt": "Editorial gouache illustration of a pair of nitrile gloves.",
+        "prompt": "an antique brass Stirling engine with a horizontal cylinder, a large plain spoked flywheel, connecting rods and a polished walnut base",
+        "alt": "Editorial gouache illustration of an antique brass Stirling engine with a horizontal cylinder, a large plain spoked flywheel, connecting rods and a polished walnut base.",
         "tags": [
           "science",
-          "nitrile",
-          "gloves"
+          "stirling",
+          "engine"
         ],
         "pilot": false
       },
@@ -11346,31 +11341,32 @@
       },
       {
         "n": 66,
-        "id": "lib-science-spill-kit",
-        "slug": "spill-kit",
-        "title": "Spill Kit",
+        "id": "lib-science-plasma-globe",
+        "slug": "plasma-globe",
+        "title": "Plasma Globe",
         "category": "science-lab",
-        "prompt": "a spill kit with blank label",
-        "alt": "Editorial gouache illustration of a spill kit with blank label.",
+        "prompt": "a plasma globe with a dark smoky glass sphere containing violet branching filaments around a small central electrode, set on a dark wooden base",
+        "alt": "Editorial gouache illustration of a plasma globe with a dark smoky glass sphere containing violet branching filaments around a small central electrode, set on a dark wooden base.",
         "tags": [
           "science",
-          "spill",
-          "kit"
+          "plasma",
+          "globe"
         ],
         "pilot": false
       },
       {
         "n": 67,
-        "id": "lib-science-first-aid",
-        "slug": "first-aid",
-        "title": "Lab Apron",
+        "id": "lib-science-human-ear-model",
+        "slug": "human-ear-model",
+        "title": "Anatomical Ear Model",
         "category": "science-lab",
-        "prompt": "a laboratory apron",
-        "alt": "Editorial gouache illustration of a laboratory apron.",
+        "prompt": "an enlarged anatomical model of a human ear showing the outer ear, ear canal and spiral inner cochlea in muted terracotta and ochre, mounted on a dark brown stand",
+        "alt": "Editorial gouache illustration of an enlarged anatomical model of a human ear showing the outer ear, ear canal and spiral inner cochlea in muted terracotta and ochre, mounted on a dark brown stand.",
         "tags": [
           "science",
-          "lab",
-          "apron"
+          "human",
+          "ear",
+          "model"
         ],
         "pilot": false
       },
@@ -11391,16 +11387,16 @@
       },
       {
         "n": 69,
-        "id": "lib-science-vacuum-flask",
-        "slug": "vacuum-flask",
-        "title": "Vacuum Trap",
+        "id": "lib-science-basalt-columns",
+        "slug": "basalt-columns",
+        "title": "Basalt Columns",
         "category": "science-lab",
-        "prompt": "a vacuum trap",
-        "alt": "Editorial gouache illustration of a vacuum trap.",
+        "prompt": "a cluster of dark gray-brown hexagonal basalt columns of varying heights with flat tops on a rocky base",
+        "alt": "Editorial gouache illustration of a cluster of dark gray-brown hexagonal basalt columns of varying heights with flat tops on a rocky base.",
         "tags": [
           "science",
-          "vacuum",
-          "trap"
+          "basalt",
+          "columns"
         ],
         "pilot": false
       },
@@ -11808,74 +11804,77 @@
       },
       {
         "n": 97,
-        "id": "lib-science-precision-scale",
-        "slug": "precision-scale",
-        "title": "Precision Scale",
+        "id": "lib-science-mars-rover",
+        "slug": "mars-rover",
+        "title": "Mars Rover",
         "category": "science-lab",
-        "prompt": "a precision scale with blank display",
-        "alt": "Editorial gouache illustration of a precision scale with blank display.",
+        "prompt": "a six-wheeled planetary exploration rover with a boxy brass and olive body, dark solar panels and a tall camera mast",
+        "alt": "Editorial gouache illustration of a six-wheeled planetary exploration rover with a boxy brass and olive body, dark solar panels and a tall camera mast.",
         "tags": [
           "science",
-          "precision",
-          "scale"
+          "mars",
+          "rover"
         ],
         "pilot": false
       },
       {
         "n": 98,
-        "id": "lib-science-weighing-boat",
-        "slug": "weighing-boat",
-        "title": "Weighing Boat",
+        "id": "lib-science-archimedes-screw",
+        "slug": "archimedes-screw",
+        "title": "Archimedes Screw",
         "category": "science-lab",
-        "prompt": "a weighing boat",
-        "alt": "Editorial gouache illustration of a weighing boat.",
+        "prompt": "a wooden Archimedes screw water pump with an open trough holding a long spiral screw, an inclined timber support frame and a hand crank at the top",
+        "alt": "Editorial gouache illustration of a wooden Archimedes screw water pump with an open trough holding a long spiral screw, an inclined timber support frame and a hand crank at the top.",
         "tags": [
           "science",
-          "weighing",
-          "boat"
+          "archimedes",
+          "screw"
         ],
         "pilot": false
       },
       {
         "n": 99,
-        "id": "lib-science-weighing-paper",
-        "slug": "weighing-paper",
-        "title": "Spatula",
+        "id": "lib-science-bird-skeleton",
+        "slug": "bird-skeleton",
+        "title": "Mounted Bird Skeleton",
         "category": "science-lab",
-        "prompt": "a laboratory spatula",
-        "alt": "Editorial gouache illustration of a laboratory spatula.",
+        "prompt": "a natural history skeleton of a large bird in warm ivory bone, mounted upright on a thin brass rod with spread wing bones and a dark wooden base",
+        "alt": "Editorial gouache illustration of a natural history skeleton of a large bird in warm ivory bone, mounted upright on a thin brass rod with spread wing bones and a dark wooden base.",
         "tags": [
           "science",
-          "spatula"
+          "bird",
+          "skeleton"
         ],
         "pilot": false
       },
       {
         "n": 100,
-        "id": "lib-science-scoopula",
-        "slug": "scoopula",
-        "title": "Scoopula",
+        "id": "lib-science-fossil-mammoth-tusk",
+        "slug": "fossil-mammoth-tusk",
+        "title": "Fossil Mammoth Tusk",
         "category": "science-lab",
-        "prompt": "a scoopula",
-        "alt": "Editorial gouache illustration of a scoopula.",
+        "prompt": "a large curved fossil mammoth tusk in weathered tan and brown, resting horizontally on two dark wooden museum supports",
+        "alt": "Editorial gouache illustration of a large curved fossil mammoth tusk in weathered tan and brown, resting horizontally on two dark wooden museum supports.",
         "tags": [
           "science",
-          "scoopula"
+          "fossil",
+          "mammoth",
+          "tusk"
         ],
         "pilot": false
       },
       {
         "n": 101,
-        "id": "lib-science-lab-spoon",
-        "slug": "lab-spoon",
-        "title": "Laboratory Tongs",
+        "id": "lib-science-wind-tunnel",
+        "slug": "wind-tunnel",
+        "title": "Laboratory Wind Tunnel",
         "category": "science-lab",
-        "prompt": "laboratory tongs",
-        "alt": "Editorial gouache illustration of laboratory tongs.",
+        "prompt": "a laboratory wind tunnel with a flared octagonal intake, a dark glass central test chamber on a rectangular walnut stand and a cylindrical rear fan housing",
+        "alt": "Editorial gouache illustration of a laboratory wind tunnel with a flared octagonal intake, a dark glass central test chamber on a rectangular walnut stand and a cylindrical rear fan housing.",
         "tags": [
           "science",
-          "laboratory",
-          "tongs"
+          "wind",
+          "tunnel"
         ],
         "pilot": false
       },
@@ -13335,64 +13334,63 @@
       },
       {
         "n": 197,
-        "id": "lib-science-closed-loop-extractor",
-        "slug": "closed-loop-extractor",
-        "title": "Closed-Loop Extractor",
+        "id": "lib-science-lunar-lander",
+        "slug": "lunar-lander",
+        "title": "Lunar Lander",
         "category": "science-lab",
-        "prompt": "a closed-loop extraction system with blank gauges",
-        "alt": "Editorial gouache illustration of a closed-loop extraction system with blank gauges.",
+        "prompt": "a scientific lunar lander with an angular dark metal upper cabin, a golden brown foil covered lower section, four splayed landing legs and round footpads",
+        "alt": "Editorial gouache illustration of a scientific lunar lander with an angular dark metal upper cabin, a golden brown foil covered lower section, four splayed landing legs and round footpads.",
         "tags": [
           "science",
-          "closed",
-          "loop",
-          "extractor"
+          "lunar",
+          "lander"
         ],
         "pilot": false
       },
       {
         "n": 198,
-        "id": "lib-science-co2-extractor",
-        "slug": "co2-extractor",
-        "title": "CO2 Extraction Tank",
+        "id": "lib-science-anatomical-heart-model",
+        "slug": "anatomical-heart-model",
+        "title": "Anatomical Heart Model",
         "category": "science-lab",
-        "prompt": "a CO2 extraction tank with blank gauge",
-        "alt": "Editorial gouache illustration of a CO2 extraction tank with blank gauge.",
+        "prompt": "a realistic anatomical model of a human heart in muted red and brown, with curved vessels rising from the top, mounted on a small walnut base",
+        "alt": "Editorial gouache illustration of a realistic anatomical model of a human heart in muted red and brown, with curved vessels rising from the top, mounted on a small walnut base.",
         "tags": [
           "science",
-          "co",
-          "extraction",
-          "tank"
+          "anatomical",
+          "heart",
+          "model"
         ],
         "pilot": false
       },
       {
         "n": 199,
-        "id": "lib-science-ethanol-tank",
-        "slug": "ethanol-tank",
-        "title": "Solvent Tank",
+        "id": "lib-science-amethyst-geode",
+        "slug": "amethyst-geode",
+        "title": "Amethyst Geode",
         "category": "science-lab",
-        "prompt": "a solvent tank with blank label",
-        "alt": "Editorial gouache illustration of a solvent tank with blank label.",
+        "prompt": "an opened amethyst geode with a rough dark brown outer rock and a hollow interior lined with pointed muted purple crystals",
+        "alt": "Editorial gouache illustration of an opened amethyst geode with a rough dark brown outer rock and a hollow interior lined with pointed muted purple crystals.",
         "tags": [
           "science",
-          "solvent",
-          "tank"
+          "amethyst",
+          "geode"
         ],
         "pilot": false
       },
       {
         "n": 200,
-        "id": "lib-science-winterization",
-        "slug": "winterization",
-        "title": "Chilled Filter Flask",
+        "id": "lib-science-deep-sea-submersible",
+        "slug": "deep-sea-submersible",
+        "title": "Deep Sea Submersible",
         "category": "science-lab",
-        "prompt": "a chilled filter flask",
-        "alt": "Editorial gouache illustration of a chilled filter flask.",
+        "prompt": "a deep sea research submersible with a rounded ochre hull, a large dark circular front viewport, a small rear propeller and two jointed mechanical arms",
+        "alt": "Editorial gouache illustration of a deep sea research submersible with a rounded ochre hull, a large dark circular front viewport, a small rear propeller and two jointed mechanical arms.",
         "tags": [
           "science",
-          "chilled",
-          "filter",
-          "flask"
+          "deep",
+          "sea",
+          "submersible"
         ],
         "pilot": false
       },
@@ -15371,17 +15369,16 @@
       },
       {
         "n": 106,
-        "id": "lib-business-neon-open",
-        "slug": "neon-open",
-        "title": "Neon Sign Frame",
+        "id": "lib-business-dump-truck",
+        "slug": "dump-truck",
+        "title": "Dump Truck",
         "category": "business-retail",
-        "prompt": "a blank neon sign frame",
-        "alt": "Editorial gouache illustration of a blank neon sign frame.",
+        "prompt": "a heavy construction dump truck with a plain terracotta cab and a raised dark brown tipping bed filled with gray and brown gravel",
+        "alt": "Editorial gouache illustration of a heavy construction dump truck with a plain terracotta cab and a raised dark brown tipping bed filled with gray and brown gravel.",
         "tags": [
           "business",
-          "neon",
-          "sign",
-          "frame"
+          "dump",
+          "truck"
         ],
         "pilot": false
       },
@@ -15447,31 +15444,32 @@
       },
       {
         "n": 111,
-        "id": "lib-business-security-monitor",
-        "slug": "security-monitor",
-        "title": "Security Monitor",
+        "id": "lib-business-cobbler-workbench",
+        "slug": "cobbler-workbench",
+        "title": "Cobbler Workbench",
         "category": "business-retail",
-        "prompt": "a security monitor with blank screen",
-        "alt": "Editorial gouache illustration of a security monitor with blank screen.",
+        "prompt": "a low wooden cobbler workbench with a cast iron shoe last, a small leather working hammer and several wooden shoe forms",
+        "alt": "Editorial gouache illustration of a low wooden cobbler workbench with a cast iron shoe last, a small leather working hammer and several wooden shoe forms.",
         "tags": [
           "business",
-          "security",
-          "monitor"
+          "cobbler",
+          "workbench"
         ],
         "pilot": false
       },
       {
         "n": 112,
-        "id": "lib-business-alarm-panel",
-        "slug": "alarm-panel",
-        "title": "Alarm Panel",
+        "id": "lib-business-brick-bakery-oven",
+        "slug": "brick-bakery-oven",
+        "title": "Brick Bakery Oven",
         "category": "business-retail",
-        "prompt": "an alarm panel with blank display",
-        "alt": "Editorial gouache illustration of an alarm panel with blank display.",
+        "prompt": "a freestanding brick bakery oven with a rounded arch opening, a dark iron chimney and a warm orange glow inside, supported by a brick base",
+        "alt": "Editorial gouache illustration of a freestanding brick bakery oven with a rounded arch opening, a dark iron chimney and a warm orange glow inside, supported by a brick base.",
         "tags": [
           "business",
-          "alarm",
-          "panel"
+          "brick",
+          "bakery",
+          "oven"
         ],
         "pilot": false
       },
@@ -16895,18 +16893,16 @@
       },
       {
         "n": 204,
-        "id": "lib-business-inflatable-rooftop-tube-figure",
-        "slug": "inflatable-rooftop-tube-figure",
-        "title": "Inflatable Rooftop Tube Figure",
+        "id": "lib-business-factory-building",
+        "slug": "factory-building",
+        "title": "Industrial Factory",
         "category": "business-retail",
-        "prompt": "a tall plain inflatable tube figure with waving arms, no text",
-        "alt": "Editorial gouache illustration of a tall plain inflatable tube figure with waving arms, no text.",
+        "prompt": "an old industrial factory building of reddish brick with a sawtooth roof, rows of dark windows and two tall tapered brick smokestacks",
+        "alt": "Editorial gouache illustration of an old industrial factory building of reddish brick with a sawtooth roof, rows of dark windows and two tall tapered brick smokestacks.",
         "tags": [
           "business",
-          "inflatable",
-          "rooftop",
-          "tube",
-          "figure"
+          "factory",
+          "building"
         ],
         "pilot": false
       },
@@ -17008,34 +17004,32 @@
       },
       {
         "n": 211,
-        "id": "lib-business-desktop-mail-tray",
-        "slug": "desktop-mail-tray",
-        "title": "Desktop Mail Tray",
+        "id": "lib-business-commercial-dough-mixer",
+        "slug": "commercial-dough-mixer",
+        "title": "Commercial Dough Mixer",
         "category": "business-retail",
-        "prompt": "a tiered desktop mail tray, empty",
-        "alt": "Editorial gouache illustration of a tiered desktop mail tray, empty.",
+        "prompt": "a heavy commercial dough mixer with a dark green body, a large copper mixing bowl and a brass dough hook beneath the motor head",
+        "alt": "Editorial gouache illustration of a heavy commercial dough mixer with a dark green body, a large copper mixing bowl and a brass dough hook beneath the motor head.",
         "tags": [
           "business",
-          "desktop",
-          "mail",
-          "tray"
+          "commercial",
+          "dough",
+          "mixer"
         ],
         "pilot": false
       },
       {
         "n": 212,
-        "id": "lib-business-countertop-magazine-holder-box",
-        "slug": "countertop-magazine-holder-box",
-        "title": "Countertop Magazine Holder Box",
+        "id": "lib-business-construction-excavator",
+        "slug": "construction-excavator",
+        "title": "Construction Excavator",
         "category": "business-retail",
-        "prompt": "a wooden countertop holder box with dividers, empty",
-        "alt": "Editorial gouache illustration of a wooden countertop holder box with dividers, empty.",
+        "prompt": "a construction excavator painted muted ochre, with black caterpillar tracks, an enclosed cabin and an articulated arm ending in a toothed digging bucket",
+        "alt": "Editorial gouache illustration of a construction excavator painted muted ochre, with black caterpillar tracks, an enclosed cabin and an articulated arm ending in a toothed digging bucket.",
         "tags": [
           "business",
-          "countertop",
-          "magazine",
-          "holder",
-          "box"
+          "construction",
+          "excavator"
         ],
         "pilot": false
       },
@@ -17056,16 +17050,17 @@
       },
       {
         "n": 214,
-        "id": "lib-business-camera-product",
-        "slug": "camera-product",
-        "title": "Product Camera",
+        "id": "lib-business-cement-mixer-truck",
+        "slug": "cement-mixer-truck",
+        "title": "Cement Mixer Truck",
         "category": "business-retail",
-        "prompt": "a camera",
-        "alt": "Editorial gouache illustration of a camera.",
+        "prompt": "a cement mixer truck with a plain dark olive cab and a large rotating drum painted muted terracotta, with black wheels and a rear discharge chute",
+        "alt": "Editorial gouache illustration of a cement mixer truck with a plain dark olive cab and a large rotating drum painted muted terracotta, with black wheels and a rear discharge chute.",
         "tags": [
           "business",
-          "product",
-          "camera"
+          "cement",
+          "mixer",
+          "truck"
         ],
         "pilot": false
       },
@@ -17100,50 +17095,47 @@
       },
       {
         "n": 217,
-        "id": "lib-business-feather-flag-banner-stand",
-        "slug": "feather-flag-banner-stand",
-        "title": "Feather Flag Banner Stand",
+        "id": "lib-business-gold-bars",
+        "slug": "gold-bars",
+        "title": "Gold Bars",
         "category": "business-retail",
-        "prompt": "a tall feather flag banner on a pole stand with a plain panel, no text",
-        "alt": "Editorial gouache illustration of a tall feather flag banner on a pole stand with a plain panel, no text.",
+        "prompt": "a small stack of smooth solid gold bars with trapezoidal sides and completely plain unmarked surfaces, arranged in a low pyramid",
+        "alt": "Editorial gouache illustration of a small stack of smooth solid gold bars with trapezoidal sides and completely plain unmarked surfaces, arranged in a low pyramid.",
         "tags": [
           "business",
-          "feather",
-          "flag",
-          "banner",
-          "stand"
+          "gold",
+          "bars"
         ],
         "pilot": false
       },
       {
         "n": 218,
-        "id": "lib-business-exhibition-stand",
-        "slug": "exhibition-stand",
-        "title": "Exhibition Stand",
+        "id": "lib-business-drill-press",
+        "slug": "drill-press",
+        "title": "Workshop Drill Press",
         "category": "business-retail",
-        "prompt": "an exhibition stand with blank panels",
-        "alt": "Editorial gouache illustration of an exhibition stand with blank panels.",
+        "prompt": "a vintage workshop drill press with a forest green motor head, three feed handles, a vertical steel column, an adjustable worktable and a heavy square base",
+        "alt": "Editorial gouache illustration of a vintage workshop drill press with a forest green motor head, three feed handles, a vertical steel column, an adjustable worktable and a heavy square base.",
         "tags": [
           "business",
-          "exhibition",
-          "stand"
+          "drill",
+          "press"
         ],
         "pilot": false
       },
       {
         "n": 219,
-        "id": "lib-business-trade-show-display-counter",
-        "slug": "trade-show-display-counter",
-        "title": "Trade Show Display Counter",
+        "id": "lib-business-hotel-luggage-cart",
+        "slug": "hotel-luggage-cart",
+        "title": "Hotel Luggage Cart",
         "category": "business-retail",
-        "prompt": "a curved trade show display counter with a plain front, no text",
-        "alt": "Editorial gouache illustration of a curved trade show display counter with a plain front, no text.",
+        "prompt": "a brass hotel luggage cart with an arched top frame, a burgundy carpeted platform and four small wheels",
+        "alt": "Editorial gouache illustration of a brass hotel luggage cart with an arched top frame, a burgundy carpeted platform and four small wheels.",
         "tags": [
           "business",
-          "trade",
-          "show",
-          "display",
-          "counter"
+          "hotel",
+          "luggage",
+          "cart"
         ],
         "pilot": false
       },
@@ -17183,18 +17175,17 @@
       },
       {
         "n": 222,
-        "id": "lib-business-cafe-chalkboard-easel-frame",
-        "slug": "cafe-chalkboard-easel-frame",
-        "title": "Cafe Chalkboard Easel Frame",
+        "id": "lib-business-flower-vendor-cart",
+        "slug": "flower-vendor-cart",
+        "title": "Flower Vendor Cart",
         "category": "business-retail",
-        "prompt": "a wooden cafe easel with a dark blank chalkboard panel and a chalk tray, no text",
-        "alt": "Editorial gouache illustration of a wooden cafe easel with a dark blank chalkboard panel and a chalk tray, no text.",
+        "prompt": "a wooden flower vendor cart on two wheels carrying several dark copper buckets filled with red roses, yellow dahlias and purple irises",
+        "alt": "Editorial gouache illustration of a wooden flower vendor cart on two wheels carrying several dark copper buckets filled with red roses, yellow dahlias and purple irises.",
         "tags": [
           "business",
-          "cafe",
-          "chalkboard",
-          "easel",
-          "frame"
+          "flower",
+          "vendor",
+          "cart"
         ],
         "pilot": false
       },
@@ -20284,8 +20275,8 @@
         "slug": "pecan-pie",
         "title": "Pecan Pie",
         "category": "munchies-food",
-        "prompt": "a slice of pecan pie",
-        "alt": "Editorial gouache illustration of a slice of pecan pie.",
+        "prompt": "a thick slice of pecan pie with a golden brown flaky crust, dark glossy caramel filling and whole toasted pecan halves embedded across the top",
+        "alt": "Editorial gouache illustration of a thick slice of pecan pie with a golden brown flaky crust, dark glossy caramel filling and whole toasted pecan halves embedded across the top.",
         "tags": [
           "munchies",
           "pecan",
@@ -20295,16 +20286,16 @@
       },
       {
         "n": 207,
-        "id": "lib-munchies-cherry-pie",
-        "slug": "cherry-pie",
-        "title": "Cherry Pie",
+        "id": "lib-munchies-beef-wellington",
+        "slug": "beef-wellington",
+        "title": "Beef Wellington",
         "category": "munchies-food",
-        "prompt": "a slice of cherry pie",
-        "alt": "Editorial gouache illustration of a slice of cherry pie.",
+        "prompt": "a whole beef Wellington pastry roast in golden brown baked puff pastry, with one cut end revealing pink beef and dark mushroom filling",
+        "alt": "Editorial gouache illustration of a whole beef Wellington pastry roast in golden brown baked puff pastry, with one cut end revealing pink beef and dark mushroom filling.",
         "tags": [
           "munchies",
-          "cherry",
-          "pie"
+          "beef",
+          "wellington"
         ],
         "pilot": false
       },
@@ -20326,77 +20317,76 @@
       },
       {
         "n": 209,
-        "id": "lib-munchies-pie-whole",
-        "slug": "pie-whole",
-        "title": "Whole Pie",
+        "id": "lib-munchies-deviled-eggs",
+        "slug": "deviled-eggs",
+        "title": "Deviled Eggs",
         "category": "munchies-food",
-        "prompt": "a whole pie",
-        "alt": "Editorial gouache illustration of a whole pie.",
+        "prompt": "six deviled egg halves with warm ivory whites and piped golden yellow yolk filling, arranged closely together on a small dark green ceramic plate",
+        "alt": "Editorial gouache illustration of six deviled egg halves with warm ivory whites and piped golden yellow yolk filling, arranged closely together on a small dark green ceramic plate.",
         "tags": [
           "munchies",
-          "whole",
-          "pie"
+          "deviled",
+          "eggs"
         ],
         "pilot": false
       },
       {
         "n": 210,
-        "id": "lib-munchies-cobbler",
-        "slug": "cobbler",
-        "title": "Fruit Cobbler",
+        "id": "lib-munchies-french-macarons",
+        "slug": "french-macarons",
+        "title": "French Macarons",
         "category": "munchies-food",
-        "prompt": "a fruit cobbler",
-        "alt": "Editorial gouache illustration of a fruit cobbler.",
+        "prompt": "a stack of six round French macarons in muted pistachio green, dusty rose, chocolate brown and ochre with dark fillings between their shells",
+        "alt": "Editorial gouache illustration of a stack of six round French macarons in muted pistachio green, dusty rose, chocolate brown and ochre with dark fillings between their shells.",
         "tags": [
           "munchies",
-          "fruit",
-          "cobbler"
+          "french",
+          "macarons"
         ],
         "pilot": false
       },
       {
         "n": 211,
-        "id": "lib-munchies-crisp",
-        "slug": "crisp",
-        "title": "Apple Crisp",
+        "id": "lib-munchies-takoyaki",
+        "slug": "takoyaki",
+        "title": "Takoyaki",
         "category": "munchies-food",
-        "prompt": "an apple crisp",
-        "alt": "Editorial gouache illustration of an apple crisp.",
+        "prompt": "six round golden brown takoyaki balls brushed with dark brown sauce and sprinkled with green onions, served in a dark brown wooden boat shaped tray",
+        "alt": "Editorial gouache illustration of six round golden brown takoyaki balls brushed with dark brown sauce and sprinkled with green onions, served in a dark brown wooden boat shaped tray.",
         "tags": [
           "munchies",
-          "apple",
-          "crisp"
+          "takoyaki"
         ],
         "pilot": false
       },
       {
         "n": 212,
-        "id": "lib-munchies-brownie-sundae",
-        "slug": "brownie-sundae",
-        "title": "Brownie Sundae",
+        "id": "lib-munchies-stuffed-bell-peppers",
+        "slug": "stuffed-bell-peppers",
+        "title": "Stuffed Bell Peppers",
         "category": "munchies-food",
-        "prompt": "a brownie sundae",
-        "alt": "Editorial gouache illustration of a brownie sundae.",
+        "prompt": "two roasted red bell peppers filled with browned rice and meat and topped with melted golden cheese, resting together in a shallow brown baking dish",
+        "alt": "Editorial gouache illustration of two roasted red bell peppers filled with browned rice and meat and topped with melted golden cheese, resting together in a shallow brown baking dish.",
         "tags": [
           "munchies",
-          "brownie",
-          "sundae"
+          "stuffed",
+          "bell",
+          "peppers"
         ],
         "pilot": false
       },
       {
         "n": 213,
-        "id": "lib-munchies-ice-cream-scoop",
-        "slug": "ice-cream-scoop",
-        "title": "Ice Cream Scoop",
+        "id": "lib-munchies-caramel-flan",
+        "slug": "caramel-flan",
+        "title": "Caramel Flan",
         "category": "munchies-food",
-        "prompt": "a scoop of ice cream",
-        "alt": "Editorial gouache illustration of a scoop of ice cream.",
+        "prompt": "a molded golden caramel flan with dark amber caramel sauce pooling around its base on a small dark brown ceramic plate",
+        "alt": "Editorial gouache illustration of a molded golden caramel flan with dark amber caramel sauce pooling around its base on a small dark brown ceramic plate.",
         "tags": [
           "munchies",
-          "ice",
-          "cream",
-          "scoop"
+          "caramel",
+          "flan"
         ],
         "pilot": false
       },
@@ -20433,59 +20423,61 @@
       },
       {
         "n": 216,
-        "id": "lib-munchies-frozen-yogurt",
-        "slug": "frozen-yogurt",
-        "title": "Frozen Yogurt",
+        "id": "lib-munchies-challah-bread",
+        "slug": "challah-bread",
+        "title": "Challah Bread",
         "category": "munchies-food",
-        "prompt": "frozen yogurt",
-        "alt": "Editorial gouache illustration of frozen yogurt.",
+        "prompt": "a whole braided loaf of challah bread with a glossy golden brown crust and a dusting of toasted sesame seeds",
+        "alt": "Editorial gouache illustration of a whole braided loaf of challah bread with a glossy golden brown crust and a dusting of toasted sesame seeds.",
         "tags": [
           "munchies",
-          "frozen",
-          "yogurt"
+          "challah",
+          "bread"
         ],
         "pilot": false
       },
       {
         "n": 217,
-        "id": "lib-munchies-gelato",
-        "slug": "gelato",
-        "title": "Gelato",
+        "id": "lib-munchies-steamed-mussels",
+        "slug": "steamed-mussels",
+        "title": "Steamed Mussels",
         "category": "munchies-food",
-        "prompt": "gelato",
-        "alt": "Editorial gouache illustration of gelato.",
+        "prompt": "a heap of cooked mussels with open dark blue-black shells and orange meat, served in a small black cast iron cooking pot with green herbs",
+        "alt": "Editorial gouache illustration of a heap of cooked mussels with open dark blue-black shells and orange meat, served in a small black cast iron cooking pot with green herbs.",
         "tags": [
           "munchies",
-          "gelato"
+          "steamed",
+          "mussels"
         ],
         "pilot": false
       },
       {
         "n": 218,
-        "id": "lib-munchies-sorbet",
-        "slug": "sorbet",
-        "title": "Sorbet",
+        "id": "lib-munchies-quiche-lorraine",
+        "slug": "quiche-lorraine",
+        "title": "Quiche Lorraine",
         "category": "munchies-food",
-        "prompt": "sorbet",
-        "alt": "Editorial gouache illustration of sorbet.",
+        "prompt": "a whole savory quiche with a golden fluted pastry crust, a baked yellow custard surface and browned pieces of bacon and green herbs",
+        "alt": "Editorial gouache illustration of a whole savory quiche with a golden fluted pastry crust, a baked yellow custard surface and browned pieces of bacon and green herbs.",
         "tags": [
           "munchies",
-          "sorbet"
+          "quiche",
+          "lorraine"
         ],
         "pilot": false
       },
       {
         "n": 219,
-        "id": "lib-munchies-milkshake-chocolate",
-        "slug": "milkshake-chocolate",
-        "title": "Chocolate Milkshake",
+        "id": "lib-munchies-dragon-fruit",
+        "slug": "dragon-fruit",
+        "title": "Dragon Fruit",
         "category": "munchies-food",
-        "prompt": "a chocolate milkshake",
-        "alt": "Editorial gouache illustration of a chocolate milkshake.",
+        "prompt": "two dragon fruits, one whole with vivid magenta skin and green tipped scales and one cut in half showing pale speckled flesh",
+        "alt": "Editorial gouache illustration of two dragon fruits, one whole with vivid magenta skin and green tipped scales and one cut in half showing pale speckled flesh.",
         "tags": [
           "munchies",
-          "chocolate",
-          "milkshake"
+          "dragon",
+          "fruit"
         ],
         "pilot": false
       },
@@ -20552,16 +20544,15 @@
       },
       {
         "n": 224,
-        "id": "lib-munchies-sugar-cookie",
-        "slug": "sugar-cookie",
-        "title": "Sugar Cookie",
+        "id": "lib-munchies-bibimbap",
+        "slug": "bibimbap",
+        "title": "Bibimbap",
         "category": "munchies-food",
-        "prompt": "a sugar cookie",
-        "alt": "Editorial gouache illustration of a sugar cookie.",
+        "prompt": "a dark stone bowl of bibimbap with separate sections of green spinach, orange carrots, brown mushrooms, browned beef and a fried egg in the center",
+        "alt": "Editorial gouache illustration of a dark stone bowl of bibimbap with separate sections of green spinach, orange carrots, brown mushrooms, browned beef and a fried egg in the center.",
         "tags": [
           "munchies",
-          "sugar",
-          "cookie"
+          "bibimbap"
         ],
         "pilot": false
       }
@@ -22679,17 +22670,16 @@
       },
       {
         "n": 141,
-        "id": "lib-pop-film-director-megaphone",
-        "slug": "film-director-megaphone",
-        "title": "Film Director Megaphone",
+        "id": "lib-pop-wooden-marionette",
+        "slug": "wooden-marionette",
+        "title": "Wooden Theater Marionette",
         "category": "pop-culture-gaming",
-        "prompt": "a vintage film director megaphone, no text",
-        "alt": "Editorial gouache illustration of a vintage film director megaphone, no text.",
+        "prompt": "an antique carved wooden theater marionette depicting a mature bearded man in a burgundy coat and brown trousers, suspended by strings from a wooden control bar",
+        "alt": "Editorial gouache illustration of an antique carved wooden theater marionette depicting a mature bearded man in a burgundy coat and brown trousers, suspended by strings from a wooden control bar.",
         "tags": [
           "pop",
-          "film",
-          "director",
-          "megaphone"
+          "wooden",
+          "marionette"
         ],
         "pilot": false
       },
@@ -22741,33 +22731,32 @@
       },
       {
         "n": 145,
-        "id": "lib-pop-soda-cup-cinema",
-        "slug": "soda-cup-cinema",
-        "title": "Cinema Soda Cup",
+        "id": "lib-pop-archery-target",
+        "slug": "archery-target",
+        "title": "Archery Target",
         "category": "pop-culture-gaming",
-        "prompt": "a cinema soda cup with blank cup",
-        "alt": "Editorial gouache illustration of a cinema soda cup with blank cup.",
+        "prompt": "a round archery target made of straw with concentric muted terracotta, ochre and forest green rings, mounted on a wooden tripod with two feathered arrows embedded in it",
+        "alt": "Editorial gouache illustration of a round archery target made of straw with concentric muted terracotta, ochre and forest green rings, mounted on a wooden tripod with two feathered arrows embedded in it.",
         "tags": [
           "pop",
-          "cinema",
-          "soda",
-          "cup"
+          "archery",
+          "target"
         ],
         "pilot": false
       },
       {
         "n": 146,
-        "id": "lib-pop-candy-box-cinema",
-        "slug": "candy-box-cinema",
-        "title": "Cinema Candy Box",
+        "id": "lib-pop-figure-ice-skates",
+        "slug": "figure-ice-skates",
+        "title": "Figure Ice Skates",
         "category": "pop-culture-gaming",
-        "prompt": "a cinema candy box with blank label",
-        "alt": "Editorial gouache illustration of a cinema candy box with blank label.",
+        "prompt": "a pair of vintage figure ice skates with tall brown leather laced boots and curved silver blades",
+        "alt": "Editorial gouache illustration of a pair of vintage figure ice skates with tall brown leather laced boots and curved silver blades.",
         "tags": [
           "pop",
-          "cinema",
-          "candy",
-          "box"
+          "figure",
+          "ice",
+          "skates"
         ],
         "pilot": false
       },
@@ -22882,31 +22871,31 @@
       },
       {
         "n": 154,
-        "id": "lib-pop-streaming-box",
-        "slug": "streaming-box",
-        "title": "Streaming Box",
+        "id": "lib-pop-punching-bag",
+        "slug": "punching-bag",
+        "title": "Hanging Punching Bag",
         "category": "pop-culture-gaming",
-        "prompt": "a streaming box, no logos",
-        "alt": "Editorial gouache illustration of a streaming box, no logos.",
+        "prompt": "a heavy cylindrical boxing punching bag made of worn dark brown leather, suspended by short dark metal chains from a curved wooden ceiling bracket at the top",
+        "alt": "Editorial gouache illustration of a heavy cylindrical boxing punching bag made of worn dark brown leather, suspended by short dark metal chains from a curved wooden ceiling bracket at the top.",
         "tags": [
           "pop",
-          "streaming",
-          "box"
+          "punching",
+          "bag"
         ],
         "pilot": false
       },
       {
         "n": 155,
-        "id": "lib-pop-tablet-streaming",
-        "slug": "tablet-streaming",
-        "title": "Streaming Tablet",
+        "id": "lib-pop-juggling-clubs",
+        "slug": "juggling-clubs",
+        "title": "Juggling Clubs",
         "category": "pop-culture-gaming",
-        "prompt": "a tablet with blank screen",
-        "alt": "Editorial gouache illustration of a tablet with blank screen.",
+        "prompt": "three wooden juggling clubs with rounded handles and bulbous bodies painted terracotta, olive green and ochre, crossed together",
+        "alt": "Editorial gouache illustration of three wooden juggling clubs with rounded handles and bulbous bodies painted terracotta, olive green and ochre, crossed together.",
         "tags": [
           "pop",
-          "streaming",
-          "tablet"
+          "juggling",
+          "clubs"
         ],
         "pilot": false
       },
@@ -22927,77 +22916,76 @@
       },
       {
         "n": 157,
-        "id": "lib-pop-phone-streaming",
-        "slug": "phone-streaming",
-        "title": "Streaming Phone",
+        "id": "lib-pop-harmonica",
+        "slug": "harmonica",
+        "title": "Harmonica",
         "category": "pop-culture-gaming",
-        "prompt": "a phone with blank screen",
-        "alt": "Editorial gouache illustration of a phone with blank screen.",
+        "prompt": "a traditional blues harmonica with polished brass plates, a dark brown wooden comb and a row of rectangular mouth holes",
+        "alt": "Editorial gouache illustration of a traditional blues harmonica with polished brass plates, a dark brown wooden comb and a row of rectangular mouth holes.",
         "tags": [
           "pop",
-          "streaming",
-          "phone"
+          "harmonica"
         ],
         "pilot": false
       },
       {
         "n": 158,
-        "id": "lib-pop-podcast-microphone",
-        "slug": "podcast-microphone",
-        "title": "Podcast Microphone",
+        "id": "lib-pop-snow-skis",
+        "slug": "snow-skis",
+        "title": "Snow Skis",
         "category": "pop-culture-gaming",
-        "prompt": "a podcast microphone",
-        "alt": "Editorial gouache illustration of a podcast microphone.",
+        "prompt": "a pair of vintage wooden snow skis standing slightly angled together, with curved upward tips, brown leather bindings and two wooden ski poles beside them",
+        "alt": "Editorial gouache illustration of a pair of vintage wooden snow skis standing slightly angled together, with curved upward tips, brown leather bindings and two wooden ski poles beside them.",
         "tags": [
           "pop",
-          "podcast",
-          "microphone"
+          "snow",
+          "skis"
         ],
         "pilot": false
       },
       {
         "n": 159,
-        "id": "lib-pop-podcast-headphones",
-        "slug": "podcast-headphones",
-        "title": "Podcast Headphones",
+        "id": "lib-pop-cricket-wicket",
+        "slug": "cricket-wicket",
+        "title": "Cricket Bat and Wickets",
         "category": "pop-culture-gaming",
-        "prompt": "podcast headphones",
-        "alt": "Editorial gouache illustration of podcast headphones.",
+        "prompt": "a wooden cricket bat leaning against a set of three upright wooden cricket stumps with two small bails on top, beside a dark red leather cricket ball",
+        "alt": "Editorial gouache illustration of a wooden cricket bat leaning against a set of three upright wooden cricket stumps with two small bails on top, beside a dark red leather cricket ball.",
         "tags": [
           "pop",
-          "podcast",
-          "headphones"
+          "cricket",
+          "wicket"
         ],
         "pilot": false
       },
       {
         "n": 160,
-        "id": "lib-pop-radio-studio-mic",
-        "slug": "radio-studio-mic",
-        "title": "Radio Studio Microphone",
+        "id": "lib-pop-film-camera-crane",
+        "slug": "film-camera-crane",
+        "title": "Film Camera Crane",
         "category": "pop-culture-gaming",
-        "prompt": "a radio studio microphone",
-        "alt": "Editorial gouache illustration of a radio studio microphone.",
+        "prompt": "a film studio camera crane with a long dark green metal arm on a wheeled pedestal, a movie camera at one end and black counterweights at the other",
+        "alt": "Editorial gouache illustration of a film studio camera crane with a long dark green metal arm on a wheeled pedestal, a movie camera at one end and black counterweights at the other.",
         "tags": [
           "pop",
-          "radio",
-          "studio",
-          "microphone"
+          "film",
+          "camera",
+          "crane"
         ],
         "pilot": false
       },
       {
         "n": 161,
-        "id": "lib-pop-broadcast-mic",
-        "slug": "broadcast-mic",
-        "title": "Broadcast Microphone",
+        "id": "lib-pop-croquet-set",
+        "slug": "croquet-set",
+        "title": "Croquet Set",
         "category": "pop-culture-gaming",
-        "prompt": "a broadcast microphone",
-        "alt": "Editorial gouache illustration of a broadcast microphone.",
+        "prompt": "two long wooden croquet mallets crossed beside two striped wooden balls and a dark metal croquet hoop",
+        "alt": "Editorial gouache illustration of two long wooden croquet mallets crossed beside two striped wooden balls and a dark metal croquet hoop.",
         "tags": [
           "pop",
-          "broadcast",
-          "microphone"
+          "croquet",
+          "set"
         ],
         "pilot": false
       },
@@ -23019,31 +23007,29 @@
       },
       {
         "n": 163,
-        "id": "lib-pop-reading-lamp",
-        "slug": "reading-lamp",
-        "title": "Reading Lamp",
+        "id": "lib-pop-barbell",
+        "slug": "barbell",
+        "title": "Barbell",
         "category": "pop-culture-gaming",
-        "prompt": "a brass reading lamp with a green glass shade",
-        "alt": "Editorial gouache illustration of a brass reading lamp with a green glass shade.",
+        "prompt": "a heavy old fashioned barbell with a dark steel bar and thick black iron weight plates stacked at both ends",
+        "alt": "Editorial gouache illustration of a heavy old fashioned barbell with a dark steel bar and thick black iron weight plates stacked at both ends.",
         "tags": [
           "pop",
-          "reading",
-          "lamp"
+          "barbell"
         ],
         "pilot": false
       },
       {
         "n": 164,
-        "id": "lib-pop-manga",
-        "slug": "manga",
-        "title": "Manga Volume",
+        "id": "lib-pop-unicycle",
+        "slug": "unicycle",
+        "title": "Unicycle",
         "category": "pop-culture-gaming",
-        "prompt": "a manga volume with blank cover",
-        "alt": "Editorial gouache illustration of a manga volume with blank cover.",
+        "prompt": "a single wheel unicycle with a brown leather saddle, a long brass seat post and fork, two pedals and a black tire",
+        "alt": "Editorial gouache illustration of a single wheel unicycle with a brown leather saddle, a long brass seat post and fork, two pedals and a black tire.",
         "tags": [
           "pop",
-          "manga",
-          "volume"
+          "unicycle"
         ],
         "pilot": false
       },
@@ -25119,17 +25105,16 @@
       },
       {
         "n": 75,
-        "id": "lib-gear-kief-box",
-        "slug": "kief-box",
-        "title": "Kief Collection Box",
+        "id": "lib-gear-bar-stool",
+        "slug": "bar-stool",
+        "title": "Wooden Bar Stool",
         "category": "gear-accessories",
-        "prompt": "a kief collection box with a screen",
-        "alt": "Editorial gouache illustration of a kief collection box with a screen.",
+        "prompt": "a tall wooden bar stool with a round dark walnut seat, four splayed legs and a brass footrest",
+        "alt": "Editorial gouache illustration of a tall wooden bar stool with a round dark walnut seat, four splayed legs and a brass footrest.",
         "tags": [
           "gear",
-          "kief",
-          "collection",
-          "box"
+          "bar",
+          "stool"
         ],
         "pilot": false
       },
@@ -25273,33 +25258,32 @@
       },
       {
         "n": 85,
-        "id": "lib-gear-smell-proof-tube",
-        "slug": "smell-proof-tube",
-        "title": "Smell-Proof Tube",
+        "id": "lib-gear-bowler-hat",
+        "slug": "bowler-hat",
+        "title": "Bowler Hat",
         "category": "gear-accessories",
-        "prompt": "a smell-proof tube",
-        "alt": "Editorial gouache illustration of a smell-proof tube.",
+        "prompt": "a classic dark brown felt bowler hat with a rounded dome crown, a narrow curled brim and a black ribbon band",
+        "alt": "Editorial gouache illustration of a classic dark brown felt bowler hat with a rounded dome crown, a narrow curled brim and a black ribbon band.",
         "tags": [
           "gear",
-          "smell",
-          "proof",
-          "tube"
+          "bowler",
+          "hat"
         ],
         "pilot": false
       },
       {
         "n": 86,
-        "id": "lib-gear-travel-tube-metal",
-        "slug": "travel-tube-metal",
-        "title": "Metal Travel Tube",
+        "id": "lib-gear-antique-flat-iron",
+        "slug": "antique-flat-iron",
+        "title": "Antique Flat Iron",
         "category": "gear-accessories",
-        "prompt": "a metal travel tube",
-        "alt": "Editorial gouache illustration of a metal travel tube.",
+        "prompt": "a vintage cast iron laundry iron with a heavy pointed triangular base and a curved dark wooden handle",
+        "alt": "Editorial gouache illustration of a vintage cast iron laundry iron with a heavy pointed triangular base and a curved dark wooden handle.",
         "tags": [
           "gear",
-          "metal",
-          "travel",
-          "tube"
+          "antique",
+          "flat",
+          "iron"
         ],
         "pilot": false
       },
@@ -27364,123 +27348,124 @@
       },
       {
         "n": 217,
-        "id": "lib-gear-candle-lighter",
-        "slug": "candle-lighter",
-        "title": "Long Lighter",
+        "id": "lib-gear-sauna-bucket-ladle",
+        "slug": "sauna-bucket-ladle",
+        "title": "Sauna Bucket and Ladle",
         "category": "gear-accessories",
-        "prompt": "a long lighter, no logos",
-        "alt": "Editorial gouache illustration of a long lighter, no logos.",
+        "prompt": "a small wooden sauna bucket with dark metal bands and a long handled wooden ladle resting inside it",
+        "alt": "Editorial gouache illustration of a small wooden sauna bucket with dark metal bands and a long handled wooden ladle resting inside it.",
         "tags": [
           "gear",
-          "long",
-          "lighter"
+          "sauna",
+          "bucket",
+          "ladle"
         ],
         "pilot": false
       },
       {
         "n": 218,
-        "id": "lib-gear-ashtray-glass",
-        "slug": "ashtray-glass",
-        "title": "Glass Ashtray",
+        "id": "lib-gear-perfume-atomizer",
+        "slug": "perfume-atomizer",
+        "title": "Vintage Perfume Atomizer",
         "category": "gear-accessories",
-        "prompt": "a glass ashtray",
-        "alt": "Editorial gouache illustration of a glass ashtray.",
+        "prompt": "a vintage cut amber glass perfume atomizer with a brass nozzle and a dark burgundy fabric bulb attached by a short curved hose",
+        "alt": "Editorial gouache illustration of a vintage cut amber glass perfume atomizer with a brass nozzle and a dark burgundy fabric bulb attached by a short curved hose.",
         "tags": [
           "gear",
-          "glass",
-          "ashtray"
+          "perfume",
+          "atomizer"
         ],
         "pilot": false
       },
       {
         "n": 219,
-        "id": "lib-gear-ashtray-ceramic",
-        "slug": "ashtray-ceramic",
-        "title": "Ceramic Ashtray",
+        "id": "lib-gear-shaving-brush-mug",
+        "slug": "shaving-brush-mug",
+        "title": "Shaving Brush and Mug",
         "category": "gear-accessories",
-        "prompt": "a ceramic ashtray",
-        "alt": "Editorial gouache illustration of a ceramic ashtray.",
+        "prompt": "a dark green ceramic shaving mug with a side handle and a wooden shaving brush with thick tan bristles resting upright inside",
+        "alt": "Editorial gouache illustration of a dark green ceramic shaving mug with a side handle and a wooden shaving brush with thick tan bristles resting upright inside.",
         "tags": [
           "gear",
-          "ceramic",
-          "ashtray"
+          "shaving",
+          "brush",
+          "mug"
         ],
         "pilot": false
       },
       {
         "n": 220,
-        "id": "lib-gear-ashtray-metal",
-        "slug": "ashtray-metal",
-        "title": "Metal Ashtray",
+        "id": "lib-gear-serving-cloche",
+        "slug": "serving-cloche",
+        "title": "Silver Serving Cloche",
         "category": "gear-accessories",
-        "prompt": "a metal ashtray",
-        "alt": "Editorial gouache illustration of a metal ashtray.",
+        "prompt": "a tarnished antique silver serving dome with a small round handle, covering a matching oval serving platter",
+        "alt": "Editorial gouache illustration of a tarnished antique silver serving dome with a small round handle, covering a matching oval serving platter.",
         "tags": [
           "gear",
-          "metal",
-          "ashtray"
+          "serving",
+          "cloche"
         ],
         "pilot": false
       },
       {
         "n": 221,
-        "id": "lib-gear-ashtray-silicone",
-        "slug": "ashtray-silicone",
-        "title": "Silicone Ashtray",
+        "id": "lib-gear-incense-censer",
+        "slug": "incense-censer",
+        "title": "Hanging Incense Censer",
         "category": "gear-accessories",
-        "prompt": "a silicone ashtray",
-        "alt": "Editorial gouache illustration of a silicone ashtray.",
+        "prompt": "an ornate antique brass incense censer with a rounded pierced lid, suspended by three chains gathered at a ring above it",
+        "alt": "Editorial gouache illustration of an ornate antique brass incense censer with a rounded pierced lid, suspended by three chains gathered at a ring above it.",
         "tags": [
           "gear",
-          "silicone",
-          "ashtray"
+          "incense",
+          "censer"
         ],
         "pilot": false
       },
       {
         "n": 222,
-        "id": "lib-gear-stash-jar-glass",
-        "slug": "stash-jar-glass",
-        "title": "Glass Stash Jar",
+        "id": "lib-gear-ornamental-birdcage",
+        "slug": "ornamental-birdcage",
+        "title": "Ornamental Birdcage",
         "category": "gear-accessories",
-        "prompt": "a glass stash jar",
-        "alt": "Editorial gouache illustration of a glass stash jar.",
+        "prompt": "an empty antique brass birdcage with a domed top, a hanging ring, thin vertical bars, an inner wooden perch and a dark circular base",
+        "alt": "Editorial gouache illustration of an empty antique brass birdcage with a domed top, a hanging ring, thin vertical bars, an inner wooden perch and a dark circular base.",
         "tags": [
           "gear",
-          "glass",
-          "stash",
-          "jar"
+          "ornamental",
+          "birdcage"
         ],
         "pilot": false
       },
       {
         "n": 223,
-        "id": "lib-gear-stash-jar-amber",
-        "slug": "stash-jar-amber",
-        "title": "Amber Stash Jar",
+        "id": "lib-gear-turkish-coffee-pot",
+        "slug": "turkish-coffee-pot",
+        "title": "Turkish Coffee Pot",
         "category": "gear-accessories",
-        "prompt": "an amber glass stash jar",
-        "alt": "Editorial gouache illustration of an amber glass stash jar.",
+        "prompt": "a hammered copper Turkish coffee pot with a wide rounded base, a narrower neck, a small pouring lip and a long dark wooden handle",
+        "alt": "Editorial gouache illustration of a hammered copper Turkish coffee pot with a wide rounded base, a narrower neck, a small pouring lip and a long dark wooden handle.",
         "tags": [
           "gear",
-          "amber",
-          "stash",
-          "jar"
+          "turkish",
+          "coffee",
+          "pot"
         ],
         "pilot": false
       },
       {
         "n": 224,
-        "id": "lib-gear-stash-tin",
-        "slug": "stash-tin",
-        "title": "Stash Tin",
+        "id": "lib-gear-waiter-corkscrew",
+        "slug": "waiter-corkscrew",
+        "title": "Waiter Corkscrew",
         "category": "gear-accessories",
-        "prompt": "a stash tin with blank lid",
-        "alt": "Editorial gouache illustration of a stash tin with blank lid.",
+        "prompt": "an unfolded corkscrew with a polished walnut handle, a dark steel spiral worm and a small hinged metal lever",
+        "alt": "Editorial gouache illustration of an unfolded corkscrew with a polished walnut handle, a dark steel spiral worm and a small hinged metal lever.",
         "tags": [
           "gear",
-          "stash",
-          "tin"
+          "waiter",
+          "corkscrew"
         ],
         "pilot": false
       }
@@ -30505,6 +30490,546 @@
       "oldTitle": "Smell-Proof Jar",
       "newId": "lib-gear-cast-iron-cauldron",
       "reason": "Batch 12: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-socal-manzanita",
+      "oldTitle": "Manzanita Branch",
+      "newId": "lib-socal-manzanita-branch",
+      "reason": "Batch 13: renamed so the id and slug match the object drawn"
+    },
+    {
+      "oldId": "lib-socal-campfire-mug",
+      "oldTitle": "Enamel Camp Mug",
+      "newId": "lib-socal-sea-otter",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-socal-sunset-sun",
+      "oldTitle": "Setting Sun",
+      "newId": "lib-socal-california-quail",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-socal-crescent-moon-stars",
+      "oldTitle": "Crescent Moon and Stars",
+      "newId": "lib-socal-manta-ray",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-socal-rainbow",
+      "oldTitle": "Rainbow Arc",
+      "newId": "lib-socal-beach-shower",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-socal-frisbee",
+      "oldTitle": "Flying Disc",
+      "newId": "lib-socal-midcentury-desert-house",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-socal-birkenstock",
+      "oldTitle": "Leather Sandals",
+      "newId": "lib-socal-bobcat",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-socal-fishing-reel",
+      "oldTitle": "Fishing Reel",
+      "newId": "lib-socal-spanish-mission-building",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-grow-ceramic-planter",
+      "oldTitle": "Glazed Ceramic Planter",
+      "newId": "lib-grow-farm-silo",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-grow-row-cover-hoops",
+      "oldTitle": "Row Cover Hoops",
+      "newId": "lib-grow-farm-barn",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-grow-soil-test-kit",
+      "oldTitle": "Soil Test Kit",
+      "newId": "lib-grow-combine-harvester",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-grow-nutrient-bottle-trio",
+      "oldTitle": "Nutrient Bottle Trio",
+      "newId": "lib-grow-pitcher-plant",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-grow-measuring-cup",
+      "oldTitle": "Graduated Measuring Cup",
+      "newId": "lib-grow-blueberry-bush",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-grow-ec-meter",
+      "oldTitle": "EC Meter",
+      "newId": "lib-grow-garden-snail",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-grow-tds-meter",
+      "oldTitle": "TDS Meter",
+      "newId": "lib-grow-topiary-spiral",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-grow-water-filter",
+      "oldTitle": "Inline Water Filter",
+      "newId": "lib-grow-chicken-coop",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-grow-drip-emitter",
+      "oldTitle": "Drip Irrigation Emitter",
+      "newId": "lib-grow-rubber-garden-boots",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-grow-drip-line",
+      "oldTitle": "Drip Irrigation Line",
+      "newId": "lib-grow-splitting-axe-log",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-grow-irrigation-timer",
+      "oldTitle": "Hose Irrigation Timer",
+      "newId": "lib-grow-garden-toad",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-policy-council-chamber",
+      "oldTitle": "Council Chamber",
+      "newId": "lib-policy-public-library-building",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-policy-meeting-table",
+      "oldTitle": "Meeting Table",
+      "newId": "lib-policy-garbage-truck",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-policy-conference-table",
+      "oldTitle": "Conference Table",
+      "newId": "lib-policy-street-sweeper",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-policy-notary-stamp",
+      "oldTitle": "Notary Stamp",
+      "newId": "lib-policy-covered-wooden-bridge",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-policy-notary-seal-embossing-stamp",
+      "oldTitle": "Notary Seal Embossing Stamp",
+      "newId": "lib-policy-passenger-ferry",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-policy-witness-signature",
+      "oldTitle": "Witness Seal",
+      "newId": "lib-policy-railway-crossing-gate",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-policy-embosser",
+      "oldTitle": "Handheld Embosser",
+      "newId": "lib-policy-fire-station",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-policy-tax-calculator",
+      "oldTitle": "Tax Calculator",
+      "newId": "lib-policy-transmission-tower",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-policy-alarm-clock",
+      "oldTitle": "Alarm Clock",
+      "newId": "lib-policy-subway-entrance",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-policy-courthouse-regulator-clock",
+      "oldTitle": "Courthouse Regulator Clock",
+      "newId": "lib-policy-double-decker-bus",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-policy-stopwatch",
+      "oldTitle": "Sand Timer",
+      "newId": "lib-policy-hydroelectric-dam",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-policy-voting-machine",
+      "oldTitle": "Voting Machine",
+      "newId": "lib-policy-canal-lock-gates",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-policy-optical-scan-ballot",
+      "oldTitle": "Ballot Scanner",
+      "newId": "lib-policy-bronze-eagle-statue",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-science-closed-loop-extractor",
+      "oldTitle": "Closed-Loop Extractor",
+      "newId": "lib-science-lunar-lander",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-science-co2-extractor",
+      "oldTitle": "CO2 Extraction Tank",
+      "newId": "lib-science-anatomical-heart-model",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-science-ethanol-tank",
+      "oldTitle": "Solvent Tank",
+      "newId": "lib-science-amethyst-geode",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-science-winterization",
+      "oldTitle": "Chilled Filter Flask",
+      "newId": "lib-science-deep-sea-submersible",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-science-nitrile-gloves",
+      "oldTitle": "Nitrile Gloves",
+      "newId": "lib-science-stirling-engine",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-science-spill-kit",
+      "oldTitle": "Spill Kit",
+      "newId": "lib-science-plasma-globe",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-science-first-aid",
+      "oldTitle": "Lab Apron",
+      "newId": "lib-science-human-ear-model",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-science-vacuum-flask",
+      "oldTitle": "Vacuum Trap",
+      "newId": "lib-science-basalt-columns",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-science-precision-scale",
+      "oldTitle": "Precision Scale",
+      "newId": "lib-science-mars-rover",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-science-weighing-boat",
+      "oldTitle": "Weighing Boat",
+      "newId": "lib-science-archimedes-screw",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-science-weighing-paper",
+      "oldTitle": "Spatula",
+      "newId": "lib-science-bird-skeleton",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-science-scoopula",
+      "oldTitle": "Scoopula",
+      "newId": "lib-science-fossil-mammoth-tusk",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-science-lab-spoon",
+      "oldTitle": "Laboratory Tongs",
+      "newId": "lib-science-wind-tunnel",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-business-inflatable-rooftop-tube-figure",
+      "oldTitle": "Inflatable Rooftop Tube Figure",
+      "newId": "lib-business-factory-building",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-business-desktop-mail-tray",
+      "oldTitle": "Desktop Mail Tray",
+      "newId": "lib-business-commercial-dough-mixer",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-business-countertop-magazine-holder-box",
+      "oldTitle": "Countertop Magazine Holder Box",
+      "newId": "lib-business-construction-excavator",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-business-camera-product",
+      "oldTitle": "Product Camera",
+      "newId": "lib-business-cement-mixer-truck",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-business-feather-flag-banner-stand",
+      "oldTitle": "Feather Flag Banner Stand",
+      "newId": "lib-business-gold-bars",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-business-exhibition-stand",
+      "oldTitle": "Exhibition Stand",
+      "newId": "lib-business-drill-press",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-business-trade-show-display-counter",
+      "oldTitle": "Trade Show Display Counter",
+      "newId": "lib-business-hotel-luggage-cart",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-business-cafe-chalkboard-easel-frame",
+      "oldTitle": "Cafe Chalkboard Easel Frame",
+      "newId": "lib-business-flower-vendor-cart",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-business-neon-open",
+      "oldTitle": "Neon Sign Frame",
+      "newId": "lib-business-dump-truck",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-business-security-monitor",
+      "oldTitle": "Security Monitor",
+      "newId": "lib-business-cobbler-workbench",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-business-alarm-panel",
+      "oldTitle": "Alarm Panel",
+      "newId": "lib-business-brick-bakery-oven",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-munchies-cherry-pie",
+      "oldTitle": "Cherry Pie",
+      "newId": "lib-munchies-beef-wellington",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-munchies-pie-whole",
+      "oldTitle": "Whole Pie",
+      "newId": "lib-munchies-deviled-eggs",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-munchies-cobbler",
+      "oldTitle": "Fruit Cobbler",
+      "newId": "lib-munchies-french-macarons",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-munchies-crisp",
+      "oldTitle": "Apple Crisp",
+      "newId": "lib-munchies-takoyaki",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-munchies-brownie-sundae",
+      "oldTitle": "Brownie Sundae",
+      "newId": "lib-munchies-stuffed-bell-peppers",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-munchies-ice-cream-scoop",
+      "oldTitle": "Ice Cream Scoop",
+      "newId": "lib-munchies-caramel-flan",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-munchies-frozen-yogurt",
+      "oldTitle": "Frozen Yogurt",
+      "newId": "lib-munchies-challah-bread",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-munchies-gelato",
+      "oldTitle": "Gelato",
+      "newId": "lib-munchies-steamed-mussels",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-munchies-sorbet",
+      "oldTitle": "Sorbet",
+      "newId": "lib-munchies-quiche-lorraine",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-munchies-milkshake-chocolate",
+      "oldTitle": "Chocolate Milkshake",
+      "newId": "lib-munchies-dragon-fruit",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-munchies-sugar-cookie",
+      "oldTitle": "Sugar Cookie",
+      "newId": "lib-munchies-bibimbap",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-pop-film-director-megaphone",
+      "oldTitle": "Film Director Megaphone",
+      "newId": "lib-pop-wooden-marionette",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-pop-soda-cup-cinema",
+      "oldTitle": "Cinema Soda Cup",
+      "newId": "lib-pop-archery-target",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-pop-candy-box-cinema",
+      "oldTitle": "Cinema Candy Box",
+      "newId": "lib-pop-figure-ice-skates",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-pop-streaming-box",
+      "oldTitle": "Streaming Box",
+      "newId": "lib-pop-punching-bag",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-pop-tablet-streaming",
+      "oldTitle": "Streaming Tablet",
+      "newId": "lib-pop-juggling-clubs",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-pop-phone-streaming",
+      "oldTitle": "Streaming Phone",
+      "newId": "lib-pop-harmonica",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-pop-podcast-microphone",
+      "oldTitle": "Podcast Microphone",
+      "newId": "lib-pop-snow-skis",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-pop-podcast-headphones",
+      "oldTitle": "Podcast Headphones",
+      "newId": "lib-pop-cricket-wicket",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-pop-radio-studio-mic",
+      "oldTitle": "Radio Studio Microphone",
+      "newId": "lib-pop-film-camera-crane",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-pop-broadcast-mic",
+      "oldTitle": "Broadcast Microphone",
+      "newId": "lib-pop-croquet-set",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-pop-reading-lamp",
+      "oldTitle": "Reading Lamp",
+      "newId": "lib-pop-barbell",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-pop-manga",
+      "oldTitle": "Manga Volume",
+      "newId": "lib-pop-unicycle",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-candle-lighter",
+      "oldTitle": "Long Lighter",
+      "newId": "lib-gear-sauna-bucket-ladle",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-ashtray-glass",
+      "oldTitle": "Glass Ashtray",
+      "newId": "lib-gear-perfume-atomizer",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-ashtray-ceramic",
+      "oldTitle": "Ceramic Ashtray",
+      "newId": "lib-gear-shaving-brush-mug",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-ashtray-metal",
+      "oldTitle": "Metal Ashtray",
+      "newId": "lib-gear-serving-cloche",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-ashtray-silicone",
+      "oldTitle": "Silicone Ashtray",
+      "newId": "lib-gear-incense-censer",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-stash-jar-glass",
+      "oldTitle": "Glass Stash Jar",
+      "newId": "lib-gear-ornamental-birdcage",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-stash-jar-amber",
+      "oldTitle": "Amber Stash Jar",
+      "newId": "lib-gear-turkish-coffee-pot",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-stash-tin",
+      "oldTitle": "Stash Tin",
+      "newId": "lib-gear-waiter-corkscrew",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-kief-box",
+      "oldTitle": "Kief Collection Box",
+      "newId": "lib-gear-bar-stool",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-smell-proof-tube",
+      "oldTitle": "Smell-Proof Tube",
+      "newId": "lib-gear-bowler-hat",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-travel-tube-metal",
+      "oldTitle": "Metal Travel Tube",
+      "newId": "lib-gear-antique-flat-iron",
+      "reason": "Batch 13: unsuitable or near-duplicate subject replaced with a distinct 3D object"
     }
   ]
 }

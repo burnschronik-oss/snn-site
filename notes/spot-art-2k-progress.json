@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1335,
+  "libraryCount": 1351,
   "targetCount": 2048,
-  "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch12Deferred for continuing after batch 12.",
-  "imageLimit": "Batch 12 finished after 24 image-generation calls and added 93 pieces, library now 1335. Generate without reference images.",
+  "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch13Deferred for continuing after batch 13.",
+  "imageLimit": "Batch 13 in progress after 4 image-generation calls and added 16 pieces, library now 1351. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -144,9 +144,10 @@
         "lib-socal-farmers-market-stall",
         "lib-socal-lowrider-bicycle",
         "lib-socal-dune-buggy",
-        "lib-socal-eucalyptus-branch"
+        "lib-socal-eucalyptus-branch",
+        "lib-socal-live-oak"
       ],
-      "doneCount": 136,
+      "doneCount": 137,
       "nextIndex": 49,
       "nextId": "lib-socal-fire-pit-chairs"
     },
@@ -285,11 +286,14 @@
         "lib-grow-garden-lawn-roller",
         "lib-grow-mushroom-cluster",
         "lib-grow-wooden-irrigation-waterwheel",
-        "lib-grow-bonsai"
+        "lib-grow-bonsai",
+        "lib-grow-thyme-plant",
+        "lib-grow-farm-silo",
+        "lib-grow-farm-barn"
       ],
-      "doneCount": 134,
-      "nextIndex": 43,
-      "nextId": "lib-grow-ceramic-planter"
+      "doneCount": 137,
+      "nextIndex": 58,
+      "nextId": "lib-grow-combine-harvester"
     },
     "policy-law": {
       "done": [
@@ -426,9 +430,12 @@
         "lib-policy-public-water-tower",
         "lib-policy-stone-aqueduct",
         "lib-policy-public-hand-pump",
-        "lib-policy-prison-watchtower"
+        "lib-policy-prison-watchtower",
+        "lib-policy-public-library-building",
+        "lib-policy-garbage-truck",
+        "lib-policy-street-sweeper"
       ],
-      "doneCount": 134,
+      "doneCount": 137,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -567,11 +574,14 @@
         "lib-science-wimshurst-machine",
         "lib-science-foucault-pendulum",
         "lib-science-tuning-fork",
-        "lib-science-geology-hammer"
+        "lib-science-geology-hammer",
+        "lib-science-lunar-lander",
+        "lib-science-anatomical-heart-model",
+        "lib-science-amethyst-geode"
       ],
-      "doneCount": 134,
+      "doneCount": 137,
       "nextIndex": 61,
-      "nextId": "lib-science-nitrile-gloves"
+      "nextId": "lib-science-stirling-engine"
     },
     "business-retail": {
       "done": [
@@ -710,9 +720,10 @@
         "lib-business-shoe-shine-stand",
         "lib-business-janitor-cart",
         "lib-business-gumball-machine",
-        "lib-business-industrial-lathe"
+        "lib-business-industrial-lathe",
+        "lib-business-factory-building"
       ],
-      "doneCount": 136,
+      "doneCount": 137,
       "nextIndex": 67,
       "nextId": "lib-business-invoice-spike-on-base"
     },
@@ -852,9 +863,11 @@
         "lib-munchies-baklava",
         "lib-munchies-smores",
         "lib-munchies-chilaquiles",
-        "lib-munchies-watermelon-slices"
+        "lib-munchies-watermelon-slices",
+        "lib-munchies-pecan-pie",
+        "lib-munchies-beef-wellington"
       ],
-      "doneCount": 135,
+      "doneCount": 137,
       "nextIndex": 43,
       "nextId": "lib-munchies-fried-chicken"
     },
@@ -994,9 +1007,11 @@
         "lib-pop-skee-ball",
         "lib-pop-curling-stone",
         "lib-pop-zoetrope",
-        "lib-pop-tabla-drums"
+        "lib-pop-tabla-drums",
+        "lib-pop-wooden-marionette",
+        "lib-pop-archery-target"
       ],
-      "doneCount": 135,
+      "doneCount": 137,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -1136,23 +1151,24 @@
         "lib-gear-wine-rack",
         "lib-gear-canopy-daybed",
         "lib-gear-potters-wheel",
-        "lib-gear-cast-iron-cauldron"
+        "lib-gear-cast-iron-cauldron",
+        "lib-gear-sauna-bucket-ladle"
       ],
-      "doneCount": 135,
+      "doneCount": 136,
       "nextIndex": 75,
-      "nextId": "lib-gear-kief-box"
+      "nextId": "lib-gear-bar-stool"
     }
   },
-  "doneTotal": 1079,
+  "doneTotal": 1095,
   "nextRoundRobin": [
     "lib-socal-fire-pit-chairs",
-    "lib-grow-ceramic-planter",
+    "lib-grow-combine-harvester",
     "lib-policy-law-books-stack",
-    "lib-science-nitrile-gloves",
+    "lib-science-stirling-engine",
     "lib-business-invoice-spike-on-base",
     "lib-munchies-fried-chicken",
     "lib-pop-film-canister",
-    "lib-gear-kief-box"
+    "lib-gear-bar-stool"
   ],
   "batch5Deferred": {
     "skipped": {
@@ -1454,14 +1470,14 @@
     "note": "Subjects not selected during batch 5 and left pending; some were skipped as duplicates or poor subjects, while others remain usable. Rejected items failed visual checks."
   },
   "suggestedNextRoundRobin": [
-    "lib-socal-live-oak",
-    "lib-grow-thyme-plant",
-    "lib-policy-council-chamber",
-    "lib-science-closed-loop-extractor",
-    "lib-business-inflatable-rooftop-tube-figure",
-    "lib-munchies-pecan-pie",
-    "lib-pop-film-director-megaphone",
-    "lib-gear-candle-lighter"
+    "lib-socal-honeybee",
+    "lib-grow-leaf-rake",
+    "lib-policy-courtroom-carved-shield",
+    "lib-science-neuron-model",
+    "lib-business-storefront-door-pull",
+    "lib-munchies-scone",
+    "lib-pop-drive-in-screen",
+    "lib-gear-doob-tube-plastic"
   ],
   "batch6Deferred": {
     "skipped": {
@@ -2015,5 +2031,112 @@
       }
     ],
     "note": "Selected subjects start from the batch 11 suggestions. Suitable suggested subjects were retained; unsuitable, generic or near-duplicate subjects were replaced with distinct objects. Other pending subjects were used and earlier pending subjects remain in the subject list."
+  },
+  "batch13Deferred": {
+    "skipped": {
+      "socal-culture": [
+        "lib-socal-record-player-portable",
+        "lib-socal-radio-transistor",
+        "lib-socal-walkman-style",
+        "lib-socal-film-roll",
+        "lib-socal-sunglasses-aviator",
+        "lib-socal-bandana",
+        "lib-socal-hoodie",
+        "lib-socal-birkenstock",
+        "lib-socal-beach-bag",
+        "lib-socal-sunscreen-bottle",
+        "lib-socal-water-bottle",
+        "lib-socal-pier-ferris-wheel",
+        "lib-socal-roller-coaster-car",
+        "lib-socal-arcade-claw",
+        "lib-socal-boardwalk-bench",
+        "lib-socal-boardwalk-lamp"
+      ],
+      "grow-cultivation": [
+        "lib-grow-ceramic-planter",
+        "lib-grow-frost-cloth",
+        "lib-grow-row-cover-hoops",
+        "lib-grow-shade-cloth",
+        "lib-grow-soil-bag",
+        "lib-grow-soil-test-kit",
+        "lib-grow-worm-castings",
+        "lib-grow-bat-guano",
+        "lib-grow-bone-meal",
+        "lib-grow-mycorrhizae",
+        "lib-grow-compost-tea-bucket",
+        "lib-grow-nutrient-bottle-trio",
+        "lib-grow-measuring-cup",
+        "lib-grow-ec-meter",
+        "lib-grow-tds-meter",
+        "lib-grow-water-filter",
+        "lib-grow-drip-emitter",
+        "lib-grow-drip-line",
+        "lib-grow-irrigation-timer",
+        "lib-grow-watering-can-plastic",
+        "lib-grow-spray-bottle",
+        "lib-grow-neem-oil",
+        "lib-grow-sticky-trap",
+        "lib-grow-trellis-net",
+        "lib-grow-plant-ties",
+        "lib-grow-plant-clips",
+        "lib-grow-lst-wire",
+        "lib-grow-bamboo-trellis"
+      ],
+      "policy-law": [
+        "lib-policy-parcel-post",
+        "lib-policy-mailbox-wall",
+        "lib-policy-senate-desk",
+        "lib-policy-constitution-book",
+        "lib-policy-declaration-quill",
+        "lib-policy-capitol-rotunda-model",
+        "lib-policy-accessible-voting-station",
+        "lib-policy-red-pencil",
+        "lib-policy-blue-pencil",
+        "lib-policy-highlighter",
+        "lib-policy-red-tape-roll",
+        "lib-policy-conference-microphone-console",
+        "lib-policy-rubber-stamp-stack",
+        "lib-policy-approval-stamp-ink",
+        "lib-policy-veto-pen",
+        "lib-policy-desk-blotter",
+        "lib-policy-oval-rug",
+        "lib-policy-antique-floor-globe",
+        "lib-policy-map-pins",
+        "lib-policy-pushpin"
+      ],
+      "science-lab": [],
+      "business-retail": [
+        "lib-business-money-clip",
+        "lib-business-credit-card-terminal",
+        "lib-business-briefcase-business",
+        "lib-business-leather-document-satchel",
+        "lib-business-desktop-paperweight-globe"
+      ],
+      "munchies-food": [
+        "lib-munchies-bean-dip",
+        "lib-munchies-seven-layer-dip",
+        "lib-munchies-chips-bag-blank",
+        "lib-munchies-potato-chips",
+        "lib-munchies-kettle-chips"
+      ],
+      "pop-culture-gaming": [
+        "lib-pop-stage-mask",
+        "lib-pop-microphone-comedy",
+        "lib-pop-brick-wall-mic",
+        "lib-pop-streaming-box",
+        "lib-pop-tablet-streaming",
+        "lib-pop-laptop-streaming",
+        "lib-pop-phone-streaming",
+        "lib-pop-podcast-microphone",
+        "lib-pop-podcast-headphones",
+        "lib-pop-radio-studio-mic",
+        "lib-pop-broadcast-mic",
+        "lib-pop-reading-lamp",
+        "lib-pop-manga"
+      ],
+      "gear-accessories": []
+    },
+    "rejected": [],
+    "note": "Selected subjects start from the batch 12 suggestions. Suitable suggested subjects were retained; unsuitable, generic or near-duplicate subjects were replaced with distinct objects. Other pending subjects were used and earlier pending subjects remain in the subject list."
   }
 }
