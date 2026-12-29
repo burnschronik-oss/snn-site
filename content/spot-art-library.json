@@ -2,14 +2,14 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 401,
+  "count": 417,
   "categories": {
-    "socal-culture": 51,
+    "socal-culture": 53,
     "grow-cultivation": 53,
-    "policy-law": 50,
-    "science-lab": 49,
-    "business-retail": 50,
-    "munchies-food": 50,
+    "policy-law": 53,
+    "science-lab": 53,
+    "business-retail": 54,
+    "munchies-food": 53,
     "pop-culture-gaming": 49,
     "gear-accessories": 49
   },
@@ -6329,6 +6329,251 @@
         "dichroic",
         "glass",
         "pipe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-surf-wax-comb",
+      "slug": "surf-wax-comb",
+      "category": "socal-culture",
+      "title": "Surf Wax and Wax Comb",
+      "alt": "Editorial gouache illustration of a bar of surf wax beside a wax comb.",
+      "path": "images/articles/spot/lib-socal-surf-wax-comb.png",
+      "tags": [
+        "socal",
+        "surf",
+        "wax",
+        "comb"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-kayak",
+      "slug": "kayak",
+      "category": "socal-culture",
+      "title": "Sea Kayak",
+      "alt": "Editorial gouache illustration of a sleek sea kayak with a paddle laid across it.",
+      "path": "images/articles/spot/lib-socal-kayak.png",
+      "tags": [
+        "socal",
+        "sea",
+        "kayak"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-judge-bench",
+      "slug": "judge-bench",
+      "category": "policy-law",
+      "title": "Judge's Bench",
+      "alt": "Editorial gouache illustration of a wooden judge's bench.",
+      "path": "images/articles/spot/lib-policy-judge-bench.png",
+      "tags": [
+        "policy",
+        "judge",
+        "s",
+        "bench"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-file-cabinet",
+      "slug": "file-cabinet",
+      "category": "policy-law",
+      "title": "Filing Cabinet",
+      "alt": "Editorial gouache illustration of a metal filing cabinet.",
+      "path": "images/articles/spot/lib-policy-file-cabinet.png",
+      "tags": [
+        "policy",
+        "filing",
+        "cabinet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-ebony-gavel-stand",
+      "slug": "ebony-gavel-stand",
+      "category": "policy-law",
+      "title": "Ebony Gavel on Display Stand",
+      "alt": "Editorial gouache illustration of a black ebony gavel held upright in a freestanding brass display stand with a rectangular dark green marble base.",
+      "path": "images/articles/spot/lib-policy-ebony-gavel-stand.png",
+      "tags": [
+        "policy",
+        "ebony",
+        "gavel",
+        "display",
+        "stand"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-homogenizer",
+      "slug": "homogenizer",
+      "category": "science-lab",
+      "title": "Homogenizer",
+      "alt": "Editorial gouache illustration of a laboratory homogenizer.",
+      "path": "images/articles/spot/lib-science-homogenizer.png",
+      "tags": [
+        "science",
+        "homogenizer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-sieve-stack",
+      "slug": "sieve-stack",
+      "category": "science-lab",
+      "title": "Laboratory Sieves",
+      "alt": "Editorial gouache illustration of a stack of laboratory sieves.",
+      "path": "images/articles/spot/lib-science-sieve-stack.png",
+      "tags": [
+        "science",
+        "laboratory",
+        "sieves"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-round-bottom-flask",
+      "slug": "round-bottom-flask",
+      "category": "science-lab",
+      "title": "Round-Bottom Flask",
+      "alt": "Editorial gouache illustration of a round-bottom flask.",
+      "path": "images/articles/spot/lib-science-round-bottom-flask.png",
+      "tags": [
+        "science",
+        "round",
+        "bottom",
+        "flask"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-florence-flask",
+      "slug": "florence-flask",
+      "category": "science-lab",
+      "title": "Flat-Bottom Flask",
+      "alt": "Editorial gouache illustration of a flat-bottom flask.",
+      "path": "images/articles/spot/lib-science-florence-flask.png",
+      "tags": [
+        "science",
+        "flat",
+        "bottom",
+        "flask"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-inventory-shelf",
+      "slug": "inventory-shelf",
+      "category": "business-retail",
+      "title": "Inventory Shelf",
+      "alt": "Editorial gouache illustration of an inventory shelf with products.",
+      "path": "images/articles/spot/lib-business-inventory-shelf.png",
+      "tags": [
+        "business",
+        "inventory",
+        "shelf"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-stock-bin",
+      "slug": "stock-bin",
+      "category": "business-retail",
+      "title": "Stock Bin",
+      "alt": "Editorial gouache illustration of a stock bin.",
+      "path": "images/articles/spot/lib-business-stock-bin.png",
+      "tags": [
+        "business",
+        "stock",
+        "bin"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-parts-bin",
+      "slug": "parts-bin",
+      "category": "business-retail",
+      "title": "Storage Bin",
+      "alt": "Editorial gouache illustration of a plastic storage bin.",
+      "path": "images/articles/spot/lib-business-parts-bin.png",
+      "tags": [
+        "business",
+        "storage",
+        "bin"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-storage-rack",
+      "slug": "storage-rack",
+      "category": "business-retail",
+      "title": "Storage Rack",
+      "alt": "Editorial gouache illustration of a metal storage rack.",
+      "path": "images/articles/spot/lib-business-storage-rack.png",
+      "tags": [
+        "business",
+        "storage",
+        "rack"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-syrup-bottle",
+      "slug": "syrup-bottle",
+      "category": "munchies-food",
+      "title": "Syrup Bottle",
+      "alt": "Editorial gouache illustration of a syrup bottle with blank label.",
+      "path": "images/articles/spot/lib-munchies-syrup-bottle.png",
+      "tags": [
+        "munchies",
+        "syrup",
+        "bottle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-ketchup-bottle",
+      "slug": "ketchup-bottle",
+      "category": "munchies-food",
+      "title": "Ketchup Bottle",
+      "alt": "Editorial gouache illustration of a ketchup bottle with blank label.",
+      "path": "images/articles/spot/lib-munchies-ketchup-bottle.png",
+      "tags": [
+        "munchies",
+        "ketchup",
+        "bottle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-mustard-bottle",
+      "slug": "mustard-bottle",
+      "category": "munchies-food",
+      "title": "Mustard Bottle",
+      "alt": "Editorial gouache illustration of a mustard bottle with blank label.",
+      "path": "images/articles/spot/lib-munchies-mustard-bottle.png",
+      "tags": [
+        "munchies",
+        "mustard",
+        "bottle"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

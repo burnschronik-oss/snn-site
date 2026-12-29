@@ -7195,216 +7195,6 @@
       },
       {
         "n": 19,
-        "id": "lib-policy-hearing-transcript-blank",
-        "slug": "hearing-transcript-blank",
-        "title": "Blank Hearing Transcript",
-        "category": "policy-law",
-        "prompt": "a blank hearing transcript with no readable text",
-        "alt": "Editorial gouache illustration of a blank hearing transcript with no readable text.",
-        "tags": [
-          "policy",
-          "hearing",
-          "transcript"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 20,
-        "id": "lib-policy-fiscal-analysis-blank",
-        "slug": "fiscal-analysis-blank",
-        "title": "Blank Fiscal Analysis",
-        "category": "policy-law",
-        "prompt": "a blank fiscal analysis with boxes and no readable text",
-        "alt": "Editorial gouache illustration of a blank fiscal analysis with boxes and no readable text.",
-        "tags": [
-          "policy",
-          "fiscal",
-          "analysis"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 21,
-        "id": "lib-policy-ballot-measure-blank",
-        "slug": "ballot-measure-blank",
-        "title": "Blank Ballot Measure",
-        "category": "policy-law",
-        "prompt": "a blank ballot measure pamphlet with no readable text",
-        "alt": "Editorial gouache illustration of a blank ballot measure pamphlet with no readable text.",
-        "tags": [
-          "policy",
-          "ballot",
-          "measure"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 22,
-        "id": "lib-policy-voter-guide-blank",
-        "slug": "voter-guide-blank",
-        "title": "Blank Voter Guide",
-        "category": "policy-law",
-        "prompt": "a blank voter guide with no readable text",
-        "alt": "Editorial gouache illustration of a blank voter guide with no readable text.",
-        "tags": [
-          "policy",
-          "voter",
-          "guide"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 23,
-        "id": "lib-policy-initiative-petition-blank",
-        "slug": "initiative-petition-blank",
-        "title": "Blank Initiative Petition",
-        "category": "policy-law",
-        "prompt": "a blank initiative petition with signature lines and no readable text",
-        "alt": "Editorial gouache illustration of a blank initiative petition with signature lines and no readable text.",
-        "tags": [
-          "policy",
-          "initiative",
-          "petition"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 24,
-        "id": "lib-policy-public-notice-blank",
-        "slug": "public-notice-blank",
-        "title": "Blank Public Notice",
-        "category": "policy-law",
-        "prompt": "a blank public notice posted on a board with no readable text",
-        "alt": "Editorial gouache illustration of a blank public notice posted on a board with no readable text.",
-        "tags": [
-          "policy",
-          "public",
-          "notice"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 25,
-        "id": "lib-policy-comment-letter-blank",
-        "slug": "comment-letter-blank",
-        "title": "Blank Comment Letter",
-        "category": "policy-law",
-        "prompt": "a blank public comment letter with no readable text",
-        "alt": "Editorial gouache illustration of a blank public comment letter with no readable text.",
-        "tags": [
-          "policy",
-          "comment",
-          "letter"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 26,
-        "id": "lib-policy-rulemaking-binder-blank",
-        "slug": "rulemaking-binder-blank",
-        "title": "Blank Rulemaking Binder",
-        "category": "policy-law",
-        "prompt": "a blank rulemaking binder",
-        "alt": "Editorial gouache illustration of a blank rulemaking binder.",
-        "tags": [
-          "policy",
-          "rulemaking",
-          "binder"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 27,
-        "id": "lib-policy-compliance-checklist-blank",
-        "slug": "compliance-checklist-blank",
-        "title": "Blank Compliance Checklist",
-        "category": "policy-law",
-        "prompt": "a blank compliance checklist with empty boxes and no text",
-        "alt": "Editorial gouache illustration of a blank compliance checklist with empty boxes and no text.",
-        "tags": [
-          "policy",
-          "compliance",
-          "checklist"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 28,
-        "id": "lib-policy-audit-report-blank",
-        "slug": "audit-report-blank",
-        "title": "Blank Audit Report",
-        "category": "policy-law",
-        "prompt": "a blank audit report with no readable text",
-        "alt": "Editorial gouache illustration of a blank audit report with no readable text.",
-        "tags": [
-          "policy",
-          "audit",
-          "report"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 29,
-        "id": "lib-policy-inspection-report-blank",
-        "slug": "inspection-report-blank",
-        "title": "Blank Inspection Report",
-        "category": "policy-law",
-        "prompt": "a blank inspection report with no readable text",
-        "alt": "Editorial gouache illustration of a blank inspection report with no readable text.",
-        "tags": [
-          "policy",
-          "inspection",
-          "report"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 30,
-        "id": "lib-policy-violation-notice-blank",
-        "slug": "violation-notice-blank",
-        "title": "Blank Violation Notice",
-        "category": "policy-law",
-        "prompt": "a blank violation notice with no readable text",
-        "alt": "Editorial gouache illustration of a blank violation notice with no readable text.",
-        "tags": [
-          "policy",
-          "violation",
-          "notice"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 31,
-        "id": "lib-policy-citation-blank",
-        "slug": "citation-blank",
-        "title": "Blank Citation Form",
-        "category": "policy-law",
-        "prompt": "a blank citation form with no readable text",
-        "alt": "Editorial gouache illustration of a blank citation form with no readable text.",
-        "tags": [
-          "policy",
-          "citation",
-          "form"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 32,
-        "id": "lib-policy-fine-notice-blank",
-        "slug": "fine-notice-blank",
-        "title": "Blank Fine Notice",
-        "category": "policy-law",
-        "prompt": "a blank fine notice with no readable text",
-        "alt": "Editorial gouache illustration of a blank fine notice with no readable text.",
-        "tags": [
-          "policy",
-          "fine",
-          "notice"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 33,
         "id": "lib-policy-judge-bench",
         "slug": "judge-bench",
         "title": "Judge's Bench",
@@ -7420,1345 +7210,7 @@
         "pilot": false
       },
       {
-        "n": 34,
-        "id": "lib-policy-witness-stand",
-        "slug": "witness-stand",
-        "title": "Witness Stand",
-        "category": "policy-law",
-        "prompt": "a wooden witness stand",
-        "alt": "Editorial gouache illustration of a wooden witness stand.",
-        "tags": [
-          "policy",
-          "witness",
-          "stand"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 35,
-        "id": "lib-policy-jury-box",
-        "slug": "jury-box",
-        "title": "Jury Box",
-        "category": "policy-law",
-        "prompt": "a wooden jury box with empty chairs",
-        "alt": "Editorial gouache illustration of a wooden jury box with empty chairs.",
-        "tags": [
-          "policy",
-          "jury",
-          "box"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 36,
-        "id": "lib-policy-courtroom-chair",
-        "slug": "courtroom-chair",
-        "title": "Courtroom Chair",
-        "category": "policy-law",
-        "prompt": "a leather courtroom chair",
-        "alt": "Editorial gouache illustration of a leather courtroom chair.",
-        "tags": [
-          "policy",
-          "courtroom",
-          "chair"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 37,
-        "id": "lib-policy-law-books-stack",
-        "slug": "law-books-stack",
-        "title": "Stack of Law Books",
-        "category": "policy-law",
-        "prompt": "a stack of leather law books with blank spines",
-        "alt": "Editorial gouache illustration of a stack of leather law books with blank spines.",
-        "tags": [
-          "policy",
-          "stack",
-          "law",
-          "books"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 38,
-        "id": "lib-policy-open-law-book",
-        "slug": "open-law-book",
-        "title": "Open Law Book",
-        "category": "policy-law",
-        "prompt": "an open law book with blank pages",
-        "alt": "Editorial gouache illustration of an open law book with blank pages.",
-        "tags": [
-          "policy",
-          "open",
-          "law",
-          "book"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 39,
-        "id": "lib-policy-legal-pad",
-        "slug": "legal-pad",
-        "title": "Yellow Legal Pad",
-        "category": "policy-law",
-        "prompt": "a yellow legal pad with blank lines and a pen",
-        "alt": "Editorial gouache illustration of a yellow legal pad with blank lines and a pen.",
-        "tags": [
-          "policy",
-          "yellow",
-          "legal",
-          "pad"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 40,
-        "id": "lib-policy-fountain-pen-ink",
-        "slug": "fountain-pen-ink",
-        "title": "Ink Bottle and Pen",
-        "category": "policy-law",
-        "prompt": "a glass ink bottle with a dip pen",
-        "alt": "Editorial gouache illustration of a glass ink bottle with a dip pen.",
-        "tags": [
-          "policy",
-          "ink",
-          "bottle",
-          "pen"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 41,
-        "id": "lib-policy-quill-inkwell",
-        "slug": "quill-inkwell",
-        "title": "Quill and Inkwell",
-        "category": "policy-law",
-        "prompt": "a feather quill in an inkwell",
-        "alt": "Editorial gouache illustration of a feather quill in an inkwell.",
-        "tags": [
-          "policy",
-          "quill",
-          "inkwell"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 42,
-        "id": "lib-policy-wax-seal-stamp",
-        "slug": "wax-seal-stamp",
-        "title": "Wax Seal Stamp",
-        "category": "policy-law",
-        "prompt": "a brass wax seal stamp with a plain face",
-        "alt": "Editorial gouache illustration of a brass wax seal stamp with a plain face.",
-        "tags": [
-          "policy",
-          "wax",
-          "seal",
-          "stamp"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 43,
-        "id": "lib-policy-sealing-wax",
-        "slug": "sealing-wax",
-        "title": "Sealing Wax Sticks",
-        "category": "policy-law",
-        "prompt": "sealing wax sticks",
-        "alt": "Editorial gouache illustration of sealing wax sticks.",
-        "tags": [
-          "policy",
-          "sealing",
-          "wax",
-          "sticks"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 44,
-        "id": "lib-policy-envelope-sealed",
-        "slug": "envelope-sealed",
-        "title": "Sealed Envelope",
-        "category": "policy-law",
-        "prompt": "a sealed envelope with a wax seal and no writing",
-        "alt": "Editorial gouache illustration of a sealed envelope with a wax seal and no writing.",
-        "tags": [
-          "policy",
-          "sealed",
-          "envelope"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 45,
-        "id": "lib-policy-official-letter",
-        "slug": "official-letter",
-        "title": "Official Letter",
-        "category": "policy-law",
-        "prompt": "a folded official letter with no readable text",
-        "alt": "Editorial gouache illustration of a folded official letter with no readable text.",
-        "tags": [
-          "policy",
-          "official",
-          "letter"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 46,
-        "id": "lib-policy-petition-scroll",
-        "slug": "petition-scroll",
-        "title": "Petition Scroll",
-        "category": "policy-law",
-        "prompt": "a rolled petition scroll with no readable text",
-        "alt": "Editorial gouache illustration of a rolled petition scroll with no readable text.",
-        "tags": [
-          "policy",
-          "petition",
-          "scroll"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 47,
-        "id": "lib-policy-clipboard-petition",
-        "slug": "clipboard-petition",
-        "title": "Petition Clipboard",
-        "category": "policy-law",
-        "prompt": "a clipboard with a blank petition sheet",
-        "alt": "Editorial gouache illustration of a clipboard with a blank petition sheet.",
-        "tags": [
-          "policy",
-          "petition",
-          "clipboard"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 48,
-        "id": "lib-policy-ballot-envelope",
-        "slug": "ballot-envelope",
-        "title": "Ballot Envelope",
-        "category": "policy-law",
-        "prompt": "a ballot envelope with no writing",
-        "alt": "Editorial gouache illustration of a ballot envelope with no writing.",
-        "tags": [
-          "policy",
-          "ballot",
-          "envelope"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 49,
-        "id": "lib-policy-vote-sticker-blank",
-        "slug": "vote-sticker-blank",
-        "title": "Blank Voting Sticker",
-        "category": "policy-law",
-        "prompt": "a round blank sticker with no text",
-        "alt": "Editorial gouache illustration of a round blank sticker with no text.",
-        "tags": [
-          "policy",
-          "voting",
-          "sticker"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 50,
-        "id": "lib-policy-flag-pole-blank",
-        "slug": "flag-pole-blank",
-        "title": "Flagpole",
-        "category": "policy-law",
-        "prompt": "a flagpole with a plain flag and no emblem",
-        "alt": "Editorial gouache illustration of a flagpole with a plain flag and no emblem.",
-        "tags": [
-          "policy",
-          "flagpole"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 51,
-        "id": "lib-policy-state-flag",
-        "slug": "state-flag",
-        "title": "Pennant Flag",
-        "category": "policy-law",
-        "prompt": "a plain pennant flag",
-        "alt": "Editorial gouache illustration of a plain pennant flag.",
-        "tags": [
-          "policy",
-          "pennant",
-          "flag"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 52,
-        "id": "lib-policy-capitol-steps",
-        "slug": "capitol-steps",
-        "title": "Capitol Steps",
-        "category": "policy-law",
-        "prompt": "stone capitol steps",
-        "alt": "Editorial gouache illustration of stone capitol steps.",
-        "tags": [
-          "policy",
-          "capitol",
-          "steps"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 53,
-        "id": "lib-policy-courthouse-door",
-        "slug": "courthouse-door",
-        "title": "Courthouse Door",
-        "category": "policy-law",
-        "prompt": "a heavy courthouse door",
-        "alt": "Editorial gouache illustration of a heavy courthouse door.",
-        "tags": [
-          "policy",
-          "courthouse",
-          "door"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 54,
-        "id": "lib-policy-courtroom-door",
-        "slug": "courtroom-door",
-        "title": "Courtroom Double Door",
-        "category": "policy-law",
-        "prompt": "courtroom double doors",
-        "alt": "Editorial gouache illustration of courtroom double doors.",
-        "tags": [
-          "policy",
-          "courtroom",
-          "double",
-          "door"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 55,
-        "id": "lib-policy-jail-cell-door",
-        "slug": "jail-cell-door",
-        "title": "Jail Cell Door",
-        "category": "policy-law",
-        "prompt": "a jail cell door",
-        "alt": "Editorial gouache illustration of a jail cell door.",
-        "tags": [
-          "policy",
-          "jail",
-          "cell",
-          "door"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 56,
-        "id": "lib-policy-handcuff-key",
-        "slug": "handcuff-key",
-        "title": "Handcuff Key",
-        "category": "policy-law",
-        "prompt": "a small handcuff key",
-        "alt": "Editorial gouache illustration of a small handcuff key.",
-        "tags": [
-          "policy",
-          "handcuff",
-          "key"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 57,
-        "id": "lib-policy-prison-key-ring",
-        "slug": "prison-key-ring",
-        "title": "Prison Key Ring",
-        "category": "policy-law",
-        "prompt": "a large iron key ring with old keys",
-        "alt": "Editorial gouache illustration of a large iron key ring with old keys.",
-        "tags": [
-          "policy",
-          "prison",
-          "key",
-          "ring"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 58,
-        "id": "lib-policy-ball-and-chain",
-        "slug": "ball-and-chain",
-        "title": "Ball and Chain",
-        "category": "policy-law",
-        "prompt": "an iron ball and chain",
-        "alt": "Editorial gouache illustration of an iron ball and chain.",
-        "tags": [
-          "policy",
-          "ball",
-          "chain"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 59,
-        "id": "lib-policy-shackle",
-        "slug": "shackle",
-        "title": "Iron Shackle",
-        "category": "policy-law",
-        "prompt": "an iron shackle",
-        "alt": "Editorial gouache illustration of an iron shackle.",
-        "tags": [
-          "policy",
-          "iron",
-          "shackle"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 60,
-        "id": "lib-policy-prison-bars-window",
-        "slug": "prison-bars-window",
-        "title": "Barred Window",
-        "category": "policy-law",
-        "prompt": "a barred window",
-        "alt": "Editorial gouache illustration of a barred window.",
-        "tags": [
-          "policy",
-          "barred",
-          "window"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 61,
-        "id": "lib-policy-police-badge-blank",
-        "slug": "police-badge-blank",
-        "title": "Blank Shield Badge",
-        "category": "policy-law",
-        "prompt": "a blank metal shield badge with no text or emblem",
-        "alt": "Editorial gouache illustration of a blank metal shield badge with no text or emblem.",
-        "tags": [
-          "policy",
-          "shield",
-          "badge"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 62,
-        "id": "lib-policy-police-cap",
-        "slug": "police-cap",
-        "title": "Security Cap",
-        "category": "policy-law",
-        "prompt": "a plain security cap with no insignia",
-        "alt": "Editorial gouache illustration of a plain security cap with no insignia.",
-        "tags": [
-          "policy",
-          "security",
-          "cap"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 63,
-        "id": "lib-policy-patrol-car",
-        "slug": "patrol-car",
-        "title": "Generic Patrol Car",
-        "category": "policy-law",
-        "prompt": "a generic black-and-white patrol car with no markings, badges or text",
-        "alt": "Editorial gouache illustration of a generic black-and-white patrol car with no markings, badges or text.",
-        "tags": [
-          "policy",
-          "generic",
-          "patrol",
-          "car"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 64,
-        "id": "lib-policy-siren-light",
-        "slug": "siren-light",
-        "title": "Emergency Light Bar",
-        "category": "policy-law",
-        "prompt": "an emergency light bar with no text",
-        "alt": "Editorial gouache illustration of an emergency light bar with no text.",
-        "tags": [
-          "policy",
-          "emergency",
-          "light",
-          "bar"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 65,
-        "id": "lib-policy-traffic-cone",
-        "slug": "traffic-cone",
-        "title": "Traffic Cone",
-        "category": "policy-law",
-        "prompt": "an orange traffic cone",
-        "alt": "Editorial gouache illustration of an orange traffic cone.",
-        "tags": [
-          "policy",
-          "traffic",
-          "cone"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 66,
-        "id": "lib-policy-barricade",
-        "slug": "barricade",
-        "title": "Road Barricade",
-        "category": "policy-law",
-        "prompt": "a road barricade with no text",
-        "alt": "Editorial gouache illustration of a road barricade with no text.",
-        "tags": [
-          "policy",
-          "road",
-          "barricade"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 67,
-        "id": "lib-policy-caution-tape-blank",
-        "slug": "caution-tape-blank",
-        "title": "Blank Barrier Tape",
-        "category": "policy-law",
-        "prompt": "a roll of plain barrier tape with no text",
-        "alt": "Editorial gouache illustration of a roll of plain barrier tape with no text.",
-        "tags": [
-          "policy",
-          "barrier",
-          "tape"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 68,
-        "id": "lib-policy-stop-sign-blank",
-        "slug": "stop-sign-blank",
-        "title": "Blank Octagon Sign",
-        "category": "policy-law",
-        "prompt": "a blank octagonal sign with no text",
-        "alt": "Editorial gouache illustration of a blank octagonal sign with no text.",
-        "tags": [
-          "policy",
-          "octagon",
-          "sign"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 69,
-        "id": "lib-policy-road-sign-blank",
-        "slug": "road-sign-blank",
-        "title": "Blank Road Sign",
-        "category": "policy-law",
-        "prompt": "a blank road sign on a post",
-        "alt": "Editorial gouache illustration of a blank road sign on a post.",
-        "tags": [
-          "policy",
-          "road",
-          "sign"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 70,
-        "id": "lib-policy-highway-marker-blank",
-        "slug": "highway-marker-blank",
-        "title": "Blank Highway Marker",
-        "category": "policy-law",
-        "prompt": "a blank highway marker shield with no numbers",
-        "alt": "Editorial gouache illustration of a blank highway marker shield with no numbers.",
-        "tags": [
-          "policy",
-          "highway",
-          "marker"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 71,
-        "id": "lib-policy-mile-marker-blank",
-        "slug": "mile-marker-blank",
-        "title": "Blank Mile Marker",
-        "category": "policy-law",
-        "prompt": "a blank mile marker post",
-        "alt": "Editorial gouache illustration of a blank mile marker post.",
-        "tags": [
-          "policy",
-          "mile",
-          "marker"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 72,
-        "id": "lib-policy-border-gate",
-        "slug": "border-gate",
-        "title": "Border Gate",
-        "category": "policy-law",
-        "prompt": "a border checkpoint gate with blank signs",
-        "alt": "Editorial gouache illustration of a border checkpoint gate with blank signs.",
-        "tags": [
-          "policy",
-          "border",
-          "gate"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 73,
-        "id": "lib-policy-customs-stamp",
-        "slug": "customs-stamp",
-        "title": "Inspection Stamp",
-        "category": "policy-law",
-        "prompt": "a wooden inspection stamp with a plain face",
-        "alt": "Editorial gouache illustration of a wooden inspection stamp with a plain face.",
-        "tags": [
-          "policy",
-          "inspection",
-          "stamp"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 74,
-        "id": "lib-policy-passport-blank",
-        "slug": "passport-blank",
-        "title": "Blank Passport Booklet",
-        "category": "policy-law",
-        "prompt": "a closed passport booklet with a blank cover",
-        "alt": "Editorial gouache illustration of a closed passport booklet with a blank cover.",
-        "tags": [
-          "policy",
-          "passport",
-          "booklet"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 75,
-        "id": "lib-policy-id-card-blank",
-        "slug": "id-card-blank",
-        "title": "Blank ID Card",
-        "category": "policy-law",
-        "prompt": "a blank identification card with no text or photo",
-        "alt": "Editorial gouache illustration of a blank identification card with no text or photo.",
-        "tags": [
-          "policy",
-          "id",
-          "card"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 76,
-        "id": "lib-policy-drivers-license-blank",
-        "slug": "drivers-license-blank",
-        "title": "Blank License Card",
-        "category": "policy-law",
-        "prompt": "a blank license card with no text",
-        "alt": "Editorial gouache illustration of a blank license card with no text.",
-        "tags": [
-          "policy",
-          "license",
-          "card"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 77,
-        "id": "lib-policy-license-plate-blank",
-        "slug": "license-plate-blank",
-        "title": "Blank License Plate",
-        "category": "policy-law",
-        "prompt": "a blank license plate with no text",
-        "alt": "Editorial gouache illustration of a blank license plate with no text.",
-        "tags": [
-          "policy",
-          "license",
-          "plate"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 78,
-        "id": "lib-policy-permit-form-blank",
-        "slug": "permit-form-blank",
-        "title": "Blank Permit Form",
-        "category": "policy-law",
-        "prompt": "a blank permit form with lines and no text",
-        "alt": "Editorial gouache illustration of a blank permit form with lines and no text.",
-        "tags": [
-          "policy",
-          "permit",
-          "form"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 79,
-        "id": "lib-policy-application-form",
-        "slug": "application-form",
-        "title": "Blank Application Form",
-        "category": "policy-law",
-        "prompt": "a blank application form with a pen",
-        "alt": "Editorial gouache illustration of a blank application form with a pen.",
-        "tags": [
-          "policy",
-          "application",
-          "form"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 80,
-        "id": "lib-policy-rubber-stamp-approved",
-        "slug": "rubber-stamp-approved",
-        "title": "Wooden Date Stamp",
-        "category": "policy-law",
-        "prompt": "a wooden stamp with a plain face",
-        "alt": "Editorial gouache illustration of a wooden stamp with a plain face.",
-        "tags": [
-          "policy",
-          "wooden",
-          "date",
-          "stamp"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 81,
-        "id": "lib-policy-ink-pad",
-        "slug": "ink-pad",
-        "title": "Ink Pad",
-        "category": "policy-law",
-        "prompt": "an ink pad",
-        "alt": "Editorial gouache illustration of an ink pad.",
-        "tags": [
-          "policy",
-          "ink",
-          "pad"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 82,
-        "id": "lib-policy-file-cabinet",
-        "slug": "file-cabinet",
-        "title": "Filing Cabinet",
-        "category": "policy-law",
-        "prompt": "a metal filing cabinet",
-        "alt": "Editorial gouache illustration of a metal filing cabinet.",
-        "tags": [
-          "policy",
-          "filing",
-          "cabinet"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 83,
-        "id": "lib-policy-file-folder",
-        "slug": "file-folder",
-        "title": "File Folder",
-        "category": "policy-law",
-        "prompt": "a manila file folder with blank tab",
-        "alt": "Editorial gouache illustration of a manila file folder with blank tab.",
-        "tags": [
-          "policy",
-          "file",
-          "folder"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 84,
-        "id": "lib-policy-accordion-file",
-        "slug": "accordion-file",
-        "title": "Accordion File",
-        "category": "policy-law",
-        "prompt": "an accordion file folder",
-        "alt": "Editorial gouache illustration of an accordion file folder.",
-        "tags": [
-          "policy",
-          "accordion",
-          "file"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 85,
-        "id": "lib-policy-archive-box",
-        "slug": "archive-box",
-        "title": "Archive Box",
-        "category": "policy-law",
-        "prompt": "a cardboard archive box with blank label",
-        "alt": "Editorial gouache illustration of a cardboard archive box with blank label.",
-        "tags": [
-          "policy",
-          "archive",
-          "box"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 86,
-        "id": "lib-policy-bankers-box",
-        "slug": "bankers-box",
-        "title": "Records Storage Box",
-        "category": "policy-law",
-        "prompt": "a records storage box",
-        "alt": "Editorial gouache illustration of a records storage box.",
-        "tags": [
-          "policy",
-          "records",
-          "storage",
-          "box"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 87,
-        "id": "lib-policy-safe-deposit-box",
-        "slug": "safe-deposit-box",
-        "title": "Safe Deposit Box",
-        "category": "policy-law",
-        "prompt": "a safe deposit box",
-        "alt": "Editorial gouache illustration of a safe deposit box.",
-        "tags": [
-          "policy",
-          "safe",
-          "deposit",
-          "box"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 88,
-        "id": "lib-policy-combination-safe",
-        "slug": "combination-safe",
-        "title": "Combination Safe",
-        "category": "policy-law",
-        "prompt": "a combination safe",
-        "alt": "Editorial gouache illustration of a combination safe.",
-        "tags": [
-          "policy",
-          "combination",
-          "safe"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 89,
-        "id": "lib-policy-key-ring",
-        "slug": "key-ring",
-        "title": "Brass Key Ring",
-        "category": "policy-law",
-        "prompt": "a brass key ring with keys",
-        "alt": "Editorial gouache illustration of a brass key ring with keys.",
-        "tags": [
-          "policy",
-          "brass",
-          "key",
-          "ring"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 90,
-        "id": "lib-policy-skeleton-key",
-        "slug": "skeleton-key",
-        "title": "Skeleton Key",
-        "category": "policy-law",
-        "prompt": "an antique skeleton key",
-        "alt": "Editorial gouache illustration of an antique skeleton key.",
-        "tags": [
-          "policy",
-          "skeleton",
-          "key"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 91,
-        "id": "lib-policy-padlock-chain",
-        "slug": "padlock-chain",
-        "title": "Padlock and Chain",
-        "category": "policy-law",
-        "prompt": "a padlock with a chain",
-        "alt": "Editorial gouache illustration of a padlock with a chain.",
-        "tags": [
-          "policy",
-          "padlock",
-          "chain"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 92,
-        "id": "lib-policy-open-padlock",
-        "slug": "open-padlock",
-        "title": "Open Padlock",
-        "category": "policy-law",
-        "prompt": "an open padlock",
-        "alt": "Editorial gouache illustration of an open padlock.",
-        "tags": [
-          "policy",
-          "open",
-          "padlock"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 93,
-        "id": "lib-policy-deadbolt",
-        "slug": "deadbolt",
-        "title": "Door Deadbolt",
-        "category": "policy-law",
-        "prompt": "a door deadbolt lock",
-        "alt": "Editorial gouache illustration of a door deadbolt lock.",
-        "tags": [
-          "policy",
-          "door",
-          "deadbolt"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 94,
-        "id": "lib-policy-combination-lock",
-        "slug": "combination-lock",
-        "title": "Combination Padlock",
-        "category": "policy-law",
-        "prompt": "a combination padlock with blank dials",
-        "alt": "Editorial gouache illustration of a combination padlock with blank dials.",
-        "tags": [
-          "policy",
-          "combination",
-          "padlock"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 95,
-        "id": "lib-policy-lockbox",
-        "slug": "lockbox",
-        "title": "Metal Lockbox",
-        "category": "policy-law",
-        "prompt": "a metal lockbox",
-        "alt": "Editorial gouache illustration of a metal lockbox.",
-        "tags": [
-          "policy",
-          "metal",
-          "lockbox"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 96,
-        "id": "lib-policy-evidence-bag-blank",
-        "slug": "evidence-bag-blank",
-        "title": "Blank Evidence Bag",
-        "category": "policy-law",
-        "prompt": "a blank evidence bag with no text",
-        "alt": "Editorial gouache illustration of a blank evidence bag with no text.",
-        "tags": [
-          "policy",
-          "evidence",
-          "bag"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 97,
-        "id": "lib-policy-evidence-tag-blank",
-        "slug": "evidence-tag-blank",
-        "title": "Blank Evidence Tag",
-        "category": "policy-law",
-        "prompt": "a blank evidence tag",
-        "alt": "Editorial gouache illustration of a blank evidence tag.",
-        "tags": [
-          "policy",
-          "evidence",
-          "tag"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 98,
-        "id": "lib-policy-magnifier-loupe",
-        "slug": "magnifier-loupe",
-        "title": "Handheld Magnifier",
-        "category": "policy-law",
-        "prompt": "a handheld magnifying glass",
-        "alt": "Editorial gouache illustration of a handheld magnifying glass.",
-        "tags": [
-          "policy",
-          "handheld",
-          "magnifier"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 99,
-        "id": "lib-policy-fingerprint-card-blank",
-        "slug": "fingerprint-card-blank",
-        "title": "Blank Fingerprint Card",
-        "category": "policy-law",
-        "prompt": "a blank fingerprint card with empty boxes and no text",
-        "alt": "Editorial gouache illustration of a blank fingerprint card with empty boxes and no text.",
-        "tags": [
-          "policy",
-          "fingerprint",
-          "card"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 100,
-        "id": "lib-policy-fingerprint-ink",
-        "slug": "fingerprint-ink",
-        "title": "Fingerprint Ink Pad",
-        "category": "policy-law",
-        "prompt": "a fingerprint ink pad",
-        "alt": "Editorial gouache illustration of a fingerprint ink pad.",
-        "tags": [
-          "policy",
-          "fingerprint",
-          "ink",
-          "pad"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 101,
-        "id": "lib-policy-mugshot-board",
-        "slug": "mugshot-board",
-        "title": "Height Chart Board",
-        "category": "policy-law",
-        "prompt": "a blank height chart board with no numbers",
-        "alt": "Editorial gouache illustration of a blank height chart board with no numbers.",
-        "tags": [
-          "policy",
-          "height",
-          "chart",
-          "board"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 102,
-        "id": "lib-policy-court-reporter-machine",
-        "slug": "court-reporter-machine",
-        "title": "Stenotype Machine",
-        "category": "policy-law",
-        "prompt": "a stenotype machine with blank keys",
-        "alt": "Editorial gouache illustration of a stenotype machine with blank keys.",
-        "tags": [
-          "policy",
-          "stenotype",
-          "machine"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 103,
-        "id": "lib-policy-dictation-recorder",
-        "slug": "dictation-recorder",
-        "title": "Dictation Recorder",
-        "category": "policy-law",
-        "prompt": "a dictation recorder",
-        "alt": "Editorial gouache illustration of a dictation recorder.",
-        "tags": [
-          "policy",
-          "dictation",
-          "recorder"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 104,
-        "id": "lib-policy-microfilm",
-        "slug": "microfilm",
-        "title": "Microfilm Reel",
-        "category": "policy-law",
-        "prompt": "a microfilm reel",
-        "alt": "Editorial gouache illustration of a microfilm reel.",
-        "tags": [
-          "policy",
-          "microfilm",
-          "reel"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 105,
-        "id": "lib-policy-filing-tray",
-        "slug": "filing-tray",
-        "title": "Desk Filing Tray",
-        "category": "policy-law",
-        "prompt": "a desk filing tray with papers",
-        "alt": "Editorial gouache illustration of a desk filing tray with papers.",
-        "tags": [
-          "policy",
-          "desk",
-          "filing",
-          "tray"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 106,
-        "id": "lib-policy-paper-stack",
-        "slug": "paper-stack",
-        "title": "Stack of Papers",
-        "category": "policy-law",
-        "prompt": "a stack of blank papers",
-        "alt": "Editorial gouache illustration of a stack of blank papers.",
-        "tags": [
-          "policy",
-          "stack",
-          "papers"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 107,
-        "id": "lib-policy-paper-clip",
-        "slug": "paper-clip",
-        "title": "Paper Clips",
-        "category": "policy-law",
-        "prompt": "a pile of paper clips",
-        "alt": "Editorial gouache illustration of a pile of paper clips.",
-        "tags": [
-          "policy",
-          "paper",
-          "clips"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 108,
-        "id": "lib-policy-binder-clip",
-        "slug": "binder-clip",
-        "title": "Binder Clips",
-        "category": "policy-law",
-        "prompt": "binder clips",
-        "alt": "Editorial gouache illustration of binder clips.",
-        "tags": [
-          "policy",
-          "binder",
-          "clips"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 109,
-        "id": "lib-policy-stapler",
-        "slug": "stapler",
-        "title": "Stapler",
-        "category": "policy-law",
-        "prompt": "a desk stapler",
-        "alt": "Editorial gouache illustration of a desk stapler.",
-        "tags": [
-          "policy",
-          "stapler"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 110,
-        "id": "lib-policy-hole-punch",
-        "slug": "hole-punch",
-        "title": "Hole Punch",
-        "category": "policy-law",
-        "prompt": "a hole punch",
-        "alt": "Editorial gouache illustration of a hole punch.",
-        "tags": [
-          "policy",
-          "hole",
-          "punch"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 111,
-        "id": "lib-policy-rubber-bands",
-        "slug": "rubber-bands",
-        "title": "Rubber Bands",
-        "category": "policy-law",
-        "prompt": "a pile of rubber bands",
-        "alt": "Editorial gouache illustration of a pile of rubber bands.",
-        "tags": [
-          "policy",
-          "rubber",
-          "bands"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 112,
-        "id": "lib-policy-envelope-stack",
-        "slug": "envelope-stack",
-        "title": "Stack of Envelopes",
-        "category": "policy-law",
-        "prompt": "a stack of envelopes",
-        "alt": "Editorial gouache illustration of a stack of envelopes.",
-        "tags": [
-          "policy",
-          "stack",
-          "envelopes"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 113,
-        "id": "lib-policy-postage-stamp-blank",
-        "slug": "postage-stamp-blank",
-        "title": "Blank Postage Stamp",
-        "category": "policy-law",
-        "prompt": "a blank postage stamp with no text",
-        "alt": "Editorial gouache illustration of a blank postage stamp with no text.",
-        "tags": [
-          "policy",
-          "postage",
-          "stamp"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 114,
-        "id": "lib-policy-postmark",
-        "slug": "postmark",
-        "title": "Postmark Roller",
-        "category": "policy-law",
-        "prompt": "a postmark roller with no text",
-        "alt": "Editorial gouache illustration of a postmark roller with no text.",
-        "tags": [
-          "policy",
-          "postmark",
-          "roller"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 115,
-        "id": "lib-policy-mail-bag",
-        "slug": "mail-bag",
-        "title": "Mail Bag",
-        "category": "policy-law",
-        "prompt": "a canvas mail bag",
-        "alt": "Editorial gouache illustration of a canvas mail bag.",
-        "tags": [
-          "policy",
-          "mail",
-          "bag"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 116,
-        "id": "lib-policy-parcel-post",
-        "slug": "parcel-post",
-        "title": "Mail Parcel",
-        "category": "policy-law",
-        "prompt": "a wrapped mail parcel with blank label",
-        "alt": "Editorial gouache illustration of a wrapped mail parcel with blank label.",
-        "tags": [
-          "policy",
-          "mail",
-          "parcel"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 117,
-        "id": "lib-policy-letter-opener",
-        "slug": "letter-opener",
-        "title": "Letter Opener",
-        "category": "policy-law",
-        "prompt": "a brass letter opener",
-        "alt": "Editorial gouache illustration of a brass letter opener.",
-        "tags": [
-          "policy",
-          "letter",
-          "opener"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 118,
-        "id": "lib-policy-mailbox-wall",
-        "slug": "mailbox-wall",
-        "title": "Wall Mailbox",
-        "category": "policy-law",
-        "prompt": "a wall-mounted mailbox",
-        "alt": "Editorial gouache illustration of a wall-mounted mailbox.",
-        "tags": [
-          "policy",
-          "wall",
-          "mailbox"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 119,
-        "id": "lib-policy-post-office-box",
-        "slug": "post-office-box",
-        "title": "Post Office Box",
-        "category": "policy-law",
-        "prompt": "a post office box door with blank plate",
-        "alt": "Editorial gouache illustration of a post office box door with blank plate.",
-        "tags": [
-          "policy",
-          "post",
-          "office",
-          "box"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 120,
-        "id": "lib-policy-senate-desk",
-        "slug": "senate-desk",
-        "title": "Senate Desk",
-        "category": "policy-law",
-        "prompt": "a wooden senate desk with a blank nameplate",
-        "alt": "Editorial gouache illustration of a wooden senate desk with a blank nameplate.",
-        "tags": [
-          "policy",
-          "senate",
-          "desk"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 121,
-        "id": "lib-policy-committee-table",
-        "slug": "committee-table",
-        "title": "Committee Hearing Table",
-        "category": "policy-law",
-        "prompt": "a long committee hearing table with microphones",
-        "alt": "Editorial gouache illustration of a long committee hearing table with microphones.",
-        "tags": [
-          "policy",
-          "committee",
-          "hearing",
-          "table"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 122,
+        "n": 20,
         "id": "lib-policy-hearing-microphone",
         "slug": "hearing-microphone",
         "title": "Hearing Room Microphone",
@@ -8774,519 +7226,84 @@
         "pilot": false
       },
       {
-        "n": 123,
-        "id": "lib-policy-nameplate-blank",
-        "slug": "nameplate-blank",
-        "title": "Blank Desk Nameplate",
+        "n": 21,
+        "id": "lib-policy-file-cabinet",
+        "slug": "file-cabinet",
+        "title": "Filing Cabinet",
         "category": "policy-law",
-        "prompt": "a blank wooden desk nameplate",
-        "alt": "Editorial gouache illustration of a blank wooden desk nameplate.",
+        "prompt": "a metal filing cabinet",
+        "alt": "Editorial gouache illustration of a metal filing cabinet.",
         "tags": [
           "policy",
-          "desk",
-          "nameplate"
+          "filing",
+          "cabinet"
         ],
         "pilot": false
       },
       {
-        "n": 124,
-        "id": "lib-policy-gavel-block",
-        "slug": "gavel-block",
-        "title": "Gavel and Sound Block",
+        "n": 22,
+        "id": "lib-policy-ebony-gavel-stand",
+        "slug": "ebony-gavel-stand",
+        "title": "Ebony Gavel on Display Stand",
         "category": "policy-law",
-        "prompt": "a gavel resting on its sound block",
-        "alt": "Editorial gouache illustration of a gavel resting on its sound block.",
+        "prompt": "a black ebony gavel held upright in a freestanding brass display stand with a rectangular dark green marble base",
+        "alt": "Editorial gouache illustration of a black ebony gavel held upright in a freestanding brass display stand with a rectangular dark green marble base.",
         "tags": [
           "policy",
+          "ebony",
           "gavel",
-          "sound",
-          "block"
-        ],
-        "pilot": false
+          "display",
+          "stand"
+        ]
       },
       {
-        "n": 125,
-        "id": "lib-policy-scales-feather",
-        "slug": "scales-feather",
-        "title": "Scales with Feather",
+        "n": 23,
+        "id": "lib-policy-drop-box",
+        "slug": "drop-box",
+        "title": "Ballot Drop Box",
         "category": "policy-law",
-        "prompt": "brass scales of justice with a feather on one pan",
-        "alt": "Editorial gouache illustration of brass scales of justice with a feather on one pan.",
+        "prompt": "a ballot drop box with blank panels",
+        "alt": "Editorial gouache illustration of a ballot drop box with blank panels.",
         "tags": [
           "policy",
-          "scales",
-          "feather"
+          "ballot",
+          "drop",
+          "box"
         ],
         "pilot": false
       },
       {
-        "n": 126,
-        "id": "lib-policy-constitution-book",
-        "slug": "constitution-book",
-        "title": "Constitution Volume",
+        "n": 24,
+        "id": "lib-policy-wax-seal-stamp",
+        "slug": "wax-seal-stamp",
+        "title": "Wax Seal Stamp",
         "category": "policy-law",
-        "prompt": "a leather-bound constitution volume with blank cover",
-        "alt": "Editorial gouache illustration of a leather-bound constitution volume with blank cover.",
+        "prompt": "a brass wax seal stamp with a plain face",
+        "alt": "Editorial gouache illustration of a brass wax seal stamp with a plain face.",
         "tags": [
           "policy",
-          "constitution",
-          "volume"
+          "wax",
+          "seal",
+          "stamp"
         ],
         "pilot": false
       },
       {
-        "n": 127,
-        "id": "lib-policy-bill-of-rights-scroll",
-        "slug": "bill-of-rights-scroll",
-        "title": "Rights Scroll",
+        "n": 25,
+        "id": "lib-policy-flag-pole-blank",
+        "slug": "flag-pole-blank",
+        "title": "Flagpole",
         "category": "policy-law",
-        "prompt": "an unrolled parchment scroll with no readable text",
-        "alt": "Editorial gouache illustration of an unrolled parchment scroll with no readable text.",
+        "prompt": "a flagpole with a plain flag and no emblem",
+        "alt": "Editorial gouache illustration of a flagpole with a plain flag and no emblem.",
         "tags": [
           "policy",
-          "rights",
-          "scroll"
+          "flagpole"
         ],
         "pilot": false
       },
       {
-        "n": 128,
-        "id": "lib-policy-declaration-quill",
-        "slug": "declaration-quill",
-        "title": "Parchment and Quill",
-        "category": "policy-law",
-        "prompt": "a parchment sheet with a quill and no readable text",
-        "alt": "Editorial gouache illustration of a parchment sheet with a quill and no readable text.",
-        "tags": [
-          "policy",
-          "parchment",
-          "quill"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 129,
-        "id": "lib-policy-treaty-document",
-        "slug": "treaty-document",
-        "title": "Treaty Document",
-        "category": "policy-law",
-        "prompt": "a treaty document with ribbons and wax seals, no readable text",
-        "alt": "Editorial gouache illustration of a treaty document with ribbons and wax seals, no readable text.",
-        "tags": [
-          "policy",
-          "treaty",
-          "document"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 130,
-        "id": "lib-policy-law-scroll-ribbon",
-        "slug": "law-scroll-ribbon",
-        "title": "Scroll with Ribbon",
-        "category": "policy-law",
-        "prompt": "a scroll tied with a ribbon",
-        "alt": "Editorial gouache illustration of a scroll tied with a ribbon.",
-        "tags": [
-          "policy",
-          "scroll",
-          "ribbon"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 131,
-        "id": "lib-policy-amendment-page",
-        "slug": "amendment-page",
-        "title": "Marked-Up Page",
-        "category": "policy-law",
-        "prompt": "a page with blank lines and a red pencil, no readable text",
-        "alt": "Editorial gouache illustration of a page with blank lines and a red pencil, no readable text.",
-        "tags": [
-          "policy",
-          "marked",
-          "up",
-          "page"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 132,
-        "id": "lib-policy-red-pencil",
-        "slug": "red-pencil",
-        "title": "Red Editing Pencil",
-        "category": "policy-law",
-        "prompt": "a red editing pencil",
-        "alt": "Editorial gouache illustration of a red editing pencil.",
-        "tags": [
-          "policy",
-          "red",
-          "editing",
-          "pencil"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 133,
-        "id": "lib-policy-blue-pencil",
-        "slug": "blue-pencil",
-        "title": "Blue Pencil",
-        "category": "policy-law",
-        "prompt": "a blue pencil",
-        "alt": "Editorial gouache illustration of a blue pencil.",
-        "tags": [
-          "policy",
-          "blue",
-          "pencil"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 134,
-        "id": "lib-policy-highlighter",
-        "slug": "highlighter",
-        "title": "Highlighter Marker",
-        "category": "policy-law",
-        "prompt": "a highlighter marker",
-        "alt": "Editorial gouache illustration of a highlighter marker.",
-        "tags": [
-          "policy",
-          "highlighter",
-          "marker"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 135,
-        "id": "lib-policy-red-tape-roll",
-        "slug": "red-tape-roll",
-        "title": "Red Tape Roll",
-        "category": "policy-law",
-        "prompt": "a roll of red tape",
-        "alt": "Editorial gouache illustration of a roll of red tape.",
-        "tags": [
-          "policy",
-          "red",
-          "tape",
-          "roll"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 136,
-        "id": "lib-policy-bureaucracy-stack",
-        "slug": "bureaucracy-stack",
-        "title": "Paperwork Stack",
-        "category": "policy-law",
-        "prompt": "a tall stack of paperwork",
-        "alt": "Editorial gouache illustration of a tall stack of paperwork.",
-        "tags": [
-          "policy",
-          "paperwork",
-          "stack"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 137,
-        "id": "lib-policy-rubber-stamp-stack",
-        "slug": "rubber-stamp-stack",
-        "title": "Stack of Stamps",
-        "category": "policy-law",
-        "prompt": "a stack of wooden rubber stamps with plain faces",
-        "alt": "Editorial gouache illustration of a stack of wooden rubber stamps with plain faces.",
-        "tags": [
-          "policy",
-          "stack",
-          "stamps"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 138,
-        "id": "lib-policy-approval-stamp-ink",
-        "slug": "approval-stamp-ink",
-        "title": "Stamp Pad and Stamp",
-        "category": "policy-law",
-        "prompt": "a stamp pad beside a wooden stamp with plain face",
-        "alt": "Editorial gouache illustration of a stamp pad beside a wooden stamp with plain face.",
-        "tags": [
-          "policy",
-          "stamp",
-          "pad"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 139,
-        "id": "lib-policy-veto-pen",
-        "slug": "veto-pen",
-        "title": "Executive Pen",
-        "category": "policy-law",
-        "prompt": "an executive pen on a desk blotter",
-        "alt": "Editorial gouache illustration of an executive pen on a desk blotter.",
-        "tags": [
-          "policy",
-          "executive",
-          "pen"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 140,
-        "id": "lib-policy-desk-blotter",
-        "slug": "desk-blotter",
-        "title": "Desk Blotter",
-        "category": "policy-law",
-        "prompt": "a leather desk blotter",
-        "alt": "Editorial gouache illustration of a leather desk blotter.",
-        "tags": [
-          "policy",
-          "desk",
-          "blotter"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 141,
-        "id": "lib-policy-executive-desk",
-        "slug": "executive-desk",
-        "title": "Executive Desk",
-        "category": "policy-law",
-        "prompt": "a wooden executive desk",
-        "alt": "Editorial gouache illustration of a wooden executive desk.",
-        "tags": [
-          "policy",
-          "executive",
-          "desk"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 142,
-        "id": "lib-policy-oval-rug",
-        "slug": "oval-rug",
-        "title": "Desk Globe",
-        "category": "policy-law",
-        "prompt": "a desk globe with no labels",
-        "alt": "Editorial gouache illustration of a desk globe with no labels.",
-        "tags": [
-          "policy",
-          "desk",
-          "globe"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 143,
-        "id": "lib-policy-desk-globe",
-        "slug": "desk-globe",
-        "title": "Library Globe",
-        "category": "policy-law",
-        "prompt": "a library globe with no labels",
-        "alt": "Editorial gouache illustration of a library globe with no labels.",
-        "tags": [
-          "policy",
-          "library",
-          "globe"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 144,
-        "id": "lib-policy-world-map-blank",
-        "slug": "world-map-blank",
-        "title": "Blank World Map",
-        "category": "policy-law",
-        "prompt": "a world map with no labels",
-        "alt": "Editorial gouache illustration of a world map with no labels.",
-        "tags": [
-          "policy",
-          "world",
-          "map"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 145,
-        "id": "lib-policy-us-map-blank",
-        "slug": "us-map-blank",
-        "title": "Blank United States Map",
-        "category": "policy-law",
-        "prompt": "a blank outline map of the United States with no labels",
-        "alt": "Editorial gouache illustration of a blank outline map of the United States with no labels.",
-        "tags": [
-          "policy",
-          "united",
-          "states",
-          "map"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 146,
-        "id": "lib-policy-california-map-blank",
-        "slug": "california-map-blank",
-        "title": "Blank California Map",
-        "category": "policy-law",
-        "prompt": "a blank outline map of California with no labels",
-        "alt": "Editorial gouache illustration of a blank outline map of California with no labels.",
-        "tags": [
-          "policy",
-          "california",
-          "map"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 147,
-        "id": "lib-policy-county-map-blank",
-        "slug": "county-map-blank",
-        "title": "Blank County Map",
-        "category": "policy-law",
-        "prompt": "a blank county map with pins and no labels",
-        "alt": "Editorial gouache illustration of a blank county map with pins and no labels.",
-        "tags": [
-          "policy",
-          "county",
-          "map"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 148,
-        "id": "lib-policy-map-pins",
-        "slug": "map-pins",
-        "title": "Map Pins",
-        "category": "policy-law",
-        "prompt": "a pile of colorful map pins",
-        "alt": "Editorial gouache illustration of a pile of colorful map pins.",
-        "tags": [
-          "policy",
-          "map",
-          "pins"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 149,
-        "id": "lib-policy-pushpin",
-        "slug": "pushpin",
-        "title": "Pushpin",
-        "category": "policy-law",
-        "prompt": "a single pushpin",
-        "alt": "Editorial gouache illustration of a single pushpin.",
-        "tags": [
-          "policy",
-          "pushpin"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 150,
-        "id": "lib-policy-bulletin-board",
-        "slug": "bulletin-board",
-        "title": "Bulletin Board",
-        "category": "policy-law",
-        "prompt": "a cork bulletin board with blank notes",
-        "alt": "Editorial gouache illustration of a cork bulletin board with blank notes.",
-        "tags": [
-          "policy",
-          "bulletin",
-          "board"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 151,
-        "id": "lib-policy-corkboard-notes",
-        "slug": "corkboard-notes",
-        "title": "Corkboard with Notes",
-        "category": "policy-law",
-        "prompt": "a corkboard with blank pinned notes",
-        "alt": "Editorial gouache illustration of a corkboard with blank pinned notes.",
-        "tags": [
-          "policy",
-          "corkboard",
-          "notes"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 152,
-        "id": "lib-policy-whiteboard-blank",
-        "slug": "whiteboard-blank",
-        "title": "Blank Whiteboard",
-        "category": "policy-law",
-        "prompt": "a blank whiteboard",
-        "alt": "Editorial gouache illustration of a blank whiteboard.",
-        "tags": [
-          "policy",
-          "whiteboard"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 153,
-        "id": "lib-policy-chalkboard-blank",
-        "slug": "chalkboard-blank",
-        "title": "Blank Chalkboard",
-        "category": "policy-law",
-        "prompt": "a blank chalkboard with chalk",
-        "alt": "Editorial gouache illustration of a blank chalkboard with chalk.",
-        "tags": [
-          "policy",
-          "chalkboard"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 154,
-        "id": "lib-policy-easel-blank",
-        "slug": "easel-blank",
-        "title": "Blank Presentation Easel",
-        "category": "policy-law",
-        "prompt": "a blank presentation easel",
-        "alt": "Editorial gouache illustration of a blank presentation easel.",
-        "tags": [
-          "policy",
-          "presentation",
-          "easel"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 155,
-        "id": "lib-policy-podium-microphone",
-        "slug": "podium-microphone",
-        "title": "Podium with Microphone",
-        "category": "policy-law",
-        "prompt": "a podium with a microphone",
-        "alt": "Editorial gouache illustration of a podium with a microphone.",
-        "tags": [
-          "policy",
-          "podium",
-          "microphone"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 156,
-        "id": "lib-policy-lectern",
-        "slug": "lectern",
-        "title": "Wooden Lectern",
-        "category": "policy-law",
-        "prompt": "a wooden lectern",
-        "alt": "Editorial gouache illustration of a wooden lectern.",
-        "tags": [
-          "policy",
-          "wooden",
-          "lectern"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 157,
+        "n": 26,
         "id": "lib-policy-press-podium",
         "slug": "press-podium",
         "title": "Press Conference Podium",
@@ -9302,7 +7319,2007 @@
         "pilot": false
       },
       {
+        "n": 27,
+        "id": "lib-policy-scales-feather",
+        "slug": "scales-feather",
+        "title": "Scales with Feather",
+        "category": "policy-law",
+        "prompt": "brass scales of justice with a feather on one pan",
+        "alt": "Editorial gouache illustration of brass scales of justice with a feather on one pan.",
+        "tags": [
+          "policy",
+          "scales",
+          "feather"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 28,
+        "id": "lib-policy-committee-table",
+        "slug": "committee-table",
+        "title": "Committee Hearing Table",
+        "category": "policy-law",
+        "prompt": "a long committee hearing table with microphones",
+        "alt": "Editorial gouache illustration of a long committee hearing table with microphones.",
+        "tags": [
+          "policy",
+          "committee",
+          "hearing",
+          "table"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 29,
+        "id": "lib-policy-witness-stand",
+        "slug": "witness-stand",
+        "title": "Witness Stand",
+        "category": "policy-law",
+        "prompt": "a wooden witness stand",
+        "alt": "Editorial gouache illustration of a wooden witness stand.",
+        "tags": [
+          "policy",
+          "witness",
+          "stand"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 30,
+        "id": "lib-policy-jury-box",
+        "slug": "jury-box",
+        "title": "Jury Box",
+        "category": "policy-law",
+        "prompt": "a wooden jury box with empty chairs",
+        "alt": "Editorial gouache illustration of a wooden jury box with empty chairs.",
+        "tags": [
+          "policy",
+          "jury",
+          "box"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 31,
+        "id": "lib-policy-civic-auctioneer-s-stand",
+        "slug": "civic-auctioneer-s-stand",
+        "title": "Civic Auctioneer's Stand",
+        "category": "policy-law",
+        "prompt": "a tall wooden auctioneer's stand with a slanted top and brass fittings",
+        "alt": "Editorial gouache illustration of a tall wooden auctioneer's stand with a slanted top and brass fittings.",
+        "tags": [
+          "policy",
+          "civic",
+          "auctioneer",
+          "s",
+          "stand"
+        ]
+      },
+      {
+        "n": 32,
+        "id": "lib-policy-judge-s-black-robe",
+        "slug": "judge-s-black-robe",
+        "title": "Judge's Black Robe",
+        "category": "policy-law",
+        "prompt": "a black judicial robe hanging from a sturdy wooden coat stand",
+        "alt": "Editorial gouache illustration of a black judicial robe hanging from a sturdy wooden coat stand.",
+        "tags": [
+          "policy",
+          "judge",
+          "s",
+          "black",
+          "robe"
+        ]
+      },
+      {
+        "n": 33,
+        "id": "lib-policy-courthouse-corinthian-column",
+        "slug": "courthouse-corinthian-column",
+        "title": "Courthouse Corinthian Column",
+        "category": "policy-law",
+        "prompt": "a freestanding fluted marble Corinthian column on a square stone base",
+        "alt": "Editorial gouache illustration of a freestanding fluted marble Corinthian column on a square stone base.",
+        "tags": [
+          "policy",
+          "courthouse",
+          "corinthian",
+          "column"
+        ]
+      },
+      {
+        "n": 34,
+        "id": "lib-policy-velvet-rope-stanchions",
+        "slug": "velvet-rope-stanchions",
+        "title": "Velvet Rope Stanchions",
+        "category": "policy-law",
+        "prompt": "two brass stanchions joined by a draped burgundy velvet rope",
+        "alt": "Editorial gouache illustration of two brass stanchions joined by a draped burgundy velvet rope.",
+        "tags": [
+          "policy",
+          "velvet",
+          "rope",
+          "stanchions"
+        ]
+      },
+      {
+        "n": 35,
+        "id": "lib-policy-civic-ceremonial-mace",
+        "slug": "civic-ceremonial-mace",
+        "title": "Civic Ceremonial Mace",
+        "category": "policy-law",
+        "prompt": "an ornate brass ceremonial mace resting on a carved wooden cradle",
+        "alt": "Editorial gouache illustration of an ornate brass ceremonial mace resting on a carved wooden cradle.",
+        "tags": [
+          "policy",
+          "civic",
+          "ceremonial",
+          "mace"
+        ]
+      },
+      {
+        "n": 36,
+        "id": "lib-policy-ballot-security-tote",
+        "slug": "ballot-security-tote",
+        "title": "Ballot Security Tote",
+        "category": "policy-law",
+        "prompt": "a heavy blue plastic ballot transport tote with sealed metal latches",
+        "alt": "Editorial gouache illustration of a heavy blue plastic ballot transport tote with sealed metal latches.",
+        "tags": [
+          "policy",
+          "ballot",
+          "security",
+          "tote"
+        ]
+      },
+      {
+        "n": 37,
+        "id": "lib-policy-interpretation-headsets",
+        "slug": "interpretation-headsets",
+        "title": "Interpretation Headsets",
+        "category": "policy-law",
+        "prompt": "a pair of wired conference interpretation headsets resting on a dark wooden stand",
+        "alt": "Editorial gouache illustration of a pair of wired conference interpretation headsets resting on a dark wooden stand.",
+        "tags": [
+          "policy",
+          "interpretation",
+          "headsets"
+        ]
+      },
+      {
+        "n": 38,
+        "id": "lib-policy-courthouse-chandelier",
+        "slug": "courthouse-chandelier",
+        "title": "Courthouse Chandelier",
+        "category": "policy-law",
+        "prompt": "an ornate wrought-bronze courthouse chandelier with frosted glass lamps",
+        "alt": "Editorial gouache illustration of an ornate wrought-bronze courthouse chandelier with frosted glass lamps.",
+        "tags": [
+          "policy",
+          "courthouse",
+          "chandelier"
+        ]
+      },
+      {
+        "n": 39,
+        "id": "lib-policy-civic-bronze-bell",
+        "slug": "civic-bronze-bell",
+        "title": "Civic Bronze Bell",
+        "category": "policy-law",
+        "prompt": "a large bronze civic bell suspended in a freestanding timber frame",
+        "alt": "Editorial gouache illustration of a large bronze civic bell suspended in a freestanding timber frame.",
+        "tags": [
+          "policy",
+          "civic",
+          "bronze",
+          "bell"
+        ]
+      },
+      {
+        "n": 40,
+        "id": "lib-policy-polling-station-canopy",
+        "slug": "polling-station-canopy",
+        "title": "Polling Station Canopy",
+        "category": "policy-law",
+        "prompt": "a dark green outdoor polling station canopy tent",
+        "alt": "Editorial gouache illustration of a dark green outdoor polling station canopy tent.",
+        "tags": [
+          "policy",
+          "polling",
+          "station",
+          "canopy"
+        ]
+      },
+      {
+        "n": 41,
+        "id": "lib-policy-legislative-chamber-dais",
+        "slug": "legislative-chamber-dais",
+        "title": "Legislative Chamber Dais",
+        "category": "policy-law",
+        "prompt": "a curved wooden legislative dais with three high-backed burgundy chairs",
+        "alt": "Editorial gouache illustration of a curved wooden legislative dais with three high-backed burgundy chairs.",
+        "tags": [
+          "policy",
+          "legislative",
+          "chamber",
+          "dais"
+        ]
+      },
+      {
+        "n": 42,
+        "id": "lib-policy-public-address-loudspeakers",
+        "slug": "public-address-loudspeakers",
+        "title": "Public Address Loudspeakers",
+        "category": "policy-law",
+        "prompt": "three metal public address horn loudspeakers mounted on a single pole",
+        "alt": "Editorial gouache illustration of three metal public address horn loudspeakers mounted on a single pole.",
+        "tags": [
+          "policy",
+          "public",
+          "address",
+          "loudspeakers"
+        ]
+      },
+      {
+        "n": 43,
+        "id": "lib-policy-courthouse-water-pitcher",
+        "slug": "courthouse-water-pitcher",
+        "title": "Courthouse Water Pitcher",
+        "category": "policy-law",
+        "prompt": "a glass water pitcher and two glass tumblers on a silver courtroom tray",
+        "alt": "Editorial gouache illustration of a glass water pitcher and two glass tumblers on a silver courtroom tray.",
+        "tags": [
+          "policy",
+          "courthouse",
+          "water",
+          "pitcher"
+        ]
+      },
+      {
+        "n": 44,
+        "id": "lib-policy-mobile-archive-shelves",
+        "slug": "mobile-archive-shelves",
+        "title": "Mobile Archive Shelves",
+        "category": "policy-law",
+        "prompt": "a rolling metal archive shelving unit with a large brass handwheel",
+        "alt": "Editorial gouache illustration of a rolling metal archive shelving unit with a large brass handwheel.",
+        "tags": [
+          "policy",
+          "mobile",
+          "archive",
+          "shelves"
+        ]
+      },
+      {
+        "n": 45,
+        "id": "lib-policy-courtroom-chair",
+        "slug": "courtroom-chair",
+        "title": "Courtroom Chair",
+        "category": "policy-law",
+        "prompt": "a leather courtroom chair",
+        "alt": "Editorial gouache illustration of a leather courtroom chair.",
+        "tags": [
+          "policy",
+          "courtroom",
+          "chair"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 46,
+        "id": "lib-policy-law-books-stack",
+        "slug": "law-books-stack",
+        "title": "Stack of Law Books",
+        "category": "policy-law",
+        "prompt": "a stack of leather law books with blank spines",
+        "alt": "Editorial gouache illustration of a stack of leather law books with blank spines.",
+        "tags": [
+          "policy",
+          "stack",
+          "law",
+          "books"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 47,
+        "id": "lib-policy-open-law-book",
+        "slug": "open-law-book",
+        "title": "Open Law Book",
+        "category": "policy-law",
+        "prompt": "an open law book with blank pages",
+        "alt": "Editorial gouache illustration of an open law book with blank pages.",
+        "tags": [
+          "policy",
+          "open",
+          "law",
+          "book"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 48,
+        "id": "lib-policy-legal-pad",
+        "slug": "legal-pad",
+        "title": "Yellow Legal Pad",
+        "category": "policy-law",
+        "prompt": "a yellow legal pad with blank lines and a pen",
+        "alt": "Editorial gouache illustration of a yellow legal pad with blank lines and a pen.",
+        "tags": [
+          "policy",
+          "yellow",
+          "legal",
+          "pad"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 49,
+        "id": "lib-policy-fountain-pen-ink",
+        "slug": "fountain-pen-ink",
+        "title": "Ink Bottle and Pen",
+        "category": "policy-law",
+        "prompt": "a glass ink bottle with a dip pen",
+        "alt": "Editorial gouache illustration of a glass ink bottle with a dip pen.",
+        "tags": [
+          "policy",
+          "ink",
+          "bottle",
+          "pen"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 50,
+        "id": "lib-policy-quill-inkwell",
+        "slug": "quill-inkwell",
+        "title": "Quill and Inkwell",
+        "category": "policy-law",
+        "prompt": "a feather quill in an inkwell",
+        "alt": "Editorial gouache illustration of a feather quill in an inkwell.",
+        "tags": [
+          "policy",
+          "quill",
+          "inkwell"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 51,
+        "id": "lib-policy-sealing-wax",
+        "slug": "sealing-wax",
+        "title": "Sealing Wax Sticks",
+        "category": "policy-law",
+        "prompt": "sealing wax sticks",
+        "alt": "Editorial gouache illustration of sealing wax sticks.",
+        "tags": [
+          "policy",
+          "sealing",
+          "wax",
+          "sticks"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 52,
+        "id": "lib-policy-envelope-sealed",
+        "slug": "envelope-sealed",
+        "title": "Sealed Envelope",
+        "category": "policy-law",
+        "prompt": "a sealed envelope with a wax seal and no writing",
+        "alt": "Editorial gouache illustration of a sealed envelope with a wax seal and no writing.",
+        "tags": [
+          "policy",
+          "sealed",
+          "envelope"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 53,
+        "id": "lib-policy-wooden-card-catalog",
+        "slug": "wooden-card-catalog",
+        "title": "Wooden Card Catalog",
+        "category": "policy-law",
+        "prompt": "an antique wooden catalog cabinet with many small drawers and brass pulls",
+        "alt": "Editorial gouache illustration of an antique wooden catalog cabinet with many small drawers and brass pulls.",
+        "tags": [
+          "policy",
+          "wooden",
+          "card",
+          "catalog"
+        ]
+      },
+      {
+        "n": 54,
+        "id": "lib-policy-jury-assembly-bench",
+        "slug": "jury-assembly-bench",
+        "title": "Jury Assembly Bench",
+        "category": "policy-law",
+        "prompt": "a long wooden courtroom gallery bench with curved armrests",
+        "alt": "Editorial gouache illustration of a long wooden courtroom gallery bench with curved armrests.",
+        "tags": [
+          "policy",
+          "jury",
+          "assembly",
+          "bench"
+        ]
+      },
+      {
+        "n": 55,
+        "id": "lib-policy-diplomatic-armchairs",
+        "slug": "diplomatic-armchairs",
+        "title": "Diplomatic Armchairs",
+        "category": "policy-law",
+        "prompt": "two facing diplomatic armchairs with ornate carved frames and burgundy upholstery",
+        "alt": "Editorial gouache illustration of two facing diplomatic armchairs with ornate carved frames and burgundy upholstery.",
+        "tags": [
+          "policy",
+          "diplomatic",
+          "armchairs"
+        ]
+      },
+      {
+        "n": 56,
+        "id": "lib-policy-brick-county-courthouse",
+        "slug": "brick-county-courthouse",
+        "title": "Brick County Courthouse",
+        "category": "policy-law",
+        "prompt": "a small red brick county courthouse with a central cupola and white columns",
+        "alt": "Editorial gouache illustration of a small red brick county courthouse with a central cupola and white columns.",
+        "tags": [
+          "policy",
+          "brick",
+          "county",
+          "courthouse"
+        ]
+      },
+      {
+        "n": 57,
+        "id": "lib-policy-vote-sticker-blank",
+        "slug": "vote-sticker-blank",
+        "title": "Blank Voting Sticker",
+        "category": "policy-law",
+        "prompt": "a round blank sticker with no text",
+        "alt": "Editorial gouache illustration of a round blank sticker with no text.",
+        "tags": [
+          "policy",
+          "voting",
+          "sticker"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 58,
+        "id": "lib-policy-state-flag",
+        "slug": "state-flag",
+        "title": "Pennant Flag",
+        "category": "policy-law",
+        "prompt": "a plain pennant flag",
+        "alt": "Editorial gouache illustration of a plain pennant flag.",
+        "tags": [
+          "policy",
+          "pennant",
+          "flag"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 59,
+        "id": "lib-policy-capitol-steps",
+        "slug": "capitol-steps",
+        "title": "Capitol Steps",
+        "category": "policy-law",
+        "prompt": "stone capitol steps",
+        "alt": "Editorial gouache illustration of stone capitol steps.",
+        "tags": [
+          "policy",
+          "capitol",
+          "steps"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 60,
+        "id": "lib-policy-courthouse-door",
+        "slug": "courthouse-door",
+        "title": "Courthouse Door",
+        "category": "policy-law",
+        "prompt": "a heavy courthouse door",
+        "alt": "Editorial gouache illustration of a heavy courthouse door.",
+        "tags": [
+          "policy",
+          "courthouse",
+          "door"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 61,
+        "id": "lib-policy-courtroom-door",
+        "slug": "courtroom-door",
+        "title": "Courtroom Double Door",
+        "category": "policy-law",
+        "prompt": "courtroom double doors",
+        "alt": "Editorial gouache illustration of courtroom double doors.",
+        "tags": [
+          "policy",
+          "courtroom",
+          "double",
+          "door"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 62,
+        "id": "lib-policy-jail-cell-door",
+        "slug": "jail-cell-door",
+        "title": "Jail Cell Door",
+        "category": "policy-law",
+        "prompt": "a jail cell door",
+        "alt": "Editorial gouache illustration of a jail cell door.",
+        "tags": [
+          "policy",
+          "jail",
+          "cell",
+          "door"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 63,
+        "id": "lib-policy-handcuff-key",
+        "slug": "handcuff-key",
+        "title": "Handcuff Key",
+        "category": "policy-law",
+        "prompt": "a small handcuff key",
+        "alt": "Editorial gouache illustration of a small handcuff key.",
+        "tags": [
+          "policy",
+          "handcuff",
+          "key"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 64,
+        "id": "lib-policy-prison-key-ring",
+        "slug": "prison-key-ring",
+        "title": "Prison Key Ring",
+        "category": "policy-law",
+        "prompt": "a large iron key ring with old keys",
+        "alt": "Editorial gouache illustration of a large iron key ring with old keys.",
+        "tags": [
+          "policy",
+          "prison",
+          "key",
+          "ring"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 65,
+        "id": "lib-policy-ball-and-chain",
+        "slug": "ball-and-chain",
+        "title": "Ball and Chain",
+        "category": "policy-law",
+        "prompt": "an iron ball and chain",
+        "alt": "Editorial gouache illustration of an iron ball and chain.",
+        "tags": [
+          "policy",
+          "ball",
+          "chain"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 66,
+        "id": "lib-policy-shackle",
+        "slug": "shackle",
+        "title": "Iron Shackle",
+        "category": "policy-law",
+        "prompt": "an iron shackle",
+        "alt": "Editorial gouache illustration of an iron shackle.",
+        "tags": [
+          "policy",
+          "iron",
+          "shackle"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 67,
+        "id": "lib-policy-prison-bars-window",
+        "slug": "prison-bars-window",
+        "title": "Barred Window",
+        "category": "policy-law",
+        "prompt": "a barred window",
+        "alt": "Editorial gouache illustration of a barred window.",
+        "tags": [
+          "policy",
+          "barred",
+          "window"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 68,
+        "id": "lib-policy-police-badge-blank",
+        "slug": "police-badge-blank",
+        "title": "Blank Shield Badge",
+        "category": "policy-law",
+        "prompt": "a blank metal shield badge with no text or emblem",
+        "alt": "Editorial gouache illustration of a blank metal shield badge with no text or emblem.",
+        "tags": [
+          "policy",
+          "shield",
+          "badge"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 69,
+        "id": "lib-policy-police-cap",
+        "slug": "police-cap",
+        "title": "Security Cap",
+        "category": "policy-law",
+        "prompt": "a plain security cap with no insignia",
+        "alt": "Editorial gouache illustration of a plain security cap with no insignia.",
+        "tags": [
+          "policy",
+          "security",
+          "cap"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 70,
+        "id": "lib-policy-patrol-car",
+        "slug": "patrol-car",
+        "title": "Generic Patrol Car",
+        "category": "policy-law",
+        "prompt": "a generic black-and-white patrol car with no markings, badges or text",
+        "alt": "Editorial gouache illustration of a generic black-and-white patrol car with no markings, badges or text.",
+        "tags": [
+          "policy",
+          "generic",
+          "patrol",
+          "car"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 71,
+        "id": "lib-policy-siren-light",
+        "slug": "siren-light",
+        "title": "Emergency Light Bar",
+        "category": "policy-law",
+        "prompt": "an emergency light bar with no text",
+        "alt": "Editorial gouache illustration of an emergency light bar with no text.",
+        "tags": [
+          "policy",
+          "emergency",
+          "light",
+          "bar"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 72,
+        "id": "lib-policy-traffic-cone",
+        "slug": "traffic-cone",
+        "title": "Traffic Cone",
+        "category": "policy-law",
+        "prompt": "an orange traffic cone",
+        "alt": "Editorial gouache illustration of an orange traffic cone.",
+        "tags": [
+          "policy",
+          "traffic",
+          "cone"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 73,
+        "id": "lib-policy-barricade",
+        "slug": "barricade",
+        "title": "Road Barricade",
+        "category": "policy-law",
+        "prompt": "a road barricade with no text",
+        "alt": "Editorial gouache illustration of a road barricade with no text.",
+        "tags": [
+          "policy",
+          "road",
+          "barricade"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 74,
+        "id": "lib-policy-caution-tape-blank",
+        "slug": "caution-tape-blank",
+        "title": "Blank Barrier Tape",
+        "category": "policy-law",
+        "prompt": "a roll of plain barrier tape with no text",
+        "alt": "Editorial gouache illustration of a roll of plain barrier tape with no text.",
+        "tags": [
+          "policy",
+          "barrier",
+          "tape"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 75,
+        "id": "lib-policy-stop-sign-blank",
+        "slug": "stop-sign-blank",
+        "title": "Blank Octagon Sign",
+        "category": "policy-law",
+        "prompt": "a blank octagonal sign with no text",
+        "alt": "Editorial gouache illustration of a blank octagonal sign with no text.",
+        "tags": [
+          "policy",
+          "octagon",
+          "sign"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 76,
+        "id": "lib-policy-road-sign-blank",
+        "slug": "road-sign-blank",
+        "title": "Blank Road Sign",
+        "category": "policy-law",
+        "prompt": "a blank road sign on a post",
+        "alt": "Editorial gouache illustration of a blank road sign on a post.",
+        "tags": [
+          "policy",
+          "road",
+          "sign"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 77,
+        "id": "lib-policy-highway-marker-blank",
+        "slug": "highway-marker-blank",
+        "title": "Blank Highway Marker",
+        "category": "policy-law",
+        "prompt": "a blank highway marker shield with no numbers",
+        "alt": "Editorial gouache illustration of a blank highway marker shield with no numbers.",
+        "tags": [
+          "policy",
+          "highway",
+          "marker"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 78,
+        "id": "lib-policy-mile-marker-blank",
+        "slug": "mile-marker-blank",
+        "title": "Blank Mile Marker",
+        "category": "policy-law",
+        "prompt": "a blank mile marker post",
+        "alt": "Editorial gouache illustration of a blank mile marker post.",
+        "tags": [
+          "policy",
+          "mile",
+          "marker"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 79,
+        "id": "lib-policy-border-gate",
+        "slug": "border-gate",
+        "title": "Border Gate",
+        "category": "policy-law",
+        "prompt": "a border checkpoint gate with blank signs",
+        "alt": "Editorial gouache illustration of a border checkpoint gate with blank signs.",
+        "tags": [
+          "policy",
+          "border",
+          "gate"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 80,
+        "id": "lib-policy-customs-stamp",
+        "slug": "customs-stamp",
+        "title": "Inspection Stamp",
+        "category": "policy-law",
+        "prompt": "a wooden inspection stamp with a plain face",
+        "alt": "Editorial gouache illustration of a wooden inspection stamp with a plain face.",
+        "tags": [
+          "policy",
+          "inspection",
+          "stamp"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 81,
+        "id": "lib-policy-city-planning-model",
+        "slug": "city-planning-model",
+        "title": "City Planning Model",
+        "category": "policy-law",
+        "prompt": "a detailed miniature architectural model of a downtown civic plaza",
+        "alt": "Editorial gouache illustration of a detailed miniature architectural model of a downtown civic plaza.",
+        "tags": [
+          "policy",
+          "city",
+          "planning",
+          "model"
+        ]
+      },
+      {
+        "n": 82,
+        "id": "lib-policy-courthouse-iron-gate",
+        "slug": "courthouse-iron-gate",
+        "title": "Courthouse Iron Gate",
+        "category": "policy-law",
+        "prompt": "an ornate wrought-iron courthouse entrance gate between two stone pillars",
+        "alt": "Editorial gouache illustration of an ornate wrought-iron courthouse entrance gate between two stone pillars.",
+        "tags": [
+          "policy",
+          "courthouse",
+          "iron",
+          "gate"
+        ]
+      },
+      {
+        "n": 83,
+        "id": "lib-policy-courtroom-bar-rail",
+        "slug": "courtroom-bar-rail",
+        "title": "Courtroom Bar Rail",
+        "category": "policy-law",
+        "prompt": "a polished oak courtroom bar railing with a swinging gate",
+        "alt": "Editorial gouache illustration of a polished oak courtroom bar railing with a swinging gate.",
+        "tags": [
+          "policy",
+          "courtroom",
+          "bar",
+          "rail"
+        ]
+      },
+      {
+        "n": 84,
+        "id": "lib-policy-license-plate-blank",
+        "slug": "license-plate-blank",
+        "title": "Blank License Plate",
+        "category": "policy-law",
+        "prompt": "a blank license plate with no text",
+        "alt": "Editorial gouache illustration of a blank license plate with no text.",
+        "tags": [
+          "policy",
+          "license",
+          "plate"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 85,
+        "id": "lib-policy-heavy-duty-document-shredder",
+        "slug": "heavy-duty-document-shredder",
+        "title": "Heavy-Duty Document Shredder",
+        "category": "policy-law",
+        "prompt": "a heavy-duty office paper shredder with a dark green metal cabinet",
+        "alt": "Editorial gouache illustration of a heavy-duty office paper shredder with a dark green metal cabinet.",
+        "tags": [
+          "policy",
+          "heavy",
+          "duty",
+          "document",
+          "shredder"
+        ]
+      },
+      {
+        "n": 86,
+        "id": "lib-policy-diplomatic-dispatch-case",
+        "slug": "diplomatic-dispatch-case",
+        "title": "Diplomatic Dispatch Case",
+        "category": "policy-law",
+        "prompt": "a rigid silver diplomatic dispatch case with reinforced corners and side handles",
+        "alt": "Editorial gouache illustration of a rigid silver diplomatic dispatch case with reinforced corners and side handles.",
+        "tags": [
+          "policy",
+          "diplomatic",
+          "dispatch",
+          "case"
+        ]
+      },
+      {
+        "n": 87,
+        "id": "lib-policy-rubber-stamp-approved",
+        "slug": "rubber-stamp-approved",
+        "title": "Wooden Date Stamp",
+        "category": "policy-law",
+        "prompt": "a wooden stamp with a plain face",
+        "alt": "Editorial gouache illustration of a wooden stamp with a plain face.",
+        "tags": [
+          "policy",
+          "wooden",
+          "date",
+          "stamp"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 88,
+        "id": "lib-policy-ink-pad",
+        "slug": "ink-pad",
+        "title": "Ink Pad",
+        "category": "policy-law",
+        "prompt": "an ink pad",
+        "alt": "Editorial gouache illustration of an ink pad.",
+        "tags": [
+          "policy",
+          "ink",
+          "pad"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 89,
+        "id": "lib-policy-file-folder",
+        "slug": "file-folder",
+        "title": "File Folder",
+        "category": "policy-law",
+        "prompt": "a manila file folder with blank tab",
+        "alt": "Editorial gouache illustration of a manila file folder with blank tab.",
+        "tags": [
+          "policy",
+          "file",
+          "folder"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 90,
+        "id": "lib-policy-accordion-file",
+        "slug": "accordion-file",
+        "title": "Accordion File",
+        "category": "policy-law",
+        "prompt": "an accordion file folder",
+        "alt": "Editorial gouache illustration of an accordion file folder.",
+        "tags": [
+          "policy",
+          "accordion",
+          "file"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 91,
+        "id": "lib-policy-archive-box",
+        "slug": "archive-box",
+        "title": "Archive Box",
+        "category": "policy-law",
+        "prompt": "a cardboard archive box with blank label",
+        "alt": "Editorial gouache illustration of a cardboard archive box with blank label.",
+        "tags": [
+          "policy",
+          "archive",
+          "box"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 92,
+        "id": "lib-policy-bankers-box",
+        "slug": "bankers-box",
+        "title": "Records Storage Box",
+        "category": "policy-law",
+        "prompt": "a records storage box",
+        "alt": "Editorial gouache illustration of a records storage box.",
+        "tags": [
+          "policy",
+          "records",
+          "storage",
+          "box"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 93,
+        "id": "lib-policy-safe-deposit-box",
+        "slug": "safe-deposit-box",
+        "title": "Safe Deposit Box",
+        "category": "policy-law",
+        "prompt": "a safe deposit box",
+        "alt": "Editorial gouache illustration of a safe deposit box.",
+        "tags": [
+          "policy",
+          "safe",
+          "deposit",
+          "box"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 94,
+        "id": "lib-policy-combination-safe",
+        "slug": "combination-safe",
+        "title": "Combination Safe",
+        "category": "policy-law",
+        "prompt": "a combination safe",
+        "alt": "Editorial gouache illustration of a combination safe.",
+        "tags": [
+          "policy",
+          "combination",
+          "safe"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 95,
+        "id": "lib-policy-key-ring",
+        "slug": "key-ring",
+        "title": "Brass Key Ring",
+        "category": "policy-law",
+        "prompt": "a brass key ring with keys",
+        "alt": "Editorial gouache illustration of a brass key ring with keys.",
+        "tags": [
+          "policy",
+          "brass",
+          "key",
+          "ring"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 96,
+        "id": "lib-policy-skeleton-key",
+        "slug": "skeleton-key",
+        "title": "Skeleton Key",
+        "category": "policy-law",
+        "prompt": "an antique skeleton key",
+        "alt": "Editorial gouache illustration of an antique skeleton key.",
+        "tags": [
+          "policy",
+          "skeleton",
+          "key"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 97,
+        "id": "lib-policy-padlock-chain",
+        "slug": "padlock-chain",
+        "title": "Padlock and Chain",
+        "category": "policy-law",
+        "prompt": "a padlock with a chain",
+        "alt": "Editorial gouache illustration of a padlock with a chain.",
+        "tags": [
+          "policy",
+          "padlock",
+          "chain"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 98,
+        "id": "lib-policy-open-padlock",
+        "slug": "open-padlock",
+        "title": "Open Padlock",
+        "category": "policy-law",
+        "prompt": "an open padlock",
+        "alt": "Editorial gouache illustration of an open padlock.",
+        "tags": [
+          "policy",
+          "open",
+          "padlock"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 99,
+        "id": "lib-policy-deadbolt",
+        "slug": "deadbolt",
+        "title": "Door Deadbolt",
+        "category": "policy-law",
+        "prompt": "a door deadbolt lock",
+        "alt": "Editorial gouache illustration of a door deadbolt lock.",
+        "tags": [
+          "policy",
+          "door",
+          "deadbolt"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 100,
+        "id": "lib-policy-combination-lock",
+        "slug": "combination-lock",
+        "title": "Combination Padlock",
+        "category": "policy-law",
+        "prompt": "a combination padlock with blank dials",
+        "alt": "Editorial gouache illustration of a combination padlock with blank dials.",
+        "tags": [
+          "policy",
+          "combination",
+          "padlock"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 101,
+        "id": "lib-policy-lockbox",
+        "slug": "lockbox",
+        "title": "Metal Lockbox",
+        "category": "policy-law",
+        "prompt": "a metal lockbox",
+        "alt": "Editorial gouache illustration of a metal lockbox.",
+        "tags": [
+          "policy",
+          "metal",
+          "lockbox"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 102,
+        "id": "lib-policy-evidence-bag-blank",
+        "slug": "evidence-bag-blank",
+        "title": "Blank Evidence Bag",
+        "category": "policy-law",
+        "prompt": "a blank evidence bag with no text",
+        "alt": "Editorial gouache illustration of a blank evidence bag with no text.",
+        "tags": [
+          "policy",
+          "evidence",
+          "bag"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 103,
+        "id": "lib-policy-mayor-s-chain-of-office",
+        "slug": "mayor-s-chain-of-office",
+        "title": "Mayor's Chain of Office",
+        "category": "policy-law",
+        "prompt": "a plain polished brass chain of office displayed on a burgundy velvet stand",
+        "alt": "Editorial gouache illustration of a plain polished brass chain of office displayed on a burgundy velvet stand.",
+        "tags": [
+          "policy",
+          "mayor",
+          "s",
+          "chain",
+          "of",
+          "office"
+        ]
+      },
+      {
+        "n": 104,
+        "id": "lib-policy-magnifier-loupe",
+        "slug": "magnifier-loupe",
+        "title": "Handheld Magnifier",
+        "category": "policy-law",
+        "prompt": "a handheld magnifying glass",
+        "alt": "Editorial gouache illustration of a handheld magnifying glass.",
+        "tags": [
+          "policy",
+          "handheld",
+          "magnifier"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 105,
+        "id": "lib-policy-legislative-indicator-panel",
+        "slug": "legislative-indicator-panel",
+        "title": "Legislative Indicator Panel",
+        "category": "policy-law",
+        "prompt": "a mechanical voting indicator cabinet with rows of red and green circular flip panels",
+        "alt": "Editorial gouache illustration of a mechanical voting indicator cabinet with rows of red and green circular flip panels.",
+        "tags": [
+          "policy",
+          "legislative",
+          "indicator",
+          "panel"
+        ]
+      },
+      {
+        "n": 106,
+        "id": "lib-policy-fingerprint-ink",
+        "slug": "fingerprint-ink",
+        "title": "Fingerprint Ink Pad",
+        "category": "policy-law",
+        "prompt": "a fingerprint ink pad",
+        "alt": "Editorial gouache illustration of a fingerprint ink pad.",
+        "tags": [
+          "policy",
+          "fingerprint",
+          "ink",
+          "pad"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 107,
+        "id": "lib-policy-mugshot-board",
+        "slug": "mugshot-board",
+        "title": "Height Chart Board",
+        "category": "policy-law",
+        "prompt": "a blank height chart board with no numbers",
+        "alt": "Editorial gouache illustration of a blank height chart board with no numbers.",
+        "tags": [
+          "policy",
+          "height",
+          "chart",
+          "board"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 108,
+        "id": "lib-policy-court-reporter-machine",
+        "slug": "court-reporter-machine",
+        "title": "Stenotype Machine",
+        "category": "policy-law",
+        "prompt": "a stenotype machine with blank keys",
+        "alt": "Editorial gouache illustration of a stenotype machine with blank keys.",
+        "tags": [
+          "policy",
+          "stenotype",
+          "machine"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 109,
+        "id": "lib-policy-dictation-recorder",
+        "slug": "dictation-recorder",
+        "title": "Dictation Recorder",
+        "category": "policy-law",
+        "prompt": "a dictation recorder",
+        "alt": "Editorial gouache illustration of a dictation recorder.",
+        "tags": [
+          "policy",
+          "dictation",
+          "recorder"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 110,
+        "id": "lib-policy-microfilm",
+        "slug": "microfilm",
+        "title": "Microfilm Reel",
+        "category": "policy-law",
+        "prompt": "a microfilm reel",
+        "alt": "Editorial gouache illustration of a microfilm reel.",
+        "tags": [
+          "policy",
+          "microfilm",
+          "reel"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 111,
+        "id": "lib-policy-filing-tray",
+        "slug": "filing-tray",
+        "title": "Desk Filing Tray",
+        "category": "policy-law",
+        "prompt": "a desk filing tray with papers",
+        "alt": "Editorial gouache illustration of a desk filing tray with papers.",
+        "tags": [
+          "policy",
+          "desk",
+          "filing",
+          "tray"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 112,
+        "id": "lib-policy-town-square-fountain",
+        "slug": "town-square-fountain",
+        "title": "Town Square Fountain",
+        "category": "policy-law",
+        "prompt": "a tiered stone fountain from a town square",
+        "alt": "Editorial gouache illustration of a tiered stone fountain from a town square.",
+        "tags": [
+          "policy",
+          "town",
+          "square",
+          "fountain"
+        ]
+      },
+      {
+        "n": 113,
+        "id": "lib-policy-paper-clip",
+        "slug": "paper-clip",
+        "title": "Paper Clips",
+        "category": "policy-law",
+        "prompt": "a pile of paper clips",
+        "alt": "Editorial gouache illustration of a pile of paper clips.",
+        "tags": [
+          "policy",
+          "paper",
+          "clips"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 114,
+        "id": "lib-policy-binder-clip",
+        "slug": "binder-clip",
+        "title": "Binder Clips",
+        "category": "policy-law",
+        "prompt": "binder clips",
+        "alt": "Editorial gouache illustration of binder clips.",
+        "tags": [
+          "policy",
+          "binder",
+          "clips"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 115,
+        "id": "lib-policy-stapler",
+        "slug": "stapler",
+        "title": "Stapler",
+        "category": "policy-law",
+        "prompt": "a desk stapler",
+        "alt": "Editorial gouache illustration of a desk stapler.",
+        "tags": [
+          "policy",
+          "stapler"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 116,
+        "id": "lib-policy-hole-punch",
+        "slug": "hole-punch",
+        "title": "Hole Punch",
+        "category": "policy-law",
+        "prompt": "a hole punch",
+        "alt": "Editorial gouache illustration of a hole punch.",
+        "tags": [
+          "policy",
+          "hole",
+          "punch"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 117,
+        "id": "lib-policy-rubber-bands",
+        "slug": "rubber-bands",
+        "title": "Rubber Bands",
+        "category": "policy-law",
+        "prompt": "a pile of rubber bands",
+        "alt": "Editorial gouache illustration of a pile of rubber bands.",
+        "tags": [
+          "policy",
+          "rubber",
+          "bands"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 118,
+        "id": "lib-policy-antique-courthouse-elevator",
+        "slug": "antique-courthouse-elevator",
+        "title": "Antique Courthouse Elevator",
+        "category": "policy-law",
+        "prompt": "an antique brass courthouse elevator enclosure with an accordion gate",
+        "alt": "Editorial gouache illustration of an antique brass courthouse elevator enclosure with an accordion gate.",
+        "tags": [
+          "policy",
+          "antique",
+          "courthouse",
+          "elevator"
+        ]
+      },
+      {
+        "n": 119,
+        "id": "lib-policy-speaker-s-platform",
+        "slug": "speaker-s-platform",
+        "title": "Speaker's Platform",
+        "category": "policy-law",
+        "prompt": "a low raised wooden speaker's platform with side steps and a brass railing",
+        "alt": "Editorial gouache illustration of a low raised wooden speaker's platform with side steps and a brass railing.",
+        "tags": [
+          "policy",
+          "speaker",
+          "s",
+          "platform"
+        ]
+      },
+      {
+        "n": 120,
+        "id": "lib-policy-postmark",
+        "slug": "postmark",
+        "title": "Postmark Roller",
+        "category": "policy-law",
+        "prompt": "a postmark roller with no text",
+        "alt": "Editorial gouache illustration of a postmark roller with no text.",
+        "tags": [
+          "policy",
+          "postmark",
+          "roller"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 121,
+        "id": "lib-policy-mail-bag",
+        "slug": "mail-bag",
+        "title": "Mail Bag",
+        "category": "policy-law",
+        "prompt": "a canvas mail bag",
+        "alt": "Editorial gouache illustration of a canvas mail bag.",
+        "tags": [
+          "policy",
+          "mail",
+          "bag"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 122,
+        "id": "lib-policy-parcel-post",
+        "slug": "parcel-post",
+        "title": "Mail Parcel",
+        "category": "policy-law",
+        "prompt": "a wrapped mail parcel with blank label",
+        "alt": "Editorial gouache illustration of a wrapped mail parcel with blank label.",
+        "tags": [
+          "policy",
+          "mail",
+          "parcel"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 123,
+        "id": "lib-policy-letter-opener",
+        "slug": "letter-opener",
+        "title": "Letter Opener",
+        "category": "policy-law",
+        "prompt": "a brass letter opener",
+        "alt": "Editorial gouache illustration of a brass letter opener.",
+        "tags": [
+          "policy",
+          "letter",
+          "opener"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 124,
+        "id": "lib-policy-mailbox-wall",
+        "slug": "mailbox-wall",
+        "title": "Wall Mailbox",
+        "category": "policy-law",
+        "prompt": "a wall-mounted mailbox",
+        "alt": "Editorial gouache illustration of a wall-mounted mailbox.",
+        "tags": [
+          "policy",
+          "wall",
+          "mailbox"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 125,
+        "id": "lib-policy-post-office-box",
+        "slug": "post-office-box",
+        "title": "Post Office Box",
+        "category": "policy-law",
+        "prompt": "a post office box door with blank plate",
+        "alt": "Editorial gouache illustration of a post office box door with blank plate.",
+        "tags": [
+          "policy",
+          "post",
+          "office",
+          "box"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 126,
+        "id": "lib-policy-senate-desk",
+        "slug": "senate-desk",
+        "title": "Senate Desk",
+        "category": "policy-law",
+        "prompt": "a wooden senate desk with a blank nameplate",
+        "alt": "Editorial gouache illustration of a wooden senate desk with a blank nameplate.",
+        "tags": [
+          "policy",
+          "senate",
+          "desk"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 127,
+        "id": "lib-policy-nameplate-blank",
+        "slug": "nameplate-blank",
+        "title": "Blank Desk Nameplate",
+        "category": "policy-law",
+        "prompt": "a blank wooden desk nameplate",
+        "alt": "Editorial gouache illustration of a blank wooden desk nameplate.",
+        "tags": [
+          "policy",
+          "desk",
+          "nameplate"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 128,
+        "id": "lib-policy-constitution-book",
+        "slug": "constitution-book",
+        "title": "Constitution Volume",
+        "category": "policy-law",
+        "prompt": "a leather-bound constitution volume with blank cover",
+        "alt": "Editorial gouache illustration of a leather-bound constitution volume with blank cover.",
+        "tags": [
+          "policy",
+          "constitution",
+          "volume"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 129,
+        "id": "lib-policy-liberty-torch-sculpture",
+        "slug": "liberty-torch-sculpture",
+        "title": "Liberty Torch Sculpture",
+        "category": "policy-law",
+        "prompt": "a freestanding bronze torch sculpture mounted on a carved stone pedestal",
+        "alt": "Editorial gouache illustration of a freestanding bronze torch sculpture mounted on a carved stone pedestal.",
+        "tags": [
+          "policy",
+          "liberty",
+          "torch",
+          "sculpture"
+        ]
+      },
+      {
+        "n": 130,
+        "id": "lib-policy-declaration-quill",
+        "slug": "declaration-quill",
+        "title": "Parchment and Quill",
+        "category": "policy-law",
+        "prompt": "a parchment sheet with a quill and no readable text",
+        "alt": "Editorial gouache illustration of a parchment sheet with a quill and no readable text.",
+        "tags": [
+          "policy",
+          "parchment",
+          "quill"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 131,
+        "id": "lib-policy-capitol-rotunda-model",
+        "slug": "capitol-rotunda-model",
+        "title": "Capitol Rotunda Model",
+        "category": "policy-law",
+        "prompt": "a cutaway architectural model of a circular legislative rotunda with arched windows",
+        "alt": "Editorial gouache illustration of a cutaway architectural model of a circular legislative rotunda with arched windows.",
+        "tags": [
+          "policy",
+          "capitol",
+          "rotunda",
+          "model"
+        ]
+      },
+      {
+        "n": 132,
+        "id": "lib-policy-accessible-voting-station",
+        "slug": "accessible-voting-station",
+        "title": "Accessible Voting Station",
+        "category": "policy-law",
+        "prompt": "an accessible wheelchair-height voting station with a curved privacy hood",
+        "alt": "Editorial gouache illustration of an accessible wheelchair-height voting station with a curved privacy hood.",
+        "tags": [
+          "policy",
+          "accessible",
+          "voting",
+          "station"
+        ]
+      },
+      {
+        "n": 133,
+        "id": "lib-policy-courthouse-spiral-staircase",
+        "slug": "courthouse-spiral-staircase",
+        "title": "Courthouse Spiral Staircase",
+        "category": "policy-law",
+        "prompt": "a cast-iron courthouse spiral staircase with wooden treads",
+        "alt": "Editorial gouache illustration of a cast-iron courthouse spiral staircase with wooden treads.",
+        "tags": [
+          "policy",
+          "courthouse",
+          "spiral",
+          "staircase"
+        ]
+      },
+      {
+        "n": 134,
+        "id": "lib-policy-red-pencil",
+        "slug": "red-pencil",
+        "title": "Red Editing Pencil",
+        "category": "policy-law",
+        "prompt": "a red editing pencil",
+        "alt": "Editorial gouache illustration of a red editing pencil.",
+        "tags": [
+          "policy",
+          "red",
+          "editing",
+          "pencil"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 135,
+        "id": "lib-policy-blue-pencil",
+        "slug": "blue-pencil",
+        "title": "Blue Pencil",
+        "category": "policy-law",
+        "prompt": "a blue pencil",
+        "alt": "Editorial gouache illustration of a blue pencil.",
+        "tags": [
+          "policy",
+          "blue",
+          "pencil"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 136,
+        "id": "lib-policy-highlighter",
+        "slug": "highlighter",
+        "title": "Highlighter Marker",
+        "category": "policy-law",
+        "prompt": "a highlighter marker",
+        "alt": "Editorial gouache illustration of a highlighter marker.",
+        "tags": [
+          "policy",
+          "highlighter",
+          "marker"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 137,
+        "id": "lib-policy-red-tape-roll",
+        "slug": "red-tape-roll",
+        "title": "Red Tape Roll",
+        "category": "policy-law",
+        "prompt": "a roll of red tape",
+        "alt": "Editorial gouache illustration of a roll of red tape.",
+        "tags": [
+          "policy",
+          "red",
+          "tape",
+          "roll"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 138,
+        "id": "lib-policy-conference-microphone-console",
+        "slug": "conference-microphone-console",
+        "title": "Conference Microphone Console",
+        "category": "policy-law",
+        "prompt": "a tabletop conference microphone console with a short flexible neck and colored buttons",
+        "alt": "Editorial gouache illustration of a tabletop conference microphone console with a short flexible neck and colored buttons.",
+        "tags": [
+          "policy",
+          "conference",
+          "microphone",
+          "console"
+        ]
+      },
+      {
+        "n": 139,
+        "id": "lib-policy-rubber-stamp-stack",
+        "slug": "rubber-stamp-stack",
+        "title": "Stack of Stamps",
+        "category": "policy-law",
+        "prompt": "a stack of wooden rubber stamps with plain faces",
+        "alt": "Editorial gouache illustration of a stack of wooden rubber stamps with plain faces.",
+        "tags": [
+          "policy",
+          "stack",
+          "stamps"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 140,
+        "id": "lib-policy-approval-stamp-ink",
+        "slug": "approval-stamp-ink",
+        "title": "Stamp Pad and Stamp",
+        "category": "policy-law",
+        "prompt": "a stamp pad beside a wooden stamp with plain face",
+        "alt": "Editorial gouache illustration of a stamp pad beside a wooden stamp with plain face.",
+        "tags": [
+          "policy",
+          "stamp",
+          "pad"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 141,
+        "id": "lib-policy-veto-pen",
+        "slug": "veto-pen",
+        "title": "Executive Pen",
+        "category": "policy-law",
+        "prompt": "an executive pen on a desk blotter",
+        "alt": "Editorial gouache illustration of an executive pen on a desk blotter.",
+        "tags": [
+          "policy",
+          "executive",
+          "pen"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 142,
+        "id": "lib-policy-desk-blotter",
+        "slug": "desk-blotter",
+        "title": "Desk Blotter",
+        "category": "policy-law",
+        "prompt": "a leather desk blotter",
+        "alt": "Editorial gouache illustration of a leather desk blotter.",
+        "tags": [
+          "policy",
+          "desk",
+          "blotter"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 143,
+        "id": "lib-policy-executive-desk",
+        "slug": "executive-desk",
+        "title": "Executive Desk",
+        "category": "policy-law",
+        "prompt": "a wooden executive desk",
+        "alt": "Editorial gouache illustration of a wooden executive desk.",
+        "tags": [
+          "policy",
+          "executive",
+          "desk"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 144,
+        "id": "lib-policy-oval-rug",
+        "slug": "oval-rug",
+        "title": "Desk Globe",
+        "category": "policy-law",
+        "prompt": "a desk globe with no labels",
+        "alt": "Editorial gouache illustration of a desk globe with no labels.",
+        "tags": [
+          "policy",
+          "desk",
+          "globe"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 145,
+        "id": "lib-policy-desk-globe",
+        "slug": "desk-globe",
+        "title": "Library Globe",
+        "category": "policy-law",
+        "prompt": "a library globe with no labels",
+        "alt": "Editorial gouache illustration of a library globe with no labels.",
+        "tags": [
+          "policy",
+          "library",
+          "globe"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 146,
+        "id": "lib-policy-world-map-blank",
+        "slug": "world-map-blank",
+        "title": "Blank World Map",
+        "category": "policy-law",
+        "prompt": "a world map with no labels",
+        "alt": "Editorial gouache illustration of a world map with no labels.",
+        "tags": [
+          "policy",
+          "world",
+          "map"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 147,
+        "id": "lib-policy-us-map-blank",
+        "slug": "us-map-blank",
+        "title": "Blank United States Map",
+        "category": "policy-law",
+        "prompt": "a blank outline map of the United States with no labels",
+        "alt": "Editorial gouache illustration of a blank outline map of the United States with no labels.",
+        "tags": [
+          "policy",
+          "united",
+          "states",
+          "map"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 148,
+        "id": "lib-policy-california-map-blank",
+        "slug": "california-map-blank",
+        "title": "Blank California Map",
+        "category": "policy-law",
+        "prompt": "a blank outline map of California with no labels",
+        "alt": "Editorial gouache illustration of a blank outline map of California with no labels.",
+        "tags": [
+          "policy",
+          "california",
+          "map"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 149,
+        "id": "lib-policy-county-map-blank",
+        "slug": "county-map-blank",
+        "title": "Blank County Map",
+        "category": "policy-law",
+        "prompt": "a blank county map with pins and no labels",
+        "alt": "Editorial gouache illustration of a blank county map with pins and no labels.",
+        "tags": [
+          "policy",
+          "county",
+          "map"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 150,
+        "id": "lib-policy-map-pins",
+        "slug": "map-pins",
+        "title": "Map Pins",
+        "category": "policy-law",
+        "prompt": "a pile of colorful map pins",
+        "alt": "Editorial gouache illustration of a pile of colorful map pins.",
+        "tags": [
+          "policy",
+          "map",
+          "pins"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 151,
+        "id": "lib-policy-pushpin",
+        "slug": "pushpin",
+        "title": "Pushpin",
+        "category": "policy-law",
+        "prompt": "a single pushpin",
+        "alt": "Editorial gouache illustration of a single pushpin.",
+        "tags": [
+          "policy",
+          "pushpin"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 152,
+        "id": "lib-policy-bulletin-board",
+        "slug": "bulletin-board",
+        "title": "Bulletin Board",
+        "category": "policy-law",
+        "prompt": "a cork bulletin board with blank notes",
+        "alt": "Editorial gouache illustration of a cork bulletin board with blank notes.",
+        "tags": [
+          "policy",
+          "bulletin",
+          "board"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 153,
+        "id": "lib-policy-corkboard-notes",
+        "slug": "corkboard-notes",
+        "title": "Corkboard with Notes",
+        "category": "policy-law",
+        "prompt": "a corkboard with blank pinned notes",
+        "alt": "Editorial gouache illustration of a corkboard with blank pinned notes.",
+        "tags": [
+          "policy",
+          "corkboard",
+          "notes"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 154,
+        "id": "lib-policy-whiteboard-blank",
+        "slug": "whiteboard-blank",
+        "title": "Blank Whiteboard",
+        "category": "policy-law",
+        "prompt": "a blank whiteboard",
+        "alt": "Editorial gouache illustration of a blank whiteboard.",
+        "tags": [
+          "policy",
+          "whiteboard"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 155,
+        "id": "lib-policy-chalkboard-blank",
+        "slug": "chalkboard-blank",
+        "title": "Blank Chalkboard",
+        "category": "policy-law",
+        "prompt": "a blank chalkboard with chalk",
+        "alt": "Editorial gouache illustration of a blank chalkboard with chalk.",
+        "tags": [
+          "policy",
+          "chalkboard"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 156,
+        "id": "lib-policy-easel-blank",
+        "slug": "easel-blank",
+        "title": "Blank Presentation Easel",
+        "category": "policy-law",
+        "prompt": "a blank presentation easel",
+        "alt": "Editorial gouache illustration of a blank presentation easel.",
+        "tags": [
+          "policy",
+          "presentation",
+          "easel"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 157,
+        "id": "lib-policy-podium-microphone",
+        "slug": "podium-microphone",
+        "title": "Podium with Microphone",
+        "category": "policy-law",
+        "prompt": "a podium with a microphone",
+        "alt": "Editorial gouache illustration of a podium with a microphone.",
+        "tags": [
+          "policy",
+          "podium",
+          "microphone"
+        ],
+        "pilot": false
+      },
+      {
         "n": 158,
+        "id": "lib-policy-lectern",
+        "slug": "lectern",
+        "title": "Wooden Lectern",
+        "category": "policy-law",
+        "prompt": "a wooden lectern",
+        "alt": "Editorial gouache illustration of a wooden lectern.",
+        "tags": [
+          "policy",
+          "wooden",
+          "lectern"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 159,
         "id": "lib-policy-press-camera",
         "slug": "press-camera",
         "title": "Press Camera",
@@ -9317,7 +9334,7 @@
         "pilot": false
       },
       {
-        "n": 159,
+        "n": 160,
         "id": "lib-policy-news-camera",
         "slug": "news-camera",
         "title": "Television News Camera",
@@ -9333,7 +9350,7 @@
         "pilot": false
       },
       {
-        "n": 160,
+        "n": 161,
         "id": "lib-policy-satellite-truck",
         "slug": "satellite-truck",
         "title": "News Van",
@@ -9348,7 +9365,7 @@
         "pilot": false
       },
       {
-        "n": 161,
+        "n": 162,
         "id": "lib-policy-newspaper-stack",
         "slug": "newspaper-stack",
         "title": "Stack of Newspapers",
@@ -9363,7 +9380,7 @@
         "pilot": false
       },
       {
-        "n": 162,
+        "n": 163,
         "id": "lib-policy-newspaper-box",
         "slug": "newspaper-box",
         "title": "Newspaper Box",
@@ -9378,7 +9395,7 @@
         "pilot": false
       },
       {
-        "n": 163,
+        "n": 164,
         "id": "lib-policy-printing-press",
         "slug": "printing-press",
         "title": "Printing Press",
@@ -9393,7 +9410,7 @@
         "pilot": false
       },
       {
-        "n": 164,
+        "n": 165,
         "id": "lib-policy-type-tray",
         "slug": "type-tray",
         "title": "Printer's Type Tray",
@@ -9410,7 +9427,7 @@
         "pilot": false
       },
       {
-        "n": 165,
+        "n": 166,
         "id": "lib-policy-megaphone-rally",
         "slug": "megaphone-rally",
         "title": "Rally Megaphone",
@@ -9425,7 +9442,7 @@
         "pilot": false
       },
       {
-        "n": 166,
+        "n": 167,
         "id": "lib-policy-protest-sign-blank",
         "slug": "protest-sign-blank",
         "title": "Blank Protest Sign",
@@ -9440,7 +9457,7 @@
         "pilot": false
       },
       {
-        "n": 167,
+        "n": 168,
         "id": "lib-policy-picket-sign-blank",
         "slug": "picket-sign-blank",
         "title": "Blank Picket Sign",
@@ -9455,7 +9472,7 @@
         "pilot": false
       },
       {
-        "n": 168,
+        "n": 169,
         "id": "lib-policy-banner-blank",
         "slug": "banner-blank",
         "title": "Blank Banner",
@@ -9469,7 +9486,7 @@
         "pilot": false
       },
       {
-        "n": 169,
+        "n": 170,
         "id": "lib-policy-rally-flag-blank",
         "slug": "rally-flag-blank",
         "title": "Blank Rally Flag",
@@ -9484,7 +9501,7 @@
         "pilot": false
       },
       {
-        "n": 170,
+        "n": 171,
         "id": "lib-policy-march-drum",
         "slug": "march-drum",
         "title": "Rally Drum",
@@ -9499,22 +9516,22 @@
         "pilot": false
       },
       {
-        "n": 171,
-        "id": "lib-policy-petition-clipboard-pen",
-        "slug": "petition-clipboard-pen",
-        "title": "Clipboard and Pen",
+        "n": 172,
+        "id": "lib-policy-courthouse-coat-rack",
+        "slug": "courthouse-coat-rack",
+        "title": "Courthouse Coat Rack",
         "category": "policy-law",
-        "prompt": "a clipboard with blank paper and a pen",
-        "alt": "Editorial gouache illustration of a clipboard with blank paper and a pen.",
+        "prompt": "a tall turned-wood courthouse coat rack with curved brass hooks",
+        "alt": "Editorial gouache illustration of a tall turned-wood courthouse coat rack with curved brass hooks.",
         "tags": [
           "policy",
-          "clipboard",
-          "pen"
-        ],
-        "pilot": false
+          "courthouse",
+          "coat",
+          "rack"
+        ]
       },
       {
-        "n": 172,
+        "n": 173,
         "id": "lib-policy-town-hall",
         "slug": "town-hall",
         "title": "Town Hall Building",
@@ -9530,7 +9547,7 @@
         "pilot": false
       },
       {
-        "n": 173,
+        "n": 174,
         "id": "lib-policy-council-chamber",
         "slug": "council-chamber",
         "title": "Council Chamber",
@@ -9545,7 +9562,7 @@
         "pilot": false
       },
       {
-        "n": 174,
+        "n": 175,
         "id": "lib-policy-meeting-table",
         "slug": "meeting-table",
         "title": "Meeting Table",
@@ -9560,7 +9577,7 @@
         "pilot": false
       },
       {
-        "n": 175,
+        "n": 176,
         "id": "lib-policy-conference-table",
         "slug": "conference-table",
         "title": "Conference Table",
@@ -9575,7 +9592,7 @@
         "pilot": false
       },
       {
-        "n": 176,
+        "n": 177,
         "id": "lib-policy-boardroom-chair",
         "slug": "boardroom-chair",
         "title": "Boardroom Chair",
@@ -9590,37 +9607,37 @@
         "pilot": false
       },
       {
-        "n": 177,
-        "id": "lib-policy-handshake",
-        "slug": "handshake",
-        "title": "Signed Agreement",
-        "category": "policy-law",
-        "prompt": "a signed agreement with a pen, no readable text",
-        "alt": "Editorial gouache illustration of a signed agreement with a pen, no readable text.",
-        "tags": [
-          "policy",
-          "signed",
-          "agreement"
-        ],
-        "pilot": false
-      },
-      {
         "n": 178,
-        "id": "lib-policy-contract",
-        "slug": "contract",
-        "title": "Contract Document",
+        "id": "lib-policy-public-gallery-armchair",
+        "slug": "public-gallery-armchair",
+        "title": "Public Gallery Armchair",
         "category": "policy-law",
-        "prompt": "a contract document with a pen and no readable text",
-        "alt": "Editorial gouache illustration of a contract document with a pen and no readable text.",
+        "prompt": "a burgundy leather courtroom armchair with brass nailhead trim",
+        "alt": "Editorial gouache illustration of a burgundy leather courtroom armchair with brass nailhead trim.",
         "tags": [
           "policy",
-          "contract",
-          "document"
-        ],
-        "pilot": false
+          "public",
+          "gallery",
+          "armchair"
+        ]
       },
       {
         "n": 179,
+        "id": "lib-policy-election-ballot-carrier",
+        "slug": "election-ballot-carrier",
+        "title": "Election Ballot Carrier",
+        "category": "policy-law",
+        "prompt": "a wheeled gray ballot transport carrier with a rigid handle and metal seals",
+        "alt": "Editorial gouache illustration of a wheeled gray ballot transport carrier with a rigid handle and metal seals.",
+        "tags": [
+          "policy",
+          "election",
+          "ballot",
+          "carrier"
+        ]
+      },
+      {
+        "n": 180,
         "id": "lib-policy-signature-line",
         "slug": "signature-line",
         "title": "Signature Pen",
@@ -9635,7 +9652,7 @@
         "pilot": false
       },
       {
-        "n": 180,
+        "n": 181,
         "id": "lib-policy-notary-stamp",
         "slug": "notary-stamp",
         "title": "Notary Stamp",
@@ -9650,7 +9667,7 @@
         "pilot": false
       },
       {
-        "n": 181,
+        "n": 182,
         "id": "lib-policy-notary-journal",
         "slug": "notary-journal",
         "title": "Notary Journal",
@@ -9665,7 +9682,7 @@
         "pilot": false
       },
       {
-        "n": 182,
+        "n": 183,
         "id": "lib-policy-witness-signature",
         "slug": "witness-signature",
         "title": "Witness Seal",
@@ -9680,7 +9697,7 @@
         "pilot": false
       },
       {
-        "n": 183,
+        "n": 184,
         "id": "lib-policy-embosser",
         "slug": "embosser",
         "title": "Handheld Embosser",
@@ -9695,37 +9712,39 @@
         "pilot": false
       },
       {
-        "n": 184,
-        "id": "lib-policy-certificate-frame",
-        "slug": "certificate-frame",
-        "title": "Framed Certificate",
-        "category": "policy-law",
-        "prompt": "a framed certificate with blank center",
-        "alt": "Editorial gouache illustration of a framed certificate with blank center.",
-        "tags": [
-          "policy",
-          "framed",
-          "certificate"
-        ],
-        "pilot": false
-      },
-      {
         "n": 185,
-        "id": "lib-policy-diploma-scroll",
-        "slug": "diploma-scroll",
-        "title": "Diploma Scroll",
+        "id": "lib-policy-solar-civic-street-lamp",
+        "slug": "solar-civic-street-lamp",
+        "title": "Solar Civic Street Lamp",
         "category": "policy-law",
-        "prompt": "a diploma scroll tied with ribbon, no text",
-        "alt": "Editorial gouache illustration of a diploma scroll tied with ribbon, no text.",
+        "prompt": "a vintage green cast-iron civic street lamp with a small solar panel",
+        "alt": "Editorial gouache illustration of a vintage green cast-iron civic street lamp with a small solar panel.",
         "tags": [
           "policy",
-          "diploma",
-          "scroll"
-        ],
-        "pilot": false
+          "solar",
+          "civic",
+          "street",
+          "lamp"
+        ]
       },
       {
         "n": 186,
+        "id": "lib-policy-public-defender-s-desk",
+        "slug": "public-defender-s-desk",
+        "title": "Public Defender's Desk",
+        "category": "policy-law",
+        "prompt": "a worn green-topped wooden desk with a single side cabinet and swivel chair",
+        "alt": "Editorial gouache illustration of a worn green-topped wooden desk with a single side cabinet and swivel chair.",
+        "tags": [
+          "policy",
+          "public",
+          "defender",
+          "s",
+          "desk"
+        ]
+      },
+      {
+        "n": 187,
         "id": "lib-policy-award-plaque-blank",
         "slug": "award-plaque-blank",
         "title": "Blank Award Plaque",
@@ -9740,7 +9759,7 @@
         "pilot": false
       },
       {
-        "n": 187,
+        "n": 188,
         "id": "lib-policy-trophy-blank",
         "slug": "trophy-blank",
         "title": "Blank Trophy",
@@ -9754,7 +9773,7 @@
         "pilot": false
       },
       {
-        "n": 188,
+        "n": 189,
         "id": "lib-policy-medal-blank",
         "slug": "medal-blank",
         "title": "Blank Medal",
@@ -9768,7 +9787,7 @@
         "pilot": false
       },
       {
-        "n": 189,
+        "n": 190,
         "id": "lib-policy-ribbon-award-blank",
         "slug": "ribbon-award-blank",
         "title": "Blank Prize Ribbon",
@@ -9783,7 +9802,7 @@
         "pilot": false
       },
       {
-        "n": 190,
+        "n": 191,
         "id": "lib-policy-laurel-wreath",
         "slug": "laurel-wreath",
         "title": "Laurel Wreath",
@@ -9798,7 +9817,7 @@
         "pilot": false
       },
       {
-        "n": 191,
+        "n": 192,
         "id": "lib-policy-dove",
         "slug": "dove",
         "title": "Peace Dove",
@@ -9813,7 +9832,7 @@
         "pilot": false
       },
       {
-        "n": 192,
+        "n": 193,
         "id": "lib-policy-scales-coins",
         "slug": "scales-coins",
         "title": "Scales and Coins",
@@ -9828,22 +9847,22 @@
         "pilot": false
       },
       {
-        "n": 193,
-        "id": "lib-policy-tax-form-blank",
-        "slug": "tax-form-blank",
-        "title": "Blank Tax Form",
+        "n": 194,
+        "id": "lib-policy-courthouse-lantern-post",
+        "slug": "courthouse-lantern-post",
+        "title": "Courthouse Lantern Post",
         "category": "policy-law",
-        "prompt": "a blank tax form with boxes and no text",
-        "alt": "Editorial gouache illustration of a blank tax form with boxes and no text.",
+        "prompt": "a pair of black metal lanterns mounted on a stone courthouse pillar",
+        "alt": "Editorial gouache illustration of a pair of black metal lanterns mounted on a stone courthouse pillar.",
         "tags": [
           "policy",
-          "tax",
-          "form"
-        ],
-        "pilot": false
+          "courthouse",
+          "lantern",
+          "post"
+        ]
       },
       {
-        "n": 194,
+        "n": 195,
         "id": "lib-policy-tax-calculator",
         "slug": "tax-calculator",
         "title": "Tax Calculator",
@@ -9858,7 +9877,7 @@
         "pilot": false
       },
       {
-        "n": 195,
+        "n": 196,
         "id": "lib-policy-coin-purse",
         "slug": "coin-purse",
         "title": "Coin Purse",
@@ -9873,7 +9892,7 @@
         "pilot": false
       },
       {
-        "n": 196,
+        "n": 197,
         "id": "lib-policy-money-bag",
         "slug": "money-bag",
         "title": "Money Bag",
@@ -9888,7 +9907,7 @@
         "pilot": false
       },
       {
-        "n": 197,
+        "n": 198,
         "id": "lib-policy-cash-stack",
         "slug": "cash-stack",
         "title": "Stack of Cash",
@@ -9903,35 +9922,37 @@
         "pilot": false
       },
       {
-        "n": 198,
-        "id": "lib-policy-banknote-blank",
-        "slug": "banknote-blank",
-        "title": "Blank Banknote",
-        "category": "policy-law",
-        "prompt": "a blank banknote with no text",
-        "alt": "Editorial gouache illustration of a blank banknote with no text.",
-        "tags": [
-          "policy",
-          "banknote"
-        ],
-        "pilot": false
-      },
-      {
         "n": 199,
-        "id": "lib-policy-check-blank",
-        "slug": "check-blank",
-        "title": "Blank Check",
+        "id": "lib-policy-hanging-chamber-curtains",
+        "slug": "hanging-chamber-curtains",
+        "title": "Hanging Chamber Curtains",
         "category": "policy-law",
-        "prompt": "a blank check with no text",
-        "alt": "Editorial gouache illustration of a blank check with no text.",
+        "prompt": "a pair of heavy burgundy legislative chamber curtains tied back with gold cords",
+        "alt": "Editorial gouache illustration of a pair of heavy burgundy legislative chamber curtains tied back with gold cords.",
         "tags": [
           "policy",
-          "check"
-        ],
-        "pilot": false
+          "hanging",
+          "chamber",
+          "curtains"
+        ]
       },
       {
         "n": 200,
+        "id": "lib-policy-brass-court-telescope",
+        "slug": "brass-court-telescope",
+        "title": "Brass Court Telescope",
+        "category": "policy-law",
+        "prompt": "a brass telescope mounted on a wooden tripod",
+        "alt": "Editorial gouache illustration of a brass telescope mounted on a wooden tripod.",
+        "tags": [
+          "policy",
+          "brass",
+          "court",
+          "telescope"
+        ]
+      },
+      {
+        "n": 201,
         "id": "lib-policy-ledger-book",
         "slug": "ledger-book",
         "title": "Open Ledger Book",
@@ -9947,7 +9968,7 @@
         "pilot": false
       },
       {
-        "n": 201,
+        "n": 202,
         "id": "lib-policy-abacus",
         "slug": "abacus",
         "title": "Abacus",
@@ -9961,7 +9982,7 @@
         "pilot": false
       },
       {
-        "n": 202,
+        "n": 203,
         "id": "lib-policy-adding-machine",
         "slug": "adding-machine",
         "title": "Adding Machine",
@@ -9976,7 +9997,7 @@
         "pilot": false
       },
       {
-        "n": 203,
+        "n": 204,
         "id": "lib-policy-receipt-spike",
         "slug": "receipt-spike",
         "title": "Receipt Spike",
@@ -9991,7 +10012,7 @@
         "pilot": false
       },
       {
-        "n": 204,
+        "n": 205,
         "id": "lib-policy-budget-binder",
         "slug": "budget-binder",
         "title": "Budget Binder",
@@ -10006,7 +10027,7 @@
         "pilot": false
       },
       {
-        "n": 205,
+        "n": 206,
         "id": "lib-policy-pocket-watch",
         "slug": "pocket-watch",
         "title": "Pocket Watch",
@@ -10021,7 +10042,7 @@
         "pilot": false
       },
       {
-        "n": 206,
+        "n": 207,
         "id": "lib-policy-alarm-clock",
         "slug": "alarm-clock",
         "title": "Alarm Clock",
@@ -10036,7 +10057,7 @@
         "pilot": false
       },
       {
-        "n": 207,
+        "n": 208,
         "id": "lib-policy-wall-calendar-blank",
         "slug": "wall-calendar-blank",
         "title": "Blank Wall Calendar",
@@ -10051,7 +10072,7 @@
         "pilot": false
       },
       {
-        "n": 208,
+        "n": 209,
         "id": "lib-policy-desk-calendar-blank",
         "slug": "desk-calendar-blank",
         "title": "Blank Desk Calendar",
@@ -10066,7 +10087,7 @@
         "pilot": false
       },
       {
-        "n": 209,
+        "n": 210,
         "id": "lib-policy-stopwatch",
         "slug": "stopwatch",
         "title": "Sand Timer",
@@ -10081,7 +10102,7 @@
         "pilot": false
       },
       {
-        "n": 210,
+        "n": 211,
         "id": "lib-policy-gavel-auction",
         "slug": "gavel-auction",
         "title": "Auction Block",
@@ -10096,7 +10117,7 @@
         "pilot": false
       },
       {
-        "n": 211,
+        "n": 212,
         "id": "lib-policy-court-seal-blank",
         "slug": "court-seal-blank",
         "title": "Blank Court Seal",
@@ -10111,7 +10132,7 @@
         "pilot": false
       },
       {
-        "n": 212,
+        "n": 213,
         "id": "lib-policy-government-building",
         "slug": "government-building",
         "title": "Government Building",
@@ -10126,7 +10147,7 @@
         "pilot": false
       },
       {
-        "n": 213,
+        "n": 214,
         "id": "lib-policy-statehouse-dome",
         "slug": "statehouse-dome",
         "title": "Statehouse",
@@ -10140,7 +10161,7 @@
         "pilot": false
       },
       {
-        "n": 214,
+        "n": 215,
         "id": "lib-policy-city-council-gavel",
         "slug": "city-council-gavel",
         "title": "Council Gavel",
@@ -10155,7 +10176,7 @@
         "pilot": false
       },
       {
-        "n": 215,
+        "n": 216,
         "id": "lib-policy-public-comment-mic",
         "slug": "public-comment-mic",
         "title": "Public Comment Microphone",
@@ -10171,37 +10192,37 @@
         "pilot": false
       },
       {
-        "n": 216,
-        "id": "lib-policy-hearing-notice-blank",
-        "slug": "hearing-notice-blank",
-        "title": "Blank Hearing Notice",
-        "category": "policy-law",
-        "prompt": "a blank hearing notice pinned to a board",
-        "alt": "Editorial gouache illustration of a blank hearing notice pinned to a board.",
-        "tags": [
-          "policy",
-          "hearing",
-          "notice"
-        ],
-        "pilot": false
-      },
-      {
         "n": 217,
-        "id": "lib-policy-agenda-blank",
-        "slug": "agenda-blank",
-        "title": "Blank Meeting Agenda",
+        "id": "lib-policy-civic-ribbon-cutting-scissors",
+        "slug": "civic-ribbon-cutting-scissors",
+        "title": "Civic Ribbon Cutting Scissors",
         "category": "policy-law",
-        "prompt": "a blank meeting agenda sheet",
-        "alt": "Editorial gouache illustration of a blank meeting agenda sheet.",
+        "prompt": "a pair of oversized ceremonial scissors beside a loop of red ribbon",
+        "alt": "Editorial gouache illustration of a pair of oversized ceremonial scissors beside a loop of red ribbon.",
         "tags": [
           "policy",
-          "meeting",
-          "agenda"
-        ],
-        "pilot": false
+          "civic",
+          "ribbon",
+          "cutting",
+          "scissors"
+        ]
       },
       {
         "n": 218,
+        "id": "lib-policy-wooden-soapbox",
+        "slug": "wooden-soapbox",
+        "title": "Wooden Soapbox",
+        "category": "policy-law",
+        "prompt": "a weathered wooden speaker's soapbox with metal corner brackets",
+        "alt": "Editorial gouache illustration of a weathered wooden speaker's soapbox with metal corner brackets.",
+        "tags": [
+          "policy",
+          "wooden",
+          "soapbox"
+        ]
+      },
+      {
+        "n": 219,
         "id": "lib-policy-minutes-book",
         "slug": "minutes-book",
         "title": "Meeting Minutes Book",
@@ -10217,23 +10238,22 @@
         "pilot": false
       },
       {
-        "n": 219,
-        "id": "lib-policy-roll-call-sheet-blank",
-        "slug": "roll-call-sheet-blank",
-        "title": "Blank Roll Call Sheet",
+        "n": 220,
+        "id": "lib-policy-courthouse-umbrella-stand",
+        "slug": "courthouse-umbrella-stand",
+        "title": "Courthouse Umbrella Stand",
         "category": "policy-law",
-        "prompt": "a blank roll call sheet",
-        "alt": "Editorial gouache illustration of a blank roll call sheet.",
+        "prompt": "a hammered brass courthouse umbrella stand holding two closed black umbrellas",
+        "alt": "Editorial gouache illustration of a hammered brass courthouse umbrella stand holding two closed black umbrellas.",
         "tags": [
           "policy",
-          "roll",
-          "call",
-          "sheet"
-        ],
-        "pilot": false
+          "courthouse",
+          "umbrella",
+          "stand"
+        ]
       },
       {
-        "n": 220,
+        "n": 221,
         "id": "lib-policy-voting-machine",
         "slug": "voting-machine",
         "title": "Voting Machine",
@@ -10248,7 +10268,7 @@
         "pilot": false
       },
       {
-        "n": 221,
+        "n": 222,
         "id": "lib-policy-lever-voting-machine",
         "slug": "lever-voting-machine",
         "title": "Lever Voting Machine",
@@ -10264,22 +10284,23 @@
         "pilot": false
       },
       {
-        "n": 222,
-        "id": "lib-policy-punch-card-ballot",
-        "slug": "punch-card-ballot",
-        "title": "Punch Card",
+        "n": 223,
+        "id": "lib-policy-legislative-desk-microphone-set",
+        "slug": "legislative-desk-microphone-set",
+        "title": "Legislative Desk Microphone Set",
         "category": "policy-law",
-        "prompt": "a blank punch card",
-        "alt": "Editorial gouache illustration of a blank punch card.",
+        "prompt": "a walnut desk unit with a recessed microphone and two brass control switches",
+        "alt": "Editorial gouache illustration of a walnut desk unit with a recessed microphone and two brass control switches.",
         "tags": [
           "policy",
-          "punch",
-          "card"
-        ],
-        "pilot": false
+          "legislative",
+          "desk",
+          "microphone",
+          "set"
+        ]
       },
       {
-        "n": 223,
+        "n": 224,
         "id": "lib-policy-optical-scan-ballot",
         "slug": "optical-scan-ballot",
         "title": "Ballot Scanner",
@@ -10290,22 +10311,6 @@
           "policy",
           "ballot",
           "scanner"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 224,
-        "id": "lib-policy-drop-box",
-        "slug": "drop-box",
-        "title": "Ballot Drop Box",
-        "category": "policy-law",
-        "prompt": "a ballot drop box with blank panels",
-        "alt": "Editorial gouache illustration of a ballot drop box with blank panels.",
-        "tags": [
-          "policy",
-          "ballot",
-          "drop",
-          "box"
         ],
         "pilot": false
       }
@@ -27297,6 +27302,236 @@
       "oldId": "lib-pop-concert-poster-blank",
       "newId": "lib-pop-guitar-amp-stack",
       "reason": "Blank Concert Poster came out as a plain rectangle"
+    },
+    {
+      "oldId": "lib-policy-hearing-transcript-blank",
+      "newId": "lib-policy-civic-auctioneer-s-stand",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-fiscal-analysis-blank",
+      "newId": "lib-policy-judge-s-black-robe",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-ballot-measure-blank",
+      "newId": "lib-policy-courthouse-corinthian-column",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-voter-guide-blank",
+      "newId": "lib-policy-velvet-rope-stanchions",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-initiative-petition-blank",
+      "newId": "lib-policy-civic-ceremonial-mace",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-public-notice-blank",
+      "newId": "lib-policy-ballot-security-tote",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-comment-letter-blank",
+      "newId": "lib-policy-interpretation-headsets",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-rulemaking-binder-blank",
+      "newId": "lib-policy-courthouse-chandelier",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-compliance-checklist-blank",
+      "newId": "lib-policy-civic-bronze-bell",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-audit-report-blank",
+      "newId": "lib-policy-polling-station-canopy",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-inspection-report-blank",
+      "newId": "lib-policy-legislative-chamber-dais",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-violation-notice-blank",
+      "newId": "lib-policy-public-address-loudspeakers",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-citation-blank",
+      "newId": "lib-policy-courthouse-water-pitcher",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-fine-notice-blank",
+      "newId": "lib-policy-mobile-archive-shelves",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-official-letter",
+      "newId": "lib-policy-wooden-card-catalog",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-petition-scroll",
+      "newId": "lib-policy-jury-assembly-bench",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-clipboard-petition",
+      "newId": "lib-policy-diplomatic-armchairs",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-ballot-envelope",
+      "newId": "lib-policy-brick-county-courthouse",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-passport-blank",
+      "newId": "lib-policy-city-planning-model",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-id-card-blank",
+      "newId": "lib-policy-courthouse-iron-gate",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-drivers-license-blank",
+      "newId": "lib-policy-courtroom-bar-rail",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-permit-form-blank",
+      "newId": "lib-policy-heavy-duty-document-shredder",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-application-form",
+      "newId": "lib-policy-diplomatic-dispatch-case",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-evidence-tag-blank",
+      "newId": "lib-policy-mayor-s-chain-of-office",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-fingerprint-card-blank",
+      "newId": "lib-policy-legislative-indicator-panel",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-paper-stack",
+      "newId": "lib-policy-town-square-fountain",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-envelope-stack",
+      "newId": "lib-policy-antique-courthouse-elevator",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-postage-stamp-blank",
+      "newId": "lib-policy-speaker-s-platform",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-bill-of-rights-scroll",
+      "newId": "lib-policy-liberty-torch-sculpture",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-treaty-document",
+      "newId": "lib-policy-capitol-rotunda-model",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-law-scroll-ribbon",
+      "newId": "lib-policy-accessible-voting-station",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-amendment-page",
+      "newId": "lib-policy-courthouse-spiral-staircase",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-bureaucracy-stack",
+      "newId": "lib-policy-conference-microphone-console",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-petition-clipboard-pen",
+      "newId": "lib-policy-courthouse-coat-rack",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-handshake",
+      "newId": "lib-policy-public-gallery-armchair",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-contract",
+      "newId": "lib-policy-election-ballot-carrier",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-certificate-frame",
+      "newId": "lib-policy-solar-civic-street-lamp",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-diploma-scroll",
+      "newId": "lib-policy-public-defender-s-desk",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-tax-form-blank",
+      "newId": "lib-policy-courthouse-lantern-post",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-banknote-blank",
+      "newId": "lib-policy-hanging-chamber-curtains",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-check-blank",
+      "newId": "lib-policy-brass-court-telescope",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-hearing-notice-blank",
+      "newId": "lib-policy-civic-ribbon-cutting-scissors",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-agenda-blank",
+      "newId": "lib-policy-wooden-soapbox",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-roll-call-sheet-blank",
+      "newId": "lib-policy-courthouse-umbrella-stand",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-punch-card-ballot",
+      "newId": "lib-policy-legislative-desk-microphone-set",
+      "reason": "Replaced remaining blank document subject with a varied civic object"
+    },
+    {
+      "oldId": "lib-policy-gavel-block",
+      "newId": "lib-policy-ebony-gavel-stand",
+      "reason": "Existing Walnut Judge's Gavel already shows a gavel resting on a sound block"
     }
   ]
 }

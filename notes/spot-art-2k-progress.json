@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 401,
+  "libraryCount": 417,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done.",
-  "imageLimit": "This run stopped after 24 generateImage calls. The next call failed with: NotRunError: This run has reached its limit of 24 generateImage calls.",
+  "imageLimit": "Batch 3 is in progress; each run is limited to 24 image-generation calls.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -27,11 +27,13 @@
         "lib-socal-beach-cruiser-helmet",
         "lib-socal-longboard-deck",
         "lib-socal-roller-skates",
-        "lib-socal-canoe-paddle"
+        "lib-socal-canoe-paddle",
+        "lib-socal-surf-wax-comb",
+        "lib-socal-kayak"
       ],
-      "doneCount": 19,
-      "nextIndex": 19,
-      "nextId": "lib-socal-surf-wax-comb"
+      "doneCount": 21,
+      "nextIndex": 20,
+      "nextId": "lib-socal-wetsuit-hanging"
     },
     "grow-cultivation": {
       "done": [
@@ -80,11 +82,14 @@
         "lib-policy-expungement-folder-blank",
         "lib-policy-legislative-bill-blank",
         "lib-policy-amendment-draft-blank",
-        "lib-policy-committee-report-blank"
+        "lib-policy-committee-report-blank",
+        "lib-policy-judge-bench",
+        "lib-policy-file-cabinet",
+        "lib-policy-ebony-gavel-stand"
       ],
-      "doneCount": 18,
-      "nextIndex": 19,
-      "nextId": "lib-policy-hearing-transcript-blank"
+      "doneCount": 21,
+      "nextIndex": 20,
+      "nextId": "lib-policy-hearing-microphone"
     },
     "science-lab": {
       "done": [
@@ -104,11 +109,15 @@
         "lib-science-lab-cart",
         "lib-science-reagent-shelf",
         "lib-science-chemical-cabinet",
-        "lib-science-orbital-shaker"
+        "lib-science-orbital-shaker",
+        "lib-science-homogenizer",
+        "lib-science-sieve-stack",
+        "lib-science-round-bottom-flask",
+        "lib-science-florence-flask"
       ],
-      "doneCount": 17,
-      "nextIndex": 18,
-      "nextId": "lib-science-homogenizer"
+      "doneCount": 21,
+      "nextIndex": 22,
+      "nextId": "lib-science-buchner-flask"
     },
     "business-retail": {
       "done": [
@@ -129,11 +138,15 @@
         "lib-business-forklift",
         "lib-business-hand-truck",
         "lib-business-dolly-cart",
-        "lib-business-stockroom-cart"
+        "lib-business-stockroom-cart",
+        "lib-business-inventory-shelf",
+        "lib-business-stock-bin",
+        "lib-business-parts-bin",
+        "lib-business-storage-rack"
       ],
-      "doneCount": 18,
-      "nextIndex": 19,
-      "nextId": "lib-business-inventory-shelf"
+      "doneCount": 22,
+      "nextIndex": 23,
+      "nextId": "lib-business-locker"
     },
     "munchies-food": {
       "done": [
@@ -154,11 +167,14 @@
         "lib-munchies-cheese-wedge",
         "lib-munchies-jam-jar",
         "lib-munchies-peanut-butter-jar",
-        "lib-munchies-olives-bowl"
+        "lib-munchies-olives-bowl",
+        "lib-munchies-syrup-bottle",
+        "lib-munchies-ketchup-bottle",
+        "lib-munchies-mustard-bottle"
       ],
-      "doneCount": 18,
-      "nextIndex": 18,
-      "nextId": "lib-munchies-syrup-bottle"
+      "doneCount": 21,
+      "nextIndex": 21,
+      "nextId": "lib-munchies-hot-sauce-bottle"
     },
     "pop-culture-gaming": {
       "done": [
@@ -209,14 +225,14 @@
       "nextId": "lib-gear-glass-pipe-uv"
     }
   },
-  "doneTotal": 145,
+  "doneTotal": 161,
   "nextRoundRobin": [
-    "lib-socal-surf-wax-comb",
+    "lib-socal-wetsuit-hanging",
     "lib-grow-light-timer",
-    "lib-policy-hearing-transcript-blank",
-    "lib-science-homogenizer",
-    "lib-business-inventory-shelf",
-    "lib-munchies-syrup-bottle",
+    "lib-policy-hearing-microphone",
+    "lib-science-buchner-flask",
+    "lib-business-locker",
+    "lib-munchies-hot-sauce-bottle",
     "lib-pop-bowling-pins",
     "lib-gear-glass-pipe-uv"
   ]
