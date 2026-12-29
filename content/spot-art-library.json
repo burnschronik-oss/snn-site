@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 694,
+  "count": 710,
   "categories": {
-    "socal-culture": 87,
-    "grow-cultivation": 87,
-    "policy-law": 87,
-    "science-lab": 87,
-    "business-retail": 86,
-    "munchies-food": 87,
-    "pop-culture-gaming": 87,
-    "gear-accessories": 86
+    "socal-culture": 89,
+    "grow-cultivation": 89,
+    "policy-law": 89,
+    "science-lab": 89,
+    "business-retail": 88,
+    "munchies-food": 89,
+    "pop-culture-gaming": 89,
+    "gear-accessories": 88
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -10831,6 +10831,247 @@
         "socal",
         "desert",
         "tortoise"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-beneficial-insect-house",
+      "slug": "beneficial-insect-house",
+      "category": "grow-cultivation",
+      "title": "Insect Hotel",
+      "alt": "Editorial gouache illustration of a wooden beneficial insect hotel.",
+      "path": "images/articles/spot/lib-grow-beneficial-insect-house.png",
+      "tags": [
+        "grow",
+        "insect",
+        "hotel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-traffic-cone",
+      "slug": "traffic-cone",
+      "category": "policy-law",
+      "title": "Traffic Cone",
+      "alt": "Editorial gouache illustration of an orange traffic cone.",
+      "path": "images/articles/spot/lib-policy-traffic-cone.png",
+      "tags": [
+        "policy",
+        "traffic",
+        "cone"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-lab-coat",
+      "slug": "lab-coat",
+      "category": "science-lab",
+      "title": "Lab Coat",
+      "alt": "Editorial gouache illustration of a white lab coat on a hanger.",
+      "path": "images/articles/spot/lib-science-lab-coat.png",
+      "tags": [
+        "science",
+        "lab",
+        "coat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-packing-tape-gun",
+      "slug": "packing-tape-gun",
+      "category": "business-retail",
+      "title": "Packing Tape Gun",
+      "alt": "Editorial gouache illustration of a packing tape dispenser gun with a roll of packing tape.",
+      "path": "images/articles/spot/lib-business-packing-tape-gun.png",
+      "tags": [
+        "business",
+        "packing",
+        "tape",
+        "gun"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-omelette",
+      "slug": "omelette",
+      "category": "munchies-food",
+      "title": "Omelette",
+      "alt": "Editorial gouache illustration of an omelette.",
+      "path": "images/articles/spot/lib-munchies-omelette.png",
+      "tags": [
+        "munchies",
+        "omelette"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-trombone",
+      "slug": "trombone",
+      "category": "pop-culture-gaming",
+      "title": "Trombone",
+      "alt": "Editorial gouache illustration of a trombone.",
+      "path": "images/articles/spot/lib-pop-trombone.png",
+      "tags": [
+        "pop",
+        "trombone"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-long-matches",
+      "slug": "long-matches",
+      "category": "gear-accessories",
+      "title": "Long Fireplace Matches",
+      "alt": "Editorial gouache illustration of a box of long fireplace matches with blank label.",
+      "path": "images/articles/spot/lib-gear-long-matches.png",
+      "tags": [
+        "gear",
+        "long",
+        "fireplace",
+        "matches"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-roadrunner",
+      "slug": "roadrunner",
+      "category": "socal-culture",
+      "title": "Roadrunner",
+      "alt": "Editorial gouache illustration of a roadrunner bird.",
+      "path": "images/articles/spot/lib-socal-roadrunner.png",
+      "tags": [
+        "socal",
+        "roadrunner"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-foliar-sprayer",
+      "slug": "foliar-sprayer",
+      "category": "grow-cultivation",
+      "title": "Pump Sprayer",
+      "alt": "Editorial gouache illustration of a pump sprayer with wand.",
+      "path": "images/articles/spot/lib-grow-foliar-sprayer.png",
+      "tags": [
+        "grow",
+        "pump",
+        "sprayer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-courthouse-stone-lion-statue",
+      "slug": "courthouse-stone-lion-statue",
+      "category": "policy-law",
+      "title": "Courthouse Stone Lion Statue",
+      "alt": "Editorial gouache illustration of a carved stone lion statue seated on a courthouse plinth.",
+      "path": "images/articles/spot/lib-policy-courthouse-stone-lion-statue.png",
+      "tags": [
+        "policy",
+        "courthouse",
+        "stone",
+        "lion",
+        "statue"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-face-shield",
+      "slug": "face-shield",
+      "category": "science-lab",
+      "title": "Face Shield",
+      "alt": "Editorial gouache illustration of a face shield.",
+      "path": "images/articles/spot/lib-science-face-shield.png",
+      "tags": [
+        "science",
+        "face",
+        "shield"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-shipping-container",
+      "slug": "shipping-container",
+      "category": "business-retail",
+      "title": "Shipping Container",
+      "alt": "Editorial gouache illustration of a shipping container with blank sides.",
+      "path": "images/articles/spot/lib-business-shipping-container.png",
+      "tags": [
+        "business",
+        "shipping",
+        "container"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-bagel",
+      "slug": "bagel",
+      "category": "munchies-food",
+      "title": "Bagel with Cream Cheese",
+      "alt": "Editorial gouache illustration of a bagel with cream cheese.",
+      "path": "images/articles/spot/lib-munchies-bagel.png",
+      "tags": [
+        "munchies",
+        "bagel",
+        "cream",
+        "cheese"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-harp",
+      "slug": "harp",
+      "category": "pop-culture-gaming",
+      "title": "Harp",
+      "alt": "Editorial gouache illustration of a harp.",
+      "path": "images/articles/spot/lib-pop-harp.png",
+      "tags": [
+        "pop",
+        "harp"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-lighter-leash",
+      "slug": "lighter-leash",
+      "category": "gear-accessories",
+      "title": "Lighter Leash",
+      "alt": "Editorial gouache illustration of a retractable lighter leash clip with a coiled cord, no logos.",
+      "path": "images/articles/spot/lib-gear-lighter-leash.png",
+      "tags": [
+        "gear",
+        "lighter",
+        "leash"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-coyote",
+      "slug": "coyote",
+      "category": "socal-culture",
+      "title": "Desert Coyote",
+      "alt": "Editorial gouache illustration of a coyote sitting.",
+      "path": "images/articles/spot/lib-socal-coyote.png",
+      "tags": [
+        "socal",
+        "desert",
+        "coyote"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

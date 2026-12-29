@@ -2,7 +2,7 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 694,
+  "libraryCount": 710,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch6Deferred for continuing after batch 6.",
   "imageLimit": "Batch 6 is in progress; each run is limited to 24 image-generation calls.",
@@ -63,9 +63,11 @@
         "lib-socal-ceramic-garden-fountain",
         "lib-socal-prickly-pear",
         "lib-socal-ocotillo",
-        "lib-socal-desert-tortoise"
+        "lib-socal-desert-tortoise",
+        "lib-socal-roadrunner",
+        "lib-socal-coyote"
       ],
-      "doneCount": 55,
+      "doneCount": 57,
       "nextIndex": 49,
       "nextId": "lib-socal-fire-pit-chairs"
     },
@@ -125,9 +127,11 @@
         "lib-grow-hose-nozzle",
         "lib-grow-sprinkler-head",
         "lib-grow-soil-scoop",
-        "lib-grow-praying-mantis"
+        "lib-grow-praying-mantis",
+        "lib-grow-beneficial-insect-house",
+        "lib-grow-foliar-sprayer"
       ],
-      "doneCount": 55,
+      "doneCount": 57,
       "nextIndex": 43,
       "nextId": "lib-grow-ceramic-planter"
     },
@@ -187,9 +191,11 @@
         "lib-policy-diplomatic-armchairs",
         "lib-policy-mayor-s-chain-of-office",
         "lib-policy-prison-key-ring",
-        "lib-policy-patrol-car"
+        "lib-policy-patrol-car",
+        "lib-policy-traffic-cone",
+        "lib-policy-courthouse-stone-lion-statue"
       ],
-      "doneCount": 55,
+      "doneCount": 57,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -249,9 +255,11 @@
         "lib-science-vacuum-pump",
         "lib-science-alcohol-lamp",
         "lib-science-bunsen-tripod",
-        "lib-science-muffle-furnace"
+        "lib-science-muffle-furnace",
+        "lib-science-lab-coat",
+        "lib-science-face-shield"
       ],
-      "doneCount": 55,
+      "doneCount": 57,
       "nextIndex": 42,
       "nextId": "lib-science-hplc-vial"
     },
@@ -310,9 +318,11 @@
         "lib-business-label-maker",
         "lib-business-bubble-wrap",
         "lib-business-delivery-scooter",
-        "lib-business-retail-counter-bell-jar"
+        "lib-business-retail-counter-bell-jar",
+        "lib-business-packing-tape-gun",
+        "lib-business-shipping-container"
       ],
-      "doneCount": 54,
+      "doneCount": 56,
       "nextIndex": 44,
       "nextId": "lib-business-retail-tag-attacher"
     },
@@ -372,9 +382,11 @@
         "lib-munchies-queso-dip",
         "lib-munchies-pancakes",
         "lib-munchies-waffles",
-        "lib-munchies-popcorn-bowl"
+        "lib-munchies-popcorn-bowl",
+        "lib-munchies-omelette",
+        "lib-munchies-bagel"
       ],
-      "doneCount": 55,
+      "doneCount": 57,
       "nextIndex": 42,
       "nextId": "lib-munchies-chicken-tenders"
     },
@@ -434,9 +446,11 @@
         "lib-pop-cajon",
         "lib-pop-xylophone",
         "lib-pop-djembe",
-        "lib-pop-kalimba"
+        "lib-pop-kalimba",
+        "lib-pop-trombone",
+        "lib-pop-harp"
       ],
-      "doneCount": 55,
+      "doneCount": 57,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -495,14 +509,16 @@
         "lib-gear-ash-snuffer",
         "lib-gear-hanging-pocket-scale",
         "lib-gear-dab-station",
-        "lib-gear-lighter-electric"
+        "lib-gear-lighter-electric",
+        "lib-gear-long-matches",
+        "lib-gear-lighter-leash"
       ],
-      "doneCount": 54,
+      "doneCount": 56,
       "nextIndex": 32,
       "nextId": "lib-gear-ultrasonic-cleaner"
     }
   },
-  "doneTotal": 438,
+  "doneTotal": 454,
   "nextRoundRobin": [
     "lib-socal-fire-pit-chairs",
     "lib-grow-ceramic-planter",
