@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1274,
+  "count": 1290,
   "categories": {
-    "socal-culture": 159,
-    "grow-cultivation": 159,
-    "policy-law": 159,
-    "science-lab": 159,
-    "business-retail": 160,
-    "munchies-food": 159,
-    "pop-culture-gaming": 160,
-    "gear-accessories": 159
+    "socal-culture": 161,
+    "grow-cultivation": 161,
+    "policy-law": 161,
+    "science-lab": 161,
+    "business-retail": 162,
+    "munchies-food": 161,
+    "pop-culture-gaming": 162,
+    "gear-accessories": 161
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -19695,6 +19695,245 @@
         "business",
         "espresso",
         "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-lasso",
+      "slug": "lasso",
+      "category": "socal-culture",
+      "title": "Coiled Lasso",
+      "alt": "Editorial gouache illustration of a thick braided tan cowboy lasso rope neatly coiled into loops with a curved leather honda and one loose trailing end.",
+      "path": "images/articles/spot/lib-socal-lasso.png",
+      "tags": [
+        "socal",
+        "coiled",
+        "lasso"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-fire-engine",
+      "slug": "fire-engine",
+      "category": "policy-law",
+      "title": "Fire Engine",
+      "alt": "Editorial gouache illustration of a vintage municipal fire engine with a deep red body, an unmarked front grille, brass headlights, black tires and a long ladder mounted along the top.",
+      "path": "images/articles/spot/lib-policy-fire-engine.png",
+      "tags": [
+        "policy",
+        "fire",
+        "engine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-reel-lawn-mower",
+      "slug": "reel-lawn-mower",
+      "category": "grow-cultivation",
+      "title": "Push Reel Lawn Mower",
+      "alt": "Editorial gouache illustration of a vintage manual reel lawn mower with two large spoked terracotta wheels, rotating steel cutting blades and a long wooden push handle.",
+      "path": "images/articles/spot/lib-grow-reel-lawn-mower.png",
+      "tags": [
+        "grow",
+        "reel",
+        "lawn",
+        "mower"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-eggs-benedict",
+      "slug": "eggs-benedict",
+      "category": "munchies-food",
+      "title": "Eggs Benedict",
+      "alt": "Editorial gouache illustration of two portions of eggs Benedict on a dark green plate, each made of a toasted English muffin, ham and a poached egg covered with pale yellow hollandaise sauce.",
+      "path": "images/articles/spot/lib-munchies-eggs-benedict.png",
+      "tags": [
+        "munchies",
+        "eggs",
+        "benedict"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-cuckoo-clock",
+      "slug": "cuckoo-clock",
+      "category": "gear-accessories",
+      "title": "Carved Cuckoo Clock",
+      "alt": "Editorial gouache illustration of a traditional carved wooden cuckoo clock shaped like a small forest chalet, with a plain round face without numerals, two hands, hanging pinecone weights and a leaf-shaped pendulum.",
+      "path": "images/articles/spot/lib-gear-cuckoo-clock.png",
+      "tags": [
+        "gear",
+        "cuckoo",
+        "clock"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-boxing-gloves",
+      "slug": "boxing-gloves",
+      "category": "pop-culture-gaming",
+      "title": "Boxing Gloves",
+      "alt": "Editorial gouache illustration of a pair of vintage dark red leather boxing gloves with thick rounded padding and laced brown wrist cuffs, resting together.",
+      "path": "images/articles/spot/lib-pop-boxing-gloves.png",
+      "tags": [
+        "pop",
+        "boxing",
+        "gloves"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-fossil-fish",
+      "slug": "fossil-fish",
+      "category": "science-lab",
+      "title": "Fossil Fish",
+      "alt": "Editorial gouache illustration of a fossilized fish skeleton preserved in a thick irregular slab of warm tan stone, displayed at an angle on a small dark wooden support.",
+      "path": "images/articles/spot/lib-science-fossil-fish.png",
+      "tags": [
+        "science",
+        "fossil",
+        "fish"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-loading-dock",
+      "slug": "loading-dock",
+      "category": "business-retail",
+      "title": "Warehouse Loading Dock",
+      "alt": "Editorial gouache illustration of a raised warehouse loading dock with a brick base, a steel platform, black rubber bumpers, a raised roll-up door and a sloped metal ramp.",
+      "path": "images/articles/spot/lib-business-loading-dock.png",
+      "tags": [
+        "business",
+        "loading",
+        "dock"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-pomegranate",
+      "slug": "pomegranate",
+      "category": "socal-culture",
+      "title": "Pomegranates",
+      "alt": "Editorial gouache illustration of two ripe deep red pomegranates, one whole with its crown and one cut open showing ruby seeds, resting together with a few green leaves.",
+      "path": "images/articles/spot/lib-socal-pomegranate.png",
+      "tags": [
+        "socal",
+        "pomegranate"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-suspension-bridge",
+      "slug": "suspension-bridge",
+      "category": "policy-law",
+      "title": "Suspension Bridge",
+      "alt": "Editorial gouache illustration of a compact miniature civil suspension bridge with two tall terracotta towers, sweeping suspension cables, vertical hangers and a horizontal roadway deck.",
+      "path": "images/articles/spot/lib-policy-suspension-bridge.png",
+      "tags": [
+        "policy",
+        "suspension",
+        "bridge"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-aloe-vera",
+      "slug": "aloe-vera",
+      "category": "grow-cultivation",
+      "title": "Aloe Vera Plant",
+      "alt": "Editorial gouache illustration of a mature aloe vera plant with thick fleshy serrated blue-green leaves radiating upward in a rosette, planted in a low square terracotta planter.",
+      "path": "images/articles/spot/lib-grow-aloe-vera.png",
+      "tags": [
+        "grow",
+        "aloe",
+        "vera"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-roasted-artichoke",
+      "slug": "roasted-artichoke",
+      "category": "munchies-food",
+      "title": "Stuffed Artichoke",
+      "alt": "Editorial gouache illustration of a whole cooked green artichoke with its outer leaves spread open, filled with golden breadcrumbs and herbs in the center, on a small dark ceramic plate.",
+      "path": "images/articles/spot/lib-munchies-roasted-artichoke.png",
+      "tags": [
+        "munchies",
+        "roasted",
+        "artichoke"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-wardrobe-armoire",
+      "slug": "wardrobe-armoire",
+      "category": "gear-accessories",
+      "title": "Carved Wardrobe",
+      "alt": "Editorial gouache illustration of a tall antique carved oak wardrobe with two arched paneled doors, brass handles, a decorative crown and short curved feet.",
+      "path": "images/articles/spot/lib-gear-wardrobe-armoire.png",
+      "tags": [
+        "gear",
+        "wardrobe",
+        "armoire"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-pipe-organ",
+      "slug": "pipe-organ",
+      "category": "pop-culture-gaming",
+      "title": "Pipe Organ",
+      "alt": "Editorial gouache illustration of a compact church pipe organ made of walnut wood with multiple vertical antique brass pipes of varying heights, two keyboards without visible markings and a small bench.",
+      "path": "images/articles/spot/lib-pop-pipe-organ.png",
+      "tags": [
+        "pop",
+        "pipe",
+        "organ"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-satellite",
+      "slug": "satellite",
+      "category": "science-lab",
+      "title": "Scientific Satellite",
+      "alt": "Editorial gouache illustration of a scientific space satellite with a faceted gold central body, two extended dark blue rectangular solar panel wings and a small dish antenna, mounted on a dark display stand.",
+      "path": "images/articles/spot/lib-science-satellite.png",
+      "tags": [
+        "science",
+        "satellite"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-cargo-helicopter",
+      "slug": "cargo-helicopter",
+      "category": "business-retail",
+      "title": "Cargo Helicopter",
+      "alt": "Editorial gouache illustration of a large unmarked cargo helicopter in muted olive green with a long main rotor, a tail rotor, a rounded cockpit and sturdy landing skids.",
+      "path": "images/articles/spot/lib-business-cargo-helicopter.png",
+      "tags": [
+        "business",
+        "cargo",
+        "helicopter"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
