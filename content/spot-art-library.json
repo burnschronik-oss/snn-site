@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1196,
+  "count": 1212,
   "categories": {
-    "socal-culture": 150,
-    "grow-cultivation": 148,
-    "policy-law": 150,
-    "science-lab": 150,
-    "business-retail": 150,
-    "munchies-food": 149,
-    "pop-culture-gaming": 150,
-    "gear-accessories": 149
+    "socal-culture": 152,
+    "grow-cultivation": 151,
+    "policy-law": 152,
+    "science-lab": 151,
+    "business-retail": 152,
+    "munchies-food": 151,
+    "pop-culture-gaming": 152,
+    "gear-accessories": 151
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -18516,6 +18516,249 @@
         "public",
         "drinking",
         "fountain"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-garden-scythe",
+      "slug": "garden-scythe",
+      "category": "grow-cultivation",
+      "title": "Garden Scythe",
+      "alt": "Editorial gouache illustration of a traditional garden scythe with a long curved wooden handle, two short hand grips and a long sweeping dark steel blade.",
+      "path": "images/articles/spot/lib-grow-garden-scythe.png",
+      "tags": [
+        "grow",
+        "garden",
+        "scythe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-ceviche",
+      "slug": "ceviche",
+      "category": "munchies-food",
+      "title": "Ceviche",
+      "alt": "Editorial gouache illustration of a deep rustic brown ceramic bowl of ceviche with chunks of pale fish, red onion, tomato, avocado and cilantro, with a lime wedge on the rim.",
+      "path": "images/articles/spot/lib-munchies-ceviche.png",
+      "tags": [
+        "munchies",
+        "ceviche"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-wooden-floor-loom",
+      "slug": "wooden-floor-loom",
+      "category": "gear-accessories",
+      "title": "Wooden Weaving Loom",
+      "alt": "Editorial gouache illustration of a freestanding wooden floor weaving loom with a slanted walnut frame, taut vertical threads and a partially woven terracotta and olive textile.",
+      "path": "images/articles/spot/lib-gear-wooden-floor-loom.png",
+      "tags": [
+        "gear",
+        "wooden",
+        "floor",
+        "loom"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-concert-stage",
+      "slug": "concert-stage",
+      "category": "pop-culture-gaming",
+      "title": "Concert Stage",
+      "alt": "Editorial gouache illustration of a small concert stage platform with wooden steps at the front, two black speaker cabinets, a central microphone stand and deep burgundy curtains across the back.",
+      "path": "images/articles/spot/lib-pop-concert-stage.png",
+      "tags": [
+        "pop",
+        "concert",
+        "stage"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-garment-steamer",
+      "slug": "garment-steamer",
+      "category": "business-retail",
+      "title": "Standing Garment Steamer",
+      "alt": "Editorial gouache illustration of a freestanding retail garment steamer with a terracotta base tank, a vertical pole with a hanger and a flexible hose leading to a handheld steam head.",
+      "path": "images/articles/spot/lib-business-garment-steamer.png",
+      "tags": [
+        "business",
+        "garment",
+        "steamer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-houseplant-monstera",
+      "slug": "houseplant-monstera",
+      "category": "socal-culture",
+      "title": "Monstera Houseplant",
+      "alt": "Editorial gouache illustration of a mature monstera houseplant with large dark green split leaves growing from a wide dark teal ceramic pot.",
+      "path": "images/articles/spot/lib-socal-houseplant-monstera.png",
+      "tags": [
+        "socal",
+        "monstera",
+        "plant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-civic-bandstand",
+      "slug": "civic-bandstand",
+      "category": "policy-law",
+      "title": "Town Square Bandstand",
+      "alt": "Editorial gouache illustration of an octagonal open-sided wooden town square bandstand with slender forest-green columns, a terracotta shingled roof and a short set of front steps.",
+      "path": "images/articles/spot/lib-policy-civic-bandstand.png",
+      "tags": [
+        "policy",
+        "civic",
+        "bandstand"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-honeybee-smoker",
+      "slug": "honeybee-smoker",
+      "category": "grow-cultivation",
+      "title": "Beekeeping Smoker",
+      "alt": "Editorial gouache illustration of a beekeeping smoker with a dark bronze cylindrical metal canister, a tapered conical spout and brown leather bellows attached to its side.",
+      "path": "images/articles/spot/lib-grow-honeybee-smoker.png",
+      "tags": [
+        "grow",
+        "honeybee",
+        "smoker"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-pumpkin-pie",
+      "slug": "pumpkin-pie",
+      "category": "munchies-food",
+      "title": "Pumpkin Pie",
+      "alt": "Editorial gouache illustration of a whole pumpkin pie with smooth deep orange filling and a thick crimped golden-brown crust, in a dark brown fluted ceramic pie dish.",
+      "path": "images/articles/spot/lib-munchies-pumpkin-pie.png",
+      "tags": [
+        "munchies",
+        "pumpkin",
+        "pie"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-japanese-tea-table",
+      "slug": "japanese-tea-table",
+      "category": "gear-accessories",
+      "title": "Low Tea Table",
+      "alt": "Editorial gouache illustration of a low square dark walnut Japanese-style table with curved legs and two thick olive floor cushions tucked partly beneath opposite sides.",
+      "path": "images/articles/spot/lib-gear-japanese-tea-table.png",
+      "tags": [
+        "gear",
+        "japanese",
+        "tea",
+        "table"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-pool-table",
+      "slug": "pool-table",
+      "category": "pop-culture-gaming",
+      "title": "Pool Table",
+      "alt": "Editorial gouache illustration of a full-size vintage pool table with deep forest-green felt, thick walnut wooden rails, six dark leather pockets and four carved legs, with several solid-colored unmarked balls.",
+      "path": "images/articles/spot/lib-pop-pool-table.png",
+      "tags": [
+        "pop",
+        "pool",
+        "table"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-bacterium-model",
+      "slug": "bacterium-model",
+      "category": "science-lab",
+      "title": "Bacterium Model",
+      "alt": "Editorial gouache illustration of a scientific three-dimensional model of a single rod-shaped bacterium in muted olive and terracotta, with several long wavy flagella and tiny surface filaments.",
+      "path": "images/articles/spot/lib-science-bacterium-model.png",
+      "tags": [
+        "science",
+        "bacterium",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-refrigerated-display-case",
+      "slug": "refrigerated-display-case",
+      "category": "business-retail",
+      "title": "Refrigerated Display Case",
+      "alt": "Editorial gouache illustration of a curved-front refrigerated retail display case with a dark green base, brass trim and two shelves holding unlabeled brown bottles and mustard-colored jars.",
+      "path": "images/articles/spot/lib-business-refrigerated-display-case.png",
+      "tags": [
+        "business",
+        "refrigerated",
+        "display",
+        "case"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-fiddle-leaf-fig",
+      "slug": "fiddle-leaf-fig",
+      "category": "socal-culture",
+      "title": "Fiddle Leaf Fig",
+      "alt": "Editorial gouache illustration of a tall fiddle leaf fig houseplant with several broad violin-shaped dark green leaves on a slender brown trunk, growing in a cylindrical walnut planter.",
+      "path": "images/articles/spot/lib-socal-fiddle-leaf-fig.png",
+      "tags": [
+        "socal",
+        "fiddle",
+        "leaf",
+        "fig"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-traffic-light",
+      "slug": "traffic-light",
+      "category": "policy-law",
+      "title": "Traffic Light",
+      "alt": "Editorial gouache illustration of a vertical municipal traffic light with three round illuminated and dark lenses in muted red, amber and green, housed in a dark bronze casing on a short pole.",
+      "path": "images/articles/spot/lib-policy-traffic-light.png",
+      "tags": [
+        "policy",
+        "traffic",
+        "light"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-yarrow",
+      "slug": "yarrow",
+      "category": "grow-cultivation",
+      "title": "Yarrow Plant",
+      "alt": "Editorial gouache illustration of a yarrow plant with several slender stems, feathery dark green leaves and flat-topped clusters of tiny muted ochre flowers, with its small root ball visible.",
+      "path": "images/articles/spot/lib-grow-yarrow.png",
+      "tags": [
+        "grow",
+        "yarrow",
+        "flowers"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
