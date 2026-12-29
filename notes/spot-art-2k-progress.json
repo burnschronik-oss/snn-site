@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1351,
+  "libraryCount": 1367,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch13Deferred for continuing after batch 13.",
-  "imageLimit": "Batch 13 in progress after 4 image-generation calls and added 16 pieces, library now 1351. Generate without reference images.",
+  "imageLimit": "Batch 13 in progress after 8 image-generation calls and added 32 pieces, library now 1367. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -145,9 +145,11 @@
         "lib-socal-lowrider-bicycle",
         "lib-socal-dune-buggy",
         "lib-socal-eucalyptus-branch",
-        "lib-socal-live-oak"
+        "lib-socal-live-oak",
+        "lib-socal-manzanita-branch",
+        "lib-socal-toyon-berries"
       ],
-      "doneCount": 137,
+      "doneCount": 139,
       "nextIndex": 49,
       "nextId": "lib-socal-fire-pit-chairs"
     },
@@ -289,11 +291,13 @@
         "lib-grow-bonsai",
         "lib-grow-thyme-plant",
         "lib-grow-farm-silo",
-        "lib-grow-farm-barn"
+        "lib-grow-farm-barn",
+        "lib-grow-combine-harvester",
+        "lib-grow-pitcher-plant"
       ],
-      "doneCount": 137,
-      "nextIndex": 58,
-      "nextId": "lib-grow-combine-harvester"
+      "doneCount": 139,
+      "nextIndex": 67,
+      "nextId": "lib-grow-blueberry-bush"
     },
     "policy-law": {
       "done": [
@@ -433,9 +437,11 @@
         "lib-policy-prison-watchtower",
         "lib-policy-public-library-building",
         "lib-policy-garbage-truck",
-        "lib-policy-street-sweeper"
+        "lib-policy-street-sweeper",
+        "lib-policy-covered-wooden-bridge",
+        "lib-policy-passenger-ferry"
       ],
-      "doneCount": 137,
+      "doneCount": 139,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -577,11 +583,13 @@
         "lib-science-geology-hammer",
         "lib-science-lunar-lander",
         "lib-science-anatomical-heart-model",
-        "lib-science-amethyst-geode"
+        "lib-science-amethyst-geode",
+        "lib-science-deep-sea-submersible",
+        "lib-science-stirling-engine"
       ],
-      "doneCount": 137,
-      "nextIndex": 61,
-      "nextId": "lib-science-stirling-engine"
+      "doneCount": 139,
+      "nextIndex": 66,
+      "nextId": "lib-science-plasma-globe"
     },
     "business-retail": {
       "done": [
@@ -721,9 +729,11 @@
         "lib-business-janitor-cart",
         "lib-business-gumball-machine",
         "lib-business-industrial-lathe",
-        "lib-business-factory-building"
+        "lib-business-factory-building",
+        "lib-business-commercial-dough-mixer",
+        "lib-business-construction-excavator"
       ],
-      "doneCount": 137,
+      "doneCount": 139,
       "nextIndex": 67,
       "nextId": "lib-business-invoice-spike-on-base"
     },
@@ -865,9 +875,11 @@
         "lib-munchies-chilaquiles",
         "lib-munchies-watermelon-slices",
         "lib-munchies-pecan-pie",
-        "lib-munchies-beef-wellington"
+        "lib-munchies-beef-wellington",
+        "lib-munchies-deviled-eggs",
+        "lib-munchies-french-macarons"
       ],
-      "doneCount": 137,
+      "doneCount": 139,
       "nextIndex": 43,
       "nextId": "lib-munchies-fried-chicken"
     },
@@ -1009,9 +1021,11 @@
         "lib-pop-zoetrope",
         "lib-pop-tabla-drums",
         "lib-pop-wooden-marionette",
-        "lib-pop-archery-target"
+        "lib-pop-archery-target",
+        "lib-pop-figure-ice-skates",
+        "lib-pop-punching-bag"
       ],
-      "doneCount": 137,
+      "doneCount": 139,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -1152,19 +1166,21 @@
         "lib-gear-canopy-daybed",
         "lib-gear-potters-wheel",
         "lib-gear-cast-iron-cauldron",
-        "lib-gear-sauna-bucket-ladle"
+        "lib-gear-sauna-bucket-ladle",
+        "lib-gear-perfume-atomizer",
+        "lib-gear-shaving-brush-mug"
       ],
-      "doneCount": 136,
+      "doneCount": 138,
       "nextIndex": 75,
       "nextId": "lib-gear-bar-stool"
     }
   },
-  "doneTotal": 1095,
+  "doneTotal": 1111,
   "nextRoundRobin": [
     "lib-socal-fire-pit-chairs",
-    "lib-grow-combine-harvester",
+    "lib-grow-blueberry-bush",
     "lib-policy-law-books-stack",
-    "lib-science-stirling-engine",
+    "lib-science-plasma-globe",
     "lib-business-invoice-spike-on-base",
     "lib-munchies-fried-chicken",
     "lib-pop-film-canister",

@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1351,
+  "count": 1367,
   "categories": {
-    "socal-culture": 169,
-    "grow-cultivation": 169,
-    "policy-law": 169,
-    "science-lab": 169,
-    "business-retail": 169,
-    "munchies-food": 169,
-    "pop-culture-gaming": 169,
-    "gear-accessories": 168
+    "socal-culture": 171,
+    "grow-cultivation": 171,
+    "policy-law": 171,
+    "science-lab": 171,
+    "business-retail": 171,
+    "munchies-food": 171,
+    "pop-culture-gaming": 171,
+    "gear-accessories": 170
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -20856,6 +20856,251 @@
         "munchies",
         "beef",
         "wellington"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-perfume-atomizer",
+      "slug": "perfume-atomizer",
+      "category": "gear-accessories",
+      "title": "Vintage Perfume Atomizer",
+      "alt": "Editorial gouache illustration of a vintage cut amber glass perfume atomizer with a brass nozzle and a dark burgundy fabric bulb attached by a short curved hose.",
+      "path": "images/articles/spot/lib-gear-perfume-atomizer.png",
+      "tags": [
+        "gear",
+        "perfume",
+        "atomizer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-figure-ice-skates",
+      "slug": "figure-ice-skates",
+      "category": "pop-culture-gaming",
+      "title": "Figure Ice Skates",
+      "alt": "Editorial gouache illustration of a pair of vintage figure ice skates with tall brown leather laced boots and curved silver blades.",
+      "path": "images/articles/spot/lib-pop-figure-ice-skates.png",
+      "tags": [
+        "pop",
+        "figure",
+        "ice",
+        "skates"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-deep-sea-submersible",
+      "slug": "deep-sea-submersible",
+      "category": "science-lab",
+      "title": "Deep Sea Submersible",
+      "alt": "Editorial gouache illustration of a deep sea research submersible with a rounded ochre hull, a large dark circular front viewport, a small rear propeller and two jointed mechanical arms.",
+      "path": "images/articles/spot/lib-science-deep-sea-submersible.png",
+      "tags": [
+        "science",
+        "deep",
+        "sea",
+        "submersible"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-commercial-dough-mixer",
+      "slug": "commercial-dough-mixer",
+      "category": "business-retail",
+      "title": "Commercial Dough Mixer",
+      "alt": "Editorial gouache illustration of a heavy commercial dough mixer with a dark green body, a large copper mixing bowl and a brass dough hook beneath the motor head.",
+      "path": "images/articles/spot/lib-business-commercial-dough-mixer.png",
+      "tags": [
+        "business",
+        "commercial",
+        "dough",
+        "mixer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-manzanita-branch",
+      "slug": "manzanita-branch",
+      "category": "socal-culture",
+      "title": "Manzanita Branch",
+      "alt": "Editorial gouache illustration of a twisting manzanita branch with smooth reddish-brown bark, rounded gray-green leaves and clusters of tiny dusky pink bell flowers.",
+      "path": "images/articles/spot/lib-socal-manzanita-branch.png",
+      "tags": [
+        "socal",
+        "manzanita",
+        "branch"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-covered-wooden-bridge",
+      "slug": "covered-wooden-bridge",
+      "category": "policy-law",
+      "title": "Covered Wooden Bridge",
+      "alt": "Editorial gouache illustration of a historic covered wooden bridge with weathered reddish brown walls, a dark pitched roof, an open entrance and supporting stone abutments.",
+      "path": "images/articles/spot/lib-policy-covered-wooden-bridge.png",
+      "tags": [
+        "policy",
+        "covered",
+        "wooden",
+        "bridge"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-combine-harvester",
+      "slug": "combine-harvester",
+      "category": "grow-cultivation",
+      "title": "Combine Harvester",
+      "alt": "Editorial gouache illustration of an agricultural combine harvester painted muted mustard yellow, with a wide front cutting header, an enclosed dark cabin, large rear wheels and a side unloading chute.",
+      "path": "images/articles/spot/lib-grow-combine-harvester.png",
+      "tags": [
+        "grow",
+        "combine",
+        "harvester"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-deviled-eggs",
+      "slug": "deviled-eggs",
+      "category": "munchies-food",
+      "title": "Deviled Eggs",
+      "alt": "Editorial gouache illustration of deviled egg halves with warm ivory whites and piped golden yellow yolk filling, arranged closely together on a small dark green ceramic plate.",
+      "path": "images/articles/spot/lib-munchies-deviled-eggs.png",
+      "tags": [
+        "munchies",
+        "deviled",
+        "eggs"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-shaving-brush-mug",
+      "slug": "shaving-brush-mug",
+      "category": "gear-accessories",
+      "title": "Shaving Brush and Mug",
+      "alt": "Editorial gouache illustration of a dark green ceramic shaving mug with a side handle and a wooden shaving brush with thick tan bristles resting upright inside.",
+      "path": "images/articles/spot/lib-gear-shaving-brush-mug.png",
+      "tags": [
+        "gear",
+        "shaving",
+        "brush",
+        "mug"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-punching-bag",
+      "slug": "punching-bag",
+      "category": "pop-culture-gaming",
+      "title": "Hanging Punching Bag",
+      "alt": "Editorial gouache illustration of a heavy cylindrical boxing punching bag made of worn dark brown leather, suspended by short dark metal chains from a curved wooden ceiling bracket at the top.",
+      "path": "images/articles/spot/lib-pop-punching-bag.png",
+      "tags": [
+        "pop",
+        "punching",
+        "bag"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-stirling-engine",
+      "slug": "stirling-engine",
+      "category": "science-lab",
+      "title": "Stirling Engine",
+      "alt": "Editorial gouache illustration of an antique brass Stirling engine with a horizontal cylinder, a large plain spoked flywheel, connecting rods and a polished walnut base.",
+      "path": "images/articles/spot/lib-science-stirling-engine.png",
+      "tags": [
+        "science",
+        "stirling",
+        "engine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-construction-excavator",
+      "slug": "construction-excavator",
+      "category": "business-retail",
+      "title": "Construction Excavator",
+      "alt": "Editorial gouache illustration of a construction excavator painted muted ochre, with black caterpillar tracks, an enclosed cabin and an articulated arm ending in a toothed digging bucket.",
+      "path": "images/articles/spot/lib-business-construction-excavator.png",
+      "tags": [
+        "business",
+        "construction",
+        "excavator"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-toyon-berries",
+      "slug": "toyon-berries",
+      "category": "socal-culture",
+      "title": "Toyon Berry Branch",
+      "alt": "Editorial gouache illustration of a woody toyon branch with dark green serrated leaves and dense rounded clusters of bright red berries.",
+      "path": "images/articles/spot/lib-socal-toyon-berries.png",
+      "tags": [
+        "socal",
+        "toyon",
+        "berries"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-passenger-ferry",
+      "slug": "passenger-ferry",
+      "category": "policy-law",
+      "title": "Passenger Ferry",
+      "alt": "Editorial gouache illustration of a double-deck passenger ferry with a dark green hull, cream upper decks with rows of dark windows and a single terracotta smokestack.",
+      "path": "images/articles/spot/lib-policy-passenger-ferry.png",
+      "tags": [
+        "policy",
+        "passenger",
+        "ferry"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-pitcher-plant",
+      "slug": "pitcher-plant",
+      "category": "grow-cultivation",
+      "title": "Pitcher Plant",
+      "alt": "Editorial gouache illustration of a cluster of tall trumpet pitcher plants with tubular green and burgundy veined bodies and curved hoods, growing from a mound of dark moss.",
+      "path": "images/articles/spot/lib-grow-pitcher-plant.png",
+      "tags": [
+        "grow",
+        "pitcher",
+        "plant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-french-macarons",
+      "slug": "french-macarons",
+      "category": "munchies-food",
+      "title": "French Macarons",
+      "alt": "Editorial gouache illustration of a stack of round French macarons in muted pistachio green, dusty rose, chocolate brown and ochre with dark fillings between their shells.",
+      "path": "images/articles/spot/lib-munchies-french-macarons.png",
+      "tags": [
+        "munchies",
+        "french",
+        "macarons"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
