@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1757,
+  "count": 1773,
   "categories": {
-    "socal-culture": 221,
-    "grow-cultivation": 219,
-    "policy-law": 218,
-    "science-lab": 220,
-    "business-retail": 220,
-    "munchies-food": 221,
-    "pop-culture-gaming": 218,
-    "gear-accessories": 220
+    "socal-culture": 223,
+    "grow-cultivation": 221,
+    "policy-law": 219,
+    "science-lab": 222,
+    "business-retail": 222,
+    "munchies-food": 224,
+    "pop-culture-gaming": 219,
+    "gear-accessories": 223
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -27032,6 +27032,242 @@
         "munchies",
         "fruit",
         "trifle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-papasan-chair",
+      "slug": "papasan-chair",
+      "category": "gear-accessories",
+      "title": "Papasan Chair",
+      "alt": "Editorial gouache illustration of a round rattan papasan chair with a deep olive green circular cushion.",
+      "path": "images/articles/spot/lib-gear-papasan-chair.png",
+      "tags": [
+        "gear",
+        "papasan",
+        "chair"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-band-saw",
+      "slug": "band-saw",
+      "category": "business-retail",
+      "title": "Band Saw",
+      "alt": "Editorial gouache illustration of a freestanding dark green woodworking band saw with two curved upper and lower housings and a narrow vertical blade.",
+      "path": "images/articles/spot/lib-business-band-saw.png",
+      "tags": [
+        "business",
+        "band",
+        "saw"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-tortellini",
+      "slug": "tortellini",
+      "category": "munchies-food",
+      "title": "Tortellini",
+      "alt": "Editorial gouache illustration of a shallow ceramic bowl of ring-shaped tortellini pasta coated in golden butter with sage leaves.",
+      "path": "images/articles/spot/lib-munchies-tortellini.png",
+      "tags": [
+        "munchies",
+        "tortellini"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-dutch-oven",
+      "slug": "dutch-oven",
+      "category": "gear-accessories",
+      "title": "Dutch Oven",
+      "alt": "Editorial gouache illustration of a dark green enameled cast-iron Dutch oven with a heavy rounded lid and two side handles.",
+      "path": "images/articles/spot/lib-gear-dutch-oven.png",
+      "tags": [
+        "gear",
+        "dutch",
+        "oven"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-tule-elk",
+      "slug": "tule-elk",
+      "category": "socal-culture",
+      "title": "Tule Elk",
+      "alt": "Editorial gouache illustration of a California tule elk lying down, with tawny brown fur and broad branching antlers.",
+      "path": "images/articles/spot/lib-socal-tule-elk.png",
+      "tags": [
+        "socal",
+        "tule",
+        "elk"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-irrigation-pump",
+      "slug": "irrigation-pump",
+      "category": "grow-cultivation",
+      "title": "Irrigation Pump",
+      "alt": "Editorial gouache illustration of a farm irrigation water pump with a dark green motor housing and two flanged brass pipe connections.",
+      "path": "images/articles/spot/lib-grow-irrigation-pump.png",
+      "tags": [
+        "grow",
+        "irrigation",
+        "pump"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-debate-lecterns",
+      "slug": "debate-lecterns",
+      "category": "policy-law",
+      "title": "Debate Lecterns",
+      "alt": "Editorial gouache illustration of two matching wooden debate lecterns standing side by side, each fitted with a plain black microphone.",
+      "path": "images/articles/spot/lib-policy-debate-lecterns.png",
+      "tags": [
+        "policy",
+        "debate",
+        "lecterns"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-petrified-wood",
+      "slug": "petrified-wood",
+      "category": "science-lab",
+      "title": "Petrified Wood",
+      "alt": "Editorial gouache illustration of a horizontal chunk of petrified wood with rough brown bark and polished reddish amber and green mineralized rings.",
+      "path": "images/articles/spot/lib-science-petrified-wood.png",
+      "tags": [
+        "science",
+        "petrified",
+        "wood"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-pedal-boat",
+      "slug": "pedal-boat",
+      "category": "socal-culture",
+      "title": "Pedal Boat",
+      "alt": "Editorial gouache illustration of a harbor pedal boat with two terracotta seats, side pontoons and a striped cream and green canopy.",
+      "path": "images/articles/spot/lib-socal-pedal-boat.png",
+      "tags": [
+        "socal",
+        "pedal",
+        "boat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-alpaca",
+      "slug": "alpaca",
+      "category": "grow-cultivation",
+      "title": "Alpaca",
+      "alt": "Editorial gouache illustration of a fluffy cream and tan alpaca with thick wool, a long neck and small upright ears.",
+      "path": "images/articles/spot/lib-grow-alpaca.png",
+      "tags": [
+        "grow",
+        "alpaca"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-space-station-model",
+      "slug": "space-station-model",
+      "category": "science-lab",
+      "title": "Space Station Model",
+      "alt": "Editorial gouache illustration of a model space station with connected cylindrical cream modules and broad dark green solar panel wings.",
+      "path": "images/articles/spot/lib-science-space-station-model.png",
+      "tags": [
+        "science",
+        "space",
+        "station",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-photo-booth",
+      "slug": "photo-booth",
+      "category": "business-retail",
+      "title": "Photo Booth",
+      "alt": "Editorial gouache illustration of a vintage wooden photo booth with a rounded top and a deep green velvet curtain partly drawn across its entrance.",
+      "path": "images/articles/spot/lib-business-photo-booth.png",
+      "tags": [
+        "business",
+        "photo",
+        "booth"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-edamame",
+      "slug": "edamame",
+      "category": "munchies-food",
+      "title": "Edamame",
+      "alt": "Editorial gouache illustration of a dark ceramic bowl filled with green edamame pods, with one pod split open showing beans.",
+      "path": "images/articles/spot/lib-munchies-edamame.png",
+      "tags": [
+        "munchies",
+        "edamame"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-snowboard",
+      "slug": "snowboard",
+      "category": "pop-culture-gaming",
+      "title": "Snowboard",
+      "alt": "Editorial gouache illustration of a snowboard with an olive and ochre abstract painted surface and two attached bindings, lying at an angle.",
+      "path": "images/articles/spot/lib-pop-snowboard.png",
+      "tags": [
+        "pop",
+        "snowboard"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-clothes-mangle",
+      "slug": "clothes-mangle",
+      "category": "gear-accessories",
+      "title": "Clothes Mangle",
+      "alt": "Editorial gouache illustration of a vintage wooden clothes mangle with two horizontal rollers and a side hand crank.",
+      "path": "images/articles/spot/lib-gear-clothes-mangle.png",
+      "tags": [
+        "gear",
+        "clothes",
+        "mangle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-okonomiyaki",
+      "slug": "okonomiyaki",
+      "category": "munchies-food",
+      "title": "Okonomiyaki",
+      "alt": "Editorial gouache illustration of a round Japanese savory pancake on a dark plate, topped with zigzag drizzles of brown sauce and green onion.",
+      "path": "images/articles/spot/lib-munchies-okonomiyaki.png",
+      "tags": [
+        "munchies",
+        "okonomiyaki"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
