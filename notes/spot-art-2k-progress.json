@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1541,
+  "libraryCount": 1557,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch15Deferred for continuing after batch 15.",
-  "imageLimit": "Batch 15 in progress after 8 image-generation calls and added 16 pieces, library now 1541. Generate without reference images.",
+  "imageLimit": "Batch 15 in progress after 12 image-generation calls and added 32 pieces, library now 1557. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -169,9 +169,11 @@
         "lib-socal-burro",
         "lib-socal-beach-volleyball-net",
         "lib-socal-ice-cream-cart",
-        "lib-socal-western-covered-wagon"
+        "lib-socal-western-covered-wagon",
+        "lib-socal-mountain-lion",
+        "lib-socal-wooden-rowboat"
       ],
-      "doneCount": 161,
+      "doneCount": 163,
       "nextIndex": 49,
       "nextId": "lib-socal-beach-cabana"
     },
@@ -337,9 +339,11 @@
         "lib-grow-rhubarb",
         "lib-grow-garden-birdhouse",
         "lib-grow-garden-hose-reel",
-        "lib-grow-harvested-carrots"
+        "lib-grow-harvested-carrots",
+        "lib-grow-pumpkin-vine",
+        "lib-grow-apple-tree"
       ],
-      "doneCount": 161,
+      "doneCount": 163,
       "nextIndex": 79,
       "nextId": "lib-grow-garden-shed"
     },
@@ -504,9 +508,11 @@
         "lib-policy-triumphal-arch",
         "lib-policy-solar-panel",
         "lib-policy-horse-drawn-carriage",
-        "lib-policy-highway-toll-booth"
+        "lib-policy-highway-toll-booth",
+        "lib-policy-steam-locomotive",
+        "lib-policy-fortified-city-gateway"
       ],
-      "doneCount": 160,
+      "doneCount": 162,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -672,11 +678,13 @@
         "lib-science-electric-motor",
         "lib-science-mechanical-pulley-system",
         "lib-science-glacier-model",
-        "lib-science-fern-fossil"
+        "lib-science-fern-fossil",
+        "lib-science-malachite-specimen",
+        "lib-science-electromagnet"
       ],
-      "doneCount": 161,
-      "nextIndex": 83,
-      "nextId": "lib-science-malachite-specimen"
+      "doneCount": 163,
+      "nextIndex": 104,
+      "nextId": "lib-science-bacteriophage-model"
     },
     "business-retail": {
       "done": [
@@ -840,11 +848,13 @@
         "lib-business-baggage-tug",
         "lib-business-ceramic-firing-kiln",
         "lib-business-commercial-popcorn-machine",
-        "lib-business-tanker-truck"
+        "lib-business-tanker-truck",
+        "lib-business-skid-steer-loader",
+        "lib-business-cargo-barge"
       ],
-      "doneCount": 161,
-      "nextIndex": 85,
-      "nextId": "lib-business-skid-steer-loader"
+      "doneCount": 163,
+      "nextIndex": 87,
+      "nextId": "lib-business-embroidery-machine"
     },
     "munchies-food": {
       "done": [
@@ -1007,9 +1017,11 @@
         "lib-munchies-bananas",
         "lib-munchies-escargots",
         "lib-munchies-jalapeno-poppers",
-        "lib-munchies-sashimi"
+        "lib-munchies-sashimi",
+        "lib-munchies-crawfish-boil",
+        "lib-munchies-tonkatsu"
       ],
-      "doneCount": 160,
+      "doneCount": 162,
       "nextIndex": 43,
       "nextId": "lib-munchies-fried-chicken"
     },
@@ -1174,9 +1186,11 @@
         "lib-pop-kettlebell",
         "lib-pop-hammered-dulcimer",
         "lib-pop-trapeze",
-        "lib-pop-spinning-top"
+        "lib-pop-spinning-top",
+        "lib-pop-renaissance-lute",
+        "lib-pop-wooden-concertina"
       ],
-      "doneCount": 160,
+      "doneCount": 162,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -1342,23 +1356,25 @@
         "lib-gear-wooden-footstool",
         "lib-gear-vintage-vacuum-cleaner",
         "lib-gear-open-jewelry-box",
-        "lib-gear-wooden-washboard"
+        "lib-gear-wooden-washboard",
+        "lib-gear-rotary-egg-beater",
+        "lib-gear-manual-pasta-machine"
       ],
-      "doneCount": 161,
-      "nextIndex": 92,
-      "nextId": "lib-gear-rotary-egg-beater"
+      "doneCount": 163,
+      "nextIndex": 96,
+      "nextId": "lib-gear-brass-bed"
     }
   },
-  "doneTotal": 1285,
+  "doneTotal": 1301,
   "nextRoundRobin": [
     "lib-socal-beach-cabana",
     "lib-grow-garden-shed",
     "lib-policy-law-books-stack",
-    "lib-science-malachite-specimen",
-    "lib-business-skid-steer-loader",
+    "lib-science-bacteriophage-model",
+    "lib-business-embroidery-machine",
     "lib-munchies-fried-chicken",
     "lib-pop-film-canister",
-    "lib-gear-rotary-egg-beater"
+    "lib-gear-brass-bed"
   ],
   "batch5Deferred": {
     "skipped": {
@@ -2457,6 +2473,14 @@
       {
         "id": "lib-policy-wheelchair-ramp",
         "reason": "Generated as a flight of stairs rather than an accessible ramp"
+      },
+      {
+        "id": "lib-business-embroidery-machine",
+        "reason": "Threads from the spools are cut off at the upper edge of the source image"
+      },
+      {
+        "id": "lib-gear-carved-dresser",
+        "reason": "The right side of the dresser extends to the edge of the source image"
       }
     ],
     "note": "Selected subjects start from the batch 14 suggestions. Suitable suggested subjects were retained; unsuitable, generic or near-duplicate subjects were replaced with distinct objects. Other pending subjects remain in the subject list."

@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1541,
+  "count": 1557,
   "categories": {
-    "socal-culture": 193,
-    "grow-cultivation": 193,
-    "policy-law": 192,
-    "science-lab": 193,
-    "business-retail": 193,
-    "munchies-food": 192,
-    "pop-culture-gaming": 192,
-    "gear-accessories": 193
+    "socal-culture": 195,
+    "grow-cultivation": 195,
+    "policy-law": 194,
+    "science-lab": 195,
+    "business-retail": 195,
+    "munchies-food": 194,
+    "pop-culture-gaming": 194,
+    "gear-accessories": 195
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -23738,6 +23738,248 @@
         "business",
         "tanker",
         "truck"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-crawfish-boil",
+      "slug": "crawfish-boil",
+      "category": "munchies-food",
+      "title": "Crawfish Boil",
+      "alt": "Editorial gouache illustration of a heaped serving of bright red boiled crawfish with small brown potatoes and lemon wedges on a dark green oval platter.",
+      "path": "images/articles/spot/lib-munchies-crawfish-boil.png",
+      "tags": [
+        "munchies",
+        "crawfish",
+        "boil"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-renaissance-lute",
+      "slug": "renaissance-lute",
+      "category": "pop-culture-gaming",
+      "title": "Renaissance Lute",
+      "alt": "Editorial gouache illustration of a Renaissance lute with a deeply rounded pear shaped wooden body, a circular ornate sound hole and a sharply bent pegbox, lying diagonally.",
+      "path": "images/articles/spot/lib-pop-renaissance-lute.png",
+      "tags": [
+        "pop",
+        "renaissance",
+        "lute"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-rotary-egg-beater",
+      "slug": "rotary-egg-beater",
+      "category": "gear-accessories",
+      "title": "Rotary Egg Beater",
+      "alt": "Editorial gouache illustration of a manual rotary egg beater with a wooden top handle, a brass side crank and two intertwined metal wire beaters.",
+      "path": "images/articles/spot/lib-gear-rotary-egg-beater.png",
+      "tags": [
+        "gear",
+        "rotary",
+        "egg",
+        "beater"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-mountain-lion",
+      "slug": "mountain-lion",
+      "category": "socal-culture",
+      "title": "Mountain Lion",
+      "alt": "Editorial gouache illustration of a realistic tawny mountain lion crouched on a low granite boulder with its tail curled along the rock.",
+      "path": "images/articles/spot/lib-socal-mountain-lion.png",
+      "tags": [
+        "socal",
+        "mountain",
+        "lion"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-pumpkin-vine",
+      "slug": "pumpkin-vine",
+      "category": "grow-cultivation",
+      "title": "Pumpkin Vine",
+      "alt": "Editorial gouache illustration of a low sprawling pumpkin vine with broad dark green leaves, curling tendrils and two ribbed orange pumpkins on a mound of soil.",
+      "path": "images/articles/spot/lib-grow-pumpkin-vine.png",
+      "tags": [
+        "grow",
+        "pumpkin",
+        "vine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-steam-locomotive",
+      "slug": "steam-locomotive",
+      "category": "policy-law",
+      "title": "Steam Locomotive",
+      "alt": "Editorial gouache illustration of a historic railway steam locomotive with a dark green boiler, black wheels, brass fittings and a broad front cowcatcher.",
+      "path": "images/articles/spot/lib-policy-steam-locomotive.png",
+      "tags": [
+        "policy",
+        "steam",
+        "locomotive"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-malachite-specimen",
+      "slug": "malachite-specimen",
+      "category": "science-lab",
+      "title": "Malachite Specimen",
+      "alt": "Editorial gouache illustration of a cut malachite specimen with a rounded dark green outer surface and polished concentric bands of deep and light green.",
+      "path": "images/articles/spot/lib-science-malachite-specimen.png",
+      "tags": [
+        "science",
+        "malachite",
+        "specimen"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-skid-steer-loader",
+      "slug": "skid-steer-loader",
+      "category": "business-retail",
+      "title": "Skid Steer Loader",
+      "alt": "Editorial gouache illustration of a compact commercial skid steer loader with four thick tires, an open protective cab cage, a dark green body and a wide front bucket.",
+      "path": "images/articles/spot/lib-business-skid-steer-loader.png",
+      "tags": [
+        "business",
+        "skid",
+        "steer",
+        "loader"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-tonkatsu",
+      "slug": "tonkatsu",
+      "category": "munchies-food",
+      "title": "Tonkatsu",
+      "alt": "Editorial gouache illustration of a sliced golden breaded pork cutlet served with shredded green cabbage on a brown ceramic plate.",
+      "path": "images/articles/spot/lib-munchies-tonkatsu.png",
+      "tags": [
+        "munchies",
+        "tonkatsu"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-wooden-concertina",
+      "slug": "wooden-concertina",
+      "category": "pop-culture-gaming",
+      "title": "Wooden Concertina",
+      "alt": "Editorial gouache illustration of a hexagonal wooden concertina with dark brown end panels, brass openwork grilles and rust colored pleated bellows pulled partly open.",
+      "path": "images/articles/spot/lib-pop-wooden-concertina.png",
+      "tags": [
+        "pop",
+        "wooden",
+        "concertina"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-manual-pasta-machine",
+      "slug": "manual-pasta-machine",
+      "category": "gear-accessories",
+      "title": "Manual Pasta Machine",
+      "alt": "Editorial gouache illustration of a manual pasta machine with a dark brass body, parallel rolling cylinders, a table clamp and a wooden side crank.",
+      "path": "images/articles/spot/lib-gear-manual-pasta-machine.png",
+      "tags": [
+        "gear",
+        "manual",
+        "pasta",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-wooden-rowboat",
+      "slug": "wooden-rowboat",
+      "category": "socal-culture",
+      "title": "Wooden Rowboat",
+      "alt": "Editorial gouache illustration of a weathered green wooden rowboat with brown gunwales, interior seats and a pair of wooden oars resting inside.",
+      "path": "images/articles/spot/lib-socal-wooden-rowboat.png",
+      "tags": [
+        "socal",
+        "wooden",
+        "rowboat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-apple-tree",
+      "slug": "apple-tree",
+      "category": "grow-cultivation",
+      "title": "Fruiting Apple Tree",
+      "alt": "Editorial gouache illustration of a short spreading apple tree with a gnarled brown trunk, dense green foliage and ripe red apples.",
+      "path": "images/articles/spot/lib-grow-apple-tree.png",
+      "tags": [
+        "grow",
+        "apple",
+        "tree"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-fortified-city-gateway",
+      "slug": "fortified-city-gateway",
+      "category": "policy-law",
+      "title": "Fortified City Gateway",
+      "alt": "Editorial gouache illustration of a wide fortified stone city gateway with a rounded arch, heavy open wooden doors and short adjoining stone walls.",
+      "path": "images/articles/spot/lib-policy-fortified-city-gateway.png",
+      "tags": [
+        "policy",
+        "fortified",
+        "city",
+        "gateway"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-electromagnet",
+      "slug": "electromagnet",
+      "category": "science-lab",
+      "title": "Electromagnet",
+      "alt": "Editorial gouache illustration of an electromagnet made of thick copper wire wound around a dark iron core, mounted horizontally on a walnut base with brass terminals.",
+      "path": "images/articles/spot/lib-science-electromagnet.png",
+      "tags": [
+        "science",
+        "electromagnet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-cargo-barge",
+      "slug": "cargo-barge",
+      "category": "business-retail",
+      "title": "Cargo Barge",
+      "alt": "Editorial gouache illustration of a flat commercial cargo barge with a broad rust brown hull, a small dark green wheelhouse at the rear and stacked wooden crates on its deck.",
+      "path": "images/articles/spot/lib-business-cargo-barge.png",
+      "tags": [
+        "business",
+        "cargo",
+        "barge"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
