@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1633,
+  "count": 1649,
   "categories": {
-    "socal-culture": 204,
-    "grow-cultivation": 204,
-    "policy-law": 204,
-    "science-lab": 204,
-    "business-retail": 204,
-    "munchies-food": 204,
-    "pop-culture-gaming": 204,
-    "gear-accessories": 205
+    "socal-culture": 206,
+    "grow-cultivation": 206,
+    "policy-law": 206,
+    "science-lab": 206,
+    "business-retail": 206,
+    "munchies-food": 206,
+    "pop-culture-gaming": 206,
+    "gear-accessories": 207
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -25140,6 +25140,254 @@
         "brass",
         "tea",
         "strainer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-vihuela",
+      "slug": "vihuela",
+      "category": "socal-culture",
+      "title": "Vihuela",
+      "alt": "Editorial gouache illustration of a wooden mariachi vihuela with a rounded deep back, warm brown body, short neck and dark sound hole, resting at a slight angle.",
+      "path": "images/articles/spot/lib-socal-vihuela.png",
+      "tags": [
+        "socal",
+        "small",
+        "mariachi",
+        "guitar"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-male-flower",
+      "slug": "male-flower",
+      "category": "grow-cultivation",
+      "title": "Male Cannabis Flower",
+      "alt": "Editorial gouache illustration of a short cannabis branch bearing clusters of small rounded pale green male pollen flowers and narrow serrated leaves.",
+      "path": "images/articles/spot/lib-grow-male-flower.png",
+      "tags": [
+        "grow",
+        "male",
+        "flower",
+        "cluster"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-public-apartment-building",
+      "slug": "public-apartment-building",
+      "category": "policy-law",
+      "title": "Public Apartment Building",
+      "alt": "Editorial gouache illustration of a wide two-story public apartment building of warm brick with rows of windows, small balconies and a central arched entrance.",
+      "path": "images/articles/spot/lib-policy-public-apartment-building.png",
+      "tags": [
+        "policy",
+        "public",
+        "apartment",
+        "building"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-laboratory-bioreactor",
+      "slug": "laboratory-bioreactor",
+      "category": "science-lab",
+      "title": "Laboratory Bioreactor",
+      "alt": "Editorial gouache illustration of a compact laboratory bioreactor with a wide glass vessel containing golden brown liquid, a central metal stirring shaft and short curved pipes connected to its lid.",
+      "path": "images/articles/spot/lib-science-laboratory-bioreactor.png",
+      "tags": [
+        "science",
+        "laboratory",
+        "bioreactor"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-welding-machine",
+      "slug": "welding-machine",
+      "category": "business-retail",
+      "title": "Welding Machine and Helmet",
+      "alt": "Editorial gouache illustration of a wheeled terracotta welding machine with a thick coiled cable, a welding torch and a dark brown protective welding helmet beside it.",
+      "path": "images/articles/spot/lib-business-welding-machine.png",
+      "tags": [
+        "business",
+        "welding",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-brisket",
+      "slug": "brisket",
+      "category": "munchies-food",
+      "title": "Smoked Brisket",
+      "alt": "Editorial gouache illustration of several thick slices of smoked beef brisket with a dark crust and rosy brown interior on a round wooden board.",
+      "path": "images/articles/spot/lib-munchies-brisket.png",
+      "tags": [
+        "munchies",
+        "brisket"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-film-editing-machine",
+      "slug": "film-editing-machine",
+      "category": "pop-culture-gaming",
+      "title": "Film Editing Machine",
+      "alt": "Editorial gouache illustration of a vintage film editing machine with a dark green body, a small square viewing hood and two reels of brown film mounted on its sides.",
+      "path": "images/articles/spot/lib-pop-film-editing-machine.png",
+      "tags": [
+        "pop",
+        "film",
+        "editing",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-crescent-herb-chopper",
+      "slug": "crescent-herb-chopper",
+      "category": "gear-accessories",
+      "title": "Crescent Herb Chopper",
+      "alt": "Editorial gouache illustration of a curved steel herb chopper with two wooden handles resting on a round dark wooden board covered with chopped green herbs.",
+      "path": "images/articles/spot/lib-gear-crescent-herb-chopper.png",
+      "tags": [
+        "gear",
+        "crescent",
+        "herb",
+        "chopper"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-conga-drum",
+      "slug": "conga-drum",
+      "category": "socal-culture",
+      "title": "Conga Drums",
+      "alt": "Editorial gouache illustration of a pair of short wooden conga drums with tapered walnut bodies, brass hardware and brown drumheads.",
+      "path": "images/articles/spot/lib-socal-conga-drum.png",
+      "tags": [
+        "socal",
+        "conga",
+        "drum"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-aquaponics-system",
+      "slug": "aquaponics-system",
+      "category": "grow-cultivation",
+      "title": "Aquaponics System",
+      "alt": "Editorial gouache illustration of a low aquaponics system with a glass tank of orange fish beneath a raised bed of green leafy plants connected by pipes.",
+      "path": "images/articles/spot/lib-grow-aquaponics-system.png",
+      "tags": [
+        "grow",
+        "aquaponics",
+        "system"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-utility-bucket-truck",
+      "slug": "utility-bucket-truck",
+      "category": "policy-law",
+      "title": "Utility Bucket Truck",
+      "alt": "Editorial gouache illustration of an olive green utility truck with a folded articulated boom and a work bucket behind the cab, without license plates.",
+      "path": "images/articles/spot/lib-policy-utility-bucket-truck.png",
+      "tags": [
+        "policy",
+        "utility",
+        "bucket",
+        "truck"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-human-nose-model",
+      "slug": "human-nose-model",
+      "category": "science-lab",
+      "title": "Human Nose Model",
+      "alt": "Editorial gouache illustration of a cross-section anatomical model of a human nose and nasal cavity showing curved inner passages in terracotta and brown, mounted on a small wooden base.",
+      "path": "images/articles/spot/lib-science-human-nose-model.png",
+      "tags": [
+        "science",
+        "human",
+        "nose",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-vintage-soda-fountain",
+      "slug": "vintage-soda-fountain",
+      "category": "business-retail",
+      "title": "Vintage Soda Fountain",
+      "alt": "Editorial gouache illustration of a vintage soda fountain with a curved wooden counter, several brass dispensing taps and two brown ceramic cups on the counter.",
+      "path": "images/articles/spot/lib-business-vintage-soda-fountain.png",
+      "tags": [
+        "business",
+        "vintage",
+        "soda",
+        "fountain"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-fried-chicken",
+      "slug": "fried-chicken",
+      "category": "munchies-food",
+      "title": "Fried Chicken",
+      "alt": "Editorial gouache illustration of a woven basket lined with dark green cloth holding pieces of golden brown crispy fried chicken.",
+      "path": "images/articles/spot/lib-munchies-fried-chicken.png",
+      "tags": [
+        "munchies",
+        "fried",
+        "chicken"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-taiko-drum",
+      "slug": "taiko-drum",
+      "category": "pop-culture-gaming",
+      "title": "Taiko Drum",
+      "alt": "Editorial gouache illustration of a large rounded brown taiko drum resting horizontally on a low wooden stand with two wooden drumsticks.",
+      "path": "images/articles/spot/lib-pop-taiko-drum.png",
+      "tags": [
+        "pop",
+        "taiko",
+        "drum"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-velvet-smoking-cap",
+      "slug": "velvet-smoking-cap",
+      "category": "gear-accessories",
+      "title": "Velvet Smoking Cap",
+      "alt": "Editorial gouache illustration of a dark burgundy velvet smoking cap with a rounded crown, an olive green band and a short golden brown tassel.",
+      "path": "images/articles/spot/lib-gear-velvet-smoking-cap.png",
+      "tags": [
+        "gear",
+        "velvet",
+        "smoking",
+        "cap"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
