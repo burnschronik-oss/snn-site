@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 504,
+  "count": 520,
   "categories": {
     "socal-culture": 66,
     "grow-cultivation": 69,
     "policy-law": 66,
     "science-lab": 65,
-    "business-retail": 62,
-    "munchies-food": 62,
-    "pop-culture-gaming": 57,
-    "gear-accessories": 57
+    "business-retail": 66,
+    "munchies-food": 66,
+    "pop-culture-gaming": 61,
+    "gear-accessories": 61
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -7908,6 +7908,254 @@
         "science",
         "porcelain",
         "crucible"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-pos-register",
+      "slug": "pos-register",
+      "category": "business-retail",
+      "title": "POS Register",
+      "alt": "Editorial gouache illustration of a point of sale register with blank screen.",
+      "path": "images/articles/spot/lib-business-pos-register.png",
+      "tags": [
+        "business",
+        "pos",
+        "register"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-receipt-printer",
+      "slug": "receipt-printer",
+      "category": "business-retail",
+      "title": "Receipt Printer",
+      "alt": "Editorial gouache illustration of a receipt printer with blank paper.",
+      "path": "images/articles/spot/lib-business-receipt-printer.png",
+      "tags": [
+        "business",
+        "receipt",
+        "printer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-cash-register-modern",
+      "slug": "cash-register-modern",
+      "category": "business-retail",
+      "title": "Modern Cash Register",
+      "alt": "Editorial gouache illustration of a modern cash register with blank display.",
+      "path": "images/articles/spot/lib-business-cash-register-modern.png",
+      "tags": [
+        "business",
+        "modern",
+        "cash",
+        "register"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-checkout-counter",
+      "slug": "checkout-counter",
+      "category": "business-retail",
+      "title": "Checkout Counter",
+      "alt": "Editorial gouache illustration of a checkout counter.",
+      "path": "images/articles/spot/lib-business-checkout-counter.png",
+      "tags": [
+        "business",
+        "checkout",
+        "counter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-stromboli",
+      "slug": "stromboli",
+      "category": "munchies-food",
+      "title": "Stromboli",
+      "alt": "Editorial gouache illustration of a stromboli.",
+      "path": "images/articles/spot/lib-munchies-stromboli.png",
+      "tags": [
+        "munchies",
+        "stromboli"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-garlic-bread",
+      "slug": "garlic-bread",
+      "category": "munchies-food",
+      "title": "Garlic Bread",
+      "alt": "Editorial gouache illustration of garlic bread slices.",
+      "path": "images/articles/spot/lib-munchies-garlic-bread.png",
+      "tags": [
+        "munchies",
+        "garlic",
+        "bread"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-breadsticks",
+      "slug": "breadsticks",
+      "category": "munchies-food",
+      "title": "Breadsticks",
+      "alt": "Editorial gouache illustration of breadsticks.",
+      "path": "images/articles/spot/lib-munchies-breadsticks.png",
+      "tags": [
+        "munchies",
+        "breadsticks"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-bacon-burger",
+      "slug": "bacon-burger",
+      "category": "munchies-food",
+      "title": "Bacon Burger",
+      "alt": "Editorial gouache illustration of a bacon cheeseburger.",
+      "path": "images/articles/spot/lib-munchies-bacon-burger.png",
+      "tags": [
+        "munchies",
+        "bacon",
+        "burger"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-cinema-film-splicer",
+      "slug": "cinema-film-splicer",
+      "category": "pop-culture-gaming",
+      "title": "Cinema Film Splicer",
+      "alt": "Editorial gouache illustration of a vintage film splicer on a small editing bench, no logos.",
+      "path": "images/articles/spot/lib-pop-cinema-film-splicer.png",
+      "tags": [
+        "pop",
+        "cinema",
+        "film",
+        "splicer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-bass-amplifier-combo",
+      "slug": "bass-amplifier-combo",
+      "category": "pop-culture-gaming",
+      "title": "Bass Amplifier Combo",
+      "alt": "Editorial gouache illustration of a bass guitar amplifier combo cabinet with a speaker grille, no logos.",
+      "path": "images/articles/spot/lib-pop-bass-amplifier-combo.png",
+      "tags": [
+        "pop",
+        "bass",
+        "amplifier",
+        "combo"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-festival-stage-lighting-truss",
+      "slug": "festival-stage-lighting-truss",
+      "category": "pop-culture-gaming",
+      "title": "Festival Stage Lighting Truss",
+      "alt": "Editorial gouache illustration of a small festival stage lighting truss with colored spotlights.",
+      "path": "images/articles/spot/lib-pop-festival-stage-lighting-truss.png",
+      "tags": [
+        "pop",
+        "festival",
+        "stage",
+        "lighting",
+        "truss"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-cd-player",
+      "slug": "cd-player",
+      "category": "pop-culture-gaming",
+      "title": "CD Player",
+      "alt": "Editorial gouache illustration of a CD player, no logos.",
+      "path": "images/articles/spot/lib-pop-cd-player.png",
+      "tags": [
+        "pop",
+        "cd",
+        "player"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-clear-acrylic-four-chamber-grinder",
+      "slug": "clear-acrylic-four-chamber-grinder",
+      "category": "gear-accessories",
+      "title": "Clear Acrylic Four-Chamber Grinder",
+      "alt": "Editorial gouache illustration of a clear acrylic herb grinder with a crank top, showing inner chambers.",
+      "path": "images/articles/spot/lib-gear-clear-acrylic-four-chamber-grinder.png",
+      "tags": [
+        "gear",
+        "clear",
+        "acrylic",
+        "four",
+        "chamber"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-rolling-tray-bamboo",
+      "slug": "rolling-tray-bamboo",
+      "category": "gear-accessories",
+      "title": "Bamboo Rolling Tray",
+      "alt": "Editorial gouache illustration of a bamboo rolling tray.",
+      "path": "images/articles/spot/lib-gear-rolling-tray-bamboo.png",
+      "tags": [
+        "gear",
+        "bamboo",
+        "rolling",
+        "tray"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-stash-jar-clear",
+      "slug": "stash-jar-clear",
+      "category": "gear-accessories",
+      "title": "Clear Stash Jar",
+      "alt": "Editorial gouache illustration of a clear glass stash jar.",
+      "path": "images/articles/spot/lib-gear-stash-jar-clear.png",
+      "tags": [
+        "gear",
+        "clear",
+        "stash",
+        "jar"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-lighter-torch-double",
+      "slug": "lighter-torch-double",
+      "category": "gear-accessories",
+      "title": "Double Flame Torch",
+      "alt": "Editorial gouache illustration of a double flame torch lighter, no logos.",
+      "path": "images/articles/spot/lib-gear-lighter-torch-double.png",
+      "tags": [
+        "gear",
+        "double",
+        "flame",
+        "torch"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
