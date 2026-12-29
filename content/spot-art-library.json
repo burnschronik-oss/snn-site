@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1589,
+  "count": 1605,
   "categories": {
-    "socal-culture": 199,
-    "grow-cultivation": 199,
-    "policy-law": 198,
-    "science-lab": 199,
-    "business-retail": 198,
-    "munchies-food": 199,
-    "pop-culture-gaming": 199,
-    "gear-accessories": 198
+    "socal-culture": 201,
+    "grow-cultivation": 201,
+    "policy-law": 200,
+    "science-lab": 201,
+    "business-retail": 200,
+    "munchies-food": 201,
+    "pop-culture-gaming": 201,
+    "gear-accessories": 200
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -24468,6 +24468,249 @@
         "gear",
         "copper",
         "wok"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-tiki-hut-bar",
+      "slug": "tiki-hut-bar",
+      "category": "socal-culture",
+      "title": "Tiki Hut Bar",
+      "alt": "Editorial gouache illustration of a small wide open air tiki bar with a thick thatched brown roof, bamboo supports and a curved wooden counter.",
+      "path": "images/articles/spot/lib-socal-tiki-hut-bar.png",
+      "tags": [
+        "socal",
+        "tiki",
+        "hut",
+        "bar"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-garden-shed",
+      "slug": "garden-shed",
+      "category": "grow-cultivation",
+      "title": "Garden Tool Shed",
+      "alt": "Editorial gouache illustration of a small weathered olive green garden shed with double wooden doors, a sloping brown shingle roof and climbing ivy on one side.",
+      "path": "images/articles/spot/lib-grow-garden-shed.png",
+      "tags": [
+        "grow",
+        "garden",
+        "shed"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-road-tunnel",
+      "slug": "road-tunnel",
+      "category": "policy-law",
+      "title": "Road Tunnel Entrance",
+      "alt": "Editorial gouache illustration of a wide arched road tunnel entrance built into a rocky hillside, with stone masonry around the opening and a dark roadway leading inside.",
+      "path": "images/articles/spot/lib-policy-road-tunnel.png",
+      "tags": [
+        "policy",
+        "road",
+        "tunnel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-water-clock",
+      "slug": "water-clock",
+      "category": "science-lab",
+      "title": "Ancient Water Clock",
+      "alt": "Editorial gouache illustration of an ancient water clock with an upper dark bronze bowl pouring a thin stream of water through a short spout into a wider lower bronze basin.",
+      "path": "images/articles/spot/lib-science-water-clock.png",
+      "tags": [
+        "science",
+        "water",
+        "clock"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-industrial-cable-reel",
+      "slug": "industrial-cable-reel",
+      "category": "business-retail",
+      "title": "Industrial Cable Reel",
+      "alt": "Editorial gouache illustration of a large wooden industrial cable reel wound with thick black cable, supported by a low dark green metal stand.",
+      "path": "images/articles/spot/lib-business-industrial-cable-reel.png",
+      "tags": [
+        "business",
+        "industrial",
+        "cable",
+        "reel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-shepherds-pie",
+      "slug": "shepherds-pie",
+      "category": "munchies-food",
+      "title": "Shepherd's Pie",
+      "alt": "Editorial gouache illustration of an oval baking dish of shepherd's pie with a golden browned mashed potato crust and one portion removed to reveal minced meat, peas and carrots underneath.",
+      "path": "images/articles/spot/lib-munchies-shepherds-pie.png",
+      "tags": [
+        "munchies",
+        "shepherds",
+        "pie"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-pommel-horse",
+      "slug": "pommel-horse",
+      "category": "pop-culture-gaming",
+      "title": "Gymnastics Pommel Horse",
+      "alt": "Editorial gouache illustration of a gymnastics pommel horse with a rounded brown leather body, two curved wooden handles and dark green metal supports on a low base.",
+      "path": "images/articles/spot/lib-pop-pommel-horse.png",
+      "tags": [
+        "pop",
+        "pommel",
+        "horse"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-vintage-suitcase",
+      "slug": "vintage-suitcase",
+      "category": "gear-accessories",
+      "title": "Vintage Suitcase",
+      "alt": "Editorial gouache illustration of a vintage hard sided suitcase in worn brown leather with brass corner protectors, two front latches and a curved top handle.",
+      "path": "images/articles/spot/lib-gear-vintage-suitcase.png",
+      "tags": [
+        "gear",
+        "vintage",
+        "suitcase"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-desert-scorpion",
+      "slug": "desert-scorpion",
+      "category": "socal-culture",
+      "title": "Desert Scorpion",
+      "alt": "Editorial gouache illustration of a natural dark amber desert scorpion with a raised curved tail and open pincers, resting on a flat brown stone.",
+      "path": "images/articles/spot/lib-socal-desert-scorpion.png",
+      "tags": [
+        "socal",
+        "desert",
+        "scorpion"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-dairy-cow",
+      "slug": "dairy-cow",
+      "category": "grow-cultivation",
+      "title": "Dairy Cow",
+      "alt": "Editorial gouache illustration of a realistic brown and cream dairy cow standing on a small patch of green grass.",
+      "path": "images/articles/spot/lib-grow-dairy-cow.png",
+      "tags": [
+        "grow",
+        "dairy",
+        "cow"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-public-recycling-bins",
+      "slug": "public-recycling-bins",
+      "category": "policy-law",
+      "title": "Public Recycling Bins",
+      "alt": "Editorial gouache illustration of a group of three public recycling bins made of dark green, ochre and rust brown metal, with curved hinged lids and a shared cast iron frame.",
+      "path": "images/articles/spot/lib-policy-public-recycling-bins.png",
+      "tags": [
+        "policy",
+        "public",
+        "recycling",
+        "bins"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-geological-strata-model",
+      "slug": "geological-strata-model",
+      "category": "science-lab",
+      "title": "Geological Strata Model",
+      "alt": "Editorial gouache illustration of a geological model of a cut block of earth with distinct wavy layers of red sandstone, dark brown shale, ochre limestone and green topsoil.",
+      "path": "images/articles/spot/lib-science-geological-strata-model.png",
+      "tags": [
+        "science",
+        "geological",
+        "strata",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-telephone-switchboard",
+      "slug": "telephone-switchboard",
+      "category": "business-retail",
+      "title": "Telephone Switchboard",
+      "alt": "Editorial gouache illustration of a vintage telephone switchboard with a curved walnut cabinet, rows of small round brass sockets and several coiled connecting cords plugged into its front panel.",
+      "path": "images/articles/spot/lib-business-telephone-switchboard.png",
+      "tags": [
+        "business",
+        "telephone",
+        "switchboard"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-scotch-eggs",
+      "slug": "scotch-eggs",
+      "category": "munchies-food",
+      "title": "Scotch Eggs",
+      "alt": "Editorial gouache illustration of two breaded Scotch eggs on a green ceramic plate, one cut in half to reveal sausage meat surrounding a firm orange yolk.",
+      "path": "images/articles/spot/lib-munchies-scotch-eggs.png",
+      "tags": [
+        "munchies",
+        "scotch",
+        "eggs"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-bobsled",
+      "slug": "bobsled",
+      "category": "pop-culture-gaming",
+      "title": "Bobsled",
+      "alt": "Editorial gouache illustration of a streamlined single seat bobsled with a dark green rounded body, a brown padded seat and curved metal runners underneath.",
+      "path": "images/articles/spot/lib-pop-bobsled.png",
+      "tags": [
+        "pop",
+        "bobsled"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-wooden-toolbox",
+      "slug": "wooden-toolbox",
+      "category": "gear-accessories",
+      "title": "Open Wooden Toolbox",
+      "alt": "Editorial gouache illustration of an open wooden toolbox with a central carrying handle and divided compartments holding a claw hammer, pliers and a wooden handled screwdriver.",
+      "path": "images/articles/spot/lib-gear-wooden-toolbox.png",
+      "tags": [
+        "gear",
+        "wooden",
+        "toolbox"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
