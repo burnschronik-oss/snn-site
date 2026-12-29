@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1741,
+  "count": 1757,
   "categories": {
-    "socal-culture": 219,
-    "grow-cultivation": 218,
-    "policy-law": 216,
-    "science-lab": 218,
-    "business-retail": 217,
-    "munchies-food": 218,
-    "pop-culture-gaming": 217,
-    "gear-accessories": 218
+    "socal-culture": 221,
+    "grow-cultivation": 219,
+    "policy-law": 218,
+    "science-lab": 220,
+    "business-retail": 220,
+    "munchies-food": 221,
+    "pop-culture-gaming": 218,
+    "gear-accessories": 220
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -26786,6 +26786,252 @@
         "dinosaur",
         "footprint",
         "fossil"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-construction-scaffolding",
+      "slug": "construction-scaffolding",
+      "category": "business-retail",
+      "title": "Construction Scaffolding",
+      "alt": "Editorial gouache illustration of a compact section of metal construction scaffolding with wooden platforms and diagonal braces.",
+      "path": "images/articles/spot/lib-business-construction-scaffolding.png",
+      "tags": [
+        "business",
+        "construction",
+        "scaffolding"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-caramel-apple",
+      "slug": "caramel-apple",
+      "category": "munchies-food",
+      "title": "Caramel Apple",
+      "alt": "Editorial gouache illustration of a red apple coated in dripping golden caramel and chopped nuts, with a short wooden stick.",
+      "path": "images/articles/spot/lib-munchies-caramel-apple.png",
+      "tags": [
+        "munchies",
+        "caramel",
+        "apple"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-butter-churn",
+      "slug": "butter-churn",
+      "category": "gear-accessories",
+      "title": "Butter Churn",
+      "alt": "Editorial gouache illustration of a wooden butter churn made of vertical staves with dark metal bands and a short wooden plunger handle.",
+      "path": "images/articles/spot/lib-gear-butter-churn.png",
+      "tags": [
+        "gear",
+        "butter",
+        "churn"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-stone-grain-mill",
+      "slug": "stone-grain-mill",
+      "category": "business-retail",
+      "title": "Stone Grain Mill",
+      "alt": "Editorial gouache illustration of a traditional wooden grain mill with round grinding stones and a wide wooden hopper filled with golden grain.",
+      "path": "images/articles/spot/lib-business-stone-grain-mill.png",
+      "tags": [
+        "business",
+        "stone",
+        "grain",
+        "mill"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-glazed-ham",
+      "slug": "glazed-ham",
+      "category": "munchies-food",
+      "title": "Glazed Ham",
+      "alt": "Editorial gouache illustration of a whole glazed ham with a scored diamond surface and caramelized amber crust on a ceramic platter.",
+      "path": "images/articles/spot/lib-munchies-glazed-ham.png",
+      "tags": [
+        "munchies",
+        "glazed",
+        "ham"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-trampoline",
+      "slug": "trampoline",
+      "category": "pop-culture-gaming",
+      "title": "Trampoline",
+      "alt": "Editorial gouache illustration of a round trampoline with a dark green jumping mat, metal springs and a thick padded terracotta rim.",
+      "path": "images/articles/spot/lib-pop-trampoline.png",
+      "tags": [
+        "pop",
+        "trampoline"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-hand-crank-ice-cream-maker",
+      "slug": "hand-crank-ice-cream-maker",
+      "category": "gear-accessories",
+      "title": "Hand-Crank Ice Cream Maker",
+      "alt": "Editorial gouache illustration of a vintage wooden bucket ice cream maker with a metal lid and a side hand crank.",
+      "path": "images/articles/spot/lib-gear-hand-crank-ice-cream-maker.png",
+      "tags": [
+        "gear",
+        "hand",
+        "crank",
+        "ice",
+        "cream",
+        "maker"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-moon-jellyfish",
+      "slug": "moon-jellyfish",
+      "category": "socal-culture",
+      "title": "Moon Jellyfish",
+      "alt": "Editorial gouache illustration of a golden amber moon jellyfish with a rounded bell and short trailing tentacles.",
+      "path": "images/articles/spot/lib-socal-moon-jellyfish.png",
+      "tags": [
+        "socal",
+        "moon",
+        "jellyfish"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-public-ev-charger",
+      "slug": "public-ev-charger",
+      "category": "policy-law",
+      "title": "Public Electric Vehicle Charger",
+      "alt": "Editorial gouache illustration of a public electric vehicle charging station with a dark green pedestal and a looped charging cable ending in a plug.",
+      "path": "images/articles/spot/lib-policy-public-ev-charger.png",
+      "tags": [
+        "policy",
+        "public",
+        "ev",
+        "charger"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-shark-jaw-specimen",
+      "slug": "shark-jaw-specimen",
+      "category": "science-lab",
+      "title": "Shark Jaw Specimen",
+      "alt": "Editorial gouache illustration of an open shark jaw specimen with curved rows of triangular teeth mounted on a small wooden base.",
+      "path": "images/articles/spot/lib-science-shark-jaw-specimen.png",
+      "tags": [
+        "science",
+        "shark",
+        "jaw",
+        "specimen"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-california-scrub-jay",
+      "slug": "california-scrub-jay",
+      "category": "socal-culture",
+      "title": "California Scrub Jay",
+      "alt": "Editorial gouache illustration of a California scrub jay standing with blue wings, a blue tail and a pale gray chest.",
+      "path": "images/articles/spot/lib-socal-california-scrub-jay.png",
+      "tags": [
+        "socal",
+        "california",
+        "scrub",
+        "jay"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-tea-plant",
+      "slug": "tea-plant",
+      "category": "grow-cultivation",
+      "title": "Tea Plant",
+      "alt": "Editorial gouache illustration of a compact tea bush with glossy dark green leaves and small white flowers growing from a mound of soil.",
+      "path": "images/articles/spot/lib-grow-tea-plant.png",
+      "tags": [
+        "grow",
+        "tea",
+        "plant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-subway-car",
+      "slug": "subway-car",
+      "category": "policy-law",
+      "title": "Subway Car",
+      "alt": "Editorial gouache illustration of a single subway passenger car painted terracotta and cream, resting on a short stretch of railway track.",
+      "path": "images/articles/spot/lib-policy-subway-car.png",
+      "tags": [
+        "policy",
+        "subway",
+        "car"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-jet-engine",
+      "slug": "jet-engine",
+      "category": "science-lab",
+      "title": "Jet Engine",
+      "alt": "Editorial gouache illustration of a cutaway jet engine model revealing circular fan blades and inner metal turbine machinery.",
+      "path": "images/articles/spot/lib-science-jet-engine.png",
+      "tags": [
+        "science",
+        "jet",
+        "engine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-bookbinding-press",
+      "slug": "bookbinding-press",
+      "category": "business-retail",
+      "title": "Bookbinding Press",
+      "alt": "Editorial gouache illustration of a traditional wooden bookbinding press with two large vertical screws pressing down on a stack of brown leather books.",
+      "path": "images/articles/spot/lib-business-bookbinding-press.png",
+      "tags": [
+        "business",
+        "bookbinding",
+        "press"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-fruit-trifle",
+      "slug": "fruit-trifle",
+      "category": "munchies-food",
+      "title": "Fruit Trifle",
+      "alt": "Editorial gouache illustration of a clear glass bowl of fruit trifle with layers of sponge cake, cream, strawberries and dark berries.",
+      "path": "images/articles/spot/lib-munchies-fruit-trifle.png",
+      "tags": [
+        "munchies",
+        "fruit",
+        "trifle"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

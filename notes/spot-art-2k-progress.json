@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1741,
+  "libraryCount": 1757,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch17Deferred for continuing after batch 17.",
-  "imageLimit": "Batch 17 in progress after 12 image-generation calls and added 32 pieces, library now 1741. Generate without reference images.",
+  "imageLimit": "Batch 17 in progress after 16 image-generation calls and added 48 pieces, library now 1757. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -195,9 +195,11 @@
         "lib-socal-surfboard-rack",
         "lib-socal-citrus-crate",
         "lib-socal-seaplane",
-        "lib-socal-classical-guitar"
+        "lib-socal-classical-guitar",
+        "lib-socal-moon-jellyfish",
+        "lib-socal-california-scrub-jay"
       ],
-      "doneCount": 187,
+      "doneCount": 189,
       "nextIndex": 52,
       "nextId": "lib-socal-picnic-table"
     },
@@ -388,9 +390,10 @@
         "lib-grow-aeroponic-tower",
         "lib-grow-wood-chipper",
         "lib-grow-draft-horse",
-        "lib-grow-farm-duck"
+        "lib-grow-farm-duck",
+        "lib-grow-tea-plant"
       ],
-      "doneCount": 186,
+      "doneCount": 187,
       "nextIndex": 90,
       "nextId": "lib-grow-plant-ties"
     },
@@ -579,9 +582,11 @@
         "lib-policy-coastal-breakwater",
         "lib-policy-accessibility-stairlift",
         "lib-policy-civil-warning-siren",
-        "lib-policy-municipal-water-valve"
+        "lib-policy-municipal-water-valve",
+        "lib-policy-public-ev-charger",
+        "lib-policy-subway-car"
       ],
-      "doneCount": 184,
+      "doneCount": 186,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -772,9 +777,11 @@
         "lib-science-human-skull-model",
         "lib-science-flower-anatomy-model",
         "lib-science-oscilloscope",
-        "lib-science-dinosaur-footprint-fossil"
+        "lib-science-dinosaur-footprint-fossil",
+        "lib-science-shark-jaw-specimen",
+        "lib-science-jet-engine"
       ],
-      "doneCount": 186,
+      "doneCount": 188,
       "nextIndex": 114,
       "nextId": "lib-science-inoculating-loop"
     },
@@ -964,9 +971,12 @@
         "lib-business-commercial-kitchen-range",
         "lib-business-fuel-pump",
         "lib-business-tire-changing-machine",
-        "lib-business-engine-hoist"
+        "lib-business-engine-hoist",
+        "lib-business-construction-scaffolding",
+        "lib-business-stone-grain-mill",
+        "lib-business-bookbinding-press"
       ],
-      "doneCount": 185,
+      "doneCount": 188,
       "nextIndex": 114,
       "nextId": "lib-business-bank-teller-counter"
     },
@@ -1157,9 +1167,12 @@
         "lib-munchies-philly-cheesesteak",
         "lib-munchies-cracked-coconut",
         "lib-munchies-cherries",
-        "lib-munchies-starfruit"
+        "lib-munchies-starfruit",
+        "lib-munchies-caramel-apple",
+        "lib-munchies-glazed-ham",
+        "lib-munchies-fruit-trifle"
       ],
-      "doneCount": 186,
+      "doneCount": 189,
       "nextIndex": 65,
       "nextId": "lib-munchies-funnel-cake"
     },
@@ -1349,9 +1362,10 @@
         "lib-pop-swing-ride",
         "lib-pop-melodica",
         "lib-pop-balalaika",
-        "lib-pop-steam-calliope"
+        "lib-pop-steam-calliope",
+        "lib-pop-trampoline"
       ],
-      "doneCount": 185,
+      "doneCount": 186,
       "nextIndex": 86,
       "nextId": "lib-pop-teacup-ride"
     },
@@ -1542,14 +1556,16 @@
         "lib-gear-rock-salt-lamp",
         "lib-gear-vintage-toaster",
         "lib-gear-waffle-iron",
-        "lib-gear-manual-meat-grinder"
+        "lib-gear-manual-meat-grinder",
+        "lib-gear-butter-churn",
+        "lib-gear-hand-crank-ice-cream-maker"
       ],
-      "doneCount": 186,
+      "doneCount": 188,
       "nextIndex": 97,
       "nextId": "lib-gear-carved-dresser"
     }
   },
-  "doneTotal": 1485,
+  "doneTotal": 1501,
   "nextRoundRobin": [
     "lib-socal-picnic-table",
     "lib-grow-plant-ties",
@@ -2839,6 +2855,14 @@
       {
         "id": "lib-policy-library-book-return",
         "reason": "Looks like a generic cabinet or mailbox rather than a library book return"
+      },
+      {
+        "id": "lib-pop-roulette-wheel",
+        "reason": "Roulette wheel contains digits"
+      },
+      {
+        "id": "lib-pop-exercise-bike",
+        "reason": "Leftover white background inside the frame"
       }
     ],
     "note": "Selected subjects start from the batch 16 suggestions. Suitable suggested subjects were retained; unsuitable, generic or near-duplicate subjects were replaced with distinct objects. Earlier pending subjects remain in the subject list."
