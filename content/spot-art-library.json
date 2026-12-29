@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1446,
+  "count": 1462,
   "categories": {
-    "socal-culture": 181,
-    "grow-cultivation": 181,
-    "policy-law": 181,
-    "science-lab": 181,
-    "business-retail": 181,
-    "munchies-food": 180,
-    "pop-culture-gaming": 180,
-    "gear-accessories": 181
+    "socal-culture": 183,
+    "grow-cultivation": 183,
+    "policy-law": 183,
+    "science-lab": 183,
+    "business-retail": 183,
+    "munchies-food": 182,
+    "pop-culture-gaming": 182,
+    "gear-accessories": 183
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -22300,6 +22300,250 @@
         "laundromat",
         "washing",
         "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-shakshuka",
+      "slug": "shakshuka",
+      "category": "munchies-food",
+      "title": "Shakshuka",
+      "alt": "Editorial gouache illustration of a shallow black cast iron skillet of shakshuka with thick red tomato and pepper sauce, three poached eggs with orange yolks and scattered green herbs.",
+      "path": "images/articles/spot/lib-munchies-shakshuka.png",
+      "tags": [
+        "munchies",
+        "shakshuka"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-bassoon",
+      "slug": "bassoon",
+      "category": "pop-culture-gaming",
+      "title": "Bassoon",
+      "alt": "Editorial gouache illustration of a tall wooden bassoon with a long dark brown body, antique brass keys and a curved metal crook at the top ending in a reed.",
+      "path": "images/articles/spot/lib-pop-bassoon.png",
+      "tags": [
+        "pop",
+        "bassoon"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-copper-coal-scuttle",
+      "slug": "copper-coal-scuttle",
+      "category": "gear-accessories",
+      "title": "Copper Coal Scuttle",
+      "alt": "Editorial gouache illustration of a hinged antique copper coal scuttle with a rounded hood, an arched wooden handle and a few dark lumps of coal.",
+      "path": "images/articles/spot/lib-gear-copper-coal-scuttle.png",
+      "tags": [
+        "gear",
+        "copper",
+        "coal",
+        "scuttle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-olive-branch",
+      "slug": "olive-branch",
+      "category": "socal-culture",
+      "title": "Olive Branch",
+      "alt": "Editorial gouache illustration of a curved woody olive branch with narrow silvery green leaves and several ripe dark purple olives.",
+      "path": "images/articles/spot/lib-socal-olive-branch.png",
+      "tags": [
+        "socal",
+        "olive",
+        "branch"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-cacao-pods",
+      "slug": "cacao-pods",
+      "category": "grow-cultivation",
+      "title": "Cacao Pods",
+      "alt": "Editorial gouache illustration of a short brown cacao tree branch bearing several large ridged oval cacao pods in ochre and burnt orange, with two broad dark green leaves.",
+      "path": "images/articles/spot/lib-grow-cacao-pods.png",
+      "tags": [
+        "grow",
+        "cacao",
+        "pods"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-bronze-equestrian-statue",
+      "slug": "bronze-equestrian-statue",
+      "category": "policy-law",
+      "title": "Bronze Equestrian Statue",
+      "alt": "Editorial gouache illustration of a realistic bronze statue of an anonymous rider on a standing horse, mounted on a plain tiered gray stone pedestal.",
+      "path": "images/articles/spot/lib-policy-bronze-equestrian-statue.png",
+      "tags": [
+        "policy",
+        "bronze",
+        "equestrian",
+        "statue"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-human-lungs-model",
+      "slug": "human-lungs-model",
+      "category": "science-lab",
+      "title": "Anatomical Lungs Model",
+      "alt": "Editorial gouache illustration of a detailed anatomical model of human lungs in muted reddish brown, with a branching tan bronchial tree and a trachea, mounted on a dark base.",
+      "path": "images/articles/spot/lib-science-human-lungs-model.png",
+      "tags": [
+        "science",
+        "human",
+        "lungs",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-commercial-floor-buffer",
+      "slug": "commercial-floor-buffer",
+      "category": "business-retail",
+      "title": "Commercial Floor Buffer",
+      "alt": "Editorial gouache illustration of a commercial floor buffer with a wide round dark base, an olive green motor housing and a long upright handle with two grips.",
+      "path": "images/articles/spot/lib-business-commercial-floor-buffer.png",
+      "tags": [
+        "business",
+        "commercial",
+        "floor",
+        "buffer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-moroccan-tagine",
+      "slug": "moroccan-tagine",
+      "category": "munchies-food",
+      "title": "Moroccan Tagine",
+      "alt": "Editorial gouache illustration of a terracotta Moroccan tagine with its tall conical lid lifted and leaning beside the base, revealing a brown stew with olives and apricots.",
+      "path": "images/articles/spot/lib-munchies-moroccan-tagine.png",
+      "tags": [
+        "munchies",
+        "moroccan",
+        "tagine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-pan-flute",
+      "slug": "pan-flute",
+      "category": "pop-culture-gaming",
+      "title": "Pan Flute",
+      "alt": "Editorial gouache illustration of a handheld pan flute made of warm brown bamboo tubes arranged from longest to shortest and bound together with dark leather cord.",
+      "path": "images/articles/spot/lib-pop-pan-flute.png",
+      "tags": [
+        "pop",
+        "pan",
+        "flute"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-wooden-hot-tub",
+      "slug": "wooden-hot-tub",
+      "category": "gear-accessories",
+      "title": "Cedar Hot Tub",
+      "alt": "Editorial gouache illustration of a round cedar hot tub made of vertical wooden staves with dark metal hoops, green brown water and a short wooden step.",
+      "path": "images/articles/spot/lib-gear-wooden-hot-tub.png",
+      "tags": [
+        "gear",
+        "wooden",
+        "hot",
+        "tub"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-octopus",
+      "slug": "octopus",
+      "category": "socal-culture",
+      "title": "Octopus",
+      "alt": "Editorial gouache illustration of a realistic reddish brown octopus with a rounded mantle and curling arms showing rows of suckers, resting on a dark rocky base.",
+      "path": "images/articles/spot/lib-socal-octopus.png",
+      "tags": [
+        "socal",
+        "octopus"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-rose-arbor",
+      "slug": "rose-arbor",
+      "category": "grow-cultivation",
+      "title": "Rose Arbor",
+      "alt": "Editorial gouache illustration of a freestanding arched wooden garden arbor covered with climbing dark green rose vines and muted deep red roses.",
+      "path": "images/articles/spot/lib-grow-rose-arbor.png",
+      "tags": [
+        "grow",
+        "rose",
+        "arbor"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-bicycle-sharing-station",
+      "slug": "bicycle-sharing-station",
+      "category": "policy-law",
+      "title": "Bicycle Sharing Station",
+      "alt": "Editorial gouache illustration of a public bicycle sharing station with a row of dark green docking posts holding three upright bicycles with front baskets.",
+      "path": "images/articles/spot/lib-policy-bicycle-sharing-station.png",
+      "tags": [
+        "policy",
+        "bicycle",
+        "sharing",
+        "station"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-vertebral-column",
+      "slug": "vertebral-column",
+      "category": "science-lab",
+      "title": "Human Spine Model",
+      "alt": "Editorial gouache illustration of an anatomical model of an upright human spine showing its natural curved column of warm tan vertebrae and the attached pelvis, on a dark wooden stand.",
+      "path": "images/articles/spot/lib-science-vertebral-column.png",
+      "tags": [
+        "science",
+        "vertebral",
+        "column"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-construction-tower-crane",
+      "slug": "construction-tower-crane",
+      "category": "business-retail",
+      "title": "Construction Tower Crane",
+      "alt": "Editorial gouache illustration of a tall construction tower crane painted muted ochre, with a lattice mast, a long horizontal jib, a counterweight and a hanging hook.",
+      "path": "images/articles/spot/lib-business-construction-tower-crane.png",
+      "tags": [
+        "business",
+        "construction",
+        "tower",
+        "crane"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

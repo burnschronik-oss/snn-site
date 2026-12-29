@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1446,
+  "libraryCount": 1462,
   "targetCount": 2048,
-  "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch14Deferred for continuing after batch 13.",
-  "imageLimit": "Batch 14 in progress after 4 image-generation calls and added 16 pieces, library now 1446. Generate without reference images.",
+  "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch14Deferred for continuing after batch 14.",
+  "imageLimit": "Batch 14 in progress after 8 image-generation calls and added 32 pieces, library now 1462. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -157,9 +157,11 @@
         "lib-socal-mission-style-chair",
         "lib-socal-spanish-mission-building",
         "lib-socal-california-poppy",
-        "lib-socal-lupine"
+        "lib-socal-lupine",
+        "lib-socal-olive-branch",
+        "lib-socal-octopus"
       ],
-      "doneCount": 149,
+      "doneCount": 151,
       "nextIndex": 49,
       "nextId": "lib-socal-fire-pit-chairs"
     },
@@ -313,9 +315,11 @@
         "lib-grow-garden-toad",
         "lib-grow-nettle",
         "lib-grow-lotus-seed-pod",
-        "lib-grow-venus-flytrap"
+        "lib-grow-venus-flytrap",
+        "lib-grow-cacao-pods",
+        "lib-grow-rose-arbor"
       ],
-      "doneCount": 149,
+      "doneCount": 151,
       "nextIndex": 79,
       "nextId": "lib-grow-watering-can-plastic"
     },
@@ -469,9 +473,11 @@
         "lib-policy-canal-lock-gates",
         "lib-policy-bronze-eagle-statue",
         "lib-policy-snowplow",
-        "lib-policy-drawbridge"
+        "lib-policy-drawbridge",
+        "lib-policy-bronze-equestrian-statue",
+        "lib-policy-bicycle-sharing-station"
       ],
-      "doneCount": 149,
+      "doneCount": 151,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -625,9 +631,11 @@
         "lib-science-fossil-mammoth-tusk",
         "lib-science-wind-tunnel",
         "lib-science-space-shuttle",
-        "lib-science-ringed-planet"
+        "lib-science-ringed-planet",
+        "lib-science-human-lungs-model",
+        "lib-science-vertebral-column"
       ],
-      "doneCount": 149,
+      "doneCount": 151,
       "nextIndex": 71,
       "nextId": "lib-science-astrolabe"
     },
@@ -781,9 +789,11 @@
         "lib-business-cobbler-workbench",
         "lib-business-brick-bakery-oven",
         "lib-business-bulldozer",
-        "lib-business-laundromat-washing-machine"
+        "lib-business-laundromat-washing-machine",
+        "lib-business-commercial-floor-buffer",
+        "lib-business-construction-tower-crane"
       ],
-      "doneCount": 149,
+      "doneCount": 151,
       "nextIndex": 67,
       "nextId": "lib-business-invoice-spike-on-base"
     },
@@ -936,9 +946,11 @@
         "lib-munchies-quiche-lorraine",
         "lib-munchies-dragon-fruit",
         "lib-munchies-bibimbap",
-        "lib-munchies-scone"
+        "lib-munchies-scone",
+        "lib-munchies-shakshuka",
+        "lib-munchies-moroccan-tagine"
       ],
-      "doneCount": 148,
+      "doneCount": 150,
       "nextIndex": 43,
       "nextId": "lib-munchies-fried-chicken"
     },
@@ -1091,9 +1103,11 @@
         "lib-pop-croquet-set",
         "lib-pop-barbell",
         "lib-pop-unicycle",
-        "lib-pop-didgeridoo"
+        "lib-pop-didgeridoo",
+        "lib-pop-bassoon",
+        "lib-pop-pan-flute"
       ],
-      "doneCount": 148,
+      "doneCount": 150,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -1247,14 +1261,16 @@
         "lib-gear-copper-bed-warmer",
         "lib-gear-trifold-dressing-vanity",
         "lib-gear-oak-kitchen-hutch",
-        "lib-gear-glass-punch-bowl"
+        "lib-gear-glass-punch-bowl",
+        "lib-gear-copper-coal-scuttle",
+        "lib-gear-wooden-hot-tub"
       ],
-      "doneCount": 149,
+      "doneCount": 151,
       "nextIndex": 87,
       "nextId": "lib-gear-doob-tube-plastic"
     }
   },
-  "doneTotal": 1190,
+  "doneTotal": 1206,
   "nextRoundRobin": [
     "lib-socal-fire-pit-chairs",
     "lib-grow-watering-can-plastic",
