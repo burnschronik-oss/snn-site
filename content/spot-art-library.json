@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1242,
+  "count": 1258,
   "categories": {
-    "socal-culture": 156,
-    "grow-cultivation": 154,
-    "policy-law": 155,
-    "science-lab": 155,
-    "business-retail": 156,
-    "munchies-food": 155,
-    "pop-culture-gaming": 156,
-    "gear-accessories": 155
+    "socal-culture": 157,
+    "grow-cultivation": 157,
+    "policy-law": 157,
+    "science-lab": 157,
+    "business-retail": 158,
+    "munchies-food": 157,
+    "pop-culture-gaming": 158,
+    "gear-accessories": 157
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -19217,6 +19217,248 @@
         "socal",
         "yucca",
         "plant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-rosemary-plant",
+      "slug": "rosemary-plant",
+      "category": "grow-cultivation",
+      "title": "Rosemary Plant",
+      "alt": "Editorial gouache illustration of an upright bushy rosemary plant with dark green needle-like leaves and tiny pale lavender flowers, growing in a weathered olive glazed ceramic pot.",
+      "path": "images/articles/spot/lib-grow-rosemary-plant.png",
+      "tags": [
+        "grow",
+        "rosemary",
+        "plant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-fractional-column",
+      "slug": "fractional-column",
+      "category": "science-lab",
+      "title": "Fractional Distillation Column",
+      "alt": "Editorial gouache illustration of a tall fractional distillation apparatus with a bulbous dark amber boiling flask below a long vertical column divided into several stacked glass sections, a side outlet near the top, and a dark metal supporting stand.",
+      "path": "images/articles/spot/lib-science-fractional-column.png",
+      "tags": [
+        "science",
+        "fractional",
+        "distillation",
+        "column"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-town-hall",
+      "slug": "town-hall",
+      "category": "policy-law",
+      "title": "New England Town Hall",
+      "alt": "Editorial gouache illustration of a standalone small-town hall building with ochre wooden siding, a steep dark green roof, a tall square clock tower without visible numerals, and a covered front porch with steps.",
+      "path": "images/articles/spot/lib-policy-town-hall.png",
+      "tags": [
+        "policy",
+        "town",
+        "hall",
+        "building"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-clover",
+      "slug": "clover",
+      "category": "grow-cultivation",
+      "title": "Clover Patch",
+      "alt": "Editorial gouache illustration of a small patch of green clover plants with three-part leaves and several rounded dusty pink flower heads growing from a compact mound of dark soil.",
+      "path": "images/articles/spot/lib-grow-clover.png",
+      "tags": [
+        "grow",
+        "clover",
+        "patch"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-carrot-cake",
+      "slug": "carrot-cake",
+      "category": "munchies-food",
+      "title": "Carrot Cake",
+      "alt": "Editorial gouache illustration of a thick slice of layered carrot cake with warm brown spiced sponge and opaque cream-colored frosting, topped with walnuts, on a small dark green ceramic plate.",
+      "path": "images/articles/spot/lib-munchies-carrot-cake.png",
+      "tags": [
+        "munchies",
+        "carrot",
+        "cake"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-clawfoot-bathtub",
+      "slug": "clawfoot-bathtub",
+      "category": "gear-accessories",
+      "title": "Clawfoot Bathtub",
+      "alt": "Editorial gouache illustration of a vintage freestanding bathtub with a dark olive exterior, cream interior, four antique brass claw feet and a brass faucet at one end.",
+      "path": "images/articles/spot/lib-gear-clawfoot-bathtub.png",
+      "tags": [
+        "gear",
+        "clawfoot",
+        "bathtub"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-roller-coaster",
+      "slug": "roller-coaster",
+      "category": "pop-culture-gaming",
+      "title": "Roller Coaster",
+      "alt": "Editorial gouache illustration of a wooden roller coaster with a raised curving track, a steep drop, a dense timber support structure and a small terracotta train near the top.",
+      "path": "images/articles/spot/lib-pop-roller-coaster.png",
+      "tags": [
+        "pop",
+        "roller",
+        "coaster"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-tesla-coil",
+      "slug": "tesla-coil",
+      "category": "science-lab",
+      "title": "Tesla Coil",
+      "alt": "Editorial gouache illustration of a vintage Tesla coil with a broad dark wooden base, a tall cylindrical copper-wound column and a large polished bronze toroidal ring on top.",
+      "path": "images/articles/spot/lib-science-tesla-coil.png",
+      "tags": [
+        "science",
+        "tesla",
+        "coil"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-barber-chair",
+      "slug": "barber-chair",
+      "category": "business-retail",
+      "title": "Barber Chair",
+      "alt": "Editorial gouache illustration of a vintage barber chair with deep burgundy leather upholstery, a separate headrest, dark wooden armrests, a brass footrest and a heavy round pedestal base.",
+      "path": "images/articles/spot/lib-business-barber-chair.png",
+      "tags": [
+        "business",
+        "barber",
+        "chair"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-jacaranda",
+      "slug": "jacaranda",
+      "category": "socal-culture",
+      "title": "Jacaranda Tree",
+      "alt": "Editorial gouache illustration of a mature jacaranda tree with a short twisting brown trunk, spreading branches and a broad crown of muted purple blossoms and feathery green leaves.",
+      "path": "images/articles/spot/lib-socal-jacaranda.png",
+      "tags": [
+        "socal",
+        "jacaranda",
+        "blossoms"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-fire-hydrant",
+      "slug": "fire-hydrant",
+      "category": "policy-law",
+      "title": "Cast Iron Fire Hydrant",
+      "alt": "Editorial gouache illustration of a sturdy cast iron municipal fire hydrant painted muted terracotta red, with a domed top, two side outlets and a bolted circular base.",
+      "path": "images/articles/spot/lib-policy-fire-hydrant.png",
+      "tags": [
+        "policy",
+        "fire",
+        "hydrant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-rotary-tiller",
+      "slug": "rotary-tiller",
+      "category": "grow-cultivation",
+      "title": "Garden Rotary Tiller",
+      "alt": "Editorial gouache illustration of a walk-behind garden rotary tiller with a terracotta engine housing, two long black handlebars, two small wheels and curved steel tilling blades.",
+      "path": "images/articles/spot/lib-grow-rotary-tiller.png",
+      "tags": [
+        "grow",
+        "rotary",
+        "tiller"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-creme-brulee",
+      "slug": "creme-brulee",
+      "category": "munchies-food",
+      "title": "Creme Brulee",
+      "alt": "Editorial gouache illustration of a shallow terracotta ramekin of creme brulee with a caramelized golden-brown crust, a small portion broken to reveal the yellow custard beneath.",
+      "path": "images/articles/spot/lib-munchies-creme-brulee.png",
+      "tags": [
+        "munchies",
+        "creme",
+        "brulee"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-roll-top-desk",
+      "slug": "roll-top-desk",
+      "category": "gear-accessories",
+      "title": "Roll Top Desk",
+      "alt": "Editorial gouache illustration of a vintage walnut roll-top desk with its curved slatted cover raised, revealing small wooden pigeonholes, a writing surface and lower drawers.",
+      "path": "images/articles/spot/lib-gear-roll-top-desk.png",
+      "tags": [
+        "gear",
+        "roll",
+        "top",
+        "desk"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-stereoscope",
+      "slug": "stereoscope",
+      "category": "pop-culture-gaming",
+      "title": "Antique Stereoscope",
+      "alt": "Editorial gouache illustration of an antique handheld stereoscope with a walnut handle, a dark curved viewing hood with two brass eyepiece lenses and a sliding holder displaying two abstract sepia mountain views.",
+      "path": "images/articles/spot/lib-pop-stereoscope.png",
+      "tags": [
+        "pop",
+        "stereoscope"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-barber-pole",
+      "slug": "barber-pole",
+      "category": "business-retail",
+      "title": "Barber Pole",
+      "alt": "Editorial gouache illustration of a traditional barber pole with diagonal terracotta, dark blue and cream stripes, enclosed between brass caps and mounted on a small wall bracket.",
+      "path": "images/articles/spot/lib-business-barber-pole.png",
+      "tags": [
+        "business",
+        "barber",
+        "pole"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
