@@ -2,7 +2,7 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 568,
+  "libraryCount": 584,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done.",
   "imageLimit": "Batch 4 is in progress; each run is limited to 24 image-generation calls. Generate without reference images.",
@@ -329,11 +329,19 @@
         "lib-pop-vcr-player",
         "lib-pop-cassette-deck",
         "lib-pop-reel-to-reel",
-        "lib-pop-hi-fi-receiver"
+        "lib-pop-hi-fi-receiver",
+        "lib-pop-pop-filter",
+        "lib-pop-equalizer",
+        "lib-pop-effects-pedal",
+        "lib-pop-guitar-strap",
+        "lib-pop-guitar-stand",
+        "lib-pop-metronome",
+        "lib-pop-music-stand",
+        "lib-pop-conductor-podium"
       ],
-      "doneCount": 33,
-      "nextIndex": 34,
-      "nextId": "lib-pop-pop-filter"
+      "doneCount": 41,
+      "nextIndex": 42,
+      "nextId": "lib-pop-film-canister"
     },
     "gear-accessories": {
       "done": [
@@ -369,14 +377,22 @@
         "lib-gear-hemp-wick-dispenser-tin",
         "lib-gear-ashtray-glass-round",
         "lib-gear-stash-box-bamboo",
-        "lib-gear-tabletop-dab-torch"
+        "lib-gear-tabletop-dab-torch",
+        "lib-gear-coin-sized-pocket-grinder",
+        "lib-gear-rolling-tray-tin",
+        "lib-gear-flexible-neck-utility-lighter",
+        "lib-gear-mechanical-gram-scale",
+        "lib-gear-ceramic-wick-holder",
+        "lib-gear-pipe-case",
+        "lib-gear-lidded-ashtray",
+        "lib-gear-lighter-torch-single"
       ],
-      "doneCount": 33,
-      "nextIndex": 27,
-      "nextId": "lib-gear-coin-sized-pocket-grinder"
+      "doneCount": 41,
+      "nextIndex": 28,
+      "nextId": "lib-gear-large-herb-grinder-with-crank"
     }
   },
-  "doneTotal": 312,
+  "doneTotal": 328,
   "nextRoundRobin": [
     "lib-socal-tide-pool-anemone",
     "lib-grow-plastic-nursery-pot",
@@ -384,7 +400,7 @@
     "lib-science-hplc-vial",
     "lib-business-price-gun",
     "lib-munchies-onion-rings",
-    "lib-pop-pop-filter",
-    "lib-gear-coin-sized-pocket-grinder"
+    "lib-pop-film-canister",
+    "lib-gear-large-herb-grinder-with-crank"
   ]
 }

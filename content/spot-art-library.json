@@ -2,7 +2,7 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 568,
+  "count": 584,
   "categories": {
     "socal-culture": 74,
     "grow-cultivation": 73,
@@ -10,8 +10,8 @@
     "science-lab": 73,
     "business-retail": 74,
     "munchies-food": 70,
-    "pop-culture-gaming": 65,
-    "gear-accessories": 65
+    "pop-culture-gaming": 73,
+    "gear-accessories": 73
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -8897,6 +8897,254 @@
         "business",
         "tissue",
         "paper"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-pop-filter",
+      "slug": "pop-filter",
+      "category": "pop-culture-gaming",
+      "title": "Microphone Pop Filter",
+      "alt": "Editorial gouache illustration of a microphone pop filter.",
+      "path": "images/articles/spot/lib-pop-pop-filter.png",
+      "tags": [
+        "pop",
+        "microphone",
+        "filter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-equalizer",
+      "slug": "equalizer",
+      "category": "pop-culture-gaming",
+      "title": "Audio Equalizer",
+      "alt": "Editorial gouache illustration of an audio equalizer.",
+      "path": "images/articles/spot/lib-pop-equalizer.png",
+      "tags": [
+        "pop",
+        "audio",
+        "equalizer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-effects-pedal",
+      "slug": "effects-pedal",
+      "category": "pop-culture-gaming",
+      "title": "Guitar Effects Pedal",
+      "alt": "Editorial gouache illustration of a guitar effects pedal with blank knobs, no logos.",
+      "path": "images/articles/spot/lib-pop-effects-pedal.png",
+      "tags": [
+        "pop",
+        "guitar",
+        "effects",
+        "pedal"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-guitar-strap",
+      "slug": "guitar-strap",
+      "category": "pop-culture-gaming",
+      "title": "Guitar Strap",
+      "alt": "Editorial gouache illustration of a guitar strap.",
+      "path": "images/articles/spot/lib-pop-guitar-strap.png",
+      "tags": [
+        "pop",
+        "guitar",
+        "strap"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-coin-sized-pocket-grinder",
+      "slug": "coin-sized-pocket-grinder",
+      "category": "gear-accessories",
+      "title": "Coin-Sized Pocket Grinder",
+      "alt": "Editorial gouache illustration of a small coin-sized round pocket herb grinder with a knurled edge.",
+      "path": "images/articles/spot/lib-gear-coin-sized-pocket-grinder.png",
+      "tags": [
+        "gear",
+        "coin",
+        "sized",
+        "pocket",
+        "grinder"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-rolling-tray-tin",
+      "slug": "rolling-tray-tin",
+      "category": "gear-accessories",
+      "title": "Tin Rolling Tray",
+      "alt": "Editorial gouache illustration of a tin rolling tray with blank surface.",
+      "path": "images/articles/spot/lib-gear-rolling-tray-tin.png",
+      "tags": [
+        "gear",
+        "tin",
+        "rolling",
+        "tray"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-flexible-neck-utility-lighter",
+      "slug": "flexible-neck-utility-lighter",
+      "category": "gear-accessories",
+      "title": "Flexible Neck Utility Lighter",
+      "alt": "Editorial gouache illustration of a flexible neck utility lighter, blank body, no logos.",
+      "path": "images/articles/spot/lib-gear-flexible-neck-utility-lighter.png",
+      "tags": [
+        "gear",
+        "flexible",
+        "neck",
+        "utility",
+        "lighter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-mechanical-gram-scale",
+      "slug": "mechanical-gram-scale",
+      "category": "gear-accessories",
+      "title": "Mechanical Gram Scale",
+      "alt": "Editorial gouache illustration of a small mechanical gram scale with a round dial and metal pan, no numbers.",
+      "path": "images/articles/spot/lib-gear-mechanical-gram-scale.png",
+      "tags": [
+        "gear",
+        "mechanical",
+        "gram",
+        "scale"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-guitar-stand",
+      "slug": "guitar-stand",
+      "category": "pop-culture-gaming",
+      "title": "Guitar Stand",
+      "alt": "Editorial gouache illustration of a guitar stand.",
+      "path": "images/articles/spot/lib-pop-guitar-stand.png",
+      "tags": [
+        "pop",
+        "guitar",
+        "stand"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-metronome",
+      "slug": "metronome",
+      "category": "pop-culture-gaming",
+      "title": "Metronome",
+      "alt": "Editorial gouache illustration of a metronome.",
+      "path": "images/articles/spot/lib-pop-metronome.png",
+      "tags": [
+        "pop",
+        "metronome"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-music-stand",
+      "slug": "music-stand",
+      "category": "pop-culture-gaming",
+      "title": "Music Stand",
+      "alt": "Editorial gouache illustration of a music stand with blank sheet.",
+      "path": "images/articles/spot/lib-pop-music-stand.png",
+      "tags": [
+        "pop",
+        "music",
+        "stand"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-conductor-podium",
+      "slug": "conductor-podium",
+      "category": "pop-culture-gaming",
+      "title": "Conductor Podium",
+      "alt": "Editorial gouache illustration of a wooden conductor podium with a small railing.",
+      "path": "images/articles/spot/lib-pop-conductor-podium.png",
+      "tags": [
+        "pop",
+        "conductor",
+        "podium"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-ceramic-wick-holder",
+      "slug": "ceramic-wick-holder",
+      "category": "gear-accessories",
+      "title": "Ceramic Wick Holder",
+      "alt": "Editorial gouache illustration of a small ceramic wick holder stand with a coiled hemp wick.",
+      "path": "images/articles/spot/lib-gear-ceramic-wick-holder.png",
+      "tags": [
+        "gear",
+        "ceramic",
+        "wick",
+        "holder"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-pipe-case",
+      "slug": "pipe-case",
+      "category": "gear-accessories",
+      "title": "Pipe Case",
+      "alt": "Editorial gouache illustration of a padded pipe case.",
+      "path": "images/articles/spot/lib-gear-pipe-case.png",
+      "tags": [
+        "gear",
+        "pipe",
+        "case"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-lidded-ashtray",
+      "slug": "lidded-ashtray",
+      "category": "gear-accessories",
+      "title": "Lidded Ashtray",
+      "alt": "Editorial gouache illustration of a ceramic ashtray with a fitted lid and cork knocker.",
+      "path": "images/articles/spot/lib-gear-lidded-ashtray.png",
+      "tags": [
+        "gear",
+        "lidded",
+        "ashtray"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-lighter-torch-single",
+      "slug": "lighter-torch-single",
+      "category": "gear-accessories",
+      "title": "Single Flame Torch",
+      "alt": "Editorial gouache illustration of a single flame torch lighter, no logos.",
+      "path": "images/articles/spot/lib-gear-lighter-torch-single.png",
+      "tags": [
+        "gear",
+        "single",
+        "flame",
+        "torch"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
