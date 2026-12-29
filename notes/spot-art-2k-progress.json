@@ -2,7 +2,7 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 616,
+  "libraryCount": 632,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done.",
   "imageLimit": "Batch 5 is in progress; each run is limited to 24 image-generation calls.",
@@ -54,11 +54,16 @@
         "lib-socal-tide-pool-anemone",
         "lib-socal-driftwood-piece",
         "lib-socal-beach-glass",
-        "lib-socal-hammock"
+        "lib-socal-hammock",
+        "lib-socal-adirondack-chair",
+        "lib-socal-patio-string-lights",
+        "lib-socal-bbq-grill",
+        "lib-socal-picnic-basket",
+        "lib-socal-lawn-flamingo"
       ],
-      "doneCount": 46,
-      "nextIndex": 47,
-      "nextId": "lib-socal-adirondack-chair"
+      "doneCount": 51,
+      "nextIndex": 49,
+      "nextId": "lib-socal-fire-pit-chairs"
     },
     "grow-cultivation": {
       "done": [
@@ -106,9 +111,13 @@
         "lib-grow-plastic-nursery-pot",
         "lib-grow-self-watering-planter",
         "lib-grow-hanging-planter",
-        "lib-grow-raised-bed"
+        "lib-grow-raised-bed",
+        "lib-grow-garden-bed-hoop",
+        "lib-grow-greenhouse-bench",
+        "lib-grow-greenhouse-vent",
+        "lib-grow-soil-sifter"
       ],
-      "doneCount": 45,
+      "doneCount": 49,
       "nextIndex": 43,
       "nextId": "lib-grow-ceramic-planter"
     },
@@ -316,9 +325,14 @@
         "lib-munchies-tater-tots",
         "lib-munchies-mozzarella-sticks",
         "lib-munchies-fish-and-chips",
-        "lib-munchies-trail-mix"
+        "lib-munchies-trail-mix",
+        "lib-munchies-quesadilla",
+        "lib-munchies-taquitos",
+        "lib-munchies-enchiladas",
+        "lib-munchies-tamale",
+        "lib-munchies-pistachios"
       ],
-      "doneCount": 43,
+      "doneCount": 48,
       "nextIndex": 42,
       "nextId": "lib-munchies-chicken-tenders"
     },
@@ -417,16 +431,18 @@
         "lib-gear-pipe-case",
         "lib-gear-lidded-ashtray",
         "lib-gear-lighter-torch-single",
-        "lib-gear-large-herb-grinder-with-crank"
+        "lib-gear-large-herb-grinder-with-crank",
+        "lib-gear-vaporizer-charging-dock",
+        "lib-gear-tamper-tool"
       ],
-      "doneCount": 42,
+      "doneCount": 44,
       "nextIndex": 32,
       "nextId": "lib-gear-bong-beaker-color"
     }
   },
-  "doneTotal": 360,
+  "doneTotal": 376,
   "nextRoundRobin": [
-    "lib-socal-adirondack-chair",
+    "lib-socal-fire-pit-chairs",
     "lib-grow-ceramic-planter",
     "lib-policy-law-books-stack",
     "lib-science-hplc-vial",

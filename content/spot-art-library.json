@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 616,
+  "count": 632,
   "categories": {
-    "socal-culture": 78,
-    "grow-cultivation": 77,
+    "socal-culture": 83,
+    "grow-cultivation": 81,
     "policy-law": 79,
     "science-lab": 77,
     "business-retail": 79,
-    "munchies-food": 75,
+    "munchies-food": 80,
     "pop-culture-gaming": 77,
-    "gear-accessories": 74
+    "gear-accessories": 76
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -9641,6 +9641,246 @@
         "herb",
         "grinder",
         "crank"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-vaporizer-charging-dock",
+      "slug": "vaporizer-charging-dock",
+      "category": "gear-accessories",
+      "title": "Vaporizer Charging Dock",
+      "alt": "Editorial gouache illustration of a vaporizer charging dock cradle with a coiled cable, no logos.",
+      "path": "images/articles/spot/lib-gear-vaporizer-charging-dock.png",
+      "tags": [
+        "gear",
+        "vaporizer",
+        "charging",
+        "dock"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-tamper-tool",
+      "slug": "tamper-tool",
+      "category": "gear-accessories",
+      "title": "Packing Tamper",
+      "alt": "Editorial gouache illustration of a small packing tamper.",
+      "path": "images/articles/spot/lib-gear-tamper-tool.png",
+      "tags": [
+        "gear",
+        "packing",
+        "tamper"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-quesadilla",
+      "slug": "quesadilla",
+      "category": "munchies-food",
+      "title": "Quesadilla",
+      "alt": "Editorial gouache illustration of a quesadilla cut in wedges.",
+      "path": "images/articles/spot/lib-munchies-quesadilla.png",
+      "tags": [
+        "munchies",
+        "quesadilla"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-taquitos",
+      "slug": "taquitos",
+      "category": "munchies-food",
+      "title": "Taquitos",
+      "alt": "Editorial gouache illustration of taquitos.",
+      "path": "images/articles/spot/lib-munchies-taquitos.png",
+      "tags": [
+        "munchies",
+        "taquitos"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-enchiladas",
+      "slug": "enchiladas",
+      "category": "munchies-food",
+      "title": "Enchiladas",
+      "alt": "Editorial gouache illustration of enchiladas.",
+      "path": "images/articles/spot/lib-munchies-enchiladas.png",
+      "tags": [
+        "munchies",
+        "enchiladas"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-tamale",
+      "slug": "tamale",
+      "category": "munchies-food",
+      "title": "Tamale",
+      "alt": "Editorial gouache illustration of a tamale.",
+      "path": "images/articles/spot/lib-munchies-tamale.png",
+      "tags": [
+        "munchies",
+        "tamale"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-adirondack-chair",
+      "slug": "adirondack-chair",
+      "category": "socal-culture",
+      "title": "Adirondack Chair",
+      "alt": "Editorial gouache illustration of a wooden Adirondack chair.",
+      "path": "images/articles/spot/lib-socal-adirondack-chair.png",
+      "tags": [
+        "socal",
+        "adirondack",
+        "chair"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-patio-string-lights",
+      "slug": "patio-string-lights",
+      "category": "socal-culture",
+      "title": "Patio String Lights",
+      "alt": "Editorial gouache illustration of a draped strand of warm patio string lights.",
+      "path": "images/articles/spot/lib-socal-patio-string-lights.png",
+      "tags": [
+        "socal",
+        "patio",
+        "string",
+        "lights"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-bbq-grill",
+      "slug": "bbq-grill",
+      "category": "socal-culture",
+      "title": "Backyard Barbecue Grill",
+      "alt": "Editorial gouache illustration of a kettle charcoal barbecue grill.",
+      "path": "images/articles/spot/lib-socal-bbq-grill.png",
+      "tags": [
+        "socal",
+        "backyard",
+        "barbecue",
+        "grill"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-picnic-basket",
+      "slug": "picnic-basket",
+      "category": "socal-culture",
+      "title": "Picnic Basket",
+      "alt": "Editorial gouache illustration of a wicker picnic basket with a folded blanket.",
+      "path": "images/articles/spot/lib-socal-picnic-basket.png",
+      "tags": [
+        "socal",
+        "picnic",
+        "basket"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-garden-bed-hoop",
+      "slug": "garden-bed-hoop",
+      "category": "grow-cultivation",
+      "title": "Garden Hoop House",
+      "alt": "Editorial gouache illustration of a small garden hoop house with plastic cover.",
+      "path": "images/articles/spot/lib-grow-garden-bed-hoop.png",
+      "tags": [
+        "grow",
+        "garden",
+        "hoop",
+        "house"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-greenhouse-bench",
+      "slug": "greenhouse-bench",
+      "category": "grow-cultivation",
+      "title": "Greenhouse Bench",
+      "alt": "Editorial gouache illustration of a greenhouse bench with potted plants.",
+      "path": "images/articles/spot/lib-grow-greenhouse-bench.png",
+      "tags": [
+        "grow",
+        "greenhouse",
+        "bench"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-greenhouse-vent",
+      "slug": "greenhouse-vent",
+      "category": "grow-cultivation",
+      "title": "Greenhouse Vent Opener",
+      "alt": "Editorial gouache illustration of an automatic greenhouse vent opener.",
+      "path": "images/articles/spot/lib-grow-greenhouse-vent.png",
+      "tags": [
+        "grow",
+        "greenhouse",
+        "vent",
+        "opener"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-soil-sifter",
+      "slug": "soil-sifter",
+      "category": "grow-cultivation",
+      "title": "Soil Sifter",
+      "alt": "Editorial gouache illustration of a round soil sifter.",
+      "path": "images/articles/spot/lib-grow-soil-sifter.png",
+      "tags": [
+        "grow",
+        "soil",
+        "sifter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-pistachios",
+      "slug": "pistachios",
+      "category": "munchies-food",
+      "title": "Pistachios",
+      "alt": "Editorial gouache illustration of pistachios.",
+      "path": "images/articles/spot/lib-munchies-pistachios.png",
+      "tags": [
+        "munchies",
+        "pistachios"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-lawn-flamingo",
+      "slug": "lawn-flamingo",
+      "category": "socal-culture",
+      "title": "Lawn Flamingo",
+      "alt": "Editorial gouache illustration of a pink plastic lawn flamingo.",
+      "path": "images/articles/spot/lib-socal-lawn-flamingo.png",
+      "tags": [
+        "socal",
+        "lawn",
+        "flamingo"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
