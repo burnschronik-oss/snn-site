@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1826,
+  "count": 1842,
   "categories": {
-    "socal-culture": 230,
-    "grow-cultivation": 228,
-    "policy-law": 227,
-    "science-lab": 228,
-    "business-retail": 228,
-    "munchies-food": 230,
-    "pop-culture-gaming": 225,
-    "gear-accessories": 230
+    "socal-culture": 231,
+    "grow-cultivation": 230,
+    "policy-law": 229,
+    "science-lab": 230,
+    "business-retail": 231,
+    "munchies-food": 232,
+    "pop-culture-gaming": 228,
+    "gear-accessories": 231
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -28073,6 +28073,247 @@
         "socal",
         "horned",
         "lizard"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-civic-time-capsule",
+      "slug": "civic-time-capsule",
+      "category": "policy-law",
+      "title": "Civic Time Capsule",
+      "alt": "Editorial gouache illustration of a sealed horizontal copper time capsule with rounded ends resting on a small granite plinth.",
+      "path": "images/articles/spot/lib-policy-civic-time-capsule.png",
+      "tags": [
+        "policy",
+        "civic",
+        "time",
+        "capsule"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-beer-tap-tower",
+      "slug": "beer-tap-tower",
+      "category": "business-retail",
+      "title": "Brass Beer Tap Tower",
+      "alt": "Editorial gouache illustration of a short brass beer tap tower with a dark wooden handle and a solid walnut drip tray.",
+      "path": "images/articles/spot/lib-business-beer-tap-tower.png",
+      "tags": [
+        "business",
+        "beer",
+        "tap",
+        "tower"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-medicine-ball",
+      "slug": "medicine-ball",
+      "category": "pop-culture-gaming",
+      "title": "Leather Medicine Ball",
+      "alt": "Editorial gouache illustration of a heavy round vintage medicine ball made of thick brown leather panels with sturdy stitched seams.",
+      "path": "images/articles/spot/lib-pop-medicine-ball.png",
+      "tags": [
+        "pop",
+        "medicine",
+        "ball"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-pinecones",
+      "slug": "pinecones",
+      "category": "grow-cultivation",
+      "title": "Pine Cones",
+      "alt": "Editorial gouache illustration of two compact brown pine cones with thick overlapping woody scales.",
+      "path": "images/articles/spot/lib-grow-pinecones.png",
+      "tags": [
+        "grow",
+        "pinecones"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-agate-specimen",
+      "slug": "agate-specimen",
+      "category": "science-lab",
+      "title": "Banded Agate",
+      "alt": "Editorial gouache illustration of a polished chunk of banded agate with concentric layers of rust, ochre and dark olive.",
+      "path": "images/articles/spot/lib-science-agate-specimen.png",
+      "tags": [
+        "science",
+        "agate",
+        "specimen"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-chocolate-truffles",
+      "slug": "chocolate-truffles",
+      "category": "munchies-food",
+      "title": "Chocolate Truffles",
+      "alt": "Editorial gouache illustration of a cluster of dark chocolate truffles coated in cocoa powder and chopped toasted nuts.",
+      "path": "images/articles/spot/lib-munchies-chocolate-truffles.png",
+      "tags": [
+        "munchies",
+        "chocolate",
+        "truffles"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-hip-flask",
+      "slug": "hip-flask",
+      "category": "gear-accessories",
+      "title": "Leather Covered Hip Flask",
+      "alt": "Editorial gouache illustration of a curved hip flask covered in textured brown leather with a brass screw cap.",
+      "path": "images/articles/spot/lib-gear-hip-flask.png",
+      "tags": [
+        "gear",
+        "hip",
+        "flask"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-kit-fox",
+      "slug": "kit-fox",
+      "category": "socal-culture",
+      "title": "Desert Kit Fox",
+      "alt": "Editorial gouache illustration of a desert kit fox with sandy tan fur and large upright ears sitting on a smooth rock.",
+      "path": "images/articles/spot/lib-socal-kit-fox.png",
+      "tags": [
+        "socal",
+        "kit",
+        "fox"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-welding-helmet",
+      "slug": "welding-helmet",
+      "category": "business-retail",
+      "title": "Welding Helmet",
+      "alt": "Editorial gouache illustration of a dark olive welding helmet with a thick curved shell and an opaque black rectangular viewing panel.",
+      "path": "images/articles/spot/lib-business-welding-helmet.png",
+      "tags": [
+        "business",
+        "welding",
+        "helmet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-boxing-speed-bag",
+      "slug": "boxing-speed-bag",
+      "category": "pop-culture-gaming",
+      "title": "Boxing Speed Bag",
+      "alt": "Editorial gouache illustration of a pear-shaped brown leather boxing speed bag attached beneath a small round wooden platform.",
+      "path": "images/articles/spot/lib-pop-boxing-speed-bag.png",
+      "tags": [
+        "pop",
+        "boxing",
+        "speed",
+        "bag"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-blackberries",
+      "slug": "blackberries",
+      "category": "grow-cultivation",
+      "title": "Blackberry Cluster",
+      "alt": "Editorial gouache illustration of a dense cluster of ripe dark purple blackberries nestled among broad green leaves.",
+      "path": "images/articles/spot/lib-grow-blackberries.png",
+      "tags": [
+        "grow",
+        "blackberries"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-dinosaur-tooth-fossil",
+      "slug": "dinosaur-tooth-fossil",
+      "category": "science-lab",
+      "title": "Dinosaur Tooth Fossil",
+      "alt": "Editorial gouache illustration of a large curved fossilized dinosaur tooth embedded in a chunk of brown sedimentary rock.",
+      "path": "images/articles/spot/lib-science-dinosaur-tooth-fossil.png",
+      "tags": [
+        "science",
+        "dinosaur",
+        "tooth",
+        "fossil"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-concrete-culvert",
+      "slug": "concrete-culvert",
+      "category": "policy-law",
+      "title": "Concrete Drainage Culvert",
+      "alt": "Editorial gouache illustration of a thick unfinished concrete drainage culvert pipe section with sloped earthen banks, viewed at an angle.",
+      "path": "images/articles/spot/lib-policy-concrete-culvert.png",
+      "tags": [
+        "policy",
+        "concrete",
+        "culvert"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-treasure-chest",
+      "slug": "treasure-chest",
+      "category": "pop-culture-gaming",
+      "title": "Pirate Treasure Chest",
+      "alt": "Editorial gouache illustration of an open weathered wooden treasure chest overflowing with irregular gold nuggets and dark green gemstones.",
+      "path": "images/articles/spot/lib-pop-treasure-chest.png",
+      "tags": [
+        "pop",
+        "treasure",
+        "chest"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-jackhammer",
+      "slug": "jackhammer",
+      "category": "business-retail",
+      "title": "Pneumatic Jackhammer",
+      "alt": "Editorial gouache illustration of a heavy ochre and dark gray pneumatic jackhammer with two solid side handles and a short chisel bit.",
+      "path": "images/articles/spot/lib-business-jackhammer.png",
+      "tags": [
+        "business",
+        "jackhammer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-seared-scallops",
+      "slug": "seared-scallops",
+      "category": "munchies-food",
+      "title": "Seared Scallops",
+      "alt": "Editorial gouache illustration of three golden browned seared scallops on a small dark green ceramic plate.",
+      "path": "images/articles/spot/lib-munchies-seared-scallops.png",
+      "tags": [
+        "munchies",
+        "seared",
+        "scallops"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
