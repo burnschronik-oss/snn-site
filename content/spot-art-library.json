@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1976,
+  "count": 1992,
   "categories": {
-    "socal-culture": 247,
-    "grow-cultivation": 248,
-    "policy-law": 247,
-    "science-lab": 248,
-    "business-retail": 247,
-    "munchies-food": 247,
-    "pop-culture-gaming": 247,
-    "gear-accessories": 245
+    "socal-culture": 249,
+    "grow-cultivation": 250,
+    "policy-law": 249,
+    "science-lab": 250,
+    "business-retail": 249,
+    "munchies-food": 249,
+    "pop-culture-gaming": 249,
+    "gear-accessories": 247
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -30349,6 +30349,254 @@
         "pop",
         "pirate",
         "tricorn"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-knitted-wool-sweater",
+      "slug": "knitted-wool-sweater",
+      "category": "gear-accessories",
+      "title": "Knitted Wool Sweater",
+      "alt": "Editorial gouache illustration of a neatly folded thick olive green cable knit wool sweater with visible folded sleeves and ribbed crew neck.",
+      "path": "images/articles/spot/lib-gear-knitted-wool-sweater.png",
+      "tags": [
+        "gear",
+        "knitted",
+        "wool",
+        "sweater"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-woven-beach-bag",
+      "slug": "woven-beach-bag",
+      "category": "socal-culture",
+      "title": "Woven Beach Bag",
+      "alt": "Editorial gouache illustration of a rounded woven straw beach basket bag with two thick brown leather loop handles and a rolled terracotta towel tucked inside.",
+      "path": "images/articles/spot/lib-socal-woven-beach-bag.png",
+      "tags": [
+        "socal",
+        "woven",
+        "beach",
+        "bag"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-fingerprint-ink-pad",
+      "slug": "fingerprint-ink-pad",
+      "category": "policy-law",
+      "title": "Fingerprint Ink Pad",
+      "alt": "Editorial gouache illustration of an open dark green metal fingerprint ink pad case with its hinged lid upright and a solid black ink surface.",
+      "path": "images/articles/spot/lib-policy-fingerprint-ink-pad.png",
+      "tags": [
+        "policy",
+        "fingerprint",
+        "ink",
+        "pad"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-leather-money-clip",
+      "slug": "leather-money-clip",
+      "category": "business-retail",
+      "title": "Leather Money Clip",
+      "alt": "Editorial gouache illustration of a brown leather money clip with a brass spring holding a thick folded stack of plain unprinted dark green banknotes.",
+      "path": "images/articles/spot/lib-business-leather-money-clip.png",
+      "tags": [
+        "business",
+        "leather",
+        "money",
+        "clip"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-green-beans",
+      "slug": "green-beans",
+      "category": "munchies-food",
+      "title": "Green Beans",
+      "alt": "Editorial gouache illustration of a pile of cooked green beans with sliced toasted almonds in a warm brown ceramic bowl.",
+      "path": "images/articles/spot/lib-munchies-green-beans.png",
+      "tags": [
+        "munchies",
+        "green",
+        "beans"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-star-pinata",
+      "slug": "star-pinata",
+      "category": "pop-culture-gaming",
+      "title": "Star Pinata",
+      "alt": "Editorial gouache illustration of a faceted star shaped piñata covered in thick layers of terracotta ochre and forest green paper with pointed tips.",
+      "path": "images/articles/spot/lib-pop-star-pinata.png",
+      "tags": [
+        "pop",
+        "star",
+        "pinata"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-hemp-stalk-bundle",
+      "slug": "hemp-stalk-bundle",
+      "category": "grow-cultivation",
+      "title": "Hemp Stalk Bundle",
+      "alt": "Editorial gouache illustration of a compact horizontal bundle of thick dried hemp stalks cut at both ends and tied with two brown twine bands.",
+      "path": "images/articles/spot/lib-grow-hemp-stalk-bundle.png",
+      "tags": [
+        "grow",
+        "hemp",
+        "stalk",
+        "bundle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-electrical-transformer",
+      "slug": "electrical-transformer",
+      "category": "science-lab",
+      "title": "Electrical Transformer",
+      "alt": "Editorial gouache illustration of a vintage laboratory electrical transformer with copper coils around a dark rectangular iron core, mounted on a walnut base.",
+      "path": "images/articles/spot/lib-science-electrical-transformer.png",
+      "tags": [
+        "science",
+        "electrical",
+        "transformer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-wool-scarf",
+      "slug": "wool-scarf",
+      "category": "gear-accessories",
+      "title": "Wool Scarf",
+      "alt": "Editorial gouache illustration of a loosely folded deep terracotta wool scarf with short thick fringe at its ends.",
+      "path": "images/articles/spot/lib-gear-wool-scarf.png",
+      "tags": [
+        "gear",
+        "wool",
+        "scarf"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-potted-lemon-tree",
+      "slug": "potted-lemon-tree",
+      "category": "socal-culture",
+      "title": "Potted Lemon Tree",
+      "alt": "Editorial gouache illustration of a compact potted lemon tree with a short gnarled trunk, dense dark green leaves and bright yellow lemons in a wide terracotta pot.",
+      "path": "images/articles/spot/lib-socal-potted-lemon-tree.png",
+      "tags": [
+        "socal",
+        "potted",
+        "lemon",
+        "tree"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-municipal-ambulance",
+      "slug": "municipal-ambulance",
+      "category": "policy-law",
+      "title": "Municipal Ambulance",
+      "alt": "Editorial gouache illustration of a compact vintage cream ambulance with a thick dark red horizontal stripe, a raised roof and a plain red roof beacon.",
+      "path": "images/articles/spot/lib-policy-municipal-ambulance.png",
+      "tags": [
+        "policy",
+        "municipal",
+        "ambulance"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-mobile-espresso-cart",
+      "slug": "mobile-espresso-cart",
+      "category": "business-retail",
+      "title": "Mobile Espresso Cart",
+      "alt": "Editorial gouache illustration of a compact wooden mobile coffee cart with large solid wheels, a scalloped dark green canopy and a brass espresso maker on its counter.",
+      "path": "images/articles/spot/lib-business-mobile-espresso-cart.png",
+      "tags": [
+        "business",
+        "mobile",
+        "espresso",
+        "cart"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-patty-melt",
+      "slug": "patty-melt",
+      "category": "munchies-food",
+      "title": "Patty Melt",
+      "alt": "Editorial gouache illustration of a golden grilled rye patty melt sandwich cut diagonally, showing a thick beef patty, caramelized onions and melted cheese on a dark green plate.",
+      "path": "images/articles/spot/lib-munchies-patty-melt.png",
+      "tags": [
+        "munchies",
+        "patty",
+        "melt"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-theater-jester-hat",
+      "slug": "theater-jester-hat",
+      "category": "pop-culture-gaming",
+      "title": "Theater Jester Hat",
+      "alt": "Editorial gouache illustration of a theatrical jester hat with three curved pointed sections in dark green and ochre fabric, each ending in a small brass bell.",
+      "path": "images/articles/spot/lib-pop-theater-jester-hat.png",
+      "tags": [
+        "pop",
+        "theater",
+        "jester",
+        "hat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-kiwano-fruit",
+      "slug": "kiwano-fruit",
+      "category": "grow-cultivation",
+      "title": "Kiwano Fruit",
+      "alt": "Editorial gouache illustration of a whole golden orange kiwano fruit covered in short thick spikes beside a cut half showing lime green pulp.",
+      "path": "images/articles/spot/lib-grow-kiwano-fruit.png",
+      "tags": [
+        "grow",
+        "kiwano",
+        "fruit"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-brass-astrolabe",
+      "slug": "brass-astrolabe",
+      "category": "science-lab",
+      "title": "Brass Astrolabe",
+      "alt": "Editorial gouache illustration of an antique brass astrolabe consisting of a solid circular disc with raised interlocking geometric plates, a rotating pointer and a top hanging ring.",
+      "path": "images/articles/spot/lib-science-brass-astrolabe.png",
+      "tags": [
+        "science",
+        "brass",
+        "astrolabe"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

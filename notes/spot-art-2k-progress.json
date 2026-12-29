@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1976,
+  "libraryCount": 1992,
   "targetCount": 2048,
-  "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch19Deferred for continuing after batch 19.",
-  "imageLimit": "Batch 19 finished after 24 image-generation calls and added 92 pieces, library now 1976. Generate without reference images.",
+  "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch20Deferred for continuing after batch 20.",
+  "imageLimit": "Batch 20 in progress after 4 image-generation calls and added 16 pieces, library now 1992. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -223,11 +223,13 @@
         "lib-socal-raccoon",
         "lib-socal-horno-oven",
         "lib-socal-aluminum-travel-trailer",
-        "lib-socal-tide-pool-barnacles"
+        "lib-socal-tide-pool-barnacles",
+        "lib-socal-woven-beach-bag",
+        "lib-socal-potted-lemon-tree"
       ],
-      "doneCount": 215,
-      "nextIndex": 181,
-      "nextId": "lib-socal-mariachi-sombrero"
+      "doneCount": 217,
+      "nextIndex": 193,
+      "nextId": "lib-socal-california-sycamore"
     },
     "grow-cultivation": {
       "done": [
@@ -446,11 +448,13 @@
         "lib-grow-harvested-cauliflower",
         "lib-grow-farm-ox",
         "lib-grow-cicada",
-        "lib-grow-pickaxe"
+        "lib-grow-pickaxe",
+        "lib-grow-hemp-stalk-bundle",
+        "lib-grow-kiwano-fruit"
       ],
-      "doneCount": 216,
-      "nextIndex": 137,
-      "nextId": "lib-grow-mother-plant"
+      "doneCount": 218,
+      "nextIndex": 138,
+      "nextId": "lib-grow-garden-dahlia"
     },
     "policy-law": {
       "done": [
@@ -668,11 +672,13 @@
         "lib-policy-memorial-cannon",
         "lib-policy-gas-storage-tank",
         "lib-policy-riot-helmet",
-        "lib-policy-prison-stocks"
+        "lib-policy-prison-stocks",
+        "lib-policy-fingerprint-ink-pad",
+        "lib-policy-municipal-ambulance"
       ],
-      "doneCount": 215,
-      "nextIndex": 100,
-      "nextId": "lib-policy-combination-lock"
+      "doneCount": 217,
+      "nextIndex": 101,
+      "nextId": "lib-policy-public-hospital"
     },
     "science-lab": {
       "done": [
@@ -891,11 +897,13 @@
         "lib-science-raw-turquoise",
         "lib-science-anatomical-pelvis-model",
         "lib-science-centrifugal-governor",
-        "lib-science-xray-machine"
+        "lib-science-xray-machine",
+        "lib-science-electrical-transformer",
+        "lib-science-brass-astrolabe"
       ],
-      "doneCount": 216,
-      "nextIndex": 188,
-      "nextId": "lib-science-topical-jar"
+      "doneCount": 218,
+      "nextIndex": 190,
+      "nextId": "lib-science-scientific-recovery-parachute"
     },
     "business-retail": {
       "done": [
@@ -1113,11 +1121,13 @@
         "lib-business-money-counter",
         "lib-business-tire-stack",
         "lib-business-logging-truck",
-        "lib-business-stone-crusher"
+        "lib-business-stone-crusher",
+        "lib-business-leather-money-clip",
+        "lib-business-mobile-espresso-cart"
       ],
-      "doneCount": 215,
-      "nextIndex": 148,
-      "nextId": "lib-business-scanner-office"
+      "doneCount": 217,
+      "nextIndex": 152,
+      "nextId": "lib-business-tailor-dress-form"
     },
     "munchies-food": {
       "done": [
@@ -1335,11 +1345,13 @@
         "lib-munchies-spinach-artichoke-dip",
         "lib-munchies-arancini",
         "lib-munchies-mango-sticky-rice",
-        "lib-munchies-beef-stroganoff"
+        "lib-munchies-beef-stroganoff",
+        "lib-munchies-green-beans",
+        "lib-munchies-patty-melt"
       ],
-      "doneCount": 215,
-      "nextIndex": 171,
-      "nextId": "lib-munchies-green-beans"
+      "doneCount": 217,
+      "nextIndex": 174,
+      "nextId": "lib-munchies-tuna-melt"
     },
     "pop-culture-gaming": {
       "done": [
@@ -1557,11 +1569,13 @@
         "lib-pop-water-polo-cap",
         "lib-pop-go-game",
         "lib-pop-orchestral-cymbals",
-        "lib-pop-pirate-tricorn"
+        "lib-pop-pirate-tricorn",
+        "lib-pop-star-pinata",
+        "lib-pop-theater-jester-hat"
       ],
-      "doneCount": 215,
-      "nextIndex": 106,
-      "nextId": "lib-pop-tackling-dummy"
+      "doneCount": 217,
+      "nextIndex": 214,
+      "nextId": "lib-pop-fantasy-drinking-horn"
     },
     "gear-accessories": {
       "done": [
@@ -1777,23 +1791,25 @@
         "lib-gear-sleeping-mask",
         "lib-gear-chocolate-fountain",
         "lib-gear-hemp-chef-hat",
-        "lib-gear-hemp-sun-visor"
+        "lib-gear-hemp-sun-visor",
+        "lib-gear-knitted-wool-sweater",
+        "lib-gear-wool-scarf"
       ],
-      "doneCount": 213,
-      "nextIndex": 141,
-      "nextId": "lib-gear-wooden-hash-mold"
+      "doneCount": 215,
+      "nextIndex": 207,
+      "nextId": "lib-gear-knitted-wool-socks"
     }
   },
-  "doneTotal": 1720,
+  "doneTotal": 1736,
   "nextRoundRobin": [
-    "lib-socal-mariachi-sombrero",
-    "lib-grow-mother-plant",
-    "lib-policy-combination-lock",
-    "lib-science-topical-jar",
-    "lib-business-scanner-office",
-    "lib-munchies-green-beans",
-    "lib-pop-tackling-dummy",
-    "lib-gear-wooden-hash-mold"
+    "lib-socal-california-sycamore",
+    "lib-grow-garden-dahlia",
+    "lib-policy-public-hospital",
+    "lib-science-scientific-recovery-parachute",
+    "lib-business-tailor-dress-form",
+    "lib-munchies-tuna-melt",
+    "lib-pop-fantasy-drinking-horn",
+    "lib-gear-knitted-wool-socks"
   ],
   "batch5Deferred": {
     "skipped": {
@@ -2094,16 +2110,7 @@
     ],
     "note": "Subjects not selected during batch 5 and left pending; some were skipped as duplicates or poor subjects, while others remain usable. Rejected items failed visual checks."
   },
-  "suggestedNextRoundRobin": [
-    "lib-socal-beach-bag",
-    "lib-grow-mother-plant",
-    "lib-policy-combination-lock",
-    "lib-science-topical-jar",
-    "lib-business-scanner-office",
-    "lib-munchies-green-beans",
-    "lib-pop-bluetooth-speaker",
-    "lib-gear-filter-tips"
-  ],
+  "suggestedNextRoundRobin": [],
   "batch6Deferred": {
     "skipped": {
       "business-retail": [
@@ -2992,6 +2999,26 @@
       "id": "lib-pop-roulette-wheel",
       "title": "Roulette Wheel",
       "reason": "Permanently dropped in batch 18 because it showed numbers twice. Do not generate again."
+    },
+    {
+      "id": "lib-gear-wooden-hash-mold",
+      "title": "Wooden Hash Press",
+      "reason": "Dropped in batch 20 after failing in batch 19. Wooden hash press is not recognizable and reads as a generic handled wooden tool. Do not generate again."
+    },
+    {
+      "id": "lib-pop-tackling-dummy",
+      "title": "Football Tackling Dummy",
+      "reason": "Dropped in batch 20 after failing in batch 19. Tackling dummy reads as a generic brown leather bolster. Do not generate again."
+    },
+    {
+      "id": "lib-gear-ceramic-candle-warmer",
+      "title": "Ceramic Candle Lamp Warmer",
+      "reason": "Dropped in batch 20 after failing in batch 19. Candle warmer has a disconnected floating shade and an ambiguous form. Do not generate again."
+    },
+    {
+      "id": "lib-socal-mariachi-sombrero",
+      "title": "Wide Brim Mariachi Sombrero",
+      "reason": "Dropped in batch 20 after failing in batch 19. Sombrero has an odd extra rounded knob protruding beneath its brim. Do not generate again."
     }
   ],
   "batch17Deferred": {
@@ -3249,5 +3276,36 @@
       }
     ],
     "note": "Suitable pending subjects were retained; unsuitable, generic or near-duplicate subjects were replaced with distinct objects. Earlier pending subjects remain in the subject list."
+  },
+  "batch20Deferred": {
+    "skipped": {
+      "socal-culture": [],
+      "grow-cultivation": [],
+      "policy-law": [],
+      "science-lab": [],
+      "business-retail": [],
+      "munchies-food": [],
+      "pop-culture-gaming": [],
+      "gear-accessories": []
+    },
+    "rejected": [
+      {
+        "id": "lib-gear-wooden-hash-mold",
+        "reason": "Wooden hash press is not recognizable and reads as a generic handled wooden tool"
+      },
+      {
+        "id": "lib-pop-tackling-dummy",
+        "reason": "Tackling dummy reads as a generic brown leather bolster"
+      },
+      {
+        "id": "lib-gear-ceramic-candle-warmer",
+        "reason": "Candle warmer has a disconnected floating shade and an ambiguous form"
+      },
+      {
+        "id": "lib-socal-mariachi-sombrero",
+        "reason": "Sombrero has an odd extra rounded knob protruding beneath its brim"
+      }
+    ],
+    "note": "Suitable pending subjects were retained; unsuitable, generic, previously failed or near-duplicate subjects were replaced with distinct objects. Four subjects that failed in batch 19 were dropped."
   }
 }
