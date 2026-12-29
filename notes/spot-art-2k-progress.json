@@ -2,7 +2,7 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 710,
+  "libraryCount": 726,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch6Deferred for continuing after batch 6.",
   "imageLimit": "Batch 6 is in progress; each run is limited to 24 image-generation calls.",
@@ -65,9 +65,11 @@
         "lib-socal-ocotillo",
         "lib-socal-desert-tortoise",
         "lib-socal-roadrunner",
-        "lib-socal-coyote"
+        "lib-socal-coyote",
+        "lib-socal-jackrabbit",
+        "lib-socal-bighorn-sheep"
       ],
-      "doneCount": 57,
+      "doneCount": 59,
       "nextIndex": 49,
       "nextId": "lib-socal-fire-pit-chairs"
     },
@@ -129,9 +131,11 @@
         "lib-grow-soil-scoop",
         "lib-grow-praying-mantis",
         "lib-grow-beneficial-insect-house",
-        "lib-grow-foliar-sprayer"
+        "lib-grow-foliar-sprayer",
+        "lib-grow-wooden-trellis",
+        "lib-grow-pruning-saw"
       ],
-      "doneCount": 57,
+      "doneCount": 59,
       "nextIndex": 43,
       "nextId": "lib-grow-ceramic-planter"
     },
@@ -193,9 +197,11 @@
         "lib-policy-prison-key-ring",
         "lib-policy-patrol-car",
         "lib-policy-traffic-cone",
-        "lib-policy-courthouse-stone-lion-statue"
+        "lib-policy-courthouse-stone-lion-statue",
+        "lib-policy-civic-street-clock",
+        "lib-policy-border-gate"
       ],
-      "doneCount": 57,
+      "doneCount": 59,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -257,9 +263,11 @@
         "lib-science-bunsen-tripod",
         "lib-science-muffle-furnace",
         "lib-science-lab-coat",
-        "lib-science-face-shield"
+        "lib-science-face-shield",
+        "lib-science-lab-jack",
+        "lib-science-soxhlet-extractor"
       ],
-      "doneCount": 57,
+      "doneCount": 59,
       "nextIndex": 42,
       "nextId": "lib-science-hplc-vial"
     },
@@ -320,9 +328,11 @@
         "lib-business-delivery-scooter",
         "lib-business-retail-counter-bell-jar",
         "lib-business-packing-tape-gun",
-        "lib-business-shipping-container"
+        "lib-business-shipping-container",
+        "lib-business-freight-train",
+        "lib-business-cargo-plane"
       ],
-      "doneCount": 56,
+      "doneCount": 58,
       "nextIndex": 44,
       "nextId": "lib-business-retail-tag-attacher"
     },
@@ -384,9 +394,11 @@
         "lib-munchies-waffles",
         "lib-munchies-popcorn-bowl",
         "lib-munchies-omelette",
-        "lib-munchies-bagel"
+        "lib-munchies-bagel",
+        "lib-munchies-croissant",
+        "lib-munchies-falafel"
       ],
-      "doneCount": 57,
+      "doneCount": 59,
       "nextIndex": 42,
       "nextId": "lib-munchies-chicken-tenders"
     },
@@ -448,9 +460,11 @@
         "lib-pop-djembe",
         "lib-pop-kalimba",
         "lib-pop-trombone",
-        "lib-pop-harp"
+        "lib-pop-harp",
+        "lib-pop-music-box",
+        "lib-pop-gramophone"
       ],
-      "doneCount": 57,
+      "doneCount": 59,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -511,14 +525,16 @@
         "lib-gear-dab-station",
         "lib-gear-lighter-electric",
         "lib-gear-long-matches",
-        "lib-gear-lighter-leash"
+        "lib-gear-lighter-leash",
+        "lib-gear-desktop-vaporizer",
+        "lib-gear-grinder-electric"
       ],
-      "doneCount": 56,
+      "doneCount": 58,
       "nextIndex": 32,
       "nextId": "lib-gear-ultrasonic-cleaner"
     }
   },
-  "doneTotal": 454,
+  "doneTotal": 470,
   "nextRoundRobin": [
     "lib-socal-fire-pit-chairs",
     "lib-grow-ceramic-planter",
@@ -862,6 +878,10 @@
       {
         "id": "lib-business-retail-tag-attacher",
         "reason": "Generated as an unrecognizable tool with an oversized blade-like needle, not a retail tag attacher"
+      },
+      {
+        "id": "lib-munchies-sushi-roll",
+        "reason": "Irregular leftover background around the sushi group"
       }
     ],
     "note": "Selected subjects not used in batch 6 and left pending; other earlier pending subjects also remain in the subject list. Six near-duplicate gear variants were replaced with distinct objects. Rejected items failed visual checks."

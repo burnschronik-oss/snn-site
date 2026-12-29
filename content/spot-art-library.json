@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 710,
+  "count": 726,
   "categories": {
-    "socal-culture": 89,
-    "grow-cultivation": 89,
-    "policy-law": 89,
-    "science-lab": 89,
-    "business-retail": 88,
-    "munchies-food": 89,
-    "pop-culture-gaming": 89,
-    "gear-accessories": 88
+    "socal-culture": 91,
+    "grow-cultivation": 91,
+    "policy-law": 91,
+    "science-lab": 91,
+    "business-retail": 90,
+    "munchies-food": 91,
+    "pop-culture-gaming": 91,
+    "gear-accessories": 90
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -11072,6 +11072,245 @@
         "socal",
         "desert",
         "coyote"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-wooden-trellis",
+      "slug": "wooden-trellis",
+      "category": "grow-cultivation",
+      "title": "Wooden Garden Trellis",
+      "alt": "Editorial gouache illustration of a wooden garden trellis panel.",
+      "path": "images/articles/spot/lib-grow-wooden-trellis.png",
+      "tags": [
+        "grow",
+        "wooden",
+        "garden",
+        "trellis"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-civic-street-clock",
+      "slug": "civic-street-clock",
+      "category": "policy-law",
+      "title": "Civic Street Clock",
+      "alt": "Editorial gouache illustration of a vintage cast-iron civic street clock on a decorative post, blank face with no numbers.",
+      "path": "images/articles/spot/lib-policy-civic-street-clock.png",
+      "tags": [
+        "policy",
+        "civic",
+        "street",
+        "clock"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-lab-jack",
+      "slug": "lab-jack",
+      "category": "science-lab",
+      "title": "Lab Jack",
+      "alt": "Editorial gouache illustration of a laboratory jack.",
+      "path": "images/articles/spot/lib-science-lab-jack.png",
+      "tags": [
+        "science",
+        "lab",
+        "jack"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-freight-train",
+      "slug": "freight-train",
+      "category": "business-retail",
+      "title": "Freight Car",
+      "alt": "Editorial gouache illustration of a freight train car.",
+      "path": "images/articles/spot/lib-business-freight-train.png",
+      "tags": [
+        "business",
+        "freight",
+        "car"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-croissant",
+      "slug": "croissant",
+      "category": "munchies-food",
+      "title": "Croissant",
+      "alt": "Editorial gouache illustration of a croissant.",
+      "path": "images/articles/spot/lib-munchies-croissant.png",
+      "tags": [
+        "munchies",
+        "croissant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-music-box",
+      "slug": "music-box",
+      "category": "pop-culture-gaming",
+      "title": "Music Box",
+      "alt": "Editorial gouache illustration of a music box.",
+      "path": "images/articles/spot/lib-pop-music-box.png",
+      "tags": [
+        "pop",
+        "music",
+        "box"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-desktop-vaporizer",
+      "slug": "desktop-vaporizer",
+      "category": "gear-accessories",
+      "title": "Desktop Vaporizer",
+      "alt": "Editorial gouache illustration of a desktop vaporizer, no logos.",
+      "path": "images/articles/spot/lib-gear-desktop-vaporizer.png",
+      "tags": [
+        "gear",
+        "desktop",
+        "vaporizer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-jackrabbit",
+      "slug": "jackrabbit",
+      "category": "socal-culture",
+      "title": "Jackrabbit",
+      "alt": "Editorial gouache illustration of a jackrabbit with tall ears.",
+      "path": "images/articles/spot/lib-socal-jackrabbit.png",
+      "tags": [
+        "socal",
+        "jackrabbit"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-pruning-saw",
+      "slug": "pruning-saw",
+      "category": "grow-cultivation",
+      "title": "Folding Pruning Saw",
+      "alt": "Editorial gouache illustration of a folding pruning saw.",
+      "path": "images/articles/spot/lib-grow-pruning-saw.png",
+      "tags": [
+        "grow",
+        "folding",
+        "pruning",
+        "saw"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-border-gate",
+      "slug": "border-gate",
+      "category": "policy-law",
+      "title": "Border Gate",
+      "alt": "Editorial gouache illustration of a border checkpoint gate with blank signs.",
+      "path": "images/articles/spot/lib-policy-border-gate.png",
+      "tags": [
+        "policy",
+        "border",
+        "gate"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-soxhlet-extractor",
+      "slug": "soxhlet-extractor",
+      "category": "science-lab",
+      "title": "Soxhlet Extractor",
+      "alt": "Editorial gouache illustration of a Soxhlet extractor.",
+      "path": "images/articles/spot/lib-science-soxhlet-extractor.png",
+      "tags": [
+        "science",
+        "soxhlet",
+        "extractor"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-cargo-plane",
+      "slug": "cargo-plane",
+      "category": "business-retail",
+      "title": "Cargo Plane",
+      "alt": "Editorial gouache illustration of a cargo plane with no logos.",
+      "path": "images/articles/spot/lib-business-cargo-plane.png",
+      "tags": [
+        "business",
+        "cargo",
+        "plane"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-falafel",
+      "slug": "falafel",
+      "category": "munchies-food",
+      "title": "Falafel",
+      "alt": "Editorial gouache illustration of falafel.",
+      "path": "images/articles/spot/lib-munchies-falafel.png",
+      "tags": [
+        "munchies",
+        "falafel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-gramophone",
+      "slug": "gramophone",
+      "category": "pop-culture-gaming",
+      "title": "Gramophone",
+      "alt": "Editorial gouache illustration of a gramophone.",
+      "path": "images/articles/spot/lib-pop-gramophone.png",
+      "tags": [
+        "pop",
+        "gramophone"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-grinder-electric",
+      "slug": "grinder-electric",
+      "category": "gear-accessories",
+      "title": "Electric Grinder",
+      "alt": "Editorial gouache illustration of an electric grinder.",
+      "path": "images/articles/spot/lib-gear-grinder-electric.png",
+      "tags": [
+        "gear",
+        "electric",
+        "grinder"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-bighorn-sheep",
+      "slug": "bighorn-sheep",
+      "category": "socal-culture",
+      "title": "Bighorn Sheep",
+      "alt": "Editorial gouache illustration of a bighorn sheep.",
+      "path": "images/articles/spot/lib-socal-bighorn-sheep.png",
+      "tags": [
+        "socal",
+        "bighorn",
+        "sheep"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
