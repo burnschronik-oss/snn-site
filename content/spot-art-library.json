@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1681,
+  "count": 1697,
   "categories": {
-    "socal-culture": 211,
-    "grow-cultivation": 211,
-    "policy-law": 209,
-    "science-lab": 210,
-    "business-retail": 210,
-    "munchies-food": 210,
-    "pop-culture-gaming": 209,
-    "gear-accessories": 211
+    "socal-culture": 213,
+    "grow-cultivation": 212,
+    "policy-law": 212,
+    "science-lab": 212,
+    "business-retail": 212,
+    "munchies-food": 212,
+    "pop-culture-gaming": 211,
+    "gear-accessories": 213
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -25874,6 +25874,253 @@
         "grow",
         "seed",
         "drill"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-covered-public-market",
+      "slug": "covered-public-market",
+      "category": "policy-law",
+      "title": "Covered Public Market",
+      "alt": "Editorial gouache illustration of a wide covered public market hall with an arched terracotta roof, open sides and wooden stalls displaying green produce.",
+      "path": "images/articles/spot/lib-policy-covered-public-market.png",
+      "tags": [
+        "policy",
+        "covered",
+        "public",
+        "market"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-laboratory-wave-tank",
+      "slug": "laboratory-wave-tank",
+      "category": "science-lab",
+      "title": "Laboratory Wave Tank",
+      "alt": "Editorial gouache illustration of a shallow rectangular laboratory wave tank with thick glass sides, teal water forming concentric ripples and a small brass paddle at one end.",
+      "path": "images/articles/spot/lib-science-laboratory-wave-tank.png",
+      "tags": [
+        "science",
+        "laboratory",
+        "wave",
+        "tank"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-bottling-machine",
+      "slug": "bottling-machine",
+      "category": "business-retail",
+      "title": "Bottling Machine",
+      "alt": "Editorial gouache illustration of a compact commercial bottling machine with a round metal carousel holding brown glass bottles beneath several filling nozzles.",
+      "path": "images/articles/spot/lib-business-bottling-machine.png",
+      "tags": [
+        "business",
+        "bottling",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-tteokbokki",
+      "slug": "tteokbokki",
+      "category": "munchies-food",
+      "title": "Tteokbokki",
+      "alt": "Editorial gouache illustration of a dark brown bowl of cylindrical rice cakes coated in glossy red chili sauce with chopped green onions.",
+      "path": "images/articles/spot/lib-munchies-tteokbokki.png",
+      "tags": [
+        "munchies",
+        "tteokbokki"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-carrom-board",
+      "slug": "carrom-board",
+      "category": "pop-culture-gaming",
+      "title": "Carrom Board",
+      "alt": "Editorial gouache illustration of a thick wooden carrom board with raised edges, four corner pockets and round dark and light playing pieces.",
+      "path": "images/articles/spot/lib-pop-carrom-board.png",
+      "tags": [
+        "pop",
+        "carrom",
+        "board"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-japanese-floor-chair",
+      "slug": "japanese-floor-chair",
+      "category": "gear-accessories",
+      "title": "Japanese Floor Chair",
+      "alt": "Editorial gouache illustration of a low Japanese floor chair with a curved wooden backrest and a thick dark olive green cushion.",
+      "path": "images/articles/spot/lib-gear-japanese-floor-chair.png",
+      "tags": [
+        "gear",
+        "japanese",
+        "floor",
+        "chair"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-tumbleweed",
+      "slug": "tumbleweed",
+      "category": "socal-culture",
+      "title": "Tumbleweed",
+      "alt": "Editorial gouache illustration of a round dry tumbleweed made of tangled brown branching stems resting on a small patch of sandy ground.",
+      "path": "images/articles/spot/lib-socal-tumbleweed.png",
+      "tags": [
+        "socal",
+        "tumbleweed"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-coffee-plant-branch",
+      "slug": "coffee-plant-branch",
+      "category": "grow-cultivation",
+      "title": "Coffee Plant Branch",
+      "alt": "Editorial gouache illustration of a compact woody coffee branch with glossy dark green leaves and dense clusters of red and green coffee cherries.",
+      "path": "images/articles/spot/lib-grow-coffee-plant-branch.png",
+      "tags": [
+        "grow",
+        "coffee",
+        "plant",
+        "branch"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-flood-control-levee",
+      "slug": "flood-control-levee",
+      "category": "policy-law",
+      "title": "Flood Control Levee",
+      "alt": "Editorial gouache illustration of a curved earthen flood control levee reinforced with large brown stones, holding back a patch of teal water.",
+      "path": "images/articles/spot/lib-policy-flood-control-levee.png",
+      "tags": [
+        "policy",
+        "flood",
+        "control",
+        "levee"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-steam-engine-model",
+      "slug": "steam-engine-model",
+      "category": "science-lab",
+      "title": "Steam Engine Model",
+      "alt": "Editorial gouache illustration of a compact steam engine model with a horizontal copper boiler, a brass piston and a large dark iron flywheel on a wooden base.",
+      "path": "images/articles/spot/lib-science-steam-engine-model.png",
+      "tags": [
+        "science",
+        "steam",
+        "engine",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-garment-press",
+      "slug": "garment-press",
+      "category": "business-retail",
+      "title": "Commercial Garment Press",
+      "alt": "Editorial gouache illustration of a commercial garment press with a wide padded brown lower board and a raised olive green pressing head.",
+      "path": "images/articles/spot/lib-business-garment-press.png",
+      "tags": [
+        "business",
+        "garment",
+        "press"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-biscuits-and-gravy",
+      "slug": "biscuits-and-gravy",
+      "category": "munchies-food",
+      "title": "Biscuits and Gravy",
+      "alt": "Editorial gouache illustration of two golden biscuits split open and covered with creamy brown sausage gravy on a dark green plate.",
+      "path": "images/articles/spot/lib-munchies-biscuits-and-gravy.png",
+      "tags": [
+        "munchies",
+        "biscuits",
+        "and",
+        "gravy"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-glass-harmonica",
+      "slug": "glass-harmonica",
+      "category": "pop-culture-gaming",
+      "title": "Glass Harmonica",
+      "alt": "Editorial gouache illustration of a glass harmonica with a horizontal row of nested amber-tinted glass bowls mounted on a dark wooden frame.",
+      "path": "images/articles/spot/lib-pop-glass-harmonica.png",
+      "tags": [
+        "pop",
+        "glass",
+        "harmonica"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-brass-charcoal-brazier",
+      "slug": "brass-charcoal-brazier",
+      "category": "gear-accessories",
+      "title": "Brass Brazier",
+      "alt": "Editorial gouache illustration of a wide antique brass brazier with pierced sides, two ring handles and three short curved legs, holding dark charcoal.",
+      "path": "images/articles/spot/lib-gear-brass-charcoal-brazier.png",
+      "tags": [
+        "gear",
+        "brass",
+        "charcoal",
+        "brazier"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-desert-tarantula",
+      "slug": "desert-tarantula",
+      "category": "socal-culture",
+      "title": "Desert Tarantula",
+      "alt": "Editorial gouache illustration of a realistic dark brown desert tarantula with thick hairy legs resting on a reddish rock.",
+      "path": "images/articles/spot/lib-socal-desert-tarantula.png",
+      "tags": [
+        "socal",
+        "desert",
+        "tarantula"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-prison-transport-bus",
+      "slug": "prison-transport-bus",
+      "category": "policy-law",
+      "title": "Prison Transport Bus",
+      "alt": "Editorial gouache illustration of a dark olive green prison transport bus with small barred windows and a reinforced side door, without license plates or markings.",
+      "path": "images/articles/spot/lib-policy-prison-transport-bus.png",
+      "tags": [
+        "policy",
+        "prison",
+        "transport",
+        "bus"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
