@@ -1410,10 +1410,10 @@
         "n": 91,
         "id": "lib-socal-maracas",
         "slug": "maracas",
-        "title": "Painted Maracas",
+        "title": "Wooden Maracas",
         "category": "socal-culture",
         "prompt": "a pair of painted wooden maracas",
-        "alt": "Editorial gouache illustration of a pair of painted wooden maracas.",
+        "alt": "Editorial gouache illustration of a pair of wooden maracas.",
         "tags": [
           "socal",
           "painted",
@@ -6031,7 +6031,7 @@
         "title": "Anemometer",
         "category": "grow-cultivation",
         "prompt": "a handheld anemometer",
-        "alt": "Editorial gouache illustration of a handheld anemometer.",
+        "alt": "Editorial gouache illustration of a brass cup anemometer on a stand with a plain dial.",
         "tags": [
           "grow",
           "anemometer"
@@ -7992,7 +7992,7 @@
         "title": "Generic Patrol Car",
         "category": "policy-law",
         "prompt": "a generic black-and-white patrol car with no markings, badges or text",
-        "alt": "Editorial gouache illustration of a generic black-and-white patrol car with no markings, badges or text.",
+        "alt": "Editorial gouache illustration of a generic dark navy and tan patrol car with no markings, badges or text.",
         "tags": [
           "policy",
           "generic",
@@ -8136,7 +8136,7 @@
         "title": "Border Gate",
         "category": "policy-law",
         "prompt": "a border checkpoint gate with blank signs",
-        "alt": "Editorial gouache illustration of a border checkpoint gate with blank signs.",
+        "alt": "Editorial gouache illustration of a border checkpoint barrier with a small booth and a red and cream striped lifting arm.",
         "tags": [
           "policy",
           "border",
@@ -11274,7 +11274,7 @@
         "title": "Lab Coat",
         "category": "science-lab",
         "prompt": "a white lab coat on a hanger",
-        "alt": "Editorial gouache illustration of a white lab coat on a hanger.",
+        "alt": "Editorial gouache illustration of a beige laboratory coat on a wooden hanger.",
         "tags": [
           "science",
           "lab",
@@ -15450,10 +15450,10 @@
         "n": 109,
         "id": "lib-business-revolving-door",
         "slug": "revolving-door",
-        "title": "Glass Door",
+        "title": "Revolving Door",
         "category": "business-retail",
         "prompt": "a glass door",
-        "alt": "Editorial gouache illustration of a glass door.",
+        "alt": "Editorial gouache illustration of a revolving entrance door with an antique brass frame and tinted glass.",
         "tags": [
           "business",
           "glass",
@@ -25438,7 +25438,7 @@
         "title": "Electric Lighter",
         "category": "gear-accessories",
         "prompt": "an electric arc lighter, no logos",
-        "alt": "Editorial gouache illustration of an electric arc lighter, no logos.",
+        "alt": "Editorial gouache illustration of an electric arc lighter.",
         "tags": [
           "gear",
           "electric",

@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 742,
+  "count": 758,
   "categories": {
-    "socal-culture": 93,
-    "grow-cultivation": 94,
-    "policy-law": 93,
-    "science-lab": 93,
-    "business-retail": 92,
-    "munchies-food": 92,
-    "pop-culture-gaming": 93,
-    "gear-accessories": 92
+    "socal-culture": 95,
+    "grow-cultivation": 96,
+    "policy-law": 95,
+    "science-lab": 95,
+    "business-retail": 94,
+    "munchies-food": 94,
+    "pop-culture-gaming": 95,
+    "gear-accessories": 94
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -10733,7 +10733,7 @@
       "slug": "patrol-car",
       "category": "policy-law",
       "title": "Generic Patrol Car",
-      "alt": "Editorial gouache illustration of a generic black-and-white patrol car with no markings, badges or text.",
+      "alt": "Editorial gouache illustration of a generic dark navy and tan patrol car with no markings, badges or text.",
       "path": "images/articles/spot/lib-policy-patrol-car.png",
       "tags": [
         "policy",
@@ -10810,7 +10810,7 @@
       "slug": "lighter-electric",
       "category": "gear-accessories",
       "title": "Electric Lighter",
-      "alt": "Editorial gouache illustration of an electric arc lighter, no logos.",
+      "alt": "Editorial gouache illustration of an electric arc lighter.",
       "path": "images/articles/spot/lib-gear-lighter-electric.png",
       "tags": [
         "gear",
@@ -10870,7 +10870,7 @@
       "slug": "lab-coat",
       "category": "science-lab",
       "title": "Lab Coat",
-      "alt": "Editorial gouache illustration of a white lab coat on a hanger.",
+      "alt": "Editorial gouache illustration of a beige laboratory coat on a wooden hanger.",
       "path": "images/articles/spot/lib-science-lab-coat.png",
       "tags": [
         "science",
@@ -11217,7 +11217,7 @@
       "slug": "border-gate",
       "category": "policy-law",
       "title": "Border Gate",
-      "alt": "Editorial gouache illustration of a border checkpoint gate with blank signs.",
+      "alt": "Editorial gouache illustration of a border checkpoint barrier with a small booth and a red and cream striped lifting arm.",
       "path": "images/articles/spot/lib-policy-border-gate.png",
       "tags": [
         "policy",
@@ -11546,11 +11546,255 @@
       "slug": "anemometer",
       "category": "grow-cultivation",
       "title": "Anemometer",
-      "alt": "Editorial gouache illustration of a handheld anemometer.",
+      "alt": "Editorial gouache illustration of a brass cup anemometer on a stand with a plain dial.",
       "path": "images/articles/spot/lib-grow-anemometer.png",
       "tags": [
         "grow",
         "anemometer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-heavy-duty-document-shredder",
+      "slug": "heavy-duty-document-shredder",
+      "category": "policy-law",
+      "title": "Heavy-Duty Document Shredder",
+      "alt": "Editorial gouache illustration of a heavy-duty office paper shredder with a dark green metal cabinet.",
+      "path": "images/articles/spot/lib-policy-heavy-duty-document-shredder.png",
+      "tags": [
+        "policy",
+        "heavy",
+        "duty",
+        "document",
+        "shredder"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-polarimeter",
+      "slug": "polarimeter",
+      "category": "science-lab",
+      "title": "Polarimeter",
+      "alt": "Editorial gouache illustration of a polarimeter.",
+      "path": "images/articles/spot/lib-science-polarimeter.png",
+      "tags": [
+        "science",
+        "polarimeter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-mannequin",
+      "slug": "mannequin",
+      "category": "business-retail",
+      "title": "Display Bust",
+      "alt": "Editorial gouache illustration of a display bust.",
+      "path": "images/articles/spot/lib-business-mannequin.png",
+      "tags": [
+        "business",
+        "display",
+        "bust"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-pad-thai",
+      "slug": "pad-thai",
+      "category": "munchies-food",
+      "title": "Pad Thai",
+      "alt": "Editorial gouache illustration of pad thai.",
+      "path": "images/articles/spot/lib-munchies-pad-thai.png",
+      "tags": [
+        "munchies",
+        "pad",
+        "thai"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-bumper-car",
+      "slug": "bumper-car",
+      "category": "pop-culture-gaming",
+      "title": "Bumper Car",
+      "alt": "Editorial gouache illustration of a bumper car, no logos.",
+      "path": "images/articles/spot/lib-pop-bumper-car.png",
+      "tags": [
+        "pop",
+        "bumper",
+        "car"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-leather-accessory-tool-roll",
+      "slug": "leather-accessory-tool-roll",
+      "category": "gear-accessories",
+      "title": "Leather Accessory Tool Roll",
+      "alt": "Editorial gouache illustration of a partially unrolled brown leather accessory tool roll with stitched loops holding several small brass tools.",
+      "path": "images/articles/spot/lib-gear-leather-accessory-tool-roll.png",
+      "tags": [
+        "gear",
+        "leather",
+        "accessory",
+        "tool",
+        "roll"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-saddle",
+      "slug": "saddle",
+      "category": "socal-culture",
+      "title": "Western Saddle",
+      "alt": "Editorial gouache illustration of a tooled western leather saddle.",
+      "path": "images/articles/spot/lib-socal-saddle.png",
+      "tags": [
+        "socal",
+        "western",
+        "saddle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-garden-apron",
+      "slug": "garden-apron",
+      "category": "grow-cultivation",
+      "title": "Garden Apron",
+      "alt": "Editorial gouache illustration of a canvas garden apron.",
+      "path": "images/articles/spot/lib-grow-garden-apron.png",
+      "tags": [
+        "grow",
+        "garden",
+        "apron"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-court-reporter-machine",
+      "slug": "court-reporter-machine",
+      "category": "policy-law",
+      "title": "Stenotype Machine",
+      "alt": "Editorial gouache illustration of a stenotype machine with blank keys.",
+      "path": "images/articles/spot/lib-policy-court-reporter-machine.png",
+      "tags": [
+        "policy",
+        "stenotype",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-crystal-cluster",
+      "slug": "crystal-cluster",
+      "category": "science-lab",
+      "title": "Crystal Cluster",
+      "alt": "Editorial gouache illustration of a crystal cluster.",
+      "path": "images/articles/spot/lib-science-crystal-cluster.png",
+      "tags": [
+        "science",
+        "crystal",
+        "cluster"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-clothing-rack",
+      "slug": "clothing-rack",
+      "category": "business-retail",
+      "title": "Clothing Rack",
+      "alt": "Editorial gouache illustration of a clothing rack with blank garments.",
+      "path": "images/articles/spot/lib-business-clothing-rack.png",
+      "tags": [
+        "business",
+        "clothing",
+        "rack"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-samosa",
+      "slug": "samosa",
+      "category": "munchies-food",
+      "title": "Samosa",
+      "alt": "Editorial gouache illustration of samosas.",
+      "path": "images/articles/spot/lib-munchies-samosa.png",
+      "tags": [
+        "munchies",
+        "samosa"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-vr-headset",
+      "slug": "vr-headset",
+      "category": "pop-culture-gaming",
+      "title": "VR Headset",
+      "alt": "Editorial gouache illustration of a VR headset, no logos.",
+      "path": "images/articles/spot/lib-pop-vr-headset.png",
+      "tags": [
+        "pop",
+        "vr",
+        "headset"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-hemp-canvas-waist-pack",
+      "slug": "hemp-canvas-waist-pack",
+      "category": "gear-accessories",
+      "title": "Hemp Canvas Waist Pack",
+      "alt": "Editorial gouache illustration of an olive hemp canvas waist pack with brass buckles and a zipped front compartment.",
+      "path": "images/articles/spot/lib-gear-hemp-canvas-waist-pack.png",
+      "tags": [
+        "gear",
+        "hemp",
+        "canvas",
+        "waist",
+        "pack"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-maracas",
+      "slug": "maracas",
+      "category": "socal-culture",
+      "title": "Wooden Maracas",
+      "alt": "Editorial gouache illustration of a pair of wooden maracas.",
+      "path": "images/articles/spot/lib-socal-maracas.png",
+      "tags": [
+        "socal",
+        "painted",
+        "maracas"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-wheelbarrow-garden",
+      "slug": "wheelbarrow-garden",
+      "category": "grow-cultivation",
+      "title": "Garden Wheelbarrow",
+      "alt": "Editorial gouache illustration of a garden wheelbarrow filled with soil.",
+      "path": "images/articles/spot/lib-grow-wheelbarrow-garden.png",
+      "tags": [
+        "grow",
+        "garden",
+        "wheelbarrow"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
