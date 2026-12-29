@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 2024,
+  "libraryCount": 2040,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch20Deferred for continuing after batch 20.",
-  "imageLimit": "Batch 20 in progress after 16 image-generation calls and added 48 pieces, library now 2024. Generate without reference images.",
+  "imageLimit": "Batch 20 in progress after 20 image-generation calls and added 64 pieces, library now 2040. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -229,11 +229,14 @@
         "lib-socal-california-sycamore",
         "lib-socal-wooden-water-skis",
         "lib-socal-coastal-rescue-lifeboat",
-        "lib-socal-gila-monster"
+        "lib-socal-gila-monster",
+        "lib-socal-beach-chaise-lounger",
+        "lib-socal-coastal-squid",
+        "lib-socal-fresh-grapefruits"
       ],
-      "doneCount": 221,
-      "nextIndex": 198,
-      "nextId": "lib-socal-beach-chaise-lounger"
+      "doneCount": 224,
+      "nextIndex": null,
+      "nextId": null
     },
     "grow-cultivation": {
       "done": [
@@ -458,11 +461,13 @@
         "lib-grow-garden-dahlia",
         "lib-grow-harvested-turnips",
         "lib-grow-bird-nest-with-eggs",
-        "lib-grow-garden-caterpillar"
+        "lib-grow-garden-caterpillar",
+        "lib-grow-harvested-zucchini",
+        "lib-grow-potted-geranium"
       ],
-      "doneCount": 222,
-      "nextIndex": 170,
-      "nextId": "lib-grow-harvested-zucchini"
+      "doneCount": 224,
+      "nextIndex": null,
+      "nextId": null
     },
     "policy-law": {
       "done": [
@@ -686,11 +691,13 @@
         "lib-policy-stone-parish-church",
         "lib-policy-airport-control-tower",
         "lib-policy-cast-iron-manhole-cover",
-        "lib-policy-sealed-official-envelope"
+        "lib-policy-sealed-official-envelope",
+        "lib-policy-municipal-water-turbine",
+        "lib-policy-public-monorail"
       ],
-      "doneCount": 221,
+      "doneCount": 223,
       "nextIndex": 101,
-      "nextId": "lib-policy-public-hospital"
+      "nextId": "lib-policy-historic-stone-pagoda"
     },
     "science-lab": {
       "done": [
@@ -913,11 +920,13 @@
         "lib-science-electrical-transformer",
         "lib-science-brass-astrolabe",
         "lib-science-scientific-recovery-parachute",
-        "lib-science-raw-jade-specimen"
+        "lib-science-raw-jade-specimen",
+        "lib-science-jupiter-planet-model",
+        "lib-science-human-liver-model"
       ],
-      "doneCount": 220,
+      "doneCount": 222,
       "nextIndex": 191,
-      "nextId": "lib-science-radar-antenna"
+      "nextId": "lib-science-irregular-asteroid-model"
     },
     "business-retail": {
       "done": [
@@ -1141,11 +1150,13 @@
         "lib-business-tailor-dress-form",
         "lib-business-vintage-taxi-cab",
         "lib-business-leather-coin-purse",
-        "lib-business-blacksmith-forge"
+        "lib-business-blacksmith-forge",
+        "lib-business-stacked-gold-ingots",
+        "lib-business-wooden-hat-blocks"
       ],
-      "doneCount": 221,
+      "doneCount": 223,
       "nextIndex": 154,
-      "nextId": "lib-business-commercial-refrigerator"
+      "nextId": "lib-business-commercial-keg-dispenser"
     },
     "munchies-food": {
       "done": [
@@ -1369,11 +1380,13 @@
         "lib-munchies-tuna-melt",
         "lib-munchies-chicken-drumsticks",
         "lib-munchies-grilled-sausages",
-        "lib-munchies-chocolate-cupcake"
+        "lib-munchies-chocolate-cupcake",
+        "lib-munchies-roasted-cashews",
+        "lib-munchies-berry-yogurt-parfait"
       ],
-      "doneCount": 221,
-      "nextIndex": 179,
-      "nextId": "lib-munchies-roasted-cashews"
+      "doneCount": 223,
+      "nextIndex": 181,
+      "nextId": "lib-munchies-bread-pudding"
     },
     "pop-culture-gaming": {
       "done": [
@@ -1597,11 +1610,12 @@
         "lib-pop-fantasy-drinking-horn",
         "lib-pop-wizard-hat",
         "lib-pop-vampire-costume-cape",
-        "lib-pop-wooden-painting-easel"
+        "lib-pop-wooden-painting-easel",
+        "lib-pop-rugby-ball"
       ],
-      "doneCount": 221,
-      "nextIndex": 220,
-      "nextId": "lib-pop-rugby-ball"
+      "doneCount": 222,
+      "nextIndex": 221,
+      "nextId": "lib-pop-vintage-pogo-stick"
     },
     "gear-accessories": {
       "done": [
@@ -1825,23 +1839,23 @@
         "lib-gear-velvet-throw-pillow",
         "lib-gear-brass-safety-razor",
         "lib-gear-brass-flashlight",
-        "lib-gear-ceramic-cookie-jar"
+        "lib-gear-ceramic-cookie-jar",
+        "lib-gear-leather-journal",
+        "lib-gear-ceramic-soap-dish"
       ],
-      "doneCount": 221,
-      "nextIndex": 213,
-      "nextId": "lib-gear-leather-journal"
+      "doneCount": 223,
+      "nextIndex": 215,
+      "nextId": "lib-gear-wooden-shoe-trees"
     }
   },
-  "doneTotal": 1768,
+  "doneTotal": 1784,
   "nextRoundRobin": [
-    "lib-socal-beach-chaise-lounger",
-    "lib-grow-harvested-zucchini",
-    "lib-policy-public-hospital",
-    "lib-science-radar-antenna",
-    "lib-business-commercial-refrigerator",
-    "lib-munchies-roasted-cashews",
-    "lib-pop-rugby-ball",
-    "lib-gear-leather-journal"
+    "lib-policy-historic-stone-pagoda",
+    "lib-science-irregular-asteroid-model",
+    "lib-business-commercial-keg-dispenser",
+    "lib-munchies-bread-pudding",
+    "lib-pop-vintage-pogo-stick",
+    "lib-gear-wooden-shoe-trees"
   ],
   "batch5Deferred": {
     "skipped": {
@@ -3336,6 +3350,26 @@
       {
         "id": "lib-socal-mariachi-sombrero",
         "reason": "Sombrero has an odd extra rounded knob protruding beneath its brim"
+      },
+      {
+        "id": "lib-policy-public-hospital",
+        "reason": "Public hospital reads as a generic historic mansion"
+      },
+      {
+        "id": "lib-business-commercial-refrigerator",
+        "reason": "Commercial refrigerator reads as a generic cabinet or wardrobe"
+      },
+      {
+        "id": "lib-science-radar-antenna",
+        "reason": "Radar antenna reads as an ambiguous solid block on a pedestal"
+      },
+      {
+        "id": "lib-pop-water-polo-ball",
+        "reason": "Accidental placeholder in the initial subject plan; omitted from generation"
+      },
+      {
+        "id": "lib-science-human-femur-model",
+        "reason": "Femur model looks like a generic symmetrical bone rather than a human femur"
       }
     ],
     "note": "Suitable pending subjects were retained; unsuitable, generic, previously failed or near-duplicate subjects were replaced with distinct objects. Four subjects that failed in batch 19 were dropped."

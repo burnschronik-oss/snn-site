@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 2024,
+  "count": 2040,
   "categories": {
-    "socal-culture": 253,
-    "grow-cultivation": 254,
-    "policy-law": 253,
-    "science-lab": 252,
-    "business-retail": 253,
-    "munchies-food": 253,
-    "pop-culture-gaming": 253,
-    "gear-accessories": 253
+    "socal-culture": 256,
+    "grow-cultivation": 256,
+    "policy-law": 255,
+    "science-lab": 254,
+    "business-retail": 255,
+    "munchies-food": 255,
+    "pop-culture-gaming": 254,
+    "gear-accessories": 255
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -31099,6 +31099,254 @@
         "business",
         "blacksmith",
         "forge"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-roasted-cashews",
+      "slug": "roasted-cashews",
+      "category": "munchies-food",
+      "title": "Roasted Cashews",
+      "alt": "Editorial gouache illustration of a small mound of golden roasted cashew nuts in a shallow terracotta dish.",
+      "path": "images/articles/spot/lib-munchies-roasted-cashews.png",
+      "tags": [
+        "munchies",
+        "roasted",
+        "cashews"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-rugby-ball",
+      "slug": "rugby-ball",
+      "category": "pop-culture-gaming",
+      "title": "Rugby Ball",
+      "alt": "Editorial gouache illustration of an oval vintage brown leather rugby ball with broad cream end panels and thick stitched seams.",
+      "path": "images/articles/spot/lib-pop-rugby-ball.png",
+      "tags": [
+        "pop",
+        "rugby",
+        "ball"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-beach-chaise-lounger",
+      "slug": "beach-chaise-lounger",
+      "category": "socal-culture",
+      "title": "Beach Chaise Lounger",
+      "alt": "Editorial gouache illustration of a wooden beach chaise lounger with a raised back and thick terracotta and cream striped cushions.",
+      "path": "images/articles/spot/lib-socal-beach-chaise-lounger.png",
+      "tags": [
+        "socal",
+        "beach",
+        "chaise",
+        "lounger"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-leather-journal",
+      "slug": "leather-journal",
+      "category": "gear-accessories",
+      "title": "Leather Journal",
+      "alt": "Editorial gouache illustration of a closed thick brown leather journal wrapped with a thin leather cord, with a soft rounded spine and cream page edges.",
+      "path": "images/articles/spot/lib-gear-leather-journal.png",
+      "tags": [
+        "gear",
+        "leather",
+        "journal"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-jupiter-planet-model",
+      "slug": "jupiter-planet-model",
+      "category": "science-lab",
+      "title": "Jupiter Planet Model",
+      "alt": "Editorial gouache illustration of a spherical model of Jupiter with broad ochre cream and terracotta cloud bands and a rusty oval storm, on a short brass stand.",
+      "path": "images/articles/spot/lib-science-jupiter-planet-model.png",
+      "tags": [
+        "science",
+        "jupiter",
+        "planet",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-harvested-zucchini",
+      "slug": "harvested-zucchini",
+      "category": "grow-cultivation",
+      "title": "Harvested Zucchini",
+      "alt": "Editorial gouache illustration of a pair of dark green curved zucchini with light speckles and a closed golden blossom attached to one end.",
+      "path": "images/articles/spot/lib-grow-harvested-zucchini.png",
+      "tags": [
+        "grow",
+        "harvested",
+        "zucchini"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-municipal-water-turbine",
+      "slug": "municipal-water-turbine",
+      "category": "policy-law",
+      "title": "Municipal Water Turbine",
+      "alt": "Editorial gouache illustration of a large bronze water turbine rotor with a central hub surrounded by thick curved blades, mounted on a low dark iron base.",
+      "path": "images/articles/spot/lib-policy-municipal-water-turbine.png",
+      "tags": [
+        "policy",
+        "municipal",
+        "water",
+        "turbine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-stacked-gold-ingots",
+      "slug": "stacked-gold-ingots",
+      "category": "business-retail",
+      "title": "Stacked Gold Ingots",
+      "alt": "Editorial gouache illustration of a small stack of plain solid golden yellow metal ingots with tapered rectangular sides and softly rounded edges.",
+      "path": "images/articles/spot/lib-business-stacked-gold-ingots.png",
+      "tags": [
+        "business",
+        "stacked",
+        "gold",
+        "ingots"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-berry-yogurt-parfait",
+      "slug": "berry-yogurt-parfait",
+      "category": "munchies-food",
+      "title": "Berry Yogurt Parfait",
+      "alt": "Editorial gouache illustration of a layered parfait of thick cream colored yogurt, dark red berries and golden granola in a rounded brown ceramic cup.",
+      "path": "images/articles/spot/lib-munchies-berry-yogurt-parfait.png",
+      "tags": [
+        "munchies",
+        "berry",
+        "yogurt",
+        "parfait"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-coastal-squid",
+      "slug": "coastal-squid",
+      "category": "socal-culture",
+      "title": "Coastal Squid",
+      "alt": "Editorial gouache illustration of a reddish brown market squid with a thick pointed body, triangular side fins and a compact cluster of curled tentacles.",
+      "path": "images/articles/spot/lib-socal-coastal-squid.png",
+      "tags": [
+        "socal",
+        "coastal",
+        "squid"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-ceramic-soap-dish",
+      "slug": "ceramic-soap-dish",
+      "category": "gear-accessories",
+      "title": "Ceramic Soap Dish",
+      "alt": "Editorial gouache illustration of a dark green oval ceramic soap dish holding a thick rounded terracotta bar of soap.",
+      "path": "images/articles/spot/lib-gear-ceramic-soap-dish.png",
+      "tags": [
+        "gear",
+        "ceramic",
+        "soap",
+        "dish"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-potted-geranium",
+      "slug": "potted-geranium",
+      "category": "grow-cultivation",
+      "title": "Potted Geranium",
+      "alt": "Editorial gouache illustration of a compact geranium plant with rounded scalloped leaves and dense clusters of deep red flowers in a glazed ochre pot.",
+      "path": "images/articles/spot/lib-grow-potted-geranium.png",
+      "tags": [
+        "grow",
+        "potted",
+        "geranium"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-human-liver-model",
+      "slug": "human-liver-model",
+      "category": "science-lab",
+      "title": "Human Liver Model",
+      "alt": "Editorial gouache illustration of a dark reddish brown anatomical model of a human liver with two distinct lobes mounted on a small dark wooden base.",
+      "path": "images/articles/spot/lib-science-human-liver-model.png",
+      "tags": [
+        "science",
+        "human",
+        "liver",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-fresh-grapefruits",
+      "slug": "fresh-grapefruits",
+      "category": "socal-culture",
+      "title": "Fresh Grapefruits",
+      "alt": "Editorial gouache illustration of a pair of large golden grapefruits with one cut open to reveal deep pink segments and several dark green leaves.",
+      "path": "images/articles/spot/lib-socal-fresh-grapefruits.png",
+      "tags": [
+        "socal",
+        "fresh",
+        "grapefruits"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-public-monorail",
+      "slug": "public-monorail",
+      "category": "policy-law",
+      "title": "Public Monorail",
+      "alt": "Editorial gouache illustration of a compact rounded public monorail carriage painted olive green and cream, riding on a short raised concrete beam.",
+      "path": "images/articles/spot/lib-policy-public-monorail.png",
+      "tags": [
+        "policy",
+        "public",
+        "monorail"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-wooden-hat-blocks",
+      "slug": "wooden-hat-blocks",
+      "category": "business-retail",
+      "title": "Wooden Hat Blocks",
+      "alt": "Editorial gouache illustration of a pair of carved wooden millinery hat blocks shaped as rounded head forms on short cylindrical bases.",
+      "path": "images/articles/spot/lib-business-wooden-hat-blocks.png",
+      "tags": [
+        "business",
+        "wooden",
+        "hat",
+        "blocks"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

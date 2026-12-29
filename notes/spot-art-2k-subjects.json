@@ -8371,16 +8371,17 @@
       },
       {
         "n": 101,
-        "id": "lib-policy-public-hospital",
-        "slug": "public-hospital",
-        "title": "Public Hospital",
+        "id": "lib-policy-historic-stone-pagoda",
+        "slug": "historic-stone-pagoda",
+        "title": "Historic Stone Pagoda",
         "category": "policy-law",
-        "prompt": "a compact red brick municipal hospital building with symmetrical wings, a covered entrance canopy and a dark green roof",
-        "alt": "Editorial gouache illustration of a compact red brick municipal hospital building with symmetrical wings, a covered entrance canopy and a dark green roof.",
+        "prompt": "a historic three tiered stone pagoda with broad curved terracotta roofs and a short rounded finial at the top",
+        "alt": "Editorial gouache illustration of a historic three tiered stone pagoda with broad curved terracotta roofs and a short rounded finial at the top.",
         "tags": [
           "policy",
-          "public",
-          "hospital"
+          "historic",
+          "stone",
+          "pagoda"
         ],
         "pilot": false
       },
@@ -13163,16 +13164,17 @@
       },
       {
         "n": 191,
-        "id": "lib-science-radar-antenna",
-        "slug": "radar-antenna",
-        "title": "Radar Antenna",
+        "id": "lib-science-irregular-asteroid-model",
+        "slug": "irregular-asteroid-model",
+        "title": "Irregular Asteroid Model",
         "category": "science-lab",
-        "prompt": "a large olive green curved rectangular radar antenna with rounded corners mounted on a sturdy rotating pedestal",
-        "alt": "Editorial gouache illustration of a large olive green curved rectangular radar antenna with rounded corners mounted on a sturdy rotating pedestal.",
+        "prompt": "an irregular lumpy reddish brown asteroid model covered in deep round craters, supported by a short brass rod on a dark wooden base",
+        "alt": "Editorial gouache illustration of an irregular lumpy reddish brown asteroid model covered in deep round craters, supported by a short brass rod on a dark wooden base.",
         "tags": [
           "science",
-          "radar",
-          "antenna"
+          "irregular",
+          "asteroid",
+          "model"
         ],
         "pilot": false
       },
@@ -13194,16 +13196,17 @@
       },
       {
         "n": 193,
-        "id": "lib-science-human-femur-model",
-        "slug": "human-femur-model",
-        "title": "Human Femur Model",
+        "id": "lib-science-human-shoulder-joint-model",
+        "slug": "human-shoulder-joint-model",
+        "title": "Human Shoulder Joint Model",
         "category": "science-lab",
-        "prompt": "a cream colored anatomical human femur bone with a rounded ball at its upper end, supported horizontally on a small dark wooden stand",
-        "alt": "Editorial gouache illustration of a cream colored anatomical human femur bone with a rounded ball at its upper end, supported horizontally on a small dark wooden stand.",
+        "prompt": "an anatomical model of a human shoulder joint showing a cream colored triangular shoulder blade connected to the rounded upper arm bone with dark red ligaments, on a small wooden base",
+        "alt": "Editorial gouache illustration of an anatomical model of a human shoulder joint showing a cream colored triangular shoulder blade connected to the rounded upper arm bone with dark red ligaments, on a small wooden base.",
         "tags": [
           "science",
           "human",
-          "femur",
+          "shoulder",
+          "joint",
           "model"
         ],
         "pilot": false
@@ -16034,16 +16037,17 @@
       },
       {
         "n": 154,
-        "id": "lib-business-commercial-refrigerator",
-        "slug": "commercial-refrigerator",
-        "title": "Commercial Refrigerator",
+        "id": "lib-business-commercial-keg-dispenser",
+        "slug": "commercial-keg-dispenser",
+        "title": "Commercial Keg Dispenser",
         "category": "business-retail",
-        "prompt": "a large upright dark green commercial refrigerator with solid double doors and thick vertical brass handles",
-        "alt": "Editorial gouache illustration of a large upright dark green commercial refrigerator with solid double doors and thick vertical brass handles.",
+        "prompt": "a squat dark brown metal beverage keg with broad brass hoops, a curved brass dispensing tap on top and a sturdy wooden support",
+        "alt": "Editorial gouache illustration of a squat dark brown metal beverage keg with broad brass hoops, a curved brass dispensing tap on top and a sturdy wooden support.",
         "tags": [
           "business",
           "commercial",
-          "refrigerator"
+          "keg",
+          "dispenser"
         ],
         "pilot": false
       },
@@ -23754,17 +23758,17 @@
       },
       {
         "n": 221,
-        "id": "lib-pop-water-polo-ball",
-        "slug": "water-polo-ball",
-        "title": "Water Polo Ball",
+        "id": "lib-pop-vintage-pogo-stick",
+        "slug": "vintage-pogo-stick",
+        "title": "Vintage Pogo Stick",
         "category": "pop-culture-gaming",
-        "prompt": "x",
-        "alt": "Editorial gouache illustration of x.",
+        "prompt": "a vintage dark green metal pogo stick with thick horizontal padded handles, two short foot pegs and a heavy exposed bronze spring above the foot",
+        "alt": "Editorial gouache illustration of a vintage dark green metal pogo stick with thick horizontal padded handles, two short foot pegs and a heavy exposed bronze spring above the foot.",
         "tags": [
           "pop",
-          "water",
-          "polo",
-          "ball"
+          "vintage",
+          "pogo",
+          "stick"
         ],
         "pilot": false
       },
@@ -34604,6 +34608,36 @@
       "oldTitle": "Matchbox",
       "newId": "lib-gear-wooden-shoe-trees",
       "reason": "Batch 20: unsuitable, generic, previously rejected or near-duplicate subject replaced with a distinct object"
+    },
+    {
+      "oldId": "lib-policy-public-hospital",
+      "oldTitle": "Public Hospital",
+      "newId": "lib-policy-historic-stone-pagoda",
+      "reason": "Batch 20: initial result rejected or placeholder; replaced with a distinct recognizable object"
+    },
+    {
+      "oldId": "lib-business-commercial-refrigerator",
+      "oldTitle": "Commercial Refrigerator",
+      "newId": "lib-business-commercial-keg-dispenser",
+      "reason": "Batch 20: initial result rejected or placeholder; replaced with a distinct recognizable object"
+    },
+    {
+      "oldId": "lib-science-radar-antenna",
+      "oldTitle": "Radar Antenna",
+      "newId": "lib-science-irregular-asteroid-model",
+      "reason": "Batch 20: initial result rejected or placeholder; replaced with a distinct recognizable object"
+    },
+    {
+      "oldId": "lib-science-human-femur-model",
+      "oldTitle": "Human Femur Model",
+      "newId": "lib-science-human-shoulder-joint-model",
+      "reason": "Batch 20: initial result rejected or placeholder; replaced with a distinct recognizable object"
+    },
+    {
+      "oldId": "lib-pop-water-polo-ball",
+      "oldTitle": "Water Polo Ball",
+      "newId": "lib-pop-vintage-pogo-stick",
+      "reason": "Batch 20: initial result rejected or placeholder; replaced with a distinct recognizable object"
     }
   ],
   "permanentlyDropped": [
