@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1964,
+  "count": 1976,
   "categories": {
-    "socal-culture": 245,
-    "grow-cultivation": 246,
-    "policy-law": 246,
-    "science-lab": 246,
-    "business-retail": 246,
-    "munchies-food": 246,
-    "pop-culture-gaming": 245,
-    "gear-accessories": 244
+    "socal-culture": 247,
+    "grow-cultivation": 248,
+    "policy-law": 247,
+    "science-lab": 248,
+    "business-retail": 247,
+    "munchies-food": 247,
+    "pop-culture-gaming": 247,
+    "gear-accessories": 245
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -30168,6 +30168,187 @@
         "mango",
         "sticky",
         "rice"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-aluminum-travel-trailer",
+      "slug": "aluminum-travel-trailer",
+      "category": "socal-culture",
+      "title": "Rounded Aluminum Travel Trailer",
+      "alt": "Editorial gouache illustration of a rounded aluminum travel trailer with a silver body and dark windows.",
+      "path": "images/articles/spot/lib-socal-aluminum-travel-trailer.png",
+      "tags": [
+        "socal",
+        "aluminum",
+        "travel",
+        "trailer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-cicada",
+      "slug": "cicada",
+      "category": "grow-cultivation",
+      "title": "Garden Cicada",
+      "alt": "Editorial gouache illustration of a brown and olive cicada with folded dark wings resting on a short piece of rough tree bark.",
+      "path": "images/articles/spot/lib-grow-cicada.png",
+      "tags": [
+        "grow",
+        "cicada"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-centrifugal-governor",
+      "slug": "centrifugal-governor",
+      "category": "science-lab",
+      "title": "Centrifugal Governor",
+      "alt": "Editorial gouache illustration of a brass centrifugal governor with two heavy spherical flyweights on thick arms and a central spindle on a low base.",
+      "path": "images/articles/spot/lib-science-centrifugal-governor.png",
+      "tags": [
+        "science",
+        "centrifugal",
+        "governor"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-orchestral-cymbals",
+      "slug": "orchestral-cymbals",
+      "category": "pop-culture-gaming",
+      "title": "Orchestral Crash Cymbals",
+      "alt": "Editorial gouache illustration of a pair of thick antique brass orchestral crash cymbals with brown leather hand straps.",
+      "path": "images/articles/spot/lib-pop-orchestral-cymbals.png",
+      "tags": [
+        "pop",
+        "orchestral",
+        "cymbals"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-hemp-sun-visor",
+      "slug": "hemp-sun-visor",
+      "category": "gear-accessories",
+      "title": "Hemp Sun Visor",
+      "alt": "Editorial gouache illustration of a woven natural hemp sun visor with a wide curved brim and a thick fabric headband.",
+      "path": "images/articles/spot/lib-gear-hemp-sun-visor.png",
+      "tags": [
+        "gear",
+        "hemp",
+        "sun",
+        "visor"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-prison-stocks",
+      "slug": "prison-stocks",
+      "category": "policy-law",
+      "title": "Historic Punishment Stocks",
+      "alt": "Editorial gouache illustration of a heavy walnut pair of historic punishment stocks with rounded openings and a low supporting frame.",
+      "path": "images/articles/spot/lib-policy-prison-stocks.png",
+      "tags": [
+        "policy",
+        "prison",
+        "stocks"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-stone-crusher",
+      "slug": "stone-crusher",
+      "category": "business-retail",
+      "title": "Industrial Rock Crusher",
+      "alt": "Editorial gouache illustration of a heavy ochre industrial rock crusher with a wide open hopper containing gray stones.",
+      "path": "images/articles/spot/lib-business-stone-crusher.png",
+      "tags": [
+        "business",
+        "stone",
+        "crusher"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-beef-stroganoff",
+      "slug": "beef-stroganoff",
+      "category": "munchies-food",
+      "title": "Beef Stroganoff",
+      "alt": "Editorial gouache illustration of a deep brown bowl of wide egg noodles topped with creamy mushroom beef stroganoff.",
+      "path": "images/articles/spot/lib-munchies-beef-stroganoff.png",
+      "tags": [
+        "munchies",
+        "beef",
+        "stroganoff"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-tide-pool-barnacles",
+      "slug": "tide-pool-barnacles",
+      "category": "socal-culture",
+      "title": "Tide Pool Barnacles",
+      "alt": "Editorial gouache illustration of a compact cluster of gray and tan barnacles on a dark coastal rock.",
+      "path": "images/articles/spot/lib-socal-tide-pool-barnacles.png",
+      "tags": [
+        "socal",
+        "tide",
+        "pool",
+        "barnacles"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-pickaxe",
+      "slug": "pickaxe",
+      "category": "grow-cultivation",
+      "title": "Forged Farm Pickaxe",
+      "alt": "Editorial gouache illustration of a forged steel pickaxe with a curved pointed head and a short weathered wooden handle lying diagonally.",
+      "path": "images/articles/spot/lib-grow-pickaxe.png",
+      "tags": [
+        "grow",
+        "pickaxe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-xray-machine",
+      "slug": "xray-machine",
+      "category": "science-lab",
+      "title": "X Ray Machine",
+      "alt": "Editorial gouache illustration of a clinical X ray machine with a broad overhead emitter on a thick curved arm above a solid examination table.",
+      "path": "images/articles/spot/lib-science-xray-machine.png",
+      "tags": [
+        "science",
+        "xray",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-pirate-tricorn",
+      "slug": "pirate-tricorn",
+      "category": "pop-culture-gaming",
+      "title": "Pirate Tricorn Hat",
+      "alt": "Editorial gouache illustration of a dark brown leather pirate tricorn hat with turned up brims and ochre trim.",
+      "path": "images/articles/spot/lib-pop-pirate-tricorn.png",
+      "tags": [
+        "pop",
+        "pirate",
+        "tricorn"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
