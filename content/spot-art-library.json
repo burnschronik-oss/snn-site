@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1810,
+  "count": 1826,
   "categories": {
-    "socal-culture": 228,
-    "grow-cultivation": 226,
-    "policy-law": 225,
-    "science-lab": 226,
-    "business-retail": 226,
-    "munchies-food": 228,
-    "pop-culture-gaming": 223,
-    "gear-accessories": 228
+    "socal-culture": 230,
+    "grow-cultivation": 228,
+    "policy-law": 227,
+    "science-lab": 228,
+    "business-retail": 228,
+    "munchies-food": 230,
+    "pop-culture-gaming": 225,
+    "gear-accessories": 230
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -27827,6 +27827,252 @@
         "grow",
         "farm",
         "turkey"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-hard-hat",
+      "slug": "hard-hat",
+      "category": "business-retail",
+      "title": "Construction Hard Hat",
+      "alt": "Editorial gouache illustration of a sturdy ochre construction hard hat with a raised central ridge and a short front brim.",
+      "path": "images/articles/spot/lib-business-hard-hat.png",
+      "tags": [
+        "business",
+        "hard",
+        "hat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-anatomical-kidney-model",
+      "slug": "anatomical-kidney-model",
+      "category": "science-lab",
+      "title": "Anatomical Kidney Model",
+      "alt": "Editorial gouache illustration of an opaque anatomical model of a human kidney shown in cross section with dark red outer tissue and ochre inner structures.",
+      "path": "images/articles/spot/lib-science-anatomical-kidney-model.png",
+      "tags": [
+        "science",
+        "anatomical",
+        "kidney",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-royal-throne",
+      "slug": "royal-throne",
+      "category": "policy-law",
+      "title": "Carved Royal Throne",
+      "alt": "Editorial gouache illustration of a carved walnut throne with a high arched back and solid deep red velvet upholstery.",
+      "path": "images/articles/spot/lib-policy-royal-throne.png",
+      "tags": [
+        "policy",
+        "royal",
+        "throne"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-wooden-block-tower",
+      "slug": "wooden-block-tower",
+      "category": "pop-culture-gaming",
+      "title": "Stacked Wooden Block Game",
+      "alt": "Editorial gouache illustration of a compact tower of alternating stacked wooden game blocks with a few blocks protruding from the sides.",
+      "path": "images/articles/spot/lib-pop-wooden-block-tower.png",
+      "tags": [
+        "pop",
+        "wooden",
+        "block",
+        "tower"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-hemp-floor-cushion",
+      "slug": "hemp-floor-cushion",
+      "category": "gear-accessories",
+      "title": "Hemp Floor Cushion",
+      "alt": "Editorial gouache illustration of a plump square floor cushion upholstered in woven olive hemp fabric.",
+      "path": "images/articles/spot/lib-gear-hemp-floor-cushion.png",
+      "tags": [
+        "gear",
+        "hemp",
+        "floor",
+        "cushion"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-spiny-lobster",
+      "slug": "spiny-lobster",
+      "category": "socal-culture",
+      "title": "California Spiny Lobster",
+      "alt": "Editorial gouache illustration of a reddish brown California spiny lobster with a thick spiny shell and short curved legs.",
+      "path": "images/articles/spot/lib-socal-spiny-lobster.png",
+      "tags": [
+        "socal",
+        "spiny",
+        "lobster"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-ginger-rhizome",
+      "slug": "ginger-rhizome",
+      "category": "grow-cultivation",
+      "title": "Ginger Rhizome",
+      "alt": "Editorial gouache illustration of a knobby golden brown ginger rhizome with thick branching roots.",
+      "path": "images/articles/spot/lib-grow-ginger-rhizome.png",
+      "tags": [
+        "grow",
+        "ginger",
+        "rhizome"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-beef-stew",
+      "slug": "beef-stew",
+      "category": "munchies-food",
+      "title": "Beef Stew",
+      "alt": "Editorial gouache illustration of an opaque ceramic bowl of hearty beef stew with brown chunks of beef, carrots and potatoes.",
+      "path": "images/articles/spot/lib-munchies-beef-stew.png",
+      "tags": [
+        "munchies",
+        "beef",
+        "stew"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-commercial-ice-machine",
+      "slug": "commercial-ice-machine",
+      "category": "business-retail",
+      "title": "Commercial Ice Machine",
+      "alt": "Editorial gouache illustration of a stainless steel commercial ice machine with a square upper unit and an open lower bin filled with ice.",
+      "path": "images/articles/spot/lib-business-commercial-ice-machine.png",
+      "tags": [
+        "business",
+        "commercial",
+        "ice",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-public-park-bench",
+      "slug": "public-park-bench",
+      "category": "policy-law",
+      "title": "Public Park Bench",
+      "alt": "Editorial gouache illustration of a public park bench with solid green painted wooden slats and heavy dark iron side frames.",
+      "path": "images/articles/spot/lib-policy-public-park-bench.png",
+      "tags": [
+        "policy",
+        "public",
+        "park",
+        "bench"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-anatomical-stomach-model",
+      "slug": "anatomical-stomach-model",
+      "category": "science-lab",
+      "title": "Anatomical Stomach Model",
+      "alt": "Editorial gouache illustration of an opaque anatomical model of a curved human stomach in muted terracotta tones on a small wooden base.",
+      "path": "images/articles/spot/lib-science-anatomical-stomach-model.png",
+      "tags": [
+        "science",
+        "anatomical",
+        "stomach",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-flying-disc",
+      "slug": "flying-disc",
+      "category": "pop-culture-gaming",
+      "title": "Flying Disc",
+      "alt": "Editorial gouache illustration of a matte terracotta flying disc tilted to show its curved underside and rounded rim.",
+      "path": "images/articles/spot/lib-pop-flying-disc.png",
+      "tags": [
+        "pop",
+        "flying",
+        "disc"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-tulip-bulbs",
+      "slug": "tulip-bulbs",
+      "category": "grow-cultivation",
+      "title": "Tulip Bulbs",
+      "alt": "Editorial gouache illustration of a small cluster of three brown papery tulip bulbs with short green shoots.",
+      "path": "images/articles/spot/lib-grow-tulip-bulbs.png",
+      "tags": [
+        "grow",
+        "tulip",
+        "bulbs"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-peach-cobbler",
+      "slug": "peach-cobbler",
+      "category": "munchies-food",
+      "title": "Peach Cobbler",
+      "alt": "Editorial gouache illustration of a shallow brown ceramic baking dish filled with peach cobbler under a golden biscuit topping.",
+      "path": "images/articles/spot/lib-munchies-peach-cobbler.png",
+      "tags": [
+        "munchies",
+        "peach",
+        "cobbler"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-walnut-nightstand",
+      "slug": "walnut-nightstand",
+      "category": "gear-accessories",
+      "title": "Walnut Nightstand",
+      "alt": "Editorial gouache illustration of a low walnut nightstand with a closed upper drawer and a solid lower cabinet door.",
+      "path": "images/articles/spot/lib-gear-walnut-nightstand.png",
+      "tags": [
+        "gear",
+        "walnut",
+        "nightstand"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-horned-lizard",
+      "slug": "horned-lizard",
+      "category": "socal-culture",
+      "title": "Coast Horned Lizard",
+      "alt": "Editorial gouache illustration of a broad flattened sandy brown horned lizard with a crown of short horns on its head.",
+      "path": "images/articles/spot/lib-socal-horned-lizard.png",
+      "tags": [
+        "socal",
+        "horned",
+        "lizard"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
