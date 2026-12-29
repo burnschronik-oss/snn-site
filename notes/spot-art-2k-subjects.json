@@ -2648,12 +2648,12 @@
       },
       {
         "n": 172,
-        "id": "lib-socal-cornhole",
-        "slug": "cornhole",
+        "id": "lib-socal-bocce-balls",
+        "slug": "bocce-balls",
         "title": "Bocce Balls",
         "category": "socal-culture",
-        "prompt": "a set of bocce balls",
-        "alt": "Editorial gouache illustration of a set of bocce balls.",
+        "prompt": "a cluster of four wooden bocce balls in muted terracotta and olive green with narrow contrasting stripes, and one smaller wooden target ball",
+        "alt": "Editorial gouache illustration of a cluster of four wooden bocce balls in muted terracotta and olive green with narrow contrasting stripes, and one smaller wooden target ball.",
         "tags": [
           "socal",
           "bocce",
@@ -6166,8 +6166,8 @@
         "slug": "wind-sock",
         "title": "Garden Wind Vane",
         "category": "grow-cultivation",
-        "prompt": "a small garden wind vane",
-        "alt": "Editorial gouache illustration of a small garden wind vane.",
+        "prompt": "a freestanding antique copper garden weather vane with a horizontal arrow and broad tail, mounted on a short dark wooden post with a square base, no letters",
+        "alt": "Editorial gouache illustration of a freestanding antique copper garden weather vane with a horizontal arrow and broad tail, mounted on a short dark wooden post with a square base, no letters.",
         "tags": [
           "grow",
           "garden",
@@ -8596,10 +8596,10 @@
         "n": 109,
         "id": "lib-policy-dictation-recorder",
         "slug": "dictation-recorder",
-        "title": "Dictation Recorder",
+        "title": "Desktop Dictation Recorder",
         "category": "policy-law",
-        "prompt": "a dictation recorder",
-        "alt": "Editorial gouache illustration of a dictation recorder.",
+        "prompt": "a vintage desktop dictation recorder with a recording cylinder and microphone",
+        "alt": "Editorial gouache illustration of a vintage desktop dictation recorder with a recording cylinder and microphone.",
         "tags": [
           "policy",
           "dictation",
@@ -11316,14 +11316,14 @@
         "n": 63,
         "id": "lib-science-lab-mask",
         "slug": "lab-mask",
-        "title": "Safety Glasses",
+        "title": "Laboratory Respirator",
         "category": "science-lab",
-        "prompt": "a pair of safety glasses",
-        "alt": "Editorial gouache illustration of a pair of safety glasses.",
+        "prompt": "a reusable half-face laboratory respirator with two side filter cartridges",
+        "alt": "Editorial gouache illustration of a reusable half-face laboratory respirator with two side filter cartridges.",
         "tags": [
           "science",
           "safety",
-          "glasses"
+          "respirator"
         ],
         "pilot": false
       },
@@ -12545,10 +12545,10 @@
         "n": 144,
         "id": "lib-science-pollen-grain",
         "slug": "pollen-grain",
-        "title": "Pollen Grain",
+        "title": "Pollen Grain Model",
         "category": "science-lab",
-        "prompt": "a magnified pollen grain",
-        "alt": "Editorial gouache illustration of a magnified pollen grain.",
+        "prompt": "a magnified three-dimensional model of a pollen grain",
+        "alt": "Editorial gouache illustration of a magnified three-dimensional model of a pollen grain.",
         "tags": [
           "science",
           "pollen",
@@ -12916,10 +12916,10 @@
         "n": 168,
         "id": "lib-science-dry-ice",
         "slug": "dry-ice",
-        "title": "Insulated Cooler",
+        "title": "Insulated Laboratory Cooler",
         "category": "science-lab",
-        "prompt": "an insulated laboratory cooler",
-        "alt": "Editorial gouache illustration of an insulated laboratory cooler.",
+        "prompt": "an open insulated laboratory cooler containing dry ice",
+        "alt": "Editorial gouache illustration of an open insulated laboratory cooler containing dry ice.",
         "tags": [
           "science",
           "insulated",
@@ -15218,10 +15218,10 @@
         "n": 94,
         "id": "lib-business-fitting-room",
         "slug": "fitting-room",
-        "title": "Fitting Room Curtain",
+        "title": "Fitting Room Booth",
         "category": "business-retail",
-        "prompt": "a fitting room curtain",
-        "alt": "Editorial gouache illustration of a fitting room curtain.",
+        "prompt": "a freestanding retail fitting room booth with a velvet curtain",
+        "alt": "Editorial gouache illustration of a freestanding retail fitting room booth with a velvet curtain.",
         "tags": [
           "business",
           "fitting",
@@ -15294,10 +15294,10 @@
         "n": 99,
         "id": "lib-business-waiting-chair",
         "slug": "waiting-chair",
-        "title": "Waiting Chair",
+        "title": "Connected Waiting Chairs",
         "category": "business-retail",
-        "prompt": "a waiting chair",
-        "alt": "Editorial gouache illustration of a waiting chair.",
+        "prompt": "a connected row of public waiting chairs",
+        "alt": "Editorial gouache illustration of a connected row of public waiting chairs.",
         "tags": [
           "business",
           "waiting",
@@ -15436,8 +15436,8 @@
         "slug": "storefront-door",
         "title": "Storefront Door",
         "category": "business-retail",
-        "prompt": "a glass storefront door",
-        "alt": "Editorial gouache illustration of a glass storefront door.",
+        "prompt": "a wooden storefront door with an upper glass pane",
+        "alt": "Editorial gouache illustration of a wooden storefront door with an upper glass pane.",
         "tags": [
           "business",
           "storefront",
@@ -17104,10 +17104,10 @@
         "n": 215,
         "id": "lib-business-photo-studio",
         "slug": "photo-studio",
-        "title": "Photo Light",
+        "title": "Photography Backdrop Stand",
         "category": "business-retail",
-        "prompt": "a photo studio light",
-        "alt": "Editorial gouache illustration of a photo studio light.",
+        "prompt": "a curved photography studio backdrop on two stands with a wooden stool",
+        "alt": "Editorial gouache illustration of a curved photography studio backdrop on two stands with a wooden stool.",
         "tags": [
           "business",
           "photo",
@@ -20196,8 +20196,8 @@
         "slug": "chocolate-cake",
         "title": "Chocolate Cake Slice",
         "category": "munchies-food",
-        "prompt": "a slice of chocolate cake",
-        "alt": "Editorial gouache illustration of a slice of chocolate cake.",
+        "prompt": "a tall slice of layered chocolate cake with glossy dark chocolate frosting and chocolate curls, on a dark green ceramic plate",
+        "alt": "Editorial gouache illustration of a tall slice of layered chocolate cake with glossy dark chocolate frosting and chocolate curls, on a dark green ceramic plate.",
         "tags": [
           "munchies",
           "chocolate",
@@ -20288,8 +20288,8 @@
         "slug": "apple-pie",
         "title": "Apple Pie Slice",
         "category": "munchies-food",
-        "prompt": "a slice of apple pie",
-        "alt": "Editorial gouache illustration of a slice of apple pie.",
+        "prompt": "a triangular slice of apple pie with a golden lattice crust and visible cooked cinnamon apple filling, on a dark blue-green ceramic plate",
+        "alt": "Editorial gouache illustration of a triangular slice of apple pie with a golden lattice crust and visible cooked cinnamon apple filling, on a dark blue-green ceramic plate.",
         "tags": [
           "munchies",
           "apple",
@@ -22311,14 +22311,15 @@
         "n": 114,
         "id": "lib-pop-keyboard-piano",
         "slug": "keyboard-piano",
-        "title": "Electronic Keyboard",
+        "title": "Upright Piano",
         "category": "pop-culture-gaming",
-        "prompt": "an electronic keyboard",
-        "alt": "Editorial gouache illustration of an electronic keyboard.",
+        "prompt": "an upright wooden piano with a warm walnut cabinet, open fallboard revealing black and warm tan keys, and three brass pedals",
+        "alt": "Editorial gouache illustration of an upright wooden piano with a warm walnut cabinet, open fallboard revealing black and warm tan keys, and three brass pedals.",
         "tags": [
           "pop",
-          "electronic",
-          "keyboard"
+          "music",
+          "piano",
+          "upright"
         ],
         "pilot": false
       },
@@ -23092,8 +23093,8 @@
         "slug": "library-book-cart",
         "title": "Library Book Cart",
         "category": "pop-culture-gaming",
-        "prompt": "a metal library book cart with books on two shelves",
-        "alt": "Editorial gouache illustration of a metal library book cart with books on two shelves.",
+        "prompt": "a two-shelf dark green metal library book cart on four casters, holding several upright closed books with plain colored spines",
+        "alt": "Editorial gouache illustration of a two-shelf dark green metal library book cart on four casters, holding several upright closed books with plain colored spines.",
         "tags": [
           "pop",
           "library",
@@ -23969,8 +23970,8 @@
         "slug": "ferris-wheel-pop",
         "title": "Ferris Wheel",
         "category": "pop-culture-gaming",
-        "prompt": "a ferris wheel",
-        "alt": "Editorial gouache illustration of a ferris wheel.",
+        "prompt": "a vintage amusement park Ferris wheel",
+        "alt": "Editorial gouache illustration of a vintage amusement park Ferris wheel.",
         "tags": [
           "pop",
           "ferris",
@@ -26810,184 +26811,191 @@
       },
       {
         "n": 177,
-        "id": "lib-gear-directional-carb-cap",
-        "slug": "directional-carb-cap",
-        "title": "Directional Carb Cap",
+        "id": "lib-gear-walnut-rocking-chair",
+        "slug": "walnut-rocking-chair",
+        "title": "Walnut Rocking Chair",
         "category": "gear-accessories",
-        "prompt": "a directional carb cap",
-        "alt": "Editorial gouache illustration of a directional carb cap.",
+        "prompt": "a walnut rocking chair with a spindle back, curved rockers and a rust-orange woven seat cushion",
+        "alt": "Editorial gouache illustration of a walnut rocking chair with a spindle back, curved rockers and a rust-orange woven seat cushion.",
         "tags": [
           "gear",
-          "directional",
-          "carb",
-          "cap"
+          "walnut",
+          "rocking",
+          "chair"
         ],
         "pilot": false
       },
       {
         "n": 178,
-        "id": "lib-gear-titanium-nail",
-        "slug": "titanium-nail",
-        "title": "Titanium Nail",
+        "id": "lib-gear-velvet-chaise-longue",
+        "slug": "velvet-chaise-longue",
+        "title": "Velvet Chaise Lounge",
         "category": "gear-accessories",
-        "prompt": "a titanium nail",
-        "alt": "Editorial gouache illustration of a titanium nail.",
+        "prompt": "a curved mustard-yellow velvet chaise longue with a raised scrolled back, tufted upholstery and dark turned wooden legs",
+        "alt": "Editorial gouache illustration of a curved mustard-yellow velvet chaise longue with a raised scrolled back, tufted upholstery and dark turned wooden legs.",
         "tags": [
           "gear",
-          "titanium",
-          "nail"
+          "velvet",
+          "chaise",
+          "longue"
         ],
         "pilot": false
       },
       {
         "n": 179,
-        "id": "lib-gear-ceramic-nail",
-        "slug": "ceramic-nail",
-        "title": "Ceramic Nail",
+        "id": "lib-gear-brass-tea-trolley",
+        "slug": "brass-tea-trolley",
+        "title": "Brass Tea Trolley",
         "category": "gear-accessories",
-        "prompt": "a ceramic nail",
-        "alt": "Editorial gouache illustration of a ceramic nail.",
+        "prompt": "a two-tier brass serving trolley on small wheels with dark wooden shelves, holding a brown ceramic teapot and two cups",
+        "alt": "Editorial gouache illustration of a two-tier brass serving trolley on small wheels with dark wooden shelves, holding a brown ceramic teapot and two cups.",
         "tags": [
           "gear",
-          "ceramic",
-          "nail"
+          "brass",
+          "tea",
+          "trolley"
         ],
         "pilot": false
       },
       {
         "n": 180,
-        "id": "lib-gear-dab-tool-scoop",
-        "slug": "dab-tool-scoop",
-        "title": "Dab Scoop Tool",
+        "id": "lib-gear-hanging-egg-chair",
+        "slug": "hanging-egg-chair",
+        "title": "Hanging Egg Chair",
         "category": "gear-accessories",
-        "prompt": "a dab scoop tool",
-        "alt": "Editorial gouache illustration of a dab scoop tool.",
+        "prompt": "a dark brown woven wicker egg chair suspended from a curved black metal floor stand, with a thick olive green cushion",
+        "alt": "Editorial gouache illustration of a dark brown woven wicker egg chair suspended from a curved black metal floor stand, with a thick olive green cushion.",
         "tags": [
           "gear",
-          "dab",
-          "scoop",
-          "tool"
+          "hanging",
+          "egg",
+          "chair"
         ],
         "pilot": false
       },
       {
         "n": 181,
-        "id": "lib-gear-dab-tool-set",
-        "slug": "dab-tool-set",
-        "title": "Dab Tool Set",
+        "id": "lib-gear-antique-travel-trunk",
+        "slug": "antique-travel-trunk",
+        "title": "Antique Travel Trunk",
         "category": "gear-accessories",
-        "prompt": "a set of dab tools",
-        "alt": "Editorial gouache illustration of a set of dab tools.",
+        "prompt": "a closed antique travel trunk with a domed dark green leather top, wooden slats, brass corner guards and brass latches",
+        "alt": "Editorial gouache illustration of a closed antique travel trunk with a domed dark green leather top, wooden slats, brass corner guards and brass latches.",
         "tags": [
           "gear",
-          "dab",
+          "antique",
+          "travel",
+          "trunk"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 182,
+        "id": "lib-gear-fireplace-tool-set",
+        "slug": "fireplace-tool-set",
+        "title": "Fireplace Tool Set",
+        "category": "gear-accessories",
+        "prompt": "a freestanding antique brass fireplace tool stand with a round base holding a poker, tongs, shovel and brush",
+        "alt": "Editorial gouache illustration of a freestanding antique brass fireplace tool stand with a round base holding a poker, tongs, shovel and brush.",
+        "tags": [
+          "gear",
+          "fireplace",
           "tool",
           "set"
         ],
         "pilot": false
       },
       {
-        "n": 182,
-        "id": "lib-gear-dab-dish",
-        "slug": "dab-dish",
-        "title": "Dab Dish",
-        "category": "gear-accessories",
-        "prompt": "a small dab dish",
-        "alt": "Editorial gouache illustration of a small dab dish.",
-        "tags": [
-          "gear",
-          "dab",
-          "dish"
-        ],
-        "pilot": false
-      },
-      {
         "n": 183,
-        "id": "lib-gear-concentrate-jar",
-        "slug": "concentrate-jar",
-        "title": "Concentrate Jar",
+        "id": "lib-gear-blanket-ladder",
+        "slug": "blanket-ladder",
+        "title": "Blanket Ladder",
         "category": "gear-accessories",
-        "prompt": "a small glass concentrate jar with blank label",
-        "alt": "Editorial gouache illustration of a small glass concentrate jar with blank label.",
+        "prompt": "a leaning wooden blanket ladder with five rungs, with a chunky burnt-orange knitted blanket draped over one rung",
+        "alt": "Editorial gouache illustration of a leaning wooden blanket ladder with five rungs, with a chunky burnt-orange knitted blanket draped over one rung.",
         "tags": [
           "gear",
-          "concentrate",
-          "jar"
+          "blanket",
+          "ladder"
         ],
         "pilot": false
       },
       {
         "n": 184,
-        "id": "lib-gear-rosin-jar-gear",
-        "slug": "rosin-jar-gear",
-        "title": "Rosin Jar",
+        "id": "lib-gear-ceramic-reed-diffuser",
+        "slug": "ceramic-reed-diffuser",
+        "title": "Ceramic Reed Diffuser",
         "category": "gear-accessories",
-        "prompt": "a small rosin jar",
-        "alt": "Editorial gouache illustration of a small rosin jar.",
+        "prompt": "a squat ribbed terracotta ceramic reed diffuser bottle with several slender brown rattan reeds fanning upward",
+        "alt": "Editorial gouache illustration of a squat ribbed terracotta ceramic reed diffuser bottle with several slender brown rattan reeds fanning upward.",
         "tags": [
           "gear",
-          "rosin",
-          "jar"
+          "ceramic",
+          "reed",
+          "diffuser"
         ],
         "pilot": false
       },
       {
         "n": 185,
-        "id": "lib-gear-shatter-slab",
-        "slug": "shatter-slab",
-        "title": "Shatter Slab",
+        "id": "lib-gear-cast-iron-teapot",
+        "slug": "cast-iron-teapot",
+        "title": "Cast Iron Teapot",
         "category": "gear-accessories",
-        "prompt": "a shatter slab",
-        "alt": "Editorial gouache illustration of a shatter slab.",
+        "prompt": "a round dark bronze-brown cast iron teapot with a raised dot texture, an arched overhead handle and a short curved spout",
+        "alt": "Editorial gouache illustration of a round dark bronze-brown cast iron teapot with a raised dot texture, an arched overhead handle and a short curved spout.",
         "tags": [
           "gear",
-          "shatter",
-          "slab"
+          "cast",
+          "iron",
+          "teapot"
         ],
         "pilot": false
       },
       {
         "n": 186,
-        "id": "lib-gear-terp-slurper",
-        "slug": "terp-slurper",
-        "title": "Terp Slurper",
+        "id": "lib-gear-velvet-sofa",
+        "slug": "velvet-sofa",
+        "title": "Two-Seat Velvet Sofa",
         "category": "gear-accessories",
-        "prompt": "a terp slurper banger",
-        "alt": "Editorial gouache illustration of a terp slurper banger.",
+        "prompt": "a two-seat burgundy velvet sofa with rolled arms, two seat cushions and short exposed wooden legs",
+        "alt": "Editorial gouache illustration of a two-seat burgundy velvet sofa with rolled arms, two seat cushions and short exposed wooden legs.",
         "tags": [
           "gear",
-          "terp",
-          "slurper"
+          "velvet",
+          "sofa"
         ],
         "pilot": false
       },
       {
         "n": 187,
-        "id": "lib-gear-nectar-collector",
-        "slug": "nectar-collector",
-        "title": "Nectar Collector",
+        "id": "lib-gear-cut-glass-decanter",
+        "slug": "cut-glass-decanter",
+        "title": "Cut Glass Decanter",
         "category": "gear-accessories",
-        "prompt": "a nectar collector",
-        "alt": "Editorial gouache illustration of a nectar collector.",
+        "prompt": "a heavy diamond-cut amber-tinted glass decanter with a faceted stopper, partially filled with dark amber liquid",
+        "alt": "Editorial gouache illustration of a heavy diamond-cut amber-tinted glass decanter with a faceted stopper, partially filled with dark amber liquid.",
         "tags": [
           "gear",
-          "nectar",
-          "collector"
+          "cut",
+          "glass",
+          "decanter"
         ],
         "pilot": false
       },
       {
         "n": 188,
-        "id": "lib-gear-honey-straw",
-        "slug": "honey-straw",
-        "title": "Honey Straw",
+        "id": "lib-gear-carved-walking-cane",
+        "slug": "carved-walking-cane",
+        "title": "Carved Walking Cane",
         "category": "gear-accessories",
-        "prompt": "a honey straw",
-        "alt": "Editorial gouache illustration of a honey straw.",
+        "prompt": "an elegant walking cane with a polished dark walnut shaft, a curved carved brass handle and a small brass ferrule, angled diagonally",
+        "alt": "Editorial gouache illustration of an elegant walking cane with a polished dark walnut shaft, a curved carved brass handle and a small brass ferrule, angled diagonally.",
         "tags": [
           "gear",
-          "honey",
-          "straw"
+          "carved",
+          "walking",
+          "cane"
         ],
         "pilot": false
       },
@@ -29217,6 +29225,84 @@
       "oldTitle": "Bubble Carb Cap",
       "newId": "lib-gear-walnut-valet-stand",
       "reason": "Batch 8: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-directional-carb-cap",
+      "oldTitle": "Directional Carb Cap",
+      "newId": "lib-gear-walnut-rocking-chair",
+      "reason": "Batch 9: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-titanium-nail",
+      "oldTitle": "Titanium Nail",
+      "newId": "lib-gear-velvet-chaise-longue",
+      "reason": "Batch 9: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-ceramic-nail",
+      "oldTitle": "Ceramic Nail",
+      "newId": "lib-gear-brass-tea-trolley",
+      "reason": "Batch 9: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-dab-tool-scoop",
+      "oldTitle": "Dab Scoop Tool",
+      "newId": "lib-gear-hanging-egg-chair",
+      "reason": "Batch 9: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-dab-tool-set",
+      "oldTitle": "Dab Tool Set",
+      "newId": "lib-gear-antique-travel-trunk",
+      "reason": "Batch 9: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-dab-dish",
+      "oldTitle": "Dab Dish",
+      "newId": "lib-gear-fireplace-tool-set",
+      "reason": "Batch 9: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-concentrate-jar",
+      "oldTitle": "Concentrate Jar",
+      "newId": "lib-gear-blanket-ladder",
+      "reason": "Batch 9: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-rosin-jar-gear",
+      "oldTitle": "Rosin Jar",
+      "newId": "lib-gear-ceramic-reed-diffuser",
+      "reason": "Batch 9: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-shatter-slab",
+      "oldTitle": "Shatter Slab",
+      "newId": "lib-gear-cast-iron-teapot",
+      "reason": "Batch 9: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-terp-slurper",
+      "oldTitle": "Terp Slurper",
+      "newId": "lib-gear-velvet-sofa",
+      "reason": "Batch 9: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-nectar-collector",
+      "oldTitle": "Nectar Collector",
+      "newId": "lib-gear-cut-glass-decanter",
+      "reason": "Batch 9: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-honey-straw",
+      "oldTitle": "Honey Straw",
+      "newId": "lib-gear-carved-walking-cane",
+      "reason": "Batch 9: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-socal-cornhole",
+      "oldTitle": "Bocce Balls",
+      "newId": "lib-socal-bocce-balls",
+      "reason": "Batch 9: renamed so the id and slug match the bocce balls described"
     }
   ]
 }

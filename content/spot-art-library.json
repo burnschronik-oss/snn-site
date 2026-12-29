@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 960,
+  "count": 976,
   "categories": {
-    "socal-culture": 120,
-    "grow-cultivation": 119,
-    "policy-law": 121,
-    "science-lab": 121,
-    "business-retail": 119,
-    "munchies-food": 120,
-    "pop-culture-gaming": 120,
-    "gear-accessories": 120
+    "socal-culture": 122,
+    "grow-cultivation": 121,
+    "policy-law": 123,
+    "science-lab": 123,
+    "business-retail": 121,
+    "munchies-food": 122,
+    "pop-culture-gaming": 122,
+    "gear-accessories": 122
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -14898,6 +14898,255 @@
         "walnut",
         "valet",
         "stand"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-tent",
+      "slug": "tent",
+      "category": "socal-culture",
+      "title": "Dome Camping Tent",
+      "alt": "Editorial gouache illustration of a dome camping tent.",
+      "path": "images/articles/spot/lib-socal-tent.png",
+      "tags": [
+        "socal",
+        "dome",
+        "camping",
+        "tent"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-seed-starter-dibber",
+      "slug": "seed-starter-dibber",
+      "category": "grow-cultivation",
+      "title": "Garden Dibber",
+      "alt": "Editorial gouache illustration of a wooden garden dibber.",
+      "path": "images/articles/spot/lib-grow-seed-starter-dibber.png",
+      "tags": [
+        "grow",
+        "garden",
+        "dibber"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-brick-county-courthouse",
+      "slug": "brick-county-courthouse",
+      "category": "policy-law",
+      "title": "Brick County Courthouse",
+      "alt": "Editorial gouache illustration of a small red brick county courthouse with a central cupola and white columns.",
+      "path": "images/articles/spot/lib-policy-brick-county-courthouse.png",
+      "tags": [
+        "policy",
+        "brick",
+        "county",
+        "courthouse"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-regulator",
+      "slug": "regulator",
+      "category": "science-lab",
+      "title": "Gas Regulator",
+      "alt": "Editorial gouache illustration of a gas regulator with blank gauges.",
+      "path": "images/articles/spot/lib-science-regulator.png",
+      "tags": [
+        "science",
+        "gas",
+        "regulator"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-fitting-room",
+      "slug": "fitting-room",
+      "category": "business-retail",
+      "title": "Fitting Room Booth",
+      "alt": "Editorial gouache illustration of a freestanding retail fitting room booth with a velvet curtain.",
+      "path": "images/articles/spot/lib-business-fitting-room.png",
+      "tags": [
+        "business",
+        "fitting",
+        "room",
+        "curtain"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-root-beer-float",
+      "slug": "root-beer-float",
+      "category": "munchies-food",
+      "title": "Root Beer Float",
+      "alt": "Editorial gouache illustration of a root beer float.",
+      "path": "images/articles/spot/lib-munchies-root-beer-float.png",
+      "tags": [
+        "munchies",
+        "root",
+        "beer",
+        "float"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-model-ship",
+      "slug": "model-ship",
+      "category": "pop-culture-gaming",
+      "title": "Model Ship",
+      "alt": "Editorial gouache illustration of a model ship.",
+      "path": "images/articles/spot/lib-pop-model-ship.png",
+      "tags": [
+        "pop",
+        "model",
+        "ship"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-walnut-rocking-chair",
+      "slug": "walnut-rocking-chair",
+      "category": "gear-accessories",
+      "title": "Walnut Rocking Chair",
+      "alt": "Editorial gouache illustration of a walnut rocking chair with a spindle back, curved rockers and a rust-orange woven seat cushion.",
+      "path": "images/articles/spot/lib-gear-walnut-rocking-chair.png",
+      "tags": [
+        "gear",
+        "walnut",
+        "rocking",
+        "chair"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-kneeling-pad",
+      "slug": "kneeling-pad",
+      "category": "grow-cultivation",
+      "title": "Garden Kneeling Pad",
+      "alt": "Editorial gouache illustration of a garden kneeling pad.",
+      "path": "images/articles/spot/lib-grow-kneeling-pad.png",
+      "tags": [
+        "grow",
+        "garden",
+        "kneeling",
+        "pad"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-reception-desk",
+      "slug": "reception-desk",
+      "category": "business-retail",
+      "title": "Reception Desk",
+      "alt": "Editorial gouache illustration of a reception desk.",
+      "path": "images/articles/spot/lib-business-reception-desk.png",
+      "tags": [
+        "business",
+        "reception",
+        "desk"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-sleeping-bag",
+      "slug": "sleeping-bag",
+      "category": "socal-culture",
+      "title": "Rolled Sleeping Bag",
+      "alt": "Editorial gouache illustration of a rolled sleeping bag.",
+      "path": "images/articles/spot/lib-socal-sleeping-bag.png",
+      "tags": [
+        "socal",
+        "rolled",
+        "sleeping",
+        "bag"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-granola-bowl",
+      "slug": "granola-bowl",
+      "category": "munchies-food",
+      "title": "Granola Bowl",
+      "alt": "Editorial gouache illustration of a granola bowl.",
+      "path": "images/articles/spot/lib-munchies-granola-bowl.png",
+      "tags": [
+        "munchies",
+        "granola",
+        "bowl"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-headset-stand",
+      "slug": "headset-stand",
+      "category": "pop-culture-gaming",
+      "title": "Headset Stand",
+      "alt": "Editorial gouache illustration of a headset stand.",
+      "path": "images/articles/spot/lib-pop-headset-stand.png",
+      "tags": [
+        "pop",
+        "headset",
+        "stand"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-velvet-chaise-longue",
+      "slug": "velvet-chaise-longue",
+      "category": "gear-accessories",
+      "title": "Velvet Chaise Lounge",
+      "alt": "Editorial gouache illustration of a curved mustard-yellow velvet chaise longue with a raised scrolled back, tufted upholstery and dark turned wooden legs.",
+      "path": "images/articles/spot/lib-gear-velvet-chaise-longue.png",
+      "tags": [
+        "gear",
+        "velvet",
+        "chaise",
+        "longue"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-ball-and-chain",
+      "slug": "ball-and-chain",
+      "category": "policy-law",
+      "title": "Ball and Chain",
+      "alt": "Editorial gouache illustration of an iron ball and chain.",
+      "path": "images/articles/spot/lib-policy-ball-and-chain.png",
+      "tags": [
+        "policy",
+        "ball",
+        "chain"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-hot-plate",
+      "slug": "hot-plate",
+      "category": "science-lab",
+      "title": "Laboratory Hot Plate",
+      "alt": "Editorial gouache illustration of a laboratory hot plate.",
+      "path": "images/articles/spot/lib-science-hot-plate.png",
+      "tags": [
+        "science",
+        "laboratory",
+        "hot",
+        "plate"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
