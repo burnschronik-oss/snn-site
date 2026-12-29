@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1053,
+  "count": 1069,
   "categories": {
-    "socal-culture": 132,
-    "grow-cultivation": 132,
-    "policy-law": 132,
-    "science-lab": 131,
-    "business-retail": 131,
-    "munchies-food": 132,
-    "pop-culture-gaming": 131,
-    "gear-accessories": 132
+    "socal-culture": 134,
+    "grow-cultivation": 134,
+    "policy-law": 134,
+    "science-lab": 133,
+    "business-retail": 133,
+    "munchies-food": 134,
+    "pop-culture-gaming": 133,
+    "gear-accessories": 134
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -16328,6 +16328,258 @@
         "business",
         "photo",
         "light"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-paint-brush-and-palette",
+      "slug": "paint-brush-and-palette",
+      "category": "socal-culture",
+      "title": "Paint Brushes and Palette",
+      "alt": "Editorial gouache illustration of a kidney-shaped wooden artist's palette with thick dabs of terracotta, mustard, olive and dark teal paint, and two wide brown-handled paintbrushes lying across it.",
+      "path": "images/articles/spot/lib-socal-paint-brush-and-palette.png",
+      "tags": [
+        "socal",
+        "paint",
+        "brush",
+        "and",
+        "palette"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-measuring-spoons",
+      "slug": "measuring-spoons",
+      "category": "grow-cultivation",
+      "title": "Measuring Spoons",
+      "alt": "Editorial gouache illustration of a set of four differently sized antique brass measuring spoons fanned out and joined by a brass ring.",
+      "path": "images/articles/spot/lib-grow-measuring-spoons.png",
+      "tags": [
+        "grow",
+        "measuring",
+        "spoons"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-mail-bag",
+      "slug": "mail-bag",
+      "category": "policy-law",
+      "title": "Canvas Mail Bag",
+      "alt": "Editorial gouache illustration of a sturdy olive-drab canvas postal carrier shoulder bag with a wide leather shoulder strap, a large brown leather flap and two brass buckles.",
+      "path": "images/articles/spot/lib-policy-mail-bag.png",
+      "tags": [
+        "policy",
+        "mail",
+        "bag"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-rotameter-flow-meter",
+      "slug": "rotameter-flow-meter",
+      "category": "science-lab",
+      "title": "Rotameter Flow Meter",
+      "alt": "Editorial gouache illustration of a laboratory rotameter with a vertical thick amber-tinted glass tube containing a small dark red float, held between brass end fittings on a dark green metal base.",
+      "path": "images/articles/spot/lib-science-rotameter-flow-meter.png",
+      "tags": [
+        "science",
+        "rotameter",
+        "flow",
+        "meter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-overhead-projector",
+      "slug": "overhead-projector",
+      "category": "business-retail",
+      "title": "Overhead Projector",
+      "alt": "Editorial gouache illustration of a vintage overhead projector with a flat square dark green base, a warm ochre glass panel, a vertical support arm and a square lens head above the base.",
+      "path": "images/articles/spot/lib-business-overhead-projector.png",
+      "tags": [
+        "business",
+        "overhead",
+        "projector"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-salsa-bowl",
+      "slug": "salsa-bowl",
+      "category": "munchies-food",
+      "title": "Salsa Bowl",
+      "alt": "Editorial gouache illustration of a chunky dark gray volcanic stone molcajete bowl on three short legs, filled with fresh chunky red tomato salsa and a few cilantro leaves.",
+      "path": "images/articles/spot/lib-munchies-salsa-bowl.png",
+      "tags": [
+        "munchies",
+        "salsa",
+        "bowl"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-theater-curtain",
+      "slug": "theater-curtain",
+      "category": "pop-culture-gaming",
+      "title": "Theater Curtain",
+      "alt": "Editorial gouache illustration of a freestanding wooden theater stage frame with heavy burgundy velvet curtains drawn to both sides by gold tassels, beneath a scalloped valance, on a dark wooden stage floor.",
+      "path": "images/articles/spot/lib-pop-theater-curtain.png",
+      "tags": [
+        "pop",
+        "theater",
+        "curtain"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-wood-burning-stove",
+      "slug": "wood-burning-stove",
+      "category": "gear-accessories",
+      "title": "Wood-Burning Stove",
+      "alt": "Editorial gouache illustration of a freestanding black cast-iron wood-burning stove with a rounded body, a small glass door showing glowing orange embers, four short legs and a short chimney pipe.",
+      "path": "images/articles/spot/lib-gear-wood-burning-stove.png",
+      "tags": [
+        "gear",
+        "wood",
+        "burning",
+        "stove"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-instant-camera",
+      "slug": "instant-camera",
+      "category": "socal-culture",
+      "title": "Instant Camera",
+      "alt": "Editorial gouache illustration of a vintage instant camera with a squat mustard-yellow and dark brown body, a large round black lens, a rectangular viewfinder and a wide film ejection slot, no photo emerging.",
+      "path": "images/articles/spot/lib-socal-instant-camera.png",
+      "tags": [
+        "socal",
+        "instant",
+        "camera"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-ladybugs-on-leaf",
+      "slug": "ladybugs-on-leaf",
+      "category": "grow-cultivation",
+      "title": "Ladybugs on Leaf",
+      "alt": "Editorial gouache illustration of three realistic red and black ladybugs resting on one broad curved dark green leaf, natural insect forms.",
+      "path": "images/articles/spot/lib-grow-ladybugs-on-leaf.png",
+      "tags": [
+        "grow",
+        "ladybugs",
+        "on",
+        "leaf"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-letter-opener",
+      "slug": "letter-opener",
+      "category": "policy-law",
+      "title": "Brass Letter Opener",
+      "alt": "Editorial gouache illustration of an antique brass letter opener with a long flat leaf-shaped blade and an ornate dark walnut handle, angled diagonally.",
+      "path": "images/articles/spot/lib-policy-letter-opener.png",
+      "tags": [
+        "policy",
+        "letter",
+        "opener"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-van-de-graaff-generator",
+      "slug": "van-de-graaff-generator",
+      "category": "science-lab",
+      "title": "Van de Graaff Generator",
+      "alt": "Editorial gouache illustration of a Van de Graaff generator with a large antique brass sphere atop a dark brown insulating cylinder and a wide circular dark green base.",
+      "path": "images/articles/spot/lib-science-van-de-graaff-generator.png",
+      "tags": [
+        "science",
+        "van",
+        "de",
+        "graaff",
+        "generator"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-screen-printing-press",
+      "slug": "screen-printing-press",
+      "category": "business-retail",
+      "title": "Screen Printing Press",
+      "alt": "Editorial gouache illustration of a tabletop screen printing press with a hinged wooden frame holding dark olive mesh, raised above a dark brown printing bed on a metal base.",
+      "path": "images/articles/spot/lib-business-screen-printing-press.png",
+      "tags": [
+        "business",
+        "screen",
+        "printing",
+        "press"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-peanuts-in-shell",
+      "slug": "peanuts-in-shell",
+      "category": "munchies-food",
+      "title": "Peanuts in Shell",
+      "alt": "Editorial gouache illustration of a small pile of peanuts in tan textured shells, with one shell split open to reveal reddish-brown peanut kernels.",
+      "path": "images/articles/spot/lib-munchies-peanuts-in-shell.png",
+      "tags": [
+        "munchies",
+        "peanuts",
+        "in",
+        "shell"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-comic-long-box",
+      "slug": "comic-long-box",
+      "category": "pop-culture-gaming",
+      "title": "Comic Long Box",
+      "alt": "Editorial gouache illustration of an open long dark green cardboard storage box filled with upright comic books, showing only their varied ochre, brown and burgundy top edges.",
+      "path": "images/articles/spot/lib-pop-comic-long-box.png",
+      "tags": [
+        "pop",
+        "comic",
+        "long",
+        "box"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-stained-glass-pendant-lamp",
+      "slug": "stained-glass-pendant-lamp",
+      "category": "gear-accessories",
+      "title": "Stained Glass Pendant Lamp",
+      "alt": "Editorial gouache illustration of a hanging pendant lamp with a domed stained-glass shade of amber, olive and terracotta geometric panels joined by dark bronze lines, suspended from a short brass chain and ceiling mount.",
+      "path": "images/articles/spot/lib-gear-stained-glass-pendant-lamp.png",
+      "tags": [
+        "gear",
+        "stained",
+        "glass",
+        "pendant",
+        "lamp"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

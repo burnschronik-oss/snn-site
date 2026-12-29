@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1053,
+  "libraryCount": 1069,
   "targetCount": 2048,
-  "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch9Deferred for continuing after batch 9.",
-  "imageLimit": "Batch 9 finished after 24 image-generation calls and added 93 pieces, library now 1053. Generate without reference images.",
+  "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch10Deferred for continuing after batch 10.",
+  "imageLimit": "Batch 10 in progress after 4 image-generation calls and added 16 pieces, library now 1069. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -108,9 +108,11 @@
         "lib-socal-beach-ball",
         "lib-socal-kite",
         "lib-socal-horseshoes-game",
-        "lib-socal-bocce-balls"
+        "lib-socal-bocce-balls",
+        "lib-socal-paint-brush-and-palette",
+        "lib-socal-instant-camera"
       ],
-      "doneCount": 100,
+      "doneCount": 102,
       "nextIndex": 49,
       "nextId": "lib-socal-fire-pit-chairs"
     },
@@ -215,9 +217,11 @@
         "lib-grow-squash-plant",
         "lib-grow-barley",
         "lib-grow-hops-bine",
-        "lib-grow-garden-wind-vane"
+        "lib-grow-garden-wind-vane",
+        "lib-grow-measuring-spoons",
+        "lib-grow-ladybugs-on-leaf"
       ],
-      "doneCount": 100,
+      "doneCount": 102,
       "nextIndex": 43,
       "nextId": "lib-grow-ceramic-planter"
     },
@@ -322,9 +326,11 @@
         "lib-policy-evidence-drying-cabinet",
         "lib-policy-dictation-recorder",
         "lib-policy-stapler",
-        "lib-policy-hole-punch"
+        "lib-policy-hole-punch",
+        "lib-policy-mail-bag",
+        "lib-policy-letter-opener"
       ],
-      "doneCount": 100,
+      "doneCount": 102,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -428,9 +434,11 @@
         "lib-science-pollen-grain",
         "lib-science-benchtop-colony-counter",
         "lib-science-benchtop-chart-recorder",
-        "lib-science-insulated-laboratory-cooler"
+        "lib-science-insulated-laboratory-cooler",
+        "lib-science-rotameter-flow-meter",
+        "lib-science-van-de-graaff-generator"
       ],
-      "doneCount": 99,
+      "doneCount": 101,
       "nextIndex": 42,
       "nextId": "lib-science-hplc-vial"
     },
@@ -534,9 +542,11 @@
         "lib-business-conference-speakerphone",
         "lib-business-keyboard",
         "lib-business-piggy-bank",
-        "lib-business-photo-studio"
+        "lib-business-photo-studio",
+        "lib-business-overhead-projector",
+        "lib-business-screen-printing-press"
       ],
-      "doneCount": 99,
+      "doneCount": 101,
       "nextIndex": 44,
       "nextId": "lib-business-retail-tag-attacher"
     },
@@ -641,9 +651,11 @@
         "lib-munchies-salmon-fillet",
         "lib-munchies-calamari",
         "lib-munchies-chocolate-cake",
-        "lib-munchies-apple-pie"
+        "lib-munchies-apple-pie",
+        "lib-munchies-salsa-bowl",
+        "lib-munchies-peanuts-in-shell"
       ],
-      "doneCount": 100,
+      "doneCount": 102,
       "nextIndex": 42,
       "nextId": "lib-munchies-chicken-tenders"
     },
@@ -747,9 +759,11 @@
         "lib-pop-keyboard-piano",
         "lib-pop-guitar-case",
         "lib-pop-library-book-cart",
-        "lib-pop-poker-chips"
+        "lib-pop-poker-chips",
+        "lib-pop-theater-curtain",
+        "lib-pop-comic-long-box"
       ],
-      "doneCount": 99,
+      "doneCount": 101,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -854,14 +868,16 @@
         "lib-gear-cast-iron-teapot",
         "lib-gear-velvet-sofa",
         "lib-gear-cut-glass-decanter",
-        "lib-gear-carved-walking-cane"
+        "lib-gear-carved-walking-cane",
+        "lib-gear-wood-burning-stove",
+        "lib-gear-stained-glass-pendant-lamp"
       ],
-      "doneCount": 100,
-      "nextIndex": 38,
-      "nextId": "lib-gear-dab-rig-color"
+      "doneCount": 102,
+      "nextIndex": 40,
+      "nextId": "lib-gear-treadle-sewing-machine"
     }
   },
-  "doneTotal": 797,
+  "doneTotal": 813,
   "nextRoundRobin": [
     "lib-socal-fire-pit-chairs",
     "lib-grow-ceramic-planter",
@@ -870,7 +886,7 @@
     "lib-business-retail-tag-attacher",
     "lib-munchies-chicken-tenders",
     "lib-pop-film-canister",
-    "lib-gear-dab-rig-color"
+    "lib-gear-treadle-sewing-machine"
   ],
   "batch5Deferred": {
     "skipped": {
@@ -1172,14 +1188,14 @@
     "note": "Subjects not selected during batch 5 and left pending; some were skipped as duplicates or poor subjects, while others remain usable. Rejected items failed visual checks."
   },
   "suggestedNextRoundRobin": [
-    "lib-socal-mural-brush",
-    "lib-grow-ceramic-planter",
-    "lib-policy-mail-bag",
-    "lib-science-filtration-setup",
-    "lib-business-headset-business",
-    "lib-munchies-salsa-bowl",
-    "lib-pop-theater-curtain",
-    "lib-gear-dab-rig-color"
+    "lib-socal-hot-dog-cart",
+    "lib-grow-bud-trimming-bowl",
+    "lib-policy-tax-calculator",
+    "lib-science-tubing",
+    "lib-business-small-interview-table",
+    "lib-munchies-fried-shrimp",
+    "lib-pop-magazine-file-holder",
+    "lib-gear-lighter-case-blank"
   ],
   "batch6Deferred": {
     "skipped": {
@@ -1385,5 +1401,112 @@
       }
     ],
     "note": "Selected subjects start from the batch 8 suggestions, with earlier pending subjects used for categories near the end of their lists. Twelve near-duplicate gear variants were replaced with distinct objects, and the bocce-ball subject was renamed to match its description. Earlier pending subjects remain in the subject list."
+  },
+  "batch10Deferred": {
+    "skipped": {
+      "socal-culture": [
+        "lib-socal-record-player-portable",
+        "lib-socal-radio-transistor",
+        "lib-socal-walkman-style",
+        "lib-socal-film-roll",
+        "lib-socal-sunglasses-aviator",
+        "lib-socal-bandana",
+        "lib-socal-hoodie",
+        "lib-socal-birkenstock",
+        "lib-socal-beach-bag",
+        "lib-socal-sunscreen-bottle",
+        "lib-socal-water-bottle",
+        "lib-socal-pier-ferris-wheel",
+        "lib-socal-roller-coaster-car",
+        "lib-socal-arcade-claw",
+        "lib-socal-boardwalk-bench",
+        "lib-socal-boardwalk-lamp"
+      ],
+      "grow-cultivation": [
+        "lib-grow-ceramic-planter",
+        "lib-grow-frost-cloth",
+        "lib-grow-row-cover-hoops",
+        "lib-grow-shade-cloth",
+        "lib-grow-soil-bag",
+        "lib-grow-soil-test-kit",
+        "lib-grow-worm-castings",
+        "lib-grow-bat-guano",
+        "lib-grow-bone-meal",
+        "lib-grow-mycorrhizae",
+        "lib-grow-compost-tea-bucket",
+        "lib-grow-nutrient-bottle-trio",
+        "lib-grow-measuring-cup",
+        "lib-grow-ec-meter",
+        "lib-grow-tds-meter",
+        "lib-grow-water-filter",
+        "lib-grow-drip-emitter",
+        "lib-grow-drip-line",
+        "lib-grow-irrigation-timer",
+        "lib-grow-watering-can-plastic",
+        "lib-grow-spray-bottle",
+        "lib-grow-neem-oil",
+        "lib-grow-sticky-trap",
+        "lib-grow-trellis-net",
+        "lib-grow-plant-ties",
+        "lib-grow-plant-clips",
+        "lib-grow-lst-wire",
+        "lib-grow-bamboo-trellis"
+      ],
+      "policy-law": [
+        "lib-policy-parcel-post",
+        "lib-policy-mailbox-wall",
+        "lib-policy-senate-desk",
+        "lib-policy-constitution-book",
+        "lib-policy-declaration-quill",
+        "lib-policy-capitol-rotunda-model",
+        "lib-policy-accessible-voting-station",
+        "lib-policy-red-pencil",
+        "lib-policy-blue-pencil",
+        "lib-policy-highlighter",
+        "lib-policy-red-tape-roll",
+        "lib-policy-conference-microphone-console",
+        "lib-policy-rubber-stamp-stack",
+        "lib-policy-approval-stamp-ink",
+        "lib-policy-veto-pen",
+        "lib-policy-desk-blotter",
+        "lib-policy-oval-rug",
+        "lib-policy-antique-floor-globe",
+        "lib-policy-map-pins",
+        "lib-policy-pushpin"
+      ],
+      "science-lab": [],
+      "business-retail": [
+        "lib-business-money-clip",
+        "lib-business-credit-card-terminal",
+        "lib-business-briefcase-business",
+        "lib-business-leather-document-satchel",
+        "lib-business-desktop-paperweight-globe"
+      ],
+      "munchies-food": [
+        "lib-munchies-bean-dip",
+        "lib-munchies-seven-layer-dip",
+        "lib-munchies-chips-bag-blank",
+        "lib-munchies-potato-chips",
+        "lib-munchies-kettle-chips"
+      ],
+      "pop-culture-gaming": [
+        "lib-pop-stage-mask",
+        "lib-pop-microphone-comedy",
+        "lib-pop-brick-wall-mic",
+        "lib-pop-streaming-box",
+        "lib-pop-tablet-streaming",
+        "lib-pop-laptop-streaming",
+        "lib-pop-phone-streaming",
+        "lib-pop-podcast-microphone",
+        "lib-pop-podcast-headphones",
+        "lib-pop-radio-studio-mic",
+        "lib-pop-broadcast-mic",
+        "lib-pop-reading-lamp",
+        "lib-pop-manga"
+      ],
+      "gear-accessories": []
+    },
+    "rejected": [],
+    "note": "Selected subjects start from the batch 9 suggestions, with earlier pending subjects used where later lists were exhausted or lacked distinct objects. Near-duplicate or poorly recognizable subjects were replaced with distinct objects; other ids were renamed to match the drawn subjects. Earlier pending subjects remain in the subject list."
   }
 }
