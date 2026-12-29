@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1605,
+  "libraryCount": 1617,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch15Deferred for continuing after batch 15.",
-  "imageLimit": "Batch 15 in progress after 24 image-generation calls and added 80 pieces, library now 1605. Generate without reference images.",
+  "imageLimit": "Batch 15 finished after 24 image-generation calls and added 92 pieces, library now 1617. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -177,11 +177,13 @@
         "lib-socal-cholla-cactus",
         "lib-socal-burrowing-owl",
         "lib-socal-tiki-hut-bar",
-        "lib-socal-desert-scorpion"
+        "lib-socal-desert-scorpion",
+        "lib-socal-nautilus-shell",
+        "lib-socal-beach-cabana"
       ],
-      "doneCount": 169,
-      "nextIndex": 49,
-      "nextId": "lib-socal-beach-cabana"
+      "doneCount": 171,
+      "nextIndex": 52,
+      "nextId": "lib-socal-picnic-table"
     },
     "grow-cultivation": {
       "done": [
@@ -353,11 +355,13 @@
         "lib-grow-wooden-cider-press",
         "lib-grow-garden-koi-pond",
         "lib-grow-garden-shed",
-        "lib-grow-dairy-cow"
+        "lib-grow-dairy-cow",
+        "lib-grow-beetroots",
+        "lib-grow-hydrangea-bush"
       ],
-      "doneCount": 169,
-      "nextIndex": 86,
-      "nextId": "lib-grow-beetroots"
+      "doneCount": 171,
+      "nextIndex": 90,
+      "nextId": "lib-grow-plant-ties"
     },
     "policy-law": {
       "done": [
@@ -528,9 +532,11 @@
         "lib-policy-electrical-substation",
         "lib-policy-municipal-steamroller",
         "lib-policy-road-tunnel",
-        "lib-policy-public-recycling-bins"
+        "lib-policy-public-recycling-bins",
+        "lib-policy-public-washhouse",
+        "lib-policy-memorial-eternal-flame"
       ],
-      "doneCount": 168,
+      "doneCount": 170,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -704,11 +710,12 @@
         "lib-science-molar-tooth-model",
         "lib-science-tree-trunk-section",
         "lib-science-water-clock",
-        "lib-science-geological-strata-model"
+        "lib-science-geological-strata-model",
+        "lib-science-space-helmet"
       ],
-      "doneCount": 169,
-      "nextIndex": 113,
-      "nextId": "lib-science-space-helmet"
+      "doneCount": 170,
+      "nextIndex": 114,
+      "nextId": "lib-science-inoculating-loop"
     },
     "business-retail": {
       "done": [
@@ -879,9 +886,10 @@
         "lib-business-air-compressor",
         "lib-business-mining-ore-cart",
         "lib-business-industrial-cable-reel",
-        "lib-business-telephone-switchboard"
+        "lib-business-telephone-switchboard",
+        "lib-business-salon-shampoo-station"
       ],
-      "doneCount": 168,
+      "doneCount": 169,
       "nextIndex": 87,
       "nextId": "lib-business-embroidery-machine"
     },
@@ -1055,9 +1063,11 @@
         "lib-munchies-ratatouille",
         "lib-munchies-french-onion-soup",
         "lib-munchies-shepherds-pie",
-        "lib-munchies-scotch-eggs"
+        "lib-munchies-scotch-eggs",
+        "lib-munchies-stuffed-grape-leaves",
+        "lib-munchies-chocolate-profiteroles"
       ],
-      "doneCount": 169,
+      "doneCount": 171,
       "nextIndex": 43,
       "nextId": "lib-munchies-fried-chicken"
     },
@@ -1231,9 +1241,11 @@
         "lib-pop-magic-lantern-projector",
         "lib-pop-crystal-ball",
         "lib-pop-pommel-horse",
-        "lib-pop-bobsled"
+        "lib-pop-bobsled",
+        "lib-pop-racing-go-kart",
+        "lib-pop-japanese-koto"
       ],
-      "doneCount": 169,
+      "doneCount": 171,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -1413,12 +1425,12 @@
       "nextId": "lib-gear-carved-dresser"
     }
   },
-  "doneTotal": 1349,
+  "doneTotal": 1361,
   "nextRoundRobin": [
-    "lib-socal-beach-cabana",
-    "lib-grow-beetroots",
+    "lib-socal-picnic-table",
+    "lib-grow-plant-ties",
     "lib-policy-law-books-stack",
-    "lib-science-space-helmet",
+    "lib-science-inoculating-loop",
     "lib-business-embroidery-machine",
     "lib-munchies-fried-chicken",
     "lib-pop-film-canister",

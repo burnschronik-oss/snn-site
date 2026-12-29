@@ -2,15 +2,15 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1605,
+  "count": 1617,
   "categories": {
-    "socal-culture": 201,
-    "grow-cultivation": 201,
-    "policy-law": 200,
-    "science-lab": 201,
-    "business-retail": 200,
-    "munchies-food": 201,
-    "pop-culture-gaming": 201,
+    "socal-culture": 203,
+    "grow-cultivation": 203,
+    "policy-law": 202,
+    "science-lab": 202,
+    "business-retail": 201,
+    "munchies-food": 203,
+    "pop-culture-gaming": 203,
     "gear-accessories": 200
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
@@ -24711,6 +24711,189 @@
         "gear",
         "wooden",
         "toolbox"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-nautilus-shell",
+      "slug": "nautilus-shell",
+      "category": "socal-culture",
+      "title": "Nautilus Shell",
+      "alt": "Editorial gouache illustration of a spiral nautilus shell with thick cream and reddish brown curved bands and a wide ochre opening.",
+      "path": "images/articles/spot/lib-socal-nautilus-shell.png",
+      "tags": [
+        "socal",
+        "nautilus",
+        "shell"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-beetroots",
+      "slug": "beetroots",
+      "category": "grow-cultivation",
+      "title": "Harvested Beetroots",
+      "alt": "Editorial gouache illustration of a bunch of freshly pulled deep red beetroots with round roots, thin root tips and broad veined green leaves.",
+      "path": "images/articles/spot/lib-grow-beetroots.png",
+      "tags": [
+        "grow",
+        "beetroots"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-public-washhouse",
+      "slug": "public-washhouse",
+      "category": "policy-law",
+      "title": "Public Washhouse",
+      "alt": "Editorial gouache illustration of a historic public washhouse with a wide tiled roof supported by stone pillars and a broad central stone basin filled with water.",
+      "path": "images/articles/spot/lib-policy-public-washhouse.png",
+      "tags": [
+        "policy",
+        "public",
+        "washhouse"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-space-helmet",
+      "slug": "space-helmet",
+      "category": "science-lab",
+      "title": "Astronaut Space Helmet",
+      "alt": "Editorial gouache illustration of an astronaut space helmet with a rounded cream and ochre shell, a dark bronze reflective visor and a broad brass neck ring.",
+      "path": "images/articles/spot/lib-science-space-helmet.png",
+      "tags": [
+        "science",
+        "space",
+        "helmet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-salon-shampoo-station",
+      "slug": "salon-shampoo-station",
+      "category": "business-retail",
+      "title": "Salon Shampoo Station",
+      "alt": "Editorial gouache illustration of a hair salon shampoo station with a reclining brown leather chair and a dark green ceramic wash basin positioned behind the headrest.",
+      "path": "images/articles/spot/lib-business-salon-shampoo-station.png",
+      "tags": [
+        "business",
+        "salon",
+        "shampoo",
+        "station"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-stuffed-grape-leaves",
+      "slug": "stuffed-grape-leaves",
+      "category": "munchies-food",
+      "title": "Stuffed Grape Leaves",
+      "alt": "Editorial gouache illustration of several tightly rolled dark green stuffed grape leaves arranged in neat rows on an oval ochre ceramic plate with a lemon wedge.",
+      "path": "images/articles/spot/lib-munchies-stuffed-grape-leaves.png",
+      "tags": [
+        "munchies",
+        "stuffed",
+        "grape",
+        "leaves"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-racing-go-kart",
+      "slug": "racing-go-kart",
+      "category": "pop-culture-gaming",
+      "title": "Racing Go Kart",
+      "alt": "Editorial gouache illustration of a low racing go kart with a dark red body, an exposed rear engine, a single brown bucket seat and four thick black tires.",
+      "path": "images/articles/spot/lib-pop-racing-go-kart.png",
+      "tags": [
+        "pop",
+        "racing",
+        "go",
+        "kart"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-beach-cabana",
+      "slug": "beach-cabana",
+      "category": "socal-culture",
+      "title": "Beach Cabana",
+      "alt": "Editorial gouache illustration of a wide open beach cabana with a flat dark green canvas roof, four wooden posts and gathered ochre curtains around a cushioned daybed.",
+      "path": "images/articles/spot/lib-socal-beach-cabana.png",
+      "tags": [
+        "socal",
+        "beach",
+        "cabana"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-hydrangea-bush",
+      "slug": "hydrangea-bush",
+      "category": "grow-cultivation",
+      "title": "Hydrangea Bush",
+      "alt": "Editorial gouache illustration of a low hydrangea bush with broad green leaves and several large rounded clusters of muted blue and dusty rose flowers.",
+      "path": "images/articles/spot/lib-grow-hydrangea-bush.png",
+      "tags": [
+        "grow",
+        "hydrangea",
+        "bush"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-memorial-eternal-flame",
+      "slug": "memorial-eternal-flame",
+      "category": "policy-law",
+      "title": "Memorial Eternal Flame",
+      "alt": "Editorial gouache illustration of a civic memorial with a bronze bowl holding a steady golden flame, set into a broad octagonal stone platform with shallow steps.",
+      "path": "images/articles/spot/lib-policy-memorial-eternal-flame.png",
+      "tags": [
+        "policy",
+        "memorial",
+        "eternal",
+        "flame"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-chocolate-profiteroles",
+      "slug": "chocolate-profiteroles",
+      "category": "munchies-food",
+      "title": "Chocolate Profiteroles",
+      "alt": "Editorial gouache illustration of a mound of round golden profiteroles covered in glossy dark chocolate sauce, with cream visible inside one split pastry, on a small brown plate.",
+      "path": "images/articles/spot/lib-munchies-chocolate-profiteroles.png",
+      "tags": [
+        "munchies",
+        "chocolate",
+        "profiteroles"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-japanese-koto",
+      "slug": "japanese-koto",
+      "category": "pop-culture-gaming",
+      "title": "Japanese Koto",
+      "alt": "Editorial gouache illustration of a Japanese koto with a long low wooden body, parallel strings stretched over small movable bridges and dark brown end pieces.",
+      "path": "images/articles/spot/lib-pop-japanese-koto.png",
+      "tags": [
+        "pop",
+        "japanese",
+        "koto"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
