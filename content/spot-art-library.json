@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1573,
+  "count": 1589,
   "categories": {
-    "socal-culture": 197,
-    "grow-cultivation": 197,
-    "policy-law": 196,
-    "science-lab": 197,
-    "business-retail": 196,
-    "munchies-food": 197,
-    "pop-culture-gaming": 197,
-    "gear-accessories": 196
+    "socal-culture": 199,
+    "grow-cultivation": 199,
+    "policy-law": 198,
+    "science-lab": 199,
+    "business-retail": 198,
+    "munchies-food": 199,
+    "pop-culture-gaming": 199,
+    "gear-accessories": 198
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -24221,6 +24221,253 @@
         "pop",
         "mancala",
         "board"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-cholla-cactus",
+      "slug": "cholla-cactus",
+      "category": "socal-culture",
+      "title": "Cholla Cactus",
+      "alt": "Editorial gouache illustration of a compact branching cholla cactus with dense cylindrical joints covered in golden spines and a few russet flowers, growing from sandy brown earth.",
+      "path": "images/articles/spot/lib-socal-cholla-cactus.png",
+      "tags": [
+        "socal",
+        "cholla",
+        "cactus"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-wooden-cider-press",
+      "slug": "wooden-cider-press",
+      "category": "grow-cultivation",
+      "title": "Wooden Cider Press",
+      "alt": "Editorial gouache illustration of a traditional wooden cider press with a wide slatted basket, heavy iron frame and a large screw mechanism above a collection tray.",
+      "path": "images/articles/spot/lib-grow-wooden-cider-press.png",
+      "tags": [
+        "grow",
+        "wooden",
+        "cider",
+        "press"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-electrical-substation",
+      "slug": "electrical-substation",
+      "category": "policy-law",
+      "title": "Electrical Substation",
+      "alt": "Editorial gouache illustration of an electrical substation on a low concrete pad, with a dark green transformer, brown ceramic insulators and thick connecting cables enclosed by a low metal fence.",
+      "path": "images/articles/spot/lib-policy-electrical-substation.png",
+      "tags": [
+        "policy",
+        "electrical",
+        "substation"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-molar-tooth-model",
+      "slug": "molar-tooth-model",
+      "category": "science-lab",
+      "title": "Molar Tooth Model",
+      "alt": "Editorial gouache illustration of an enlarged cutaway model of a human molar tooth, with cream enamel, yellowish internal layers, a dark red pulp cavity and two branching roots on a wooden base.",
+      "path": "images/articles/spot/lib-science-molar-tooth-model.png",
+      "tags": [
+        "science",
+        "molar",
+        "tooth",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-air-compressor",
+      "slug": "air-compressor",
+      "category": "business-retail",
+      "title": "Workshop Air Compressor",
+      "alt": "Editorial gouache illustration of a workshop air compressor with a horizontal dark red tank, a black motor on top, brass fittings and a coiled brown air hose.",
+      "path": "images/articles/spot/lib-business-air-compressor.png",
+      "tags": [
+        "business",
+        "air",
+        "compressor"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-ratatouille",
+      "slug": "ratatouille",
+      "category": "munchies-food",
+      "title": "Ratatouille",
+      "alt": "Editorial gouache illustration of a round shallow ceramic dish of ratatouille with overlapping slices of eggplant, zucchini and red tomato arranged over a dark herb sauce.",
+      "path": "images/articles/spot/lib-munchies-ratatouille.png",
+      "tags": [
+        "munchies",
+        "ratatouille"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-magic-lantern-projector",
+      "slug": "magic-lantern-projector",
+      "category": "pop-culture-gaming",
+      "title": "Magic Lantern Projector",
+      "alt": "Editorial gouache illustration of an antique magic lantern projector with a dark green metal cabinet, a short brass chimney on top, a projecting brass lens and a small carrying handle.",
+      "path": "images/articles/spot/lib-pop-magic-lantern-projector.png",
+      "tags": [
+        "pop",
+        "magic",
+        "lantern",
+        "projector"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-woodworking-hand-plane",
+      "slug": "woodworking-hand-plane",
+      "category": "gear-accessories",
+      "title": "Woodworking Hand Plane",
+      "alt": "Editorial gouache illustration of a traditional woodworking hand plane with a thick dark wooden body, a curved front knob, a rear handle and an angled steel blade.",
+      "path": "images/articles/spot/lib-gear-woodworking-hand-plane.png",
+      "tags": [
+        "gear",
+        "woodworking",
+        "hand",
+        "plane"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-burrowing-owl",
+      "slug": "burrowing-owl",
+      "category": "socal-culture",
+      "title": "Burrowing Owl",
+      "alt": "Editorial gouache illustration of a realistic burrowing owl with brown speckled feathers and amber eyes, standing beside its earthen burrow.",
+      "path": "images/articles/spot/lib-socal-burrowing-owl.png",
+      "tags": [
+        "socal",
+        "burrowing",
+        "owl"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-garden-koi-pond",
+      "slug": "garden-koi-pond",
+      "category": "grow-cultivation",
+      "title": "Garden Koi Pond",
+      "alt": "Editorial gouache illustration of a small garden koi pond edged with dark mossy stones and broad green lily pads, with orange koi visible in the teal water.",
+      "path": "images/articles/spot/lib-grow-garden-koi-pond.png",
+      "tags": [
+        "grow",
+        "garden",
+        "koi",
+        "pond"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-municipal-steamroller",
+      "slug": "municipal-steamroller",
+      "category": "policy-law",
+      "title": "Municipal Steamroller",
+      "alt": "Editorial gouache illustration of a historic municipal steamroller with a broad smooth front drum, a dark red boiler, brass fittings and a small canopy over the driving platform.",
+      "path": "images/articles/spot/lib-policy-municipal-steamroller.png",
+      "tags": [
+        "policy",
+        "municipal",
+        "steamroller"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-tree-trunk-section",
+      "slug": "tree-trunk-section",
+      "category": "science-lab",
+      "title": "Tree Trunk Cross Section",
+      "alt": "Editorial gouache illustration of a thick circular cross section of a tree trunk displaying concentric brown growth rings and rough dark bark.",
+      "path": "images/articles/spot/lib-science-tree-trunk-section.png",
+      "tags": [
+        "science",
+        "tree",
+        "trunk",
+        "section"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-mining-ore-cart",
+      "slug": "mining-ore-cart",
+      "category": "business-retail",
+      "title": "Mining Ore Cart",
+      "alt": "Editorial gouache illustration of a wooden and iron mining cart filled with dark brown ore, resting on a short section of narrow railway track.",
+      "path": "images/articles/spot/lib-business-mining-ore-cart.png",
+      "tags": [
+        "business",
+        "mining",
+        "ore",
+        "cart"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-french-onion-soup",
+      "slug": "french-onion-soup",
+      "category": "munchies-food",
+      "title": "French Onion Soup",
+      "alt": "Editorial gouache illustration of a dark brown ceramic crock of French onion soup topped with toasted bread and a thick bubbling layer of browned melted cheese.",
+      "path": "images/articles/spot/lib-munchies-french-onion-soup.png",
+      "tags": [
+        "munchies",
+        "french",
+        "onion",
+        "soup"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-crystal-ball",
+      "slug": "crystal-ball",
+      "category": "pop-culture-gaming",
+      "title": "Crystal Ball",
+      "alt": "Editorial gouache illustration of a smoky dark green crystal ball with swirling painted colors, resting in an ornate antique brass stand with curved feet.",
+      "path": "images/articles/spot/lib-pop-crystal-ball.png",
+      "tags": [
+        "pop",
+        "crystal",
+        "ball"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-copper-wok",
+      "slug": "copper-wok",
+      "category": "gear-accessories",
+      "title": "Copper Wok",
+      "alt": "Editorial gouache illustration of a broad copper wok with a long wooden handle and a small opposing loop handle, resting on a low dark iron ring.",
+      "path": "images/articles/spot/lib-gear-copper-wok.png",
+      "tags": [
+        "gear",
+        "copper",
+        "wok"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
