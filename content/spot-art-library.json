@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1665,
+  "count": 1681,
   "categories": {
-    "socal-culture": 208,
-    "grow-cultivation": 208,
-    "policy-law": 208,
-    "science-lab": 208,
-    "business-retail": 208,
-    "munchies-food": 208,
-    "pop-culture-gaming": 208,
-    "gear-accessories": 209
+    "socal-culture": 211,
+    "grow-cultivation": 211,
+    "policy-law": 209,
+    "science-lab": 210,
+    "business-retail": 210,
+    "munchies-food": 210,
+    "pop-culture-gaming": 209,
+    "gear-accessories": 211
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -25629,6 +25629,251 @@
         "yerba",
         "mate",
         "gourd"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-bison",
+      "slug": "bison",
+      "category": "socal-culture",
+      "title": "Bison",
+      "alt": "Editorial gouache illustration of a realistic dark brown bison with shaggy fur, curved horns and a large shoulder hump.",
+      "path": "images/articles/spot/lib-socal-bison.png",
+      "tags": [
+        "socal",
+        "bison"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-rotary-bud-trimmer",
+      "slug": "rotary-bud-trimmer",
+      "category": "grow-cultivation",
+      "title": "Rotary Bud Trimmer",
+      "alt": "Editorial gouache illustration of an olive green rotary bud trimming machine with a wide horizontal cylindrical mesh drum containing green cannabis buds and a collection tray underneath.",
+      "path": "images/articles/spot/lib-grow-rotary-bud-trimmer.png",
+      "tags": [
+        "grow",
+        "rotary",
+        "bud",
+        "trimmer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-customs-baggage-scanner",
+      "slug": "customs-baggage-scanner",
+      "category": "policy-law",
+      "title": "Customs Baggage Scanner",
+      "alt": "Editorial gouache illustration of a customs baggage inspection scanner with a short conveyor belt passing through a large olive green tunnel housing and a brown suitcase at the entrance.",
+      "path": "images/articles/spot/lib-policy-customs-baggage-scanner.png",
+      "tags": [
+        "policy",
+        "customs",
+        "baggage",
+        "scanner"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-pyrite-crystals",
+      "slug": "pyrite-crystals",
+      "category": "science-lab",
+      "title": "Pyrite Crystals",
+      "alt": "Editorial gouache illustration of a cluster of angular metallic golden pyrite cubes growing from a dark brown rock.",
+      "path": "images/articles/spot/lib-science-pyrite-crystals.png",
+      "tags": [
+        "science",
+        "pyrite",
+        "crystals"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-hydraulic-press",
+      "slug": "hydraulic-press",
+      "category": "business-retail",
+      "title": "Hydraulic Press",
+      "alt": "Editorial gouache illustration of a heavy compact industrial hydraulic press with a dark green steel frame and a thick brass cylinder pressing down onto a metal plate.",
+      "path": "images/articles/spot/lib-business-hydraulic-press.png",
+      "tags": [
+        "business",
+        "hydraulic",
+        "press"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-mochi",
+      "slug": "mochi",
+      "category": "munchies-food",
+      "title": "Mochi",
+      "alt": "Editorial gouache illustration of an assortment of round soft mochi in olive green, brown and dusty pink, with one cut open to show a dark filling, on a brown ceramic dish.",
+      "path": "images/articles/spot/lib-munchies-mochi.png",
+      "tags": [
+        "munchies",
+        "mochi"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-show-jumping-obstacle",
+      "slug": "show-jumping-obstacle",
+      "category": "pop-culture-gaming",
+      "title": "Show Jumping Obstacle",
+      "alt": "Editorial gouache illustration of a wide show jumping obstacle with two brown wooden supports holding horizontal terracotta and cream striped rails.",
+      "path": "images/articles/spot/lib-pop-show-jumping-obstacle.png",
+      "tags": [
+        "pop",
+        "show",
+        "jumping",
+        "obstacle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-stone-metate",
+      "slug": "stone-metate",
+      "category": "gear-accessories",
+      "title": "Stone Metate",
+      "alt": "Editorial gouache illustration of a dark volcanic stone metate grinding slab on three short legs with a cylindrical stone roller and crushed green herbs.",
+      "path": "images/articles/spot/lib-gear-stone-metate.png",
+      "tags": [
+        "gear",
+        "stone",
+        "metate"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-natural-tar-seep",
+      "slug": "natural-tar-seep",
+      "category": "socal-culture",
+      "title": "Natural Tar Seep",
+      "alt": "Editorial gouache illustration of a natural tar seep with a glossy black bubbling pool of asphalt surrounded by rough brown earth and stones.",
+      "path": "images/articles/spot/lib-socal-natural-tar-seep.png",
+      "tags": [
+        "socal",
+        "natural",
+        "tar",
+        "seep"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-aphid-infested-leaf",
+      "slug": "aphid-infested-leaf",
+      "category": "grow-cultivation",
+      "title": "Aphids on a Cannabis Leaf",
+      "alt": "Editorial gouache illustration of a curved green cannabis leaf with a cluster of small pale brown aphids gathered along its central vein.",
+      "path": "images/articles/spot/lib-grow-aphid-infested-leaf.png",
+      "tags": [
+        "grow",
+        "aphid",
+        "infested",
+        "leaf"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-dinosaur-egg-fossil",
+      "slug": "dinosaur-egg-fossil",
+      "category": "science-lab",
+      "title": "Fossilized Dinosaur Eggs",
+      "alt": "Editorial gouache illustration of a rocky brown nest containing two large fossilized dinosaur eggs with rough cracked surfaces.",
+      "path": "images/articles/spot/lib-science-dinosaur-egg-fossil.png",
+      "tags": [
+        "science",
+        "dinosaur",
+        "egg",
+        "fossil"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-foundry-ladle",
+      "slug": "foundry-ladle",
+      "category": "business-retail",
+      "title": "Foundry Ladle",
+      "alt": "Editorial gouache illustration of a large dark iron foundry ladle tilted in a metal support frame, pouring glowing orange molten metal into a low brown mold.",
+      "path": "images/articles/spot/lib-business-foundry-ladle.png",
+      "tags": [
+        "business",
+        "foundry",
+        "ladle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-grilled-octopus",
+      "slug": "grilled-octopus",
+      "category": "munchies-food",
+      "title": "Grilled Octopus",
+      "alt": "Editorial gouache illustration of curled grilled octopus tentacles with charred edges and green herbs on a dark ceramic plate.",
+      "path": "images/articles/spot/lib-munchies-grilled-octopus.png",
+      "tags": [
+        "munchies",
+        "grilled",
+        "octopus"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-hemp-espadrilles",
+      "slug": "hemp-espadrilles",
+      "category": "gear-accessories",
+      "title": "Hemp Espadrilles",
+      "alt": "Editorial gouache illustration of a pair of olive green hemp canvas espadrilles with braided natural rope soles.",
+      "path": "images/articles/spot/lib-gear-hemp-espadrilles.png",
+      "tags": [
+        "gear",
+        "hemp",
+        "espadrilles"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-retro-googie-diner",
+      "slug": "retro-googie-diner",
+      "category": "socal-culture",
+      "title": "Retro Googie Diner",
+      "alt": "Editorial gouache illustration of a low midcentury Googie diner with a sweeping angled roof, large curved windows and teal and terracotta panels, without signs.",
+      "path": "images/articles/spot/lib-socal-retro-googie-diner.png",
+      "tags": [
+        "socal",
+        "retro",
+        "googie",
+        "diner"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-seed-drill",
+      "slug": "seed-drill",
+      "category": "grow-cultivation",
+      "title": "Hand-Pushed Seed Drill",
+      "alt": "Editorial gouache illustration of a vintage hand-pushed seed drill with a large front wheel, a terracotta seed hopper and wooden handles.",
+      "path": "images/articles/spot/lib-grow-seed-drill.png",
+      "tags": [
+        "grow",
+        "seed",
+        "drill"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

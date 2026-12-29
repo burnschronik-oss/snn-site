@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1665,
+  "libraryCount": 1681,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch16Deferred for continuing after batch 16.",
-  "imageLimit": "Batch 16 in progress after 12 image-generation calls and added 48 pieces, library now 1665. Generate without reference images.",
+  "imageLimit": "Batch 16 in progress after 20 image-generation calls and added 64 pieces, library now 1681. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -184,9 +184,12 @@
         "lib-socal-vihuela",
         "lib-socal-conga-drum",
         "lib-socal-muscle-car",
-        "lib-socal-outrigger-canoe"
+        "lib-socal-outrigger-canoe",
+        "lib-socal-bison",
+        "lib-socal-natural-tar-seep",
+        "lib-socal-retro-googie-diner"
       ],
-      "doneCount": 176,
+      "doneCount": 179,
       "nextIndex": 52,
       "nextId": "lib-socal-picnic-table"
     },
@@ -367,9 +370,12 @@
         "lib-grow-male-flower",
         "lib-grow-aquaponics-system",
         "lib-grow-hempcrete-blocks",
-        "lib-grow-farm-goat"
+        "lib-grow-farm-goat",
+        "lib-grow-rotary-bud-trimmer",
+        "lib-grow-aphid-infested-leaf",
+        "lib-grow-seed-drill"
       ],
-      "doneCount": 176,
+      "doneCount": 179,
       "nextIndex": 90,
       "nextId": "lib-grow-plant-ties"
     },
@@ -550,9 +556,10 @@
         "lib-policy-public-apartment-building",
         "lib-policy-utility-bucket-truck",
         "lib-policy-asphalt-paver",
-        "lib-policy-mobility-scooter"
+        "lib-policy-mobility-scooter",
+        "lib-policy-customs-baggage-scanner"
       ],
-      "doneCount": 176,
+      "doneCount": 177,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -733,9 +740,11 @@
         "lib-science-laboratory-bioreactor",
         "lib-science-human-nose-model",
         "lib-science-amber-insect-inclusion",
-        "lib-science-mitochondrion-model"
+        "lib-science-mitochondrion-model",
+        "lib-science-pyrite-crystals",
+        "lib-science-dinosaur-egg-fossil"
       ],
-      "doneCount": 176,
+      "doneCount": 178,
       "nextIndex": 114,
       "nextId": "lib-science-inoculating-loop"
     },
@@ -916,11 +925,13 @@
         "lib-business-welding-machine",
         "lib-business-vintage-soda-fountain",
         "lib-business-glassblowing-bench",
-        "lib-business-commercial-generator"
+        "lib-business-commercial-generator",
+        "lib-business-hydraulic-press",
+        "lib-business-foundry-ladle"
       ],
-      "doneCount": 176,
-      "nextIndex": 104,
-      "nextId": "lib-business-hydraulic-press"
+      "doneCount": 178,
+      "nextIndex": 107,
+      "nextId": "lib-business-bottling-machine"
     },
     "munchies-food": {
       "done": [
@@ -1099,9 +1110,11 @@
         "lib-munchies-brisket",
         "lib-munchies-fried-chicken",
         "lib-munchies-conchas",
-        "lib-munchies-pupusas"
+        "lib-munchies-pupusas",
+        "lib-munchies-mochi",
+        "lib-munchies-grilled-octopus"
       ],
-      "doneCount": 176,
+      "doneCount": 178,
       "nextIndex": 65,
       "nextId": "lib-munchies-seven-layer-dip"
     },
@@ -1282,11 +1295,12 @@
         "lib-pop-film-editing-machine",
         "lib-pop-taiko-drum",
         "lib-pop-handbells",
-        "lib-pop-football-helmet"
+        "lib-pop-football-helmet",
+        "lib-pop-show-jumping-obstacle"
       ],
-      "doneCount": 176,
-      "nextIndex": 85,
-      "nextId": "lib-pop-show-jumping-obstacle"
+      "doneCount": 177,
+      "nextIndex": 86,
+      "nextId": "lib-pop-teacup-ride"
     },
     "gear-accessories": {
       "done": [
@@ -1466,22 +1480,24 @@
         "lib-gear-crescent-herb-chopper",
         "lib-gear-velvet-smoking-cap",
         "lib-gear-hookah-charcoal-stove",
-        "lib-gear-yerba-mate-gourd"
+        "lib-gear-yerba-mate-gourd",
+        "lib-gear-stone-metate",
+        "lib-gear-hemp-espadrilles"
       ],
-      "doneCount": 177,
+      "doneCount": 179,
       "nextIndex": 97,
       "nextId": "lib-gear-carved-dresser"
     }
   },
-  "doneTotal": 1409,
+  "doneTotal": 1425,
   "nextRoundRobin": [
     "lib-socal-picnic-table",
     "lib-grow-plant-ties",
     "lib-policy-law-books-stack",
     "lib-science-inoculating-loop",
-    "lib-business-hydraulic-press",
+    "lib-business-bottling-machine",
     "lib-munchies-seven-layer-dip",
-    "lib-pop-show-jumping-obstacle",
+    "lib-pop-teacup-ride",
     "lib-gear-carved-dresser"
   ],
   "batch5Deferred": {
@@ -2651,6 +2667,14 @@
       {
         "id": "lib-gear-hand-crank-drill",
         "reason": "Large irregular pale shadow behind the drill"
+      },
+      {
+        "id": "lib-policy-parking-garage",
+        "reason": "Looks like a generic unfinished concrete frame rather than a recognizable parking garage"
+      },
+      {
+        "id": "lib-pop-teacup-ride",
+        "reason": "Looks like a set of ordinary teacups on a tray rather than an amusement park ride"
       }
     ],
     "note": "Selected subjects start from the batch 15 suggestions. Suitable suggested subjects were retained; unsuitable, generic or near-duplicate subjects were replaced with distinct objects. The accessibility ramp was permanently dropped and replaced by another policy subject."
