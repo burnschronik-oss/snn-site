@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1725,
+  "count": 1741,
   "categories": {
-    "socal-culture": 216,
-    "grow-cultivation": 216,
-    "policy-law": 215,
-    "science-lab": 216,
-    "business-retail": 215,
-    "munchies-food": 216,
-    "pop-culture-gaming": 215,
-    "gear-accessories": 216
+    "socal-culture": 219,
+    "grow-cultivation": 218,
+    "policy-law": 216,
+    "science-lab": 218,
+    "business-retail": 217,
+    "munchies-food": 218,
+    "pop-culture-gaming": 217,
+    "gear-accessories": 218
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -26547,6 +26547,245 @@
         "flower",
         "anatomy",
         "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-citrus-crate",
+      "slug": "citrus-crate",
+      "category": "socal-culture",
+      "title": "Citrus Crate",
+      "alt": "Editorial gouache illustration of an open wooden slatted crate full of fresh oranges and yellow lemons with a few green leaves.",
+      "path": "images/articles/spot/lib-socal-citrus-crate.png",
+      "tags": [
+        "socal",
+        "orange",
+        "crate"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-draft-horse",
+      "slug": "draft-horse",
+      "category": "grow-cultivation",
+      "title": "Draft Horse",
+      "alt": "Editorial gouache illustration of a sturdy chestnut draft horse with a dark mane wearing a brown leather farm work harness.",
+      "path": "images/articles/spot/lib-grow-draft-horse.png",
+      "tags": [
+        "grow",
+        "draft",
+        "horse"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-oscilloscope",
+      "slug": "oscilloscope",
+      "category": "science-lab",
+      "title": "Oscilloscope",
+      "alt": "Editorial gouache illustration of a vintage olive green oscilloscope with a round dark screen showing a glowing wavy line and plain rotary knobs.",
+      "path": "images/articles/spot/lib-science-oscilloscope.png",
+      "tags": [
+        "science",
+        "oscilloscope"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-tire-changing-machine",
+      "slug": "tire-changing-machine",
+      "category": "business-retail",
+      "title": "Tire Changing Machine",
+      "alt": "Editorial gouache illustration of a workshop tire changing machine with a dark green base, a rotating turntable and a mounted black tire.",
+      "path": "images/articles/spot/lib-business-tire-changing-machine.png",
+      "tags": [
+        "business",
+        "tire",
+        "changing",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-cherries",
+      "slug": "cherries",
+      "category": "munchies-food",
+      "title": "Cherries",
+      "alt": "Editorial gouache illustration of a small pile of ripe dark red cherries with green stems and a few leaves.",
+      "path": "images/articles/spot/lib-munchies-cherries.png",
+      "tags": [
+        "munchies",
+        "cherries"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-balalaika",
+      "slug": "balalaika",
+      "category": "pop-culture-gaming",
+      "title": "Balalaika",
+      "alt": "Editorial gouache illustration of a balalaika with a triangular warm brown wooden body and a long slender neck.",
+      "path": "images/articles/spot/lib-pop-balalaika.png",
+      "tags": [
+        "pop",
+        "balalaika"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-waffle-iron",
+      "slug": "waffle-iron",
+      "category": "gear-accessories",
+      "title": "Waffle Iron",
+      "alt": "Editorial gouache illustration of an open cast-iron waffle iron with hinged gridded plates and dark wooden handles.",
+      "path": "images/articles/spot/lib-gear-waffle-iron.png",
+      "tags": [
+        "gear",
+        "waffle",
+        "iron"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-engine-hoist",
+      "slug": "engine-hoist",
+      "category": "business-retail",
+      "title": "Engine Hoist",
+      "alt": "Editorial gouache illustration of a terracotta rolling engine hoist with an angled boom, a hanging chain and legs on small wheels.",
+      "path": "images/articles/spot/lib-business-engine-hoist.png",
+      "tags": [
+        "business",
+        "engine",
+        "hoist"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-starfruit",
+      "slug": "starfruit",
+      "category": "munchies-food",
+      "title": "Starfruit",
+      "alt": "Editorial gouache illustration of a whole yellow-green starfruit beside several star-shaped slices on a small dark ceramic plate.",
+      "path": "images/articles/spot/lib-munchies-starfruit.png",
+      "tags": [
+        "munchies",
+        "starfruit"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-steam-calliope",
+      "slug": "steam-calliope",
+      "category": "pop-culture-gaming",
+      "title": "Steam Calliope",
+      "alt": "Editorial gouache illustration of a steam calliope with graduated brass whistles mounted behind a small keyboard on a wheeled wooden base.",
+      "path": "images/articles/spot/lib-pop-steam-calliope.png",
+      "tags": [
+        "pop",
+        "steam",
+        "calliope"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-manual-meat-grinder",
+      "slug": "manual-meat-grinder",
+      "category": "gear-accessories",
+      "title": "Manual Meat Grinder",
+      "alt": "Editorial gouache illustration of a vintage cast-iron manual meat grinder with a top hopper, a side crank and a clamp at its base.",
+      "path": "images/articles/spot/lib-gear-manual-meat-grinder.png",
+      "tags": [
+        "gear",
+        "manual",
+        "meat",
+        "grinder"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-seaplane",
+      "slug": "seaplane",
+      "category": "socal-culture",
+      "title": "Seaplane",
+      "alt": "Editorial gouache illustration of a small vintage olive green seaplane resting on two pontoons, with a front propeller and rounded wings.",
+      "path": "images/articles/spot/lib-socal-seaplane.png",
+      "tags": [
+        "socal",
+        "seaplane"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-farm-duck",
+      "slug": "farm-duck",
+      "category": "grow-cultivation",
+      "title": "Farm Duck",
+      "alt": "Editorial gouache illustration of a domestic mallard duck with a glossy green head, brown chest and yellow feet.",
+      "path": "images/articles/spot/lib-grow-farm-duck.png",
+      "tags": [
+        "grow",
+        "farm",
+        "duck"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-municipal-water-valve",
+      "slug": "municipal-water-valve",
+      "category": "policy-law",
+      "title": "Municipal Water Valve",
+      "alt": "Editorial gouache illustration of a heavy municipal water pipe section with bolted flanges and a large red valve handwheel.",
+      "path": "images/articles/spot/lib-policy-municipal-water-valve.png",
+      "tags": [
+        "policy",
+        "municipal",
+        "water",
+        "valve"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-classical-guitar",
+      "slug": "classical-guitar",
+      "category": "socal-culture",
+      "title": "Classical Guitar",
+      "alt": "Editorial gouache illustration of a classical guitar with a warm walnut body, a wide neck and a decorative rosette around its sound hole.",
+      "path": "images/articles/spot/lib-socal-classical-guitar.png",
+      "tags": [
+        "socal",
+        "classical",
+        "guitar"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-dinosaur-footprint-fossil",
+      "slug": "dinosaur-footprint-fossil",
+      "category": "science-lab",
+      "title": "Dinosaur Footprint Fossil",
+      "alt": "Editorial gouache illustration of a deep three-toed dinosaur footprint preserved in a thick chunk of reddish brown rock.",
+      "path": "images/articles/spot/lib-science-dinosaur-footprint-fossil.png",
+      "tags": [
+        "science",
+        "dinosaur",
+        "footprint",
+        "fossil"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
