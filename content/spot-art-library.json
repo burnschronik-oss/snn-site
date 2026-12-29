@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 758,
+  "count": 772,
   "categories": {
-    "socal-culture": 95,
-    "grow-cultivation": 96,
-    "policy-law": 95,
-    "science-lab": 95,
-    "business-retail": 94,
-    "munchies-food": 94,
-    "pop-culture-gaming": 95,
-    "gear-accessories": 94
+    "socal-culture": 96,
+    "grow-cultivation": 97,
+    "policy-law": 97,
+    "science-lab": 97,
+    "business-retail": 96,
+    "munchies-food": 96,
+    "pop-culture-gaming": 97,
+    "gear-accessories": 96
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -11795,6 +11795,221 @@
         "grow",
         "garden",
         "wheelbarrow"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-antique-courthouse-elevator",
+      "slug": "antique-courthouse-elevator",
+      "category": "policy-law",
+      "title": "Antique Courthouse Elevator",
+      "alt": "Editorial gouache illustration of an antique brass courthouse elevator enclosure with an accordion gate.",
+      "path": "images/articles/spot/lib-policy-antique-courthouse-elevator.png",
+      "tags": [
+        "policy",
+        "antique",
+        "courthouse",
+        "elevator"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-atom-model",
+      "slug": "atom-model",
+      "category": "science-lab",
+      "title": "Atom Model",
+      "alt": "Editorial gouache illustration of an atom model with orbits.",
+      "path": "images/articles/spot/lib-science-atom-model.png",
+      "tags": [
+        "science",
+        "atom",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-revolving-door",
+      "slug": "revolving-door",
+      "category": "business-retail",
+      "title": "Revolving Door",
+      "alt": "Editorial gouache illustration of a revolving entrance door with an antique brass frame and tinted glass.",
+      "path": "images/articles/spot/lib-business-revolving-door.png",
+      "tags": [
+        "business",
+        "glass",
+        "door"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-spaghetti",
+      "slug": "spaghetti",
+      "category": "munchies-food",
+      "title": "Spaghetti",
+      "alt": "Editorial gouache illustration of a plate of spaghetti.",
+      "path": "images/articles/spot/lib-munchies-spaghetti.png",
+      "tags": [
+        "munchies",
+        "spaghetti"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-piano-grand",
+      "slug": "piano-grand",
+      "category": "pop-culture-gaming",
+      "title": "Grand Piano",
+      "alt": "Editorial gouache illustration of a grand piano.",
+      "path": "images/articles/spot/lib-pop-piano-grand.png",
+      "tags": [
+        "pop",
+        "grand",
+        "piano"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-tabletop-air-purifier",
+      "slug": "tabletop-air-purifier",
+      "category": "gear-accessories",
+      "title": "Tabletop Air Purifier",
+      "alt": "Editorial gouache illustration of a compact cylindrical tabletop air purifier with walnut slats and a dark mesh top.",
+      "path": "images/articles/spot/lib-gear-tabletop-air-purifier.png",
+      "tags": [
+        "gear",
+        "tabletop",
+        "air",
+        "purifier"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-bird-of-paradise",
+      "slug": "bird-of-paradise",
+      "category": "socal-culture",
+      "title": "Bird of Paradise Flower",
+      "alt": "Editorial gouache illustration of a bird of paradise flower.",
+      "path": "images/articles/spot/lib-socal-bird-of-paradise.png",
+      "tags": [
+        "socal",
+        "bird",
+        "paradise",
+        "flower"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-marigold",
+      "slug": "marigold",
+      "category": "grow-cultivation",
+      "title": "Marigold Flowers",
+      "alt": "Editorial gouache illustration of marigold flowers.",
+      "path": "images/articles/spot/lib-grow-marigold.png",
+      "tags": [
+        "grow",
+        "marigold",
+        "flowers"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-courthouse-spiral-staircase",
+      "slug": "courthouse-spiral-staircase",
+      "category": "policy-law",
+      "title": "Courthouse Spiral Staircase",
+      "alt": "Editorial gouache illustration of a cast-iron courthouse spiral staircase with wooden treads.",
+      "path": "images/articles/spot/lib-policy-courthouse-spiral-staircase.png",
+      "tags": [
+        "policy",
+        "courthouse",
+        "spiral",
+        "staircase"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-cell-model",
+      "slug": "cell-model",
+      "category": "science-lab",
+      "title": "Cell Model",
+      "alt": "Editorial gouache illustration of a biological cell model.",
+      "path": "images/articles/spot/lib-science-cell-model.png",
+      "tags": [
+        "science",
+        "cell",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-security-camera",
+      "slug": "security-camera",
+      "category": "business-retail",
+      "title": "Security Camera",
+      "alt": "Editorial gouache illustration of a security camera.",
+      "path": "images/articles/spot/lib-business-security-camera.png",
+      "tags": [
+        "business",
+        "security",
+        "camera"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-lasagna",
+      "slug": "lasagna",
+      "category": "munchies-food",
+      "title": "Lasagna",
+      "alt": "Editorial gouache illustration of a slice of lasagna.",
+      "path": "images/articles/spot/lib-munchies-lasagna.png",
+      "tags": [
+        "munchies",
+        "lasagna"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-mixing-board",
+      "slug": "mixing-board",
+      "category": "pop-culture-gaming",
+      "title": "Audio Mixing Board",
+      "alt": "Editorial gouache illustration of an audio mixing board.",
+      "path": "images/articles/spot/lib-pop-mixing-board.png",
+      "tags": [
+        "pop",
+        "audio",
+        "mixing",
+        "board"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-wall-mounted-accessory-rack",
+      "slug": "wall-mounted-accessory-rack",
+      "category": "gear-accessories",
+      "title": "Wall-Mounted Accessory Rack",
+      "alt": "Editorial gouache illustration of a curved walnut wall shelf with three brass hooks and a lower rail for hanging adult accessories.",
+      "path": "images/articles/spot/lib-gear-wall-mounted-accessory-rack.png",
+      "tags": [
+        "gear",
+        "wall",
+        "mounted",
+        "accessory",
+        "rack"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
