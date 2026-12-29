@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 899,
+  "count": 915,
   "categories": {
-    "socal-culture": 112,
-    "grow-cultivation": 112,
-    "policy-law": 113,
-    "science-lab": 113,
-    "business-retail": 112,
-    "munchies-food": 112,
-    "pop-culture-gaming": 113,
-    "gear-accessories": 112
+    "socal-culture": 114,
+    "grow-cultivation": 114,
+    "policy-law": 115,
+    "science-lab": 115,
+    "business-retail": 114,
+    "munchies-food": 114,
+    "pop-culture-gaming": 115,
+    "gear-accessories": 114
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -13963,6 +13963,251 @@
         "three",
         "arm",
         "candelabra"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-binoculars",
+      "slug": "binoculars",
+      "category": "socal-culture",
+      "title": "Brass Binoculars",
+      "alt": "Editorial gouache illustration of a pair of vintage brass binoculars.",
+      "path": "images/articles/spot/lib-socal-binoculars.png",
+      "tags": [
+        "socal",
+        "brass",
+        "binoculars"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-hedge-shears",
+      "slug": "hedge-shears",
+      "category": "grow-cultivation",
+      "title": "Hedge Shears",
+      "alt": "Editorial gouache illustration of a pair of hedge shears.",
+      "path": "images/articles/spot/lib-grow-hedge-shears.png",
+      "tags": [
+        "grow",
+        "hedge",
+        "shears"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-police-cap",
+      "slug": "police-cap",
+      "category": "policy-law",
+      "title": "Police Cap",
+      "alt": "Editorial gouache illustration of a dark navy police peaked cap with a plain unmarked shield.",
+      "path": "images/articles/spot/lib-policy-police-cap.png",
+      "tags": [
+        "policy",
+        "security",
+        "cap"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-stopcock",
+      "slug": "stopcock",
+      "category": "science-lab",
+      "title": "Glass Stopcock",
+      "alt": "Editorial gouache illustration of a glass stopcock.",
+      "path": "images/articles/spot/lib-science-stopcock.png",
+      "tags": [
+        "science",
+        "glass",
+        "stopcock"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-shop-awning-bracket",
+      "slug": "shop-awning-bracket",
+      "category": "business-retail",
+      "title": "Shop Awning on Iron Brackets",
+      "alt": "Editorial gouache illustration of a striped canvas shop awning supported by iron brackets.",
+      "path": "images/articles/spot/lib-business-shop-awning-bracket.png",
+      "tags": [
+        "business",
+        "shop",
+        "awning",
+        "bracket"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-asparagus",
+      "slug": "asparagus",
+      "category": "munchies-food",
+      "title": "Asparagus",
+      "alt": "Editorial gouache illustration of asparagus.",
+      "path": "images/articles/spot/lib-munchies-asparagus.png",
+      "tags": [
+        "munchies",
+        "asparagus"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-stage-monitor-wedge",
+      "slug": "stage-monitor-wedge",
+      "category": "pop-culture-gaming",
+      "title": "Stage Monitor Wedge",
+      "alt": "Editorial gouache illustration of a stage monitor wedge speaker, no logos.",
+      "path": "images/articles/spot/lib-pop-stage-monitor-wedge.png",
+      "tags": [
+        "pop",
+        "stage",
+        "monitor",
+        "wedge"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-cane-folding-privacy-screen",
+      "slug": "cane-folding-privacy-screen",
+      "category": "gear-accessories",
+      "title": "Cane Folding Privacy Screen",
+      "alt": "Editorial gouache illustration of a freestanding three-panel folding walnut room divider with woven cane panels arranged in a zigzag.",
+      "path": "images/articles/spot/lib-gear-cane-folding-privacy-screen.png",
+      "tags": [
+        "gear",
+        "cane",
+        "folding",
+        "privacy",
+        "screen"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-telescope",
+      "slug": "telescope",
+      "category": "socal-culture",
+      "title": "Brass Telescope",
+      "alt": "Editorial gouache illustration of a brass telescope on a tripod.",
+      "path": "images/articles/spot/lib-socal-telescope.png",
+      "tags": [
+        "socal",
+        "brass",
+        "telescope"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-spade",
+      "slug": "spade",
+      "category": "grow-cultivation",
+      "title": "Garden Spade",
+      "alt": "Editorial gouache illustration of a garden spade.",
+      "path": "images/articles/spot/lib-grow-spade.png",
+      "tags": [
+        "grow",
+        "garden",
+        "spade"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-courthouse-iron-gate",
+      "slug": "courthouse-iron-gate",
+      "category": "policy-law",
+      "title": "Courthouse Iron Gate",
+      "alt": "Editorial gouache illustration of an ornate wrought-iron courthouse entrance gate between two stone pillars.",
+      "path": "images/articles/spot/lib-policy-courthouse-iron-gate.png",
+      "tags": [
+        "policy",
+        "courthouse",
+        "iron",
+        "gate"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-stereo-microscope",
+      "slug": "stereo-microscope",
+      "category": "science-lab",
+      "title": "Stereo Microscope",
+      "alt": "Editorial gouache illustration of a stereo microscope.",
+      "path": "images/articles/spot/lib-science-stereo-microscope.png",
+      "tags": [
+        "science",
+        "stereo",
+        "microscope"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-parcel-delivery-cage-cart",
+      "slug": "parcel-delivery-cage-cart",
+      "category": "business-retail",
+      "title": "Parcel Delivery Cage Cart",
+      "alt": "Editorial gouache illustration of a wheeled metal parcel delivery cage cart filled with parcels.",
+      "path": "images/articles/spot/lib-business-parcel-delivery-cage-cart.png",
+      "tags": [
+        "business",
+        "parcel",
+        "delivery",
+        "cage",
+        "cart"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-broccoli",
+      "slug": "broccoli",
+      "category": "munchies-food",
+      "title": "Broccoli",
+      "alt": "Editorial gouache illustration of broccoli.",
+      "path": "images/articles/spot/lib-munchies-broccoli.png",
+      "tags": [
+        "munchies",
+        "broccoli"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-cinema-seat",
+      "slug": "cinema-seat",
+      "category": "pop-culture-gaming",
+      "title": "Cinema Seat",
+      "alt": "Editorial gouache illustration of a cinema seat.",
+      "path": "images/articles/spot/lib-pop-cinema-seat.png",
+      "tags": [
+        "pop",
+        "cinema",
+        "seat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-copper-hookah",
+      "slug": "copper-hookah",
+      "category": "gear-accessories",
+      "title": "Copper Hookah",
+      "alt": "Editorial gouache illustration of a hookah with a bulbous ribbed teal glass base, a tall copper stem and one flexible dark brown hose.",
+      "path": "images/articles/spot/lib-gear-copper-hookah.png",
+      "tags": [
+        "gear",
+        "copper",
+        "hookah"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

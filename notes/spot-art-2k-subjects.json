@@ -7974,10 +7974,10 @@
         "n": 69,
         "id": "lib-policy-police-cap",
         "slug": "police-cap",
-        "title": "Security Cap",
+        "title": "Police Cap",
         "category": "policy-law",
-        "prompt": "a plain security cap with no insignia",
-        "alt": "Editorial gouache illustration of a plain security cap with no insignia.",
+        "prompt": "a dark navy police peaked cap with a plain unmarked shield",
+        "alt": "Editorial gouache illustration of a dark navy police peaked cap with a plain unmarked shield.",
         "tags": [
           "policy",
           "security",
