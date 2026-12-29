@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1133,
+  "count": 1148,
   "categories": {
-    "socal-culture": 142,
-    "grow-cultivation": 142,
-    "policy-law": 142,
-    "science-lab": 141,
-    "business-retail": 141,
-    "munchies-food": 142,
-    "pop-culture-gaming": 141,
-    "gear-accessories": 142
+    "socal-culture": 144,
+    "grow-cultivation": 144,
+    "policy-law": 144,
+    "science-lab": 143,
+    "business-retail": 143,
+    "munchies-food": 144,
+    "pop-culture-gaming": 142,
+    "gear-accessories": 144
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -17556,6 +17556,234 @@
         "gear",
         "knitting",
         "basket"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-carousel-horse",
+      "slug": "carousel-horse",
+      "category": "socal-culture",
+      "title": "Carved Carousel Horse",
+      "alt": "Editorial gouache illustration of an antique hand-carved wooden carousel horse with realistic proportions, muted gold, burgundy and forest green painted details, and a vertical brass pole through a round wooden base.",
+      "path": "images/articles/spot/lib-socal-carousel-horse.png",
+      "tags": [
+        "socal",
+        "carousel",
+        "horse"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-pitchfork",
+      "slug": "pitchfork",
+      "category": "grow-cultivation",
+      "title": "Hay Pitchfork",
+      "alt": "Editorial gouache illustration of a garden pitchfork with four long slightly curved dark steel tines and a long ash-wood handle, angled diagonally and fully visible.",
+      "path": "images/articles/spot/lib-grow-pitchfork.png",
+      "tags": [
+        "grow",
+        "pitchfork"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-pocket-watch",
+      "slug": "pocket-watch",
+      "category": "policy-law",
+      "title": "Pocket Watch",
+      "alt": "Editorial gouache illustration of an antique closed brass pocket watch with an ornate engraved floral pattern on its round hinged cover and a short brass chain attached to the top.",
+      "path": "images/articles/spot/lib-policy-pocket-watch.png",
+      "tags": [
+        "policy",
+        "pocket",
+        "watch"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-brass-sextant",
+      "slug": "brass-sextant",
+      "category": "science-lab",
+      "title": "Brass Sextant",
+      "alt": "Editorial gouache illustration of an antique brass navigation sextant with a triangular frame, a curved unmarked graduated arc, a small telescope and dark green glass mirrors.",
+      "path": "images/articles/spot/lib-science-brass-sextant.png",
+      "tags": [
+        "science",
+        "brass",
+        "sextant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-wooden-step-ladder",
+      "slug": "wooden-step-ladder",
+      "category": "business-retail",
+      "title": "Wooden Step Ladder",
+      "alt": "Editorial gouache illustration of a freestanding wooden A-frame retail step ladder with four broad steps, a top platform and brass hinges.",
+      "path": "images/articles/spot/lib-business-wooden-step-ladder.png",
+      "tags": [
+        "business",
+        "wooden",
+        "step",
+        "ladder"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-meatballs",
+      "slug": "meatballs",
+      "category": "munchies-food",
+      "title": "Meatballs in Tomato Sauce",
+      "alt": "Editorial gouache illustration of a small brown clay casserole dish containing five round browned meatballs in thick red tomato sauce with a few dark green basil leaves.",
+      "path": "images/articles/spot/lib-munchies-meatballs.png",
+      "tags": [
+        "munchies",
+        "meatballs"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-foosball-table",
+      "slug": "foosball-table",
+      "category": "pop-culture-gaming",
+      "title": "Foosball Table",
+      "alt": "Editorial gouache illustration of a wooden foosball table with four legs, a dark green playing field, metal rods with handles and rows of small terracotta and ochre player figures.",
+      "path": "images/articles/spot/lib-pop-foosball-table.png",
+      "tags": [
+        "pop",
+        "foosball",
+        "table"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-fondue-pot",
+      "slug": "fondue-pot",
+      "category": "gear-accessories",
+      "title": "Fondue Pot",
+      "alt": "Editorial gouache illustration of a round burgundy enameled fondue pot with a long side handle, filled with melted dark chocolate, sitting on a black metal burner stand, with two long fondue forks resting inside.",
+      "path": "images/articles/spot/lib-gear-fondue-pot.png",
+      "tags": [
+        "gear",
+        "fondue",
+        "pot"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-wine-barrel",
+      "slug": "wine-barrel",
+      "category": "socal-culture",
+      "title": "Wine Barrel",
+      "alt": "Editorial gouache illustration of an oak wine barrel lying on its side in a low wooden cradle, with dark iron hoops and a small brass tap on the round front end.",
+      "path": "images/articles/spot/lib-socal-wine-barrel.png",
+      "tags": [
+        "socal",
+        "oak",
+        "wine",
+        "barrel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-hand-weeder",
+      "slug": "hand-weeder",
+      "category": "grow-cultivation",
+      "title": "Hand Weeder",
+      "alt": "Editorial gouache illustration of a hand weeding tool with a curved forked steel blade, a brass ferrule and a thick turned walnut handle, angled diagonally.",
+      "path": "images/articles/spot/lib-grow-hand-weeder.png",
+      "tags": [
+        "grow",
+        "hand",
+        "weeder"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-adding-machine",
+      "slug": "adding-machine",
+      "category": "policy-law",
+      "title": "Mechanical Adding Machine",
+      "alt": "Editorial gouache illustration of a vintage mechanical adding machine with a dark red cast-metal body, rows of round plain brass keys and a side crank, no paper.",
+      "path": "images/articles/spot/lib-policy-adding-machine.png",
+      "tags": [
+        "policy",
+        "adding",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-freeze-dryer",
+      "slug": "freeze-dryer",
+      "category": "science-lab",
+      "title": "Laboratory Freeze Dryer",
+      "alt": "Editorial gouache illustration of a laboratory freeze dryer with a dark green cylindrical lower machine and a tall transparent amber-tinted domed chamber above it containing stacked round brass drying shelves.",
+      "path": "images/articles/spot/lib-science-freeze-dryer.png",
+      "tags": [
+        "science",
+        "freeze",
+        "dryer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-wooden-desk-pen-cup",
+      "slug": "wooden-desk-pen-cup",
+      "category": "business-retail",
+      "title": "Wooden Desk Pen Cup",
+      "alt": "Editorial gouache illustration of a faceted dark walnut desktop pen cup holding several plain fountain pens and pencils in muted green, burgundy and ochre.",
+      "path": "images/articles/spot/lib-business-wooden-desk-pen-cup.png",
+      "tags": [
+        "business",
+        "wooden",
+        "desk",
+        "pen",
+        "cup"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-scrambled-eggs",
+      "slug": "scrambled-eggs",
+      "category": "munchies-food",
+      "title": "Scrambled Eggs",
+      "alt": "Editorial gouache illustration of a mound of fluffy golden scrambled eggs topped with chopped green chives, served on a dark rust-colored ceramic plate.",
+      "path": "images/articles/spot/lib-munchies-scrambled-eggs.png",
+      "tags": [
+        "munchies",
+        "scrambled",
+        "eggs"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-brass-wall-sconce",
+      "slug": "brass-wall-sconce",
+      "category": "gear-accessories",
+      "title": "Brass Wall Sconce",
+      "alt": "Editorial gouache illustration of an antique brass wall sconce with an oval embossed backplate, a curved arm and a pleated dark green fabric shade.",
+      "path": "images/articles/spot/lib-gear-brass-wall-sconce.png",
+      "tags": [
+        "gear",
+        "brass",
+        "wall",
+        "sconce"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1133,
+  "libraryCount": 1148,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch10Deferred for continuing after batch 10.",
-  "imageLimit": "Batch 10 in progress after 20 image-generation calls and added 80 pieces, library now 1133. Generate without reference images.",
+  "imageLimit": "Batch 10 finished after 24 image-generation calls and added 95 pieces, library now 1148. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -118,9 +118,11 @@
         "lib-socal-surf-poncho",
         "lib-socal-canvas-sneakers",
         "lib-socal-pier-telescope-viewer",
-        "lib-socal-ticket-booth"
+        "lib-socal-ticket-booth",
+        "lib-socal-carousel-horse",
+        "lib-socal-wine-barrel"
       ],
-      "doneCount": 110,
+      "doneCount": 112,
       "nextIndex": 49,
       "nextId": "lib-socal-fire-pit-chairs"
     },
@@ -235,9 +237,11 @@
         "lib-grow-wooden-seed-box",
         "lib-grow-garden-tool-sharpening-stone",
         "lib-grow-weather-station",
-        "lib-grow-rain-gauge"
+        "lib-grow-rain-gauge",
+        "lib-grow-pitchfork",
+        "lib-grow-hand-weeder"
       ],
-      "doneCount": 110,
+      "doneCount": 112,
       "nextIndex": 43,
       "nextId": "lib-grow-ceramic-planter"
     },
@@ -352,9 +356,11 @@
         "lib-policy-newspaper-box",
         "lib-policy-telegraph-key",
         "lib-policy-ink-blotter-rocker",
-        "lib-policy-peace-dove"
+        "lib-policy-peace-dove",
+        "lib-policy-pocket-watch",
+        "lib-policy-adding-machine"
       ],
-      "doneCount": 110,
+      "doneCount": 112,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -468,9 +474,11 @@
         "lib-science-rotary-microtome",
         "lib-science-brass-orrery",
         "lib-science-horseshoe-magnet",
-        "lib-science-trilobite-fossil"
+        "lib-science-trilobite-fossil",
+        "lib-science-brass-sextant",
+        "lib-science-freeze-dryer"
       ],
-      "doneCount": 109,
+      "doneCount": 111,
       "nextIndex": 42,
       "nextId": "lib-science-hplc-vial"
     },
@@ -584,9 +592,11 @@
         "lib-business-miniature-house-with-key",
         "lib-business-av-cart",
         "lib-business-pegboard-display",
-        "lib-business-rotating-catalog-rack"
+        "lib-business-rotating-catalog-rack",
+        "lib-business-wooden-step-ladder",
+        "lib-business-wooden-desk-pen-cup"
       ],
-      "doneCount": 109,
+      "doneCount": 111,
       "nextIndex": 44,
       "nextId": "lib-business-retail-tag-attacher"
     },
@@ -701,9 +711,11 @@
         "lib-munchies-crab-cakes",
         "lib-munchies-cheesecake",
         "lib-munchies-ice-cream-sandwich",
-        "lib-munchies-fruit-popsicles"
+        "lib-munchies-fruit-popsicles",
+        "lib-munchies-meatballs",
+        "lib-munchies-scrambled-eggs"
       ],
-      "doneCount": 110,
+      "doneCount": 112,
       "nextIndex": 42,
       "nextId": "lib-munchies-chicken-tenders"
     },
@@ -817,9 +829,10 @@
         "lib-pop-twisting-puzzle-cube",
         "lib-pop-french-horn",
         "lib-pop-orchestral-gong",
-        "lib-pop-tambourine"
+        "lib-pop-tambourine",
+        "lib-pop-foosball-table"
       ],
-      "doneCount": 109,
+      "doneCount": 110,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -934,14 +947,16 @@
         "lib-gear-terracotta-chiminea",
         "lib-gear-moka-pot",
         "lib-gear-cast-iron-radiator",
-        "lib-gear-knitting-basket"
+        "lib-gear-knitting-basket",
+        "lib-gear-fondue-pot",
+        "lib-gear-brass-wall-sconce"
       ],
-      "doneCount": 110,
-      "nextIndex": 50,
-      "nextId": "lib-gear-fondue-pot"
+      "doneCount": 112,
+      "nextIndex": 52,
+      "nextId": "lib-gear-lighter-case-blank"
     }
   },
-  "doneTotal": 877,
+  "doneTotal": 892,
   "nextRoundRobin": [
     "lib-socal-fire-pit-chairs",
     "lib-grow-ceramic-planter",
@@ -950,7 +965,7 @@
     "lib-business-retail-tag-attacher",
     "lib-munchies-chicken-tenders",
     "lib-pop-film-canister",
-    "lib-gear-fondue-pot"
+    "lib-gear-lighter-case-blank"
   ],
   "batch5Deferred": {
     "skipped": {
@@ -1252,12 +1267,12 @@
     "note": "Subjects not selected during batch 5 and left pending; some were skipped as duplicates or poor subjects, while others remain usable. Rejected items failed visual checks."
   },
   "suggestedNextRoundRobin": [
-    "lib-socal-hot-dog-cart",
+    "lib-socal-beehive",
     "lib-grow-bud-trimming-bowl",
-    "lib-policy-tax-calculator",
+    "lib-policy-courthouse-hall-tree-bench",
     "lib-science-tubing",
-    "lib-business-small-interview-table",
-    "lib-munchies-fried-shrimp",
+    "lib-business-desktop-computer",
+    "lib-munchies-garlic-knots",
     "lib-pop-magazine-file-holder",
     "lib-gear-lighter-case-blank"
   ],
@@ -1570,7 +1585,12 @@
       ],
       "gear-accessories": []
     },
-    "rejected": [],
+    "rejected": [
+      {
+        "id": "lib-pop-stereoscope",
+        "reason": "Generated stereoscope has a distorted, poorly recognizable structure"
+      }
+    ],
     "note": "Selected subjects start from the batch 9 suggestions, with earlier pending subjects used where later lists were exhausted or lacked distinct objects. Near-duplicate or poorly recognizable subjects were replaced with distinct objects; other ids were renamed to match the drawn subjects. Earlier pending subjects remain in the subject list."
   }
 }
