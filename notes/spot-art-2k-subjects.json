@@ -1331,10 +1331,10 @@
         "n": 86,
         "id": "lib-socal-adobe-fireplace",
         "slug": "adobe-fireplace",
-        "title": "Adobe Corner Fireplace",
+        "title": "Adobe Fireplace",
         "category": "socal-culture",
-        "prompt": "a rounded adobe corner fireplace",
-        "alt": "Editorial gouache illustration of a rounded adobe corner fireplace.",
+        "prompt": "a freestanding Southwestern adobe fireplace",
+        "alt": "Editorial gouache illustration of a freestanding Southwestern adobe fireplace.",
         "tags": [
           "socal",
           "adobe",
@@ -1814,8 +1814,8 @@
         "slug": "date-palm-fruit",
         "title": "Date Palm Cluster",
         "category": "socal-culture",
-        "prompt": "a cluster of dates hanging from a palm frond",
-        "alt": "Editorial gouache illustration of a cluster of dates hanging from a palm frond.",
+        "prompt": "a cluster of ripe dates on a short curved palm stem",
+        "alt": "Editorial gouache illustration of a cluster of ripe dates on a short curved palm stem.",
         "tags": [
           "socal",
           "date",
@@ -6468,14 +6468,14 @@
         "n": 194,
         "id": "lib-grow-leaf-blower",
         "slug": "leaf-blower",
-        "title": "Leaf Bag",
+        "title": "Leaf Blower",
         "category": "grow-cultivation",
-        "prompt": "a paper yard waste bag",
-        "alt": "Editorial gouache illustration of a paper yard waste bag.",
+        "prompt": "a handheld garden leaf blower with a long nozzle",
+        "alt": "Editorial gouache illustration of a handheld garden leaf blower with a long nozzle.",
         "tags": [
           "grow",
           "leaf",
-          "bag"
+          "blower"
         ],
         "pilot": false
       },
@@ -9140,13 +9140,13 @@
         "n": 145,
         "id": "lib-policy-desk-globe",
         "slug": "desk-globe",
-        "title": "Library Globe",
+        "title": "Desk Globe",
         "category": "policy-law",
-        "prompt": "a library globe with no labels",
-        "alt": "Editorial gouache illustration of a library globe with no labels.",
+        "prompt": "a vintage desk globe on a brass meridian and wooden base, with no labels",
+        "alt": "Editorial gouache illustration of a vintage desk globe on a brass meridian and wooden base, with no labels.",
         "tags": [
           "policy",
-          "library",
+          "desk",
           "globe"
         ],
         "pilot": false
@@ -9391,10 +9391,10 @@
         "n": 161,
         "id": "lib-policy-satellite-truck",
         "slug": "satellite-truck",
-        "title": "News Van",
+        "title": "News Satellite Truck",
         "category": "policy-law",
-        "prompt": "a news van with blank sides and no logos",
-        "alt": "Editorial gouache illustration of a news van with blank sides and no logos.",
+        "prompt": "a television news satellite broadcast truck with a dish antenna on its roof",
+        "alt": "Editorial gouache illustration of a television news satellite broadcast truck with a dish antenna on its roof.",
         "tags": [
           "policy",
           "news",
@@ -9502,8 +9502,8 @@
         "slug": "wooden-marching-drum",
         "title": "Wooden Marching Drum",
         "category": "policy-law",
-        "prompt": "a wooden marching drum with rope tensioning and drumsticks",
-        "alt": "Editorial gouache illustration of a wooden marching drum with rope tensioning and drumsticks.",
+        "prompt": "a wooden marching drum with rope tensioning and a shoulder strap",
+        "alt": "Editorial gouache illustration of a wooden marching drum with rope tensioning and a shoulder strap.",
         "tags": [
           "policy",
           "wooden",
@@ -9901,8 +9901,8 @@
         "slug": "courthouse-lantern-post",
         "title": "Courthouse Lantern Post",
         "category": "policy-law",
-        "prompt": "a pair of black metal lanterns mounted on a stone courthouse pillar",
-        "alt": "Editorial gouache illustration of a pair of black metal lanterns mounted on a stone courthouse pillar.",
+        "prompt": "a tall black cast-iron courthouse lantern post with an amber glass lantern",
+        "alt": "Editorial gouache illustration of a tall black cast-iron courthouse lantern post with an amber glass lantern.",
         "tags": [
           "policy",
           "courthouse",
@@ -10252,8 +10252,8 @@
         "slug": "civic-ribbon-cutting-scissors",
         "title": "Civic Ribbon Cutting Scissors",
         "category": "policy-law",
-        "prompt": "a pair of oversized ceremonial scissors beside a loop of red ribbon",
-        "alt": "Editorial gouache illustration of a pair of oversized ceremonial scissors beside a loop of red ribbon.",
+        "prompt": "a pair of oversized ceremonial ribbon-cutting scissors",
+        "alt": "Editorial gouache illustration of a pair of oversized ceremonial ribbon-cutting scissors.",
         "tags": [
           "policy",
           "civic",
@@ -12008,13 +12008,13 @@
         "n": 109,
         "id": "lib-science-electron-microscope",
         "slug": "electron-microscope",
-        "title": "Digital Microscope",
+        "title": "Electron Microscope",
         "category": "science-lab",
-        "prompt": "a digital microscope with blank screen",
-        "alt": "Editorial gouache illustration of a digital microscope with blank screen.",
+        "prompt": "an electron microscope with a tall vertical column above a central sample chamber",
+        "alt": "Editorial gouache illustration of an electron microscope with a tall vertical column above a central sample chamber.",
         "tags": [
           "science",
-          "digital",
+          "electron",
           "microscope"
         ],
         "pilot": false
@@ -13498,15 +13498,14 @@
         "n": 206,
         "id": "lib-science-centrifugal-separator",
         "slug": "centrifugal-separator",
-        "title": "Separator Funnel Stand",
+        "title": "Centrifugal Separator",
         "category": "science-lab",
-        "prompt": "a separator funnel stand",
-        "alt": "Editorial gouache illustration of a separator funnel stand.",
+        "prompt": "an industrial centrifugal separator with a conical steel bowl and a motor base",
+        "alt": "Editorial gouache illustration of an industrial centrifugal separator with a conical steel bowl and a motor base.",
         "tags": [
           "science",
-          "separator",
-          "funnel",
-          "stand"
+          "centrifugal",
+          "separator"
         ],
         "pilot": false
       },
@@ -15818,8 +15817,8 @@
         "slug": "conference-room-projector",
         "title": "Conference Room Projector",
         "category": "business-retail",
-        "prompt": "a conference room projector on a small table, no logos",
-        "alt": "Editorial gouache illustration of a conference room projector on a small table, no logos.",
+        "prompt": "a compact tabletop conference projector",
+        "alt": "Editorial gouache illustration of a compact tabletop conference projector.",
         "tags": [
           "business",
           "conference",
@@ -18899,8 +18898,8 @@
         "slug": "hummus",
         "title": "Hummus",
         "category": "munchies-food",
-        "prompt": "hummus with pita",
-        "alt": "Editorial gouache illustration of hummus with pita.",
+        "prompt": "a terracotta bowl of hummus",
+        "alt": "Editorial gouache illustration of a terracotta bowl of hummus.",
         "tags": [
           "munchies",
           "hummus"
@@ -25715,162 +25714,166 @@
       },
       {
         "n": 109,
-        "id": "lib-gear-bong-beaker-tall",
-        "slug": "bong-beaker-tall",
-        "title": "Tall Beaker Bong",
+        "id": "lib-gear-walnut-lounge-side-table",
+        "slug": "walnut-lounge-side-table",
+        "title": "Walnut Lounge Side Table",
         "category": "gear-accessories",
-        "prompt": "a tall glass beaker bong",
-        "alt": "Editorial gouache illustration of a tall glass beaker bong.",
+        "prompt": "a low oval walnut lounge side table with tapered legs and an open lower shelf",
+        "alt": "Editorial gouache illustration of a low oval walnut lounge side table with tapered legs and an open lower shelf.",
         "tags": [
           "gear",
-          "tall",
-          "beaker",
-          "bong"
+          "walnut",
+          "lounge",
+          "side",
+          "table"
         ],
         "pilot": false
       },
       {
         "n": 110,
-        "id": "lib-gear-bong-straight-tall",
-        "slug": "bong-straight-tall",
-        "title": "Tall Straight Tube",
+        "id": "lib-gear-multi-drawer-herb-chest",
+        "slug": "multi-drawer-herb-chest",
+        "title": "Multi-Drawer Herb Chest",
         "category": "gear-accessories",
-        "prompt": "a tall straight tube glass bong",
-        "alt": "Editorial gouache illustration of a tall straight tube glass bong.",
+        "prompt": "a small freestanding dark wooden herb storage chest with nine closed drawers and round brass knobs",
+        "alt": "Editorial gouache illustration of a small freestanding dark wooden herb storage chest with nine closed drawers and round brass knobs.",
         "tags": [
           "gear",
-          "tall",
-          "straight",
-          "tube"
+          "multi",
+          "drawer",
+          "herb",
+          "chest"
         ],
         "pilot": false
       },
       {
         "n": 111,
-        "id": "lib-gear-dab-rig-mini-b",
-        "slug": "dab-rig-mini-b",
-        "title": "Compact Recycler Rig",
+        "id": "lib-gear-hemp-crossbody-satchel",
+        "slug": "hemp-crossbody-satchel",
+        "title": "Hemp Crossbody Satchel",
         "category": "gear-accessories",
-        "prompt": "a compact recycler dab rig",
-        "alt": "Editorial gouache illustration of a compact recycler dab rig.",
+        "prompt": "a rust-colored hemp canvas crossbody satchel with a rounded flap, front pocket and brass clasp",
+        "alt": "Editorial gouache illustration of a rust-colored hemp canvas crossbody satchel with a rounded flap, front pocket and brass clasp.",
         "tags": [
           "gear",
-          "compact",
-          "recycler",
-          "rig"
+          "hemp",
+          "crossbody",
+          "satchel"
         ],
         "pilot": false
       },
       {
         "n": 112,
-        "id": "lib-gear-carb-cap-flat",
-        "slug": "carb-cap-flat",
-        "title": "Flat Carb Cap",
+        "id": "lib-gear-wheeled-accessory-cart",
+        "slug": "wheeled-accessory-cart",
+        "title": "Wheeled Accessory Cart",
         "category": "gear-accessories",
-        "prompt": "a flat carb cap",
-        "alt": "Editorial gouache illustration of a flat carb cap.",
+        "prompt": "a two-tier brass and walnut wheeled lounge cart with curved handles and empty trays",
+        "alt": "Editorial gouache illustration of a two-tier brass and walnut wheeled lounge cart with curved handles and empty trays.",
         "tags": [
           "gear",
-          "flat",
-          "carb",
-          "cap"
+          "wheeled",
+          "accessory",
+          "cart"
         ],
         "pilot": false
       },
       {
         "n": 113,
-        "id": "lib-gear-dabber-scoop",
-        "slug": "dabber-scoop",
-        "title": "Scoop Dabber",
+        "id": "lib-gear-folding-wooden-lap-tray",
+        "slug": "folding-wooden-lap-tray",
+        "title": "Folding Wooden Lap Tray",
         "category": "gear-accessories",
-        "prompt": "a scoop dabber",
-        "alt": "Editorial gouache illustration of a scoop dabber.",
+        "prompt": "a folding wooden bed tray with raised edges, cutout side handles and four short legs",
+        "alt": "Editorial gouache illustration of a folding wooden bed tray with raised edges, cutout side handles and four short legs.",
         "tags": [
           "gear",
-          "scoop",
-          "dabber"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 114,
-        "id": "lib-gear-concentrate-jar-small",
-        "slug": "concentrate-jar-small",
-        "title": "Small Concentrate Jar",
-        "category": "gear-accessories",
-        "prompt": "a small concentrate jar with blank label",
-        "alt": "Editorial gouache illustration of a small concentrate jar with blank label.",
-        "tags": [
-          "gear",
-          "small",
-          "concentrate",
-          "jar"
-        ],
-        "pilot": false
-      },
-      {
-        "n": 115,
-        "id": "lib-gear-rolling-tray-metal-black",
-        "slug": "rolling-tray-metal-black",
-        "title": "Black Metal Rolling Tray",
-        "category": "gear-accessories",
-        "prompt": "a black metal rolling tray",
-        "alt": "Editorial gouache illustration of a black metal rolling tray.",
-        "tags": [
-          "gear",
-          "black",
-          "metal",
-          "rolling",
+          "folding",
+          "wooden",
+          "lap",
           "tray"
         ],
         "pilot": false
       },
       {
-        "n": 116,
-        "id": "lib-gear-grinder-wood-round",
-        "slug": "grinder-wood-round",
-        "title": "Round Wooden Grinder",
+        "n": 114,
+        "id": "lib-gear-glass-front-accessory-cabinet",
+        "slug": "glass-front-accessory-cabinet",
+        "title": "Glass-Front Accessory Cabinet",
         "category": "gear-accessories",
-        "prompt": "a round wooden herb grinder",
-        "alt": "Editorial gouache illustration of a round wooden herb grinder.",
+        "prompt": "a tall narrow walnut display cabinet with an arched glass door and three empty interior shelves",
+        "alt": "Editorial gouache illustration of a tall narrow walnut display cabinet with an arched glass door and three empty interior shelves.",
         "tags": [
           "gear",
-          "round",
-          "wooden",
-          "grinder"
+          "glass",
+          "front",
+          "accessory",
+          "cabinet"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 115,
+        "id": "lib-gear-ceramic-bail-lid-crock",
+        "slug": "ceramic-bail-lid-crock",
+        "title": "Ceramic Bail-Lid Storage Crock",
+        "category": "gear-accessories",
+        "prompt": "a rounded cobalt-blue and terracotta glazed ceramic storage crock with a metal bail and closed hinged lid",
+        "alt": "Editorial gouache illustration of a rounded cobalt-blue and terracotta glazed ceramic storage crock with a metal bail and closed hinged lid.",
+        "tags": [
+          "gear",
+          "ceramic",
+          "bail",
+          "lid",
+          "crock"
+        ],
+        "pilot": false
+      },
+      {
+        "n": 116,
+        "id": "lib-gear-velvet-storage-ottoman",
+        "slug": "velvet-storage-ottoman",
+        "title": "Velvet Storage Ottoman",
+        "category": "gear-accessories",
+        "prompt": "a round forest-green velvet storage ottoman with its hinged lid open, revealing a rust-colored lined compartment",
+        "alt": "Editorial gouache illustration of a round forest-green velvet storage ottoman with its hinged lid open, revealing a rust-colored lined compartment.",
+        "tags": [
+          "gear",
+          "velvet",
+          "storage",
+          "ottoman"
         ],
         "pilot": false
       },
       {
         "n": 117,
-        "id": "lib-gear-pre-roll-jar-glass",
-        "slug": "pre-roll-jar-glass",
-        "title": "Glass Pre-Roll Jar",
+        "id": "lib-gear-hemp-canvas-duffel",
+        "slug": "hemp-canvas-duffel",
+        "title": "Hemp Canvas Duffel Bag",
         "category": "gear-accessories",
-        "prompt": "a glass pre-roll jar with blank label",
-        "alt": "Editorial gouache illustration of a glass pre-roll jar with blank label.",
+        "prompt": "a cylindrical brown hemp canvas duffel bag with dark leather handles and a closed brass zipper",
+        "alt": "Editorial gouache illustration of a cylindrical brown hemp canvas duffel bag with dark leather handles and a closed brass zipper.",
         "tags": [
           "gear",
-          "glass",
-          "pre",
-          "roll",
-          "jar"
+          "hemp",
+          "canvas",
+          "duffel"
         ],
         "pilot": false
       },
       {
         "n": 118,
-        "id": "lib-gear-lighter-case-metal",
-        "slug": "lighter-case-metal",
-        "title": "Metal Lighter Case",
+        "id": "lib-gear-glassware-drying-stand",
+        "slug": "glassware-drying-stand",
+        "title": "Glassware Drying Stand",
         "category": "gear-accessories",
-        "prompt": "a metal lighter case with blank surface, no logos",
-        "alt": "Editorial gouache illustration of a metal lighter case with blank surface, no logos.",
+        "prompt": "a freestanding walnut drying stand with a round base, a central post and eight empty upward-angled wooden pegs",
+        "alt": "Editorial gouache illustration of a freestanding walnut drying stand with a round base, a central post and eight empty upward-angled wooden pegs.",
         "tags": [
           "gear",
-          "metal",
-          "lighter",
-          "case"
+          "glassware",
+          "drying",
+          "stand"
         ],
         "pilot": false
       },
@@ -29073,6 +29076,66 @@
       "oldTitle": "Mini Dab Rig",
       "newId": "lib-gear-wall-mounted-accessory-rack",
       "reason": "Batch 6: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-bong-beaker-tall",
+      "oldTitle": "Tall Beaker Bong",
+      "newId": "lib-gear-walnut-lounge-side-table",
+      "reason": "Batch 7: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-bong-straight-tall",
+      "oldTitle": "Tall Straight Tube",
+      "newId": "lib-gear-multi-drawer-herb-chest",
+      "reason": "Batch 7: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-dab-rig-mini-b",
+      "oldTitle": "Compact Recycler Rig",
+      "newId": "lib-gear-hemp-crossbody-satchel",
+      "reason": "Batch 7: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-carb-cap-flat",
+      "oldTitle": "Flat Carb Cap",
+      "newId": "lib-gear-wheeled-accessory-cart",
+      "reason": "Batch 7: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-dabber-scoop",
+      "oldTitle": "Scoop Dabber",
+      "newId": "lib-gear-folding-wooden-lap-tray",
+      "reason": "Batch 7: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-concentrate-jar-small",
+      "oldTitle": "Small Concentrate Jar",
+      "newId": "lib-gear-glass-front-accessory-cabinet",
+      "reason": "Batch 7: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-rolling-tray-metal-black",
+      "oldTitle": "Black Metal Rolling Tray",
+      "newId": "lib-gear-ceramic-bail-lid-crock",
+      "reason": "Batch 7: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-grinder-wood-round",
+      "oldTitle": "Round Wooden Grinder",
+      "newId": "lib-gear-velvet-storage-ottoman",
+      "reason": "Batch 7: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-pre-roll-jar-glass",
+      "oldTitle": "Glass Pre-Roll Jar",
+      "newId": "lib-gear-hemp-canvas-duffel",
+      "reason": "Batch 7: near-duplicate gear variant replaced with a distinct 3D object"
+    },
+    {
+      "oldId": "lib-gear-lighter-case-metal",
+      "oldTitle": "Metal Lighter Case",
+      "newId": "lib-gear-glassware-drying-stand",
+      "reason": "Batch 7: near-duplicate gear variant replaced with a distinct 3D object"
     }
   ]
 }

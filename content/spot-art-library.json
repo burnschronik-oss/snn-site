@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 772,
+  "count": 788,
   "categories": {
-    "socal-culture": 96,
-    "grow-cultivation": 97,
-    "policy-law": 97,
-    "science-lab": 97,
-    "business-retail": 96,
-    "munchies-food": 96,
-    "pop-culture-gaming": 97,
-    "gear-accessories": 96
+    "socal-culture": 98,
+    "grow-cultivation": 99,
+    "policy-law": 99,
+    "science-lab": 99,
+    "business-retail": 98,
+    "munchies-food": 98,
+    "pop-culture-gaming": 99,
+    "gear-accessories": 98
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -12010,6 +12010,250 @@
         "mounted",
         "accessory",
         "rack"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-desert-mesa",
+      "slug": "desert-mesa",
+      "category": "socal-culture",
+      "title": "Desert Mesa",
+      "alt": "Editorial gouache illustration of a flat-topped desert mesa.",
+      "path": "images/articles/spot/lib-socal-desert-mesa.png",
+      "tags": [
+        "socal",
+        "desert",
+        "mesa"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-straw-bale",
+      "slug": "straw-bale",
+      "category": "grow-cultivation",
+      "title": "Straw Bale",
+      "alt": "Editorial gouache illustration of a straw bale.",
+      "path": "images/articles/spot/lib-grow-straw-bale.png",
+      "tags": [
+        "grow",
+        "straw",
+        "bale"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-liberty-torch-sculpture",
+      "slug": "liberty-torch-sculpture",
+      "category": "policy-law",
+      "title": "Liberty Torch Sculpture",
+      "alt": "Editorial gouache illustration of a freestanding bronze torch sculpture mounted on a carved stone pedestal.",
+      "path": "images/articles/spot/lib-policy-liberty-torch-sculpture.png",
+      "tags": [
+        "policy",
+        "liberty",
+        "torch",
+        "sculpture"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-gc-machine",
+      "slug": "gc-machine",
+      "category": "science-lab",
+      "title": "Gas Chromatograph",
+      "alt": "Editorial gouache illustration of a gas chromatograph with blank display.",
+      "path": "images/articles/spot/lib-science-gc-machine.png",
+      "tags": [
+        "science",
+        "gas",
+        "chromatograph"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-time-clock",
+      "slug": "time-clock",
+      "category": "business-retail",
+      "title": "Time Clock",
+      "alt": "Editorial gouache illustration of a time clock with blank face.",
+      "path": "images/articles/spot/lib-business-time-clock.png",
+      "tags": [
+        "business",
+        "time",
+        "clock"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-sub-sandwich",
+      "slug": "sub-sandwich",
+      "category": "munchies-food",
+      "title": "Sub Sandwich",
+      "alt": "Editorial gouache illustration of a sub sandwich.",
+      "path": "images/articles/spot/lib-munchies-sub-sandwich.png",
+      "tags": [
+        "munchies",
+        "sub",
+        "sandwich"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-kazoo",
+      "slug": "kazoo",
+      "category": "pop-culture-gaming",
+      "title": "Kazoo",
+      "alt": "Editorial gouache illustration of a kazoo.",
+      "path": "images/articles/spot/lib-pop-kazoo.png",
+      "tags": [
+        "pop",
+        "kazoo"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-padded-bong-travel-case",
+      "slug": "padded-bong-travel-case",
+      "category": "gear-accessories",
+      "title": "Padded Bong Travel Case",
+      "alt": "Editorial gouache illustration of a padded cylindrical bong travel case with a zipper and shoulder strap, no logos.",
+      "path": "images/articles/spot/lib-gear-padded-bong-travel-case.png",
+      "tags": [
+        "gear",
+        "padded",
+        "bong",
+        "travel",
+        "case"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-palm-springs-door",
+      "slug": "palm-springs-door",
+      "category": "socal-culture",
+      "title": "Mid-Century Modern Door",
+      "alt": "Editorial gouache illustration of a colorful mid-century modern front door with breeze blocks.",
+      "path": "images/articles/spot/lib-socal-palm-springs-door.png",
+      "tags": [
+        "socal",
+        "mid",
+        "century",
+        "modern",
+        "door"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-cold-frame",
+      "slug": "cold-frame",
+      "category": "grow-cultivation",
+      "title": "Cold Frame",
+      "alt": "Editorial gouache illustration of a wooden cold frame with glass lid.",
+      "path": "images/articles/spot/lib-grow-cold-frame.png",
+      "tags": [
+        "grow",
+        "cold",
+        "frame"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-executive-desk",
+      "slug": "executive-desk",
+      "category": "policy-law",
+      "title": "Executive Desk",
+      "alt": "Editorial gouache illustration of a wooden executive desk.",
+      "path": "images/articles/spot/lib-policy-executive-desk.png",
+      "tags": [
+        "policy",
+        "executive",
+        "desk"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-electron-microscope",
+      "slug": "electron-microscope",
+      "category": "science-lab",
+      "title": "Electron Microscope",
+      "alt": "Editorial gouache illustration of an electron microscope with a tall vertical column above a central sample chamber.",
+      "path": "images/articles/spot/lib-science-electron-microscope.png",
+      "tags": [
+        "science",
+        "electron",
+        "microscope"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-staff-break-room-coffee-urn",
+      "slug": "staff-break-room-coffee-urn",
+      "category": "business-retail",
+      "title": "Staff Break Room Coffee Urn",
+      "alt": "Editorial gouache illustration of a stainless steel coffee urn with a spigot.",
+      "path": "images/articles/spot/lib-business-staff-break-room-coffee-urn.png",
+      "tags": [
+        "business",
+        "staff",
+        "break",
+        "room",
+        "coffee"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-hummus",
+      "slug": "hummus",
+      "category": "munchies-food",
+      "title": "Hummus",
+      "alt": "Editorial gouache illustration of a terracotta bowl of hummus.",
+      "path": "images/articles/spot/lib-munchies-hummus.png",
+      "tags": [
+        "munchies",
+        "hummus"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-clarinet",
+      "slug": "clarinet",
+      "category": "pop-culture-gaming",
+      "title": "Clarinet",
+      "alt": "Editorial gouache illustration of a clarinet.",
+      "path": "images/articles/spot/lib-pop-clarinet.png",
+      "tags": [
+        "pop",
+        "clarinet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-herb-mill",
+      "slug": "herb-mill",
+      "category": "gear-accessories",
+      "title": "Herb Mill",
+      "alt": "Editorial gouache illustration of an herb mill.",
+      "path": "images/articles/spot/lib-gear-herb-mill.png",
+      "tags": [
+        "gear",
+        "herb",
+        "mill"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
