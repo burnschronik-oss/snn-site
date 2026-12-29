@@ -2,7 +2,7 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 417,
+  "libraryCount": 433,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done.",
   "imageLimit": "Batch 3 is in progress; each run is limited to 24 image-generation calls.",
@@ -29,9 +29,12 @@
         "lib-socal-roller-skates",
         "lib-socal-canoe-paddle",
         "lib-socal-surf-wax-comb",
-        "lib-socal-kayak"
+        "lib-socal-kayak",
+        "lib-socal-paddleboard",
+        "lib-socal-sailboat",
+        "lib-socal-fishing-boat"
       ],
-      "doneCount": 21,
+      "doneCount": 24,
       "nextIndex": 20,
       "nextId": "lib-socal-wetsuit-hanging"
     },
@@ -57,11 +60,15 @@
         "lib-grow-cmh-bulb",
         "lib-grow-fluorescent-fixture",
         "lib-grow-light-reflector",
-        "lib-grow-light-hanger"
+        "lib-grow-light-hanger",
+        "lib-grow-light-timer",
+        "lib-grow-smart-plug",
+        "lib-grow-inline-fan",
+        "lib-grow-ducting"
       ],
-      "doneCount": 21,
-      "nextIndex": 22,
-      "nextId": "lib-grow-light-timer"
+      "doneCount": 25,
+      "nextIndex": 26,
+      "nextId": "lib-grow-oscillating-fan"
     },
     "policy-law": {
       "done": [
@@ -170,11 +177,12 @@
         "lib-munchies-olives-bowl",
         "lib-munchies-syrup-bottle",
         "lib-munchies-ketchup-bottle",
-        "lib-munchies-mustard-bottle"
+        "lib-munchies-mustard-bottle",
+        "lib-munchies-hot-sauce-bottle"
       ],
-      "doneCount": 21,
-      "nextIndex": 21,
-      "nextId": "lib-munchies-hot-sauce-bottle"
+      "doneCount": 22,
+      "nextIndex": 22,
+      "nextId": "lib-munchies-pickle-jar"
     },
     "pop-culture-gaming": {
       "done": [
@@ -194,11 +202,15 @@
         "lib-pop-baseball-bat",
         "lib-pop-baseball-glove",
         "lib-pop-tennis-racket",
-        "lib-pop-bowling-ball"
+        "lib-pop-bowling-ball",
+        "lib-pop-bowling-pins",
+        "lib-pop-billiard-balls",
+        "lib-pop-dartboard",
+        "lib-pop-ping-pong-paddle"
       ],
-      "doneCount": 17,
-      "nextIndex": 18,
-      "nextId": "lib-pop-bowling-pins"
+      "doneCount": 21,
+      "nextIndex": 22,
+      "nextId": "lib-pop-scoreboard-blank"
     },
     "gear-accessories": {
       "done": [
@@ -218,22 +230,26 @@
         "lib-gear-glass-pipe-color-changing",
         "lib-gear-glass-pipe-wrap-rake",
         "lib-gear-glass-pipe-frit",
-        "lib-gear-glass-pipe-dichro"
+        "lib-gear-glass-pipe-dichro",
+        "lib-gear-glass-pipe-uv",
+        "lib-gear-glass-pipe-silver-fumed",
+        "lib-gear-glass-pipe-mini",
+        "lib-gear-glass-pipe-long"
       ],
-      "doneCount": 17,
-      "nextIndex": 18,
-      "nextId": "lib-gear-glass-pipe-uv"
+      "doneCount": 21,
+      "nextIndex": 22,
+      "nextId": "lib-gear-glass-pipe-gandalf"
     }
   },
-  "doneTotal": 161,
+  "doneTotal": 177,
   "nextRoundRobin": [
     "lib-socal-wetsuit-hanging",
-    "lib-grow-light-timer",
+    "lib-grow-oscillating-fan",
     "lib-policy-hearing-microphone",
     "lib-science-buchner-flask",
     "lib-business-locker",
-    "lib-munchies-hot-sauce-bottle",
-    "lib-pop-bowling-pins",
-    "lib-gear-glass-pipe-uv"
+    "lib-munchies-pickle-jar",
+    "lib-pop-scoreboard-blank",
+    "lib-gear-glass-pipe-gandalf"
   ]
 }

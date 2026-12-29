@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 417,
+  "count": 433,
   "categories": {
-    "socal-culture": 53,
-    "grow-cultivation": 53,
+    "socal-culture": 56,
+    "grow-cultivation": 57,
     "policy-law": 53,
     "science-lab": 53,
     "business-retail": 54,
-    "munchies-food": 53,
-    "pop-culture-gaming": 49,
-    "gear-accessories": 49
+    "munchies-food": 54,
+    "pop-culture-gaming": 53,
+    "gear-accessories": 53
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -6574,6 +6574,256 @@
         "munchies",
         "mustard",
         "bottle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-hot-sauce-bottle",
+      "slug": "hot-sauce-bottle",
+      "category": "munchies-food",
+      "title": "Hot Sauce Bottle",
+      "alt": "Editorial gouache illustration of a hot sauce bottle with blank label.",
+      "path": "images/articles/spot/lib-munchies-hot-sauce-bottle.png",
+      "tags": [
+        "munchies",
+        "hot",
+        "sauce",
+        "bottle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-bowling-pins",
+      "slug": "bowling-pins",
+      "category": "pop-culture-gaming",
+      "title": "Bowling Pins",
+      "alt": "Editorial gouache illustration of bowling pins.",
+      "path": "images/articles/spot/lib-pop-bowling-pins.png",
+      "tags": [
+        "pop",
+        "bowling",
+        "pins"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-billiard-balls",
+      "slug": "billiard-balls",
+      "category": "pop-culture-gaming",
+      "title": "Billiard Balls",
+      "alt": "Editorial gouache illustration of billiard balls with no numbers.",
+      "path": "images/articles/spot/lib-pop-billiard-balls.png",
+      "tags": [
+        "pop",
+        "billiard",
+        "balls"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-dartboard",
+      "slug": "dartboard",
+      "category": "pop-culture-gaming",
+      "title": "Dartboard",
+      "alt": "Editorial gouache illustration of a dartboard.",
+      "path": "images/articles/spot/lib-pop-dartboard.png",
+      "tags": [
+        "pop",
+        "dartboard"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-ping-pong-paddle",
+      "slug": "ping-pong-paddle",
+      "category": "pop-culture-gaming",
+      "title": "Ping Pong Paddle",
+      "alt": "Editorial gouache illustration of a ping pong paddle.",
+      "path": "images/articles/spot/lib-pop-ping-pong-paddle.png",
+      "tags": [
+        "pop",
+        "ping",
+        "pong",
+        "paddle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-pipe-uv",
+      "slug": "glass-pipe-uv",
+      "category": "gear-accessories",
+      "title": "UV Reactive Glass Pipe",
+      "alt": "Editorial gouache illustration of a UV reactive glass pipe.",
+      "path": "images/articles/spot/lib-gear-glass-pipe-uv.png",
+      "tags": [
+        "gear",
+        "uv",
+        "reactive",
+        "glass",
+        "pipe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-pipe-silver-fumed",
+      "slug": "glass-pipe-silver-fumed",
+      "category": "gear-accessories",
+      "title": "Silver-Fumed Glass Pipe",
+      "alt": "Editorial gouache illustration of a silver-fumed glass pipe.",
+      "path": "images/articles/spot/lib-gear-glass-pipe-silver-fumed.png",
+      "tags": [
+        "gear",
+        "silver",
+        "fumed",
+        "glass",
+        "pipe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-pipe-mini",
+      "slug": "glass-pipe-mini",
+      "category": "gear-accessories",
+      "title": "Mini Glass Pipe",
+      "alt": "Editorial gouache illustration of a mini glass pipe.",
+      "path": "images/articles/spot/lib-gear-glass-pipe-mini.png",
+      "tags": [
+        "gear",
+        "mini",
+        "glass",
+        "pipe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-pipe-long",
+      "slug": "glass-pipe-long",
+      "category": "gear-accessories",
+      "title": "Long Glass Pipe",
+      "alt": "Editorial gouache illustration of a long glass pipe.",
+      "path": "images/articles/spot/lib-gear-glass-pipe-long.png",
+      "tags": [
+        "gear",
+        "long",
+        "glass",
+        "pipe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-light-timer",
+      "slug": "light-timer",
+      "category": "grow-cultivation",
+      "title": "Grow Light Timer",
+      "alt": "Editorial gouache illustration of a mechanical outlet timer with no numbers.",
+      "path": "images/articles/spot/lib-grow-light-timer.png",
+      "tags": [
+        "grow",
+        "light",
+        "timer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-smart-plug",
+      "slug": "smart-plug",
+      "category": "grow-cultivation",
+      "title": "Power Strip",
+      "alt": "Editorial gouache illustration of a heavy-duty power strip.",
+      "path": "images/articles/spot/lib-grow-smart-plug.png",
+      "tags": [
+        "grow",
+        "power",
+        "strip"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-inline-fan",
+      "slug": "inline-fan",
+      "category": "grow-cultivation",
+      "title": "Inline Duct Fan",
+      "alt": "Editorial gouache illustration of an inline duct fan.",
+      "path": "images/articles/spot/lib-grow-inline-fan.png",
+      "tags": [
+        "grow",
+        "inline",
+        "duct",
+        "fan"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-ducting",
+      "slug": "ducting",
+      "category": "grow-cultivation",
+      "title": "Flexible Ducting",
+      "alt": "Editorial gouache illustration of a length of flexible silver ducting.",
+      "path": "images/articles/spot/lib-grow-ducting.png",
+      "tags": [
+        "grow",
+        "flexible",
+        "ducting"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-paddleboard",
+      "slug": "paddleboard",
+      "category": "socal-culture",
+      "title": "Stand-Up Paddleboard",
+      "alt": "Editorial gouache illustration of a stand-up paddleboard with a paddle.",
+      "path": "images/articles/spot/lib-socal-paddleboard.png",
+      "tags": [
+        "socal",
+        "stand",
+        "up",
+        "paddleboard"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-sailboat",
+      "slug": "sailboat",
+      "category": "socal-culture",
+      "title": "Small Sailboat",
+      "alt": "Editorial gouache illustration of a small sailboat with white sails.",
+      "path": "images/articles/spot/lib-socal-sailboat.png",
+      "tags": [
+        "socal",
+        "small",
+        "sailboat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-fishing-boat",
+      "slug": "fishing-boat",
+      "category": "socal-culture",
+      "title": "Harbor Fishing Boat",
+      "alt": "Editorial gouache illustration of a small wooden harbor fishing boat.",
+      "path": "images/articles/spot/lib-socal-fishing-boat.png",
+      "tags": [
+        "socal",
+        "harbor",
+        "fishing",
+        "boat"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
