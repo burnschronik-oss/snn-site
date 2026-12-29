@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 931,
+  "count": 947,
   "categories": {
-    "socal-culture": 117,
-    "grow-cultivation": 116,
-    "policy-law": 117,
-    "science-lab": 117,
-    "business-retail": 115,
-    "munchies-food": 116,
-    "pop-culture-gaming": 117,
-    "gear-accessories": 116
+    "socal-culture": 119,
+    "grow-cultivation": 119,
+    "policy-law": 119,
+    "science-lab": 119,
+    "business-retail": 117,
+    "munchies-food": 118,
+    "pop-culture-gaming": 118,
+    "gear-accessories": 118
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -14456,6 +14456,252 @@
         "socal",
         "hiking",
         "boots"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-strawberry-plant",
+      "slug": "strawberry-plant",
+      "category": "grow-cultivation",
+      "title": "Strawberry Plant",
+      "alt": "Editorial gouache illustration of a strawberry plant.",
+      "path": "images/articles/spot/lib-grow-strawberry-plant.png",
+      "tags": [
+        "grow",
+        "strawberry",
+        "plant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-civic-loving-cup-trophy",
+      "slug": "civic-loving-cup-trophy",
+      "category": "policy-law",
+      "title": "Civic Loving Cup Trophy",
+      "alt": "Editorial gouache illustration of an antique brass two-handled civic loving cup trophy on a wooden base.",
+      "path": "images/articles/spot/lib-policy-civic-loving-cup-trophy.png",
+      "tags": [
+        "policy",
+        "civic",
+        "loving",
+        "cup",
+        "trophy"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-microcentrifuge",
+      "slug": "microcentrifuge",
+      "category": "science-lab",
+      "title": "Microcentrifuge",
+      "alt": "Editorial gouache illustration of a microcentrifuge.",
+      "path": "images/articles/spot/lib-science-microcentrifuge.png",
+      "tags": [
+        "science",
+        "microcentrifuge"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-computer-mouse",
+      "slug": "computer-mouse",
+      "category": "business-retail",
+      "title": "Computer Mouse",
+      "alt": "Editorial gouache illustration of a computer mouse.",
+      "path": "images/articles/spot/lib-business-computer-mouse.png",
+      "tags": [
+        "business",
+        "computer",
+        "mouse"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-shrimp-cocktail",
+      "slug": "shrimp-cocktail",
+      "category": "munchies-food",
+      "title": "Shrimp Cocktail",
+      "alt": "Editorial gouache illustration of shrimp cocktail.",
+      "path": "images/articles/spot/lib-munchies-shrimp-cocktail.png",
+      "tags": [
+        "munchies",
+        "shrimp",
+        "cocktail"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-velvet-smoking-jacket",
+      "slug": "velvet-smoking-jacket",
+      "category": "gear-accessories",
+      "title": "Velvet Smoking Jacket",
+      "alt": "Editorial gouache illustration of a burgundy velvet smoking jacket with dark lapels and a tied waist belt, on a wooden hanger.",
+      "path": "images/articles/spot/lib-gear-velvet-smoking-jacket.png",
+      "tags": [
+        "gear",
+        "velvet",
+        "smoking",
+        "jacket"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-backpack",
+      "slug": "backpack",
+      "category": "socal-culture",
+      "title": "Canvas Hiking Backpack",
+      "alt": "Editorial gouache illustration of a canvas hiking backpack.",
+      "path": "images/articles/spot/lib-socal-backpack.png",
+      "tags": [
+        "socal",
+        "canvas",
+        "hiking",
+        "backpack"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-tool-caddy",
+      "slug": "tool-caddy",
+      "category": "grow-cultivation",
+      "title": "Garden Tool Caddy",
+      "alt": "Editorial gouache illustration of a wooden garden tool caddy holding a hand cultivator and a dibber.",
+      "path": "images/articles/spot/lib-grow-tool-caddy.png",
+      "tags": [
+        "grow",
+        "garden",
+        "tool",
+        "caddy"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-courthouse-coat-rack",
+      "slug": "courthouse-coat-rack",
+      "category": "policy-law",
+      "title": "Courthouse Coat Rack",
+      "alt": "Editorial gouache illustration of a tall turned-wood courthouse coat rack with curved brass hooks.",
+      "path": "images/articles/spot/lib-policy-courthouse-coat-rack.png",
+      "tags": [
+        "policy",
+        "courthouse",
+        "coat",
+        "rack"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-magnifier-stand",
+      "slug": "magnifier-stand",
+      "category": "science-lab",
+      "title": "Magnifier Stand",
+      "alt": "Editorial gouache illustration of a magnifier on a stand.",
+      "path": "images/articles/spot/lib-science-magnifier-stand.png",
+      "tags": [
+        "science",
+        "magnifier",
+        "stand"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-router",
+      "slug": "router",
+      "category": "business-retail",
+      "title": "Wireless Router",
+      "alt": "Editorial gouache illustration of a wireless router.",
+      "path": "images/articles/spot/lib-business-router.png",
+      "tags": [
+        "business",
+        "wireless",
+        "router"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-oysters",
+      "slug": "oysters",
+      "category": "munchies-food",
+      "title": "Oysters",
+      "alt": "Editorial gouache illustration of oysters.",
+      "path": "images/articles/spot/lib-munchies-oysters.png",
+      "tags": [
+        "munchies",
+        "oysters"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-backgammon",
+      "slug": "backgammon",
+      "category": "pop-culture-gaming",
+      "title": "Backgammon Board",
+      "alt": "Editorial gouache illustration of a backgammon board.",
+      "path": "images/articles/spot/lib-pop-backgammon.png",
+      "tags": [
+        "pop",
+        "backgammon",
+        "board"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-ceramic-aroma-oil-warmer",
+      "slug": "ceramic-aroma-oil-warmer",
+      "category": "gear-accessories",
+      "title": "Ceramic Aroma Oil Warmer",
+      "alt": "Editorial gouache illustration of a bulbous mustard-yellow ceramic aroma oil warmer with a shallow dish on top and an arched opening containing a lit tealight.",
+      "path": "images/articles/spot/lib-gear-ceramic-aroma-oil-warmer.png",
+      "tags": [
+        "gear",
+        "ceramic",
+        "aroma",
+        "oil",
+        "warmer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-canteen",
+      "slug": "canteen",
+      "category": "socal-culture",
+      "title": "Metal Canteen",
+      "alt": "Editorial gouache illustration of a metal canteen with a canvas strap.",
+      "path": "images/articles/spot/lib-socal-canteen.png",
+      "tags": [
+        "socal",
+        "metal",
+        "canteen"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-bulb-planter",
+      "slug": "bulb-planter",
+      "category": "grow-cultivation",
+      "title": "Bulb Planter",
+      "alt": "Editorial gouache illustration of a bulb planter.",
+      "path": "images/articles/spot/lib-grow-bulb-planter.png",
+      "tags": [
+        "grow",
+        "bulb",
+        "planter"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
