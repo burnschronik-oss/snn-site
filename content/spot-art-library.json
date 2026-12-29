@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 947,
+  "count": 960,
   "categories": {
-    "socal-culture": 119,
+    "socal-culture": 120,
     "grow-cultivation": 119,
-    "policy-law": 119,
-    "science-lab": 119,
-    "business-retail": 117,
-    "munchies-food": 118,
-    "pop-culture-gaming": 118,
-    "gear-accessories": 118
+    "policy-law": 121,
+    "science-lab": 121,
+    "business-retail": 119,
+    "munchies-food": 120,
+    "pop-culture-gaming": 120,
+    "gear-accessories": 120
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -14702,6 +14702,202 @@
         "grow",
         "bulb",
         "planter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-quill-inkwell",
+      "slug": "quill-inkwell",
+      "category": "policy-law",
+      "title": "Quill and Inkwell",
+      "alt": "Editorial gouache illustration of a feather quill in an inkwell.",
+      "path": "images/articles/spot/lib-policy-quill-inkwell.png",
+      "tags": [
+        "policy",
+        "quill",
+        "inkwell"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-tweezers",
+      "slug": "tweezers",
+      "category": "science-lab",
+      "title": "Laboratory Tweezers",
+      "alt": "Editorial gouache illustration of laboratory tweezers.",
+      "path": "images/articles/spot/lib-science-tweezers.png",
+      "tags": [
+        "science",
+        "laboratory",
+        "tweezers"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-bank-vault-door",
+      "slug": "bank-vault-door",
+      "category": "business-retail",
+      "title": "Bank Vault Door",
+      "alt": "Editorial gouache illustration of a round steel bank vault door with a locking wheel.",
+      "path": "images/articles/spot/lib-business-bank-vault-door.png",
+      "tags": [
+        "business",
+        "bank",
+        "vault",
+        "door"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-tiramisu",
+      "slug": "tiramisu",
+      "category": "munchies-food",
+      "title": "Tiramisu",
+      "alt": "Editorial gouache illustration of tiramisu.",
+      "path": "images/articles/spot/lib-munchies-tiramisu.png",
+      "tags": [
+        "munchies",
+        "tiramisu"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-kaleidoscope",
+      "slug": "kaleidoscope",
+      "category": "pop-culture-gaming",
+      "title": "Kaleidoscope",
+      "alt": "Editorial gouache illustration of a kaleidoscope.",
+      "path": "images/articles/spot/lib-pop-kaleidoscope.png",
+      "tags": [
+        "pop",
+        "kaleidoscope"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-leather-lounge-slippers",
+      "slug": "leather-lounge-slippers",
+      "category": "gear-accessories",
+      "title": "Leather Lounge Slippers",
+      "alt": "Editorial gouache illustration of a pair of deep brown leather closed-toe lounge slippers with dark green velvet uppers.",
+      "path": "images/articles/spot/lib-gear-leather-lounge-slippers.png",
+      "tags": [
+        "gear",
+        "leather",
+        "lounge",
+        "slippers"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-lantern-camping",
+      "slug": "lantern-camping",
+      "category": "socal-culture",
+      "title": "Camping Lantern",
+      "alt": "Editorial gouache illustration of a vintage camping lantern.",
+      "path": "images/articles/spot/lib-socal-lantern-camping.png",
+      "tags": [
+        "socal",
+        "camping",
+        "lantern"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-post-office-box",
+      "slug": "post-office-box",
+      "category": "policy-law",
+      "title": "Post Office Box Bank",
+      "alt": "Editorial gouache illustration of a bank of antique brass post office boxes with small glass windows.",
+      "path": "images/articles/spot/lib-policy-post-office-box.png",
+      "tags": [
+        "policy",
+        "post",
+        "office",
+        "box"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-leaf-cross-section",
+      "slug": "leaf-cross-section",
+      "category": "science-lab",
+      "title": "Leaf Cross Section",
+      "alt": "Editorial gouache illustration of a three-dimensional cutaway model of a section of a leaf.",
+      "path": "images/articles/spot/lib-science-leaf-cross-section.png",
+      "tags": [
+        "science",
+        "leaf",
+        "cross",
+        "section"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-webcam",
+      "slug": "webcam",
+      "category": "business-retail",
+      "title": "Webcam",
+      "alt": "Editorial gouache illustration of a webcam.",
+      "path": "images/articles/spot/lib-business-webcam.png",
+      "tags": [
+        "business",
+        "webcam"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-banana-split",
+      "slug": "banana-split",
+      "category": "munchies-food",
+      "title": "Banana Split",
+      "alt": "Editorial gouache illustration of a banana split.",
+      "path": "images/articles/spot/lib-munchies-banana-split.png",
+      "tags": [
+        "munchies",
+        "banana",
+        "split"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-bookshelf",
+      "slug": "bookshelf",
+      "category": "pop-culture-gaming",
+      "title": "Bookshelf",
+      "alt": "Editorial gouache illustration of a bookshelf.",
+      "path": "images/articles/spot/lib-pop-bookshelf.png",
+      "tags": [
+        "pop",
+        "bookshelf"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-walnut-valet-stand",
+      "slug": "walnut-valet-stand",
+      "category": "gear-accessories",
+      "title": "Walnut Valet Stand",
+      "alt": "Editorial gouache illustration of a freestanding walnut clothing valet stand with a curved shoulder hanger on top, a small accessory tray and a horizontal lower bar.",
+      "path": "images/articles/spot/lib-gear-walnut-valet-stand.png",
+      "tags": [
+        "gear",
+        "walnut",
+        "valet",
+        "stand"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
