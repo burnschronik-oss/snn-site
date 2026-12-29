@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1932,
+  "count": 1948,
   "categories": {
-    "socal-culture": 242,
-    "grow-cultivation": 242,
-    "policy-law": 242,
-    "science-lab": 242,
-    "business-retail": 242,
-    "munchies-food": 242,
-    "pop-culture-gaming": 240,
-    "gear-accessories": 240
+    "socal-culture": 244,
+    "grow-cultivation": 244,
+    "policy-law": 244,
+    "science-lab": 244,
+    "business-retail": 244,
+    "munchies-food": 244,
+    "pop-culture-gaming": 242,
+    "gear-accessories": 242
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -29683,6 +29683,247 @@
         "public",
         "school",
         "desk"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-outboard-motor",
+      "slug": "outboard-motor",
+      "category": "socal-culture",
+      "title": "Outboard Boat Motor",
+      "alt": "Editorial gouache illustration of a dark forest green outboard boat motor with a rounded engine cowling and a brass propeller.",
+      "path": "images/articles/spot/lib-socal-outboard-motor.png",
+      "tags": [
+        "socal",
+        "outboard",
+        "motor"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-tobacco-plant",
+      "slug": "tobacco-plant",
+      "category": "grow-cultivation",
+      "title": "Tobacco Plant",
+      "alt": "Editorial gouache illustration of a short tobacco plant with broad overlapping dark green leaves and small pale pink flowers on a compact soil base.",
+      "path": "images/articles/spot/lib-grow-tobacco-plant.png",
+      "tags": [
+        "grow",
+        "tobacco",
+        "plant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-snowmobile",
+      "slug": "snowmobile",
+      "category": "pop-culture-gaming",
+      "title": "Snowmobile",
+      "alt": "Editorial gouache illustration of an unmarked dark red snowmobile with front skis and a thick rear track.",
+      "path": "images/articles/spot/lib-pop-snowmobile.png",
+      "tags": [
+        "pop",
+        "snowmobile"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-laboratory-mouse",
+      "slug": "laboratory-mouse",
+      "category": "science-lab",
+      "title": "Laboratory Mouse",
+      "alt": "Editorial gouache illustration of a gray laboratory mouse standing on all fours with rounded ears and a short curved tail.",
+      "path": "images/articles/spot/lib-science-laboratory-mouse.png",
+      "tags": [
+        "science",
+        "laboratory",
+        "mouse"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-military-tank",
+      "slug": "military-tank",
+      "category": "policy-law",
+      "title": "Armored Military Tank",
+      "alt": "Editorial gouache illustration of an unmarked olive green armored military tank with a short turret and thick continuous tracks.",
+      "path": "images/articles/spot/lib-policy-military-tank.png",
+      "tags": [
+        "policy",
+        "military",
+        "tank"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-commercial-smoker",
+      "slug": "commercial-smoker",
+      "category": "business-retail",
+      "title": "Commercial Barbecue Smoker",
+      "alt": "Editorial gouache illustration of a large horizontal black steel barbecue smoker with a side firebox and a closed rounded cooking chamber.",
+      "path": "images/articles/spot/lib-business-commercial-smoker.png",
+      "tags": [
+        "business",
+        "commercial",
+        "smoker"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-chocolate-covered-strawberries",
+      "slug": "chocolate-covered-strawberries",
+      "category": "munchies-food",
+      "title": "Chocolate Covered Strawberries",
+      "alt": "Editorial gouache illustration of three ripe strawberries half dipped in dark chocolate with solid green leafy tops.",
+      "path": "images/articles/spot/lib-munchies-chocolate-covered-strawberries.png",
+      "tags": [
+        "munchies",
+        "chocolate",
+        "covered",
+        "strawberries"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-hot-water-bottle",
+      "slug": "hot-water-bottle",
+      "category": "gear-accessories",
+      "title": "Rubber Hot Water Bottle",
+      "alt": "Editorial gouache illustration of a thick rust red rubber hot water bottle with ridged sides and a dark round stopper.",
+      "path": "images/articles/spot/lib-gear-hot-water-bottle.png",
+      "tags": [
+        "gear",
+        "hot",
+        "water",
+        "bottle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-garden-hedgehog",
+      "slug": "garden-hedgehog",
+      "category": "grow-cultivation",
+      "title": "Garden Hedgehog",
+      "alt": "Editorial gouache illustration of a small brown garden hedgehog with thick rounded spines standing on a compact patch of earth.",
+      "path": "images/articles/spot/lib-grow-garden-hedgehog.png",
+      "tags": [
+        "grow",
+        "garden",
+        "hedgehog"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-raccoon",
+      "slug": "raccoon",
+      "category": "socal-culture",
+      "title": "California Raccoon",
+      "alt": "Editorial gouache illustration of a gray and brown adult raccoon sitting upright with a dark masked face and a thick ringed tail.",
+      "path": "images/articles/spot/lib-socal-raccoon.png",
+      "tags": [
+        "socal",
+        "raccoon"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-referee-whistle",
+      "slug": "referee-whistle",
+      "category": "pop-culture-gaming",
+      "title": "Referee Whistle",
+      "alt": "Editorial gouache illustration of a brass referee whistle with a short thick dark green cord looped beside it.",
+      "path": "images/articles/spot/lib-pop-referee-whistle.png",
+      "tags": [
+        "pop",
+        "referee",
+        "whistle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-fossilized-crab",
+      "slug": "fossilized-crab",
+      "category": "science-lab",
+      "title": "Fossilized Crab",
+      "alt": "Editorial gouache illustration of a fossilized crab embedded in a thick brown stone slab.",
+      "path": "images/articles/spot/lib-science-fossilized-crab.png",
+      "tags": [
+        "science",
+        "fossilized",
+        "crab"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-memorial-cannon",
+      "slug": "memorial-cannon",
+      "category": "policy-law",
+      "title": "Historic Memorial Cannon",
+      "alt": "Editorial gouache illustration of an antique bronze cannon mounted on a low solid wooden carriage with thick wooden wheels.",
+      "path": "images/articles/spot/lib-policy-memorial-cannon.png",
+      "tags": [
+        "policy",
+        "memorial",
+        "cannon"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-money-counter",
+      "slug": "money-counter",
+      "category": "business-retail",
+      "title": "Banknote Counting Machine",
+      "alt": "Editorial gouache illustration of a compact dark gray banknote counting machine with a neat stack of plain green banknotes in its trays.",
+      "path": "images/articles/spot/lib-business-money-counter.png",
+      "tags": [
+        "business",
+        "money",
+        "counter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-spinach-artichoke-dip",
+      "slug": "spinach-artichoke-dip",
+      "category": "munchies-food",
+      "title": "Spinach Artichoke Dip",
+      "alt": "Editorial gouache illustration of a small brown ceramic crock of baked spinach and artichoke dip with browned cheese on top.",
+      "path": "images/articles/spot/lib-munchies-spinach-artichoke-dip.png",
+      "tags": [
+        "munchies",
+        "spinach",
+        "artichoke",
+        "dip"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-sleeping-mask",
+      "slug": "sleeping-mask",
+      "category": "gear-accessories",
+      "title": "Velvet Sleeping Mask",
+      "alt": "Editorial gouache illustration of a thick forest green velvet sleeping mask with a broad soft elastic band.",
+      "path": "images/articles/spot/lib-gear-sleeping-mask.png",
+      "tags": [
+        "gear",
+        "sleeping",
+        "mask"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
