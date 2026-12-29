@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1007,
+  "libraryCount": 1022,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch9Deferred for continuing after batch 9.",
-  "imageLimit": "Batch 9 in progress after 12 image-generation calls; added 47 pieces so far. Generate without reference images.",
+  "imageLimit": "Batch 9 in progress after 16 image-generation calls; added 62 pieces so far. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -102,9 +102,11 @@
         "lib-socal-camp-stove",
         "lib-socal-thermos",
         "lib-socal-pocket-knife",
-        "lib-socal-crab-trap"
+        "lib-socal-crab-trap",
+        "lib-socal-diving-mask",
+        "lib-socal-swim-fins"
       ],
-      "doneCount": 94,
+      "doneCount": 96,
       "nextIndex": 49,
       "nextId": "lib-socal-fire-pit-chairs"
     },
@@ -202,9 +204,11 @@
         "lib-grow-tool-belt",
         "lib-grow-garden-cart",
         "lib-grow-nasturtium",
-        "lib-grow-basil-plant"
+        "lib-grow-basil-plant",
+        "lib-grow-pepper-plant",
+        "lib-grow-bean-vine"
       ],
-      "doneCount": 93,
+      "doneCount": 95,
       "nextIndex": 43,
       "nextId": "lib-grow-ceramic-planter"
     },
@@ -304,9 +308,11 @@
         "lib-policy-barricade",
         "lib-policy-cast-iron-hitching-post",
         "lib-policy-courtroom-bar-rail",
-        "lib-policy-safe-deposit-box"
+        "lib-policy-safe-deposit-box",
+        "lib-policy-deadbolt",
+        "lib-policy-evidence-drying-cabinet"
       ],
-      "doneCount": 95,
+      "doneCount": 97,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -405,9 +411,11 @@
         "lib-science-hot-plate",
         "lib-science-lab-mask",
         "lib-science-schlenk-line",
-        "lib-science-ring-stand"
+        "lib-science-ring-stand",
+        "lib-science-scalpel",
+        "lib-science-pollen-grain"
       ],
-      "doneCount": 94,
+      "doneCount": 96,
       "nextIndex": 42,
       "nextId": "lib-science-hplc-vial"
     },
@@ -505,9 +513,11 @@
         "lib-business-waiting-chair",
         "lib-business-storefront-door",
         "lib-business-staff-locker-key-cabinet",
-        "lib-business-leather-contract-portfolio"
+        "lib-business-leather-contract-portfolio",
+        "lib-business-conference-coffee-carafe-and-cups",
+        "lib-business-fax-machine"
       ],
-      "doneCount": 93,
+      "doneCount": 95,
       "nextIndex": 44,
       "nextId": "lib-business-retail-tag-attacher"
     },
@@ -606,9 +616,11 @@
         "lib-munchies-french-toast",
         "lib-munchies-bear-claw",
         "lib-munchies-pho-bowl",
-        "lib-munchies-curry-bowl"
+        "lib-munchies-curry-bowl",
+        "lib-munchies-gnocchi",
+        "lib-munchies-chili-bowl"
       ],
-      "doneCount": 94,
+      "doneCount": 96,
       "nextIndex": 42,
       "nextId": "lib-munchies-chicken-tenders"
     },
@@ -707,9 +719,10 @@
         "lib-pop-karaoke-machine",
         "lib-pop-ferris-wheel-pop",
         "lib-pop-softbox-light",
-        "lib-pop-gaming-chair"
+        "lib-pop-gaming-chair",
+        "lib-pop-snare-drum"
       ],
-      "doneCount": 94,
+      "doneCount": 95,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -808,14 +821,16 @@
         "lib-gear-brass-tea-trolley",
         "lib-gear-hanging-egg-chair",
         "lib-gear-antique-travel-trunk",
-        "lib-gear-fireplace-tool-set"
+        "lib-gear-fireplace-tool-set",
+        "lib-gear-blanket-ladder",
+        "lib-gear-ceramic-reed-diffuser"
       ],
-      "doneCount": 94,
+      "doneCount": 96,
       "nextIndex": 38,
       "nextId": "lib-gear-dab-rig-color"
     }
   },
-  "doneTotal": 751,
+  "doneTotal": 766,
   "nextRoundRobin": [
     "lib-socal-fire-pit-chairs",
     "lib-grow-ceramic-planter",
@@ -1328,6 +1343,10 @@
       {
         "id": "lib-science-uv-lamp",
         "reason": "Stray purple glow beneath the lamp; cleanup damaged the lamp and the piece was excluded"
+      },
+      {
+        "id": "lib-pop-bass-guitar",
+        "reason": "Sunburst bass guitar is too similar to the existing sunburst electric guitar"
       }
     ],
     "note": "Selected subjects start from the batch 8 suggestions, with earlier pending subjects used for categories near the end of their lists. Twelve near-duplicate gear variants were replaced with distinct objects, and the bocce-ball subject was renamed to match its description. Earlier pending subjects remain in the subject list."

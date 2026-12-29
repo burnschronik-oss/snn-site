@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1007,
+  "count": 1022,
   "categories": {
-    "socal-culture": 126,
-    "grow-cultivation": 125,
-    "policy-law": 127,
-    "science-lab": 126,
-    "business-retail": 125,
-    "munchies-food": 126,
-    "pop-culture-gaming": 126,
-    "gear-accessories": 126
+    "socal-culture": 128,
+    "grow-cultivation": 127,
+    "policy-law": 129,
+    "science-lab": 128,
+    "business-retail": 127,
+    "munchies-food": 128,
+    "pop-culture-gaming": 127,
+    "gear-accessories": 128
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -15626,6 +15626,234 @@
         "safe",
         "deposit",
         "box"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-pepper-plant",
+      "slug": "pepper-plant",
+      "category": "grow-cultivation",
+      "title": "Pepper Plant",
+      "alt": "Editorial gouache illustration of a potted pepper plant.",
+      "path": "images/articles/spot/lib-grow-pepper-plant.png",
+      "tags": [
+        "grow",
+        "pepper",
+        "plant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-conference-coffee-carafe-and-cups",
+      "slug": "conference-coffee-carafe-and-cups",
+      "category": "business-retail",
+      "title": "Conference Coffee Carafe and Cups",
+      "alt": "Editorial gouache illustration of a glass coffee carafe beside two cups on a wooden tray.",
+      "path": "images/articles/spot/lib-business-conference-coffee-carafe-and-cups.png",
+      "tags": [
+        "business",
+        "conference",
+        "coffee",
+        "carafe",
+        "cups"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-diving-mask",
+      "slug": "diving-mask",
+      "category": "socal-culture",
+      "title": "Diving Mask and Snorkel",
+      "alt": "Editorial gouache illustration of a diving mask with a snorkel.",
+      "path": "images/articles/spot/lib-socal-diving-mask.png",
+      "tags": [
+        "socal",
+        "diving",
+        "mask",
+        "snorkel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-gnocchi",
+      "slug": "gnocchi",
+      "category": "munchies-food",
+      "title": "Gnocchi",
+      "alt": "Editorial gouache illustration of gnocchi.",
+      "path": "images/articles/spot/lib-munchies-gnocchi.png",
+      "tags": [
+        "munchies",
+        "gnocchi"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-blanket-ladder",
+      "slug": "blanket-ladder",
+      "category": "gear-accessories",
+      "title": "Blanket Ladder",
+      "alt": "Editorial gouache illustration of a leaning wooden blanket ladder with five rungs, with a chunky burnt-orange knitted blanket draped over one rung.",
+      "path": "images/articles/spot/lib-gear-blanket-ladder.png",
+      "tags": [
+        "gear",
+        "blanket",
+        "ladder"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-deadbolt",
+      "slug": "deadbolt",
+      "category": "policy-law",
+      "title": "Door Deadbolt",
+      "alt": "Editorial gouache illustration of a door deadbolt lock.",
+      "path": "images/articles/spot/lib-policy-deadbolt.png",
+      "tags": [
+        "policy",
+        "door",
+        "deadbolt"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-scalpel",
+      "slug": "scalpel",
+      "category": "science-lab",
+      "title": "Scalpel",
+      "alt": "Editorial gouache illustration of a scalpel.",
+      "path": "images/articles/spot/lib-science-scalpel.png",
+      "tags": [
+        "science",
+        "scalpel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-bean-vine",
+      "slug": "bean-vine",
+      "category": "grow-cultivation",
+      "title": "Bean Vine",
+      "alt": "Editorial gouache illustration of a bean vine on a pole.",
+      "path": "images/articles/spot/lib-grow-bean-vine.png",
+      "tags": [
+        "grow",
+        "bean",
+        "vine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-fax-machine",
+      "slug": "fax-machine",
+      "category": "business-retail",
+      "title": "Fax Machine",
+      "alt": "Editorial gouache illustration of a fax machine.",
+      "path": "images/articles/spot/lib-business-fax-machine.png",
+      "tags": [
+        "business",
+        "fax",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-swim-fins",
+      "slug": "swim-fins",
+      "category": "socal-culture",
+      "title": "Swim Fins",
+      "alt": "Editorial gouache illustration of a pair of swim fins.",
+      "path": "images/articles/spot/lib-socal-swim-fins.png",
+      "tags": [
+        "socal",
+        "swim",
+        "fins"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-chili-bowl",
+      "slug": "chili-bowl",
+      "category": "munchies-food",
+      "title": "Bowl of Chili",
+      "alt": "Editorial gouache illustration of a bowl of chili.",
+      "path": "images/articles/spot/lib-munchies-chili-bowl.png",
+      "tags": [
+        "munchies",
+        "bowl",
+        "chili"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-snare-drum",
+      "slug": "snare-drum",
+      "category": "pop-culture-gaming",
+      "title": "Snare Drum",
+      "alt": "Editorial gouache illustration of a snare drum.",
+      "path": "images/articles/spot/lib-pop-snare-drum.png",
+      "tags": [
+        "pop",
+        "snare",
+        "drum"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-ceramic-reed-diffuser",
+      "slug": "ceramic-reed-diffuser",
+      "category": "gear-accessories",
+      "title": "Ceramic Reed Diffuser",
+      "alt": "Editorial gouache illustration of a squat ribbed terracotta ceramic reed diffuser bottle with several slender brown rattan reeds fanning upward.",
+      "path": "images/articles/spot/lib-gear-ceramic-reed-diffuser.png",
+      "tags": [
+        "gear",
+        "ceramic",
+        "reed",
+        "diffuser"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-evidence-drying-cabinet",
+      "slug": "evidence-drying-cabinet",
+      "category": "policy-law",
+      "title": "Evidence Drying Cabinet",
+      "alt": "Editorial gouache illustration of a tall steel evidence drying cabinet with vent slots, blank front.",
+      "path": "images/articles/spot/lib-policy-evidence-drying-cabinet.png",
+      "tags": [
+        "policy",
+        "evidence",
+        "drying",
+        "cabinet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-pollen-grain",
+      "slug": "pollen-grain",
+      "category": "science-lab",
+      "title": "Pollen Grain Model",
+      "alt": "Editorial gouache illustration of a magnified three-dimensional model of a pollen grain.",
+      "path": "images/articles/spot/lib-science-pollen-grain.png",
+      "tags": [
+        "science",
+        "pollen",
+        "grain"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
