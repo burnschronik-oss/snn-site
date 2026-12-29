@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1383,
+  "count": 1399,
   "categories": {
-    "socal-culture": 173,
-    "grow-cultivation": 173,
-    "policy-law": 173,
-    "science-lab": 173,
-    "business-retail": 173,
-    "munchies-food": 173,
-    "pop-culture-gaming": 173,
-    "gear-accessories": 172
+    "socal-culture": 175,
+    "grow-cultivation": 175,
+    "policy-law": 175,
+    "science-lab": 175,
+    "business-retail": 175,
+    "munchies-food": 175,
+    "pop-culture-gaming": 175,
+    "gear-accessories": 174
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -21343,6 +21343,248 @@
         "gear",
         "ornamental",
         "birdcage"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-snow-skis",
+      "slug": "snow-skis",
+      "category": "pop-culture-gaming",
+      "title": "Snow Skis",
+      "alt": "Editorial gouache illustration of a pair of vintage wooden snow skis standing slightly angled together, with curved upward tips, brown leather bindings and two wooden ski poles beside them.",
+      "path": "images/articles/spot/lib-pop-snow-skis.png",
+      "tags": [
+        "pop",
+        "snow",
+        "skis"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-basalt-columns",
+      "slug": "basalt-columns",
+      "category": "science-lab",
+      "title": "Basalt Columns",
+      "alt": "Editorial gouache illustration of a cluster of dark gray-brown hexagonal basalt columns of varying heights with flat tops on a rocky base.",
+      "path": "images/articles/spot/lib-science-basalt-columns.png",
+      "tags": [
+        "science",
+        "basalt",
+        "columns"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-drill-press",
+      "slug": "drill-press",
+      "category": "business-retail",
+      "title": "Workshop Drill Press",
+      "alt": "Editorial gouache illustration of a vintage workshop drill press with a forest green motor head, three feed handles, a vertical steel column, an adjustable worktable and a heavy square base.",
+      "path": "images/articles/spot/lib-business-drill-press.png",
+      "tags": [
+        "business",
+        "drill",
+        "press"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-manta-ray",
+      "slug": "manta-ray",
+      "category": "socal-culture",
+      "title": "Manta Ray",
+      "alt": "Editorial gouache illustration of a realistic manta ray with broad dark brown upper wings, cream underside edges, two curled head fins and a long slender tail.",
+      "path": "images/articles/spot/lib-socal-manta-ray.png",
+      "tags": [
+        "socal",
+        "manta",
+        "ray"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-transmission-tower",
+      "slug": "transmission-tower",
+      "category": "policy-law",
+      "title": "Electricity Transmission Tower",
+      "alt": "Editorial gouache illustration of a tall steel lattice electricity transmission tower with wide crossarms and hanging dark ceramic insulators.",
+      "path": "images/articles/spot/lib-policy-transmission-tower.png",
+      "tags": [
+        "policy",
+        "transmission",
+        "tower"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-topiary-spiral",
+      "slug": "topiary-spiral",
+      "category": "grow-cultivation",
+      "title": "Spiral Topiary",
+      "alt": "Editorial gouache illustration of a neatly clipped evergreen topiary shrub shaped into a rising spiral, planted in a square dark brown wooden planter.",
+      "path": "images/articles/spot/lib-grow-topiary-spiral.png",
+      "tags": [
+        "grow",
+        "topiary",
+        "spiral"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-caramel-flan",
+      "slug": "caramel-flan",
+      "category": "munchies-food",
+      "title": "Caramel Flan",
+      "alt": "Editorial gouache illustration of a molded golden caramel flan with dark amber caramel sauce pooling around its base on a small dark brown ceramic plate.",
+      "path": "images/articles/spot/lib-munchies-caramel-flan.png",
+      "tags": [
+        "munchies",
+        "caramel",
+        "flan"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-turkish-coffee-pot",
+      "slug": "turkish-coffee-pot",
+      "category": "gear-accessories",
+      "title": "Turkish Coffee Pot",
+      "alt": "Editorial gouache illustration of a hammered copper Turkish coffee pot with a wide rounded base, a narrower neck, a small pouring lip and a long dark wooden handle.",
+      "path": "images/articles/spot/lib-gear-turkish-coffee-pot.png",
+      "tags": [
+        "gear",
+        "turkish",
+        "coffee",
+        "pot"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-cricket-wicket",
+      "slug": "cricket-wicket",
+      "category": "pop-culture-gaming",
+      "title": "Cricket Bat and Wickets",
+      "alt": "Editorial gouache illustration of a wooden cricket bat leaning against a set of three upright wooden cricket stumps with two small bails on top, beside a dark red leather cricket ball.",
+      "path": "images/articles/spot/lib-pop-cricket-wicket.png",
+      "tags": [
+        "pop",
+        "cricket",
+        "wicket"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-mars-rover",
+      "slug": "mars-rover",
+      "category": "science-lab",
+      "title": "Mars Rover",
+      "alt": "Editorial gouache illustration of a six-wheeled planetary exploration rover with a boxy brass and olive body, dark solar panels and a tall camera mast.",
+      "path": "images/articles/spot/lib-science-mars-rover.png",
+      "tags": [
+        "science",
+        "mars",
+        "rover"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-hotel-luggage-cart",
+      "slug": "hotel-luggage-cart",
+      "category": "business-retail",
+      "title": "Hotel Luggage Cart",
+      "alt": "Editorial gouache illustration of a brass hotel luggage cart with an arched top frame, a burgundy carpeted platform and four small wheels.",
+      "path": "images/articles/spot/lib-business-hotel-luggage-cart.png",
+      "tags": [
+        "business",
+        "hotel",
+        "luggage",
+        "cart"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-beach-shower",
+      "slug": "beach-shower",
+      "category": "socal-culture",
+      "title": "Outdoor Beach Shower",
+      "alt": "Editorial gouache illustration of a freestanding outdoor beach shower with a panel of tall weathered wooden planks, a curved copper pipe and a wide shower head above a slatted wooden floor.",
+      "path": "images/articles/spot/lib-socal-beach-shower.png",
+      "tags": [
+        "socal",
+        "beach",
+        "shower"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-subway-entrance",
+      "slug": "subway-entrance",
+      "category": "policy-law",
+      "title": "Subway Entrance",
+      "alt": "Editorial gouache illustration of an old public subway entrance with stairs descending into darkness, enclosed by curved dark green wrought iron railings and two amber globe lamps.",
+      "path": "images/articles/spot/lib-policy-subway-entrance.png",
+      "tags": [
+        "policy",
+        "subway",
+        "entrance"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-chicken-coop",
+      "slug": "chicken-coop",
+      "category": "grow-cultivation",
+      "title": "Wooden Chicken Coop",
+      "alt": "Editorial gouache illustration of a small raised wooden chicken coop with olive green siding, a sloped shingle roof, a nesting box on the side and a slatted ramp leading to a small doorway.",
+      "path": "images/articles/spot/lib-grow-chicken-coop.png",
+      "tags": [
+        "grow",
+        "chicken",
+        "coop"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-challah-bread",
+      "slug": "challah-bread",
+      "category": "munchies-food",
+      "title": "Challah Bread",
+      "alt": "Editorial gouache illustration of a whole braided loaf of challah bread with a glossy golden brown crust and a dusting of toasted sesame seeds.",
+      "path": "images/articles/spot/lib-munchies-challah-bread.png",
+      "tags": [
+        "munchies",
+        "challah",
+        "bread"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-waiter-corkscrew",
+      "slug": "waiter-corkscrew",
+      "category": "gear-accessories",
+      "title": "Waiter Corkscrew",
+      "alt": "Editorial gouache illustration of an unfolded corkscrew with a polished walnut handle, a dark steel spiral worm and a small hinged metal lever.",
+      "path": "images/articles/spot/lib-gear-waiter-corkscrew.png",
+      "tags": [
+        "gear",
+        "waiter",
+        "corkscrew"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
