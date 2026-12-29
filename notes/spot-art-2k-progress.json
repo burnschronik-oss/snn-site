@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1948,
+  "libraryCount": 1964,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch19Deferred for continuing after batch 19.",
-  "imageLimit": "Batch 19 in progress after 20 image-generation calls and added 64 pieces, library now 1948. Generate without reference images.",
+  "imageLimit": "Batch 19 in progress after 24 image-generation calls and added 80 pieces, library now 1964. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -220,9 +220,10 @@
         "lib-socal-wooden-station-wagon",
         "lib-socal-lifeguard-rescue-buoy",
         "lib-socal-outboard-motor",
-        "lib-socal-raccoon"
+        "lib-socal-raccoon",
+        "lib-socal-horno-oven"
       ],
-      "doneCount": 212,
+      "doneCount": 213,
       "nextIndex": 181,
       "nextId": "lib-socal-mariachi-sombrero"
     },
@@ -439,11 +440,13 @@
         "lib-grow-chainsaw",
         "lib-grow-milk-can",
         "lib-grow-tobacco-plant",
-        "lib-grow-garden-hedgehog"
+        "lib-grow-garden-hedgehog",
+        "lib-grow-harvested-cauliflower",
+        "lib-grow-farm-ox"
       ],
-      "doneCount": 212,
-      "nextIndex": 121,
-      "nextId": "lib-grow-harvested-cauliflower"
+      "doneCount": 214,
+      "nextIndex": 135,
+      "nextId": "lib-grow-cicada"
     },
     "policy-law": {
       "done": [
@@ -658,11 +661,13 @@
         "lib-policy-portable-toilet",
         "lib-policy-public-school-desk",
         "lib-policy-military-tank",
-        "lib-policy-memorial-cannon"
+        "lib-policy-memorial-cannon",
+        "lib-policy-gas-storage-tank",
+        "lib-policy-riot-helmet"
       ],
-      "doneCount": 212,
-      "nextIndex": 96,
-      "nextId": "lib-policy-gas-storage-tank"
+      "doneCount": 214,
+      "nextIndex": 98,
+      "nextId": "lib-policy-prison-stocks"
     },
     "science-lab": {
       "done": [
@@ -877,11 +882,13 @@
         "lib-science-desert-rose-crystal",
         "lib-science-space-capsule",
         "lib-science-laboratory-mouse",
-        "lib-science-fossilized-crab"
+        "lib-science-fossilized-crab",
+        "lib-science-raw-turquoise",
+        "lib-science-anatomical-pelvis-model"
       ],
-      "doneCount": 212,
-      "nextIndex": 184,
-      "nextId": "lib-science-raw-turquoise"
+      "doneCount": 214,
+      "nextIndex": 186,
+      "nextId": "lib-science-centrifugal-governor"
     },
     "business-retail": {
       "done": [
@@ -1096,11 +1103,13 @@
         "lib-business-cotton-candy-machine",
         "lib-business-hooded-hair-dryer",
         "lib-business-commercial-smoker",
-        "lib-business-money-counter"
+        "lib-business-money-counter",
+        "lib-business-tire-stack",
+        "lib-business-logging-truck"
       ],
-      "doneCount": 212,
-      "nextIndex": 144,
-      "nextId": "lib-business-tire-stack"
+      "doneCount": 214,
+      "nextIndex": 147,
+      "nextId": "lib-business-stone-crusher"
     },
     "munchies-food": {
       "done": [
@@ -1315,11 +1324,13 @@
         "lib-munchies-cranberry-sauce",
         "lib-munchies-beef-tostada",
         "lib-munchies-chocolate-covered-strawberries",
-        "lib-munchies-spinach-artichoke-dip"
+        "lib-munchies-spinach-artichoke-dip",
+        "lib-munchies-arancini",
+        "lib-munchies-mango-sticky-rice"
       ],
-      "doneCount": 212,
-      "nextIndex": 160,
-      "nextId": "lib-munchies-arancini"
+      "doneCount": 214,
+      "nextIndex": 168,
+      "nextId": "lib-munchies-beef-stroganoff"
     },
     "pop-culture-gaming": {
       "done": [
@@ -1532,9 +1543,12 @@
         "lib-pop-open-wheel-racer",
         "lib-pop-viking-helmet",
         "lib-pop-snowmobile",
-        "lib-pop-referee-whistle"
+        "lib-pop-referee-whistle",
+        "lib-pop-wrestling-headgear",
+        "lib-pop-water-polo-cap",
+        "lib-pop-go-game"
       ],
-      "doneCount": 210,
+      "doneCount": 213,
       "nextIndex": 106,
       "nextId": "lib-pop-tackling-dummy"
     },
@@ -1749,21 +1763,23 @@
         "lib-gear-tea-cozy",
         "lib-gear-hemp-yoga-blocks",
         "lib-gear-hot-water-bottle",
-        "lib-gear-sleeping-mask"
+        "lib-gear-sleeping-mask",
+        "lib-gear-chocolate-fountain",
+        "lib-gear-hemp-chef-hat"
       ],
-      "doneCount": 210,
+      "doneCount": 212,
       "nextIndex": 141,
       "nextId": "lib-gear-wooden-hash-mold"
     }
   },
-  "doneTotal": 1692,
+  "doneTotal": 1708,
   "nextRoundRobin": [
     "lib-socal-mariachi-sombrero",
-    "lib-grow-harvested-cauliflower",
-    "lib-policy-gas-storage-tank",
-    "lib-science-raw-turquoise",
-    "lib-business-tire-stack",
-    "lib-munchies-arancini",
+    "lib-grow-cicada",
+    "lib-policy-prison-stocks",
+    "lib-science-centrifugal-governor",
+    "lib-business-stone-crusher",
+    "lib-munchies-beef-stroganoff",
     "lib-pop-tackling-dummy",
     "lib-gear-wooden-hash-mold"
   ],
