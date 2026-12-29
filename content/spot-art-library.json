@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1525,
+  "count": 1541,
   "categories": {
-    "socal-culture": 191,
-    "grow-cultivation": 191,
-    "policy-law": 191,
-    "science-lab": 190,
-    "business-retail": 190,
-    "munchies-food": 191,
-    "pop-culture-gaming": 191,
-    "gear-accessories": 190
+    "socal-culture": 193,
+    "grow-cultivation": 193,
+    "policy-law": 192,
+    "science-lab": 193,
+    "business-retail": 193,
+    "munchies-food": 192,
+    "pop-culture-gaming": 192,
+    "gear-accessories": 193
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -23490,6 +23490,254 @@
       "tags": [
         "pop",
         "trapeze"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-vintage-vacuum-cleaner",
+      "slug": "vintage-vacuum-cleaner",
+      "category": "gear-accessories",
+      "title": "Vintage Vacuum Cleaner",
+      "alt": "Editorial gouache illustration of a vintage canister vacuum cleaner with a rounded dark green body on small wheels, a curved brass hose and a wooden floor cleaning head beside it.",
+      "path": "images/articles/spot/lib-gear-vintage-vacuum-cleaner.png",
+      "tags": [
+        "gear",
+        "vintage",
+        "vacuum",
+        "cleaner"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-mechanical-pulley-system",
+      "slug": "mechanical-pulley-system",
+      "category": "science-lab",
+      "title": "Mechanical Pulley System",
+      "alt": "Editorial gouache illustration of a mechanical pulley system with several brass wheels, a thick looped rope and a dark iron weight, mounted on a sturdy wooden frame.",
+      "path": "images/articles/spot/lib-science-mechanical-pulley-system.png",
+      "tags": [
+        "science",
+        "mechanical",
+        "pulley",
+        "system"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-ceramic-firing-kiln",
+      "slug": "ceramic-firing-kiln",
+      "category": "business-retail",
+      "title": "Commercial Ceramic Kiln",
+      "alt": "Editorial gouache illustration of a commercial ceramic firing kiln with its heavy rounded door open, revealing dark brick interior shelves holding unglazed brown pottery.",
+      "path": "images/articles/spot/lib-business-ceramic-firing-kiln.png",
+      "tags": [
+        "business",
+        "ceramic",
+        "firing",
+        "kiln"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-open-jewelry-box",
+      "slug": "open-jewelry-box",
+      "category": "gear-accessories",
+      "title": "Open Jewelry Box",
+      "alt": "Editorial gouache illustration of an open carved walnut jewelry box with a raised lid and dark green velvet compartments holding antique brass rings and a necklace.",
+      "path": "images/articles/spot/lib-gear-open-jewelry-box.png",
+      "tags": [
+        "gear",
+        "open",
+        "jewelry",
+        "box"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-ice-cream-cart",
+      "slug": "ice-cream-cart",
+      "category": "socal-culture",
+      "title": "Ice Cream Cart",
+      "alt": "Editorial gouache illustration of a vintage wooden ice cream cart with spoked wheels, a teal cabinet, an ochre and cream striped canopy and several waffle cones arranged in its open top.",
+      "path": "images/articles/spot/lib-socal-ice-cream-cart.png",
+      "tags": [
+        "socal",
+        "ice",
+        "cream",
+        "cart"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-garden-hose-reel",
+      "slug": "garden-hose-reel",
+      "category": "grow-cultivation",
+      "title": "Garden Hose Reel",
+      "alt": "Editorial gouache illustration of a freestanding cast iron garden hose reel wound with dark green rubber hose, with a brass crank and a low wooden base.",
+      "path": "images/articles/spot/lib-grow-garden-hose-reel.png",
+      "tags": [
+        "grow",
+        "garden",
+        "hose",
+        "reel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-glacier-model",
+      "slug": "glacier-model",
+      "category": "science-lab",
+      "title": "Glacier Model",
+      "alt": "Editorial gouache illustration of a sculpted glacier model with thick blue green ice flowing between dark brown rocky cliffs into a small pool of teal water.",
+      "path": "images/articles/spot/lib-science-glacier-model.png",
+      "tags": [
+        "science",
+        "glacier",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-commercial-popcorn-machine",
+      "slug": "commercial-popcorn-machine",
+      "category": "business-retail",
+      "title": "Commercial Popcorn Machine",
+      "alt": "Editorial gouache illustration of a commercial popcorn machine with a glass enclosure, a dark red metal frame and a brass kettle above a pile of popped corn, standing on a short cabinet.",
+      "path": "images/articles/spot/lib-business-commercial-popcorn-machine.png",
+      "tags": [
+        "business",
+        "commercial",
+        "popcorn",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-sashimi",
+      "slug": "sashimi",
+      "category": "munchies-food",
+      "title": "Sashimi",
+      "alt": "Editorial gouache illustration of several thick slices of dark red tuna and orange salmon sashimi arranged on a dark rectangular ceramic plate with shredded radish.",
+      "path": "images/articles/spot/lib-munchies-sashimi.png",
+      "tags": [
+        "munchies",
+        "sashimi"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-spinning-top",
+      "slug": "spinning-top",
+      "category": "pop-culture-gaming",
+      "title": "Brass Spinning Top",
+      "alt": "Editorial gouache illustration of a heavy antique spinning top made of dark brass and walnut, with a broad rounded body and a short central stem.",
+      "path": "images/articles/spot/lib-pop-spinning-top.png",
+      "tags": [
+        "pop",
+        "spinning",
+        "top"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-wooden-washboard",
+      "slug": "wooden-washboard",
+      "category": "gear-accessories",
+      "title": "Wooden Washboard",
+      "alt": "Editorial gouache illustration of a traditional laundry washboard with a corrugated brass scrubbing surface set into a dark wooden frame, resting at a low angle.",
+      "path": "images/articles/spot/lib-gear-wooden-washboard.png",
+      "tags": [
+        "gear",
+        "wooden",
+        "washboard"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-western-covered-wagon",
+      "slug": "western-covered-wagon",
+      "category": "socal-culture",
+      "title": "Covered Wagon",
+      "alt": "Editorial gouache illustration of a historic western covered wagon with a curved tan canvas roof, weathered wooden sides and dark iron rimmed wooden wheels.",
+      "path": "images/articles/spot/lib-socal-western-covered-wagon.png",
+      "tags": [
+        "socal",
+        "western",
+        "covered",
+        "wagon"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-harvested-carrots",
+      "slug": "harvested-carrots",
+      "category": "grow-cultivation",
+      "title": "Harvested Carrots",
+      "alt": "Editorial gouache illustration of a cluster of freshly harvested orange carrots with feathery green tops and traces of brown soil on their roots.",
+      "path": "images/articles/spot/lib-grow-harvested-carrots.png",
+      "tags": [
+        "grow",
+        "harvested",
+        "carrots"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-highway-toll-booth",
+      "slug": "highway-toll-booth",
+      "category": "policy-law",
+      "title": "Highway Toll Booth",
+      "alt": "Editorial gouache illustration of a highway toll booth with a dark green roof, wide glass windows and a horizontal red and cream striped barrier arm extending beside it.",
+      "path": "images/articles/spot/lib-policy-highway-toll-booth.png",
+      "tags": [
+        "policy",
+        "highway",
+        "toll",
+        "booth"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-fern-fossil",
+      "slug": "fern-fossil",
+      "category": "science-lab",
+      "title": "Fern Fossil",
+      "alt": "Editorial gouache illustration of a dark gray slab of sedimentary rock containing a clearly preserved ochre impression of a branching fern frond.",
+      "path": "images/articles/spot/lib-science-fern-fossil.png",
+      "tags": [
+        "science",
+        "fern",
+        "fossil"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-tanker-truck",
+      "slug": "tanker-truck",
+      "category": "business-retail",
+      "title": "Tanker Truck",
+      "alt": "Editorial gouache illustration of a commercial tanker truck with a dark green cab and a long cylindrical copper brown tank, with completely plain surfaces.",
+      "path": "images/articles/spot/lib-business-tanker-truck.png",
+      "tags": [
+        "business",
+        "tanker",
+        "truck"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
