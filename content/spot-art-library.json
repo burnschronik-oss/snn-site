@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 976,
+  "count": 992,
   "categories": {
-    "socal-culture": 122,
-    "grow-cultivation": 121,
-    "policy-law": 123,
-    "science-lab": 123,
-    "business-retail": 121,
-    "munchies-food": 122,
-    "pop-culture-gaming": 122,
-    "gear-accessories": 122
+    "socal-culture": 124,
+    "grow-cultivation": 123,
+    "policy-law": 125,
+    "science-lab": 125,
+    "business-retail": 123,
+    "munchies-food": 124,
+    "pop-culture-gaming": 124,
+    "gear-accessories": 124
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -15147,6 +15147,252 @@
         "laboratory",
         "hot",
         "plate"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-tool-belt",
+      "slug": "tool-belt",
+      "category": "grow-cultivation",
+      "title": "Garden Tool Belt",
+      "alt": "Editorial gouache illustration of a garden tool belt with tools.",
+      "path": "images/articles/spot/lib-grow-tool-belt.png",
+      "tags": [
+        "grow",
+        "garden",
+        "tool",
+        "belt"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-waiting-chair",
+      "slug": "waiting-chair",
+      "category": "business-retail",
+      "title": "Connected Waiting Chairs",
+      "alt": "Editorial gouache illustration of a connected row of public waiting chairs.",
+      "path": "images/articles/spot/lib-business-waiting-chair.png",
+      "tags": [
+        "business",
+        "waiting",
+        "chair"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-camp-stove",
+      "slug": "camp-stove",
+      "category": "socal-culture",
+      "title": "Camp Stove",
+      "alt": "Editorial gouache illustration of a small camp stove with a kettle.",
+      "path": "images/articles/spot/lib-socal-camp-stove.png",
+      "tags": [
+        "socal",
+        "camp",
+        "stove"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-french-toast",
+      "slug": "french-toast",
+      "category": "munchies-food",
+      "title": "French Toast",
+      "alt": "Editorial gouache illustration of french toast.",
+      "path": "images/articles/spot/lib-munchies-french-toast.png",
+      "tags": [
+        "munchies",
+        "french",
+        "toast"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-karaoke-machine",
+      "slug": "karaoke-machine",
+      "category": "pop-culture-gaming",
+      "title": "Karaoke Machine",
+      "alt": "Editorial gouache illustration of a karaoke machine.",
+      "path": "images/articles/spot/lib-pop-karaoke-machine.png",
+      "tags": [
+        "pop",
+        "karaoke",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-brass-tea-trolley",
+      "slug": "brass-tea-trolley",
+      "category": "gear-accessories",
+      "title": "Brass Tea Trolley",
+      "alt": "Editorial gouache illustration of a two-tier brass serving trolley on small wheels with dark wooden shelves, holding a brown ceramic teapot and two cups.",
+      "path": "images/articles/spot/lib-gear-brass-tea-trolley.png",
+      "tags": [
+        "gear",
+        "brass",
+        "tea",
+        "trolley"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-barricade",
+      "slug": "barricade",
+      "category": "policy-law",
+      "title": "Road Barricade",
+      "alt": "Editorial gouache illustration of a road barricade with no text.",
+      "path": "images/articles/spot/lib-policy-barricade.png",
+      "tags": [
+        "policy",
+        "road",
+        "barricade"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-lab-mask",
+      "slug": "lab-mask",
+      "category": "science-lab",
+      "title": "Laboratory Respirator",
+      "alt": "Editorial gouache illustration of a reusable half-face laboratory respirator with two side filter cartridges.",
+      "path": "images/articles/spot/lib-science-lab-mask.png",
+      "tags": [
+        "science",
+        "safety",
+        "respirator"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-garden-cart",
+      "slug": "garden-cart",
+      "category": "grow-cultivation",
+      "title": "Garden Cart",
+      "alt": "Editorial gouache illustration of a garden cart.",
+      "path": "images/articles/spot/lib-grow-garden-cart.png",
+      "tags": [
+        "grow",
+        "garden",
+        "cart"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-storefront-door",
+      "slug": "storefront-door",
+      "category": "business-retail",
+      "title": "Storefront Door",
+      "alt": "Editorial gouache illustration of a wooden storefront door with an upper glass pane.",
+      "path": "images/articles/spot/lib-business-storefront-door.png",
+      "tags": [
+        "business",
+        "storefront",
+        "door"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-thermos",
+      "slug": "thermos",
+      "category": "socal-culture",
+      "title": "Vintage Thermos",
+      "alt": "Editorial gouache illustration of a vintage thermos flask.",
+      "path": "images/articles/spot/lib-socal-thermos.png",
+      "tags": [
+        "socal",
+        "vintage",
+        "thermos"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-bear-claw",
+      "slug": "bear-claw",
+      "category": "munchies-food",
+      "title": "Bear Claw Pastry",
+      "alt": "Editorial gouache illustration of a bear claw pastry.",
+      "path": "images/articles/spot/lib-munchies-bear-claw.png",
+      "tags": [
+        "munchies",
+        "bear",
+        "claw",
+        "pastry"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-ferris-wheel-pop",
+      "slug": "ferris-wheel-pop",
+      "category": "pop-culture-gaming",
+      "title": "Ferris Wheel",
+      "alt": "Editorial gouache illustration of a vintage amusement park Ferris wheel.",
+      "path": "images/articles/spot/lib-pop-ferris-wheel-pop.png",
+      "tags": [
+        "pop",
+        "ferris",
+        "wheel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-hanging-egg-chair",
+      "slug": "hanging-egg-chair",
+      "category": "gear-accessories",
+      "title": "Hanging Egg Chair",
+      "alt": "Editorial gouache illustration of a dark brown woven wicker egg chair suspended from a curved black metal floor stand, with a thick olive green cushion.",
+      "path": "images/articles/spot/lib-gear-hanging-egg-chair.png",
+      "tags": [
+        "gear",
+        "hanging",
+        "egg",
+        "chair"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-cast-iron-hitching-post",
+      "slug": "cast-iron-hitching-post",
+      "category": "policy-law",
+      "title": "Cast-Iron Hitching Post",
+      "alt": "Editorial gouache illustration of a cast-iron horse hitching post with a ring.",
+      "path": "images/articles/spot/lib-policy-cast-iron-hitching-post.png",
+      "tags": [
+        "policy",
+        "cast",
+        "iron",
+        "hitching",
+        "post"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-schlenk-line",
+      "slug": "schlenk-line",
+      "category": "science-lab",
+      "title": "Glass Manifold",
+      "alt": "Editorial gouache illustration of a glass vacuum manifold.",
+      "path": "images/articles/spot/lib-science-schlenk-line.png",
+      "tags": [
+        "science",
+        "glass",
+        "manifold"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
