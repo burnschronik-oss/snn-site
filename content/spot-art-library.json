@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1164,
+  "count": 1180,
   "categories": {
-    "socal-culture": 146,
-    "grow-cultivation": 145,
-    "policy-law": 145,
-    "science-lab": 146,
-    "business-retail": 146,
-    "munchies-food": 145,
-    "pop-culture-gaming": 146,
-    "gear-accessories": 145
+    "socal-culture": 148,
+    "grow-cultivation": 147,
+    "policy-law": 147,
+    "science-lab": 148,
+    "business-retail": 148,
+    "munchies-food": 147,
+    "pop-culture-gaming": 148,
+    "gear-accessories": 147
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -18023,6 +18023,255 @@
         "honey",
         "jar",
         "dipper"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-jury-selection-drum",
+      "slug": "jury-selection-drum",
+      "category": "policy-law",
+      "title": "Jury Selection Drum",
+      "alt": "Editorial gouache illustration of an antique jury selection drum consisting of a horizontal spherical brass wire cage filled with small dark wooden balls, mounted on a walnut stand with a side crank.",
+      "path": "images/articles/spot/lib-policy-jury-selection-drum.png",
+      "tags": [
+        "policy",
+        "jury",
+        "selection",
+        "drum"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-farm-tractor",
+      "slug": "farm-tractor",
+      "category": "grow-cultivation",
+      "title": "Compact Farm Tractor",
+      "alt": "Editorial gouache illustration of a compact vintage farm tractor painted deep terracotta, with two large treaded rear wheels, smaller front wheels, a steering wheel and an open driver's seat.",
+      "path": "images/articles/spot/lib-grow-farm-tractor.png",
+      "tags": [
+        "grow",
+        "farm",
+        "tractor"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-pot-roast",
+      "slug": "pot-roast",
+      "category": "munchies-food",
+      "title": "Pot Roast",
+      "alt": "Editorial gouache illustration of a browned beef pot roast surrounded by cooked carrot chunks and small potatoes in a dark green enameled cast-iron oval serving dish.",
+      "path": "images/articles/spot/lib-munchies-pot-roast.png",
+      "tags": [
+        "munchies",
+        "pot",
+        "roast"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-velvet-wingback-chair",
+      "slug": "velvet-wingback-chair",
+      "category": "gear-accessories",
+      "title": "Velvet Wingback Chair",
+      "alt": "Editorial gouache illustration of a tall forest-green velvet wingback armchair with rolled arms and short turned walnut legs.",
+      "path": "images/articles/spot/lib-gear-velvet-wingback-chair.png",
+      "tags": [
+        "gear",
+        "velvet",
+        "wingback",
+        "chair"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-steel-drum",
+      "slug": "steel-drum",
+      "category": "pop-culture-gaming",
+      "title": "Steel Pan Drum",
+      "alt": "Editorial gouache illustration of a hammered bronze Caribbean steel pan drum with concave oval tone areas, resting on a short dark metal stand.",
+      "path": "images/articles/spot/lib-pop-steel-drum.png",
+      "tags": [
+        "pop",
+        "steel",
+        "drum"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-human-eye-model",
+      "slug": "human-eye-model",
+      "category": "science-lab",
+      "title": "Human Eye Anatomy Model",
+      "alt": "Editorial gouache illustration of an educational anatomical model of a human eyeball cut away to show the curved cornea, brown iris, amber lens and inner layers, mounted on a small dark stand.",
+      "path": "images/articles/spot/lib-science-human-eye-model.png",
+      "tags": [
+        "science",
+        "human",
+        "eye",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-wooden-suggestion-box",
+      "slug": "wooden-suggestion-box",
+      "category": "business-retail",
+      "title": "Wooden Suggestion Box",
+      "alt": "Editorial gouache illustration of a sturdy walnut suggestion box with a slanted top, a narrow horizontal slot and brass corner brackets, mounted on a wooden stand.",
+      "path": "images/articles/spot/lib-business-wooden-suggestion-box.png",
+      "tags": [
+        "business",
+        "wooden",
+        "suggestion",
+        "box"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-olive-oil-cruet",
+      "slug": "olive-oil-cruet",
+      "category": "socal-culture",
+      "title": "Olive Oil Cruet",
+      "alt": "Editorial gouache illustration of a dark green glass olive oil cruet with a rounded body, a long slender neck, a curved side handle and a small cork stopper.",
+      "path": "images/articles/spot/lib-socal-olive-oil-cruet.png",
+      "tags": [
+        "socal",
+        "olive",
+        "oil",
+        "cruet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-courthouse-grandfather-clock",
+      "slug": "courthouse-grandfather-clock",
+      "category": "policy-law",
+      "title": "Courthouse Grandfather Clock",
+      "alt": "Editorial gouache illustration of a tall carved walnut grandfather clock with a round plain cream clock face and dark hands, no numerals or tick marks, and a brass pendulum visible through its long lower door.",
+      "path": "images/articles/spot/lib-policy-courthouse-grandfather-clock.png",
+      "tags": [
+        "policy",
+        "courthouse",
+        "grandfather",
+        "clock"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-garden-windmill",
+      "slug": "garden-windmill",
+      "category": "grow-cultivation",
+      "title": "Farm Windmill",
+      "alt": "Editorial gouache illustration of a traditional farm water-pumping windmill with many narrow dark metal blades and a tail vane, mounted on a tapered wooden lattice tower.",
+      "path": "images/articles/spot/lib-grow-garden-windmill.png",
+      "tags": [
+        "grow",
+        "garden",
+        "windmill"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-pulled-pork",
+      "slug": "pulled-pork",
+      "category": "munchies-food",
+      "title": "Pulled Pork Sandwich",
+      "alt": "Editorial gouache illustration of a soft round bun overflowing with shredded dark reddish-brown pulled pork and a little pale green coleslaw, on a small brown ceramic plate.",
+      "path": "images/articles/spot/lib-munchies-pulled-pork.png",
+      "tags": [
+        "munchies",
+        "pulled",
+        "pork"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-brass-oil-lamp",
+      "slug": "brass-oil-lamp",
+      "category": "gear-accessories",
+      "title": "Brass Oil Lamp",
+      "alt": "Editorial gouache illustration of an antique brass oil lamp with a rounded brass fuel reservoir, a side handle and a smoky amber glass chimney enclosing a small flame.",
+      "path": "images/articles/spot/lib-gear-brass-oil-lamp.png",
+      "tags": [
+        "gear",
+        "brass",
+        "oil",
+        "lamp"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-air-hockey-table",
+      "slug": "air-hockey-table",
+      "category": "pop-culture-gaming",
+      "title": "Air Hockey Table",
+      "alt": "Editorial gouache illustration of a full-size air hockey table with a dark teal playing surface, walnut frame and four legs, one terracotta mallet and a dark puck resting on its surface.",
+      "path": "images/articles/spot/lib-pop-air-hockey-table.png",
+      "tags": [
+        "pop",
+        "air",
+        "hockey",
+        "table"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-radio-telescope",
+      "slug": "radio-telescope",
+      "category": "science-lab",
+      "title": "Radio Telescope",
+      "alt": "Editorial gouache illustration of a scientific radio telescope with a large concave tan parabolic dish, a central receiver supported by three struts and a heavy dark green rotating pedestal.",
+      "path": "images/articles/spot/lib-science-radio-telescope.png",
+      "tags": [
+        "science",
+        "radio",
+        "telescope"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-parcel-lockers",
+      "slug": "parcel-lockers",
+      "category": "business-retail",
+      "title": "Parcel Locker Bank",
+      "alt": "Editorial gouache illustration of a freestanding bank of package lockers with differently sized mustard, terracotta and forest-green metal doors, each with a plain brass latch.",
+      "path": "images/articles/spot/lib-business-parcel-lockers.png",
+      "tags": [
+        "business",
+        "parcel",
+        "lockers"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-grape-cluster",
+      "slug": "grape-cluster",
+      "category": "socal-culture",
+      "title": "Grape Cluster",
+      "alt": "Editorial gouache illustration of a heavy cluster of dark purple wine grapes attached to a short brown vine with two broad green lobed grape leaves and a curling tendril.",
+      "path": "images/articles/spot/lib-socal-grape-cluster.png",
+      "tags": [
+        "socal",
+        "wine",
+        "grape",
+        "cluster"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
