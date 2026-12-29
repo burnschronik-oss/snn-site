@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 536,
+  "count": 552,
   "categories": {
     "socal-culture": 70,
     "grow-cultivation": 73,
     "policy-law": 70,
     "science-lab": 69,
-    "business-retail": 66,
-    "munchies-food": 66,
-    "pop-culture-gaming": 61,
-    "gear-accessories": 61
+    "business-retail": 70,
+    "munchies-food": 70,
+    "pop-culture-gaming": 65,
+    "gear-accessories": 65
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -8401,6 +8401,257 @@
         "test",
         "tube",
         "brush"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-checkout-lane",
+      "slug": "checkout-lane",
+      "category": "business-retail",
+      "title": "Checkout Belt",
+      "alt": "Editorial gouache illustration of a checkout conveyor belt.",
+      "path": "images/articles/spot/lib-business-checkout-lane.png",
+      "tags": [
+        "business",
+        "checkout",
+        "belt"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-shopping-bag-paper",
+      "slug": "shopping-bag-paper",
+      "category": "business-retail",
+      "title": "Paper Shopping Bag",
+      "alt": "Editorial gouache illustration of a paper shopping bag with blank front.",
+      "path": "images/articles/spot/lib-business-shopping-bag-paper.png",
+      "tags": [
+        "business",
+        "paper",
+        "shopping",
+        "bag"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-shopping-bag-cloth",
+      "slug": "shopping-bag-cloth",
+      "category": "business-retail",
+      "title": "Cloth Shopping Bag",
+      "alt": "Editorial gouache illustration of a cloth shopping bag with blank front.",
+      "path": "images/articles/spot/lib-business-shopping-bag-cloth.png",
+      "tags": [
+        "business",
+        "cloth",
+        "shopping",
+        "bag"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-gift-bag",
+      "slug": "gift-bag",
+      "category": "business-retail",
+      "title": "Gift Bag",
+      "alt": "Editorial gouache illustration of a gift bag with blank tag.",
+      "path": "images/articles/spot/lib-business-gift-bag.png",
+      "tags": [
+        "business",
+        "gift",
+        "bag"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-veggie-burger",
+      "slug": "veggie-burger",
+      "category": "munchies-food",
+      "title": "Veggie Burger",
+      "alt": "Editorial gouache illustration of a veggie burger.",
+      "path": "images/articles/spot/lib-munchies-veggie-burger.png",
+      "tags": [
+        "munchies",
+        "veggie",
+        "burger"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-corn-dog",
+      "slug": "corn-dog",
+      "category": "munchies-food",
+      "title": "Corn Dog",
+      "alt": "Editorial gouache illustration of a corn dog.",
+      "path": "images/articles/spot/lib-munchies-corn-dog.png",
+      "tags": [
+        "munchies",
+        "corn",
+        "dog"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-chili-dog",
+      "slug": "chili-dog",
+      "category": "munchies-food",
+      "title": "Chili Dog",
+      "alt": "Editorial gouache illustration of a chili dog.",
+      "path": "images/articles/spot/lib-munchies-chili-dog.png",
+      "tags": [
+        "munchies",
+        "chili",
+        "dog"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-sweet-potato-fries",
+      "slug": "sweet-potato-fries",
+      "category": "munchies-food",
+      "title": "Sweet Potato Fries",
+      "alt": "Editorial gouache illustration of sweet potato fries.",
+      "path": "images/articles/spot/lib-munchies-sweet-potato-fries.png",
+      "tags": [
+        "munchies",
+        "sweet",
+        "potato",
+        "fries"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-vcr-player",
+      "slug": "vcr-player",
+      "category": "pop-culture-gaming",
+      "title": "VCR Player",
+      "alt": "Editorial gouache illustration of a VCR player, no logos.",
+      "path": "images/articles/spot/lib-pop-vcr-player.png",
+      "tags": [
+        "pop",
+        "vcr",
+        "player"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-cassette-deck",
+      "slug": "cassette-deck",
+      "category": "pop-culture-gaming",
+      "title": "Cassette Deck",
+      "alt": "Editorial gouache illustration of a cassette deck, no logos.",
+      "path": "images/articles/spot/lib-pop-cassette-deck.png",
+      "tags": [
+        "pop",
+        "cassette",
+        "deck"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-reel-to-reel",
+      "slug": "reel-to-reel",
+      "category": "pop-culture-gaming",
+      "title": "Reel-to-Reel Tape Deck",
+      "alt": "Editorial gouache illustration of a reel-to-reel tape deck.",
+      "path": "images/articles/spot/lib-pop-reel-to-reel.png",
+      "tags": [
+        "pop",
+        "reel",
+        "to",
+        "tape",
+        "deck"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-hi-fi-receiver",
+      "slug": "hi-fi-receiver",
+      "category": "pop-culture-gaming",
+      "title": "Hi-Fi Receiver",
+      "alt": "Editorial gouache illustration of a hi-fi receiver with blank display, no logos.",
+      "path": "images/articles/spot/lib-pop-hi-fi-receiver.png",
+      "tags": [
+        "pop",
+        "hi",
+        "fi",
+        "receiver"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-hemp-wick-dispenser-tin",
+      "slug": "hemp-wick-dispenser-tin",
+      "category": "gear-accessories",
+      "title": "Hemp Wick Dispenser Tin",
+      "alt": "Editorial gouache illustration of a small round tin hemp wick dispenser with a wick strand pulled through a hole.",
+      "path": "images/articles/spot/lib-gear-hemp-wick-dispenser-tin.png",
+      "tags": [
+        "gear",
+        "hemp",
+        "wick",
+        "dispenser",
+        "tin"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-ashtray-glass-round",
+      "slug": "ashtray-glass-round",
+      "category": "gear-accessories",
+      "title": "Round Glass Ashtray",
+      "alt": "Editorial gouache illustration of a round glass ashtray.",
+      "path": "images/articles/spot/lib-gear-ashtray-glass-round.png",
+      "tags": [
+        "gear",
+        "round",
+        "glass",
+        "ashtray"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-stash-box-bamboo",
+      "slug": "stash-box-bamboo",
+      "category": "gear-accessories",
+      "title": "Bamboo Stash Box",
+      "alt": "Editorial gouache illustration of a bamboo stash box.",
+      "path": "images/articles/spot/lib-gear-stash-box-bamboo.png",
+      "tags": [
+        "gear",
+        "bamboo",
+        "stash",
+        "box"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-tabletop-dab-torch",
+      "slug": "tabletop-dab-torch",
+      "category": "gear-accessories",
+      "title": "Tabletop Dab Torch",
+      "alt": "Editorial gouache illustration of a tabletop butane dab torch with a wide stable base, no logos.",
+      "path": "images/articles/spot/lib-gear-tabletop-dab-torch.png",
+      "tags": [
+        "gear",
+        "tabletop",
+        "dab",
+        "torch"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

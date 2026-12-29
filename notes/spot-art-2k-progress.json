@@ -2,7 +2,7 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 536,
+  "libraryCount": 552,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done.",
   "imageLimit": "Batch 4 is in progress; each run is limited to 24 image-generation calls. Generate without reference images.",
@@ -224,11 +224,15 @@
         "lib-business-pos-register",
         "lib-business-receipt-printer",
         "lib-business-cash-register-modern",
-        "lib-business-checkout-counter"
+        "lib-business-checkout-counter",
+        "lib-business-checkout-lane",
+        "lib-business-shopping-bag-paper",
+        "lib-business-shopping-bag-cloth",
+        "lib-business-gift-bag"
       ],
-      "doneCount": 34,
-      "nextIndex": 35,
-      "nextId": "lib-business-checkout-lane"
+      "doneCount": 38,
+      "nextIndex": 39,
+      "nextId": "lib-business-gift-box"
     },
     "munchies-food": {
       "done": [
@@ -265,11 +269,15 @@
         "lib-munchies-stromboli",
         "lib-munchies-garlic-bread",
         "lib-munchies-breadsticks",
-        "lib-munchies-bacon-burger"
+        "lib-munchies-bacon-burger",
+        "lib-munchies-veggie-burger",
+        "lib-munchies-corn-dog",
+        "lib-munchies-chili-dog",
+        "lib-munchies-sweet-potato-fries"
       ],
-      "doneCount": 34,
-      "nextIndex": 35,
-      "nextId": "lib-munchies-veggie-burger"
+      "doneCount": 38,
+      "nextIndex": 39,
+      "nextId": "lib-munchies-onion-rings"
     },
     "pop-culture-gaming": {
       "done": [
@@ -301,11 +309,15 @@
         "lib-pop-cinema-film-splicer",
         "lib-pop-bass-amplifier-combo",
         "lib-pop-festival-stage-lighting-truss",
-        "lib-pop-cd-player"
+        "lib-pop-cd-player",
+        "lib-pop-vcr-player",
+        "lib-pop-cassette-deck",
+        "lib-pop-reel-to-reel",
+        "lib-pop-hi-fi-receiver"
       ],
-      "doneCount": 29,
-      "nextIndex": 30,
-      "nextId": "lib-pop-vcr-player"
+      "doneCount": 33,
+      "nextIndex": 34,
+      "nextId": "lib-pop-pop-filter"
     },
     "gear-accessories": {
       "done": [
@@ -337,22 +349,26 @@
         "lib-gear-clear-acrylic-four-chamber-grinder",
         "lib-gear-rolling-tray-bamboo",
         "lib-gear-stash-jar-clear",
-        "lib-gear-lighter-torch-double"
+        "lib-gear-lighter-torch-double",
+        "lib-gear-hemp-wick-dispenser-tin",
+        "lib-gear-ashtray-glass-round",
+        "lib-gear-stash-box-bamboo",
+        "lib-gear-tabletop-dab-torch"
       ],
-      "doneCount": 29,
+      "doneCount": 33,
       "nextIndex": 27,
       "nextId": "lib-gear-coin-sized-pocket-grinder"
     }
   },
-  "doneTotal": 280,
+  "doneTotal": 296,
   "nextRoundRobin": [
     "lib-socal-seashell-conch",
     "lib-grow-plastic-nursery-pot",
     "lib-policy-civic-bronze-bell",
     "lib-science-test-tube-stopper",
-    "lib-business-checkout-lane",
-    "lib-munchies-veggie-burger",
-    "lib-pop-vcr-player",
+    "lib-business-gift-box",
+    "lib-munchies-onion-rings",
+    "lib-pop-pop-filter",
     "lib-gear-coin-sized-pocket-grinder"
   ]
 }
