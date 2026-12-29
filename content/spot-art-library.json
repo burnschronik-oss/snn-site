@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1101,
+  "count": 1117,
   "categories": {
-    "socal-culture": 138,
-    "grow-cultivation": 138,
-    "policy-law": 138,
-    "science-lab": 137,
-    "business-retail": 137,
-    "munchies-food": 138,
-    "pop-culture-gaming": 137,
-    "gear-accessories": 138
+    "socal-culture": 140,
+    "grow-cultivation": 140,
+    "policy-law": 140,
+    "science-lab": 139,
+    "business-retail": 139,
+    "munchies-food": 140,
+    "pop-culture-gaming": 139,
+    "gear-accessories": 140
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -17066,6 +17066,251 @@
         "leather",
         "beanbag",
         "chair"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-surf-poncho",
+      "slug": "surf-poncho",
+      "category": "socal-culture",
+      "title": "Surf Poncho",
+      "alt": "Editorial gouache illustration of a hooded surf poncho made of thick woven towel fabric with broad horizontal stripes of ochre, forest green and terracotta, standing upright with a front pocket.",
+      "path": "images/articles/spot/lib-socal-surf-poncho.png",
+      "tags": [
+        "socal",
+        "surf",
+        "poncho"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-wooden-seed-box",
+      "slug": "wooden-seed-box",
+      "category": "grow-cultivation",
+      "title": "Wooden Seed Box",
+      "alt": "Editorial gouache illustration of a small open walnut seed box with its hinged lid raised, revealing six compartments filled with different kinds of seeds.",
+      "path": "images/articles/spot/lib-grow-wooden-seed-box.png",
+      "tags": [
+        "grow",
+        "wooden",
+        "seed",
+        "box"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-newspaper-box",
+      "slug": "newspaper-box",
+      "category": "policy-law",
+      "title": "Newspaper Vending Box",
+      "alt": "Editorial gouache illustration of a freestanding terracotta metal newspaper vending box with a curved top, a dark green front door with a pull handle and two short legs.",
+      "path": "images/articles/spot/lib-policy-newspaper-box.png",
+      "tags": [
+        "policy",
+        "newspaper",
+        "box"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-rotary-microtome",
+      "slug": "rotary-microtome",
+      "category": "science-lab",
+      "title": "Rotary Microtome",
+      "alt": "Editorial gouache illustration of a vintage rotary microtome with a heavy dark green cast-iron body, a large brass handwheel on the side and a small sample clamp at the front.",
+      "path": "images/articles/spot/lib-science-rotary-microtome.png",
+      "tags": [
+        "science",
+        "rotary",
+        "microtome"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-miniature-house-with-key",
+      "slug": "miniature-house-with-key",
+      "category": "business-retail",
+      "title": "Miniature House with Key",
+      "alt": "Editorial gouache illustration of a small ceramic model of a gabled house with terracotta roof tiles and olive-green shutters, with a large antique brass key leaning against its front wall.",
+      "path": "images/articles/spot/lib-business-miniature-house-with-key.png",
+      "tags": [
+        "business",
+        "miniature",
+        "house",
+        "key"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-crab-cakes",
+      "slug": "crab-cakes",
+      "category": "munchies-food",
+      "title": "Crab Cakes",
+      "alt": "Editorial gouache illustration of two thick golden-brown seared crab cakes with visible flaky crab texture, on a dark teal ceramic plate with a small spoonful of terracotta-colored sauce.",
+      "path": "images/articles/spot/lib-munchies-crab-cakes.png",
+      "tags": [
+        "munchies",
+        "crab",
+        "cakes"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-twisting-puzzle-cube",
+      "slug": "twisting-puzzle-cube",
+      "category": "pop-culture-gaming",
+      "title": "Twisting Puzzle Cube",
+      "alt": "Editorial gouache illustration of a three-by-three twisting puzzle cube with dark brown edges and scrambled square faces in terracotta, mustard, olive green, teal and dark burgundy.",
+      "path": "images/articles/spot/lib-pop-twisting-puzzle-cube.png",
+      "tags": [
+        "pop",
+        "twisting",
+        "puzzle",
+        "cube"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-terracotta-chiminea",
+      "slug": "terracotta-chiminea",
+      "category": "gear-accessories",
+      "title": "Terracotta Chiminea",
+      "alt": "Editorial gouache illustration of a tall terracotta clay chiminea with a bulbous body, an arched front opening containing burning logs and a narrow chimney.",
+      "path": "images/articles/spot/lib-gear-terracotta-chiminea.png",
+      "tags": [
+        "gear",
+        "terracotta",
+        "chiminea"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-canvas-sneakers",
+      "slug": "canvas-sneakers",
+      "category": "socal-culture",
+      "title": "Canvas Sneakers",
+      "alt": "Editorial gouache illustration of a pair of generic high-top canvas sneakers in dark teal with mustard laces, tan rubber toe caps and plain brown rubber soles, completely unbranded.",
+      "path": "images/articles/spot/lib-socal-canvas-sneakers.png",
+      "tags": [
+        "socal",
+        "canvas",
+        "sneakers"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-garden-tool-sharpening-stone",
+      "slug": "garden-tool-sharpening-stone",
+      "category": "grow-cultivation",
+      "title": "Garden Tool Sharpening Stone",
+      "alt": "Editorial gouache illustration of a thick rectangular two-layer sharpening stone, ochre over dark gray, set into a dark wooden holder.",
+      "path": "images/articles/spot/lib-grow-garden-tool-sharpening-stone.png",
+      "tags": [
+        "grow",
+        "garden",
+        "tool",
+        "sharpening",
+        "stone"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-telegraph-key",
+      "slug": "telegraph-key",
+      "category": "policy-law",
+      "title": "Telegraph Key",
+      "alt": "Editorial gouache illustration of an antique brass telegraph key with a dark brown round knob and a pivoting brass lever, mounted on a rectangular dark wooden base with two binding posts.",
+      "path": "images/articles/spot/lib-policy-telegraph-key.png",
+      "tags": [
+        "policy",
+        "telegraph",
+        "key"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-brass-orrery",
+      "slug": "brass-orrery",
+      "category": "science-lab",
+      "title": "Brass Orrery",
+      "alt": "Editorial gouache illustration of a brass mechanical orrery with a central golden sun sphere and four smaller colored planets in terracotta, olive, teal and ochre on curved brass arms, above a round walnut base.",
+      "path": "images/articles/spot/lib-science-brass-orrery.png",
+      "tags": [
+        "science",
+        "brass",
+        "orrery"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-av-cart",
+      "slug": "av-cart",
+      "category": "business-retail",
+      "title": "AV Cart",
+      "alt": "Editorial gouache illustration of a mobile two-tier audiovisual cart with a dark brown metal frame, four caster wheels and a pull-out side shelf, the lower shelf holding a dark green equipment case.",
+      "path": "images/articles/spot/lib-business-av-cart.png",
+      "tags": [
+        "business",
+        "av",
+        "cart"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-cheesecake",
+      "slug": "cheesecake",
+      "category": "munchies-food",
+      "title": "Cheesecake Slice",
+      "alt": "Editorial gouache illustration of a tall triangular slice of cheesecake with creamy tan filling, a dark brown crumb crust and a glossy dark red cherry topping, on a small olive-green plate.",
+      "path": "images/articles/spot/lib-munchies-cheesecake.png",
+      "tags": [
+        "munchies",
+        "cheesecake",
+        "slice"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-french-horn",
+      "slug": "french-horn",
+      "category": "pop-culture-gaming",
+      "title": "French Horn",
+      "alt": "Editorial gouache illustration of an antique brass French horn with coiled circular tubing, three piston valves and a wide flared bell.",
+      "path": "images/articles/spot/lib-pop-french-horn.png",
+      "tags": [
+        "pop",
+        "french",
+        "horn"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-moka-pot",
+      "slug": "moka-pot",
+      "category": "gear-accessories",
+      "title": "Moka Pot",
+      "alt": "Editorial gouache illustration of an octagonal brushed steel and dark green stovetop moka coffee maker with a black curved handle and a small knob on its lid.",
+      "path": "images/articles/spot/lib-gear-moka-pot.png",
+      "tags": [
+        "gear",
+        "moka",
+        "pot"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

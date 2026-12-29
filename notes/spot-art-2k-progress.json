@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1101,
+  "libraryCount": 1117,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch10Deferred for continuing after batch 10.",
-  "imageLimit": "Batch 10 in progress after 12 image-generation calls and added 48 pieces, library now 1101. Generate without reference images.",
+  "imageLimit": "Batch 10 in progress after 16 image-generation calls and added 64 pieces, library now 1117. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -114,9 +114,11 @@
         "lib-socal-retro-slide-projector",
         "lib-socal-bucket-hat",
         "lib-socal-denim-jacket",
-        "lib-socal-hawaiian-shirt"
+        "lib-socal-hawaiian-shirt",
+        "lib-socal-surf-poncho",
+        "lib-socal-canvas-sneakers"
       ],
-      "doneCount": 106,
+      "doneCount": 108,
       "nextIndex": 49,
       "nextId": "lib-socal-fire-pit-chairs"
     },
@@ -227,9 +229,11 @@
         "lib-grow-green-lacewing",
         "lib-grow-plant-support-ring",
         "lib-grow-hanging-drying-net",
-        "lib-grow-chest-freezer"
+        "lib-grow-chest-freezer",
+        "lib-grow-wooden-seed-box",
+        "lib-grow-garden-tool-sharpening-stone"
       ],
-      "doneCount": 106,
+      "doneCount": 108,
       "nextIndex": 43,
       "nextId": "lib-grow-ceramic-planter"
     },
@@ -340,9 +344,11 @@
         "lib-policy-brass-spittoon",
         "lib-policy-relief-terrain-model",
         "lib-policy-water-cooler",
-        "lib-policy-press-camera"
+        "lib-policy-press-camera",
+        "lib-policy-newspaper-box",
+        "lib-policy-telegraph-key"
       ],
-      "doneCount": 106,
+      "doneCount": 108,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -452,9 +458,11 @@
         "lib-science-brass-gyroscope",
         "lib-science-ammonite-fossil",
         "lib-science-optical-prism",
-        "lib-science-leydan-jar"
+        "lib-science-leydan-jar",
+        "lib-science-rotary-microtome",
+        "lib-science-brass-orrery"
       ],
-      "doneCount": 105,
+      "doneCount": 107,
       "nextIndex": 42,
       "nextId": "lib-science-hplc-vial"
     },
@@ -564,9 +572,11 @@
         "lib-business-vending-machine",
         "lib-business-mechanical-turnstile",
         "lib-business-conveyor-belt",
-        "lib-business-cargo-ship"
+        "lib-business-cargo-ship",
+        "lib-business-miniature-house-with-key",
+        "lib-business-av-cart"
       ],
-      "doneCount": 105,
+      "doneCount": 107,
       "nextIndex": 44,
       "nextId": "lib-business-retail-tag-attacher"
     },
@@ -677,9 +687,11 @@
         "lib-munchies-blueberry-muffin",
         "lib-munchies-gyro",
         "lib-munchies-biryani",
-        "lib-munchies-roasted-turkey-leg"
+        "lib-munchies-roasted-turkey-leg",
+        "lib-munchies-crab-cakes",
+        "lib-munchies-cheesecake"
       ],
-      "doneCount": 106,
+      "doneCount": 108,
       "nextIndex": 42,
       "nextId": "lib-munchies-chicken-tenders"
     },
@@ -789,9 +801,11 @@
         "lib-pop-brass-bookends",
         "lib-pop-reading-glasses",
         "lib-pop-crank-card-shuffler",
-        "lib-pop-jigsaw-puzzle"
+        "lib-pop-jigsaw-puzzle",
+        "lib-pop-twisting-puzzle-cube",
+        "lib-pop-french-horn"
       ],
-      "doneCount": 105,
+      "doneCount": 107,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -902,14 +916,16 @@
         "lib-gear-treadle-sewing-machine",
         "lib-gear-fireplace-bellows",
         "lib-gear-copper-samovar",
-        "lib-gear-leather-beanbag-chair"
+        "lib-gear-leather-beanbag-chair",
+        "lib-gear-terracotta-chiminea",
+        "lib-gear-moka-pot"
       ],
-      "doneCount": 106,
-      "nextIndex": 46,
-      "nextId": "lib-gear-terracotta-chiminea"
+      "doneCount": 108,
+      "nextIndex": 48,
+      "nextId": "lib-gear-cast-iron-radiator"
     }
   },
-  "doneTotal": 845,
+  "doneTotal": 861,
   "nextRoundRobin": [
     "lib-socal-fire-pit-chairs",
     "lib-grow-ceramic-planter",
@@ -918,7 +934,7 @@
     "lib-business-retail-tag-attacher",
     "lib-munchies-chicken-tenders",
     "lib-pop-film-canister",
-    "lib-gear-terracotta-chiminea"
+    "lib-gear-cast-iron-radiator"
   ],
   "batch5Deferred": {
     "skipped": {
