@@ -2,12 +2,12 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 488,
+  "count": 504,
   "categories": {
-    "socal-culture": 62,
-    "grow-cultivation": 65,
-    "policy-law": 62,
-    "science-lab": 61,
+    "socal-culture": 66,
+    "grow-cultivation": 69,
+    "policy-law": 66,
+    "science-lab": 65,
     "business-retail": 62,
     "munchies-food": 62,
     "pop-culture-gaming": 57,
@@ -7658,6 +7658,256 @@
       "tags": [
         "munchies",
         "calzone"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-vintage-brass-diving-helmet",
+      "slug": "vintage-brass-diving-helmet",
+      "category": "socal-culture",
+      "title": "Vintage Brass Diving Helmet",
+      "alt": "Editorial gouache illustration of a vintage brass and copper deep-sea diving helmet with round glass viewports and wing nuts.",
+      "path": "images/articles/spot/lib-socal-vintage-brass-diving-helmet.png",
+      "tags": [
+        "socal",
+        "vintage",
+        "brass",
+        "diving",
+        "helmet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-pelican",
+      "slug": "pelican",
+      "category": "socal-culture",
+      "title": "Brown Pelican",
+      "alt": "Editorial gouache illustration of a brown pelican perched.",
+      "path": "images/articles/spot/lib-socal-pelican.png",
+      "tags": [
+        "socal",
+        "brown",
+        "pelican"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-sea-lion",
+      "slug": "sea-lion",
+      "category": "socal-culture",
+      "title": "Sea Lion",
+      "alt": "Editorial gouache illustration of a sea lion resting on a rock.",
+      "path": "images/articles/spot/lib-socal-sea-lion.png",
+      "tags": [
+        "socal",
+        "sea",
+        "lion"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-dolphin",
+      "slug": "dolphin",
+      "category": "socal-culture",
+      "title": "Dolphin",
+      "alt": "Editorial gouache illustration of a leaping dolphin.",
+      "path": "images/articles/spot/lib-socal-dolphin.png",
+      "tags": [
+        "socal",
+        "dolphin"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-hydro-bucket",
+      "slug": "hydro-bucket",
+      "category": "grow-cultivation",
+      "title": "Hydroponic Bucket",
+      "alt": "Editorial gouache illustration of a hydroponic bucket with a net pot and lid.",
+      "path": "images/articles/spot/lib-grow-hydro-bucket.png",
+      "tags": [
+        "grow",
+        "hydroponic",
+        "bucket"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-dwc-lid",
+      "slug": "dwc-lid",
+      "category": "grow-cultivation",
+      "title": "Deep Water Culture Lid",
+      "alt": "Editorial gouache illustration of a deep water culture bucket lid with net pots.",
+      "path": "images/articles/spot/lib-grow-dwc-lid.png",
+      "tags": [
+        "grow",
+        "deep",
+        "water",
+        "culture",
+        "lid"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-net-pot",
+      "slug": "net-pot",
+      "category": "grow-cultivation",
+      "title": "Net Pot",
+      "alt": "Editorial gouache illustration of a plastic net pot.",
+      "path": "images/articles/spot/lib-grow-net-pot.png",
+      "tags": [
+        "grow",
+        "net",
+        "pot"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-clay-pebbles",
+      "slug": "clay-pebbles",
+      "category": "grow-cultivation",
+      "title": "Clay Pebbles",
+      "alt": "Editorial gouache illustration of a pile of clay pebbles.",
+      "path": "images/articles/spot/lib-grow-clay-pebbles.png",
+      "tags": [
+        "grow",
+        "clay",
+        "pebbles"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-civic-auctioneer-s-stand",
+      "slug": "civic-auctioneer-s-stand",
+      "category": "policy-law",
+      "title": "Civic Auctioneer's Stand",
+      "alt": "Editorial gouache illustration of a tall wooden auctioneer's stand with a slanted top and brass fittings.",
+      "path": "images/articles/spot/lib-policy-civic-auctioneer-s-stand.png",
+      "tags": [
+        "policy",
+        "civic",
+        "auctioneer",
+        "s",
+        "stand"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-judge-s-black-robe",
+      "slug": "judge-s-black-robe",
+      "category": "policy-law",
+      "title": "Judge's Black Robe",
+      "alt": "Editorial gouache illustration of a black judicial robe hanging from a sturdy wooden coat stand.",
+      "path": "images/articles/spot/lib-policy-judge-s-black-robe.png",
+      "tags": [
+        "policy",
+        "judge",
+        "s",
+        "black",
+        "robe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-courthouse-corinthian-column",
+      "slug": "courthouse-corinthian-column",
+      "category": "policy-law",
+      "title": "Courthouse Corinthian Column",
+      "alt": "Editorial gouache illustration of a freestanding fluted marble Corinthian column on a square stone base.",
+      "path": "images/articles/spot/lib-policy-courthouse-corinthian-column.png",
+      "tags": [
+        "policy",
+        "courthouse",
+        "corinthian",
+        "column"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-velvet-rope-stanchions",
+      "slug": "velvet-rope-stanchions",
+      "category": "policy-law",
+      "title": "Velvet Rope Stanchions",
+      "alt": "Editorial gouache illustration of two brass stanchions joined by a draped burgundy velvet rope.",
+      "path": "images/articles/spot/lib-policy-velvet-rope-stanchions.png",
+      "tags": [
+        "policy",
+        "velvet",
+        "rope",
+        "stanchions"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-wash-bottle",
+      "slug": "wash-bottle",
+      "category": "science-lab",
+      "title": "Laboratory Wash Bottle",
+      "alt": "Editorial gouache illustration of a laboratory wash bottle with blank label.",
+      "path": "images/articles/spot/lib-science-wash-bottle.png",
+      "tags": [
+        "science",
+        "laboratory",
+        "wash",
+        "bottle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-watch-glass",
+      "slug": "watch-glass",
+      "category": "science-lab",
+      "title": "Watch Glass",
+      "alt": "Editorial gouache illustration of a watch glass.",
+      "path": "images/articles/spot/lib-science-watch-glass.png",
+      "tags": [
+        "science",
+        "watch",
+        "glass"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-evaporating-dish",
+      "slug": "evaporating-dish",
+      "category": "science-lab",
+      "title": "Evaporating Dish",
+      "alt": "Editorial gouache illustration of an evaporating dish.",
+      "path": "images/articles/spot/lib-science-evaporating-dish.png",
+      "tags": [
+        "science",
+        "evaporating",
+        "dish"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-crucible",
+      "slug": "crucible",
+      "category": "science-lab",
+      "title": "Porcelain Crucible",
+      "alt": "Editorial gouache illustration of a porcelain crucible with lid.",
+      "path": "images/articles/spot/lib-science-crucible.png",
+      "tags": [
+        "science",
+        "porcelain",
+        "crucible"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

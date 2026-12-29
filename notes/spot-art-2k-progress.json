@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 488,
+  "libraryCount": 504,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done.",
-  "imageLimit": "Batch 3 stopped after completing 24 image-generation calls. Future runs should generate without reference images, because the style reference caused some reference objects to be copied. Use the batch 3 processing script at /workspace/stonerpost-art/spot-art-2k/batch3/process.py.",
+  "imageLimit": "Batch 4 is in progress; each run is limited to 24 image-generation calls. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -38,11 +38,15 @@
         "lib-socal-life-ring",
         "lib-socal-buoy",
         "lib-socal-pier-pilings",
-        "lib-socal-seagull"
+        "lib-socal-seagull",
+        "lib-socal-vintage-brass-diving-helmet",
+        "lib-socal-pelican",
+        "lib-socal-sea-lion",
+        "lib-socal-dolphin"
       ],
-      "doneCount": 30,
-      "nextIndex": 20,
-      "nextId": "lib-socal-wetsuit-hanging"
+      "doneCount": 34,
+      "nextIndex": 35,
+      "nextId": "lib-socal-gray-whale-tail"
     },
     "grow-cultivation": {
       "done": [
@@ -78,11 +82,15 @@
         "lib-grow-co2-bag",
         "lib-grow-co2-tank",
         "lib-grow-air-pump",
-        "lib-grow-air-stone"
+        "lib-grow-air-stone",
+        "lib-grow-hydro-bucket",
+        "lib-grow-dwc-lid",
+        "lib-grow-net-pot",
+        "lib-grow-clay-pebbles"
       ],
-      "doneCount": 33,
-      "nextIndex": 34,
-      "nextId": "lib-grow-hydro-bucket"
+      "doneCount": 37,
+      "nextIndex": 38,
+      "nextId": "lib-grow-perlite"
     },
     "policy-law": {
       "done": [
@@ -115,11 +123,15 @@
         "lib-policy-scales-feather",
         "lib-policy-committee-table",
         "lib-policy-witness-stand",
-        "lib-policy-jury-box"
+        "lib-policy-jury-box",
+        "lib-policy-civic-auctioneer-s-stand",
+        "lib-policy-judge-s-black-robe",
+        "lib-policy-courthouse-corinthian-column",
+        "lib-policy-velvet-rope-stanchions"
       ],
-      "doneCount": 30,
-      "nextIndex": 31,
-      "nextId": "lib-policy-civic-auctioneer-s-stand"
+      "doneCount": 34,
+      "nextIndex": 35,
+      "nextId": "lib-policy-civic-ceremonial-mace"
     },
     "science-lab": {
       "done": [
@@ -151,11 +163,15 @@
         "lib-science-volumetric-pipette",
         "lib-science-micropipette",
         "lib-science-pipette-pump",
-        "lib-science-dropper"
+        "lib-science-dropper",
+        "lib-science-wash-bottle",
+        "lib-science-watch-glass",
+        "lib-science-evaporating-dish",
+        "lib-science-crucible"
       ],
-      "doneCount": 29,
-      "nextIndex": 30,
-      "nextId": "lib-science-wash-bottle"
+      "doneCount": 33,
+      "nextIndex": 34,
+      "nextId": "lib-science-crucible-tongs"
     },
     "business-retail": {
       "done": [
@@ -261,7 +277,7 @@
       ],
       "doneCount": 25,
       "nextIndex": 26,
-      "nextId": "lib-pop-movie-poster-blank"
+      "nextId": "lib-pop-cinema-film-splicer"
     },
     "gear-accessories": {
       "done": [
@@ -293,18 +309,18 @@
       ],
       "doneCount": 25,
       "nextIndex": 26,
-      "nextId": "lib-gear-glass-pipe-blue"
+      "nextId": "lib-gear-clear-acrylic-four-chamber-grinder"
     }
   },
-  "doneTotal": 232,
+  "doneTotal": 248,
   "nextRoundRobin": [
-    "lib-socal-wetsuit-hanging",
-    "lib-grow-hydro-bucket",
-    "lib-policy-civic-auctioneer-s-stand",
-    "lib-science-wash-bottle",
+    "lib-socal-gray-whale-tail",
+    "lib-grow-perlite",
+    "lib-policy-civic-ceremonial-mace",
+    "lib-science-crucible-tongs",
     "lib-business-pos-register",
     "lib-munchies-stromboli",
-    "lib-pop-movie-poster-blank",
-    "lib-gear-glass-pipe-blue"
+    "lib-pop-cinema-film-splicer",
+    "lib-gear-clear-acrylic-four-chamber-grinder"
   ]
 }
