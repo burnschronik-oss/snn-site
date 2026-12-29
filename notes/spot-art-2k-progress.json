@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1367,
+  "libraryCount": 1383,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch13Deferred for continuing after batch 13.",
-  "imageLimit": "Batch 13 in progress after 8 image-generation calls and added 32 pieces, library now 1367. Generate without reference images.",
+  "imageLimit": "Batch 13 in progress after 16 image-generation calls and added 48 pieces, library now 1383. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -147,9 +147,11 @@
         "lib-socal-eucalyptus-branch",
         "lib-socal-live-oak",
         "lib-socal-manzanita-branch",
-        "lib-socal-toyon-berries"
+        "lib-socal-toyon-berries",
+        "lib-socal-sea-otter",
+        "lib-socal-california-quail"
       ],
-      "doneCount": 139,
+      "doneCount": 141,
       "nextIndex": 49,
       "nextId": "lib-socal-fire-pit-chairs"
     },
@@ -293,11 +295,13 @@
         "lib-grow-farm-silo",
         "lib-grow-farm-barn",
         "lib-grow-combine-harvester",
-        "lib-grow-pitcher-plant"
+        "lib-grow-pitcher-plant",
+        "lib-grow-blueberry-bush",
+        "lib-grow-garden-snail"
       ],
-      "doneCount": 139,
-      "nextIndex": 67,
-      "nextId": "lib-grow-blueberry-bush"
+      "doneCount": 141,
+      "nextIndex": 70,
+      "nextId": "lib-grow-topiary-spiral"
     },
     "policy-law": {
       "done": [
@@ -439,9 +443,11 @@
         "lib-policy-garbage-truck",
         "lib-policy-street-sweeper",
         "lib-policy-covered-wooden-bridge",
-        "lib-policy-passenger-ferry"
+        "lib-policy-passenger-ferry",
+        "lib-policy-railway-crossing-gate",
+        "lib-policy-fire-station"
       ],
-      "doneCount": 139,
+      "doneCount": 141,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -585,11 +591,13 @@
         "lib-science-anatomical-heart-model",
         "lib-science-amethyst-geode",
         "lib-science-deep-sea-submersible",
-        "lib-science-stirling-engine"
+        "lib-science-stirling-engine",
+        "lib-science-plasma-globe",
+        "lib-science-human-ear-model"
       ],
-      "doneCount": 139,
-      "nextIndex": 66,
-      "nextId": "lib-science-plasma-globe"
+      "doneCount": 141,
+      "nextIndex": 69,
+      "nextId": "lib-science-basalt-columns"
     },
     "business-retail": {
       "done": [
@@ -731,9 +739,11 @@
         "lib-business-industrial-lathe",
         "lib-business-factory-building",
         "lib-business-commercial-dough-mixer",
-        "lib-business-construction-excavator"
+        "lib-business-construction-excavator",
+        "lib-business-cement-mixer-truck",
+        "lib-business-gold-bars"
       ],
-      "doneCount": 139,
+      "doneCount": 141,
       "nextIndex": 67,
       "nextId": "lib-business-invoice-spike-on-base"
     },
@@ -877,9 +887,11 @@
         "lib-munchies-pecan-pie",
         "lib-munchies-beef-wellington",
         "lib-munchies-deviled-eggs",
-        "lib-munchies-french-macarons"
+        "lib-munchies-french-macarons",
+        "lib-munchies-takoyaki",
+        "lib-munchies-stuffed-bell-peppers"
       ],
-      "doneCount": 139,
+      "doneCount": 141,
       "nextIndex": 43,
       "nextId": "lib-munchies-fried-chicken"
     },
@@ -1023,9 +1035,11 @@
         "lib-pop-wooden-marionette",
         "lib-pop-archery-target",
         "lib-pop-figure-ice-skates",
-        "lib-pop-punching-bag"
+        "lib-pop-punching-bag",
+        "lib-pop-juggling-clubs",
+        "lib-pop-harmonica"
       ],
-      "doneCount": 139,
+      "doneCount": 141,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -1168,19 +1182,21 @@
         "lib-gear-cast-iron-cauldron",
         "lib-gear-sauna-bucket-ladle",
         "lib-gear-perfume-atomizer",
-        "lib-gear-shaving-brush-mug"
+        "lib-gear-shaving-brush-mug",
+        "lib-gear-serving-cloche",
+        "lib-gear-ornamental-birdcage"
       ],
-      "doneCount": 138,
+      "doneCount": 140,
       "nextIndex": 75,
       "nextId": "lib-gear-bar-stool"
     }
   },
-  "doneTotal": 1111,
+  "doneTotal": 1127,
   "nextRoundRobin": [
     "lib-socal-fire-pit-chairs",
-    "lib-grow-blueberry-bush",
+    "lib-grow-topiary-spiral",
     "lib-policy-law-books-stack",
-    "lib-science-plasma-globe",
+    "lib-science-basalt-columns",
     "lib-business-invoice-spike-on-base",
     "lib-munchies-fried-chicken",
     "lib-pop-film-canister",
@@ -2152,7 +2168,12 @@
       ],
       "gear-accessories": []
     },
-    "rejected": [],
+    "rejected": [
+      {
+        "id": "lib-gear-incense-censer",
+        "reason": "The top ring of the hanging incense censer is cut off at the upper edge of the source image"
+      }
+    ],
     "note": "Selected subjects start from the batch 12 suggestions. Suitable suggested subjects were retained; unsuitable, generic or near-duplicate subjects were replaced with distinct objects. Other pending subjects were used and earlier pending subjects remain in the subject list."
   }
 }

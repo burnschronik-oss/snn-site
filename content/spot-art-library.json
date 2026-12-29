@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1367,
+  "count": 1383,
   "categories": {
-    "socal-culture": 171,
-    "grow-cultivation": 171,
-    "policy-law": 171,
-    "science-lab": 171,
-    "business-retail": 171,
-    "munchies-food": 171,
-    "pop-culture-gaming": 171,
-    "gear-accessories": 170
+    "socal-culture": 173,
+    "grow-cultivation": 173,
+    "policy-law": 173,
+    "science-lab": 173,
+    "business-retail": 173,
+    "munchies-food": 173,
+    "pop-culture-gaming": 173,
+    "gear-accessories": 172
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -21101,6 +21101,248 @@
         "munchies",
         "french",
         "macarons"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-serving-cloche",
+      "slug": "serving-cloche",
+      "category": "gear-accessories",
+      "title": "Silver Serving Cloche",
+      "alt": "Editorial gouache illustration of a tarnished antique silver serving dome with a small round handle, covering a matching oval serving platter.",
+      "path": "images/articles/spot/lib-gear-serving-cloche.png",
+      "tags": [
+        "gear",
+        "serving",
+        "cloche"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-juggling-clubs",
+      "slug": "juggling-clubs",
+      "category": "pop-culture-gaming",
+      "title": "Juggling Clubs",
+      "alt": "Editorial gouache illustration of three wooden juggling clubs with rounded handles and bulbous bodies painted terracotta, olive green and ochre, crossed together.",
+      "path": "images/articles/spot/lib-pop-juggling-clubs.png",
+      "tags": [
+        "pop",
+        "juggling",
+        "clubs"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-plasma-globe",
+      "slug": "plasma-globe",
+      "category": "science-lab",
+      "title": "Plasma Globe",
+      "alt": "Editorial gouache illustration of a plasma globe with a dark smoky glass sphere containing violet branching filaments around a small central electrode, set on a dark wooden base.",
+      "path": "images/articles/spot/lib-science-plasma-globe.png",
+      "tags": [
+        "science",
+        "plasma",
+        "globe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-cement-mixer-truck",
+      "slug": "cement-mixer-truck",
+      "category": "business-retail",
+      "title": "Cement Mixer Truck",
+      "alt": "Editorial gouache illustration of a cement mixer truck with a plain dark olive cab and a large rotating drum painted muted terracotta, with black wheels and a rear discharge chute.",
+      "path": "images/articles/spot/lib-business-cement-mixer-truck.png",
+      "tags": [
+        "business",
+        "cement",
+        "mixer",
+        "truck"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-sea-otter",
+      "slug": "sea-otter",
+      "category": "socal-culture",
+      "title": "Sea Otter",
+      "alt": "Editorial gouache illustration of a realistic brown sea otter with a pale tan face, resting upright and holding a small dark shell against its chest.",
+      "path": "images/articles/spot/lib-socal-sea-otter.png",
+      "tags": [
+        "socal",
+        "sea",
+        "otter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-railway-crossing-gate",
+      "slug": "railway-crossing-gate",
+      "category": "policy-law",
+      "title": "Railway Crossing Gate",
+      "alt": "Editorial gouache illustration of a railway crossing with a short section of tracks, a wooden gate arm striped in terracotta and cream lowered across the crossing, and a mechanical gate post.",
+      "path": "images/articles/spot/lib-policy-railway-crossing-gate.png",
+      "tags": [
+        "policy",
+        "railway",
+        "crossing",
+        "gate"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-blueberry-bush",
+      "slug": "blueberry-bush",
+      "category": "grow-cultivation",
+      "title": "Blueberry Bush",
+      "alt": "Editorial gouache illustration of a compact blueberry bush with dense oval green leaves and many clusters of dark blue berries, rooted in a small mound of brown soil.",
+      "path": "images/articles/spot/lib-grow-blueberry-bush.png",
+      "tags": [
+        "grow",
+        "blueberry",
+        "bush"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-takoyaki",
+      "slug": "takoyaki",
+      "category": "munchies-food",
+      "title": "Takoyaki",
+      "alt": "Editorial gouache illustration of round golden brown takoyaki balls brushed with dark brown sauce and sprinkled with green onions, served in a dark brown wooden boat shaped tray.",
+      "path": "images/articles/spot/lib-munchies-takoyaki.png",
+      "tags": [
+        "munchies",
+        "takoyaki"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-harmonica",
+      "slug": "harmonica",
+      "category": "pop-culture-gaming",
+      "title": "Harmonica",
+      "alt": "Editorial gouache illustration of a traditional blues harmonica with polished brass plates, a dark brown wooden comb and a row of rectangular mouth holes.",
+      "path": "images/articles/spot/lib-pop-harmonica.png",
+      "tags": [
+        "pop",
+        "harmonica"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-human-ear-model",
+      "slug": "human-ear-model",
+      "category": "science-lab",
+      "title": "Anatomical Ear Model",
+      "alt": "Editorial gouache illustration of an enlarged anatomical model of a human ear showing the outer ear, ear canal and spiral inner cochlea in muted terracotta and ochre, mounted on a dark brown stand.",
+      "path": "images/articles/spot/lib-science-human-ear-model.png",
+      "tags": [
+        "science",
+        "human",
+        "ear",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-gold-bars",
+      "slug": "gold-bars",
+      "category": "business-retail",
+      "title": "Gold Bars",
+      "alt": "Editorial gouache illustration of a small stack of smooth solid gold bars with trapezoidal sides and completely plain unmarked surfaces, arranged in a low pyramid.",
+      "path": "images/articles/spot/lib-business-gold-bars.png",
+      "tags": [
+        "business",
+        "gold",
+        "bars"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-california-quail",
+      "slug": "california-quail",
+      "category": "socal-culture",
+      "title": "California Quail",
+      "alt": "Editorial gouache illustration of a realistic California quail standing on a small brown rock, with a curved black head plume, gray chest and brown patterned wings.",
+      "path": "images/articles/spot/lib-socal-california-quail.png",
+      "tags": [
+        "socal",
+        "california",
+        "quail"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-fire-station",
+      "slug": "fire-station",
+      "category": "policy-law",
+      "title": "Fire Station",
+      "alt": "Editorial gouache illustration of a two-story brick fire station with two tall arched garage doors painted dark red, a brass corner awning and a square brick tower.",
+      "path": "images/articles/spot/lib-policy-fire-station.png",
+      "tags": [
+        "policy",
+        "fire",
+        "station"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-garden-snail",
+      "slug": "garden-snail",
+      "category": "grow-cultivation",
+      "title": "Garden Snail",
+      "alt": "Editorial gouache illustration of a realistic garden snail with a large spiraled brown and ochre shell and extended eye stalks, crawling over a broad curled green leaf.",
+      "path": "images/articles/spot/lib-grow-garden-snail.png",
+      "tags": [
+        "grow",
+        "garden",
+        "snail"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-stuffed-bell-peppers",
+      "slug": "stuffed-bell-peppers",
+      "category": "munchies-food",
+      "title": "Stuffed Bell Peppers",
+      "alt": "Editorial gouache illustration of two roasted red bell peppers filled with browned rice and meat and topped with melted golden cheese, resting together in a shallow brown baking dish.",
+      "path": "images/articles/spot/lib-munchies-stuffed-bell-peppers.png",
+      "tags": [
+        "munchies",
+        "stuffed",
+        "bell",
+        "peppers"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-ornamental-birdcage",
+      "slug": "ornamental-birdcage",
+      "category": "gear-accessories",
+      "title": "Ornamental Birdcage",
+      "alt": "Editorial gouache illustration of an empty antique brass birdcage with a domed top, a hanging ring, thin vertical bars, an inner wooden perch and a dark circular base.",
+      "path": "images/articles/spot/lib-gear-ornamental-birdcage.png",
+      "tags": [
+        "gear",
+        "ornamental",
+        "birdcage"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
