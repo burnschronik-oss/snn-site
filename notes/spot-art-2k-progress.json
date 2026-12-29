@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 584,
+  "libraryCount": 600,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done.",
-  "imageLimit": "Batch 4 finished after 24 image-generation calls and added 96 pieces, library now 584. Generate without reference images. Gear sheets in batch 4 were mixed across accessory types instead of following list order.",
+  "imageLimit": "Batch 5 is in progress; each run is limited to 24 image-generation calls.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -50,11 +50,15 @@
         "lib-socal-seashell-conch",
         "lib-socal-abalone-shell",
         "lib-socal-sea-urchin",
-        "lib-socal-hermit-crab"
+        "lib-socal-hermit-crab",
+        "lib-socal-tide-pool-anemone",
+        "lib-socal-driftwood-piece",
+        "lib-socal-beach-glass",
+        "lib-socal-hammock"
       ],
-      "doneCount": 42,
-      "nextIndex": 43,
-      "nextId": "lib-socal-tide-pool-anemone"
+      "doneCount": 46,
+      "nextIndex": 47,
+      "nextId": "lib-socal-adirondack-chair"
     },
     "grow-cultivation": {
       "done": [
@@ -98,11 +102,15 @@
         "lib-grow-perlite",
         "lib-grow-vermiculite",
         "lib-grow-rockwool-slab",
-        "lib-grow-smart-pot"
+        "lib-grow-smart-pot",
+        "lib-grow-plastic-nursery-pot",
+        "lib-grow-self-watering-planter",
+        "lib-grow-hanging-planter",
+        "lib-grow-raised-bed"
       ],
-      "doneCount": 41,
-      "nextIndex": 42,
-      "nextId": "lib-grow-plastic-nursery-pot"
+      "doneCount": 45,
+      "nextIndex": 43,
+      "nextId": "lib-grow-ceramic-planter"
     },
     "policy-law": {
       "done": [
@@ -147,11 +155,15 @@
         "lib-policy-civic-bronze-bell",
         "lib-policy-polling-station-canopy",
         "lib-policy-legislative-chamber-dais",
-        "lib-policy-public-address-loudspeakers"
+        "lib-policy-public-address-loudspeakers",
+        "lib-policy-courthouse-water-pitcher",
+        "lib-policy-mobile-archive-shelves",
+        "lib-policy-courtroom-chair",
+        "lib-policy-fountain-pen-ink"
       ],
-      "doneCount": 42,
-      "nextIndex": 43,
-      "nextId": "lib-policy-courthouse-water-pitcher"
+      "doneCount": 46,
+      "nextIndex": 46,
+      "nextId": "lib-policy-law-books-stack"
     },
     "science-lab": {
       "done": [
@@ -289,11 +301,15 @@
         "lib-munchies-veggie-burger",
         "lib-munchies-corn-dog",
         "lib-munchies-chili-dog",
-        "lib-munchies-sweet-potato-fries"
+        "lib-munchies-sweet-potato-fries",
+        "lib-munchies-onion-rings",
+        "lib-munchies-tater-tots",
+        "lib-munchies-mozzarella-sticks",
+        "lib-munchies-fish-and-chips"
       ],
-      "doneCount": 38,
-      "nextIndex": 39,
-      "nextId": "lib-munchies-onion-rings"
+      "doneCount": 42,
+      "nextIndex": 42,
+      "nextId": "lib-munchies-chicken-tenders"
     },
     "pop-culture-gaming": {
       "done": [
@@ -392,14 +408,14 @@
       "nextId": "lib-gear-large-herb-grinder-with-crank"
     }
   },
-  "doneTotal": 328,
+  "doneTotal": 344,
   "nextRoundRobin": [
-    "lib-socal-tide-pool-anemone",
-    "lib-grow-plastic-nursery-pot",
-    "lib-policy-courthouse-water-pitcher",
+    "lib-socal-adirondack-chair",
+    "lib-grow-ceramic-planter",
+    "lib-policy-law-books-stack",
     "lib-science-hplc-vial",
     "lib-business-price-gun",
-    "lib-munchies-onion-rings",
+    "lib-munchies-chicken-tenders",
     "lib-pop-film-canister",
     "lib-gear-large-herb-grinder-with-crank"
   ]

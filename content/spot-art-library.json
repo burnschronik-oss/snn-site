@@ -2,14 +2,14 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 584,
+  "count": 600,
   "categories": {
-    "socal-culture": 74,
-    "grow-cultivation": 73,
-    "policy-law": 74,
+    "socal-culture": 78,
+    "grow-cultivation": 77,
+    "policy-law": 78,
     "science-lab": 73,
     "business-retail": 74,
-    "munchies-food": 70,
+    "munchies-food": 74,
     "pop-culture-gaming": 73,
     "gear-accessories": 73
   },
@@ -9145,6 +9145,253 @@
         "single",
         "flame",
         "torch"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-onion-rings",
+      "slug": "onion-rings",
+      "category": "munchies-food",
+      "title": "Onion Rings",
+      "alt": "Editorial gouache illustration of onion rings.",
+      "path": "images/articles/spot/lib-munchies-onion-rings.png",
+      "tags": [
+        "munchies",
+        "onion",
+        "rings"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-tater-tots",
+      "slug": "tater-tots",
+      "category": "munchies-food",
+      "title": "Tater Tots",
+      "alt": "Editorial gouache illustration of tater tots.",
+      "path": "images/articles/spot/lib-munchies-tater-tots.png",
+      "tags": [
+        "munchies",
+        "tater",
+        "tots"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-mozzarella-sticks",
+      "slug": "mozzarella-sticks",
+      "category": "munchies-food",
+      "title": "Mozzarella Sticks",
+      "alt": "Editorial gouache illustration of mozzarella sticks.",
+      "path": "images/articles/spot/lib-munchies-mozzarella-sticks.png",
+      "tags": [
+        "munchies",
+        "mozzarella",
+        "sticks"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-fish-and-chips",
+      "slug": "fish-and-chips",
+      "category": "munchies-food",
+      "title": "Fish and Chips",
+      "alt": "Editorial gouache illustration of fish and chips.",
+      "path": "images/articles/spot/lib-munchies-fish-and-chips.png",
+      "tags": [
+        "munchies",
+        "fish",
+        "chips"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-tide-pool-anemone",
+      "slug": "tide-pool-anemone",
+      "category": "socal-culture",
+      "title": "Tide Pool Anemone",
+      "alt": "Editorial gouache illustration of a green tide pool anemone on a rock.",
+      "path": "images/articles/spot/lib-socal-tide-pool-anemone.png",
+      "tags": [
+        "socal",
+        "tide",
+        "pool",
+        "anemone"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-driftwood-piece",
+      "slug": "driftwood-piece",
+      "category": "socal-culture",
+      "title": "Driftwood Piece",
+      "alt": "Editorial gouache illustration of a twisted piece of driftwood.",
+      "path": "images/articles/spot/lib-socal-driftwood-piece.png",
+      "tags": [
+        "socal",
+        "driftwood",
+        "piece"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-beach-glass",
+      "slug": "beach-glass",
+      "category": "socal-culture",
+      "title": "Sea Glass Pieces",
+      "alt": "Editorial gouache illustration of a small pile of frosted sea glass pieces.",
+      "path": "images/articles/spot/lib-socal-beach-glass.png",
+      "tags": [
+        "socal",
+        "sea",
+        "glass",
+        "pieces"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-hammock",
+      "slug": "hammock",
+      "category": "socal-culture",
+      "title": "Woven Hammock",
+      "alt": "Editorial gouache illustration of a woven hammock hung between two short posts.",
+      "path": "images/articles/spot/lib-socal-hammock.png",
+      "tags": [
+        "socal",
+        "woven",
+        "hammock"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-plastic-nursery-pot",
+      "slug": "plastic-nursery-pot",
+      "category": "grow-cultivation",
+      "title": "Nursery Pot",
+      "alt": "Editorial gouache illustration of a black plastic nursery pot.",
+      "path": "images/articles/spot/lib-grow-plastic-nursery-pot.png",
+      "tags": [
+        "grow",
+        "nursery",
+        "pot"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-self-watering-planter",
+      "slug": "self-watering-planter",
+      "category": "grow-cultivation",
+      "title": "Self-Watering Planter",
+      "alt": "Editorial gouache illustration of a self-watering planter with a water gauge.",
+      "path": "images/articles/spot/lib-grow-self-watering-planter.png",
+      "tags": [
+        "grow",
+        "self",
+        "watering",
+        "planter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-hanging-planter",
+      "slug": "hanging-planter",
+      "category": "grow-cultivation",
+      "title": "Hanging Planter",
+      "alt": "Editorial gouache illustration of a hanging planter with trailing foliage.",
+      "path": "images/articles/spot/lib-grow-hanging-planter.png",
+      "tags": [
+        "grow",
+        "hanging",
+        "planter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-raised-bed",
+      "slug": "raised-bed",
+      "category": "grow-cultivation",
+      "title": "Cedar Raised Bed",
+      "alt": "Editorial gouache illustration of a cedar raised garden bed with plants.",
+      "path": "images/articles/spot/lib-grow-raised-bed.png",
+      "tags": [
+        "grow",
+        "cedar",
+        "raised",
+        "bed"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-courthouse-water-pitcher",
+      "slug": "courthouse-water-pitcher",
+      "category": "policy-law",
+      "title": "Courthouse Water Pitcher",
+      "alt": "Editorial gouache illustration of a glass water pitcher and two glass tumblers on a silver courtroom tray.",
+      "path": "images/articles/spot/lib-policy-courthouse-water-pitcher.png",
+      "tags": [
+        "policy",
+        "courthouse",
+        "water",
+        "pitcher"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-mobile-archive-shelves",
+      "slug": "mobile-archive-shelves",
+      "category": "policy-law",
+      "title": "Mobile Archive Shelves",
+      "alt": "Editorial gouache illustration of a rolling metal archive shelving unit with a large brass handwheel.",
+      "path": "images/articles/spot/lib-policy-mobile-archive-shelves.png",
+      "tags": [
+        "policy",
+        "mobile",
+        "archive",
+        "shelves"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-courtroom-chair",
+      "slug": "courtroom-chair",
+      "category": "policy-law",
+      "title": "Courtroom Chair",
+      "alt": "Editorial gouache illustration of a leather courtroom chair.",
+      "path": "images/articles/spot/lib-policy-courtroom-chair.png",
+      "tags": [
+        "policy",
+        "courtroom",
+        "chair"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-fountain-pen-ink",
+      "slug": "fountain-pen-ink",
+      "category": "policy-law",
+      "title": "Ink Bottle and Pen",
+      "alt": "Editorial gouache illustration of a glass ink bottle with a dip pen.",
+      "path": "images/articles/spot/lib-policy-fountain-pen-ink.png",
+      "tags": [
+        "policy",
+        "ink",
+        "bottle",
+        "pen"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
