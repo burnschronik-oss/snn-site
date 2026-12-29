@@ -2,12 +2,12 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 465,
+  "count": 477,
   "categories": {
-    "socal-culture": 59,
-    "grow-cultivation": 61,
-    "policy-law": 58,
-    "science-lab": 57,
+    "socal-culture": 62,
+    "grow-cultivation": 65,
+    "policy-law": 62,
+    "science-lab": 58,
     "business-retail": 58,
     "munchies-food": 58,
     "pop-culture-gaming": 57,
@@ -7312,6 +7312,187 @@
         "socal",
         "life",
         "ring"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-buoy",
+      "slug": "buoy",
+      "category": "socal-culture",
+      "title": "Harbor Buoy",
+      "alt": "Editorial gouache illustration of a weathered harbor buoy.",
+      "path": "images/articles/spot/lib-socal-buoy.png",
+      "tags": [
+        "socal",
+        "harbor",
+        "buoy"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-pier-pilings",
+      "slug": "pier-pilings",
+      "category": "socal-culture",
+      "title": "Pier Pilings",
+      "alt": "Editorial gouache illustration of weathered wooden pier pilings with rope.",
+      "path": "images/articles/spot/lib-socal-pier-pilings.png",
+      "tags": [
+        "socal",
+        "pier",
+        "pilings"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-seagull",
+      "slug": "seagull",
+      "category": "socal-culture",
+      "title": "Seagull",
+      "alt": "Editorial gouache illustration of a seagull standing.",
+      "path": "images/articles/spot/lib-socal-seagull.png",
+      "tags": [
+        "socal",
+        "seagull"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-co2-bag",
+      "slug": "co2-bag",
+      "category": "grow-cultivation",
+      "title": "CO2 Grow Bag",
+      "alt": "Editorial gouache illustration of a hanging CO2 enrichment bag with blank label.",
+      "path": "images/articles/spot/lib-grow-co2-bag.png",
+      "tags": [
+        "grow",
+        "co",
+        "bag"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-co2-tank",
+      "slug": "co2-tank",
+      "category": "grow-cultivation",
+      "title": "CO2 Tank",
+      "alt": "Editorial gouache illustration of a CO2 tank with regulator, blank label.",
+      "path": "images/articles/spot/lib-grow-co2-tank.png",
+      "tags": [
+        "grow",
+        "co",
+        "tank"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-air-pump",
+      "slug": "air-pump",
+      "category": "grow-cultivation",
+      "title": "Aquarium Air Pump",
+      "alt": "Editorial gouache illustration of a small air pump with tubing.",
+      "path": "images/articles/spot/lib-grow-air-pump.png",
+      "tags": [
+        "grow",
+        "aquarium",
+        "air",
+        "pump"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-air-stone",
+      "slug": "air-stone",
+      "category": "grow-cultivation",
+      "title": "Air Stone",
+      "alt": "Editorial gouache illustration of an air stone with tubing.",
+      "path": "images/articles/spot/lib-grow-air-stone.png",
+      "tags": [
+        "grow",
+        "air",
+        "stone"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-scales-feather",
+      "slug": "scales-feather",
+      "category": "policy-law",
+      "title": "Scales with Feather",
+      "alt": "Editorial gouache illustration of brass scales of justice with a feather on one pan.",
+      "path": "images/articles/spot/lib-policy-scales-feather.png",
+      "tags": [
+        "policy",
+        "scales",
+        "feather"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-committee-table",
+      "slug": "committee-table",
+      "category": "policy-law",
+      "title": "Committee Hearing Table",
+      "alt": "Editorial gouache illustration of a long committee hearing table with microphones.",
+      "path": "images/articles/spot/lib-policy-committee-table.png",
+      "tags": [
+        "policy",
+        "committee",
+        "hearing",
+        "table"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-witness-stand",
+      "slug": "witness-stand",
+      "category": "policy-law",
+      "title": "Witness Stand",
+      "alt": "Editorial gouache illustration of a wooden witness stand.",
+      "path": "images/articles/spot/lib-policy-witness-stand.png",
+      "tags": [
+        "policy",
+        "witness",
+        "stand"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-jury-box",
+      "slug": "jury-box",
+      "category": "policy-law",
+      "title": "Jury Box",
+      "alt": "Editorial gouache illustration of a wooden jury box with empty chairs.",
+      "path": "images/articles/spot/lib-policy-jury-box.png",
+      "tags": [
+        "policy",
+        "jury",
+        "box"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-volumetric-pipette",
+      "slug": "volumetric-pipette",
+      "category": "science-lab",
+      "title": "Volumetric Pipette",
+      "alt": "Editorial gouache illustration of a volumetric pipette.",
+      "path": "images/articles/spot/lib-science-volumetric-pipette.png",
+      "tags": [
+        "science",
+        "volumetric",
+        "pipette"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
