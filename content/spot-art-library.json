@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 319,
+  "count": 385,
   "categories": {
-    "socal-culture": 40,
-    "grow-cultivation": 40,
-    "policy-law": 40,
-    "science-lab": 40,
-    "business-retail": 39,
-    "munchies-food": 40,
-    "pop-culture-gaming": 40,
-    "gear-accessories": 40
+    "socal-culture": 49,
+    "grow-cultivation": 48,
+    "policy-law": 48,
+    "science-lab": 48,
+    "business-retail": 48,
+    "munchies-food": 48,
+    "pop-culture-gaming": 48,
+    "gear-accessories": 48
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -4426,15 +4426,17 @@
       "lastUsed": null
     },
     {
-      "id": "lib-policy-ballot",
-      "slug": "ballot",
+      "id": "lib-policy-brass-ballot-urn",
+      "slug": "brass-ballot-urn",
       "category": "policy-law",
-      "title": "Blank Ballot",
-      "alt": "Editorial gouache illustration of a blank paper ballot with empty boxes and no text.",
-      "path": "images/articles/spot/lib-policy-ballot.png",
+      "title": "Brass Ballot Urn",
+      "alt": "Editorial gouache illustration of a brass ballot urn with a domed lid and a narrow slot, on a wooden base.",
+      "path": "images/articles/spot/lib-policy-brass-ballot-urn.png",
       "tags": [
         "policy",
-        "ballot"
+        "brass",
+        "ballot",
+        "urn"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
@@ -4939,16 +4941,17 @@
       "lastUsed": null
     },
     {
-      "id": "lib-pop-concert-poster-blank",
-      "slug": "concert-poster-blank",
+      "id": "lib-pop-guitar-amp-stack",
+      "slug": "guitar-amp-stack",
       "category": "pop-culture-gaming",
-      "title": "Blank Concert Poster",
-      "alt": "Editorial gouache illustration of a blank concert poster.",
-      "path": "images/articles/spot/lib-pop-concert-poster-blank.png",
+      "title": "Guitar Amplifier Stack",
+      "alt": "Editorial gouache illustration of a stack of two guitar amplifier cabinets, a smaller head on a larger speaker cabinet.",
+      "path": "images/articles/spot/lib-pop-guitar-amp-stack.png",
       "tags": [
         "pop",
-        "concert",
-        "poster"
+        "guitar",
+        "amplifier",
+        "stack"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
@@ -5073,6 +5076,1014 @@
         "sidecar",
         "glass",
         "pipe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-corner-shop",
+      "slug": "corner-shop",
+      "category": "business-retail",
+      "title": "Corner Shop",
+      "alt": "Editorial gouache illustration of a corner shop building with blank signs.",
+      "path": "images/articles/spot/lib-business-corner-shop.png",
+      "tags": [
+        "business",
+        "corner",
+        "shop"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-forklift",
+      "slug": "forklift",
+      "category": "business-retail",
+      "title": "Forklift",
+      "alt": "Editorial gouache illustration of a forklift, no logos.",
+      "path": "images/articles/spot/lib-business-forklift.png",
+      "tags": [
+        "business",
+        "forklift"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-hand-truck",
+      "slug": "hand-truck",
+      "category": "business-retail",
+      "title": "Hand Truck",
+      "alt": "Editorial gouache illustration of a hand truck with boxes.",
+      "path": "images/articles/spot/lib-business-hand-truck.png",
+      "tags": [
+        "business",
+        "hand",
+        "truck"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-pallet-jack",
+      "slug": "pallet-jack",
+      "category": "business-retail",
+      "title": "Pallet Jack",
+      "alt": "Editorial gouache illustration of a pallet jack.",
+      "path": "images/articles/spot/lib-business-pallet-jack.png",
+      "tags": [
+        "business",
+        "pallet",
+        "jack"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-pallet",
+      "slug": "pallet",
+      "category": "business-retail",
+      "title": "Shipping Pallet",
+      "alt": "Editorial gouache illustration of a wooden shipping pallet with boxes.",
+      "path": "images/articles/spot/lib-business-pallet.png",
+      "tags": [
+        "business",
+        "shipping",
+        "pallet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-shop-window",
+      "slug": "shop-window",
+      "category": "business-retail",
+      "title": "Shop Window Display",
+      "alt": "Editorial gouache illustration of a shop window display with blank sign.",
+      "path": "images/articles/spot/lib-business-shop-window.png",
+      "tags": [
+        "business",
+        "shop",
+        "window",
+        "display"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-strip-mall-store",
+      "slug": "strip-mall-store",
+      "category": "business-retail",
+      "title": "Strip Mall Store",
+      "alt": "Editorial gouache illustration of a strip mall storefront with blank signs.",
+      "path": "images/articles/spot/lib-business-strip-mall-store.png",
+      "tags": [
+        "business",
+        "strip",
+        "mall",
+        "store"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-trade-show-booth",
+      "slug": "trade-show-booth",
+      "category": "business-retail",
+      "title": "Trade Show Booth",
+      "alt": "Editorial gouache illustration of a trade show booth with blank panels.",
+      "path": "images/articles/spot/lib-business-trade-show-booth.png",
+      "tags": [
+        "business",
+        "trade",
+        "show",
+        "booth"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-warehouse",
+      "slug": "warehouse",
+      "category": "business-retail",
+      "title": "Warehouse Building",
+      "alt": "Editorial gouache illustration of a warehouse building.",
+      "path": "images/articles/spot/lib-business-warehouse.png",
+      "tags": [
+        "business",
+        "warehouse",
+        "building"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-cleaning-solution-blank",
+      "slug": "cleaning-solution-blank",
+      "category": "gear-accessories",
+      "title": "Blank Cleaning Solution",
+      "alt": "Editorial gouache illustration of a bottle of glass cleaning solution with blank label.",
+      "path": "images/articles/spot/lib-gear-cleaning-solution-blank.png",
+      "tags": [
+        "gear",
+        "cleaning",
+        "solution"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-cotton-swabs",
+      "slug": "cotton-swabs",
+      "category": "gear-accessories",
+      "title": "Cotton Swabs",
+      "alt": "Editorial gouache illustration of cotton swabs.",
+      "path": "images/articles/spot/lib-gear-cotton-swabs.png",
+      "tags": [
+        "gear",
+        "cotton",
+        "swabs"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-pipe-color-changing",
+      "slug": "glass-pipe-color-changing",
+      "category": "gear-accessories",
+      "title": "Color-Changing Glass Pipe",
+      "alt": "Editorial gouache illustration of a color-changing glass spoon pipe.",
+      "path": "images/articles/spot/lib-gear-glass-pipe-color-changing.png",
+      "tags": [
+        "gear",
+        "color",
+        "changing",
+        "glass",
+        "pipe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-pipe-frit",
+      "slug": "glass-pipe-frit",
+      "category": "gear-accessories",
+      "title": "Frit Glass Pipe",
+      "alt": "Editorial gouache illustration of a frit-covered glass pipe.",
+      "path": "images/articles/spot/lib-gear-glass-pipe-frit.png",
+      "tags": [
+        "gear",
+        "frit",
+        "glass",
+        "pipe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-pipe-wrap-rake",
+      "slug": "glass-pipe-wrap-rake",
+      "category": "gear-accessories",
+      "title": "Wrap-and-Rake Glass Pipe",
+      "alt": "Editorial gouache illustration of a wrap-and-rake glass pipe.",
+      "path": "images/articles/spot/lib-gear-glass-pipe-wrap-rake.png",
+      "tags": [
+        "gear",
+        "wrap",
+        "rake",
+        "glass",
+        "pipe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-isopropyl-bottle-blank",
+      "slug": "isopropyl-bottle-blank",
+      "category": "gear-accessories",
+      "title": "Blank Alcohol Bottle",
+      "alt": "Editorial gouache illustration of a bottle of cleaning alcohol with blank label.",
+      "path": "images/articles/spot/lib-gear-isopropyl-bottle-blank.png",
+      "tags": [
+        "gear",
+        "alcohol",
+        "bottle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-kief-scraper",
+      "slug": "kief-scraper",
+      "category": "gear-accessories",
+      "title": "Kief Scraper",
+      "alt": "Editorial gouache illustration of a small kief scraper.",
+      "path": "images/articles/spot/lib-gear-kief-scraper.png",
+      "tags": [
+        "gear",
+        "kief",
+        "scraper"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-pipe-cleaners",
+      "slug": "pipe-cleaners",
+      "category": "gear-accessories",
+      "title": "Pipe Cleaners",
+      "alt": "Editorial gouache illustration of a bundle of pipe cleaners.",
+      "path": "images/articles/spot/lib-gear-pipe-cleaners.png",
+      "tags": [
+        "gear",
+        "pipe",
+        "cleaners"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-clone-cutting",
+      "slug": "clone-cutting",
+      "category": "grow-cultivation",
+      "title": "Rooted Clone Cutting",
+      "alt": "Editorial gouache illustration of a rooted plant cutting in a small cube.",
+      "path": "images/articles/spot/lib-grow-clone-cutting.png",
+      "tags": [
+        "grow",
+        "rooted",
+        "clone",
+        "cutting"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-grow-tent-closed",
+      "slug": "grow-tent-closed",
+      "category": "grow-cultivation",
+      "title": "Closed Grow Tent",
+      "alt": "Editorial gouache illustration of a closed fabric grow tent.",
+      "path": "images/articles/spot/lib-grow-grow-tent-closed.png",
+      "tags": [
+        "grow",
+        "closed",
+        "tent"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-heat-mat",
+      "slug": "heat-mat",
+      "category": "grow-cultivation",
+      "title": "Seedling Heat Mat",
+      "alt": "Editorial gouache illustration of a seedling heat mat with a small thermostat, blank display.",
+      "path": "images/articles/spot/lib-grow-heat-mat.png",
+      "tags": [
+        "grow",
+        "seedling",
+        "heat",
+        "mat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-propagation-tray",
+      "slug": "propagation-tray",
+      "category": "grow-cultivation",
+      "title": "Propagation Tray",
+      "alt": "Editorial gouache illustration of a propagation tray with a clear lid.",
+      "path": "images/articles/spot/lib-grow-propagation-tray.png",
+      "tags": [
+        "grow",
+        "propagation",
+        "tray"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-rockwool-cube",
+      "slug": "rockwool-cube",
+      "category": "grow-cultivation",
+      "title": "Rockwool Starter Cube",
+      "alt": "Editorial gouache illustration of a rockwool starter cube with a seedling.",
+      "path": "images/articles/spot/lib-grow-rockwool-cube.png",
+      "tags": [
+        "grow",
+        "rockwool",
+        "starter",
+        "cube"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-seed-vial",
+      "slug": "seed-vial",
+      "category": "grow-cultivation",
+      "title": "Glass Seed Vial",
+      "alt": "Editorial gouache illustration of a small glass vial of seeds with a cork, blank label.",
+      "path": "images/articles/spot/lib-grow-seed-vial.png",
+      "tags": [
+        "grow",
+        "glass",
+        "seed",
+        "vial"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-seedling-pot",
+      "slug": "seedling-pot",
+      "category": "grow-cultivation",
+      "title": "Seedling in Peat Pot",
+      "alt": "Editorial gouache illustration of a young seedling in a biodegradable peat pot.",
+      "path": "images/articles/spot/lib-grow-seedling-pot.png",
+      "tags": [
+        "grow",
+        "seedling",
+        "in",
+        "peat",
+        "pot"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-sprouted-seed",
+      "slug": "sprouted-seed",
+      "category": "grow-cultivation",
+      "title": "Sprouted Seed",
+      "alt": "Editorial gouache illustration of a sprouted seed with a tiny taproot.",
+      "path": "images/articles/spot/lib-grow-sprouted-seed.png",
+      "tags": [
+        "grow",
+        "sprouted",
+        "seed"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-breakfast-plate",
+      "slug": "breakfast-plate",
+      "category": "munchies-food",
+      "title": "Breakfast Plate",
+      "alt": "Editorial gouache illustration of a breakfast plate with eggs, bacon and toast.",
+      "path": "images/articles/spot/lib-munchies-breakfast-plate.png",
+      "tags": [
+        "munchies",
+        "breakfast",
+        "plate"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-charcuterie-board",
+      "slug": "charcuterie-board",
+      "category": "munchies-food",
+      "title": "Charcuterie Board",
+      "alt": "Editorial gouache illustration of a charcuterie board with meats, cheese and olives.",
+      "path": "images/articles/spot/lib-munchies-charcuterie-board.png",
+      "tags": [
+        "munchies",
+        "charcuterie",
+        "board"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-cheese-wedge",
+      "slug": "cheese-wedge",
+      "category": "munchies-food",
+      "title": "Cheese Wedge",
+      "alt": "Editorial gouache illustration of a wedge of cheese.",
+      "path": "images/articles/spot/lib-munchies-cheese-wedge.png",
+      "tags": [
+        "munchies",
+        "cheese",
+        "wedge"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-crackers",
+      "slug": "crackers",
+      "category": "munchies-food",
+      "title": "Crackers",
+      "alt": "Editorial gouache illustration of a stack of crackers.",
+      "path": "images/articles/spot/lib-munchies-crackers.png",
+      "tags": [
+        "munchies",
+        "crackers"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-dinner-plate",
+      "slug": "dinner-plate",
+      "category": "munchies-food",
+      "title": "Dinner Plate",
+      "alt": "Editorial gouache illustration of a dinner plate with steak, potatoes and vegetables.",
+      "path": "images/articles/spot/lib-munchies-dinner-plate.png",
+      "tags": [
+        "munchies",
+        "dinner",
+        "plate"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-jam-jar",
+      "slug": "jam-jar",
+      "category": "munchies-food",
+      "title": "Jam Jar",
+      "alt": "Editorial gouache illustration of a jam jar with blank label.",
+      "path": "images/articles/spot/lib-munchies-jam-jar.png",
+      "tags": [
+        "munchies",
+        "jam",
+        "jar"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-sampler-platter",
+      "slug": "sampler-platter",
+      "category": "munchies-food",
+      "title": "Sampler Platter",
+      "alt": "Editorial gouache illustration of a sampler platter of appetizers.",
+      "path": "images/articles/spot/lib-munchies-sampler-platter.png",
+      "tags": [
+        "munchies",
+        "sampler",
+        "platter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-snack-plate",
+      "slug": "snack-plate",
+      "category": "munchies-food",
+      "title": "Snack Plate",
+      "alt": "Editorial gouache illustration of a snack plate with cheese, crackers and fruit.",
+      "path": "images/articles/spot/lib-munchies-snack-plate.png",
+      "tags": [
+        "munchies",
+        "snack",
+        "plate"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-appeal-brief-blank",
+      "slug": "appeal-brief-blank",
+      "category": "policy-law",
+      "title": "Blank Appeal Brief",
+      "alt": "Editorial gouache illustration of a blank appeal brief with no readable text.",
+      "path": "images/articles/spot/lib-policy-appeal-brief-blank.png",
+      "tags": [
+        "policy",
+        "appeal",
+        "brief"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-court-transcript-blank",
+      "slug": "court-transcript-blank",
+      "category": "policy-law",
+      "title": "Blank Court Transcript",
+      "alt": "Editorial gouache illustration of a blank court transcript with lines and no readable text.",
+      "path": "images/articles/spot/lib-policy-court-transcript-blank.png",
+      "tags": [
+        "policy",
+        "court",
+        "transcript"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-expungement-folder-blank",
+      "slug": "expungement-folder-blank",
+      "category": "policy-law",
+      "title": "Blank Record-Clearing Folder",
+      "alt": "Editorial gouache illustration of a blank record-clearing folder with no readable text.",
+      "path": "images/articles/spot/lib-policy-expungement-folder-blank.png",
+      "tags": [
+        "policy",
+        "record",
+        "clearing",
+        "folder"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-jury-summons-blank",
+      "slug": "jury-summons-blank",
+      "category": "policy-law",
+      "title": "Blank Jury Summons",
+      "alt": "Editorial gouache illustration of a blank jury summons notice with no readable text.",
+      "path": "images/articles/spot/lib-policy-jury-summons-blank.png",
+      "tags": [
+        "policy",
+        "jury",
+        "summons"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-legislative-bill-blank",
+      "slug": "legislative-bill-blank",
+      "category": "policy-law",
+      "title": "Blank Legislative Bill",
+      "alt": "Editorial gouache illustration of a blank legislative bill with lines and no readable text.",
+      "path": "images/articles/spot/lib-policy-legislative-bill-blank.png",
+      "tags": [
+        "policy",
+        "legislative",
+        "bill"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-pardon-certificate-blank",
+      "slug": "pardon-certificate-blank",
+      "category": "policy-law",
+      "title": "Blank Pardon Certificate",
+      "alt": "Editorial gouache illustration of a blank pardon certificate with a seal and no readable text.",
+      "path": "images/articles/spot/lib-policy-pardon-certificate-blank.png",
+      "tags": [
+        "policy",
+        "pardon",
+        "certificate"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-subpoena-blank",
+      "slug": "subpoena-blank",
+      "category": "policy-law",
+      "title": "Blank Subpoena",
+      "alt": "Editorial gouache illustration of a blank subpoena with no readable text.",
+      "path": "images/articles/spot/lib-policy-subpoena-blank.png",
+      "tags": [
+        "policy",
+        "subpoena"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-warrant-blank",
+      "slug": "warrant-blank",
+      "category": "policy-law",
+      "title": "Blank Warrant",
+      "alt": "Editorial gouache illustration of a blank warrant with no readable text.",
+      "path": "images/articles/spot/lib-policy-warrant-blank.png",
+      "tags": [
+        "policy",
+        "warrant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-baseball-bat",
+      "slug": "baseball-bat",
+      "category": "pop-culture-gaming",
+      "title": "Baseball Bat",
+      "alt": "Editorial gouache illustration of a baseball bat.",
+      "path": "images/articles/spot/lib-pop-baseball-bat.png",
+      "tags": [
+        "pop",
+        "baseball",
+        "bat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-baseball-cap-blank",
+      "slug": "baseball-cap-blank",
+      "category": "pop-culture-gaming",
+      "title": "Blank Baseball Cap",
+      "alt": "Editorial gouache illustration of a baseball cap with no logo.",
+      "path": "images/articles/spot/lib-pop-baseball-cap-blank.png",
+      "tags": [
+        "pop",
+        "baseball",
+        "cap"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-baseball-glove",
+      "slug": "baseball-glove",
+      "category": "pop-culture-gaming",
+      "title": "Baseball Glove",
+      "alt": "Editorial gouache illustration of a baseball glove.",
+      "path": "images/articles/spot/lib-pop-baseball-glove.png",
+      "tags": [
+        "pop",
+        "baseball",
+        "glove"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-baseball",
+      "slug": "baseball",
+      "category": "pop-culture-gaming",
+      "title": "Baseball",
+      "alt": "Editorial gouache illustration of a baseball.",
+      "path": "images/articles/spot/lib-pop-baseball.png",
+      "tags": [
+        "pop",
+        "baseball"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-football",
+      "slug": "football",
+      "category": "pop-culture-gaming",
+      "title": "Football",
+      "alt": "Editorial gouache illustration of a football.",
+      "path": "images/articles/spot/lib-pop-football.png",
+      "tags": [
+        "pop",
+        "football"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-soccer-ball",
+      "slug": "soccer-ball",
+      "category": "pop-culture-gaming",
+      "title": "Soccer Ball",
+      "alt": "Editorial gouache illustration of a soccer ball.",
+      "path": "images/articles/spot/lib-pop-soccer-ball.png",
+      "tags": [
+        "pop",
+        "soccer",
+        "ball"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-sports-jersey-blank",
+      "slug": "sports-jersey-blank",
+      "category": "pop-culture-gaming",
+      "title": "Blank Sports Jersey",
+      "alt": "Editorial gouache illustration of a sports jersey with no numbers or logos.",
+      "path": "images/articles/spot/lib-pop-sports-jersey-blank.png",
+      "tags": [
+        "pop",
+        "sports",
+        "jersey"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-tennis-racket",
+      "slug": "tennis-racket",
+      "category": "pop-culture-gaming",
+      "title": "Tennis Racket",
+      "alt": "Editorial gouache illustration of a tennis racket.",
+      "path": "images/articles/spot/lib-pop-tennis-racket.png",
+      "tags": [
+        "pop",
+        "tennis",
+        "racket"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-beaker-set",
+      "slug": "beaker-set",
+      "category": "science-lab",
+      "title": "Set of Beakers",
+      "alt": "Editorial gouache illustration of a set of glass beakers of different sizes with no numbers.",
+      "path": "images/articles/spot/lib-science-beaker-set.png",
+      "tags": [
+        "science",
+        "set",
+        "beakers"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-chemical-cabinet",
+      "slug": "chemical-cabinet",
+      "category": "science-lab",
+      "title": "Chemical Storage Cabinet",
+      "alt": "Editorial gouache illustration of a chemical storage cabinet with blank labels.",
+      "path": "images/articles/spot/lib-science-chemical-cabinet.png",
+      "tags": [
+        "science",
+        "chemical",
+        "storage",
+        "cabinet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-lab-bench",
+      "slug": "lab-bench",
+      "category": "science-lab",
+      "title": "Laboratory Bench",
+      "alt": "Editorial gouache illustration of a laboratory bench with glassware.",
+      "path": "images/articles/spot/lib-science-lab-bench.png",
+      "tags": [
+        "science",
+        "laboratory",
+        "bench"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-lab-cart",
+      "slug": "lab-cart",
+      "category": "science-lab",
+      "title": "Laboratory Cart",
+      "alt": "Editorial gouache illustration of a laboratory cart with glassware.",
+      "path": "images/articles/spot/lib-science-lab-cart.png",
+      "tags": [
+        "science",
+        "laboratory",
+        "cart"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-lab-glassware-rack",
+      "slug": "lab-glassware-rack",
+      "category": "science-lab",
+      "title": "Glassware Drying Rack",
+      "alt": "Editorial gouache illustration of a laboratory glassware drying rack.",
+      "path": "images/articles/spot/lib-science-lab-glassware-rack.png",
+      "tags": [
+        "science",
+        "glassware",
+        "drying",
+        "rack"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-lab-stool",
+      "slug": "lab-stool",
+      "category": "science-lab",
+      "title": "Laboratory Stool",
+      "alt": "Editorial gouache illustration of a laboratory stool.",
+      "path": "images/articles/spot/lib-science-lab-stool.png",
+      "tags": [
+        "science",
+        "laboratory",
+        "stool"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-reagent-shelf",
+      "slug": "reagent-shelf",
+      "category": "science-lab",
+      "title": "Reagent Shelf",
+      "alt": "Editorial gouache illustration of a reagent shelf with bottles with blank labels.",
+      "path": "images/articles/spot/lib-science-reagent-shelf.png",
+      "tags": [
+        "science",
+        "reagent",
+        "shelf"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-test-tube-set",
+      "slug": "test-tube-set",
+      "category": "science-lab",
+      "title": "Set of Test Tubes",
+      "alt": "Editorial gouache illustration of a set of test tubes in a rack.",
+      "path": "images/articles/spot/lib-science-test-tube-set.png",
+      "tags": [
+        "science",
+        "set",
+        "test",
+        "tubes"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-beach-cooler",
+      "slug": "beach-cooler",
+      "category": "socal-culture",
+      "title": "Vintage Beach Cooler",
+      "alt": "Editorial gouache illustration of a vintage metal beach cooler with the lid closed.",
+      "path": "images/articles/spot/lib-socal-beach-cooler.png",
+      "tags": [
+        "socal",
+        "vintage",
+        "beach",
+        "cooler"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-beach-cruiser-helmet",
+      "slug": "beach-cruiser-helmet",
+      "category": "socal-culture",
+      "title": "Retro Skate Helmet",
+      "alt": "Editorial gouache illustration of a retro skate helmet with stickers that have no writing.",
+      "path": "images/articles/spot/lib-socal-beach-cruiser-helmet.png",
+      "tags": [
+        "socal",
+        "retro",
+        "skate",
+        "helmet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-beach-towel-roll",
+      "slug": "beach-towel-roll",
+      "category": "socal-culture",
+      "title": "Rolled Striped Beach Towel",
+      "alt": "Editorial gouache illustration of a rolled striped beach towel tied with a strap.",
+      "path": "images/articles/spot/lib-socal-beach-towel-roll.png",
+      "tags": [
+        "socal",
+        "rolled",
+        "striped",
+        "beach",
+        "towel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-boogie-board",
+      "slug": "boogie-board",
+      "category": "socal-culture",
+      "title": "Boogie Board",
+      "alt": "Editorial gouache illustration of a foam boogie board with a coiled wrist leash.",
+      "path": "images/articles/spot/lib-socal-boogie-board.png",
+      "tags": [
+        "socal",
+        "boogie",
+        "board"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-flip-flops",
+      "slug": "flip-flops",
+      "category": "socal-culture",
+      "title": "Beach Flip-Flops",
+      "alt": "Editorial gouache illustration of a pair of rubber beach flip-flops.",
+      "path": "images/articles/spot/lib-socal-flip-flops.png",
+      "tags": [
+        "socal",
+        "beach",
+        "flip",
+        "flops"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-longboard-deck",
+      "slug": "longboard-deck",
+      "category": "socal-culture",
+      "title": "Pintail Longboard",
+      "alt": "Editorial gouache illustration of a wooden pintail longboard skateboard seen from above at an angle.",
+      "path": "images/articles/spot/lib-socal-longboard-deck.png",
+      "tags": [
+        "socal",
+        "pintail",
+        "longboard"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-sand-dollar",
+      "slug": "sand-dollar",
+      "category": "socal-culture",
+      "title": "Sand Dollar",
+      "alt": "Editorial gouache illustration of a pale sand dollar shell.",
+      "path": "images/articles/spot/lib-socal-sand-dollar.png",
+      "tags": [
+        "socal",
+        "sand",
+        "dollar"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-sandcastle-bucket",
+      "slug": "sandcastle-bucket",
+      "category": "socal-culture",
+      "title": "Sandcastle and Bucket",
+      "alt": "Editorial gouache illustration of a small sandcastle beside a tin beach bucket and shovel.",
+      "path": "images/articles/spot/lib-socal-sandcastle-bucket.png",
+      "tags": [
+        "socal",
+        "sandcastle",
+        "bucket"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-tide-pool-starfish",
+      "slug": "tide-pool-starfish",
+      "category": "socal-culture",
+      "title": "Tide Pool Starfish",
+      "alt": "Editorial gouache illustration of an orange starfish resting on a wet tide-pool rock with small shells.",
+      "path": "images/articles/spot/lib-socal-tide-pool-starfish.png",
+      "tags": [
+        "socal",
+        "tide",
+        "pool",
+        "starfish"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

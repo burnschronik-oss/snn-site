@@ -6984,17 +6984,20 @@
       },
       {
         "n": 5,
-        "id": "lib-policy-ballot",
-        "slug": "ballot",
-        "title": "Blank Ballot",
+        "id": "lib-policy-brass-ballot-urn",
+        "slug": "brass-ballot-urn",
+        "title": "Brass Ballot Urn",
         "category": "policy-law",
-        "prompt": "a blank paper ballot with empty boxes and no text",
-        "alt": "Editorial gouache illustration of a blank paper ballot with empty boxes and no text.",
+        "prompt": "a brass ballot urn with a domed lid and a narrow slot, on a wooden base",
+        "alt": "Editorial gouache illustration of a brass ballot urn with a domed lid and a narrow slot, on a wooden base.",
         "tags": [
           "policy",
-          "ballot"
+          "brass",
+          "ballot",
+          "urn"
         ],
-        "pilot": true
+        "pilot": true,
+        "replaced": "lib-policy-ballot"
       },
       {
         "n": 6,
@@ -20516,18 +20519,20 @@
       },
       {
         "n": 8,
-        "id": "lib-pop-concert-poster-blank",
-        "slug": "concert-poster-blank",
-        "title": "Blank Concert Poster",
+        "id": "lib-pop-guitar-amp-stack",
+        "slug": "guitar-amp-stack",
+        "title": "Guitar Amplifier Stack",
         "category": "pop-culture-gaming",
-        "prompt": "a blank concert poster",
-        "alt": "Editorial gouache illustration of a blank concert poster.",
+        "prompt": "a stack of two guitar amplifier cabinets, a smaller head on a larger speaker cabinet, tweed covering, no logos",
+        "alt": "Editorial gouache illustration of a stack of two guitar amplifier cabinets, a smaller head on a larger speaker cabinet.",
         "tags": [
           "pop",
-          "concert",
-          "poster"
+          "guitar",
+          "amplifier",
+          "stack"
         ],
-        "pilot": true
+        "pilot": true,
+        "replaced": "lib-pop-concert-poster-blank"
       },
       {
         "n": 9,
@@ -23997,8 +24002,8 @@
       },
       {
         "n": 16,
-        "id": "lib-gear-glass-pipe- Frit",
-        "slug": "glass-pipe- Frit",
+        "id": "lib-gear-glass-pipe-frit",
+        "slug": "glass-pipe-frit",
         "title": "Frit Glass Pipe",
         "category": "gear-accessories",
         "prompt": "a frit-covered glass pipe",
@@ -27281,5 +27286,17 @@
         "pilot": false
       }
     ]
-  }
+  },
+  "replacements": [
+    {
+      "oldId": "lib-policy-ballot",
+      "newId": "lib-policy-brass-ballot-urn",
+      "reason": "Blank Ballot came out as a plain rectangle"
+    },
+    {
+      "oldId": "lib-pop-concert-poster-blank",
+      "newId": "lib-pop-guitar-amp-stack",
+      "reason": "Blank Concert Poster came out as a plain rectangle"
+    }
+  ]
 }
