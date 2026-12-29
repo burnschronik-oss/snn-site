@@ -818,6 +818,7 @@ function validateFood(food, where) {
   link(food.source, `${where}.source`);
   alsoLink(food.also, `${where}.also`);
   const place = food.place;
+  if (place === undefined) return;
   only(place, ["area", "name", "address", "hours", "note", "link", "image"], `${where}.place`);
   ["area", "name", "address", "hours", "note"].forEach((key) => str(place, key, `${where}.place`));
   link(place.link, `${where}.place.link`);
@@ -1898,7 +1899,7 @@ function renderFood(food, sectionId, prefix) {
         ${paragraphs(food.body)}
         <p class="meta"><b>Source:</b> ${extLink(food.source.href, food.source.label, "src")}${extra}</p>
       </div>
-      <div class="foodday-place">
+${food.place ? `      <div class="foodday-place">
         ${renderPlaceFigure(food.place.image, prefix)}
         <span class="area">${esc(food.place.area)}</span>
         <h3>${esc(food.place.name)}</h3>
@@ -1907,7 +1908,7 @@ function renderFood(food, sectionId, prefix) {
         <p>${inline(food.place.note)}</p>
         ${extLink(food.place.link.href, food.place.link.label, "src")}
       </div>
-    </article>
+` : ""}    </article>
   </section>`;
 }
 

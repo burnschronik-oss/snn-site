@@ -1,0 +1,539 @@
+{
+  "date": "2026-12-29",
+  "issue": 26,
+  "weekday": "Tuesday",
+  "dateDisplay": "December 29, 2026",
+  "dateShort": "Dec. 29, 2026",
+  "location": "Temecula, CA",
+  "ticker": [
+    {
+      "text": "Feature: Ask for the Lab Report: 14 of California's 18 Cannabis Testing Labs Are in SoCal",
+      "link": "https://thestonerpost.com/culture/socal-cannabis-testing-labs-read-certificate-of-analysis/"
+    },
+    {
+      "text": "Massachusetts: Massachusetts Lawmakers Reach Deal to Let Veterans Get Medical Marijuana Cards With VA Records",
+      "link": "https://thestonerpost.com/news/2026/12/29/massachusetts-bill-veterans-medical-marijuana-va-records/"
+    },
+    {
+      "text": "Virginia: Virginia Sends Final Recreational Weed Sales Rules to Attorney General for Review",
+      "link": "https://thestonerpost.com/news/2026/12/29/virginia-adult-use-cannabis-regulations-attorney-general/"
+    },
+    {
+      "text": "Courts: Supreme Court to Consider Two Marijuana Cases in January, Including Sacramento Residency Rule",
+      "link": "https://thestonerpost.com/news/2026/12/29/supreme-court-january-8-marijuana-gun-residency-cases/"
+    },
+    {
+      "text": "Lifestyle: Santa Ana's Craft Side: Northern California Flower Becomes Orange County Rosin and Gummies",
+      "link": "https://thestonerpost.com/culture/santa-ana-craft-cannabis-my-green-network-tropicanna/"
+    },
+    {
+      "text": "Lifestyle: Vista Gets a New Cannabis Manufacturer as SOCAL-ORGANICS Receives State Licenses",
+      "link": "https://thestonerpost.com/culture/vista-socal-organics-new-cannabis-manufacturer-distribution/"
+    },
+    {
+      "text": "Grow: Protecting a Legal California Home Garden From Winter Frost and Rain",
+      "link": "https://thestonerpost.com/grow/winter-frost-rain-protection-california-home-grow/"
+    },
+    {
+      "text": "Grow: Chemdog Turns 35: The Breeder Behind 13 Seeds From 1991 Still Picks Plants by Smell",
+      "link": "https://thestonerpost.com/grow/chemdog-35-years-greg-krzanowski-genetics-history/"
+    },
+    {
+      "text": "Pop Culture: Cypress Hill Says the Music Business Kept Rejecting Its Weed Songs Before a Double-Platinum Debut",
+      "link": "https://thestonerpost.com/news/2026/12/29/cypress-hill-debut-35-years-south-gate-weed-rap/"
+    }
+  ],
+  "topStories": {
+    "intro": "US cannabis news: policy, law, business, science and culture. Our summaries are original; every story links to its source.",
+    "lead": {
+      "category": "Lifestyle & Culture · SoCal Local",
+      "categoryClass": "life",
+      "source": "The Stoner Post",
+      "published": "Feature, Dec. 29, 2026",
+      "headline": "Ask for the Lab Report: 14 of California's 18 Cannabis Testing Labs Are in SoCal",
+      "body": "Three days from now, you can walk up to the counter at any licensed California dispensary and ask to see the lab report for the weed you're about to buy. Starting Friday, Jan. 1, 2027, the store has to show it to you. That's the change in Assembly Bill 1965, which Gov. Gavin Newsom signed on Sept. 27.\n\nWe went into the Department of Cannabis Control's public license database to see who writes those reports. The data, refreshed Dec. 28, shows 18 active testing laboratory licenses in the entire state. Fourteen of them are in Southern California.",
+      "link": {
+        "href": "https://thestonerpost.com/culture/socal-cannabis-testing-labs-read-certificate-of-analysis/",
+        "label": "Read the full feature →"
+      },
+      "also": {
+        "href": "https://search.cannabis.ca.gov/",
+        "label": "California DCC license search",
+        "prefix": "source:"
+      },
+      "id": "socal-testing-labs"
+    },
+    "secondary": [
+      {
+        "category": "Lifestyle & Culture · Craft Cannabis",
+        "categoryClass": "cult",
+        "source": "The Stoner Post",
+        "published": "Column, Dec. 29, 2026",
+        "headline": "Santa Ana's Craft Side: Northern California Flower Becomes Orange County Rosin and Gummies",
+        "body": "Santa Ana is best known to weed shoppers for having a lot of dispensaries. Behind those counters, the city also has a manufacturing scene where crops from small Northern California farms get turned into finished craft products.\n\nOne example is My Green Network, a Santa Ana facility that Travel Santa Ana described in November 2024 as a community-driven space for artisanal farmers and craft brands. The state license database checked Dec. 29 lists two active My Green Network licenses in Santa Ana, a Type 6 manufacturing license and a distributor license, both issued in February 2022.",
+        "link": {
+          "href": "https://thestonerpost.com/culture/santa-ana-craft-cannabis-my-green-network-tropicanna/",
+          "label": "Read the full column →"
+        }
+      },
+      {
+        "category": "Pop Culture",
+        "categoryClass": "pop",
+        "source": "Parade",
+        "published": "Dec. 22, 2026",
+        "headline": "Cypress Hill Says the Music Business Kept Rejecting Its Weed Songs Before a Double-Platinum Debut",
+        "body": "Before Cypress Hill's self-titled debut made the South Gate group famous, the music industry kept turning the band down. B-Real said during a recent SiriusXM Shade 45 conversation that industry listeners didn't get the group's weed themes or its offbeat flows, Parade reported on Dec. 22.\n\nCypress Hill released the album on Aug. 13, 1991. It introduced B-Real, Sen Dog and producer DJ Muggs, whose beats drew on hard rock and psychedelic records. Parade reported that the album peaked at No. 31 on the Billboard 200 and went double platinum.",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/29/cypress-hill-debut-35-years-south-gate-weed-rap/",
+          "label": "Read the full story →"
+        }
+      }
+    ],
+    "more": [
+      {
+        "category": "State Law · Massachusetts",
+        "categoryClass": "state",
+        "source": "Massachusetts General Court",
+        "published": "Dec. 28, 2026",
+        "headline": "Massachusetts Lawmakers Reach Deal to Let Veterans Get Medical Marijuana Cards With VA Records",
+        "body": "Massachusetts veterans who get their care through the federal Department of Veterans Affairs could soon register for medical marijuana without a separate doctor's recommendation. House and Senate negotiators filed the compromise, numbered H. 5759, on Monday, Dec. 28, according to the state legislature's bill history.\n\nUnder the deal, a veteran could show VA documents diagnosing a qualifying condition. VA providers are still barred from filling out medical marijuana recommendations themselves, Marijuana Moment reported on Dec. 29, so many veterans now have to find and pay an outside doctor.",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/29/massachusetts-bill-veterans-medical-marijuana-va-records/",
+          "label": "Read the full story →"
+        }
+      },
+      {
+        "category": "State Policy · Virginia",
+        "categoryClass": "state",
+        "source": "Virginia Regulatory Town Hall",
+        "published": "Dec. 28, 2026",
+        "headline": "Virginia Sends Final Recreational Weed Sales Rules to Attorney General for Review",
+        "body": "Virginia's cannabis regulators sent their final rules for recreational marijuana sales to the state attorney general's office on Monday, Dec. 28. The attorney general's review of the licensing regulations is listed as in progress on Virginia Regulatory Town Hall.\n\nThe Marijuana Herald reported Tuesday that the Cannabis Control Authority also submitted rules on products, testing, labeling, packaging and enforcement, plus separate medical program fees. The agency's board approved the sales rules on Dec. 16.",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/29/virginia-adult-use-cannabis-regulations-attorney-general/",
+          "label": "Read the full story →"
+        }
+      },
+      {
+        "category": "Courts · Supreme Court",
+        "categoryClass": "fed",
+        "source": "Supreme Court of the United States",
+        "published": "Docket read Dec. 29, 2026",
+        "headline": "Supreme Court to Consider Two Marijuana Cases in January, Including Sacramento Residency Rule",
+        "body": "The U.S. Supreme Court is scheduled to consider two marijuana-related cases at its Jan. 8, 2027, conference. The justices will only decide whether to take the cases, and at least four of the nine would need to agree.\n\nOne case, Baxter v. United States, comes from Iowa, where police arrested Keshon Daveon Baxter with a firearm and marijuana in 2023. His lawyers want the court to decide whether the government can convict someone under the federal gun ban for unlawful drug users without proving the person's drug use made him dangerous, The Marijuana Herald reported on Dec. 28.",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/29/supreme-court-january-8-marijuana-gun-residency-cases/",
+          "label": "Read the full story →"
+        }
+      },
+      {
+        "category": "Lifestyle & Culture · SoCal Local",
+        "categoryClass": "life",
+        "source": "The Stoner Post",
+        "published": "Column, Dec. 29, 2026",
+        "headline": "Vista Gets a New Cannabis Manufacturer as SOCAL-ORGANICS Receives State Licenses",
+        "body": "Vista is already one of the closest places Temecula residents can go to visit a licensed dispensary. Now the North County city has another licensed cannabis manufacturer, one that plans to make and distribute products without running a storefront.\n\nThe Department of Cannabis Control's license database shows that SOCAL-ORGANICS received two state licenses on Dec. 17, 2026. One is a Type 6 manufacturing license, DCC-10005152, and the other is a distributor license, C11-0002123-LIC. Both were active when we checked on Dec. 29.",
+        "link": {
+          "href": "https://thestonerpost.com/culture/vista-socal-organics-new-cannabis-manufacturer-distribution/",
+          "label": "Read the full column →"
+        }
+      },
+      {
+        "category": "Grow",
+        "categoryClass": "cult",
+        "source": "The Stoner Post",
+        "published": "Grow, Dec. 29, 2026",
+        "headline": "Protecting a Legal California Home Garden From Winter Frost and Rain",
+        "body": "A winter afternoon in inland Southern California can feel like spring, and that night the backyard can drop close to freezing. If you have legal cannabis plants outside in a locked, private area, or in an unheated garage or shed, this is a good week to get a cold-night plan together.\n\nThis guide is for adults 21 and older. The Department of Cannabis Control says adults can grow up to six plants at home, and some cities and counties add their own rules, such as permits or a requirement to grow indoors. Under Health and Safety Code 11362.2, home plants and stored cannabis need to be kept in a locked space and out of view from public places. Check your state and local laws before growing, and keep any winter shelter just as private and locked.",
+        "link": {
+          "href": "https://thestonerpost.com/grow/winter-frost-rain-protection-california-home-grow/",
+          "label": "Read the grow guide →"
+        }
+      },
+      {
+        "category": "Grow",
+        "categoryClass": "cult",
+        "source": "The Stoner Post",
+        "published": "Grow, Dec. 29, 2026",
+        "headline": "Chemdog Turns 35: The Breeder Behind 13 Seeds From 1991 Still Picks Plants by Smell",
+        "body": "In August 1991, 18-year-old Greg Krzanowski opened a package of cannabis at his home in Massachusetts and found 13 seeds. Those seeds became the start of Chemdog, a genetic line whose fuel-like smell is still a reference point for growers 35 years later.\n\nKrzanowski, now 53 and known as Chemdog, told the story to Cannabis Now in an interview published Dec. 29. He's director of cultivation at Canna Provisions in Massachusetts and a co-founder of Arcana Collective.",
+        "link": {
+          "href": "https://thestonerpost.com/grow/chemdog-35-years-greg-krzanowski-genetics-history/",
+          "label": "Read the grow guide →"
+        }
+      }
+    ],
+    "calendar": [
+      {
+        "datetime": "2026-12-31",
+        "label": "Dec. 31",
+        "text": "New Year's Eve. California allows cannabis use on private property, not in public places.",
+        "link": {
+          "href": "https://thestonerpost.com/culture/new-years-eve-cannabis-california-hosting-timing-getting-home/",
+          "label": "Our guide"
+        }
+      },
+      {
+        "datetime": "2027-01-01",
+        "label": "Jan. 1",
+        "text": "Medicare's 10-year LEAD Model launches with hemp products meeting the 0.4 mg per container federal THC cap.",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/19/medicare-lead-model-medical-marijuana-june-2027/",
+          "label": "Our story"
+        }
+      },
+      {
+        "datetime": "2027-01-01",
+        "label": "Jan. 1",
+        "text": "California dispensaries must provide a product's certificate of analysis when a customer asks, under AB 1965.",
+        "link": {
+          "href": "https://thestonerpost.com/culture/socal-cannabis-testing-labs-read-certificate-of-analysis/",
+          "label": "Our feature"
+        }
+      },
+      {
+        "datetime": "2027-01-08",
+        "label": "Jan. 8",
+        "text": "Supreme Court conference on two marijuana-related cases, including the challenge to Sacramento's residency rule.",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/29/supreme-court-january-8-marijuana-gun-residency-cases/",
+          "label": "Our story"
+        }
+      },
+      {
+        "datetime": "2027-01-12",
+        "label": "Jan. 12",
+        "text": "CDFA begins accepting Cannabis Appellations Program petitions for outdoor, in-ground California cannabis.",
+        "link": {
+          "href": "https://thestonerpost.com/culture/california-cannabis-appellations-open-january/",
+          "label": "Our feature"
+        }
+      },
+      {
+        "datetime": "2027-01-31",
+        "label": "Jan. 31",
+        "text": "IRS Notice 2027-6 deadline for calendar-year mixed medical/rec operators to split off a separate medical business for 2026 280E relief.",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/19/irs-notice-2027-6-marijuana-tax-relief/",
+          "label": "Our story"
+        }
+      },
+      {
+        "datetime": "2027-06-01",
+        "label": "June 1",
+        "text": "Medicare's LEAD Model expands to allow approved ACOs in legal states to offer eligible state-licensed medical marijuana products.",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/19/medicare-lead-model-medical-marijuana-june-2027/",
+          "label": "Our story"
+        }
+      }
+    ]
+  },
+  "deals": {
+    "intro": "Verified SoCal dispensary deals from active California DCC licensees, checked Dec. 29, 2026. Confirm current store hours and menu pricing before you drive. Temecula does not allow retail storefronts; the closest licensed shops are in Wildomar, Lake Elsinore and Vista.",
+    "items": [
+      {
+        "region": "San Diego County · Vista",
+        "name": "The Cake House Vista",
+        "where": "1275 S Santa Fe Ave #103, Vista 92083",
+        "what": "Today's deals include 50% off ALMORA drinks and Heavy Hitters gummies",
+        "details": "On Dec. 29 the Vista page listed 50% off ALMORA lemonade drinks, 50% off Heavy Hitters Midnight Cherry gummies and 50% off select Sluggers infused pre-rolls, plus 50% off a first visit. Daily specials rotate. Confirm hours and stock before you go.",
+        "expires": "Daily rotation; while supplies last.",
+        "license": "C10-0000769-LIC (Adult-Use & Medicinal), exp. 12/29/2026",
+        "checked": "checked 2026-12-29",
+        "link": {
+          "href": "https://cakehousecannabis.com/location/vista/",
+          "label": "Retailer's deal page →"
+        },
+        "caveat": "DCC shows this store's license as active, with an expiration date of Dec. 29, 2026. This listing will drop after today unless we recheck the license.",
+        "expiresOn": "2026-12-29"
+      },
+      {
+        "region": "Riverside County · Wildomar",
+        "name": "The Cake House Wildomar",
+        "where": "32475 Clinton Keith Rd, Wildomar 92595",
+        "what": "Today's deals include 60% off MADE Pippen flower and 50% off select vapes",
+        "details": "Closest licensed Cake House location to Temecula and Murrieta. On Dec. 29 the Wildomar page listed 60% off MADE Pippen flower at $18 for 3.5g, plus 50% off select Claybourne Co. and Connected vapes. Daily specials rotate. Confirm hours and stock before you go.",
+        "expires": "Daily rotation; while supplies last.",
+        "license": "C10-0000859-LIC (Adult-Use & Medicinal), exp. 8/11/2027",
+        "checked": "checked 2026-12-29",
+        "link": {
+          "href": "https://cakehousecannabis.com/location/wildomar/",
+          "label": "Retailer's deal page →"
+        }
+      },
+      {
+        "region": "Riverside County · Lake Elsinore",
+        "name": "Gelato",
+        "where": "31875 Corydon Rd, Ste 140, Lake Elsinore 92530",
+        "what": "\"Happy hour\" 30% off the entire store, plus 50% off select brands",
+        "details": "Posted happy hour windows: 6:00–8:00 a.m., 4:20–5:20 p.m. and 8:30–9:30 p.m., out-the-door pricing with taxes included. On Dec. 29 the weekly deals page also listed 50% off Pacific Reserve, 50% off Rype Edibles and 50% off Miss Grass products. Gelato lists its Dime discount as Mondays only.",
+        "caveat": "The page says \"all month long\" without naming a specific end date. Confirm current hours and stock before you go.",
+        "license": "C10-0000920-LIC (Adult-Use & Medicinal), exp. 12/21/2027",
+        "checked": "checked 2026-12-29",
+        "link": {
+          "href": "https://gelatoretail.com/deals/",
+          "label": "Retailer's deal page →"
+        },
+        "expires": "No end date listed."
+      },
+      {
+        "region": "San Diego · Old Town",
+        "name": "KLOVER",
+        "where": "3500 Estudillo St, San Diego 92110",
+        "what": "30% off everything, every day",
+        "details": "Everyday 30% off shelf prices, plus 50% off select items, in-store and on same-day San Diego delivery. Confirm current hours and stock before going.",
+        "expires": "No end date listed (everyday pricing).",
+        "license": "C10-0000174-LIC (Adult-Use & Medicinal), exp. 6/11/2027",
+        "checked": "checked 2026-12-29",
+        "link": {
+          "href": "https://kloverup.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      }
+    ],
+    "closest": {
+      "title": "Closest to Temecula",
+      "intro": "Temecula bans storefront dispensaries, so there is no licensed shop in the city. These are active DCC retail licenses in Vista (San Diego County) and Wildomar (Riverside County) checked against the DCC license data refreshed Dec. 28, 2026, on Dec. 29, 2026. Not an endorsement. The Stoner Post doesn't sell cannabis. 21+.",
+      "shops": [
+        {
+          "name": "The Cake House",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "1275 S Santa Fe Ave #103, Vista 92083",
+          "license": "C10-0000769-LIC (Adult-Use and Medicinal), exp. 12/29/2026",
+          "checked": "checked 2026-12-29",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/vista/",
+            "label": "The Cake House →"
+          },
+          "deal": {
+            "what": "50% off a first visit",
+            "details": "Listed on the Vista store page (\"50% Off First Visit\").",
+            "expires": "No end date listed.",
+            "checked": "checked 2026-12-29",
+            "link": {
+              "href": "https://cakehousecannabis.com/location/vista/",
+              "label": "See it on their page →"
+            },
+            "expiresOn": "2026-12-29"
+          }
+        },
+        {
+          "name": "March and Ash",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "2465 Dogwood Way, Suite 100, Vista 92081",
+          "license": "C10-0000636-LIC (Adult-Use and Medicinal), exp. 10/14/2027",
+          "checked": "checked 2026-12-29",
+          "link": {
+            "href": "https://marchandash.com/",
+            "label": "March and Ash →"
+          }
+        },
+        {
+          "name": "STIIIZY Vista",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "415 La Tortuga Dr, Vista 92081",
+          "license": "C10-0000780-LIC (Adult-Use and Medicinal), exp. 2/2/2028",
+          "checked": "checked 2026-12-29",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/vista-dispensary",
+            "label": "STIIIZY Vista →"
+          }
+        },
+        {
+          "name": "Urbn Leaf",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "909 Vista Way W, Vista 92083",
+          "license": "C10-0000776-LIC (Adult-Use and Medicinal), exp. 1/15/2027",
+          "checked": "checked 2026-12-29",
+          "link": {
+            "href": "https://www.urbnleaf.com/vista",
+            "label": "Urbn Leaf Vista →"
+          }
+        },
+        {
+          "name": "BUZZ Cannabis",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "22812 Palomar St, Ste 100, Wildomar 92595",
+          "license": "C10-0001371-LIC (Adult-Use and Medicinal), exp. 7/30/2027",
+          "checked": "checked 2026-12-29",
+          "link": {
+            "href": "https://buzzcannabis.com/about/wildomar-palomar",
+            "label": "BUZZ Cannabis →"
+          }
+        },
+        {
+          "name": "The Cake House",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "32475 Clinton Keith Rd, Wildomar 92595",
+          "license": "C10-0000859-LIC (Adult-Use and Medicinal), exp. 8/11/2027",
+          "checked": "checked 2026-12-29",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/wildomar/",
+            "label": "The Cake House →"
+          }
+        },
+        {
+          "name": "STIIIZY Wildomar",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "36330 Hidden Springs Rd, Suite B–C, Wildomar 92595",
+          "license": "C10-0001252-LIC (Adult-Use), exp. 4/6/2027",
+          "checked": "checked 2026-12-29",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/wildomar-dispensary",
+            "label": "STIIIZY Wildomar →"
+          }
+        },
+        {
+          "name": "STIIIZY Mission Trail",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "33980 Mission Trail, Unit A & B, Wildomar 92592",
+          "license": "C10-0001667-LIC (Adult-Use and Medicinal), exp. 1/28/2028",
+          "checked": "checked 2026-12-29",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/lake-elsinore-dispensary",
+            "label": "STIIIZY Mission Trail →"
+          }
+        }
+      ]
+    }
+  },
+  "foodDay": {
+    "intro": "The unofficial food holiday on today's calendar, plus a verified SoCal spot when we can find one.",
+    "datetime": "2026-12-29",
+    "dateLabel": "Dec 29",
+    "weekday": "Tuesday",
+    "category": "Today's food holiday",
+    "categoryClass": "cult",
+    "title": "National Pepper Pot Day",
+    "body": "December 29 is National Pepper Pot Day, per National Day Calendar, honoring the peppery soup of meat, tripe and vegetables best known as Philadelphia pepper pot. The calendar traces it to African and Caribbean roots and notes that the popular tale about George Washington's chef serving it at Valley Forge may not be true. We couldn't confirm a SoCal restaurant currently serving it.",
+    "source": {
+      "href": "https://nationaldaycalendar.com/celebrations/national-pepper-pot-day-december-29",
+      "label": "National Day Calendar →"
+    }
+  },
+  "munchies": {
+    "intro": "Where to refuel in SoCal when the snack voice gets loud. Updated Dec. 29, 2026. Confirm current hours before you drive.",
+    "places": [
+      {
+        "area": "Los Angeles · Westlake",
+        "name": "Langer's Delicatessen-Restaurant",
+        "address": "704 South Alvarado, Los Angeles, CA 90057",
+        "hours": "Monday through Saturday 8 a.m. to 4 p.m.; closed Sundays and select holidays, per its site (checked Dec. 29, 2026)",
+        "body": "Come before 4 p.m., because this Westlake deli doesn't serve dinner. Its famous No. 19 is a hand-shaved, peppered pastrami sandwich on double-baked rye, and there's a validated parking lot one block east.",
+        "link": {
+          "href": "https://www.langersdeli.com/",
+          "label": "Langer's Deli →"
+        },
+        "image": {
+          "image": "images/munchies/langers-pastrami.webp",
+          "alt": "A pastrami sandwich on rye cut in half, with coleslaw and Swiss cheese, beside a pickle spear on a white plate.",
+          "width": 1600,
+          "height": 1200,
+          "caption": "A pastrami sandwich at Langer's Deli in Los Angeles, photographed in August 2014.",
+          "representative": false,
+          "credit": {
+            "author": "T.Tseng",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pastrami_and_coleslaw_sandwich.jpg",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+          }
+        }
+      },
+      {
+        "area": "Temecula",
+        "name": "Old Town Pub & Grub",
+        "address": "28677 Old Town Front St, Temecula",
+        "hours": "Check current hours before you go",
+        "body": "The menu is basically a love letter to fried things: beer-battered fries and onion rings, pickle chips, cheese curds and a big Bavarian pretzel with jalapeño cheese sauce. Porch seating over Old Town Front Street.",
+        "link": {
+          "href": "https://www.oldtownpubtemecula.com/menu.html",
+          "label": "See the menu →"
+        },
+        "image": {
+          "image": "images/munchies/old-town-pub-grub-onion-rings.webp",
+          "alt": "A pile of golden beer-battered onion rings in a glass bowl lined with paper.",
+          "width": 1500,
+          "height": 1125,
+          "caption": "Representative photo, not from Old Town Pub & Grub: onion rings, one of the fried things on its menu.",
+          "representative": true,
+          "credit": {
+            "author": "Revital Salomon",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onion_Rings_in_a_glass_bowl.jpg",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        }
+      },
+      {
+        "area": "Los Angeles · Westlake",
+        "name": "Original Tommy's (Beverly & Rampart)",
+        "address": "2575 W. Beverly Blvd., Los Angeles",
+        "hours": "Open 24 hours, per its locations page (checked Dec. 28, 2026)",
+        "body": "The shack where Tom Koulax opened the first Original Tommy's on May 15, 1946, per the company. The menu leans hard on chili: chili cheese dogs, chili cheese fries, a tamale and the Caliente Burger. This original stand is open 24 hours.",
+        "link": {
+          "href": "https://originaltommys.com/locations/",
+          "label": "Locations and hours →"
+        },
+        "image": {
+          "image": "images/munchies/original-tommys-beverly.webp",
+          "alt": "The original Tommy's burger stand at Beverly and Rampart, a small white shack with a red shingled roof under a teal Tommy's Hamburgers sign, a red Open 24 Hours sign and palm trees behind it.",
+          "width": 1600,
+          "height": 1200,
+          "caption": "The original Tommy's stand at Beverly and Rampart, photographed in July 2012.",
+          "credit": {
+            "author": "Carol M. Highsmith (Jon B. Lovelace Collection, Library of Congress)",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Original_Tommy%27s_World_Famous_Hamburgers,_Los_Angeles,_California_LCCN2013632497.tif",
+            "license": "Public domain",
+            "licenseUrl": "https://www.loc.gov/pictures/item/2013632497/"
+          }
+        }
+      }
+    ],
+    "driveLead": "Don't drive high.",
+    "driveRest": "Get the snacks delivered, take a rideshare, or hand the keys to a sober friend."
+  },
+  "picks": {
+    "intro": "What we are tracking, queuing up and checking out across SoCal this Tuesday. Checked Dec. 29, 2026.",
+    "items": [
+      {
+        "kind": "Orange County · Concert",
+        "title": "Bang on a Can All-Stars, Musco Center, Friday, Jan. 15",
+        "body": "The ensemble plays a two-part program celebrating Steve Reich and Philip Glass, with students from Chapman University and the Orange County Youth Symphony. Starts at 7:30 p.m.; the venue lists tickets from $38.",
+        "link": {
+          "href": "https://muscocenter.org/Online/article/bang",
+          "label": "Musco Center event page →"
+        }
+      },
+      {
+        "kind": "Pasadena · New Year's Day",
+        "title": "138th Rose Parade, Friday, Jan. 1, 2027, 8 a.m.",
+        "body": "The Tournament of Roses parade of flower-covered floats, marching bands and equestrian units starts at 8 a.m. on Colorado Boulevard in Pasadena.",
+        "link": {
+          "href": "https://tournamentofroses.com/events/rose-parade/",
+          "label": "Tournament of Roses event page →"
+        }
+      },
+      {
+        "kind": "Grow · Winter advice",
+        "title": "UC Master Gardeners on protecting plants from extreme cold",
+        "body": "The UC guide explains why frost can form even above freezing and how to cover plants with cloth that reaches the ground.",
+        "link": {
+          "href": "https://ucanr.edu/blog/garden-notes/article/protecting-plants-extreme-cold",
+          "label": "UC Master Gardeners guide →"
+        }
+      }
+    ]
+  }
+}

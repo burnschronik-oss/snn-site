@@ -1,0 +1,58 @@
+{
+  "slug": "massachusetts-bill-veterans-medical-marijuana-va-records",
+  "position": 2,
+  "date": "2026-12-29",
+  "category": "State Law · Massachusetts",
+  "categoryClass": "state",
+  "source": "Massachusetts General Court",
+  "published": "Dec. 28, 2026",
+  "headline": "Massachusetts Lawmakers Reach Deal to Let Veterans Get Medical Marijuana Cards With VA Records",
+  "dek": "The compromise budget bill would also add PTSD, chronic pain and opioid use disorder to the state's list of qualifying conditions. Both chambers and the governor still have to approve it.",
+  "stonerLanguage": "Massachusetts veterans treated at the VA could soon get a medical cannabis card without paying for a separate doctor's recommendation, but the bill isn't law yet. Adult-use sales, already legal there for people 21 and older, wouldn't change.",
+  "body": "Massachusetts veterans who get their care through the federal Department of Veterans Affairs could soon register for medical marijuana without a separate doctor's recommendation. House and Senate negotiators filed the compromise, numbered H. 5759, on Monday, Dec. 28, according to the [state legislature's bill history](https://malegislature.gov/Bills/194/H5759).\n\nUnder the deal, a veteran could show VA documents diagnosing a qualifying condition. VA providers are still barred from filling out medical marijuana recommendations themselves, [Marijuana Moment reported](https://www.marijuanamoment.net/massachusetts-lawmakers-reach-deal-on-bill-to-let-military-veterans-get-medical-marijuana-without-a-doctors-recommendation-and-add-new-qualifying-conditions/) on Dec. 29, so many veterans now have to find and pay an outside doctor.\n\nThe bill would also name post-traumatic stress disorder, conditions that produce chronic pain, and opioid use disorder as qualifying conditions. It includes nearly $6 million to help the Cannabis Control Commission carry out an omnibus cannabis law signed in April and cover other operating needs.\n\nMedical cannabis is exempt from Massachusetts' sales, excise and local cannabis taxes, and medical patients have higher purchase limits than adult-use customers. The veterans language is tucked inside a supplemental budget bill, because evidently a spending bill is the only vehicle available for anything in a statehouse.\n\nBoth chambers still need to vote on the final version before it goes to Gov. Maura Healey, who proposed an earlier version of the veterans plan in September.",
+  "link": {
+    "href": "https://malegislature.gov/Bills/194/H5759",
+    "label": "Massachusetts General Court →"
+  },
+  "also": {
+    "href": "https://www.marijuanamoment.net/massachusetts-lawmakers-reach-deal-on-bill-to-let-military-veterans-get-medical-marijuana-without-a-doctors-recommendation-and-add-new-qualifying-conditions/",
+    "label": "Marijuana Moment",
+    "prefix": "also:"
+  },
+  "accentPhrase": "VA Records",
+  "image": {
+    "image": "images/articles/massachusetts-bill-veterans-medical-marijuana-va-records-hero.webp",
+    "og": "images/articles/massachusetts-bill-veterans-medical-marijuana-va-records-og.jpg",
+    "alt": "The Massachusetts State House in Boston, with its gold dome, under a bright blue sky.",
+    "caption": "The Massachusetts State House in Boston. Photo by Farragutful, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Farragutful",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Massachusetts_State_House_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-policy-legislative-podium.png",
+      "alt": "Editorial gouache illustration of a carved oak legislative lectern with twin gooseneck microphones.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "$6M",
+    "label": "Proposed cannabis regulator funding, approximate",
+    "afterParagraph": 3
+  },
+  "pullQuote": {
+    "text": "The veterans language is tucked inside a supplemental budget bill, because evidently a spending bill is the only vehicle available for anything in a statehouse.",
+    "kicker": "The Stoner Post · News",
+    "afterParagraph": 4
+  }
+}

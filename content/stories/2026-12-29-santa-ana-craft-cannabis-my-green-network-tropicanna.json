@@ -1,0 +1,48 @@
+{
+  "slug": "santa-ana-craft-cannabis-my-green-network-tropicanna",
+  "position": 5,
+  "date": "2026-12-29",
+  "category": "Lifestyle & Culture · Craft Cannabis",
+  "categoryClass": "cult",
+  "source": "The Stoner Post",
+  "published": "Dec. 29, 2026",
+  "headline": "Santa Ana's Craft Side: Northern California Flower Becomes Orange County Rosin and Gummies",
+  "dek": "My Green Network has turned Huckleberry Hill Farms' Whitethorn Rose into rosin and gummies, and Tropicanna spent 2026 spotlighting the brands on its shelves.",
+  "stonerLanguage": "Santa Ana has a craft cannabis manufacturing scene behind its many dispensaries, including a licensed facility that turns specific small farms' cannabis into rosin and edibles.",
+  "body": "Santa Ana is best known to weed shoppers for having a lot of dispensaries. Behind those counters, the city also has a manufacturing scene where crops from small Northern California farms get turned into finished craft products.\n\nOne example is My Green Network, a Santa Ana facility that Travel Santa Ana described in November 2024 as a community-driven space for artisanal farmers and craft brands. The state license database checked Dec. 29 lists two active My Green Network licenses in Santa Ana, a Type 6 manufacturing license and a distributor license, both issued in February 2022.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/santa-ana-craft-cannabis-my-green-network-tropicanna/",
+    "label": "Read the full story →"
+  },
+  "also": {
+    "href": "https://search.cannabis.ca.gov/",
+    "label": "California DCC, public license search",
+    "prefix": "source:"
+  },
+  "accentPhrase": "Craft Side",
+  "image": {
+    "image": "images/articles/santa-ana-craft-cannabis-my-green-network-tropicanna-hero.webp",
+    "og": "images/articles/santa-ana-craft-cannabis-my-green-network-tropicanna-og.jpg",
+    "alt": "Historic buildings along Fourth Street at Main Street in downtown Santa Ana.",
+    "caption": "File photo: Fourth Street at Main Street in downtown Santa Ana, photographed in 2003. Photo by Orange County Archives from Orange County, California, United States of America, CC BY 2.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Orange County Archives from Orange County, California, United States of America",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:4th_St._at_Main_St.,_Santa_Ana,_Dec._1,_2003_(25357598018)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-socal-film-camera.png",
+      "alt": "Editorial gouache illustration of a classic silver-and-black 35mm film camera.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ]
+}

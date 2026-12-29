@@ -1,0 +1,119 @@
+{
+  "title": "Vista Gets a New Cannabis Manufacturer as SOCAL-ORGANICS Receives State Licenses",
+  "dek": "The Specialty Drive company received manufacturing and distribution licenses on Dec. 17, four months after its project went before Vista's Planning Commission.",
+  "stonerLanguage": "A new company in Vista, near Temecula, is now licensed to make and distribute cannabis products. It doesn't have a dispensary, and it hasn't announced any products we could find.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-29",
+  "slug": "vista-socal-organics-new-cannabis-manufacturer-distribution",
+  "category": "Lifestyle & Culture · SoCal Local",
+  "categoryClass": "life",
+  "tags": [
+    "socal",
+    "vista",
+    "san diego",
+    "north county",
+    "craft cannabis",
+    "manufacturing"
+  ],
+  "accentPhrase": "New Cannabis Manufacturer",
+  "body": [
+    "Vista is already one of the closest places Temecula residents can go to visit a licensed dispensary. Now the North County city has another licensed cannabis manufacturer, one that plans to make and distribute products without running a storefront.",
+    "The [Department of Cannabis Control's license database](https://search.cannabis.ca.gov/) shows that SOCAL-ORGANICS received two state licenses on Dec. 17, 2026. One is a Type 6 manufacturing license, DCC-10005152, and the other is a distributor license, C11-0002123-LIC. Both were active when we checked on Dec. 29.",
+    {
+      "type": "h2",
+      "html": "From a Vista planning hearing to state licenses",
+      "glance": "Vista's Planning Commission took up the Specialty Drive project on Aug. 18."
+    },
+    "The project reached the Vista Planning Commission on Aug. 18. The [city's hearing notice](https://files.constantcontact.com/b5a009d3101/9b41c789-343a-4f4f-bc48-57387c7fa9dd.pdf) listed a request from So-Cal Organics LLC for special use permits to manufacture and distribute cannabis at 1391 Specialty Drive, Suite A. The notice said the project reused an existing building.",
+    "Four months later, the company had its state licenses. We haven't found a public menu or a company announcement describing its products, and a state license doesn't by itself mean anything has reached dispensary shelves.",
+    {
+      "type": "h2",
+      "html": "What Vista's new manufacturer can make",
+      "glance": "Type 6 covers rosin, non-volatile extraction, infused products and packaging."
+    },
+    "A [Type 6 manufacturing license](https://www.cannabis.ca.gov/applicants/license-types/manufacturing-license-types/) allows extraction with mechanical methods, such as pressing rosin or using dry ice, and with non-volatile solvents like ethanol, carbon dioxide and cooking oils. Type 6 companies can also make infused products and package and label cannabis.",
+    "The second license covers distribution. [DCC's distribution rules](https://www.cannabis.ca.gov/applicants/license-types/distribution-license-types/) say a Type 11 distributor can move cannabis between growing, manufacturing and distribution sites, deliver finished goods to retailers, store products for other licensees and arrange lab testing. Holding both lets a company make a product and handle its trip to a dispensary.",
+    "Vista now has nine active manufacturing and distribution licenses by our count of the state data. Besides SOCAL-ORGANICS, they belong to businesses including Calvista, Zynergy Brands, Pacific Coast Botanicals, CS Designs and Roots Cannabis Nursery.",
+    {
+      "type": "h2",
+      "html": "The finishing work behind craft flower",
+      "glance": "Southern California has 49 active processor licenses for trimming, drying, curing and packaging."
+    },
+    "Manufacturing is only one of the jobs that happens after a plant is cut. California also issues a separate processor license. The [DCC's cultivation license page](https://www.cannabis.ca.gov/applicants/license-types/cultivation-license-types/) defines processors as cultivators that only trim, sift, cure, dry, grade, package or label cannabis.",
+    "The state database lists 49 active processor licenses across Southern California's eight counties, out of 134 statewide. Santa Barbara County has the most in the region with 19, followed by Los Angeles County with 13 and Riverside County with seven. Nine of the 49 were issued this year.",
+    "Temecula itself doesn't allow cannabis storefronts, so residents looking for locally made products will still need to visit a licensed shop in another city or use a licensed delivery service. If SOCAL-ORGANICS products start appearing, the manufacturer's name and license number on the package will be the way to spot them."
+  ],
+  "sources": [
+    {
+      "label": "California DCC, public license search (read Dec. 29, 2026)",
+      "href": "https://search.cannabis.ca.gov/"
+    },
+    {
+      "label": "City of Vista, Planning Commission hearing notice P26-0050 (Aug. 18, 2026)",
+      "href": "https://files.constantcontact.com/b5a009d3101/9b41c789-343a-4f4f-bc48-57387c7fa9dd.pdf"
+    },
+    {
+      "label": "DCC, Manufacturing license types (read Dec. 29, 2026)",
+      "href": "https://www.cannabis.ca.gov/applicants/license-types/manufacturing-license-types/"
+    },
+    {
+      "label": "DCC, Distribution license types (read Dec. 29, 2026)",
+      "href": "https://www.cannabis.ca.gov/applicants/license-types/distribution-license-types/"
+    },
+    {
+      "label": "DCC, Cultivation license types (read Dec. 29, 2026)",
+      "href": "https://www.cannabis.ca.gov/applicants/license-types/cultivation-license-types/"
+    }
+  ],
+  "image": {
+    "image": "images/articles/vista-socal-organics-new-cannabis-manufacturer-distribution-hero.webp",
+    "og": "images/articles/vista-socal-organics-new-cannabis-manufacturer-distribution-og.jpg",
+    "alt": "A tree-lined street with storefronts in downtown Vista, California.",
+    "caption": "File photo: downtown Vista, north San Diego County. Photo by Paulvta, CC BY-SA 3.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Paulvta",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Vista.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-business-shipping-box.png",
+      "alt": "Editorial gouache illustration of a taped brown kraft shipping parcel box with green packing tape.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-science-amber-dropper-bottle.png",
+      "alt": "Editorial gouache illustration of an amber glass tincture bottle with a glass pipette dropper.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "afterParagraph": 5
+    },
+    {
+      "src": "images/articles/spot/lib-grow-pruning-secateurs.png",
+      "alt": "Editorial gouache illustration of heavy-duty steel bypass garden pruners.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 8
+    }
+  ],
+  "statCallout": {
+    "number": "2",
+    "label": "New state licenses issued to SOCAL-ORGANICS on Dec. 17",
+    "afterParagraph": 3
+  },
+  "pullQuote": {
+    "text": "Holding both lets a company make a product and handle its trip to a dispensary.",
+    "kicker": "The Stoner Post · SoCal Local",
+    "afterParagraph": 9
+  }
+}

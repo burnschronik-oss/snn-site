@@ -1,0 +1,53 @@
+{
+  "slug": "cypress-hill-debut-35-years-south-gate-weed-rap",
+  "position": 9,
+  "date": "2026-12-29",
+  "category": "Pop Culture",
+  "categoryClass": "pop",
+  "source": "Parade",
+  "published": "Dec. 22, 2026",
+  "headline": "Cypress Hill Says the Music Business Kept Rejecting Its Weed Songs Before a Double-Platinum Debut",
+  "dek": "Thirty-five years after their first album, Cypress Hill recalled the industry's resistance to their cannabis lyrics and the steady job Sen Dog quit to join the group.",
+  "stonerLanguage": "Cypress Hill's 1991 debut was turned down repeatedly before it made weed-heavy hip-hop a mainstream hit. The group is marking 35 years, and a documentary about Sen Dog is in production.",
+  "body": "Before Cypress Hill's self-titled debut made the South Gate group famous, the music industry kept turning the band down. B-Real said during a recent SiriusXM Shade 45 conversation that industry listeners didn't get the group's weed themes or its offbeat flows, [Parade reported on Dec. 22](https://parade.com/news/cypress-hill-at-35-first-album-is-timeless).\n\nCypress Hill released the album on Aug. 13, 1991. It introduced B-Real, Sen Dog and producer DJ Muggs, whose beats drew on hard rock and psychedelic records. Parade reported that the album peaked at No. 31 on the Billboard 200 and went double platinum.\n\nThe record was made in Los Angeles between August 1990 and May 1991 at Image Recording Studios and released by Ruffhouse Records and Columbia Records, [according to the album's recording history](https://en.wikipedia.org/wiki/Cypress_Hill_(album)).\n\nSen Dog had to give up a job at Kodak to join. He told the show that DJ Muggs called with the idea for a group just after Sen Dog had received full benefits at work. He left anyway and said it turned out to be the right decision.\n\nThe follow-up, 1993's *Black Sunday*, debuted at No. 1. Cypress Hill later received a star on the Hollywood Walk of Fame in 2019.\n\nThe group released a Spanish-language album, *Dios Bendiga*, this year. A documentary about Sen Dog, *Mi Familia: Sen Dog and the American Dream*, is also in production, with B-Real, Chuck D and Slash among its participants, Parade reported.",
+  "link": {
+    "href": "https://parade.com/news/cypress-hill-at-35-first-album-is-timeless",
+    "label": "Parade →"
+  },
+  "accentPhrase": "Weed Songs",
+  "image": {
+    "image": "images/articles/cypress-hill-debut-35-years-south-gate-weed-rap-hero.webp",
+    "og": "images/articles/cypress-hill-debut-35-years-south-gate-weed-rap-og.jpg",
+    "alt": "California Avenue in South Gate, California, with parked cars and apartment buildings under a partly cloudy sky.",
+    "caption": "File photo: California Avenue in South Gate, where Cypress Hill was formed. Photo by Thomson200, CC0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Thomson200",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:California_Avenue,_South_Gate,_California_Nov_2026.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-pop-dj-turntable.png",
+      "alt": "Editorial gouache illustration of a classic silver direct-drive DJ turntable with a spinning vinyl record.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "1991",
+    "label": "Year Cypress Hill released its self-titled debut",
+    "afterParagraph": 3
+  },
+  "pullQuote": {
+    "text": "Sen Dog had to give up a job at Kodak to join.",
+    "kicker": "The Stoner Post · Pop Culture",
+    "afterParagraph": 5
+  }
+}

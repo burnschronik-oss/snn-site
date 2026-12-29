@@ -1,0 +1,58 @@
+{
+  "slug": "virginia-adult-use-cannabis-regulations-attorney-general",
+  "position": 3,
+  "date": "2026-12-29",
+  "category": "State Policy · Virginia",
+  "categoryClass": "state",
+  "source": "Virginia Regulatory Town Hall",
+  "published": "Dec. 28, 2026",
+  "headline": "Virginia Sends Final Recreational Weed Sales Rules to Attorney General for Review",
+  "dek": "Virginia regulators are aiming to publish the rules in January and have them take effect by Feb. 1, ahead of legal retail sales on July 1, 2027.",
+  "stonerLanguage": "Virginia is one review closer to legal recreational weed sales next July. The rules initially allow up to 163 stores, well under the 350 that state law permits.",
+  "body": "Virginia's cannabis regulators sent their final rules for recreational marijuana sales to the state attorney general's office on Monday, Dec. 28. The attorney general's review of the licensing regulations is listed as in progress on [Virginia Regulatory Town Hall](https://www.townhall.virginia.gov/L/viewstage.cfm?stageid=11416).\n\n[The Marijuana Herald reported](https://themarijuanaherald.com/2026/12/virginia-cannabis-control-authority-submits-recreational-marijuana-sales-regulations-to-attorney-general-ahead-of-july-1-launch/) Tuesday that the Cannabis Control Authority also submitted rules on products, testing, labeling, packaging and enforcement, plus separate medical program fees. The agency's board approved the sales rules on Dec. 16.\n\nThe initial rules allow up to 163 retail stores, although state law authorizes 350. Of those, 54 would go to the Central region, 47 to the North, and 31 each to the East and Southwest, the Herald reported. Virginia is opening the door to legal sales, and apparently it's only opening it halfway.\n\nThe [Cannabis Control Authority's timeline](https://cca.virginia.gov/business/licensing/overview) calls for publishing the regulations in January and making them effective by Feb. 1, 2027. That's also when some existing medical and hemp operators and certain microbusiness applicants can begin applying. Retail sales are set to begin July 1, 2027.\n\nOur earlier [explainer on Virginia's approved rules](https://thestonerpost.com/culture/virginia-legal-weed-rules-explained/) covers the possession and product limits.",
+  "link": {
+    "href": "https://www.townhall.virginia.gov/L/viewstage.cfm?stageid=11416",
+    "label": "Virginia Regulatory Town Hall →"
+  },
+  "also": {
+    "href": "https://themarijuanaherald.com/2026/12/virginia-cannabis-control-authority-submits-recreational-marijuana-sales-regulations-to-attorney-general-ahead-of-july-1-launch/",
+    "label": "The Marijuana Herald",
+    "prefix": "also:"
+  },
+  "accentPhrase": "Recreational Weed Sales",
+  "image": {
+    "image": "images/articles/virginia-adult-use-cannabis-regulations-attorney-general-hero.webp",
+    "og": "images/articles/virginia-adult-use-cannabis-regulations-attorney-general-og.jpg",
+    "alt": "The white-columned Virginia State Capitol in Richmond above a green lawn.",
+    "caption": "The Virginia State Capitol in Richmond. Photo by Famartin, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Famartin",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-07-07_13_55_33_The_Virginia_State_Capitol_building_in_Richmond,_Virginia.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-policy-legislative-folders.png",
+      "alt": "Editorial gouache illustration of a neat stack of color-coded policy binders and legal pads.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "163",
+    "label": "Recreational retail stores allowed initially in Virginia",
+    "afterParagraph": 3
+  },
+  "pullQuote": {
+    "text": "Virginia is opening the door to legal sales, and apparently it's only opening it halfway.",
+    "kicker": "The Stoner Post · News",
+    "afterParagraph": 4
+  }
+}

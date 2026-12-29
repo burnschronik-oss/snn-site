@@ -168,15 +168,16 @@
       "statusLabel": "Rulemaking",
       "bills": "CCA retail regulations",
       "billNumbers": [],
-      "summary": "Cannabis Control Authority approved retail rules on Dec. 16: first round capped at 163 stores.",
-      "nextMilestone": "First licenses by May 1. Sales start July 1, 2027",
-      "nextDate": "2027-07-01",
+      "summary": "Cannabis Control Authority approved retail rules on Dec. 16 and sent the final rules to the attorney general for review on Dec. 28. The first round is capped at 163 stores.",
+      "nextMilestone": "Regulations expected to take effect by Feb. 1, 2027. Sales start July 1, 2027",
+      "nextDate": "2027-02-01",
       "source": {
-        "name": "Virginia Business",
-        "url": "https://virginiabusiness.com/virginia-cannabis-control-authority-approves-retail-marijuana-regulations-163-store-cap/",
-        "date": "2026-12-16"
+        "name": "Virginia Regulatory Town Hall",
+        "url": "https://www.townhall.virginia.gov/L/viewstage.cfm?stageid=11416",
+        "date": "2026-12-28"
       },
-      "ticker": "Retail rules approved Dec. 16, 163 store cap. Sales start July 1, 2027"
+      "ticker": "Final retail rules sent to attorney general Dec. 28. Sales start July 1, 2027",
+      "checkedDate": "2026-12-29"
     },
     {
       "state": "Nebraska",
@@ -213,6 +214,25 @@
         "dateKind": "read"
       },
       "ticker": "DCC multipack rules: public comment closed Dec. 24; no final rule yet"
+    },
+    {
+      "state": "Massachusetts",
+      "code": "MA",
+      "category": "committee",
+      "statusLabel": "Committee Report",
+      "bills": "H. 5759 supplemental budget",
+      "billNumbers": [
+        "H. 5759"
+      ],
+      "summary": "House and Senate negotiators filed a compromise on Dec. 28 that would let veterans get medical marijuana cards with VA records showing a qualifying diagnosis. It would add PTSD, chronic pain conditions and opioid use disorder as qualifying conditions.",
+      "nextMilestone": "Final votes in both chambers, then the governor",
+      "source": {
+        "name": "Massachusetts General Court",
+        "url": "https://malegislature.gov/Bills/194/H5759",
+        "date": "2026-12-28"
+      },
+      "ticker": "Lawmakers reach deal on medical cannabis cards for veterans",
+      "checkedDate": "2026-12-29"
     }
   ],
   "decided": [

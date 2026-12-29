@@ -1,0 +1,48 @@
+{
+  "slug": "vista-socal-organics-new-cannabis-manufacturer-distribution",
+  "position": 6,
+  "date": "2026-12-29",
+  "category": "Lifestyle & Culture · SoCal Local",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Dec. 29, 2026",
+  "headline": "Vista Gets a New Cannabis Manufacturer as SOCAL-ORGANICS Receives State Licenses",
+  "dek": "The Specialty Drive company received manufacturing and distribution licenses on Dec. 17, four months after its project went before Vista's Planning Commission.",
+  "stonerLanguage": "A new company in Vista, near Temecula, is now licensed to make and distribute cannabis products. It doesn't have a dispensary, and it hasn't announced any products we could find.",
+  "body": "Vista is already one of the closest places Temecula residents can go to visit a licensed dispensary. Now the North County city has another licensed cannabis manufacturer, one that plans to make and distribute products without running a storefront.\n\nThe Department of Cannabis Control's license database shows that SOCAL-ORGANICS received two state licenses on Dec. 17, 2026. One is a Type 6 manufacturing license, DCC-10005152, and the other is a distributor license, C11-0002123-LIC. Both were active when we checked on Dec. 29.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/vista-socal-organics-new-cannabis-manufacturer-distribution/",
+    "label": "Read the full story →"
+  },
+  "also": {
+    "href": "https://search.cannabis.ca.gov/",
+    "label": "California DCC, public license search",
+    "prefix": "source:"
+  },
+  "accentPhrase": "New Cannabis Manufacturer",
+  "image": {
+    "image": "images/articles/vista-socal-organics-new-cannabis-manufacturer-distribution-hero.webp",
+    "og": "images/articles/vista-socal-organics-new-cannabis-manufacturer-distribution-og.jpg",
+    "alt": "A tree-lined street with storefronts in downtown Vista, California.",
+    "caption": "File photo: downtown Vista, north San Diego County. Photo by Paulvta, CC BY-SA 3.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Paulvta",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Vista.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-business-shipping-box.png",
+      "alt": "Editorial gouache illustration of a taped brown kraft shipping parcel box with green packing tape.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ]
+}

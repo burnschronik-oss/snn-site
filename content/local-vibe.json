@@ -247,6 +247,23 @@
         "label": "LA Convention Center event page →"
       },
       "checked": "2026-12-28"
+    },
+    {
+      "name": "Bang on a Can All-Stars",
+      "kind": "Classical · Concert",
+      "category": "concert",
+      "start": "2027-01-15",
+      "when": "Fri., Jan. 15, 2027, 7:30 p.m.",
+      "venue": "Musco Center for the Arts",
+      "city": "Orange",
+      "area": "Orange County",
+      "hook": "A two-part concert celebrating the music of Steve Reich and Philip Glass, with Chapman University students and Orange County Youth Symphony members.",
+      "price": "Tickets from $38",
+      "link": {
+        "href": "https://muscocenter.org/Online/article/bang",
+        "label": "Musco Center event page →"
+      },
+      "checked": "2026-12-29"
     }
   ],
   "sections": {

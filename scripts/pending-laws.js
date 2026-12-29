@@ -43,8 +43,9 @@ function pendingLawProblems(data, geo) {
     for (const p of list) {
       const at = "pending-laws.json " + kind + " " + (p.code || "?");
       if (!geo.states[p.code]) problems.push(at + ": unknown state code");
-      if (seen.has(p.code)) problems.push(at + ": duplicate state");
-      seen.add(p.code);
+      const uniq = kind + ":" + p.code;
+      if (seen.has(uniq)) problems.push(at + ": duplicate state");
+      seen.add(uniq);
       for (const k of ["state", "category", "statusLabel", "bills", "summary", "nextMilestone"]) if (!p[k] || typeof p[k] !== "string") problems.push(at + ": missing " + k);
       if (!cats.has(p.category)) problems.push(at + ": unknown category " + p.category);
       if ((kind === "decided") !== (p.category === "decided")) problems.push(at + ": decided items (and only those) use category decided");
@@ -114,10 +115,10 @@ function card(p, decided, checkedDate) {
   const s = p.source;
   const dateText = s.dateKind === "read" ? "read " + shortDate(s.date) : shortDate(s.date);
   const bills = p.billNumbers.length ? p.billNumbers.join(", ") : p.bills;
-  return "<article class=\"pt-card\" id=\"pending-" + p.code + "\"" + (decided ? " hidden" : "") + " data-g=\"" + p.category + "\" data-n=\"" + esc((p.state + " " + p.code + " " + p.bills).toLowerCase()) + "\"><header><span class=\"pt-code\">" + p.code + "</span><div class=\"pt-name\"><h3>" + esc(p.state) + "</h3><p class=\"pt-bills\">" + esc(p.billNumbers.length ? bills : p.bills) + "</p></div><span class=\"pt-pill pt-" + p.category + "\">" + esc(p.statusLabel) + "</span></header>" +
+  return "<article class=\"pt-card\" id=\"pending-" + (decided ? p.code + "-decided" : p.code) + "\"" + (decided ? " hidden" : "") + " data-g=\"" + p.category + "\" data-n=\"" + esc((p.state + " " + p.code + " " + p.bills).toLowerCase()) + "\"><header><span class=\"pt-code\">" + p.code + "</span><div class=\"pt-name\"><h3>" + esc(p.state) + "</h3><p class=\"pt-bills\">" + esc(p.billNumbers.length ? bills : p.bills) + "</p></div><span class=\"pt-pill pt-" + p.category + "\">" + esc(p.statusLabel) + "</span></header>" +
     "<p class=\"pt-text\">" + esc(p.summary) + "</p>" +
     "<p class=\"pt-next\"><b>" + (decided ? "Result:" : "Next:") + "</b> " + esc(p.nextMilestone) + "</p>" +
-    "<p class=\"pt-src\"><a href=\"" + esc(s.url) + "\" rel=\"noopener\" target=\"_blank\">" + esc(s.name) + "</a>, " + esc(dateText) + "<span class=\"pt-chk\">Checked " + esc(shortDate(checkedDate)) + "</span></p></article>";
+    "<p class=\"pt-src\"><a href=\"" + esc(s.url) + "\" rel=\"noopener\" target=\"_blank\">" + esc(s.name) + "</a>, " + esc(dateText) + "<span class=\"pt-chk\">Checked " + esc(shortDate(p.checkedDate || checkedDate)) + "</span></p></article>";
 }
 
 function renderTracker(pending) {

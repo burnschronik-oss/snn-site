@@ -1,0 +1,58 @@
+{
+  "slug": "supreme-court-january-8-marijuana-gun-residency-cases",
+  "position": 4,
+  "date": "2026-12-29",
+  "category": "Courts · Supreme Court",
+  "categoryClass": "fed",
+  "source": "Supreme Court of the United States",
+  "published": "Docket read Dec. 29, 2026",
+  "headline": "Supreme Court to Consider Two Marijuana Cases in January, Including Sacramento Residency Rule",
+  "dek": "At a private Jan. 8 conference, the justices will decide whether to hear a challenge involving gun charges and another over local residency requirements for cannabis business licenses.",
+  "stonerLanguage": "The Supreme Court hasn't agreed to hear either case yet. If it takes the business case, its eventual decision could affect whether California cities can reserve cannabis licenses for local residents.",
+  "body": "The U.S. Supreme Court is scheduled to consider two marijuana-related cases at its Jan. 8, 2027, conference. The justices will only decide whether to take the cases, and at least four of the nine would need to agree.\n\nOne case, [Baxter v. United States](https://www.supremecourt.gov/docket/docketfiles/html/public/26-6240.html), comes from Iowa, where police arrested Keshon Daveon Baxter with a firearm and marijuana in 2023. His lawyers want the court to decide whether the government can convict someone under the federal gun ban for unlawful drug users without proving the person's drug use made him dangerous, [The Marijuana Herald reported](https://themarijuanaherald.com/2026/12/u-s-supreme-court-to-consider-two-marijuana-cases-on-january-8-involving-gun-rights-and-business-licensing/) on Dec. 28.\n\nThe second case, [Peridot Tree WA v. Washington State Liquor and Cannabis Board](https://www.supremecourt.gov/docket/docketfiles/html/public/26-343.html), challenges residency restrictions on cannabis business licenses in Washington state and Sacramento. The Ninth Circuit upheld those restrictions in January 2026, while two other federal appeals courts reached different conclusions about similar rules in Maine and New York.\n\nFederal appellate judges have left different answers depending on which part of the country you're standing in, which is a pretty good reason for the highest court to at least read the petitions. The court could also decline the cases or put them off.\n\nWashington and Sacramento asked the justices to reject the residency petition, arguing in part that federal rescheduling could make the dispute irrelevant. The petitioners replied on Dec. 22 that recreational sales would remain federally illegal even after rescheduling, according to the Herald.",
+  "link": {
+    "href": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-343.html",
+    "label": "Supreme Court docket →"
+  },
+  "also": {
+    "href": "https://themarijuanaherald.com/2026/12/u-s-supreme-court-to-consider-two-marijuana-cases-on-january-8-involving-gun-rights-and-business-licensing/",
+    "label": "The Marijuana Herald",
+    "prefix": "also:"
+  },
+  "accentPhrase": "Two Marijuana Cases",
+  "image": {
+    "image": "images/articles/supreme-court-january-8-marijuana-gun-residency-cases-hero.webp",
+    "og": "images/articles/supreme-court-january-8-marijuana-gun-residency-cases-og.jpg",
+    "alt": "The columned facade of the United States Supreme Court building in Washington, D.C.",
+    "caption": "The United States Supreme Court building in Washington, D.C. Photo by Beyond My Ken, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Beyond My Ken",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_United_States_Supreme_Court_Building.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-policy-constitution-scroll.png",
+      "alt": "Editorial gouache illustration of an unfurled antique parchment charter scroll with decorative calligraphic lines.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "statCallout": {
+    "number": "4",
+    "label": "Justices needed for the Supreme Court to hear a case",
+    "afterParagraph": 3
+  },
+  "pullQuote": {
+    "text": "The justices will only decide whether to take the cases, and at least four of the nine would need to agree.",
+    "kicker": "The Stoner Post · News",
+    "afterParagraph": 4
+  }
+}

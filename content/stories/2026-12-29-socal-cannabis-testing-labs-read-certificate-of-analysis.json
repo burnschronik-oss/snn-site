@@ -1,0 +1,49 @@
+{
+  "slug": "socal-cannabis-testing-labs-read-certificate-of-analysis",
+  "lead": true,
+  "position": 1,
+  "date": "2026-12-29",
+  "category": "Lifestyle & Culture · SoCal Local",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Dec. 29, 2026",
+  "headline": "Ask for the Lab Report: 14 of California's 18 Cannabis Testing Labs Are in SoCal",
+  "dek": "Starting Jan. 1, California dispensaries must show you a product's certificate of analysis if you ask. We mapped the labs that write those reports and explain what to look for.",
+  "stonerLanguage": "From New Year's Day, you can ask your dispensary to show you the lab report for any weed on its shelves. Most of the labs writing California's reports are in Southern California, and the reports cover contaminants as well as THC.",
+  "body": "Three days from now, you can walk up to the counter at any licensed California dispensary and ask to see the lab report for the weed you're about to buy. Starting Friday, Jan. 1, 2027, the store has to show it to you. That's the change in Assembly Bill 1965, which Gov. Gavin Newsom signed on Sept. 27.\n\nWe went into the Department of Cannabis Control's public license database to see who writes those reports. The data, refreshed Dec. 28, shows 18 active testing laboratory licenses in the entire state. Fourteen of them are in Southern California.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/socal-cannabis-testing-labs-read-certificate-of-analysis/",
+    "label": "Read the full feature →"
+  },
+  "also": {
+    "href": "https://search.cannabis.ca.gov/",
+    "label": "California Department of Cannabis Control, public license search",
+    "prefix": "source:"
+  },
+  "accentPhrase": "Lab Report",
+  "image": {
+    "image": "images/articles/socal-cannabis-testing-labs-read-certificate-of-analysis-hero.webp",
+    "og": "images/articles/socal-cannabis-testing-labs-read-certificate-of-analysis-og.jpg",
+    "alt": "A gas chromatography laboratory with equipment, tubing and a compressed gas cylinder.",
+    "caption": "File photo: a gas chromatography laboratory; not one of California's cannabis testing labs. Photo by Hey Paul from Sacramento, CA, USA, CC BY 2.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Hey Paul from Sacramento, CA, USA",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gas_Chromatography_Laboratory_-_(1).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-science-chromatography-column.png",
+      "alt": "Editorial gouache illustration of a vertical glass chromatography column showing separated color bands.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "title": "Ask for the Lab Report: 14 of California's 18 Cannabis Testing Labs Are in SoCal",
+  "dek": "Starting Jan. 1, California dispensaries must show you a product's certificate of analysis if you ask. We mapped the labs that write those reports and explain what to look for.",
+  "stonerLanguage": "From New Year's Day, you can ask your dispensary to show you the lab report for any weed on its shelves. Most of the labs writing California's reports are in Southern California, and the reports cover contaminants as well as THC.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-29",
+  "slug": "socal-cannabis-testing-labs-read-certificate-of-analysis",
+  "category": "Lifestyle & Culture · SoCal Local",
+  "categoryClass": "life",
+  "tags": [
+    "socal",
+    "testing",
+    "lab reports",
+    "craft cannabis",
+    "orange county",
+    "los angeles",
+    "california"
+  ],
+  "accentPhrase": "Lab Report",
+  "body": [
+    "Three days from now, you can walk up to the counter at any licensed California dispensary and ask to see the lab report for the weed you're about to buy. Starting Friday, Jan. 1, 2027, the store has to show it to you. That's the change in [Assembly Bill 1965](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1965), which Gov. Gavin Newsom signed on Sept. 27.",
+    "We went into the [Department of Cannabis Control's public license database](https://search.cannabis.ca.gov/) to see who writes those reports. The data, refreshed Dec. 28, shows 18 active testing laboratory licenses in the entire state. Fourteen of them are in Southern California.",
+    "Most shoppers only ever see one number from a lab, the THC percentage printed on the label. The full report has a lot more on it, and for a small grower, it's the last hurdle between a finished batch and a dispensary shelf.",
+    {
+      "type": "h2",
+      "html": "Every batch goes to a lab first",
+      "glance": "California requires every batch of cannabis goods to be tested before sale."
+    },
+    "The [DCC's testing laboratory page](https://www.cannabis.ca.gov/licensees/testing-laboratories/) says every batch of cannabis goods has to be tested before it can be sold. The lab checks the cannabinoids and terpenes, then looks for things nobody wants in a jar: leftover solvents, pesticides, heavy metals, microbes, mycotoxins and foreign material. It also measures moisture content and water activity.",
+    "Getting a batch to the lab usually falls to a distributor. Under the [DCC's distribution license rules](https://www.cannabis.ca.gov/applicants/license-types/distribution-license-types/), a Type 11 distributor moves cannabis between growers, manufacturers and retailers, stores it for other businesses and arranges for testing. Microbusinesses authorized to distribute can send samples too.",
+    "That gives the report, officially called a certificate of analysis or COA, a narrow job. It describes one tested batch. If you love a particular small grower's flower and buy the same strain name a month later, the new jar may come from a different batch with its own report.",
+    "The number on the front of the package gets all the attention, but most of the lab's work is about contamination.",
+    {
+      "type": "h2",
+      "html": "SoCal has 14 of the state's 18 lab licenses",
+      "glance": "Los Angeles County has seven active lab licenses, more than any other county."
+    },
+    "We counted every license the DCC lists as an active testing laboratory and sorted them by county. Licenses aren't the same thing as companies, and a license count doesn't tell us how many batches a lab processes.",
+    {
+      "type": "ul",
+      "html": "<li><strong>Los Angeles County:</strong> 7 lab licenses, in Los Angeles (3), Monrovia, Long Beach, Commerce and Pasadena.</li><li><strong>Orange County:</strong> 4, in Irvine (2), Santa Ana and Lake Forest.</li><li><strong>San Diego County:</strong> 2, both in the city of San Diego.</li><li><strong>Riverside County:</strong> 1, in Cathedral City.</li><li><strong>Rest of California:</strong> 4, one each in Alameda, San Francisco, Santa Cruz and Solano counties.</li>"
+    },
+    "That leaves San Bernardino, Ventura, Santa Barbara and Imperial counties without an active testing lab license. Santa Barbara County also has a large concentration of outdoor farms, which our earlier count of [Southern California's licensed cultivation](https://thestonerpost.com/culture/socal-indoor-cannabis-cultivation-warehouse-grows/) laid out.",
+    "The imbalance is even sharper up north. Humboldt, Mendocino and Trinity counties, the old Emerald Triangle, together hold 1,552 active cultivation licenses in the same database, counting nurseries and processors. None of the 18 active testing lab licenses is in those three counties. The database doesn't record which lab tested which farm's crop, so we can't say how much Humboldt flower gets tested in Southern California.",
+    "For an Orange County customer, the paperwork behind the jar may come from close to home. Santa Ana alone has Excelbis Labs, along with a big cluster of dispensaries and manufacturers. Riverside County's only active lab license belongs to Landau Laboratories in Cathedral City.",
+    {
+      "type": "h2",
+      "html": "A small club with a lot of turnover",
+      "glance": "Six of today's 18 active lab licenses were first issued in 2024 or 2025."
+    },
+    "The full database contains 76 testing laboratory records, current and past. Besides the 18 active ones, 27 are expired, 20 were surrendered, seven were revoked and four were canceled. A company can hold more than one record over time, but the list still shows how many lab licenses have come and gone since the regulated market opened.",
+    "Five of the 14 active Southern California lab licenses were issued in 2024 or 2025. The newest active license in the state was issued in September 2025 to Bay Point Laboratories in Solano County. The oldest active ones date to 2019.",
+    "Opening a lab takes more than buying equipment. The DCC requires testing laboratories to maintain [ISO/IEC 17025 accreditation](https://www.cannabis.ca.gov/applicants/license-types/testing-laboratory-license-types/), the international standard for testing and calibration labs. They also need standard operating procedures, a quality assurance program and participation in proficiency testing.",
+    {
+      "type": "h2",
+      "html": "What happens when a batch fails",
+      "glance": "Failed batches must be destroyed or cleaned up by a manufacturer and tested again."
+    },
+    "According to the DCC, a lab reports whether a batch passed or failed for each substance, and it can issue the COA only after every test is done. Within one day of finishing, the lab must upload the certificate to the state's track-and-trace system and send a copy to the department.",
+    "A failed batch has two possible outcomes. The distributor can destroy it, or a manufacturer can remediate it, meaning remove the contaminants. DCC has to approve a remediation plan ahead of time, and the product must pass a new round of testing before it can be sold.",
+    "For small craft businesses, a failed test can take an entire batch off the table. That's one more reason a shopper comparing two jars from different growers may want to read past the potency line.",
+    {
+      "type": "h2",
+      "html": "How to read the report at the counter",
+      "glance": "Match the report to the product, then check the pass-or-fail results before looking at THC."
+    },
+    "Start by checking that the certificate belongs to the product in your hand. The department uses a tracking system for these reports, so compare the product and batch details on the certificate with the package, and ask the budtender if anything doesn't line up.",
+    "Next, look at the contaminant results. These are generally marked pass or fail. Then read the cannabinoid section, where THC and other compounds appear. If there's a terpene section, it lists the aromatic compounds that give the flower its smell.",
+    "Keep in mind that lab numbers can vary. Since Jan. 1, 2024, state-licensed labs have had to use [one standardized cannabinoid test method](https://www.cannabis.ca.gov/licensees/testing-laboratories/faq-standard-cannabinoid-test-method/) for dried flower and non-infused pre-rolls. The DCC says that requirement doesn't extend to every other product type, such as edibles or concentrates.",
+    "Moisture and water activity are easy to skip over. They're still useful for flower, because they describe how dry or damp the batch was when the lab tested it.",
+    {
+      "type": "h2",
+      "html": "The state's new powers on New Year's Day",
+      "glance": "AB 1965 lets regulators collect retail products for off-the-shelf testing."
+    },
+    {
+      "type": "timeline",
+      "items": [
+        {
+          "date": "2024-01-01",
+          "title": "One cannabinoid test method for dried flower",
+          "html": "Licensed labs begin using the DCC's standardized cannabinoid testing method for dried flower and non-infused pre-rolls.",
+          "sources": [
+            {
+              "outlet": "Department of Cannabis Control",
+              "url": "https://www.cannabis.ca.gov/licensees/testing-laboratories/faq-standard-cannabinoid-test-method/",
+              "checked": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-27",
+          "title": "Governor signs AB 1965",
+          "html": "The testing and quality assurance bill becomes Chapter 564 of the 2026 statutes.",
+          "sources": [
+            {
+              "outlet": "California Legislative Information",
+              "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1965",
+              "date": "2026-09-27"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "title": "DCC license data shows 18 active labs",
+          "html": "The state's refreshed database lists 14 active testing laboratory licenses in Southern California and four elsewhere.",
+          "sources": [
+            {
+              "outlet": "DCC public license search",
+              "url": "https://search.cannabis.ca.gov/",
+              "date": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Customers can request lab reports",
+          "html": "Retailers and other retail sellers must give a customer the product's certificate of analysis upon request.",
+          "sources": [
+            {
+              "outlet": "California Legislative Information",
+              "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1965",
+              "date": "2026-09-27"
+            }
+          ]
+        }
+      ]
+    },
+    "AB 1965 does more than open the paperwork to customers. It also requires licensees to let the DCC obtain or access cannabis offered for retail sale so the department can run its own off-the-shelf tests. Labs will be subject to performance testing meant to make results more consistent from one lab to another, and they must comply when the department asks to evaluate their practices.",
+    "Our Dec. 26 story on [California's Jan. 1 cannabis laws](https://thestonerpost.com/news/2026/12/26/california-new-cannabis-laws-january-1-2027-coa-testing-labels/) covers the other changes arriving the same day, including new edible label warnings.",
+    "One Los Angeles lab license, held by Quant Leaf Labs, carries a Jan. 8, 2027, expiration date. We'll check the state database again after that and report on any changes to the list of labs. Meanwhile, on your first dispensary run of 2027, ask for the certificate on whatever you're buying, even if it's the same eighth you always get."
+  ],
+  "sources": [
+    {
+      "label": "California Department of Cannabis Control, public license search (data refreshed Dec. 28, 2026; pulled Dec. 29, 2026)",
+      "href": "https://search.cannabis.ca.gov/"
+    },
+    {
+      "label": "California Legislature, AB 1965 chaptered text (Sept. 27, 2026)",
+      "href": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1965"
+    },
+    {
+      "label": "DCC, Testing laboratories (read Dec. 29, 2026)",
+      "href": "https://www.cannabis.ca.gov/licensees/testing-laboratories/"
+    },
+    {
+      "label": "DCC, Testing laboratory license types (read Dec. 29, 2026)",
+      "href": "https://www.cannabis.ca.gov/applicants/license-types/testing-laboratory-license-types/"
+    },
+    {
+      "label": "DCC, Distribution license types (read Dec. 29, 2026)",
+      "href": "https://www.cannabis.ca.gov/applicants/license-types/distribution-license-types/"
+    },
+    {
+      "label": "DCC, Standard cannabinoid test method FAQs (read Dec. 29, 2026)",
+      "href": "https://www.cannabis.ca.gov/licensees/testing-laboratories/faq-standard-cannabinoid-test-method/"
+    }
+  ],
+  "image": {
+    "image": "images/articles/socal-cannabis-testing-labs-read-certificate-of-analysis-hero.webp",
+    "og": "images/articles/socal-cannabis-testing-labs-read-certificate-of-analysis-og.jpg",
+    "alt": "A gas chromatography laboratory with equipment, tubing and a compressed gas cylinder.",
+    "caption": "File photo: a gas chromatography laboratory; not one of California's cannabis testing labs. Photo by Hey Paul from Sacramento, CA, USA, CC BY 2.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Hey Paul from Sacramento, CA, USA",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gas_Chromatography_Laboratory_-_(1).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-science-chromatography-column.png",
+      "alt": "Editorial gouache illustration of a vertical glass chromatography column showing separated color bands.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-socal-coastal-cliff.png",
+      "alt": "Editorial gouache illustration of a dramatic California coastal rock cliff with ocean spray.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "afterParagraph": 9
+    },
+    {
+      "src": "images/articles/spot/lib-science-graduated-beaker.png",
+      "alt": "Editorial gouache illustration of a graduated laboratory glass beaker with golden amber oil.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 18
+    }
+  ],
+  "statCallout": {
+    "number": "18",
+    "label": "Active cannabis testing laboratory licenses in California",
+    "afterParagraph": 4
+  },
+  "pullQuote": {
+    "text": "The number on the front of the package gets all the attention, but most of the lab's work is about contamination.",
+    "kicker": "The Stoner Post · SoCal Local",
+    "afterParagraph": 13
+  }
+}

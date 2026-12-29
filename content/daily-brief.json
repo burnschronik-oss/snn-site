@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "title": "What You Need to Know Today",
-  "intro": "Where SoCal's dispensaries are, New York's tax money mix-up, Michigan's testing lab, transplanting seedlings and a Puerto Rico Cannabis Cup, in one line each. Sources linked.",
+  "intro": "Cannabis lab reports, Santa Ana craft makers, a new Vista manufacturer, winter frost, Cypress Hill and two state cannabis updates, in one line each. Sources linked.",
   "items": [
     {
-      "text": "SoCal Has 693 Dispensary Storefront Licenses, and Riverside County Has Far More per Person Than Orange County",
+      "text": "Ask for the Lab Report: 14 of California's 18 Cannabis Testing Labs Are in SoCal",
       "url": "https://search.cannabis.ca.gov/",
       "source": "California DCC license search",
-      "ours": "https://thestonerpost.com/culture/socal-dispensary-storefronts-per-capita-county-city-map/",
+      "ours": "https://thestonerpost.com/culture/socal-cannabis-testing-labs-read-certificate-of-analysis/",
       "tag": "SoCal Local"
     },
     {
-      "text": "Orange County's Dispensary Map Is Tiny: 41 of Its 46 Storefront Licenses Are in Santa Ana and Costa Mesa",
+      "text": "Santa Ana's Craft Side: Northern California Flower Becomes Orange County Rosin and Gummies",
+      "url": "https://www.travelsantaana.com/cannabis-blog/post/santa-anas-craft-cannabis-scene-a-connection-to-the-emerald-triangles-legacy/",
+      "source": "Travel Santa Ana",
+      "ours": "https://thestonerpost.com/culture/santa-ana-craft-cannabis-my-green-network-tropicanna/",
+      "tag": "Lifestyle & Culture"
+    },
+    {
+      "text": "Vista Gets a New Cannabis Manufacturer as SOCAL-ORGANICS Receives State Licenses",
       "url": "https://search.cannabis.ca.gov/",
       "source": "California DCC license search",
-      "ours": "https://thestonerpost.com/culture/orange-county-dispensary-storefronts-santa-ana-costa-mesa/",
-      "tag": "Lifestyle"
+      "ours": "https://thestonerpost.com/culture/vista-socal-organics-new-cannabis-manufacturer-distribution/",
+      "tag": "SoCal Local"
     },
     {
-      "text": "Six Coachella Valley Cities Hold 43 of Riverside County's 117 Dispensary Storefront Licenses",
-      "url": "https://search.cannabis.ca.gov/",
-      "source": "California DCC license search",
-      "ours": "https://thestonerpost.com/culture/coachella-valley-desert-dispensary-cluster-riverside-county/",
-      "tag": "Lifestyle"
-    },
-    {
-      "text": "New York Counties Want the State to Fix How Marijuana Tax Money Reaches Towns With Dispensaries",
-      "url": "https://www.marijuanamoment.net/new-york-counties-want-governor-and-lawmakers-to-fix-marijuana-tax-system-so-communities-with-dispensaries-get-their-rightful-share-of-revenue/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/28/new-york-counties-marijuana-tax-distribution-dispensary-communities/",
-      "tag": "New York"
-    },
-    {
-      "text": "Michigan Gov. Whitmer Plans to Sign Bill Letting State Regulators Run a Marijuana Testing Lab",
-      "url": "https://www.marijuanamoment.net/michigan-governor-pledges-to-sign-marijuana-testing-bill-aimed-at-stopping-thc-potency-inflation-though-new-state-run-lab/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/28/michigan-whitmer-marijuana-reference-lab-testing-bill/",
-      "tag": "Michigan"
-    },
-    {
-      "text": "When to Transplant Cannabis Seedlings and Clones Into a Bigger Pot",
-      "url": "https://seedsupreme.com/blog/when-to-transplant-cannabis-seedlings",
-      "source": "Seed Supreme",
-      "ours": "https://thestonerpost.com/grow/when-to-transplant-cannabis-seedlings-clones-bigger-pot/",
+      "text": "Protecting a Legal California Home Garden From Winter Frost and Rain",
+      "url": "https://ucanr.edu/blog/garden-notes/article/protecting-plants-extreme-cold",
+      "source": "UC Master Gardeners",
+      "ours": "https://thestonerpost.com/grow/winter-frost-rain-protection-california-home-grow/",
       "tag": "Grow"
     },
     {
-      "text": "Audi Robles Hosted the First High Times Cannabis Cup in Puerto Rico After Learning From the Magazine",
-      "url": "https://hightimes.com/culture/audi-robles-cannabis-puerto-rico-high-times-cup/",
-      "source": "High Times",
-      "ours": "https://thestonerpost.com/news/2026/12/28/audi-robles-puerto-rico-high-times-medicinal-cannabis-cup/",
+      "text": "Cypress Hill Says the Music Business Kept Rejecting Its Weed Songs Before a Double-Platinum Debut",
+      "url": "https://parade.com/news/cypress-hill-at-35-first-album-is-timeless",
+      "source": "Parade",
+      "ours": "https://thestonerpost.com/news/2026/12/29/cypress-hill-debut-35-years-south-gate-weed-rap/",
       "tag": "Pop Culture"
+    },
+    {
+      "text": "Massachusetts Lawmakers Reach Deal to Let Veterans Get Medical Marijuana Cards With VA Records",
+      "url": "https://malegislature.gov/Bills/194/H5759",
+      "source": "Massachusetts General Court",
+      "ours": "https://thestonerpost.com/news/2026/12/29/massachusetts-bill-veterans-medical-marijuana-va-records/",
+      "tag": "State"
+    },
+    {
+      "text": "Virginia Sends Final Recreational Weed Sales Rules to Attorney General for Review",
+      "url": "https://www.townhall.virginia.gov/L/viewstage.cfm?stageid=11416",
+      "source": "Virginia Regulatory Town Hall",
+      "ours": "https://thestonerpost.com/news/2026/12/29/virginia-adult-use-cannabis-regulations-attorney-general/",
+      "tag": "State"
     }
   ]
 }
