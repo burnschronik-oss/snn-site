@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1789,
+  "count": 1794,
   "categories": {
-    "socal-culture": 225,
-    "grow-cultivation": 222,
-    "policy-law": 221,
-    "science-lab": 224,
+    "socal-culture": 226,
+    "grow-cultivation": 223,
+    "policy-law": 222,
+    "science-lab": 225,
     "business-retail": 224,
     "munchies-food": 226,
     "pop-culture-gaming": 222,
-    "gear-accessories": 225
+    "gear-accessories": 226
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -27508,6 +27508,81 @@
         "pop",
         "opera",
         "glasses"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-ice-bucket",
+      "slug": "ice-bucket",
+      "category": "gear-accessories",
+      "title": "Bottle Ice Bucket",
+      "alt": "Editorial gouache illustration of an antique brass ice bucket filled with chunks of ice and holding a plain dark green wine bottle.",
+      "path": "images/articles/spot/lib-gear-ice-bucket.png",
+      "tags": [
+        "gear",
+        "ice",
+        "bucket"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-leopard-shark",
+      "slug": "leopard-shark",
+      "category": "socal-culture",
+      "title": "Leopard Shark",
+      "alt": "Editorial gouache illustration of a California leopard shark with dark brown saddle markings and spots along its tan body.",
+      "path": "images/articles/spot/lib-socal-leopard-shark.png",
+      "tags": [
+        "socal",
+        "leopard",
+        "shark"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-farm-pig",
+      "slug": "farm-pig",
+      "category": "grow-cultivation",
+      "title": "Farm Pig",
+      "alt": "Editorial gouache illustration of a plump dusty pink farm pig standing beside a low wooden feeding trough.",
+      "path": "images/articles/spot/lib-grow-farm-pig.png",
+      "tags": [
+        "grow",
+        "farm",
+        "pig"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-judge-chair",
+      "slug": "judge-chair",
+      "category": "policy-law",
+      "title": "Judge's Chair",
+      "alt": "Editorial gouache illustration of a tall wooden judge's chair with carved walnut arms and dark burgundy leather upholstery.",
+      "path": "images/articles/spot/lib-policy-judge-chair.png",
+      "tags": [
+        "policy",
+        "judge",
+        "chair"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-virus-model",
+      "slug": "virus-model",
+      "category": "science-lab",
+      "title": "Virus Model",
+      "alt": "Editorial gouache illustration of a scientific model of a round virus with a textured olive spherical body covered in short knobbed spikes.",
+      "path": "images/articles/spot/lib-science-virus-model.png",
+      "tags": [
+        "science",
+        "virus",
+        "model"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
