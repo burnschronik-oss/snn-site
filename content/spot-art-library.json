@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1069,
+  "count": 1085,
   "categories": {
-    "socal-culture": 134,
-    "grow-cultivation": 134,
-    "policy-law": 134,
-    "science-lab": 133,
-    "business-retail": 133,
-    "munchies-food": 134,
-    "pop-culture-gaming": 133,
-    "gear-accessories": 134
+    "socal-culture": 136,
+    "grow-cultivation": 136,
+    "policy-law": 136,
+    "science-lab": 135,
+    "business-retail": 135,
+    "munchies-food": 136,
+    "pop-culture-gaming": 135,
+    "gear-accessories": 136
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -16580,6 +16580,249 @@
         "glass",
         "pendant",
         "lamp"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-retro-slide-projector",
+      "slug": "retro-slide-projector",
+      "category": "socal-culture",
+      "title": "Retro Slide Projector",
+      "alt": "Editorial gouache illustration of a retro slide projector with a walnut wooden body, a long brass projecting lens and a circular dark green slide carousel on top.",
+      "path": "images/articles/spot/lib-socal-retro-slide-projector.png",
+      "tags": [
+        "socal",
+        "retro",
+        "slide",
+        "projector"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-green-lacewing",
+      "slug": "green-lacewing",
+      "category": "grow-cultivation",
+      "title": "Green Lacewing",
+      "alt": "Editorial gouache illustration of a realistic adult green lacewing insect perched on a single curved brown twig, with a slender green body, long antennae and folded greenish veined wings.",
+      "path": "images/articles/spot/lib-grow-green-lacewing.png",
+      "tags": [
+        "grow",
+        "green",
+        "lacewing"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-brass-spittoon",
+      "slug": "brass-spittoon",
+      "category": "policy-law",
+      "title": "Brass Spittoon",
+      "alt": "Editorial gouache illustration of an antique brass spittoon with a broad flat base, a bulbous body, a narrow neck and a wide flared rim.",
+      "path": "images/articles/spot/lib-policy-brass-spittoon.png",
+      "tags": [
+        "policy",
+        "brass",
+        "spittoon"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-brass-gyroscope",
+      "slug": "brass-gyroscope",
+      "category": "science-lab",
+      "title": "Brass Gyroscope",
+      "alt": "Editorial gouache illustration of an antique brass gyroscope with a heavy central spinning disc inside two nested brass rings, mounted on a dark wooden stand.",
+      "path": "images/articles/spot/lib-science-brass-gyroscope.png",
+      "tags": [
+        "science",
+        "brass",
+        "gyroscope"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-vending-machine",
+      "slug": "vending-machine",
+      "category": "business-retail",
+      "title": "Snack Vending Machine",
+      "alt": "Editorial gouache illustration of a vintage vending machine with a rounded dark teal body and a large glass front showing several rows of plain unbranded brown and ochre snack packages on spiral shelves.",
+      "path": "images/articles/spot/lib-business-vending-machine.png",
+      "tags": [
+        "business",
+        "vending",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-blueberry-muffin",
+      "slug": "blueberry-muffin",
+      "category": "munchies-food",
+      "title": "Blueberry Muffin",
+      "alt": "Editorial gouache illustration of a large blueberry muffin with a golden-brown domed top studded with dark purple blueberries, sitting in a dark green pleated paper liner.",
+      "path": "images/articles/spot/lib-munchies-blueberry-muffin.png",
+      "tags": [
+        "munchies",
+        "blueberry",
+        "muffin"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-brass-bookends",
+      "slug": "brass-bookends",
+      "category": "pop-culture-gaming",
+      "title": "Brass Bookends",
+      "alt": "Editorial gouache illustration of a pair of antique brass bookends shaped like curled waves, holding three upright closed books with burgundy, olive and brown plain covers.",
+      "path": "images/articles/spot/lib-pop-brass-bookends.png",
+      "tags": [
+        "pop",
+        "brass",
+        "bookends"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-treadle-sewing-machine",
+      "slug": "treadle-sewing-machine",
+      "category": "gear-accessories",
+      "title": "Treadle Sewing Machine",
+      "alt": "Editorial gouache illustration of an antique black cast-iron treadle sewing machine with gold ornamental details, set into a dark wooden table above an ornate iron foot pedal.",
+      "path": "images/articles/spot/lib-gear-treadle-sewing-machine.png",
+      "tags": [
+        "gear",
+        "treadle",
+        "sewing",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-bucket-hat",
+      "slug": "bucket-hat",
+      "category": "socal-culture",
+      "title": "Bucket Hat",
+      "alt": "Editorial gouache illustration of an olive-green canvas bucket hat with a soft rounded crown and a downward sloping brim, showing a rust-colored underside.",
+      "path": "images/articles/spot/lib-socal-bucket-hat.png",
+      "tags": [
+        "socal",
+        "bucket",
+        "hat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-plant-support-ring",
+      "slug": "plant-support-ring",
+      "category": "grow-cultivation",
+      "title": "Plant Support Ring",
+      "alt": "Editorial gouache illustration of a dark green wrought-iron garden plant support with three circular rings of increasing size connected by three long pointed legs.",
+      "path": "images/articles/spot/lib-grow-plant-support-ring.png",
+      "tags": [
+        "grow",
+        "plant",
+        "support",
+        "ring"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-relief-terrain-model",
+      "slug": "relief-terrain-model",
+      "category": "policy-law",
+      "title": "Relief Terrain Model",
+      "alt": "Editorial gouache illustration of a sculpted three-dimensional relief model of rugged brown mountains, green valleys and a winding blue river, on a thick rectangular walnut base.",
+      "path": "images/articles/spot/lib-policy-relief-terrain-model.png",
+      "tags": [
+        "policy",
+        "relief",
+        "terrain",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-ammonite-fossil",
+      "slug": "ammonite-fossil",
+      "category": "science-lab",
+      "title": "Ammonite Fossil",
+      "alt": "Editorial gouache illustration of a spiral ammonite fossil with raised ribbed chambers in warm brown and ochre stone, partially embedded in a rough gray-brown rock.",
+      "path": "images/articles/spot/lib-science-ammonite-fossil.png",
+      "tags": [
+        "science",
+        "ammonite",
+        "fossil"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-mechanical-turnstile",
+      "slug": "mechanical-turnstile",
+      "category": "business-retail",
+      "title": "Mechanical Turnstile",
+      "alt": "Editorial gouache illustration of a waist-high mechanical turnstile with a sturdy dark green cylindrical housing and three rotating antique brass arms extending sideways.",
+      "path": "images/articles/spot/lib-business-mechanical-turnstile.png",
+      "tags": [
+        "business",
+        "mechanical",
+        "turnstile"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-gyro",
+      "slug": "gyro",
+      "category": "munchies-food",
+      "title": "Greek Gyro",
+      "alt": "Editorial gouache illustration of a folded warm pita gyro filled with sliced roasted brown meat, red onion, tomato and shredded lettuce, partially wrapped at the bottom in brown paper.",
+      "path": "images/articles/spot/lib-munchies-gyro.png",
+      "tags": [
+        "munchies",
+        "gyro"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-reading-glasses",
+      "slug": "reading-glasses",
+      "category": "pop-culture-gaming",
+      "title": "Reading Glasses",
+      "alt": "Editorial gouache illustration of a pair of round tortoiseshell reading glasses with dark amber frames and lightly tinted brown lenses, with temples extended.",
+      "path": "images/articles/spot/lib-pop-reading-glasses.png",
+      "tags": [
+        "pop",
+        "reading",
+        "glasses"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-fireplace-bellows",
+      "slug": "fireplace-bellows",
+      "category": "gear-accessories",
+      "title": "Fireplace Bellows",
+      "alt": "Editorial gouache illustration of a fireplace bellows with two dark walnut wooden boards, pleated brown leather sides and a long brass nozzle.",
+      "path": "images/articles/spot/lib-gear-fireplace-bellows.png",
+      "tags": [
+        "gear",
+        "fireplace",
+        "bellows"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
