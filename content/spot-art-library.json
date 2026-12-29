@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1148,
+  "count": 1164,
   "categories": {
-    "socal-culture": 144,
-    "grow-cultivation": 144,
-    "policy-law": 144,
-    "science-lab": 143,
-    "business-retail": 143,
-    "munchies-food": 144,
-    "pop-culture-gaming": 142,
-    "gear-accessories": 144
+    "socal-culture": 146,
+    "grow-cultivation": 145,
+    "policy-law": 145,
+    "science-lab": 146,
+    "business-retail": 146,
+    "munchies-food": 145,
+    "pop-culture-gaming": 146,
+    "gear-accessories": 145
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -17784,6 +17784,245 @@
         "brass",
         "wall",
         "sconce"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-saxophone",
+      "slug": "saxophone",
+      "category": "pop-culture-gaming",
+      "title": "Alto Saxophone",
+      "alt": "Editorial gouache illustration of an antique brass alto saxophone standing upright, with a curved golden body, dark keys, a wide flared bell and a black mouthpiece.",
+      "path": "images/articles/spot/lib-pop-saxophone.png",
+      "tags": [
+        "pop",
+        "saxophone"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-tuba",
+      "slug": "tuba",
+      "category": "pop-culture-gaming",
+      "title": "Orchestral Tuba",
+      "alt": "Editorial gouache illustration of a large antique brass orchestral tuba with three piston valves and a huge upward-facing flared bell.",
+      "path": "images/articles/spot/lib-pop-tuba.png",
+      "tags": [
+        "pop",
+        "tuba"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-geiger-counter",
+      "slug": "geiger-counter",
+      "category": "science-lab",
+      "title": "Geiger Counter",
+      "alt": "Editorial gouache illustration of a vintage handheld Geiger counter with a mustard-yellow metal case, a round unmarked dial, a top carrying handle and a cylindrical probe attached by a short coiled black cable.",
+      "path": "images/articles/spot/lib-science-geiger-counter.png",
+      "tags": [
+        "science",
+        "geiger",
+        "counter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-office-cubicle",
+      "slug": "office-cubicle",
+      "category": "business-retail",
+      "title": "Office Cubicle",
+      "alt": "Editorial gouache illustration of a compact office cubicle with tall olive fabric partition walls and an L-shaped walnut desk with two drawers.",
+      "path": "images/articles/spot/lib-business-office-cubicle.png",
+      "tags": [
+        "business",
+        "office",
+        "cubicle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-bagpipes",
+      "slug": "bagpipes",
+      "category": "pop-culture-gaming",
+      "title": "Bagpipes",
+      "alt": "Editorial gouache illustration of traditional Scottish bagpipes with a deep forest-green bag, three long dark wooden drones rising upward and a chanter below.",
+      "path": "images/articles/spot/lib-pop-bagpipes.png",
+      "tags": [
+        "pop",
+        "bagpipes"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-newtons-cradle",
+      "slug": "newtons-cradle",
+      "category": "science-lab",
+      "title": "Newton's Cradle",
+      "alt": "Editorial gouache illustration of a Newton's cradle physics demonstration with five polished brass spheres suspended in a row from a dark walnut and brass rectangular frame.",
+      "path": "images/articles/spot/lib-science-newtons-cradle.png",
+      "tags": [
+        "science",
+        "newtons",
+        "cradle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-semi-truck",
+      "slug": "semi-truck",
+      "category": "business-retail",
+      "title": "Semi-Truck Cab",
+      "alt": "Editorial gouache illustration of a generic long-hood semi-truck tractor cab painted deep terracotta, with vertical exhaust stacks and dark wheels, no trailer, completely unbranded.",
+      "path": "images/articles/spot/lib-business-semi-truck.png",
+      "tags": [
+        "business",
+        "semi",
+        "truck"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-beehive",
+      "slug": "beehive",
+      "category": "socal-culture",
+      "title": "Wooden Beehive",
+      "alt": "Editorial gouache illustration of a traditional stacked wooden beehive with two sage-green boxes, a dark brown overhanging roof, a small wooden landing board and three realistic honeybees resting on the landing board.",
+      "path": "images/articles/spot/lib-socal-beehive.png",
+      "tags": [
+        "socal",
+        "wooden",
+        "beehive"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-courthouse-hall-tree-bench",
+      "slug": "courthouse-hall-tree-bench",
+      "category": "policy-law",
+      "title": "Courthouse Hall Tree Bench",
+      "alt": "Editorial gouache illustration of a tall walnut courthouse hall tree combining a wooden bench seat, a slatted backrest, a row of brass coat hooks and a small upper shelf.",
+      "path": "images/articles/spot/lib-policy-courthouse-hall-tree-bench.png",
+      "tags": [
+        "policy",
+        "courthouse",
+        "hall",
+        "tree",
+        "bench"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-bud-trimming-bowl",
+      "slug": "bud-trimming-bowl",
+      "category": "grow-cultivation",
+      "title": "Bud Trimming Bowl",
+      "alt": "Editorial gouache illustration of a manual bowl trimmer with a wide dark steel circular bowl, a dark green central mechanism with a side hand crank, and several green hemp flower buds inside.",
+      "path": "images/articles/spot/lib-grow-bud-trimming-bowl.png",
+      "tags": [
+        "grow",
+        "trimming",
+        "bowl"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-garlic-knots",
+      "slug": "garlic-knots",
+      "category": "munchies-food",
+      "title": "Garlic Knots",
+      "alt": "Editorial gouache illustration of four golden-brown baked garlic knots sprinkled with chopped green parsley, piled in a small dark green ceramic dish.",
+      "path": "images/articles/spot/lib-munchies-garlic-knots.png",
+      "tags": [
+        "munchies",
+        "garlic",
+        "knots"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-french-press",
+      "slug": "french-press",
+      "category": "gear-accessories",
+      "title": "French Press",
+      "alt": "Editorial gouache illustration of a French press coffee maker with a dark amber-brown glass carafe inside a copper frame, a side handle and a plunger with a dark wooden knob.",
+      "path": "images/articles/spot/lib-gear-french-press.png",
+      "tags": [
+        "gear",
+        "french",
+        "press"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-timpani",
+      "slug": "timpani",
+      "category": "pop-culture-gaming",
+      "title": "Orchestral Timpani",
+      "alt": "Editorial gouache illustration of a single orchestral timpani with a large hammered copper bowl, taut tan drum skin, brass tension hardware and three dark legs.",
+      "path": "images/articles/spot/lib-pop-timpani.png",
+      "tags": [
+        "pop",
+        "timpani"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-dinosaur-skull",
+      "slug": "dinosaur-skull",
+      "category": "science-lab",
+      "title": "Dinosaur Skull Fossil",
+      "alt": "Editorial gouache illustration of a realistic fossilized theropod dinosaur skull in warm tan and brown bone, mounted on a dark wooden museum base with a small brass support.",
+      "path": "images/articles/spot/lib-science-dinosaur-skull.png",
+      "tags": [
+        "science",
+        "dinosaur",
+        "skull"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-standing-mirror",
+      "slug": "standing-mirror",
+      "category": "business-retail",
+      "title": "Standing Dressing Mirror",
+      "alt": "Editorial gouache illustration of a tall freestanding retail dressing mirror with an arched walnut frame, muted bronze-tinted reflective surface and two supporting side feet.",
+      "path": "images/articles/spot/lib-business-standing-mirror.png",
+      "tags": [
+        "business",
+        "standing",
+        "mirror"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-honey-jar",
+      "slug": "honey-jar",
+      "category": "socal-culture",
+      "title": "Honey Jar",
+      "alt": "Editorial gouache illustration of a squat handmade terracotta honey crock filled with golden honey, with a wooden honey dipper resting diagonally across its open rim.",
+      "path": "images/articles/spot/lib-socal-honey-jar.png",
+      "tags": [
+        "socal",
+        "honey",
+        "jar",
+        "dipper"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
