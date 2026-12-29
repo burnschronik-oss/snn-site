@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1415,
+  "libraryCount": 1430,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch13Deferred for continuing after batch 13.",
-  "imageLimit": "Batch 13 in progress after 24 image-generation calls and added 80 pieces, library now 1415. Generate without reference images.",
+  "imageLimit": "Batch 13 finished after 24 image-generation calls and added 95 pieces, library now 1430. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -153,9 +153,11 @@
         "lib-socal-manta-ray",
         "lib-socal-beach-shower",
         "lib-socal-midcentury-desert-house",
-        "lib-socal-bobcat"
+        "lib-socal-bobcat",
+        "lib-socal-mission-style-chair",
+        "lib-socal-spanish-mission-building"
       ],
-      "doneCount": 145,
+      "doneCount": 147,
       "nextIndex": 49,
       "nextId": "lib-socal-fire-pit-chairs"
     },
@@ -305,11 +307,13 @@
         "lib-grow-topiary-spiral",
         "lib-grow-chicken-coop",
         "lib-grow-rubber-garden-boots",
-        "lib-grow-splitting-axe-log"
+        "lib-grow-splitting-axe-log",
+        "lib-grow-garden-toad",
+        "lib-grow-nettle"
       ],
-      "doneCount": 145,
-      "nextIndex": 77,
-      "nextId": "lib-grow-garden-toad"
+      "doneCount": 147,
+      "nextIndex": 79,
+      "nextId": "lib-grow-watering-can-plastic"
     },
     "policy-law": {
       "done": [
@@ -457,9 +461,11 @@
         "lib-policy-transmission-tower",
         "lib-policy-subway-entrance",
         "lib-policy-double-decker-bus",
-        "lib-policy-hydroelectric-dam"
+        "lib-policy-hydroelectric-dam",
+        "lib-policy-canal-lock-gates",
+        "lib-policy-bronze-eagle-statue"
       ],
-      "doneCount": 145,
+      "doneCount": 147,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -609,9 +615,11 @@
         "lib-science-basalt-columns",
         "lib-science-mars-rover",
         "lib-science-archimedes-screw",
-        "lib-science-bird-skeleton"
+        "lib-science-bird-skeleton",
+        "lib-science-fossil-mammoth-tusk",
+        "lib-science-wind-tunnel"
       ],
-      "doneCount": 145,
+      "doneCount": 147,
       "nextIndex": 71,
       "nextId": "lib-science-astrolabe"
     },
@@ -761,9 +769,11 @@
         "lib-business-drill-press",
         "lib-business-hotel-luggage-cart",
         "lib-business-flower-vendor-cart",
-        "lib-business-dump-truck"
+        "lib-business-dump-truck",
+        "lib-business-cobbler-workbench",
+        "lib-business-brick-bakery-oven"
       ],
-      "doneCount": 145,
+      "doneCount": 147,
       "nextIndex": 67,
       "nextId": "lib-business-invoice-spike-on-base"
     },
@@ -913,9 +923,11 @@
         "lib-munchies-caramel-flan",
         "lib-munchies-challah-bread",
         "lib-munchies-steamed-mussels",
-        "lib-munchies-quiche-lorraine"
+        "lib-munchies-quiche-lorraine",
+        "lib-munchies-dragon-fruit",
+        "lib-munchies-bibimbap"
       ],
-      "doneCount": 145,
+      "doneCount": 147,
       "nextIndex": 43,
       "nextId": "lib-munchies-fried-chicken"
     },
@@ -1065,9 +1077,11 @@
         "lib-pop-snow-skis",
         "lib-pop-cricket-wicket",
         "lib-pop-film-camera-crane",
-        "lib-pop-croquet-set"
+        "lib-pop-croquet-set",
+        "lib-pop-barbell",
+        "lib-pop-unicycle"
       ],
-      "doneCount": 145,
+      "doneCount": 147,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -1216,23 +1230,24 @@
         "lib-gear-turkish-coffee-pot",
         "lib-gear-waiter-corkscrew",
         "lib-gear-bar-stool",
-        "lib-gear-bowler-hat"
+        "lib-gear-bowler-hat",
+        "lib-gear-antique-flat-iron"
       ],
-      "doneCount": 144,
-      "nextIndex": 86,
-      "nextId": "lib-gear-antique-flat-iron"
+      "doneCount": 145,
+      "nextIndex": 87,
+      "nextId": "lib-gear-doob-tube-plastic"
     }
   },
-  "doneTotal": 1159,
+  "doneTotal": 1174,
   "nextRoundRobin": [
     "lib-socal-fire-pit-chairs",
-    "lib-grow-garden-toad",
+    "lib-grow-watering-can-plastic",
     "lib-policy-law-books-stack",
     "lib-science-astrolabe",
     "lib-business-invoice-spike-on-base",
     "lib-munchies-fried-chicken",
     "lib-pop-film-canister",
-    "lib-gear-antique-flat-iron"
+    "lib-gear-doob-tube-plastic"
   ],
   "batch5Deferred": {
     "skipped": {

@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1415,
+  "count": 1430,
   "categories": {
-    "socal-culture": 177,
-    "grow-cultivation": 177,
-    "policy-law": 177,
-    "science-lab": 177,
-    "business-retail": 177,
-    "munchies-food": 177,
-    "pop-culture-gaming": 177,
-    "gear-accessories": 176
+    "socal-culture": 179,
+    "grow-cultivation": 179,
+    "policy-law": 179,
+    "science-lab": 179,
+    "business-retail": 179,
+    "munchies-food": 179,
+    "pop-culture-gaming": 179,
+    "gear-accessories": 177
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -21830,6 +21830,235 @@
         "gear",
         "bowler",
         "hat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-barbell",
+      "slug": "barbell",
+      "category": "pop-culture-gaming",
+      "title": "Barbell",
+      "alt": "Editorial gouache illustration of a heavy old fashioned barbell with a dark steel bar and thick black iron weight plates stacked at both ends.",
+      "path": "images/articles/spot/lib-pop-barbell.png",
+      "tags": [
+        "pop",
+        "barbell"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-fossil-mammoth-tusk",
+      "slug": "fossil-mammoth-tusk",
+      "category": "science-lab",
+      "title": "Fossil Mammoth Tusk",
+      "alt": "Editorial gouache illustration of a large curved fossil mammoth tusk in weathered tan and brown, resting horizontally on two dark wooden museum supports.",
+      "path": "images/articles/spot/lib-science-fossil-mammoth-tusk.png",
+      "tags": [
+        "science",
+        "fossil",
+        "mammoth",
+        "tusk"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-cobbler-workbench",
+      "slug": "cobbler-workbench",
+      "category": "business-retail",
+      "title": "Cobbler Workbench",
+      "alt": "Editorial gouache illustration of a low wooden cobbler workbench with a cast iron shoe last, a small leather working hammer and several wooden shoe forms.",
+      "path": "images/articles/spot/lib-business-cobbler-workbench.png",
+      "tags": [
+        "business",
+        "cobbler",
+        "workbench"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-mission-style-chair",
+      "slug": "mission-style-chair",
+      "category": "socal-culture",
+      "title": "Mission Style Chair",
+      "alt": "Editorial gouache illustration of a sturdy oak armchair with straight square arms, a high back of vertical wooden slats and a dark olive leather seat cushion.",
+      "path": "images/articles/spot/lib-socal-mission-style-chair.png",
+      "tags": [
+        "socal",
+        "mission",
+        "oak",
+        "chair"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-canal-lock-gates",
+      "slug": "canal-lock-gates",
+      "category": "policy-law",
+      "title": "Canal Lock Gates",
+      "alt": "Editorial gouache illustration of a canal lock with two heavy dark wooden miter gates closed between stone walls, long horizontal wooden balance beams and dark teal water in the basin.",
+      "path": "images/articles/spot/lib-policy-canal-lock-gates.png",
+      "tags": [
+        "policy",
+        "canal",
+        "lock",
+        "gates"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-garden-toad",
+      "slug": "garden-toad",
+      "category": "grow-cultivation",
+      "title": "Garden Toad",
+      "alt": "Editorial gouache illustration of a realistic brown and olive garden toad with bumpy skin and golden eyes, sitting on a rough mossy stone.",
+      "path": "images/articles/spot/lib-grow-garden-toad.png",
+      "tags": [
+        "grow",
+        "garden",
+        "toad"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-dragon-fruit",
+      "slug": "dragon-fruit",
+      "category": "munchies-food",
+      "title": "Dragon Fruit",
+      "alt": "Editorial gouache illustration of two dragon fruits, one whole with vivid magenta skin and green tipped scales and one cut in half showing pale speckled flesh.",
+      "path": "images/articles/spot/lib-munchies-dragon-fruit.png",
+      "tags": [
+        "munchies",
+        "dragon",
+        "fruit"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-antique-flat-iron",
+      "slug": "antique-flat-iron",
+      "category": "gear-accessories",
+      "title": "Antique Flat Iron",
+      "alt": "Editorial gouache illustration of a vintage cast iron laundry iron with a heavy pointed triangular base and a curved dark wooden handle.",
+      "path": "images/articles/spot/lib-gear-antique-flat-iron.png",
+      "tags": [
+        "gear",
+        "antique",
+        "flat",
+        "iron"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-unicycle",
+      "slug": "unicycle",
+      "category": "pop-culture-gaming",
+      "title": "Unicycle",
+      "alt": "Editorial gouache illustration of a single wheel unicycle with a brown leather saddle, a long brass seat post and fork, two pedals and a black tire.",
+      "path": "images/articles/spot/lib-pop-unicycle.png",
+      "tags": [
+        "pop",
+        "unicycle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-wind-tunnel",
+      "slug": "wind-tunnel",
+      "category": "science-lab",
+      "title": "Laboratory Wind Tunnel",
+      "alt": "Editorial gouache illustration of a laboratory wind tunnel with a flared octagonal intake, a dark glass central test chamber on a rectangular walnut stand and a cylindrical rear fan housing.",
+      "path": "images/articles/spot/lib-science-wind-tunnel.png",
+      "tags": [
+        "science",
+        "wind",
+        "tunnel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-brick-bakery-oven",
+      "slug": "brick-bakery-oven",
+      "category": "business-retail",
+      "title": "Brick Bakery Oven",
+      "alt": "Editorial gouache illustration of a freestanding brick bakery oven with a rounded arch opening, a dark iron chimney and a warm orange glow inside, supported by a brick base.",
+      "path": "images/articles/spot/lib-business-brick-bakery-oven.png",
+      "tags": [
+        "business",
+        "brick",
+        "bakery",
+        "oven"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-spanish-mission-building",
+      "slug": "spanish-mission-building",
+      "category": "socal-culture",
+      "title": "Spanish Colonial Mission",
+      "alt": "Editorial gouache illustration of a Spanish colonial mission building with warm ochre stucco walls, a red clay tile roof, an arched wooden doorway and a curved bell gable holding dark bronze bells.",
+      "path": "images/articles/spot/lib-socal-spanish-mission-building.png",
+      "tags": [
+        "socal",
+        "spanish",
+        "mission",
+        "building"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-bronze-eagle-statue",
+      "slug": "bronze-eagle-statue",
+      "category": "policy-law",
+      "title": "Bronze Eagle Statue",
+      "alt": "Editorial gouache illustration of a dark bronze civic statue of an eagle with outstretched wings, perched on a squared granite pedestal.",
+      "path": "images/articles/spot/lib-policy-bronze-eagle-statue.png",
+      "tags": [
+        "policy",
+        "bronze",
+        "eagle",
+        "statue"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-nettle",
+      "slug": "nettle",
+      "category": "grow-cultivation",
+      "title": "Stinging Nettle",
+      "alt": "Editorial gouache illustration of an upright stinging nettle plant with several square stems, paired pointed serrated green leaves and dangling small green flower clusters on a mound of soil.",
+      "path": "images/articles/spot/lib-grow-nettle.png",
+      "tags": [
+        "grow",
+        "nettle",
+        "plant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-bibimbap",
+      "slug": "bibimbap",
+      "category": "munchies-food",
+      "title": "Bibimbap",
+      "alt": "Editorial gouache illustration of a dark stone bowl of bibimbap with separate sections of green spinach, orange carrots, brown mushrooms, browned beef and a fried egg in the center.",
+      "path": "images/articles/spot/lib-munchies-bibimbap.png",
+      "tags": [
+        "munchies",
+        "bibimbap"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
