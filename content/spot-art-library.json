@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1399,
+  "count": 1415,
   "categories": {
-    "socal-culture": 175,
-    "grow-cultivation": 175,
-    "policy-law": 175,
-    "science-lab": 175,
-    "business-retail": 175,
-    "munchies-food": 175,
-    "pop-culture-gaming": 175,
-    "gear-accessories": 174
+    "socal-culture": 177,
+    "grow-cultivation": 177,
+    "policy-law": 177,
+    "science-lab": 177,
+    "business-retail": 177,
+    "munchies-food": 177,
+    "pop-culture-gaming": 177,
+    "gear-accessories": 176
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -21585,6 +21585,251 @@
         "gear",
         "waiter",
         "corkscrew"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-film-camera-crane",
+      "slug": "film-camera-crane",
+      "category": "pop-culture-gaming",
+      "title": "Film Camera Crane",
+      "alt": "Editorial gouache illustration of a film studio camera crane with a long dark green metal arm on a wheeled pedestal, a movie camera at one end and black counterweights at the other.",
+      "path": "images/articles/spot/lib-pop-film-camera-crane.png",
+      "tags": [
+        "pop",
+        "film",
+        "camera",
+        "crane"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-archimedes-screw",
+      "slug": "archimedes-screw",
+      "category": "science-lab",
+      "title": "Archimedes Screw",
+      "alt": "Editorial gouache illustration of a wooden Archimedes screw water pump with an open trough holding a long spiral screw, an inclined timber support frame and a hand crank at the top.",
+      "path": "images/articles/spot/lib-science-archimedes-screw.png",
+      "tags": [
+        "science",
+        "archimedes",
+        "screw"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-flower-vendor-cart",
+      "slug": "flower-vendor-cart",
+      "category": "business-retail",
+      "title": "Flower Vendor Cart",
+      "alt": "Editorial gouache illustration of a wooden flower vendor cart on two wheels carrying several dark copper buckets filled with red roses, yellow dahlias and purple irises.",
+      "path": "images/articles/spot/lib-business-flower-vendor-cart.png",
+      "tags": [
+        "business",
+        "flower",
+        "vendor",
+        "cart"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-midcentury-desert-house",
+      "slug": "midcentury-desert-house",
+      "category": "socal-culture",
+      "title": "Midcentury Desert House",
+      "alt": "Editorial gouache illustration of a low midcentury desert house with a flat wide overhanging roof, warm walnut walls, ochre stone panels and dark teal glass windows.",
+      "path": "images/articles/spot/lib-socal-midcentury-desert-house.png",
+      "tags": [
+        "socal",
+        "midcentury",
+        "desert",
+        "house"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-double-decker-bus",
+      "slug": "double-decker-bus",
+      "category": "policy-law",
+      "title": "Double Decker Bus",
+      "alt": "Editorial gouache illustration of a vintage double decker city bus painted muted brick red, with two rows of dark windows, rounded roof and black wheels.",
+      "path": "images/articles/spot/lib-policy-double-decker-bus.png",
+      "tags": [
+        "policy",
+        "double",
+        "decker",
+        "bus"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-rubber-garden-boots",
+      "slug": "rubber-garden-boots",
+      "category": "grow-cultivation",
+      "title": "Garden Rubber Boots",
+      "alt": "Editorial gouache illustration of a pair of tall dark forest green rubber garden boots with thick brown soles and a little dried brown mud around the toes.",
+      "path": "images/articles/spot/lib-grow-rubber-garden-boots.png",
+      "tags": [
+        "grow",
+        "rubber",
+        "garden",
+        "boots"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-steamed-mussels",
+      "slug": "steamed-mussels",
+      "category": "munchies-food",
+      "title": "Steamed Mussels",
+      "alt": "Editorial gouache illustration of a heap of cooked mussels with open dark blue-black shells and orange meat, served in a small black cast iron cooking pot with green herbs.",
+      "path": "images/articles/spot/lib-munchies-steamed-mussels.png",
+      "tags": [
+        "munchies",
+        "steamed",
+        "mussels"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-bar-stool",
+      "slug": "bar-stool",
+      "category": "gear-accessories",
+      "title": "Wooden Bar Stool",
+      "alt": "Editorial gouache illustration of a tall wooden bar stool with a round dark walnut seat, four splayed legs and a brass footrest.",
+      "path": "images/articles/spot/lib-gear-bar-stool.png",
+      "tags": [
+        "gear",
+        "bar",
+        "stool"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-croquet-set",
+      "slug": "croquet-set",
+      "category": "pop-culture-gaming",
+      "title": "Croquet Set",
+      "alt": "Editorial gouache illustration of two long wooden croquet mallets crossed beside two striped wooden balls and a dark metal croquet hoop.",
+      "path": "images/articles/spot/lib-pop-croquet-set.png",
+      "tags": [
+        "pop",
+        "croquet",
+        "set"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-bird-skeleton",
+      "slug": "bird-skeleton",
+      "category": "science-lab",
+      "title": "Mounted Bird Skeleton",
+      "alt": "Editorial gouache illustration of a natural history skeleton of a large bird in warm ivory bone, mounted upright on a thin brass rod with spread wing bones and a dark wooden base.",
+      "path": "images/articles/spot/lib-science-bird-skeleton.png",
+      "tags": [
+        "science",
+        "bird",
+        "skeleton"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-dump-truck",
+      "slug": "dump-truck",
+      "category": "business-retail",
+      "title": "Dump Truck",
+      "alt": "Editorial gouache illustration of a heavy construction dump truck with a plain terracotta cab and a raised dark brown tipping bed filled with gray and brown gravel.",
+      "path": "images/articles/spot/lib-business-dump-truck.png",
+      "tags": [
+        "business",
+        "dump",
+        "truck"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-bobcat",
+      "slug": "bobcat",
+      "category": "socal-culture",
+      "title": "Bobcat",
+      "alt": "Editorial gouache illustration of a realistic tawny bobcat sitting upright on a sandstone ledge, with tufted ears, spotted fur and a short black-tipped tail.",
+      "path": "images/articles/spot/lib-socal-bobcat.png",
+      "tags": [
+        "socal",
+        "bobcat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-hydroelectric-dam",
+      "slug": "hydroelectric-dam",
+      "category": "policy-law",
+      "title": "Concrete Hydroelectric Dam",
+      "alt": "Editorial gouache illustration of a massive curved concrete hydroelectric dam spanning between two rocky brown cliffs, with stepped buttresses and a small powerhouse at its base.",
+      "path": "images/articles/spot/lib-policy-hydroelectric-dam.png",
+      "tags": [
+        "policy",
+        "hydroelectric",
+        "dam"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-splitting-axe-log",
+      "slug": "splitting-axe-log",
+      "category": "grow-cultivation",
+      "title": "Splitting Axe and Log",
+      "alt": "Editorial gouache illustration of a heavy firewood splitting axe with a dark steel head and an ash wood handle, embedded in the top of a thick chopped oak log.",
+      "path": "images/articles/spot/lib-grow-splitting-axe-log.png",
+      "tags": [
+        "grow",
+        "splitting",
+        "axe",
+        "log"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-quiche-lorraine",
+      "slug": "quiche-lorraine",
+      "category": "munchies-food",
+      "title": "Quiche Lorraine",
+      "alt": "Editorial gouache illustration of a whole savory quiche with a golden fluted pastry crust, a baked yellow custard surface and browned pieces of bacon and green herbs.",
+      "path": "images/articles/spot/lib-munchies-quiche-lorraine.png",
+      "tags": [
+        "munchies",
+        "quiche",
+        "lorraine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-bowler-hat",
+      "slug": "bowler-hat",
+      "category": "gear-accessories",
+      "title": "Bowler Hat",
+      "alt": "Editorial gouache illustration of a classic dark brown felt bowler hat with a rounded dome crown, a narrow curled brim and a black ribbon band.",
+      "path": "images/articles/spot/lib-gear-bowler-hat.png",
+      "tags": [
+        "gear",
+        "bowler",
+        "hat"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
