@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1900,
+  "count": 1916,
   "categories": {
-    "socal-culture": 238,
-    "grow-cultivation": 238,
-    "policy-law": 238,
-    "science-lab": 237,
-    "business-retail": 238,
-    "munchies-food": 238,
-    "pop-culture-gaming": 235,
-    "gear-accessories": 238
+    "socal-culture": 240,
+    "grow-cultivation": 240,
+    "policy-law": 240,
+    "science-lab": 239,
+    "business-retail": 240,
+    "munchies-food": 240,
+    "pop-culture-gaming": 238,
+    "gear-accessories": 239
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -29193,6 +29193,248 @@
         "munchies",
         "katsu",
         "curry"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-harmonium",
+      "slug": "harmonium",
+      "category": "pop-culture-gaming",
+      "title": "Pump Harmonium",
+      "alt": "Editorial gouache illustration of a compact walnut pump harmonium with a raised lid and a plain wooden keyboard.",
+      "path": "images/articles/spot/lib-pop-harmonium.png",
+      "tags": [
+        "pop",
+        "harmonium"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-stethoscope",
+      "slug": "stethoscope",
+      "category": "science-lab",
+      "title": "Stethoscope",
+      "alt": "Editorial gouache illustration of a stethoscope with thick dark green tubing, brass earpieces and a round brass chest piece.",
+      "path": "images/articles/spot/lib-science-stethoscope.png",
+      "tags": [
+        "science",
+        "stethoscope"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-mule-deer",
+      "slug": "mule-deer",
+      "category": "socal-culture",
+      "title": "California Mule Deer",
+      "alt": "Editorial gouache illustration of an adult mule deer lying down with large upright ears and short branching antlers.",
+      "path": "images/articles/spot/lib-socal-mule-deer.png",
+      "tags": [
+        "socal",
+        "mule",
+        "deer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-farm-mole",
+      "slug": "farm-mole",
+      "category": "grow-cultivation",
+      "title": "Garden Mole",
+      "alt": "Editorial gouache illustration of a small dark brown garden mole emerging from a compact mound of dark garden soil.",
+      "path": "images/articles/spot/lib-grow-farm-mole.png",
+      "tags": [
+        "grow",
+        "farm",
+        "mole"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-tea-cozy",
+      "slug": "tea-cozy",
+      "category": "gear-accessories",
+      "title": "Knitted Tea Cozy",
+      "alt": "Editorial gouache illustration of a thick domed knitted tea cozy in rust and olive wool with a rounded top handle.",
+      "path": "images/articles/spot/lib-gear-tea-cozy.png",
+      "tags": [
+        "gear",
+        "tea",
+        "cozy"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-concrete-jersey-barrier",
+      "slug": "concrete-jersey-barrier",
+      "category": "policy-law",
+      "title": "Highway Concrete Barrier",
+      "alt": "Editorial gouache illustration of a heavy gray concrete highway barrier with sloping sides and weathered edges.",
+      "path": "images/articles/spot/lib-policy-concrete-jersey-barrier.png",
+      "tags": [
+        "policy",
+        "concrete",
+        "jersey",
+        "barrier"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-tattoo-machine",
+      "slug": "tattoo-machine",
+      "category": "business-retail",
+      "title": "Tattoo Machine",
+      "alt": "Editorial gouache illustration of a vintage brass coil tattoo machine with a dark brown wrapped grip lying diagonally.",
+      "path": "images/articles/spot/lib-business-tattoo-machine.png",
+      "tags": [
+        "business",
+        "tattoo",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-potato-wedges",
+      "slug": "potato-wedges",
+      "category": "munchies-food",
+      "title": "Roasted Potato Wedges",
+      "alt": "Editorial gouache illustration of a compact pile of golden roasted potato wedges with crisp browned skins and chopped herbs.",
+      "path": "images/articles/spot/lib-munchies-potato-wedges.png",
+      "tags": [
+        "munchies",
+        "potato",
+        "wedges"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-pedal-steel-guitar",
+      "slug": "pedal-steel-guitar",
+      "category": "pop-culture-gaming",
+      "title": "Pedal Steel Guitar",
+      "alt": "Editorial gouache illustration of a horizontal pedal steel guitar with a walnut body and short thick legs.",
+      "path": "images/articles/spot/lib-pop-pedal-steel-guitar.png",
+      "tags": [
+        "pop",
+        "pedal",
+        "steel",
+        "guitar"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-anatomical-rib-cage",
+      "slug": "anatomical-rib-cage",
+      "category": "science-lab",
+      "title": "Anatomical Rib Cage Model",
+      "alt": "Editorial gouache illustration of a solid ivory anatomical model of a human rib cage and sternum mounted on a low wooden base.",
+      "path": "images/articles/spot/lib-science-anatomical-rib-cage.png",
+      "tags": [
+        "science",
+        "anatomical",
+        "rib",
+        "cage"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-spanish-roof-tiles",
+      "slug": "spanish-roof-tiles",
+      "category": "socal-culture",
+      "title": "Spanish Clay Roof Tiles",
+      "alt": "Editorial gouache illustration of a compact stacked section of curved terracotta Spanish clay roof tiles overlapping in rows.",
+      "path": "images/articles/spot/lib-socal-spanish-roof-tiles.png",
+      "tags": [
+        "socal",
+        "spanish",
+        "roof",
+        "tiles"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-grasshopper",
+      "slug": "grasshopper",
+      "category": "grow-cultivation",
+      "title": "Garden Grasshopper",
+      "alt": "Editorial gouache illustration of a large olive green grasshopper resting on a broad curled brown leaf.",
+      "path": "images/articles/spot/lib-grow-grasshopper.png",
+      "tags": [
+        "grow",
+        "grasshopper"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-monster-truck",
+      "slug": "monster-truck",
+      "category": "pop-culture-gaming",
+      "title": "Monster Truck",
+      "alt": "Editorial gouache illustration of an unmarked monster truck with oversized dark tires and a terracotta body.",
+      "path": "images/articles/spot/lib-pop-monster-truck.png",
+      "tags": [
+        "pop",
+        "monster",
+        "truck"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-oatmeal-bowl",
+      "slug": "oatmeal-bowl",
+      "category": "munchies-food",
+      "title": "Bowl of Oatmeal",
+      "alt": "Editorial gouache illustration of a deep terracotta bowl of thick oatmeal topped with banana slices and walnuts.",
+      "path": "images/articles/spot/lib-munchies-oatmeal-bowl.png",
+      "tags": [
+        "munchies",
+        "oatmeal",
+        "bowl"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-nuclear-cooling-tower",
+      "slug": "nuclear-cooling-tower",
+      "category": "policy-law",
+      "title": "Nuclear Power Cooling Tower",
+      "alt": "Editorial gouache illustration of a broad curved concrete cooling tower with a narrow waist and a wide base.",
+      "path": "images/articles/spot/lib-policy-nuclear-cooling-tower.png",
+      "tags": [
+        "policy",
+        "nuclear",
+        "cooling",
+        "tower"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-butcher-block",
+      "slug": "butcher-block",
+      "category": "business-retail",
+      "title": "Butcher Block",
+      "alt": "Editorial gouache illustration of a thick freestanding wooden butcher block on short legs with a heavy cleaver resting on top.",
+      "path": "images/articles/spot/lib-business-butcher-block.png",
+      "tags": [
+        "business",
+        "butcher",
+        "block"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
