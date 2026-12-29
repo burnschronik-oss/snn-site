@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1117,
+  "count": 1133,
   "categories": {
-    "socal-culture": 140,
-    "grow-cultivation": 140,
-    "policy-law": 140,
-    "science-lab": 139,
-    "business-retail": 139,
-    "munchies-food": 140,
-    "pop-culture-gaming": 139,
-    "gear-accessories": 140
+    "socal-culture": 142,
+    "grow-cultivation": 142,
+    "policy-law": 142,
+    "science-lab": 141,
+    "business-retail": 141,
+    "munchies-food": 142,
+    "pop-culture-gaming": 141,
+    "gear-accessories": 142
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -17311,6 +17311,251 @@
         "gear",
         "moka",
         "pot"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-pier-telescope-viewer",
+      "slug": "pier-telescope-viewer",
+      "category": "socal-culture",
+      "title": "Pier Telescope Viewer",
+      "alt": "Editorial gouache illustration of a dark green cast-iron binocular viewing telescope mounted on a thick pedestal, with two eyepieces and side handles.",
+      "path": "images/articles/spot/lib-socal-pier-telescope-viewer.png",
+      "tags": [
+        "socal",
+        "pier",
+        "telescope",
+        "viewer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-weather-station",
+      "slug": "weather-station",
+      "category": "grow-cultivation",
+      "title": "Garden Weather Station",
+      "alt": "Editorial gouache illustration of a traditional louvered sage-green wooden weather instrument shelter with a pitched roof, standing on four wooden legs.",
+      "path": "images/articles/spot/lib-grow-weather-station.png",
+      "tags": [
+        "grow",
+        "garden",
+        "weather",
+        "station"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-ink-blotter-rocker",
+      "slug": "ink-blotter-rocker",
+      "category": "policy-law",
+      "title": "Ink Blotter Rocker",
+      "alt": "Editorial gouache illustration of a vintage ink blotter rocker with a curved dark walnut base, dark green felt underneath and a turned brass knob handle on top.",
+      "path": "images/articles/spot/lib-policy-ink-blotter-rocker.png",
+      "tags": [
+        "policy",
+        "ink",
+        "blotter",
+        "rocker"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-horseshoe-magnet",
+      "slug": "horseshoe-magnet",
+      "category": "science-lab",
+      "title": "Horseshoe Magnet",
+      "alt": "Editorial gouache illustration of a large classic horseshoe magnet painted dark terracotta red, with bare dark steel ends.",
+      "path": "images/articles/spot/lib-science-horseshoe-magnet.png",
+      "tags": [
+        "science",
+        "horseshoe",
+        "magnet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-pegboard-display",
+      "slug": "pegboard-display",
+      "category": "business-retail",
+      "title": "Pegboard Display",
+      "alt": "Editorial gouache illustration of a freestanding wooden retail pegboard display with rows of round holes and brass hooks holding several small leather pouches and coiled cloth belts.",
+      "path": "images/articles/spot/lib-business-pegboard-display.png",
+      "tags": [
+        "business",
+        "pegboard",
+        "display"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-ice-cream-sandwich",
+      "slug": "ice-cream-sandwich",
+      "category": "munchies-food",
+      "title": "Ice Cream Sandwich",
+      "alt": "Editorial gouache illustration of a thick square ice cream sandwich made of two dark chocolate wafer cookies with a layer of caramel-brown ice cream between them.",
+      "path": "images/articles/spot/lib-munchies-ice-cream-sandwich.png",
+      "tags": [
+        "munchies",
+        "ice",
+        "cream",
+        "sandwich"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-orchestral-gong",
+      "slug": "orchestral-gong",
+      "category": "pop-culture-gaming",
+      "title": "Orchestral Gong",
+      "alt": "Editorial gouache illustration of a large circular bronze gong with a raised central boss, suspended by dark cords within a dark walnut rectangular frame.",
+      "path": "images/articles/spot/lib-pop-orchestral-gong.png",
+      "tags": [
+        "pop",
+        "orchestral",
+        "gong"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-cast-iron-radiator",
+      "slug": "cast-iron-radiator",
+      "category": "gear-accessories",
+      "title": "Cast Iron Radiator",
+      "alt": "Editorial gouache illustration of a vintage cast-iron radiator with six tall ornate vertical columns painted dark olive green, standing on small feet with a brass valve on one side.",
+      "path": "images/articles/spot/lib-gear-cast-iron-radiator.png",
+      "tags": [
+        "gear",
+        "cast",
+        "iron",
+        "radiator"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-ticket-booth",
+      "slug": "ticket-booth",
+      "category": "socal-culture",
+      "title": "Ticket Booth",
+      "alt": "Editorial gouache illustration of a small freestanding boardwalk ticket booth with a terracotta scalloped awning, an arched open service window, a wooden counter and dark green paneled walls.",
+      "path": "images/articles/spot/lib-socal-ticket-booth.png",
+      "tags": [
+        "socal",
+        "ticket",
+        "booth"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-rain-gauge",
+      "slug": "rain-gauge",
+      "category": "grow-cultivation",
+      "title": "Rain Gauge",
+      "alt": "Editorial gouache illustration of a vintage rain gauge with a dark amber-tinted thick glass cylinder partly filled with water, set in a hammered copper stand with a wide funnel-shaped copper top.",
+      "path": "images/articles/spot/lib-grow-rain-gauge.png",
+      "tags": [
+        "grow",
+        "rain",
+        "gauge"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-peace-dove",
+      "slug": "peace-dove",
+      "category": "policy-law",
+      "title": "Peace Dove",
+      "alt": "Editorial gouache illustration of a realistic warm gray-brown dove standing with folded wings, holding a small green olive sprig in its beak.",
+      "path": "images/articles/spot/lib-policy-peace-dove.png",
+      "tags": [
+        "policy",
+        "peace",
+        "dove"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-trilobite-fossil",
+      "slug": "trilobite-fossil",
+      "category": "science-lab",
+      "title": "Trilobite Fossil",
+      "alt": "Editorial gouache illustration of an oval segmented trilobite fossil in dark bronze-brown stone, embedded on a flat slab of warm tan rock.",
+      "path": "images/articles/spot/lib-science-trilobite-fossil.png",
+      "tags": [
+        "science",
+        "trilobite",
+        "fossil"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-rotating-catalog-rack",
+      "slug": "rotating-catalog-rack",
+      "category": "business-retail",
+      "title": "Rotating Catalog Rack",
+      "alt": "Editorial gouache illustration of a rotating floor-standing retail display rack with four sides of dark green metal wire pockets holding upright magazines with plain terracotta and ochre covers.",
+      "path": "images/articles/spot/lib-business-rotating-catalog-rack.png",
+      "tags": [
+        "business",
+        "rotating",
+        "catalog",
+        "rack"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-fruit-popsicles",
+      "slug": "fruit-popsicles",
+      "category": "munchies-food",
+      "title": "Fruit Popsicles",
+      "alt": "Editorial gouache illustration of two frozen fruit popsicles on wooden sticks, one deep purple-red and one orange, arranged side by side at a slight angle.",
+      "path": "images/articles/spot/lib-munchies-fruit-popsicles.png",
+      "tags": [
+        "munchies",
+        "fruit",
+        "popsicles"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-tambourine",
+      "slug": "tambourine",
+      "category": "pop-culture-gaming",
+      "title": "Tambourine",
+      "alt": "Editorial gouache illustration of a wooden tambourine with a taut tan drumhead and brass jingles around its dark brown rim, tilted upright.",
+      "path": "images/articles/spot/lib-pop-tambourine.png",
+      "tags": [
+        "pop",
+        "tambourine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-knitting-basket",
+      "slug": "knitting-basket",
+      "category": "gear-accessories",
+      "title": "Knitting Basket",
+      "alt": "Editorial gouache illustration of a low woven wicker basket filled with balls of rust, mustard and forest-green yarn, with two wooden knitting needles and a partially knitted strip.",
+      "path": "images/articles/spot/lib-gear-knitting-basket.png",
+      "tags": [
+        "gear",
+        "knitting",
+        "basket"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
