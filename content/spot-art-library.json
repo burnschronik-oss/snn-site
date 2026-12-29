@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1022,
+  "count": 1038,
   "categories": {
-    "socal-culture": 128,
-    "grow-cultivation": 127,
-    "policy-law": 129,
-    "science-lab": 128,
-    "business-retail": 127,
-    "munchies-food": 128,
-    "pop-culture-gaming": 127,
-    "gear-accessories": 128
+    "socal-culture": 130,
+    "grow-cultivation": 129,
+    "policy-law": 131,
+    "science-lab": 130,
+    "business-retail": 129,
+    "munchies-food": 130,
+    "pop-culture-gaming": 129,
+    "gear-accessories": 130
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -15854,6 +15854,247 @@
         "science",
         "pollen",
         "grain"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-pea-pod",
+      "slug": "pea-pod",
+      "category": "grow-cultivation",
+      "title": "Pea Pods",
+      "alt": "Editorial gouache illustration of pea pods on a vine.",
+      "path": "images/articles/spot/lib-grow-pea-pod.png",
+      "tags": [
+        "grow",
+        "pea",
+        "pods"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-conference-speakerphone",
+      "slug": "conference-speakerphone",
+      "category": "business-retail",
+      "title": "Conference Speakerphone",
+      "alt": "Editorial gouache illustration of a conference speakerphone with a round base, no logos.",
+      "path": "images/articles/spot/lib-business-conference-speakerphone.png",
+      "tags": [
+        "business",
+        "conference",
+        "speakerphone"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-beach-ball",
+      "slug": "beach-ball",
+      "category": "socal-culture",
+      "title": "Beach Ball",
+      "alt": "Editorial gouache illustration of a striped beach ball.",
+      "path": "images/articles/spot/lib-socal-beach-ball.png",
+      "tags": [
+        "socal",
+        "beach",
+        "ball"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-salmon-fillet",
+      "slug": "salmon-fillet",
+      "category": "munchies-food",
+      "title": "Salmon Fillet",
+      "alt": "Editorial gouache illustration of a salmon fillet.",
+      "path": "images/articles/spot/lib-munchies-salmon-fillet.png",
+      "tags": [
+        "munchies",
+        "salmon",
+        "fillet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-keyboard-piano",
+      "slug": "keyboard-piano",
+      "category": "pop-culture-gaming",
+      "title": "Upright Piano",
+      "alt": "Editorial gouache illustration of an upright wooden piano with a warm walnut cabinet, open fallboard revealing black and warm tan keys, and three brass pedals.",
+      "path": "images/articles/spot/lib-pop-keyboard-piano.png",
+      "tags": [
+        "pop",
+        "music",
+        "piano",
+        "upright"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-cast-iron-teapot",
+      "slug": "cast-iron-teapot",
+      "category": "gear-accessories",
+      "title": "Cast Iron Teapot",
+      "alt": "Editorial gouache illustration of a round dark bronze-brown cast iron teapot with a raised dot texture, an arched overhead handle and a short curved spout.",
+      "path": "images/articles/spot/lib-gear-cast-iron-teapot.png",
+      "tags": [
+        "gear",
+        "cast",
+        "iron",
+        "teapot"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-dictation-recorder",
+      "slug": "dictation-recorder",
+      "category": "policy-law",
+      "title": "Desktop Dictation Recorder",
+      "alt": "Editorial gouache illustration of a vintage desktop dictation recorder with a recording cylinder and microphone.",
+      "path": "images/articles/spot/lib-policy-dictation-recorder.png",
+      "tags": [
+        "policy",
+        "dictation",
+        "recorder"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-benchtop-colony-counter",
+      "slug": "benchtop-colony-counter",
+      "category": "science-lab",
+      "title": "Benchtop Colony Counter",
+      "alt": "Editorial gouache illustration of a benchtop colony counter with a round illuminated stage and magnifier, no numbers.",
+      "path": "images/articles/spot/lib-science-benchtop-colony-counter.png",
+      "tags": [
+        "science",
+        "benchtop",
+        "colony",
+        "counter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-squash-plant",
+      "slug": "squash-plant",
+      "category": "grow-cultivation",
+      "title": "Squash Plant",
+      "alt": "Editorial gouache illustration of a squash plant with a squash.",
+      "path": "images/articles/spot/lib-grow-squash-plant.png",
+      "tags": [
+        "grow",
+        "squash",
+        "plant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-keyboard",
+      "slug": "keyboard",
+      "category": "business-retail",
+      "title": "Keyboard",
+      "alt": "Editorial gouache illustration of a keyboard with blank keys.",
+      "path": "images/articles/spot/lib-business-keyboard.png",
+      "tags": [
+        "business",
+        "keyboard"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-kite",
+      "slug": "kite",
+      "category": "socal-culture",
+      "title": "Diamond Kite",
+      "alt": "Editorial gouache illustration of a diamond kite with a tail.",
+      "path": "images/articles/spot/lib-socal-kite.png",
+      "tags": [
+        "socal",
+        "diamond",
+        "kite"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-calamari",
+      "slug": "calamari",
+      "category": "munchies-food",
+      "title": "Calamari",
+      "alt": "Editorial gouache illustration of calamari.",
+      "path": "images/articles/spot/lib-munchies-calamari.png",
+      "tags": [
+        "munchies",
+        "calamari"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-guitar-case",
+      "slug": "guitar-case",
+      "category": "pop-culture-gaming",
+      "title": "Guitar Case",
+      "alt": "Editorial gouache illustration of a guitar case.",
+      "path": "images/articles/spot/lib-pop-guitar-case.png",
+      "tags": [
+        "pop",
+        "guitar",
+        "case"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-velvet-sofa",
+      "slug": "velvet-sofa",
+      "category": "gear-accessories",
+      "title": "Two-Seat Velvet Sofa",
+      "alt": "Editorial gouache illustration of a two-seat burgundy velvet sofa with rolled arms, two seat cushions and short exposed wooden legs.",
+      "path": "images/articles/spot/lib-gear-velvet-sofa.png",
+      "tags": [
+        "gear",
+        "velvet",
+        "sofa"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-stapler",
+      "slug": "stapler",
+      "category": "policy-law",
+      "title": "Stapler",
+      "alt": "Editorial gouache illustration of a desk stapler.",
+      "path": "images/articles/spot/lib-policy-stapler.png",
+      "tags": [
+        "policy",
+        "stapler"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-benchtop-chart-recorder",
+      "slug": "benchtop-chart-recorder",
+      "category": "science-lab",
+      "title": "Benchtop Chart Recorder",
+      "alt": "Editorial gouache illustration of a benchtop chart recorder instrument with a blank paper roll and pen arm, no text.",
+      "path": "images/articles/spot/lib-science-benchtop-chart-recorder.png",
+      "tags": [
+        "science",
+        "benchtop",
+        "chart",
+        "recorder"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
