@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1992,
+  "count": 2008,
   "categories": {
-    "socal-culture": 249,
-    "grow-cultivation": 250,
-    "policy-law": 249,
-    "science-lab": 250,
-    "business-retail": 249,
-    "munchies-food": 249,
-    "pop-culture-gaming": 249,
-    "gear-accessories": 247
+    "socal-culture": 251,
+    "grow-cultivation": 252,
+    "policy-law": 250,
+    "science-lab": 251,
+    "business-retail": 251,
+    "munchies-food": 252,
+    "pop-culture-gaming": 251,
+    "gear-accessories": 250
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -30597,6 +30597,255 @@
         "science",
         "brass",
         "astrolabe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-knitted-wool-socks",
+      "slug": "knitted-wool-socks",
+      "category": "gear-accessories",
+      "title": "Knitted Wool Socks",
+      "alt": "Editorial gouache illustration of a pair of thick mustard yellow knitted wool socks with folded dark brown cuffs.",
+      "path": "images/articles/spot/lib-gear-knitted-wool-socks.png",
+      "tags": [
+        "gear",
+        "knitted",
+        "wool",
+        "socks"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-fantasy-drinking-horn",
+      "slug": "fantasy-drinking-horn",
+      "category": "pop-culture-gaming",
+      "title": "Fantasy Drinking Horn",
+      "alt": "Editorial gouache illustration of a curved dark brown fantasy drinking horn with broad antique brass bands, resting in a carved wooden stand.",
+      "path": "images/articles/spot/lib-pop-fantasy-drinking-horn.png",
+      "tags": [
+        "pop",
+        "fantasy",
+        "drinking",
+        "horn"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-california-sycamore",
+      "slug": "california-sycamore",
+      "category": "socal-culture",
+      "title": "California Sycamore",
+      "alt": "Editorial gouache illustration of a compact California sycamore tree with a pale mottled trunk and broad olive green and russet leaves on a small patch of earth.",
+      "path": "images/articles/spot/lib-socal-california-sycamore.png",
+      "tags": [
+        "socal",
+        "california",
+        "sycamore"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-tailor-dress-form",
+      "slug": "tailor-dress-form",
+      "category": "business-retail",
+      "title": "Tailor Dress Form",
+      "alt": "Editorial gouache illustration of a brown linen tailor dress form shaped as a headless torso, mounted on a dark wooden pole and rounded base.",
+      "path": "images/articles/spot/lib-business-tailor-dress-form.png",
+      "tags": [
+        "business",
+        "tailor",
+        "dress",
+        "form"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-tuna-melt",
+      "slug": "tuna-melt",
+      "category": "munchies-food",
+      "title": "Tuna Melt",
+      "alt": "Editorial gouache illustration of an open faced tuna melt on thick toasted sourdough, covered with golden melted cheese and sitting on a terracotta plate.",
+      "path": "images/articles/spot/lib-munchies-tuna-melt.png",
+      "tags": [
+        "munchies",
+        "tuna",
+        "melt"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-garden-dahlia",
+      "slug": "garden-dahlia",
+      "category": "grow-cultivation",
+      "title": "Garden Dahlia",
+      "alt": "Editorial gouache illustration of a single large deep rust red dahlia bloom with densely layered pointed petals and broad dark green leaves at its base.",
+      "path": "images/articles/spot/lib-grow-garden-dahlia.png",
+      "tags": [
+        "grow",
+        "garden",
+        "dahlia"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-scientific-recovery-parachute",
+      "slug": "scientific-recovery-parachute",
+      "category": "science-lab",
+      "title": "Scientific Recovery Parachute",
+      "alt": "Editorial gouache illustration of a rounded terracotta and cream scientific parachute with thick short cords attached to a small bronze instrument capsule.",
+      "path": "images/articles/spot/lib-science-scientific-recovery-parachute.png",
+      "tags": [
+        "science",
+        "scientific",
+        "recovery",
+        "parachute"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-quilted-oven-mitt",
+      "slug": "quilted-oven-mitt",
+      "category": "gear-accessories",
+      "title": "Quilted Oven Mitt",
+      "alt": "Editorial gouache illustration of a thick quilted terracotta oven mitt with a rounded thumb and dark olive green wrist cuff.",
+      "path": "images/articles/spot/lib-gear-quilted-oven-mitt.png",
+      "tags": [
+        "gear",
+        "quilted",
+        "oven",
+        "mitt"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-chicken-drumsticks",
+      "slug": "chicken-drumsticks",
+      "category": "munchies-food",
+      "title": "Chicken Drumsticks",
+      "alt": "Editorial gouache illustration of a pair of golden brown roasted chicken drumsticks with exposed bone ends on a small brown ceramic plate.",
+      "path": "images/articles/spot/lib-munchies-chicken-drumsticks.png",
+      "tags": [
+        "munchies",
+        "chicken",
+        "drumsticks"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-wizard-hat",
+      "slug": "wizard-hat",
+      "category": "pop-culture-gaming",
+      "title": "Wizard Hat",
+      "alt": "Editorial gouache illustration of a tall theatrical wizard hat with a bent pointed crown and a wide floppy brim, made of deep green felt with a brown leather band.",
+      "path": "images/articles/spot/lib-pop-wizard-hat.png",
+      "tags": [
+        "pop",
+        "wizard",
+        "hat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-wooden-water-skis",
+      "slug": "wooden-water-skis",
+      "category": "socal-culture",
+      "title": "Wooden Water Skis",
+      "alt": "Editorial gouache illustration of a pair of vintage wooden water skis with raised curved front tips and thick brown leather foot bindings.",
+      "path": "images/articles/spot/lib-socal-wooden-water-skis.png",
+      "tags": [
+        "socal",
+        "wooden",
+        "water",
+        "skis"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-stone-parish-church",
+      "slug": "stone-parish-church",
+      "category": "policy-law",
+      "title": "Stone Parish Church",
+      "alt": "Editorial gouache illustration of a compact warm gray stone church with arched wooden doors, a steep brown roof and a short square bell tower.",
+      "path": "images/articles/spot/lib-policy-stone-parish-church.png",
+      "tags": [
+        "policy",
+        "stone",
+        "parish",
+        "church"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-velvet-throw-pillow",
+      "slug": "velvet-throw-pillow",
+      "category": "gear-accessories",
+      "title": "Velvet Throw Pillow",
+      "alt": "Editorial gouache illustration of a plump square dark green velvet throw pillow with softly rounded corners and a thin ochre piping around its edge.",
+      "path": "images/articles/spot/lib-gear-velvet-throw-pillow.png",
+      "tags": [
+        "gear",
+        "velvet",
+        "throw",
+        "pillow"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-harvested-turnips",
+      "slug": "harvested-turnips",
+      "category": "grow-cultivation",
+      "title": "Harvested Turnips",
+      "alt": "Editorial gouache illustration of a group of round freshly harvested turnips with purple tops, cream bottoms and short leafy green crowns.",
+      "path": "images/articles/spot/lib-grow-harvested-turnips.png",
+      "tags": [
+        "grow",
+        "harvested",
+        "turnips"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-vintage-taxi-cab",
+      "slug": "vintage-taxi-cab",
+      "category": "business-retail",
+      "title": "Vintage Taxi Cab",
+      "alt": "Editorial gouache illustration of a rounded vintage mustard yellow taxi with a plain rectangular roof sign and dark olive and brown checker pattern along its side.",
+      "path": "images/articles/spot/lib-business-vintage-taxi-cab.png",
+      "tags": [
+        "business",
+        "vintage",
+        "taxi",
+        "cab"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-grilled-sausages",
+      "slug": "grilled-sausages",
+      "category": "munchies-food",
+      "title": "Grilled Sausages",
+      "alt": "Editorial gouache illustration of a pair of plump browned grilled sausages with dark grill marks, served with caramelized onions on a dark green plate.",
+      "path": "images/articles/spot/lib-munchies-grilled-sausages.png",
+      "tags": [
+        "munchies",
+        "grilled",
+        "sausages"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

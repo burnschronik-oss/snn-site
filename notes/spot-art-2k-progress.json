@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1992,
+  "libraryCount": 2008,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch20Deferred for continuing after batch 20.",
-  "imageLimit": "Batch 20 in progress after 4 image-generation calls and added 16 pieces, library now 1992. Generate without reference images.",
+  "imageLimit": "Batch 20 in progress after 12 image-generation calls and added 32 pieces, library now 2008. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -225,11 +225,13 @@
         "lib-socal-aluminum-travel-trailer",
         "lib-socal-tide-pool-barnacles",
         "lib-socal-woven-beach-bag",
-        "lib-socal-potted-lemon-tree"
+        "lib-socal-potted-lemon-tree",
+        "lib-socal-california-sycamore",
+        "lib-socal-wooden-water-skis"
       ],
-      "doneCount": 217,
-      "nextIndex": 193,
-      "nextId": "lib-socal-california-sycamore"
+      "doneCount": 219,
+      "nextIndex": 195,
+      "nextId": "lib-socal-coastal-rescue-lifeboat"
     },
     "grow-cultivation": {
       "done": [
@@ -450,11 +452,13 @@
         "lib-grow-cicada",
         "lib-grow-pickaxe",
         "lib-grow-hemp-stalk-bundle",
-        "lib-grow-kiwano-fruit"
+        "lib-grow-kiwano-fruit",
+        "lib-grow-garden-dahlia",
+        "lib-grow-harvested-turnips"
       ],
-      "doneCount": 218,
-      "nextIndex": 138,
-      "nextId": "lib-grow-garden-dahlia"
+      "doneCount": 220,
+      "nextIndex": 168,
+      "nextId": "lib-grow-bird-nest-with-eggs"
     },
     "policy-law": {
       "done": [
@@ -674,9 +678,10 @@
         "lib-policy-riot-helmet",
         "lib-policy-prison-stocks",
         "lib-policy-fingerprint-ink-pad",
-        "lib-policy-municipal-ambulance"
+        "lib-policy-municipal-ambulance",
+        "lib-policy-stone-parish-church"
       ],
-      "doneCount": 217,
+      "doneCount": 218,
       "nextIndex": 101,
       "nextId": "lib-policy-public-hospital"
     },
@@ -899,11 +904,12 @@
         "lib-science-centrifugal-governor",
         "lib-science-xray-machine",
         "lib-science-electrical-transformer",
-        "lib-science-brass-astrolabe"
+        "lib-science-brass-astrolabe",
+        "lib-science-scientific-recovery-parachute"
       ],
-      "doneCount": 218,
-      "nextIndex": 190,
-      "nextId": "lib-science-scientific-recovery-parachute"
+      "doneCount": 219,
+      "nextIndex": 191,
+      "nextId": "lib-science-radar-antenna"
     },
     "business-retail": {
       "done": [
@@ -1123,11 +1129,13 @@
         "lib-business-logging-truck",
         "lib-business-stone-crusher",
         "lib-business-leather-money-clip",
-        "lib-business-mobile-espresso-cart"
+        "lib-business-mobile-espresso-cart",
+        "lib-business-tailor-dress-form",
+        "lib-business-vintage-taxi-cab"
       ],
-      "doneCount": 217,
-      "nextIndex": 152,
-      "nextId": "lib-business-tailor-dress-form"
+      "doneCount": 219,
+      "nextIndex": 154,
+      "nextId": "lib-business-commercial-refrigerator"
     },
     "munchies-food": {
       "done": [
@@ -1347,11 +1355,14 @@
         "lib-munchies-mango-sticky-rice",
         "lib-munchies-beef-stroganoff",
         "lib-munchies-green-beans",
-        "lib-munchies-patty-melt"
+        "lib-munchies-patty-melt",
+        "lib-munchies-tuna-melt",
+        "lib-munchies-chicken-drumsticks",
+        "lib-munchies-grilled-sausages"
       ],
-      "doneCount": 217,
-      "nextIndex": 174,
-      "nextId": "lib-munchies-tuna-melt"
+      "doneCount": 220,
+      "nextIndex": 177,
+      "nextId": "lib-munchies-chocolate-cupcake"
     },
     "pop-culture-gaming": {
       "done": [
@@ -1571,11 +1582,13 @@
         "lib-pop-orchestral-cymbals",
         "lib-pop-pirate-tricorn",
         "lib-pop-star-pinata",
-        "lib-pop-theater-jester-hat"
+        "lib-pop-theater-jester-hat",
+        "lib-pop-fantasy-drinking-horn",
+        "lib-pop-wizard-hat"
       ],
-      "doneCount": 217,
-      "nextIndex": 214,
-      "nextId": "lib-pop-fantasy-drinking-horn"
+      "doneCount": 219,
+      "nextIndex": 218,
+      "nextId": "lib-pop-vampire-costume-cape"
     },
     "gear-accessories": {
       "done": [
@@ -1793,23 +1806,26 @@
         "lib-gear-hemp-chef-hat",
         "lib-gear-hemp-sun-visor",
         "lib-gear-knitted-wool-sweater",
-        "lib-gear-wool-scarf"
+        "lib-gear-wool-scarf",
+        "lib-gear-knitted-wool-socks",
+        "lib-gear-quilted-oven-mitt",
+        "lib-gear-velvet-throw-pillow"
       ],
-      "doneCount": 215,
-      "nextIndex": 207,
-      "nextId": "lib-gear-knitted-wool-socks"
+      "doneCount": 218,
+      "nextIndex": 210,
+      "nextId": "lib-gear-brass-safety-razor"
     }
   },
-  "doneTotal": 1736,
+  "doneTotal": 1752,
   "nextRoundRobin": [
-    "lib-socal-california-sycamore",
-    "lib-grow-garden-dahlia",
+    "lib-socal-coastal-rescue-lifeboat",
+    "lib-grow-bird-nest-with-eggs",
     "lib-policy-public-hospital",
-    "lib-science-scientific-recovery-parachute",
-    "lib-business-tailor-dress-form",
-    "lib-munchies-tuna-melt",
-    "lib-pop-fantasy-drinking-horn",
-    "lib-gear-knitted-wool-socks"
+    "lib-science-radar-antenna",
+    "lib-business-commercial-refrigerator",
+    "lib-munchies-chocolate-cupcake",
+    "lib-pop-vampire-costume-cape",
+    "lib-gear-brass-safety-razor"
   ],
   "batch5Deferred": {
     "skipped": {
