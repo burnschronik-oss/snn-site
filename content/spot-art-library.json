@@ -2,12 +2,12 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 520,
+  "count": 536,
   "categories": {
-    "socal-culture": 66,
-    "grow-cultivation": 69,
-    "policy-law": 66,
-    "science-lab": 65,
+    "socal-culture": 70,
+    "grow-cultivation": 73,
+    "policy-law": 70,
+    "science-lab": 69,
     "business-retail": 66,
     "munchies-food": 66,
     "pop-culture-gaming": 61,
@@ -8156,6 +8156,251 @@
         "double",
         "flame",
         "torch"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-gray-whale-tail",
+      "slug": "gray-whale-tail",
+      "category": "socal-culture",
+      "title": "Whale Tail",
+      "alt": "Editorial gouache illustration of a whale tail rising from the water.",
+      "path": "images/articles/spot/lib-socal-gray-whale-tail.png",
+      "tags": [
+        "socal",
+        "whale",
+        "tail"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-sea-turtle",
+      "slug": "sea-turtle",
+      "category": "socal-culture",
+      "title": "Sea Turtle",
+      "alt": "Editorial gouache illustration of a green sea turtle.",
+      "path": "images/articles/spot/lib-socal-sea-turtle.png",
+      "tags": [
+        "socal",
+        "sea",
+        "turtle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-garibaldi-fish",
+      "slug": "garibaldi-fish",
+      "category": "socal-culture",
+      "title": "Orange Garibaldi Fish",
+      "alt": "Editorial gouache illustration of a bright orange garibaldi fish.",
+      "path": "images/articles/spot/lib-socal-garibaldi-fish.png",
+      "tags": [
+        "socal",
+        "orange",
+        "garibaldi",
+        "fish"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-kelp-fronds",
+      "slug": "kelp-fronds",
+      "category": "socal-culture",
+      "title": "Giant Kelp Fronds",
+      "alt": "Editorial gouache illustration of giant kelp fronds.",
+      "path": "images/articles/spot/lib-socal-kelp-fronds.png",
+      "tags": [
+        "socal",
+        "giant",
+        "kelp",
+        "fronds"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-perlite",
+      "slug": "perlite",
+      "category": "grow-cultivation",
+      "title": "Perlite",
+      "alt": "Editorial gouache illustration of a small pile of perlite.",
+      "path": "images/articles/spot/lib-grow-perlite.png",
+      "tags": [
+        "grow",
+        "perlite"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-vermiculite",
+      "slug": "vermiculite",
+      "category": "grow-cultivation",
+      "title": "Vermiculite",
+      "alt": "Editorial gouache illustration of a small pile of vermiculite.",
+      "path": "images/articles/spot/lib-grow-vermiculite.png",
+      "tags": [
+        "grow",
+        "vermiculite"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-rockwool-slab",
+      "slug": "rockwool-slab",
+      "category": "grow-cultivation",
+      "title": "Rockwool Slab",
+      "alt": "Editorial gouache illustration of a rockwool growing slab.",
+      "path": "images/articles/spot/lib-grow-rockwool-slab.png",
+      "tags": [
+        "grow",
+        "rockwool",
+        "slab"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-smart-pot",
+      "slug": "smart-pot",
+      "category": "grow-cultivation",
+      "title": "Fabric Planter Pot",
+      "alt": "Editorial gouache illustration of a tan fabric planter pot.",
+      "path": "images/articles/spot/lib-grow-smart-pot.png",
+      "tags": [
+        "grow",
+        "fabric",
+        "planter",
+        "pot"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-civic-ceremonial-mace",
+      "slug": "civic-ceremonial-mace",
+      "category": "policy-law",
+      "title": "Civic Ceremonial Mace",
+      "alt": "Editorial gouache illustration of an ornate brass ceremonial mace resting on a carved wooden cradle.",
+      "path": "images/articles/spot/lib-policy-civic-ceremonial-mace.png",
+      "tags": [
+        "policy",
+        "civic",
+        "ceremonial",
+        "mace"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-ballot-security-tote",
+      "slug": "ballot-security-tote",
+      "category": "policy-law",
+      "title": "Ballot Security Tote",
+      "alt": "Editorial gouache illustration of a heavy blue plastic ballot transport tote with sealed metal latches.",
+      "path": "images/articles/spot/lib-policy-ballot-security-tote.png",
+      "tags": [
+        "policy",
+        "ballot",
+        "security",
+        "tote"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-interpretation-headsets",
+      "slug": "interpretation-headsets",
+      "category": "policy-law",
+      "title": "Interpretation Headsets",
+      "alt": "Editorial gouache illustration of a pair of wired conference interpretation headsets resting on a dark wooden stand.",
+      "path": "images/articles/spot/lib-policy-interpretation-headsets.png",
+      "tags": [
+        "policy",
+        "interpretation",
+        "headsets"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-courthouse-chandelier",
+      "slug": "courthouse-chandelier",
+      "category": "policy-law",
+      "title": "Courthouse Chandelier",
+      "alt": "Editorial gouache illustration of an ornate wrought-bronze courthouse chandelier with frosted glass lamps.",
+      "path": "images/articles/spot/lib-policy-courthouse-chandelier.png",
+      "tags": [
+        "policy",
+        "courthouse",
+        "chandelier"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-crucible-tongs",
+      "slug": "crucible-tongs",
+      "category": "science-lab",
+      "title": "Crucible Tongs",
+      "alt": "Editorial gouache illustration of crucible tongs.",
+      "path": "images/articles/spot/lib-science-crucible-tongs.png",
+      "tags": [
+        "science",
+        "crucible",
+        "tongs"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-beaker-tongs",
+      "slug": "beaker-tongs",
+      "category": "science-lab",
+      "title": "Beaker Tongs",
+      "alt": "Editorial gouache illustration of beaker tongs.",
+      "path": "images/articles/spot/lib-science-beaker-tongs.png",
+      "tags": [
+        "science",
+        "beaker",
+        "tongs"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-test-tube-holder",
+      "slug": "test-tube-holder",
+      "category": "science-lab",
+      "title": "Test Tube Holder",
+      "alt": "Editorial gouache illustration of a test tube holder.",
+      "path": "images/articles/spot/lib-science-test-tube-holder.png",
+      "tags": [
+        "science",
+        "test",
+        "tube",
+        "holder"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-test-tube-brush",
+      "slug": "test-tube-brush",
+      "category": "science-lab",
+      "title": "Test Tube Brush",
+      "alt": "Editorial gouache illustration of a test tube brush.",
+      "path": "images/articles/spot/lib-science-test-tube-brush.png",
+      "tags": [
+        "science",
+        "test",
+        "tube",
+        "brush"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

@@ -2,7 +2,7 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 520,
+  "libraryCount": 536,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done.",
   "imageLimit": "Batch 4 is in progress; each run is limited to 24 image-generation calls. Generate without reference images.",
@@ -42,11 +42,15 @@
         "lib-socal-vintage-brass-diving-helmet",
         "lib-socal-pelican",
         "lib-socal-sea-lion",
-        "lib-socal-dolphin"
+        "lib-socal-dolphin",
+        "lib-socal-gray-whale-tail",
+        "lib-socal-sea-turtle",
+        "lib-socal-garibaldi-fish",
+        "lib-socal-kelp-fronds"
       ],
-      "doneCount": 34,
-      "nextIndex": 35,
-      "nextId": "lib-socal-gray-whale-tail"
+      "doneCount": 38,
+      "nextIndex": 39,
+      "nextId": "lib-socal-seashell-conch"
     },
     "grow-cultivation": {
       "done": [
@@ -86,11 +90,15 @@
         "lib-grow-hydro-bucket",
         "lib-grow-dwc-lid",
         "lib-grow-net-pot",
-        "lib-grow-clay-pebbles"
+        "lib-grow-clay-pebbles",
+        "lib-grow-perlite",
+        "lib-grow-vermiculite",
+        "lib-grow-rockwool-slab",
+        "lib-grow-smart-pot"
       ],
-      "doneCount": 37,
-      "nextIndex": 38,
-      "nextId": "lib-grow-perlite"
+      "doneCount": 41,
+      "nextIndex": 42,
+      "nextId": "lib-grow-plastic-nursery-pot"
     },
     "policy-law": {
       "done": [
@@ -127,11 +135,15 @@
         "lib-policy-civic-auctioneer-s-stand",
         "lib-policy-judge-s-black-robe",
         "lib-policy-courthouse-corinthian-column",
-        "lib-policy-velvet-rope-stanchions"
+        "lib-policy-velvet-rope-stanchions",
+        "lib-policy-civic-ceremonial-mace",
+        "lib-policy-ballot-security-tote",
+        "lib-policy-interpretation-headsets",
+        "lib-policy-courthouse-chandelier"
       ],
-      "doneCount": 34,
-      "nextIndex": 35,
-      "nextId": "lib-policy-civic-ceremonial-mace"
+      "doneCount": 38,
+      "nextIndex": 39,
+      "nextId": "lib-policy-civic-bronze-bell"
     },
     "science-lab": {
       "done": [
@@ -167,11 +179,15 @@
         "lib-science-wash-bottle",
         "lib-science-watch-glass",
         "lib-science-evaporating-dish",
-        "lib-science-crucible"
+        "lib-science-crucible",
+        "lib-science-crucible-tongs",
+        "lib-science-beaker-tongs",
+        "lib-science-test-tube-holder",
+        "lib-science-test-tube-brush"
       ],
-      "doneCount": 33,
-      "nextIndex": 34,
-      "nextId": "lib-science-crucible-tongs"
+      "doneCount": 37,
+      "nextIndex": 38,
+      "nextId": "lib-science-test-tube-stopper"
     },
     "business-retail": {
       "done": [
@@ -328,12 +344,12 @@
       "nextId": "lib-gear-coin-sized-pocket-grinder"
     }
   },
-  "doneTotal": 264,
+  "doneTotal": 280,
   "nextRoundRobin": [
-    "lib-socal-gray-whale-tail",
-    "lib-grow-perlite",
-    "lib-policy-civic-ceremonial-mace",
-    "lib-science-crucible-tongs",
+    "lib-socal-seashell-conch",
+    "lib-grow-plastic-nursery-pot",
+    "lib-policy-civic-bronze-bell",
+    "lib-science-test-tube-stopper",
     "lib-business-checkout-lane",
     "lib-munchies-veggie-burger",
     "lib-pop-vcr-player",
