@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1874,
+  "libraryCount": 1884,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch18Deferred for continuing after batch 18.",
-  "imageLimit": "Batch 18 in progress after 24 image-generation calls and added 80 pieces, library now 1874. Generate without reference images.",
+  "imageLimit": "Batch 18 finished after 24 image-generation calls and added 90 pieces, library now 1884. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -211,11 +211,12 @@
         "lib-socal-jet-ski",
         "lib-socal-gold-panning-pan",
         "lib-socal-cormorant",
-        "lib-socal-persimmons"
+        "lib-socal-persimmons",
+        "lib-socal-midcentury-kidney-table"
       ],
-      "doneCount": 203,
-      "nextIndex": 92,
-      "nextId": "lib-socal-midcentury-kidney-table"
+      "doneCount": 204,
+      "nextIndex": 101,
+      "nextId": "lib-socal-volkswagen-style-bus"
     },
     "grow-cultivation": {
       "done": [
@@ -420,9 +421,11 @@
         "lib-grow-clay-irrigation-olla",
         "lib-grow-water-lily",
         "lib-grow-garden-slug",
-        "lib-grow-honeycomb"
+        "lib-grow-honeycomb",
+        "lib-grow-farm-goose",
+        "lib-grow-compost-earthworms"
       ],
-      "doneCount": 202,
+      "doneCount": 204,
       "nextIndex": 108,
       "nextId": "lib-grow-farm-feed-trough"
     },
@@ -629,9 +632,11 @@
         "lib-policy-oil-drum",
         "lib-policy-two-way-radio",
         "lib-policy-bronze-statesman-bust",
-        "lib-policy-concrete-bollard"
+        "lib-policy-concrete-bollard",
+        "lib-policy-cornerstone",
+        "lib-policy-prison-bunk"
       ],
-      "doneCount": 202,
+      "doneCount": 204,
       "nextIndex": 61,
       "nextId": "lib-policy-fire-hose-reel"
     },
@@ -838,9 +843,10 @@
         "lib-science-comet-model",
         "lib-science-space-suit",
         "lib-science-voltaic-pile",
-        "lib-science-interlocking-gears"
+        "lib-science-interlocking-gears",
+        "lib-science-paramecium-model"
       ],
-      "doneCount": 202,
+      "doneCount": 203,
       "nextIndex": 132,
       "nextId": "lib-science-rna-strand"
     },
@@ -1048,11 +1054,12 @@
         "lib-business-lumber-stack",
         "lib-business-soft-serve-machine",
         "lib-business-floor-jack",
-        "lib-business-burlap-coffee-sacks"
+        "lib-business-burlap-coffee-sacks",
+        "lib-business-stack-of-bricks"
       ],
-      "doneCount": 203,
-      "nextIndex": 128,
-      "nextId": "lib-business-stack-of-bricks"
+      "doneCount": 204,
+      "nextIndex": 130,
+      "nextId": "lib-business-brass-house-key-on-ring"
     },
     "munchies-food": {
       "done": [
@@ -1258,11 +1265,12 @@
         "lib-munchies-seared-scallops",
         "lib-munchies-chimichanga",
         "lib-munchies-club-sandwich",
-        "lib-munchies-chicken-nuggets"
+        "lib-munchies-chicken-nuggets",
+        "lib-munchies-chocolate-mousse"
       ],
-      "doneCount": 203,
-      "nextIndex": 80,
-      "nextId": "lib-munchies-chocolate-mousse"
+      "doneCount": 204,
+      "nextIndex": 81,
+      "nextId": "lib-munchies-oatmeal-bowl"
     },
     "pop-culture-gaming": {
       "done": [
@@ -1465,9 +1473,10 @@
         "lib-pop-tap-dancing-shoes",
         "lib-pop-guiro",
         "lib-pop-talking-drum",
-        "lib-pop-racing-flight-stick"
+        "lib-pop-racing-flight-stick",
+        "lib-pop-game-dice-tower"
       ],
-      "doneCount": 200,
+      "doneCount": 201,
       "nextIndex": 86,
       "nextId": "lib-pop-castanets"
     },
@@ -1675,23 +1684,24 @@
         "lib-gear-wooden-hatbox",
         "lib-gear-pepper-mill",
         "lib-gear-pincushion",
-        "lib-gear-feather-duster"
+        "lib-gear-feather-duster",
+        "lib-gear-hemp-beanie"
       ],
-      "doneCount": 203,
-      "nextIndex": 137,
-      "nextId": "lib-gear-hemp-beanie"
+      "doneCount": 204,
+      "nextIndex": 138,
+      "nextId": "lib-gear-bowl-slide-glass"
     }
   },
-  "doneTotal": 1618,
+  "doneTotal": 1628,
   "nextRoundRobin": [
-    "lib-socal-midcentury-kidney-table",
+    "lib-socal-volkswagen-style-bus",
     "lib-grow-farm-feed-trough",
     "lib-policy-fire-hose-reel",
     "lib-science-rna-strand",
-    "lib-business-stack-of-bricks",
-    "lib-munchies-chocolate-mousse",
+    "lib-business-brass-house-key-on-ring",
+    "lib-munchies-oatmeal-bowl",
     "lib-pop-castanets",
-    "lib-gear-hemp-beanie"
+    "lib-gear-bowl-slide-glass"
   ],
   "batch5Deferred": {
     "skipped": {

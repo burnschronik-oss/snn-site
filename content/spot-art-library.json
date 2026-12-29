@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1874,
+  "count": 1884,
   "categories": {
-    "socal-culture": 235,
-    "grow-cultivation": 234,
-    "policy-law": 234,
-    "science-lab": 234,
-    "business-retail": 235,
-    "munchies-food": 235,
-    "pop-culture-gaming": 232,
-    "gear-accessories": 235
+    "socal-culture": 236,
+    "grow-cultivation": 236,
+    "policy-law": 236,
+    "science-lab": 235,
+    "business-retail": 236,
+    "munchies-food": 236,
+    "pop-culture-gaming": 233,
+    "gear-accessories": 236
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -28796,6 +28796,158 @@
         "burlap",
         "coffee",
         "sacks"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-game-dice-tower",
+      "slug": "game-dice-tower",
+      "category": "pop-culture-gaming",
+      "title": "Board Game Dice Tower",
+      "alt": "Editorial gouache illustration of a carved wooden board game dice tower shaped like a squat stone castle with a catch tray at its base.",
+      "path": "images/articles/spot/lib-pop-game-dice-tower.png",
+      "tags": [
+        "pop",
+        "game",
+        "dice",
+        "tower"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-farm-goose",
+      "slug": "farm-goose",
+      "category": "grow-cultivation",
+      "title": "Farm Goose",
+      "alt": "Editorial gouache illustration of a large gray and brown farm goose with a thick orange beak standing with its neck curved.",
+      "path": "images/articles/spot/lib-grow-farm-goose.png",
+      "tags": [
+        "grow",
+        "farm",
+        "goose"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-cornerstone",
+      "slug": "cornerstone",
+      "category": "policy-law",
+      "title": "Civic Cornerstone",
+      "alt": "Editorial gouache illustration of a large rectangular granite civic cornerstone with rough chiseled sides and a plain smooth front.",
+      "path": "images/articles/spot/lib-policy-cornerstone.png",
+      "tags": [
+        "policy",
+        "cornerstone"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-hemp-beanie",
+      "slug": "hemp-beanie",
+      "category": "gear-accessories",
+      "title": "Knitted Hemp Beanie",
+      "alt": "Editorial gouache illustration of a folded knitted beanie made from thick olive and ochre hemp yarn with a chunky ribbed cuff.",
+      "path": "images/articles/spot/lib-gear-hemp-beanie.png",
+      "tags": [
+        "gear",
+        "hemp",
+        "beanie"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-midcentury-kidney-table",
+      "slug": "midcentury-kidney-table",
+      "category": "socal-culture",
+      "title": "Midcentury Kidney Coffee Table",
+      "alt": "Editorial gouache illustration of a low midcentury kidney-shaped walnut coffee table with a mustard ceramic bowl on top.",
+      "path": "images/articles/spot/lib-socal-midcentury-kidney-table.png",
+      "tags": [
+        "socal",
+        "midcentury",
+        "kidney",
+        "table"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-chocolate-mousse",
+      "slug": "chocolate-mousse",
+      "category": "munchies-food",
+      "title": "Chocolate Mousse",
+      "alt": "Editorial gouache illustration of an opaque brown ceramic cup filled with swirled chocolate mousse and curled chocolate shavings.",
+      "path": "images/articles/spot/lib-munchies-chocolate-mousse.png",
+      "tags": [
+        "munchies",
+        "chocolate",
+        "mousse"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-paramecium-model",
+      "slug": "paramecium-model",
+      "category": "science-lab",
+      "title": "Paramecium Model",
+      "alt": "Editorial gouache illustration of an opaque scientific model of an elongated slipper-shaped paramecium in olive green with a dark brown nucleus.",
+      "path": "images/articles/spot/lib-science-paramecium-model.png",
+      "tags": [
+        "science",
+        "paramecium",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-stack-of-bricks",
+      "slug": "stack-of-bricks",
+      "category": "business-retail",
+      "title": "Stacked Building Bricks",
+      "alt": "Editorial gouache illustration of a compact stack of solid red and terracotta building bricks.",
+      "path": "images/articles/spot/lib-business-stack-of-bricks.png",
+      "tags": [
+        "business",
+        "stack",
+        "of",
+        "bricks"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-compost-earthworms",
+      "slug": "compost-earthworms",
+      "category": "grow-cultivation",
+      "title": "Compost Earthworms",
+      "alt": "Editorial gouache illustration of several thick reddish brown compost earthworms curled on a compact mound of dark soil.",
+      "path": "images/articles/spot/lib-grow-compost-earthworms.png",
+      "tags": [
+        "grow",
+        "compost",
+        "earthworms"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-prison-bunk",
+      "slug": "prison-bunk",
+      "category": "policy-law",
+      "title": "Prison Bunk Bed",
+      "alt": "Editorial gouache illustration of a compact institutional prison bunk bed with solid dark gray metal side panels and plain olive mattresses.",
+      "path": "images/articles/spot/lib-policy-prison-bunk.png",
+      "tags": [
+        "policy",
+        "prison",
+        "bunk"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
