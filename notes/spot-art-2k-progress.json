@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1430,
+  "libraryCount": 1446,
   "targetCount": 2048,
-  "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch13Deferred for continuing after batch 13.",
-  "imageLimit": "Batch 13 finished after 24 image-generation calls and added 95 pieces, library now 1430. Generate without reference images.",
+  "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch14Deferred for continuing after batch 13.",
+  "imageLimit": "Batch 14 in progress after 4 image-generation calls and added 16 pieces, library now 1446. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -155,9 +155,11 @@
         "lib-socal-midcentury-desert-house",
         "lib-socal-bobcat",
         "lib-socal-mission-style-chair",
-        "lib-socal-spanish-mission-building"
+        "lib-socal-spanish-mission-building",
+        "lib-socal-california-poppy",
+        "lib-socal-lupine"
       ],
-      "doneCount": 147,
+      "doneCount": 149,
       "nextIndex": 49,
       "nextId": "lib-socal-fire-pit-chairs"
     },
@@ -309,9 +311,11 @@
         "lib-grow-rubber-garden-boots",
         "lib-grow-splitting-axe-log",
         "lib-grow-garden-toad",
-        "lib-grow-nettle"
+        "lib-grow-nettle",
+        "lib-grow-lotus-seed-pod",
+        "lib-grow-venus-flytrap"
       ],
-      "doneCount": 147,
+      "doneCount": 149,
       "nextIndex": 79,
       "nextId": "lib-grow-watering-can-plastic"
     },
@@ -463,9 +467,11 @@
         "lib-policy-double-decker-bus",
         "lib-policy-hydroelectric-dam",
         "lib-policy-canal-lock-gates",
-        "lib-policy-bronze-eagle-statue"
+        "lib-policy-bronze-eagle-statue",
+        "lib-policy-snowplow",
+        "lib-policy-drawbridge"
       ],
-      "doneCount": 147,
+      "doneCount": 149,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -617,9 +623,11 @@
         "lib-science-archimedes-screw",
         "lib-science-bird-skeleton",
         "lib-science-fossil-mammoth-tusk",
-        "lib-science-wind-tunnel"
+        "lib-science-wind-tunnel",
+        "lib-science-space-shuttle",
+        "lib-science-ringed-planet"
       ],
-      "doneCount": 147,
+      "doneCount": 149,
       "nextIndex": 71,
       "nextId": "lib-science-astrolabe"
     },
@@ -771,9 +779,11 @@
         "lib-business-flower-vendor-cart",
         "lib-business-dump-truck",
         "lib-business-cobbler-workbench",
-        "lib-business-brick-bakery-oven"
+        "lib-business-brick-bakery-oven",
+        "lib-business-bulldozer",
+        "lib-business-laundromat-washing-machine"
       ],
-      "doneCount": 147,
+      "doneCount": 149,
       "nextIndex": 67,
       "nextId": "lib-business-invoice-spike-on-base"
     },
@@ -925,9 +935,10 @@
         "lib-munchies-steamed-mussels",
         "lib-munchies-quiche-lorraine",
         "lib-munchies-dragon-fruit",
-        "lib-munchies-bibimbap"
+        "lib-munchies-bibimbap",
+        "lib-munchies-scone"
       ],
-      "doneCount": 147,
+      "doneCount": 148,
       "nextIndex": 43,
       "nextId": "lib-munchies-fried-chicken"
     },
@@ -1079,9 +1090,10 @@
         "lib-pop-film-camera-crane",
         "lib-pop-croquet-set",
         "lib-pop-barbell",
-        "lib-pop-unicycle"
+        "lib-pop-unicycle",
+        "lib-pop-didgeridoo"
       ],
-      "doneCount": 147,
+      "doneCount": 148,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -1231,14 +1243,18 @@
         "lib-gear-waiter-corkscrew",
         "lib-gear-bar-stool",
         "lib-gear-bowler-hat",
-        "lib-gear-antique-flat-iron"
+        "lib-gear-antique-flat-iron",
+        "lib-gear-copper-bed-warmer",
+        "lib-gear-trifold-dressing-vanity",
+        "lib-gear-oak-kitchen-hutch",
+        "lib-gear-glass-punch-bowl"
       ],
-      "doneCount": 145,
+      "doneCount": 149,
       "nextIndex": 87,
       "nextId": "lib-gear-doob-tube-plastic"
     }
   },
-  "doneTotal": 1174,
+  "doneTotal": 1190,
   "nextRoundRobin": [
     "lib-socal-fire-pit-chairs",
     "lib-grow-watering-can-plastic",
@@ -1549,14 +1565,14 @@
     "note": "Subjects not selected during batch 5 and left pending; some were skipped as duplicates or poor subjects, while others remain usable. Rejected items failed visual checks."
   },
   "suggestedNextRoundRobin": [
-    "lib-socal-california-poppy",
-    "lib-grow-seed-pod",
-    "lib-policy-courtroom-carved-shield",
-    "lib-science-neuron-model",
-    "lib-business-bronze-handshake-sculpture",
-    "lib-munchies-scone",
-    "lib-pop-film-reel",
-    "lib-gear-briar-pipe"
+    "lib-socal-tackle-lure",
+    "lib-grow-copper-plant-marker-stake",
+    "lib-policy-capitol-rotunda-model",
+    "lib-science-sample-jar",
+    "lib-business-lanyard-blank",
+    "lib-munchies-sashimi",
+    "lib-pop-spinning-top",
+    "lib-gear-rolling-tray-plastic"
   ],
   "batch6Deferred": {
     "skipped": {
@@ -2222,5 +2238,70 @@
       }
     ],
     "note": "Selected subjects start from the batch 12 suggestions. Suitable suggested subjects were retained; unsuitable, generic or near-duplicate subjects were replaced with distinct objects. Other pending subjects were used and earlier pending subjects remain in the subject list."
+  },
+  "batch14Deferred": {
+    "skipped": {
+      "socal-culture": [
+        "lib-socal-record-player-portable",
+        "lib-socal-radio-transistor",
+        "lib-socal-walkman-style",
+        "lib-socal-film-roll",
+        "lib-socal-sunglasses-aviator",
+        "lib-socal-bandana",
+        "lib-socal-hoodie",
+        "lib-socal-beach-bag",
+        "lib-socal-sunscreen-bottle",
+        "lib-socal-water-bottle",
+        "lib-socal-pier-ferris-wheel",
+        "lib-socal-roller-coaster-car",
+        "lib-socal-arcade-claw",
+        "lib-socal-boardwalk-bench",
+        "lib-socal-boardwalk-lamp"
+      ],
+      "grow-cultivation": [
+        "lib-grow-watering-can-plastic",
+        "lib-grow-spray-bottle",
+        "lib-grow-sticky-trap",
+        "lib-grow-trellis-net",
+        "lib-grow-plant-ties",
+        "lib-grow-plant-clips",
+        "lib-grow-lst-wire",
+        "lib-grow-bamboo-trellis"
+      ],
+      "policy-law": [
+        "lib-policy-capitol-rotunda-model",
+        "lib-policy-accessible-voting-station",
+        "lib-policy-conference-microphone-console",
+        "lib-policy-rubber-stamp-stack",
+        "lib-policy-approval-stamp-ink",
+        "lib-policy-veto-pen",
+        "lib-policy-desk-blotter",
+        "lib-policy-oval-rug",
+        "lib-policy-antique-floor-globe"
+      ],
+      "science-lab": [],
+      "business-retail": [
+        "lib-business-money-clip",
+        "lib-business-credit-card-terminal",
+        "lib-business-briefcase-business",
+        "lib-business-leather-document-satchel",
+        "lib-business-desktop-paperweight-globe"
+      ],
+      "munchies-food": [
+        "lib-munchies-seven-layer-dip",
+        "lib-munchies-chips-bag-blank",
+        "lib-munchies-potato-chips",
+        "lib-munchies-kettle-chips"
+      ],
+      "pop-culture-gaming": [],
+      "gear-accessories": []
+    },
+    "rejected": [
+      {
+        "id": "lib-gear-incense-censer",
+        "reason": "The top ring of the hanging incense censer is cut off at the upper edge of the source image"
+      }
+    ],
+    "note": "Selected subjects start from the batch 13 suggestions. Suitable suggested subjects were retained; unsuitable, generic or near-duplicate subjects were replaced with distinct objects. Other pending subjects remain in the subject list."
   }
 }

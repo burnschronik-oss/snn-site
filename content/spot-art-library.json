@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1430,
+  "count": 1446,
   "categories": {
-    "socal-culture": 179,
-    "grow-cultivation": 179,
-    "policy-law": 179,
-    "science-lab": 179,
-    "business-retail": 179,
-    "munchies-food": 179,
-    "pop-culture-gaming": 179,
-    "gear-accessories": 177
+    "socal-culture": 181,
+    "grow-cultivation": 181,
+    "policy-law": 181,
+    "science-lab": 181,
+    "business-retail": 181,
+    "munchies-food": 180,
+    "pop-culture-gaming": 180,
+    "gear-accessories": 181
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -22059,6 +22059,247 @@
       "tags": [
         "munchies",
         "bibimbap"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-copper-bed-warmer",
+      "slug": "copper-bed-warmer",
+      "category": "gear-accessories",
+      "title": "Copper Bed Warmer",
+      "alt": "Editorial gouache illustration of an antique copper bed warmer with a large round pierced lid attached to a long turned walnut handle.",
+      "path": "images/articles/spot/lib-gear-copper-bed-warmer.png",
+      "tags": [
+        "gear",
+        "copper",
+        "bed",
+        "warmer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-trifold-dressing-vanity",
+      "slug": "trifold-dressing-vanity",
+      "category": "gear-accessories",
+      "title": "Trifold Dressing Vanity",
+      "alt": "Editorial gouache illustration of a vintage walnut dressing vanity with three hinged arched mirrors, small wooden drawers and curved legs.",
+      "path": "images/articles/spot/lib-gear-trifold-dressing-vanity.png",
+      "tags": [
+        "gear",
+        "trifold",
+        "dressing",
+        "vanity"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-oak-kitchen-hutch",
+      "slug": "oak-kitchen-hutch",
+      "category": "gear-accessories",
+      "title": "Oak Kitchen Hutch",
+      "alt": "Editorial gouache illustration of an antique oak kitchen hutch with open upper shelves holding dark green and brown ceramic dishes and a closed lower cabinet with two doors.",
+      "path": "images/articles/spot/lib-gear-oak-kitchen-hutch.png",
+      "tags": [
+        "gear",
+        "oak",
+        "kitchen",
+        "hutch"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-california-poppy",
+      "slug": "california-poppy",
+      "category": "socal-culture",
+      "title": "California Poppy",
+      "alt": "Editorial gouache illustration of a cluster of bright orange California poppies with open cup shaped petals and finely divided gray green leaves, growing from a small mound of brown earth.",
+      "path": "images/articles/spot/lib-socal-california-poppy.png",
+      "tags": [
+        "socal",
+        "california",
+        "poppy"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-lotus-seed-pod",
+      "slug": "lotus-seed-pod",
+      "category": "grow-cultivation",
+      "title": "Lotus Seed Pods",
+      "alt": "Editorial gouache illustration of two dried brown lotus seed pods with wide flat tops full of round seed holes, attached to long curved stems.",
+      "path": "images/articles/spot/lib-grow-lotus-seed-pod.png",
+      "tags": [
+        "grow",
+        "lotus",
+        "seed",
+        "pod"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-snowplow",
+      "slug": "snowplow",
+      "category": "policy-law",
+      "title": "Municipal Snowplow",
+      "alt": "Editorial gouache illustration of a municipal snowplow truck painted muted mustard yellow, with a large dark orange angled blade across its front and no emblems.",
+      "path": "images/articles/spot/lib-policy-snowplow.png",
+      "tags": [
+        "policy",
+        "snowplow"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-space-shuttle",
+      "slug": "space-shuttle",
+      "category": "science-lab",
+      "title": "Space Shuttle",
+      "alt": "Editorial gouache illustration of a space shuttle with a warm gray and dark brown body, delta wings, a large ochre external fuel tank and two slender side boosters.",
+      "path": "images/articles/spot/lib-science-space-shuttle.png",
+      "tags": [
+        "science",
+        "space",
+        "shuttle"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-bulldozer",
+      "slug": "bulldozer",
+      "category": "business-retail",
+      "title": "Bulldozer",
+      "alt": "Editorial gouache illustration of a heavy construction bulldozer painted muted mustard yellow, with wide dark caterpillar tracks, an enclosed cab and a broad curved front blade.",
+      "path": "images/articles/spot/lib-business-bulldozer.png",
+      "tags": [
+        "business",
+        "bulldozer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-scone",
+      "slug": "scone",
+      "category": "munchies-food",
+      "title": "Scone",
+      "alt": "Editorial gouache illustration of a triangular golden brown scone with a rough flaky crust and dark dried cranberries, resting on a small dark green ceramic plate.",
+      "path": "images/articles/spot/lib-munchies-scone.png",
+      "tags": [
+        "munchies",
+        "scone"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-didgeridoo",
+      "slug": "didgeridoo",
+      "category": "pop-culture-gaming",
+      "title": "Didgeridoo",
+      "alt": "Editorial gouache illustration of a long wooden didgeridoo made from a slightly curved hollow tree branch, with natural reddish brown bark texture and a wider open lower end.",
+      "path": "images/articles/spot/lib-pop-didgeridoo.png",
+      "tags": [
+        "pop",
+        "didgeridoo"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glass-punch-bowl",
+      "slug": "glass-punch-bowl",
+      "category": "gear-accessories",
+      "title": "Glass Punch Bowl",
+      "alt": "Editorial gouache illustration of a large cut glass punch bowl filled with dark amber punch and floating orange slices, with an antique brass ladle.",
+      "path": "images/articles/spot/lib-gear-glass-punch-bowl.png",
+      "tags": [
+        "gear",
+        "glass",
+        "punch",
+        "bowl"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-lupine",
+      "slug": "lupine",
+      "category": "socal-culture",
+      "title": "Lupine Flowers",
+      "alt": "Editorial gouache illustration of a cluster of tall lupine flower spikes with dense purple and blue blossoms above palmate green leaves, rooted in a small mound of soil.",
+      "path": "images/articles/spot/lib-socal-lupine.png",
+      "tags": [
+        "socal",
+        "lupine",
+        "flowers"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-venus-flytrap",
+      "slug": "venus-flytrap",
+      "category": "grow-cultivation",
+      "title": "Venus Flytrap",
+      "alt": "Editorial gouache illustration of a realistic Venus flytrap plant with a low rosette of green leaves and open hinged traps lined with reddish interiors and thin pointed teeth.",
+      "path": "images/articles/spot/lib-grow-venus-flytrap.png",
+      "tags": [
+        "grow",
+        "venus",
+        "flytrap"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-drawbridge",
+      "slug": "drawbridge",
+      "category": "policy-law",
+      "title": "Drawbridge",
+      "alt": "Editorial gouache illustration of a city drawbridge with two raised roadway sections forming an open V, stone towers on either side and dark steel cables.",
+      "path": "images/articles/spot/lib-policy-drawbridge.png",
+      "tags": [
+        "policy",
+        "drawbridge"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-ringed-planet",
+      "slug": "ringed-planet",
+      "category": "science-lab",
+      "title": "Ringed Planet",
+      "alt": "Editorial gouache illustration of a realistic model of Saturn showing a warm ochre and tan banded planet surrounded by broad tilted rings, mounted on a small dark wooden stand.",
+      "path": "images/articles/spot/lib-science-ringed-planet.png",
+      "tags": [
+        "science",
+        "ringed",
+        "planet"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-laundromat-washing-machine",
+      "slug": "laundromat-washing-machine",
+      "category": "business-retail",
+      "title": "Laundromat Washing Machine",
+      "alt": "Editorial gouache illustration of a row of two commercial front loading laundromat washing machines in muted teal, with large round glass doors and plain unmarked control panels.",
+      "path": "images/articles/spot/lib-business-laundromat-washing-machine.png",
+      "tags": [
+        "business",
+        "laundromat",
+        "washing",
+        "machine"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
