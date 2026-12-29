@@ -6162,8 +6162,8 @@
       },
       {
         "n": 174,
-        "id": "lib-grow-wind-sock",
-        "slug": "wind-sock",
+        "id": "lib-grow-garden-wind-vane",
+        "slug": "garden-wind-vane",
         "title": "Garden Wind Vane",
         "category": "grow-cultivation",
         "prompt": "a freestanding antique copper garden weather vane with a horizontal arrow and broad tail, mounted on a short dark wooden post with a square base, no letters",
@@ -12914,8 +12914,8 @@
       },
       {
         "n": 168,
-        "id": "lib-science-dry-ice",
-        "slug": "dry-ice",
+        "id": "lib-science-insulated-laboratory-cooler",
+        "slug": "insulated-laboratory-cooler",
         "title": "Insulated Laboratory Cooler",
         "category": "science-lab",
         "prompt": "an open insulated laboratory cooler containing dry ice",
@@ -12923,6 +12923,7 @@
         "tags": [
           "science",
           "insulated",
+          "laboratory",
           "cooler"
         ],
         "pilot": false
@@ -29303,6 +29304,18 @@
       "oldTitle": "Bocce Balls",
       "newId": "lib-socal-bocce-balls",
       "reason": "Batch 9: renamed so the id and slug match the bocce balls described"
+    },
+    {
+      "oldId": "lib-grow-wind-sock",
+      "oldTitle": "Garden Wind Vane",
+      "newId": "lib-grow-garden-wind-vane",
+      "reason": "Batch 9: renamed so the id and slug match the object drawn"
+    },
+    {
+      "oldId": "lib-science-dry-ice",
+      "oldTitle": "Insulated Laboratory Cooler",
+      "newId": "lib-science-insulated-laboratory-cooler",
+      "reason": "Batch 9: renamed so the id and slug match the object drawn"
     }
   ]
 }

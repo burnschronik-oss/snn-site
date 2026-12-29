@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1038,
+  "count": 1053,
   "categories": {
-    "socal-culture": 130,
-    "grow-cultivation": 129,
-    "policy-law": 131,
-    "science-lab": 130,
-    "business-retail": 129,
-    "munchies-food": 130,
-    "pop-culture-gaming": 129,
-    "gear-accessories": 130
+    "socal-culture": 132,
+    "grow-cultivation": 132,
+    "policy-law": 132,
+    "science-lab": 131,
+    "business-retail": 131,
+    "munchies-food": 132,
+    "pop-culture-gaming": 131,
+    "gear-accessories": 132
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -16095,6 +16095,239 @@
         "benchtop",
         "chart",
         "recorder"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-barley",
+      "slug": "barley",
+      "category": "grow-cultivation",
+      "title": "Barley Stalks",
+      "alt": "Editorial gouache illustration of barley stalks.",
+      "path": "images/articles/spot/lib-grow-barley.png",
+      "tags": [
+        "grow",
+        "barley",
+        "stalks"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-piggy-bank",
+      "slug": "piggy-bank",
+      "category": "business-retail",
+      "title": "Piggy Bank",
+      "alt": "Editorial gouache illustration of a piggy bank.",
+      "path": "images/articles/spot/lib-business-piggy-bank.png",
+      "tags": [
+        "business",
+        "piggy",
+        "bank"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-horseshoes-game",
+      "slug": "horseshoes-game",
+      "category": "socal-culture",
+      "title": "Horseshoe Game Set",
+      "alt": "Editorial gouache illustration of horseshoe game stakes with horseshoes.",
+      "path": "images/articles/spot/lib-socal-horseshoes-game.png",
+      "tags": [
+        "socal",
+        "horseshoe",
+        "game",
+        "set"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-chocolate-cake",
+      "slug": "chocolate-cake",
+      "category": "munchies-food",
+      "title": "Chocolate Cake Slice",
+      "alt": "Editorial gouache illustration of a tall slice of layered chocolate cake with glossy dark chocolate frosting and chocolate curls, on a dark green ceramic plate.",
+      "path": "images/articles/spot/lib-munchies-chocolate-cake.png",
+      "tags": [
+        "munchies",
+        "chocolate",
+        "cake",
+        "slice"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-library-book-cart",
+      "slug": "library-book-cart",
+      "category": "pop-culture-gaming",
+      "title": "Library Book Cart",
+      "alt": "Editorial gouache illustration of a two-shelf dark green metal library book cart on four casters, holding several upright closed books with plain colored spines.",
+      "path": "images/articles/spot/lib-pop-library-book-cart.png",
+      "tags": [
+        "pop",
+        "library",
+        "book",
+        "cart"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-cut-glass-decanter",
+      "slug": "cut-glass-decanter",
+      "category": "gear-accessories",
+      "title": "Cut Glass Decanter",
+      "alt": "Editorial gouache illustration of a heavy diamond-cut amber-tinted glass decanter with a faceted stopper, partially filled with dark amber liquid.",
+      "path": "images/articles/spot/lib-gear-cut-glass-decanter.png",
+      "tags": [
+        "gear",
+        "cut",
+        "glass",
+        "decanter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-hole-punch",
+      "slug": "hole-punch",
+      "category": "policy-law",
+      "title": "Hole Punch",
+      "alt": "Editorial gouache illustration of a hole punch.",
+      "path": "images/articles/spot/lib-policy-hole-punch.png",
+      "tags": [
+        "policy",
+        "hole",
+        "punch"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-insulated-laboratory-cooler",
+      "slug": "insulated-laboratory-cooler",
+      "category": "science-lab",
+      "title": "Insulated Laboratory Cooler",
+      "alt": "Editorial gouache illustration of an open insulated laboratory cooler containing dry ice.",
+      "path": "images/articles/spot/lib-science-insulated-laboratory-cooler.png",
+      "tags": [
+        "science",
+        "insulated",
+        "laboratory",
+        "cooler"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-hops-bine",
+      "slug": "hops-bine",
+      "category": "grow-cultivation",
+      "title": "Hop Bine",
+      "alt": "Editorial gouache illustration of a hop bine.",
+      "path": "images/articles/spot/lib-grow-hops-bine.png",
+      "tags": [
+        "grow",
+        "hop",
+        "bine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-bocce-balls",
+      "slug": "bocce-balls",
+      "category": "socal-culture",
+      "title": "Bocce Balls",
+      "alt": "Editorial gouache illustration of a cluster of four wooden bocce balls in muted terracotta and olive green with narrow contrasting stripes, and one smaller wooden target ball.",
+      "path": "images/articles/spot/lib-socal-bocce-balls.png",
+      "tags": [
+        "socal",
+        "bocce",
+        "balls"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-apple-pie",
+      "slug": "apple-pie",
+      "category": "munchies-food",
+      "title": "Apple Pie Slice",
+      "alt": "Editorial gouache illustration of a triangular slice of apple pie with a golden lattice crust and visible cooked cinnamon apple filling, on a dark blue-green ceramic plate.",
+      "path": "images/articles/spot/lib-munchies-apple-pie.png",
+      "tags": [
+        "munchies",
+        "apple",
+        "pie",
+        "slice"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-poker-chips",
+      "slug": "poker-chips",
+      "category": "pop-culture-gaming",
+      "title": "Poker Chips",
+      "alt": "Editorial gouache illustration of poker chips.",
+      "path": "images/articles/spot/lib-pop-poker-chips.png",
+      "tags": [
+        "pop",
+        "poker",
+        "chips"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-carved-walking-cane",
+      "slug": "carved-walking-cane",
+      "category": "gear-accessories",
+      "title": "Carved Walking Cane",
+      "alt": "Editorial gouache illustration of an elegant walking cane with a polished dark walnut shaft, a curved carved brass handle and a small brass ferrule, angled diagonally.",
+      "path": "images/articles/spot/lib-gear-carved-walking-cane.png",
+      "tags": [
+        "gear",
+        "carved",
+        "walking",
+        "cane"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-garden-wind-vane",
+      "slug": "garden-wind-vane",
+      "category": "grow-cultivation",
+      "title": "Garden Wind Vane",
+      "alt": "Editorial gouache illustration of a freestanding antique copper garden weather vane with a horizontal arrow and broad tail, mounted on a short dark wooden post with a square base, no letters.",
+      "path": "images/articles/spot/lib-grow-garden-wind-vane.png",
+      "tags": [
+        "grow",
+        "garden",
+        "wind",
+        "vane"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-photo-studio",
+      "slug": "photo-studio",
+      "category": "business-retail",
+      "title": "Photography Backdrop Stand",
+      "alt": "Editorial gouache illustration of a curved photography studio backdrop on two stands with a wooden stool.",
+      "path": "images/articles/spot/lib-business-photo-studio.png",
+      "tags": [
+        "business",
+        "photo",
+        "light"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
