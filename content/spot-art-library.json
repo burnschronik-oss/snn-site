@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1884,
+  "count": 1900,
   "categories": {
-    "socal-culture": 236,
-    "grow-cultivation": 236,
-    "policy-law": 236,
-    "science-lab": 235,
-    "business-retail": 236,
-    "munchies-food": 236,
-    "pop-culture-gaming": 233,
-    "gear-accessories": 236
+    "socal-culture": 238,
+    "grow-cultivation": 238,
+    "policy-law": 238,
+    "science-lab": 237,
+    "business-retail": 238,
+    "munchies-food": 238,
+    "pop-culture-gaming": 235,
+    "gear-accessories": 238
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -28948,6 +28948,251 @@
         "policy",
         "prison",
         "bunk"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-mechanical-rodeo-bull",
+      "slug": "mechanical-rodeo-bull",
+      "category": "pop-culture-gaming",
+      "title": "Mechanical Rodeo Bull",
+      "alt": "Editorial gouache illustration of a mechanical rodeo bull covered in brown leather on a low padded circular base.",
+      "path": "images/articles/spot/lib-pop-mechanical-rodeo-bull.png",
+      "tags": [
+        "pop",
+        "mechanical",
+        "rodeo",
+        "bull"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-mri-scanner",
+      "slug": "mri-scanner",
+      "category": "science-lab",
+      "title": "MRI Scanner",
+      "alt": "Editorial gouache illustration of a large medical MRI scanner with a thick rounded housing, a wide circular opening and a sliding patient bed.",
+      "path": "images/articles/spot/lib-science-mri-scanner.png",
+      "tags": [
+        "science",
+        "mri",
+        "scanner"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-snow-cone",
+      "slug": "snow-cone",
+      "category": "socal-culture",
+      "title": "Summer Snow Cone",
+      "alt": "Editorial gouache illustration of a rounded mound of red and golden shaved ice in a plain terracotta paper cone with a short wooden spoon.",
+      "path": "images/articles/spot/lib-socal-snow-cone.png",
+      "tags": [
+        "socal",
+        "snow",
+        "cone"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-egg-incubator",
+      "slug": "egg-incubator",
+      "category": "grow-cultivation",
+      "title": "Farm Egg Incubator",
+      "alt": "Editorial gouache illustration of a compact olive green farm egg incubator with its lid raised to show brown eggs in a solid tray.",
+      "path": "images/articles/spot/lib-grow-egg-incubator.png",
+      "tags": [
+        "grow",
+        "egg",
+        "incubator"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-royal-crown",
+      "slug": "royal-crown",
+      "category": "policy-law",
+      "title": "Royal Crown",
+      "alt": "Editorial gouache illustration of an antique gold royal crown with dark red velvet and deep green gemstones.",
+      "path": "images/articles/spot/lib-policy-royal-crown.png",
+      "tags": [
+        "policy",
+        "royal",
+        "crown"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-commercial-deep-fryer",
+      "slug": "commercial-deep-fryer",
+      "category": "business-retail",
+      "title": "Commercial Deep Fryer",
+      "alt": "Editorial gouache illustration of a stainless steel commercial deep fryer filled with golden oil and a solid side panel.",
+      "path": "images/articles/spot/lib-business-commercial-deep-fryer.png",
+      "tags": [
+        "business",
+        "commercial",
+        "deep",
+        "fryer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-dutch-baby",
+      "slug": "dutch-baby",
+      "category": "munchies-food",
+      "title": "Dutch Baby Pancake",
+      "alt": "Editorial gouache illustration of a puffed golden Dutch baby pancake with high crisp edges in a round brown ceramic baking dish.",
+      "path": "images/articles/spot/lib-munchies-dutch-baby.png",
+      "tags": [
+        "munchies",
+        "dutch",
+        "baby"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-cigar-cutter",
+      "slug": "cigar-cutter",
+      "category": "gear-accessories",
+      "title": "Walnut Cigar Cutter",
+      "alt": "Editorial gouache illustration of a compact walnut and brass guillotine cigar cutter with a circular cutting opening.",
+      "path": "images/articles/spot/lib-gear-cigar-cutter.png",
+      "tags": [
+        "gear",
+        "cigar",
+        "cutter"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-catchers-mask",
+      "slug": "catchers-mask",
+      "category": "pop-culture-gaming",
+      "title": "Baseball Catcher's Mask",
+      "alt": "Editorial gouache illustration of a vintage baseball catcher's mask with thick ochre leather padding and heavy dark metal bars.",
+      "path": "images/articles/spot/lib-pop-catchers-mask.png",
+      "tags": [
+        "pop",
+        "catchers",
+        "mask"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-ultrasound-machine",
+      "slug": "ultrasound-machine",
+      "category": "science-lab",
+      "title": "Ultrasound Machine",
+      "alt": "Editorial gouache illustration of a clinical ultrasound machine on a compact wheeled base with a dark unmarked screen and a handheld probe.",
+      "path": "images/articles/spot/lib-science-ultrasound-machine.png",
+      "tags": [
+        "science",
+        "ultrasound",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-harbor-mooring-cleat",
+      "slug": "harbor-mooring-cleat",
+      "category": "socal-culture",
+      "title": "Harbor Mooring Cleat",
+      "alt": "Editorial gouache illustration of a heavy weathered bronze harbor mooring cleat with a thick coiled hemp rope on a short wooden dock block.",
+      "path": "images/articles/spot/lib-socal-harbor-mooring-cleat.png",
+      "tags": [
+        "socal",
+        "harbor",
+        "mooring",
+        "cleat"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-harvested-potatoes",
+      "slug": "harvested-potatoes",
+      "category": "grow-cultivation",
+      "title": "Harvested Potatoes",
+      "alt": "Editorial gouache illustration of a compact pile of freshly harvested brown potatoes with small patches of dark soil.",
+      "path": "images/articles/spot/lib-grow-harvested-potatoes.png",
+      "tags": [
+        "grow",
+        "harvested",
+        "potatoes"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-fireplace-andirons",
+      "slug": "fireplace-andirons",
+      "category": "gear-accessories",
+      "title": "Brass Fireplace Andirons",
+      "alt": "Editorial gouache illustration of a pair of antique brass fireplace andirons with rounded front finials and dark iron feet.",
+      "path": "images/articles/spot/lib-gear-fireplace-andirons.png",
+      "tags": [
+        "gear",
+        "fireplace",
+        "andirons"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-public-school-bus",
+      "slug": "public-school-bus",
+      "category": "policy-law",
+      "title": "Public School Bus",
+      "alt": "Editorial gouache illustration of an unmarked ochre public school bus with dark windows and rounded body panels.",
+      "path": "images/articles/spot/lib-policy-public-school-bus.png",
+      "tags": [
+        "policy",
+        "public",
+        "school",
+        "bus"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-car-wash-machine",
+      "slug": "car-wash-machine",
+      "category": "business-retail",
+      "title": "Automatic Car Wash Machine",
+      "alt": "Editorial gouache illustration of a compact automatic car wash structure with two thick ochre vertical brushes inside a dark green frame.",
+      "path": "images/articles/spot/lib-business-car-wash-machine.png",
+      "tags": [
+        "business",
+        "car",
+        "wash",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-katsu-curry",
+      "slug": "katsu-curry",
+      "category": "munchies-food",
+      "title": "Japanese Katsu Curry",
+      "alt": "Editorial gouache illustration of a shallow ceramic plate of rice with sliced breaded cutlet and thick brown curry sauce.",
+      "path": "images/articles/spot/lib-munchies-katsu-curry.png",
+      "tags": [
+        "munchies",
+        "katsu",
+        "curry"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null

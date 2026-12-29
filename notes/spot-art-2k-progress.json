@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 1884,
+  "libraryCount": 1900,
   "targetCount": 2048,
-  "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch18Deferred for continuing after batch 18.",
-  "imageLimit": "Batch 18 finished after 24 image-generation calls and added 90 pieces, library now 1884. Generate without reference images.",
+  "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch19Deferred for continuing after batch 19.",
+  "imageLimit": "Batch 19 in progress after 4 image-generation calls and added 16 pieces, library now 1900. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -212,11 +212,13 @@
         "lib-socal-gold-panning-pan",
         "lib-socal-cormorant",
         "lib-socal-persimmons",
-        "lib-socal-midcentury-kidney-table"
+        "lib-socal-midcentury-kidney-table",
+        "lib-socal-snow-cone",
+        "lib-socal-harbor-mooring-cleat"
       ],
-      "doneCount": 204,
-      "nextIndex": 101,
-      "nextId": "lib-socal-volkswagen-style-bus"
+      "doneCount": 206,
+      "nextIndex": 103,
+      "nextId": "lib-socal-mule-deer"
     },
     "grow-cultivation": {
       "done": [
@@ -423,11 +425,13 @@
         "lib-grow-garden-slug",
         "lib-grow-honeycomb",
         "lib-grow-farm-goose",
-        "lib-grow-compost-earthworms"
+        "lib-grow-compost-earthworms",
+        "lib-grow-egg-incubator",
+        "lib-grow-harvested-potatoes"
       ],
-      "doneCount": 204,
-      "nextIndex": 108,
-      "nextId": "lib-grow-farm-feed-trough"
+      "doneCount": 206,
+      "nextIndex": 117,
+      "nextId": "lib-grow-milk-can"
     },
     "policy-law": {
       "done": [
@@ -634,11 +638,13 @@
         "lib-policy-bronze-statesman-bust",
         "lib-policy-concrete-bollard",
         "lib-policy-cornerstone",
-        "lib-policy-prison-bunk"
+        "lib-policy-prison-bunk",
+        "lib-policy-royal-crown",
+        "lib-policy-public-school-bus"
       ],
-      "doneCount": 204,
-      "nextIndex": 61,
-      "nextId": "lib-policy-fire-hose-reel"
+      "doneCount": 206,
+      "nextIndex": 91,
+      "nextId": "lib-policy-portable-toilet"
     },
     "science-lab": {
       "done": [
@@ -844,11 +850,13 @@
         "lib-science-space-suit",
         "lib-science-voltaic-pile",
         "lib-science-interlocking-gears",
-        "lib-science-paramecium-model"
+        "lib-science-paramecium-model",
+        "lib-science-mri-scanner",
+        "lib-science-ultrasound-machine"
       ],
-      "doneCount": 203,
-      "nextIndex": 132,
-      "nextId": "lib-science-rna-strand"
+      "doneCount": 205,
+      "nextIndex": 176,
+      "nextId": "lib-science-stethoscope"
     },
     "business-retail": {
       "done": [
@@ -1055,11 +1063,13 @@
         "lib-business-soft-serve-machine",
         "lib-business-floor-jack",
         "lib-business-burlap-coffee-sacks",
-        "lib-business-stack-of-bricks"
+        "lib-business-stack-of-bricks",
+        "lib-business-commercial-deep-fryer",
+        "lib-business-car-wash-machine"
       ],
-      "doneCount": 204,
-      "nextIndex": 130,
-      "nextId": "lib-business-brass-house-key-on-ring"
+      "doneCount": 206,
+      "nextIndex": 133,
+      "nextId": "lib-business-tattoo-machine"
     },
     "munchies-food": {
       "done": [
@@ -1266,9 +1276,11 @@
         "lib-munchies-chimichanga",
         "lib-munchies-club-sandwich",
         "lib-munchies-chicken-nuggets",
-        "lib-munchies-chocolate-mousse"
+        "lib-munchies-chocolate-mousse",
+        "lib-munchies-dutch-baby",
+        "lib-munchies-katsu-curry"
       ],
-      "doneCount": 204,
+      "doneCount": 206,
       "nextIndex": 81,
       "nextId": "lib-munchies-oatmeal-bowl"
     },
@@ -1474,11 +1486,13 @@
         "lib-pop-guiro",
         "lib-pop-talking-drum",
         "lib-pop-racing-flight-stick",
-        "lib-pop-game-dice-tower"
+        "lib-pop-game-dice-tower",
+        "lib-pop-mechanical-rodeo-bull",
+        "lib-pop-catchers-mask"
       ],
-      "doneCount": 201,
-      "nextIndex": 86,
-      "nextId": "lib-pop-castanets"
+      "doneCount": 203,
+      "nextIndex": 104,
+      "nextId": "lib-pop-harmonium"
     },
     "gear-accessories": {
       "done": [
@@ -1685,23 +1699,25 @@
         "lib-gear-pepper-mill",
         "lib-gear-pincushion",
         "lib-gear-feather-duster",
-        "lib-gear-hemp-beanie"
+        "lib-gear-hemp-beanie",
+        "lib-gear-cigar-cutter",
+        "lib-gear-fireplace-andirons"
       ],
-      "doneCount": 204,
-      "nextIndex": 138,
-      "nextId": "lib-gear-bowl-slide-glass"
+      "doneCount": 206,
+      "nextIndex": 140,
+      "nextId": "lib-gear-tea-cozy"
     }
   },
-  "doneTotal": 1628,
+  "doneTotal": 1644,
   "nextRoundRobin": [
-    "lib-socal-volkswagen-style-bus",
-    "lib-grow-farm-feed-trough",
-    "lib-policy-fire-hose-reel",
-    "lib-science-rna-strand",
-    "lib-business-brass-house-key-on-ring",
+    "lib-socal-mule-deer",
+    "lib-grow-milk-can",
+    "lib-policy-portable-toilet",
+    "lib-science-stethoscope",
+    "lib-business-tattoo-machine",
     "lib-munchies-oatmeal-bowl",
-    "lib-pop-castanets",
-    "lib-gear-bowl-slide-glass"
+    "lib-pop-harmonium",
+    "lib-gear-tea-cozy"
   ],
   "batch5Deferred": {
     "skipped": {
@@ -2003,14 +2019,14 @@
     "note": "Subjects not selected during batch 5 and left pending; some were skipped as duplicates or poor subjects, while others remain usable. Rejected items failed visual checks."
   },
   "suggestedNextRoundRobin": [
-    "lib-socal-snow-cone",
-    "lib-grow-harvest-branch",
-    "lib-policy-skeleton-key",
-    "lib-science-capsule",
-    "lib-business-printer-office",
-    "lib-munchies-oatmeal-bowl",
-    "lib-pop-speaker-cabinet",
-    "lib-gear-pre-roll-case"
+    "lib-socal-beach-bag",
+    "lib-grow-mother-plant",
+    "lib-policy-combination-lock",
+    "lib-science-topical-jar",
+    "lib-business-scanner-office",
+    "lib-munchies-green-beans",
+    "lib-pop-bluetooth-speaker",
+    "lib-gear-filter-tips"
   ],
   "batch6Deferred": {
     "skipped": {
@@ -3111,5 +3127,34 @@
       }
     ],
     "note": "Suitable pending subjects were retained; unsuitable, generic or near-duplicate subjects were replaced with distinct objects. The roulette wheel is permanently dropped. Earlier pending subjects remain in the subject list."
+  },
+  "batch19Deferred": {
+    "skipped": {
+      "socal-culture": [
+        "lib-socal-beach-bag",
+        "lib-socal-sunscreen-bottle",
+        "lib-socal-water-bottle",
+        "lib-socal-pier-ferris-wheel",
+        "lib-socal-roller-coaster-car",
+        "lib-socal-arcade-claw",
+        "lib-socal-boardwalk-bench",
+        "lib-socal-boardwalk-lamp"
+      ],
+      "grow-cultivation": [],
+      "policy-law": [
+        "lib-policy-capitol-rotunda-model",
+        "lib-policy-accessible-voting-station"
+      ],
+      "science-lab": [],
+      "business-retail": [
+        "lib-business-money-clip",
+        "lib-business-credit-card-terminal"
+      ],
+      "munchies-food": [],
+      "pop-culture-gaming": [],
+      "gear-accessories": []
+    },
+    "rejected": [],
+    "note": "Suitable pending subjects were retained; unsuitable, generic or near-duplicate subjects were replaced with distinct objects. Earlier pending subjects remain in the subject list."
   }
 }
