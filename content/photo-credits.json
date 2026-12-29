@@ -6493,6 +6493,138 @@
       "licenseUrl": null,
       "checked": "2026-12-29",
       "kind": "Style #1 in-article spot art (transparent PNG, Volumetric Pipette). Original art, no third-party source."
+    },
+    {
+      "article": "content/spot-art-library.json",
+      "slug": "lib-science-micropipette",
+      "file": "assets/images/articles/spot/lib-science-micropipette.png",
+      "commonsFile": null,
+      "sourceUrl": null,
+      "author": "The Stoner Post",
+      "license": "Original AI-generated editorial illustration",
+      "licenseUrl": null,
+      "checked": "2026-12-29",
+      "kind": "Style #1 in-article spot art (transparent PNG, Micropipette). Original art, no third-party source."
+    },
+    {
+      "article": "content/spot-art-library.json",
+      "slug": "lib-science-pipette-pump",
+      "file": "assets/images/articles/spot/lib-science-pipette-pump.png",
+      "commonsFile": null,
+      "sourceUrl": null,
+      "author": "The Stoner Post",
+      "license": "Original AI-generated editorial illustration",
+      "licenseUrl": null,
+      "checked": "2026-12-29",
+      "kind": "Style #1 in-article spot art (transparent PNG, Pipette Bulb). Original art, no third-party source."
+    },
+    {
+      "article": "content/spot-art-library.json",
+      "slug": "lib-science-dropper",
+      "file": "assets/images/articles/spot/lib-science-dropper.png",
+      "commonsFile": null,
+      "sourceUrl": null,
+      "author": "The Stoner Post",
+      "license": "Original AI-generated editorial illustration",
+      "licenseUrl": null,
+      "checked": "2026-12-29",
+      "kind": "Style #1 in-article spot art (transparent PNG, Glass Dropper). Original art, no third-party source."
+    },
+    {
+      "article": "content/spot-art-library.json",
+      "slug": "lib-business-coin-roll",
+      "file": "assets/images/articles/spot/lib-business-coin-roll.png",
+      "commonsFile": null,
+      "sourceUrl": null,
+      "author": "The Stoner Post",
+      "license": "Original AI-generated editorial illustration",
+      "licenseUrl": null,
+      "checked": "2026-12-29",
+      "kind": "Style #1 in-article spot art (transparent PNG, Coin Rolls). Original art, no third-party source."
+    },
+    {
+      "article": "content/spot-art-library.json",
+      "slug": "lib-business-bill-counter",
+      "file": "assets/images/articles/spot/lib-business-bill-counter.png",
+      "commonsFile": null,
+      "sourceUrl": null,
+      "author": "The Stoner Post",
+      "license": "Original AI-generated editorial illustration",
+      "licenseUrl": null,
+      "checked": "2026-12-29",
+      "kind": "Style #1 in-article spot art (transparent PNG, Bill Stack). Original art, no third-party source."
+    },
+    {
+      "article": "content/spot-art-library.json",
+      "slug": "lib-business-credit-card-blank",
+      "file": "assets/images/articles/spot/lib-business-credit-card-blank.png",
+      "commonsFile": null,
+      "sourceUrl": null,
+      "author": "The Stoner Post",
+      "license": "Original AI-generated editorial illustration",
+      "licenseUrl": null,
+      "checked": "2026-12-29",
+      "kind": "Style #1 in-article spot art (transparent PNG, Blank Payment Card). Original art, no third-party source."
+    },
+    {
+      "article": "content/spot-art-library.json",
+      "slug": "lib-business-card-reader",
+      "file": "assets/images/articles/spot/lib-business-card-reader.png",
+      "commonsFile": null,
+      "sourceUrl": null,
+      "author": "The Stoner Post",
+      "license": "Original AI-generated editorial illustration",
+      "licenseUrl": null,
+      "checked": "2026-12-29",
+      "kind": "Style #1 in-article spot art (transparent PNG, Card Reader). Original art, no third-party source."
+    },
+    {
+      "article": "content/spot-art-library.json",
+      "slug": "lib-munchies-cheese-pizza-slice",
+      "file": "assets/images/articles/spot/lib-munchies-cheese-pizza-slice.png",
+      "commonsFile": null,
+      "sourceUrl": null,
+      "author": "The Stoner Post",
+      "license": "Original AI-generated editorial illustration",
+      "licenseUrl": null,
+      "checked": "2026-12-29",
+      "kind": "Style #1 in-article spot art (transparent PNG, Cheese Pizza Slice). Original art, no third-party source."
+    },
+    {
+      "article": "content/spot-art-library.json",
+      "slug": "lib-munchies-margherita-pizza",
+      "file": "assets/images/articles/spot/lib-munchies-margherita-pizza.png",
+      "commonsFile": null,
+      "sourceUrl": null,
+      "author": "The Stoner Post",
+      "license": "Original AI-generated editorial illustration",
+      "licenseUrl": null,
+      "checked": "2026-12-29",
+      "kind": "Style #1 in-article spot art (transparent PNG, Margherita Pizza). Original art, no third-party source."
+    },
+    {
+      "article": "content/spot-art-library.json",
+      "slug": "lib-munchies-deep-dish-pizza",
+      "file": "assets/images/articles/spot/lib-munchies-deep-dish-pizza.png",
+      "commonsFile": null,
+      "sourceUrl": null,
+      "author": "The Stoner Post",
+      "license": "Original AI-generated editorial illustration",
+      "licenseUrl": null,
+      "checked": "2026-12-29",
+      "kind": "Style #1 in-article spot art (transparent PNG, Deep Dish Pizza). Original art, no third-party source."
+    },
+    {
+      "article": "content/spot-art-library.json",
+      "slug": "lib-munchies-calzone",
+      "file": "assets/images/articles/spot/lib-munchies-calzone.png",
+      "commonsFile": null,
+      "sourceUrl": null,
+      "author": "The Stoner Post",
+      "license": "Original AI-generated editorial illustration",
+      "licenseUrl": null,
+      "checked": "2026-12-29",
+      "kind": "Style #1 in-article spot art (transparent PNG, Calzone). Original art, no third-party source."
     }
   ]
 }

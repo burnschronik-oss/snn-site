@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 477,
+  "libraryCount": 488,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done.",
-  "imageLimit": "Batch 3 is in progress; each run is limited to 24 image-generation calls.",
+  "imageLimit": "Batch 3 stopped after completing 24 image-generation calls. Future runs should generate without reference images, because the style reference caused some reference objects to be copied. Use the batch 3 processing script at /workspace/stonerpost-art/spot-art-2k/batch3/process.py.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -148,11 +148,14 @@
         "lib-science-buchner-funnel",
         "lib-science-thistle-funnel",
         "lib-science-burette",
-        "lib-science-volumetric-pipette"
+        "lib-science-volumetric-pipette",
+        "lib-science-micropipette",
+        "lib-science-pipette-pump",
+        "lib-science-dropper"
       ],
-      "doneCount": 26,
-      "nextIndex": 27,
-      "nextId": "lib-science-micropipette"
+      "doneCount": 29,
+      "nextIndex": 30,
+      "nextId": "lib-science-wash-bottle"
     },
     "business-retail": {
       "done": [
@@ -181,11 +184,15 @@
         "lib-business-locker",
         "lib-business-safe-small",
         "lib-business-cash-box",
-        "lib-business-coin-counter"
+        "lib-business-coin-counter",
+        "lib-business-coin-roll",
+        "lib-business-bill-counter",
+        "lib-business-credit-card-blank",
+        "lib-business-card-reader"
       ],
-      "doneCount": 26,
-      "nextIndex": 27,
-      "nextId": "lib-business-coin-roll"
+      "doneCount": 30,
+      "nextIndex": 31,
+      "nextId": "lib-business-pos-register"
     },
     "munchies-food": {
       "done": [
@@ -214,11 +221,15 @@
         "lib-munchies-pickle-jar",
         "lib-munchies-salt-shaker",
         "lib-munchies-pepper-shaker",
-        "lib-munchies-pickle-spear"
+        "lib-munchies-pickle-spear",
+        "lib-munchies-cheese-pizza-slice",
+        "lib-munchies-margherita-pizza",
+        "lib-munchies-deep-dish-pizza",
+        "lib-munchies-calzone"
       ],
-      "doneCount": 26,
-      "nextIndex": 27,
-      "nextId": "lib-munchies-cheese-pizza-slice"
+      "doneCount": 30,
+      "nextIndex": 31,
+      "nextId": "lib-munchies-stromboli"
     },
     "pop-culture-gaming": {
       "done": [
@@ -285,14 +296,14 @@
       "nextId": "lib-gear-glass-pipe-blue"
     }
   },
-  "doneTotal": 221,
+  "doneTotal": 232,
   "nextRoundRobin": [
     "lib-socal-wetsuit-hanging",
     "lib-grow-hydro-bucket",
     "lib-policy-civic-auctioneer-s-stand",
-    "lib-science-micropipette",
-    "lib-business-coin-roll",
-    "lib-munchies-cheese-pizza-slice",
+    "lib-science-wash-bottle",
+    "lib-business-pos-register",
+    "lib-munchies-stromboli",
     "lib-pop-movie-poster-blank",
     "lib-gear-glass-pipe-blue"
   ]

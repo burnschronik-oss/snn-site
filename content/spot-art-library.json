@@ -2,14 +2,14 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 477,
+  "count": 488,
   "categories": {
     "socal-culture": 62,
     "grow-cultivation": 65,
     "policy-law": 62,
-    "science-lab": 58,
-    "business-retail": 58,
-    "munchies-food": 58,
+    "science-lab": 61,
+    "business-retail": 62,
+    "munchies-food": 62,
     "pop-culture-gaming": 57,
     "gear-accessories": 57
   },
@@ -7493,6 +7493,171 @@
         "science",
         "volumetric",
         "pipette"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-micropipette",
+      "slug": "micropipette",
+      "category": "science-lab",
+      "title": "Micropipette",
+      "alt": "Editorial gouache illustration of a micropipette.",
+      "path": "images/articles/spot/lib-science-micropipette.png",
+      "tags": [
+        "science",
+        "micropipette"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-pipette-pump",
+      "slug": "pipette-pump",
+      "category": "science-lab",
+      "title": "Pipette Bulb",
+      "alt": "Editorial gouache illustration of a pipette bulb.",
+      "path": "images/articles/spot/lib-science-pipette-pump.png",
+      "tags": [
+        "science",
+        "pipette",
+        "bulb"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-dropper",
+      "slug": "dropper",
+      "category": "science-lab",
+      "title": "Glass Dropper",
+      "alt": "Editorial gouache illustration of a glass dropper.",
+      "path": "images/articles/spot/lib-science-dropper.png",
+      "tags": [
+        "science",
+        "glass",
+        "dropper"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-coin-roll",
+      "slug": "coin-roll",
+      "category": "business-retail",
+      "title": "Coin Rolls",
+      "alt": "Editorial gouache illustration of rolls of coins.",
+      "path": "images/articles/spot/lib-business-coin-roll.png",
+      "tags": [
+        "business",
+        "coin",
+        "rolls"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-bill-counter",
+      "slug": "bill-counter",
+      "category": "business-retail",
+      "title": "Bill Stack",
+      "alt": "Editorial gouache illustration of a stack of blank bills.",
+      "path": "images/articles/spot/lib-business-bill-counter.png",
+      "tags": [
+        "business",
+        "bill",
+        "stack"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-credit-card-blank",
+      "slug": "credit-card-blank",
+      "category": "business-retail",
+      "title": "Blank Payment Card",
+      "alt": "Editorial gouache illustration of a blank payment card with no text or logo.",
+      "path": "images/articles/spot/lib-business-credit-card-blank.png",
+      "tags": [
+        "business",
+        "payment",
+        "card"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-card-reader",
+      "slug": "card-reader",
+      "category": "business-retail",
+      "title": "Card Reader",
+      "alt": "Editorial gouache illustration of a card reader with blank screen, no logos.",
+      "path": "images/articles/spot/lib-business-card-reader.png",
+      "tags": [
+        "business",
+        "card",
+        "reader"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-cheese-pizza-slice",
+      "slug": "cheese-pizza-slice",
+      "category": "munchies-food",
+      "title": "Cheese Pizza Slice",
+      "alt": "Editorial gouache illustration of a slice of cheese pizza.",
+      "path": "images/articles/spot/lib-munchies-cheese-pizza-slice.png",
+      "tags": [
+        "munchies",
+        "cheese",
+        "pizza",
+        "slice"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-margherita-pizza",
+      "slug": "margherita-pizza",
+      "category": "munchies-food",
+      "title": "Margherita Pizza",
+      "alt": "Editorial gouache illustration of a margherita pizza.",
+      "path": "images/articles/spot/lib-munchies-margherita-pizza.png",
+      "tags": [
+        "munchies",
+        "margherita",
+        "pizza"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-deep-dish-pizza",
+      "slug": "deep-dish-pizza",
+      "category": "munchies-food",
+      "title": "Deep Dish Pizza",
+      "alt": "Editorial gouache illustration of a deep dish pizza slice.",
+      "path": "images/articles/spot/lib-munchies-deep-dish-pizza.png",
+      "tags": [
+        "munchies",
+        "deep",
+        "dish",
+        "pizza"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-calzone",
+      "slug": "calzone",
+      "category": "munchies-food",
+      "title": "Calzone",
+      "alt": "Editorial gouache illustration of a calzone.",
+      "path": "images/articles/spot/lib-munchies-calzone.png",
+      "tags": [
+        "munchies",
+        "calzone"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
