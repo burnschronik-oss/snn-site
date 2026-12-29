@@ -2,7 +2,7 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 836,
+  "libraryCount": 852,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch7Deferred for continuing after batch 7.",
   "imageLimit": "Batch 7 is in progress; each run is limited to 24 image-generation calls.",
@@ -81,9 +81,11 @@
         "lib-socal-accordion",
         "lib-socal-trumpet",
         "lib-socal-hot-rod",
-        "lib-socal-skateboard-ramp"
+        "lib-socal-skateboard-ramp",
+        "lib-socal-food-truck",
+        "lib-socal-avocado-branch"
       ],
-      "doneCount": 73,
+      "doneCount": 75,
       "nextIndex": 49,
       "nextId": "lib-socal-fire-pit-chairs"
     },
@@ -160,9 +162,11 @@
         "lib-grow-seed-spreader",
         "lib-grow-rake",
         "lib-grow-wheat-sheaf",
-        "lib-grow-sunflower"
+        "lib-grow-sunflower",
+        "lib-grow-corn-stalk",
+        "lib-grow-hop-cone"
       ],
-      "doneCount": 72,
+      "doneCount": 74,
       "nextIndex": 43,
       "nextId": "lib-grow-ceramic-planter"
     },
@@ -240,9 +244,11 @@
         "lib-policy-surveyor-transit-on-tripod",
         "lib-policy-printing-press",
         "lib-policy-satellite-truck",
-        "lib-policy-wooden-marching-drum"
+        "lib-policy-wooden-marching-drum",
+        "lib-policy-courthouse-lantern-post",
+        "lib-policy-laurel-wreath"
       ],
-      "doneCount": 73,
+      "doneCount": 75,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -320,9 +326,11 @@
         "lib-science-laboratory-spectroscope",
         "lib-science-liquid-nitrogen-dewar",
         "lib-science-barometer",
-        "lib-science-laminar-flow-hood"
+        "lib-science-laminar-flow-hood",
+        "lib-science-protein-model",
+        "lib-science-seed-cross-section"
       ],
-      "doneCount": 73,
+      "doneCount": 75,
       "nextIndex": 42,
       "nextId": "lib-science-hplc-vial"
     },
@@ -399,9 +407,11 @@
         "lib-business-copier",
         "lib-business-telephone-desk",
         "lib-business-server",
-        "lib-business-wallet"
+        "lib-business-wallet",
+        "lib-business-atm",
+        "lib-business-bank-building"
       ],
-      "doneCount": 72,
+      "doneCount": 74,
       "nextIndex": 44,
       "nextId": "lib-business-retail-tag-attacher"
     },
@@ -478,9 +488,11 @@
         "lib-munchies-spring-rolls",
         "lib-munchies-naan",
         "lib-munchies-ravioli",
-        "lib-munchies-roast-chicken"
+        "lib-munchies-roast-chicken",
+        "lib-munchies-steak",
+        "lib-munchies-ribs"
       ],
-      "doneCount": 72,
+      "doneCount": 74,
       "nextIndex": 42,
       "nextId": "lib-munchies-chicken-tenders"
     },
@@ -558,9 +570,11 @@
         "lib-pop-radio-vintage",
         "lib-pop-violin",
         "lib-pop-banjo",
-        "lib-pop-movie-camera"
+        "lib-pop-movie-camera",
+        "lib-pop-director-chair",
+        "lib-pop-backstage-dressing-room-mirror"
       ],
-      "doneCount": 73,
+      "doneCount": 75,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -637,14 +651,16 @@
         "lib-gear-hemp-crossbody-satchel",
         "lib-gear-wheeled-accessory-cart",
         "lib-gear-folding-wooden-lap-tray",
-        "lib-gear-glass-front-accessory-cabinet"
+        "lib-gear-glass-front-accessory-cabinet",
+        "lib-gear-ceramic-bail-lid-crock",
+        "lib-gear-velvet-storage-ottoman"
       ],
-      "doneCount": 72,
+      "doneCount": 74,
       "nextIndex": 38,
       "nextId": "lib-gear-dab-rig-color"
     }
   },
-  "doneTotal": 580,
+  "doneTotal": 596,
   "nextRoundRobin": [
     "lib-socal-fire-pit-chairs",
     "lib-grow-ceramic-planter",
@@ -955,14 +971,14 @@
     "note": "Subjects not selected during batch 5 and left pending; some were skipped as duplicates or poor subjects, while others remain usable. Rejected items failed visual checks."
   },
   "suggestedNextRoundRobin": [
-    "lib-socal-pomegranate",
-    "lib-grow-ceramic-planter",
+    "lib-socal-hummingbird",
+    "lib-grow-window-planter",
     "lib-policy-wooden-soapbox",
-    "lib-science-dry-ice",
-    "lib-business-star-rating",
-    "lib-munchies-pulled-pork",
-    "lib-pop-comedy-club-stool",
-    "lib-gear-rolling-papers"
+    "lib-science-aroma-sample-stand",
+    "lib-business-counter-brochure-carousel",
+    "lib-munchies-meatloaf",
+    "lib-pop-cello",
+    "lib-gear-corn-cob-pipe"
   ],
   "batch6Deferred": {
     "skipped": {

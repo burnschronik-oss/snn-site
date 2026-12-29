@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 836,
+  "count": 852,
   "categories": {
-    "socal-culture": 105,
-    "grow-cultivation": 104,
-    "policy-law": 105,
-    "science-lab": 105,
-    "business-retail": 104,
-    "munchies-food": 104,
-    "pop-culture-gaming": 105,
-    "gear-accessories": 104
+    "socal-culture": 107,
+    "grow-cultivation": 106,
+    "policy-law": 107,
+    "science-lab": 107,
+    "business-retail": 106,
+    "munchies-food": 106,
+    "pop-culture-gaming": 107,
+    "gear-accessories": 106
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -12992,6 +12992,254 @@
         "socal",
         "skate",
         "ramp"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-corn-stalk",
+      "slug": "corn-stalk",
+      "category": "grow-cultivation",
+      "title": "Corn Stalk",
+      "alt": "Editorial gouache illustration of a corn stalk with ears.",
+      "path": "images/articles/spot/lib-grow-corn-stalk.png",
+      "tags": [
+        "grow",
+        "corn",
+        "stalk"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-courthouse-lantern-post",
+      "slug": "courthouse-lantern-post",
+      "category": "policy-law",
+      "title": "Courthouse Lantern Post",
+      "alt": "Editorial gouache illustration of a tall black cast-iron courthouse lantern post with an amber glass lantern.",
+      "path": "images/articles/spot/lib-policy-courthouse-lantern-post.png",
+      "tags": [
+        "policy",
+        "courthouse",
+        "lantern",
+        "post"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-protein-model",
+      "slug": "protein-model",
+      "category": "science-lab",
+      "title": "Protein Model",
+      "alt": "Editorial gouache illustration of a protein ribbon model.",
+      "path": "images/articles/spot/lib-science-protein-model.png",
+      "tags": [
+        "science",
+        "protein",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-atm",
+      "slug": "atm",
+      "category": "business-retail",
+      "title": "ATM Machine",
+      "alt": "Editorial gouache illustration of an ATM machine with blank screen.",
+      "path": "images/articles/spot/lib-business-atm.png",
+      "tags": [
+        "business",
+        "atm",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-steak",
+      "slug": "steak",
+      "category": "munchies-food",
+      "title": "Steak",
+      "alt": "Editorial gouache illustration of a grilled steak.",
+      "path": "images/articles/spot/lib-munchies-steak.png",
+      "tags": [
+        "munchies",
+        "steak"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-director-chair",
+      "slug": "director-chair",
+      "category": "pop-culture-gaming",
+      "title": "Director's Chair",
+      "alt": "Editorial gouache illustration of a director's chair.",
+      "path": "images/articles/spot/lib-pop-director-chair.png",
+      "tags": [
+        "pop",
+        "director",
+        "s",
+        "chair"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-ceramic-bail-lid-crock",
+      "slug": "ceramic-bail-lid-crock",
+      "category": "gear-accessories",
+      "title": "Ceramic Bail-Lid Storage Crock",
+      "alt": "Editorial gouache illustration of a rounded cobalt-blue and terracotta glazed ceramic storage crock with a metal bail and closed hinged lid.",
+      "path": "images/articles/spot/lib-gear-ceramic-bail-lid-crock.png",
+      "tags": [
+        "gear",
+        "ceramic",
+        "bail",
+        "lid",
+        "crock"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-food-truck",
+      "slug": "food-truck",
+      "category": "socal-culture",
+      "title": "Street Food Truck",
+      "alt": "Editorial gouache illustration of a colorful street food truck with blank panels and no writing or logos.",
+      "path": "images/articles/spot/lib-socal-food-truck.png",
+      "tags": [
+        "socal",
+        "street",
+        "food",
+        "truck"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-hop-cone",
+      "slug": "hop-cone",
+      "category": "grow-cultivation",
+      "title": "Hop Cones",
+      "alt": "Editorial gouache illustration of hop cones on a vine.",
+      "path": "images/articles/spot/lib-grow-hop-cone.png",
+      "tags": [
+        "grow",
+        "hop",
+        "cones"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-laurel-wreath",
+      "slug": "laurel-wreath",
+      "category": "policy-law",
+      "title": "Laurel Wreath",
+      "alt": "Editorial gouache illustration of a laurel wreath.",
+      "path": "images/articles/spot/lib-policy-laurel-wreath.png",
+      "tags": [
+        "policy",
+        "laurel",
+        "wreath"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-seed-cross-section",
+      "slug": "seed-cross-section",
+      "category": "science-lab",
+      "title": "Seed Cross Section",
+      "alt": "Editorial gouache illustration of a seed cross section.",
+      "path": "images/articles/spot/lib-science-seed-cross-section.png",
+      "tags": [
+        "science",
+        "seed",
+        "cross",
+        "section"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-bank-building",
+      "slug": "bank-building",
+      "category": "business-retail",
+      "title": "Bank Building",
+      "alt": "Editorial gouache illustration of a bank building with columns.",
+      "path": "images/articles/spot/lib-business-bank-building.png",
+      "tags": [
+        "business",
+        "bank",
+        "building"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-ribs",
+      "slug": "ribs",
+      "category": "munchies-food",
+      "title": "Barbecue Ribs",
+      "alt": "Editorial gouache illustration of barbecue ribs.",
+      "path": "images/articles/spot/lib-munchies-ribs.png",
+      "tags": [
+        "munchies",
+        "barbecue",
+        "ribs"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-backstage-dressing-room-mirror",
+      "slug": "backstage-dressing-room-mirror",
+      "category": "pop-culture-gaming",
+      "title": "Backstage Dressing Room Mirror",
+      "alt": "Editorial gouache illustration of a dressing room mirror framed with round bulbs.",
+      "path": "images/articles/spot/lib-pop-backstage-dressing-room-mirror.png",
+      "tags": [
+        "pop",
+        "backstage",
+        "dressing",
+        "room",
+        "mirror"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-velvet-storage-ottoman",
+      "slug": "velvet-storage-ottoman",
+      "category": "gear-accessories",
+      "title": "Velvet Storage Ottoman",
+      "alt": "Editorial gouache illustration of a round forest-green velvet storage ottoman with its hinged lid open, revealing a rust-colored lined compartment.",
+      "path": "images/articles/spot/lib-gear-velvet-storage-ottoman.png",
+      "tags": [
+        "gear",
+        "velvet",
+        "storage",
+        "ottoman"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-avocado-branch",
+      "slug": "avocado-branch",
+      "category": "socal-culture",
+      "title": "Avocado Branch",
+      "alt": "Editorial gouache illustration of a branch with ripe avocados and leaves.",
+      "path": "images/articles/spot/lib-socal-avocado-branch.png",
+      "tags": [
+        "socal",
+        "avocado",
+        "branch"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
