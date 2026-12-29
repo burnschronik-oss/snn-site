@@ -2,10 +2,10 @@
   "version": 1,
   "branch": "spot-art-2k",
   "updatedAt": "2026-12-29",
-  "libraryCount": 852,
+  "libraryCount": 867,
   "targetCount": 2048,
   "note": "done lists expansion-list ids now in the library, including the pilot and the two replacement subjects. nextIndex is the lowest n in that category that is not done. Some later ids may already be done, so skip any id already listed in done. See suggestedNextRoundRobin and batch7Deferred for continuing after batch 7.",
-  "imageLimit": "Batch 7 is in progress; each run is limited to 24 image-generation calls.",
+  "imageLimit": "Batch 7 finished after 24 image-generation calls and added 95 pieces, library now 867. Generate without reference images.",
   "categories": {
     "socal-culture": {
       "done": [
@@ -83,9 +83,10 @@
         "lib-socal-hot-rod",
         "lib-socal-skateboard-ramp",
         "lib-socal-food-truck",
-        "lib-socal-avocado-branch"
+        "lib-socal-avocado-branch",
+        "lib-socal-date-palm-fruit"
       ],
-      "doneCount": 75,
+      "doneCount": 76,
       "nextIndex": 49,
       "nextId": "lib-socal-fire-pit-chairs"
     },
@@ -164,9 +165,11 @@
         "lib-grow-wheat-sheaf",
         "lib-grow-sunflower",
         "lib-grow-corn-stalk",
-        "lib-grow-hop-cone"
+        "lib-grow-hop-cone",
+        "lib-grow-tomato-plant",
+        "lib-grow-leaf-blower"
       ],
-      "doneCount": 74,
+      "doneCount": 76,
       "nextIndex": 43,
       "nextId": "lib-grow-ceramic-planter"
     },
@@ -246,9 +249,11 @@
         "lib-policy-satellite-truck",
         "lib-policy-wooden-marching-drum",
         "lib-policy-courthouse-lantern-post",
-        "lib-policy-laurel-wreath"
+        "lib-policy-laurel-wreath",
+        "lib-policy-civic-ribbon-cutting-scissors",
+        "lib-policy-abacus"
       ],
-      "doneCount": 75,
+      "doneCount": 77,
       "nextIndex": 46,
       "nextId": "lib-policy-law-books-stack"
     },
@@ -328,9 +333,11 @@
         "lib-science-barometer",
         "lib-science-laminar-flow-hood",
         "lib-science-protein-model",
-        "lib-science-seed-cross-section"
+        "lib-science-seed-cross-section",
+        "lib-science-centrifugal-separator",
+        "lib-science-spectrophotometer"
       ],
-      "doneCount": 75,
+      "doneCount": 77,
       "nextIndex": 42,
       "nextId": "lib-science-hplc-vial"
     },
@@ -409,9 +416,11 @@
         "lib-business-server",
         "lib-business-wallet",
         "lib-business-atm",
-        "lib-business-bank-building"
+        "lib-business-bank-building",
+        "lib-business-stock-ticker-tape-machine",
+        "lib-business-countertop-customer-kiosk"
       ],
-      "doneCount": 74,
+      "doneCount": 76,
       "nextIndex": 44,
       "nextId": "lib-business-retail-tag-attacher"
     },
@@ -490,9 +499,11 @@
         "lib-munchies-ravioli",
         "lib-munchies-roast-chicken",
         "lib-munchies-steak",
-        "lib-munchies-ribs"
+        "lib-munchies-ribs",
+        "lib-munchies-clam-chowder",
+        "lib-munchies-caesar-salad"
       ],
-      "doneCount": 74,
+      "doneCount": 76,
       "nextIndex": 42,
       "nextId": "lib-munchies-chicken-tenders"
     },
@@ -572,9 +583,11 @@
         "lib-pop-banjo",
         "lib-pop-movie-camera",
         "lib-pop-director-chair",
-        "lib-pop-backstage-dressing-room-mirror"
+        "lib-pop-backstage-dressing-room-mirror",
+        "lib-pop-touring-road-case",
+        "lib-pop-jukebox"
       ],
-      "doneCount": 75,
+      "doneCount": 77,
       "nextIndex": 42,
       "nextId": "lib-pop-film-canister"
     },
@@ -653,14 +666,16 @@
         "lib-gear-folding-wooden-lap-tray",
         "lib-gear-glass-front-accessory-cabinet",
         "lib-gear-ceramic-bail-lid-crock",
-        "lib-gear-velvet-storage-ottoman"
+        "lib-gear-velvet-storage-ottoman",
+        "lib-gear-hemp-canvas-duffel",
+        "lib-gear-glassware-drying-stand"
       ],
-      "doneCount": 74,
+      "doneCount": 76,
       "nextIndex": 38,
       "nextId": "lib-gear-dab-rig-color"
     }
   },
-  "doneTotal": 596,
+  "doneTotal": 611,
   "nextRoundRobin": [
     "lib-socal-fire-pit-chairs",
     "lib-grow-ceramic-planter",

@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 852,
+  "count": 867,
   "categories": {
-    "socal-culture": 107,
-    "grow-cultivation": 106,
-    "policy-law": 107,
-    "science-lab": 107,
-    "business-retail": 106,
-    "munchies-food": 106,
-    "pop-culture-gaming": 107,
-    "gear-accessories": 106
+    "socal-culture": 108,
+    "grow-cultivation": 108,
+    "policy-law": 109,
+    "science-lab": 109,
+    "business-retail": 108,
+    "munchies-food": 108,
+    "pop-culture-gaming": 109,
+    "gear-accessories": 108
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -13240,6 +13240,237 @@
         "socal",
         "avocado",
         "branch"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-tomato-plant",
+      "slug": "tomato-plant",
+      "category": "grow-cultivation",
+      "title": "Tomato Plant",
+      "alt": "Editorial gouache illustration of a potted tomato plant with tomatoes.",
+      "path": "images/articles/spot/lib-grow-tomato-plant.png",
+      "tags": [
+        "grow",
+        "tomato",
+        "plant"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-civic-ribbon-cutting-scissors",
+      "slug": "civic-ribbon-cutting-scissors",
+      "category": "policy-law",
+      "title": "Civic Ribbon Cutting Scissors",
+      "alt": "Editorial gouache illustration of a pair of oversized ceremonial ribbon-cutting scissors.",
+      "path": "images/articles/spot/lib-policy-civic-ribbon-cutting-scissors.png",
+      "tags": [
+        "policy",
+        "civic",
+        "ribbon",
+        "cutting",
+        "scissors"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-centrifugal-separator",
+      "slug": "centrifugal-separator",
+      "category": "science-lab",
+      "title": "Centrifugal Separator",
+      "alt": "Editorial gouache illustration of an industrial centrifugal separator with a conical steel bowl and a motor base.",
+      "path": "images/articles/spot/lib-science-centrifugal-separator.png",
+      "tags": [
+        "science",
+        "centrifugal",
+        "separator"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-stock-ticker-tape-machine",
+      "slug": "stock-ticker-tape-machine",
+      "category": "business-retail",
+      "title": "Stock Ticker Tape Machine",
+      "alt": "Editorial gouache illustration of a vintage brass stock ticker tape machine under a glass dome.",
+      "path": "images/articles/spot/lib-business-stock-ticker-tape-machine.png",
+      "tags": [
+        "business",
+        "stock",
+        "ticker",
+        "tape",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-clam-chowder",
+      "slug": "clam-chowder",
+      "category": "munchies-food",
+      "title": "Clam Chowder",
+      "alt": "Editorial gouache illustration of clam chowder in a bread bowl.",
+      "path": "images/articles/spot/lib-munchies-clam-chowder.png",
+      "tags": [
+        "munchies",
+        "clam",
+        "chowder"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-touring-road-case",
+      "slug": "touring-road-case",
+      "category": "pop-culture-gaming",
+      "title": "Touring Road Case",
+      "alt": "Editorial gouache illustration of a black touring road case with metal corners and wheels, no logos.",
+      "path": "images/articles/spot/lib-pop-touring-road-case.png",
+      "tags": [
+        "pop",
+        "touring",
+        "road",
+        "case"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-hemp-canvas-duffel",
+      "slug": "hemp-canvas-duffel",
+      "category": "gear-accessories",
+      "title": "Hemp Canvas Duffel Bag",
+      "alt": "Editorial gouache illustration of a cylindrical brown hemp canvas duffel bag with dark leather handles and a closed brass zipper.",
+      "path": "images/articles/spot/lib-gear-hemp-canvas-duffel.png",
+      "tags": [
+        "gear",
+        "hemp",
+        "canvas",
+        "duffel"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-date-palm-fruit",
+      "slug": "date-palm-fruit",
+      "category": "socal-culture",
+      "title": "Date Palm Cluster",
+      "alt": "Editorial gouache illustration of a cluster of ripe dates on a short curved palm stem.",
+      "path": "images/articles/spot/lib-socal-date-palm-fruit.png",
+      "tags": [
+        "socal",
+        "date",
+        "palm",
+        "cluster"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-leaf-blower",
+      "slug": "leaf-blower",
+      "category": "grow-cultivation",
+      "title": "Leaf Blower",
+      "alt": "Editorial gouache illustration of a handheld garden leaf blower with a long nozzle.",
+      "path": "images/articles/spot/lib-grow-leaf-blower.png",
+      "tags": [
+        "grow",
+        "leaf",
+        "blower"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-abacus",
+      "slug": "abacus",
+      "category": "policy-law",
+      "title": "Abacus",
+      "alt": "Editorial gouache illustration of a wooden abacus.",
+      "path": "images/articles/spot/lib-policy-abacus.png",
+      "tags": [
+        "policy",
+        "abacus"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-spectrophotometer",
+      "slug": "spectrophotometer",
+      "category": "science-lab",
+      "title": "Spectrophotometer",
+      "alt": "Editorial gouache illustration of a spectrophotometer with blank display.",
+      "path": "images/articles/spot/lib-science-spectrophotometer.png",
+      "tags": [
+        "science",
+        "spectrophotometer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-countertop-customer-kiosk",
+      "slug": "countertop-customer-kiosk",
+      "category": "business-retail",
+      "title": "Countertop Customer Kiosk",
+      "alt": "Editorial gouache illustration of a countertop customer kiosk with a blank touchscreen, no logos.",
+      "path": "images/articles/spot/lib-business-countertop-customer-kiosk.png",
+      "tags": [
+        "business",
+        "countertop",
+        "customer",
+        "kiosk"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-caesar-salad",
+      "slug": "caesar-salad",
+      "category": "munchies-food",
+      "title": "Caesar Salad",
+      "alt": "Editorial gouache illustration of a caesar salad.",
+      "path": "images/articles/spot/lib-munchies-caesar-salad.png",
+      "tags": [
+        "munchies",
+        "caesar",
+        "salad"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-jukebox",
+      "slug": "jukebox",
+      "category": "pop-culture-gaming",
+      "title": "Jukebox",
+      "alt": "Editorial gouache illustration of a jukebox with blank panels.",
+      "path": "images/articles/spot/lib-pop-jukebox.png",
+      "tags": [
+        "pop",
+        "jukebox"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-glassware-drying-stand",
+      "slug": "glassware-drying-stand",
+      "category": "gear-accessories",
+      "title": "Glassware Drying Stand",
+      "alt": "Editorial gouache illustration of a freestanding walnut drying stand with a round base, a central post and eight empty upward-angled wooden pegs.",
+      "path": "images/articles/spot/lib-gear-glassware-drying-stand.png",
+      "tags": [
+        "gear",
+        "glassware",
+        "drying",
+        "stand"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
