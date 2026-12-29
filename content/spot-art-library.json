@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 1258,
+  "count": 1274,
   "categories": {
-    "socal-culture": 157,
-    "grow-cultivation": 157,
-    "policy-law": 157,
-    "science-lab": 157,
-    "business-retail": 158,
-    "munchies-food": 157,
-    "pop-culture-gaming": 158,
-    "gear-accessories": 157
+    "socal-culture": 159,
+    "grow-cultivation": 159,
+    "policy-law": 159,
+    "science-lab": 159,
+    "business-retail": 160,
+    "munchies-food": 159,
+    "pop-culture-gaming": 160,
+    "gear-accessories": 159
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -19459,6 +19459,242 @@
         "business",
         "barber",
         "pole"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-rattlesnake",
+      "slug": "rattlesnake",
+      "category": "socal-culture",
+      "title": "Desert Rattlesnake",
+      "alt": "Editorial gouache illustration of a realistic coiled desert rattlesnake with tan and brown diamond markings, its head raised and its segmented rattle lifted, on a small sandstone rock.",
+      "path": "images/articles/spot/lib-socal-rattlesnake.png",
+      "tags": [
+        "socal",
+        "coiled",
+        "rattlesnake"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-public-telephone-booth",
+      "slug": "public-telephone-booth",
+      "category": "policy-law",
+      "title": "Public Telephone Booth",
+      "alt": "Editorial gouache illustration of a vintage public telephone kiosk with a forest-green metal frame, dark amber glass panels, a curved roof and an open doorway revealing an interior telephone.",
+      "path": "images/articles/spot/lib-policy-public-telephone-booth.png",
+      "tags": [
+        "policy",
+        "public",
+        "telephone",
+        "booth"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-scarecrow",
+      "slug": "scarecrow",
+      "category": "grow-cultivation",
+      "title": "Farm Scarecrow",
+      "alt": "Editorial gouache illustration of a weathered adult farm scarecrow with a burlap head without a face, a floppy brown hat, an olive shirt and patched brown trousers stuffed with straw, mounted on wooden posts.",
+      "path": "images/articles/spot/lib-grow-scarecrow.png",
+      "tags": [
+        "grow",
+        "scarecrow"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-eclair",
+      "slug": "eclair",
+      "category": "munchies-food",
+      "title": "Chocolate Eclairs",
+      "alt": "Editorial gouache illustration of two long golden eclairs topped with glossy dark chocolate icing, one cut to show pale custard filling, arranged together on a small brown plate.",
+      "path": "images/articles/spot/lib-munchies-eclair.png",
+      "tags": [
+        "munchies",
+        "eclair"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-porch-swing",
+      "slug": "porch-swing",
+      "category": "gear-accessories",
+      "title": "Wooden Porch Swing",
+      "alt": "Editorial gouache illustration of a wooden porch swing with a slatted walnut seat and back, olive cushions, and four chains suspended from a freestanding timber A-frame.",
+      "path": "images/articles/spot/lib-gear-porch-swing.png",
+      "tags": [
+        "gear",
+        "porch",
+        "swing"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-hurdy-gurdy",
+      "slug": "hurdy-gurdy",
+      "category": "pop-culture-gaming",
+      "title": "Hurdy Gurdy",
+      "alt": "Editorial gouache illustration of a traditional hurdy-gurdy with a curved walnut stringed body, a row of wooden side keys and a brass hand crank at the lower end.",
+      "path": "images/articles/spot/lib-pop-hurdy-gurdy.png",
+      "tags": [
+        "pop",
+        "hurdy",
+        "gurdy"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-volcano-model",
+      "slug": "volcano-model",
+      "category": "science-lab",
+      "title": "Volcano Cross-Section Model",
+      "alt": "Editorial gouache illustration of a geological model of a volcano cut vertically to reveal a dark brown cone, a central conduit and an orange magma chamber below layered earth.",
+      "path": "images/articles/spot/lib-science-volcano-model.png",
+      "tags": [
+        "science",
+        "volcano",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-deli-slicer",
+      "slug": "deli-slicer",
+      "category": "business-retail",
+      "title": "Deli Meat Slicer",
+      "alt": "Editorial gouache illustration of a vintage deli meat slicer with a glossy dark green body, a large circular steel blade, a sliding food carriage and a black adjustment knob.",
+      "path": "images/articles/spot/lib-business-deli-slicer.png",
+      "tags": [
+        "business",
+        "deli",
+        "slicer"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-barrel-cactus",
+      "slug": "barrel-cactus",
+      "category": "socal-culture",
+      "title": "Barrel Cactus",
+      "alt": "Editorial gouache illustration of a large round ribbed barrel cactus in deep olive green, covered with golden spines and a small crown of ochre flowers.",
+      "path": "images/articles/spot/lib-socal-barrel-cactus.png",
+      "tags": [
+        "socal",
+        "barrel",
+        "cactus"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-city-tram",
+      "slug": "city-tram",
+      "category": "policy-law",
+      "title": "Municipal Streetcar",
+      "alt": "Editorial gouache illustration of a vintage municipal streetcar with a deep olive body, mustard upper panels, a row of rectangular windows, a roof trolley pole and a short section of rails beneath its wheels.",
+      "path": "images/articles/spot/lib-policy-city-tram.png",
+      "tags": [
+        "policy",
+        "city",
+        "tram"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-wooden-plow",
+      "slug": "wooden-plow",
+      "category": "grow-cultivation",
+      "title": "Wooden Farm Plow",
+      "alt": "Editorial gouache illustration of an antique wooden farm plow with two long curved wooden handles, a sturdy timber beam and a dark iron curved plowshare blade.",
+      "path": "images/articles/spot/lib-grow-wooden-plow.png",
+      "tags": [
+        "grow",
+        "wooden",
+        "plow"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-paella",
+      "slug": "paella",
+      "category": "munchies-food",
+      "title": "Seafood Paella",
+      "alt": "Editorial gouache illustration of a wide shallow black paella pan with two handles, filled with golden saffron rice, whole cooked shrimp, dark mussel shells and green peas.",
+      "path": "images/articles/spot/lib-munchies-paella.png",
+      "tags": [
+        "munchies",
+        "paella"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-aquarium",
+      "slug": "aquarium",
+      "category": "gear-accessories",
+      "title": "Home Aquarium",
+      "alt": "Editorial gouache illustration of a rectangular home aquarium with a dark walnut cabinet, containing dark teal water, green aquatic plants, brown stones and several small orange fish.",
+      "path": "images/articles/spot/lib-gear-aquarium.png",
+      "tags": [
+        "gear",
+        "aquarium"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-double-bass",
+      "slug": "double-bass",
+      "category": "pop-culture-gaming",
+      "title": "Double Bass",
+      "alt": "Editorial gouache illustration of a tall upright double bass with a deep chestnut wooden body, curved shoulders, four strings and a metal end pin.",
+      "path": "images/articles/spot/lib-pop-double-bass.png",
+      "tags": [
+        "pop",
+        "double",
+        "bass"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-seismograph",
+      "slug": "seismograph",
+      "category": "science-lab",
+      "title": "Seismograph",
+      "alt": "Editorial gouache illustration of a vintage seismograph with a horizontal rotating drum wrapped in tan paper, a long brass recording arm with a needle, and a dark green metal base.",
+      "path": "images/articles/spot/lib-science-seismograph.png",
+      "tags": [
+        "science",
+        "seismograph"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-espresso-machine",
+      "slug": "espresso-machine",
+      "category": "business-retail",
+      "title": "Espresso Machine",
+      "alt": "Editorial gouache illustration of a commercial espresso machine with a dark copper and brass body, two projecting portafilter handles with black grips, side steam wands and a drip tray.",
+      "path": "images/articles/spot/lib-business-espresso-machine.png",
+      "tags": [
+        "business",
+        "espresso",
+        "machine"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
