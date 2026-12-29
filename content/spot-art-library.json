@@ -2,16 +2,16 @@
   "version": 1,
   "updatedAt": "2026-12-29",
   "targetCount": 2048,
-  "count": 788,
+  "count": 804,
   "categories": {
-    "socal-culture": 98,
-    "grow-cultivation": 99,
-    "policy-law": 99,
-    "science-lab": 99,
-    "business-retail": 98,
-    "munchies-food": 98,
-    "pop-culture-gaming": 99,
-    "gear-accessories": 98
+    "socal-culture": 101,
+    "grow-cultivation": 100,
+    "policy-law": 101,
+    "science-lab": 101,
+    "business-retail": 100,
+    "munchies-food": 100,
+    "pop-culture-gaming": 101,
+    "gear-accessories": 100
   },
   "notes": "Transparent-PNG editorial spot illustration rotation library for The Stoner Post (Style #1 inArticleArt). Update lastUsed (YYYY-MM-DD) when assigning an illustration so daily editions never repeat the same graphic.",
   "items": [
@@ -12254,6 +12254,260 @@
         "gear",
         "herb",
         "mill"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-midcentury-lamp",
+      "slug": "midcentury-lamp",
+      "category": "socal-culture",
+      "title": "Mid-Century Table Lamp",
+      "alt": "Editorial gouache illustration of a mid-century modern table lamp.",
+      "path": "images/articles/spot/lib-socal-midcentury-lamp.png",
+      "tags": [
+        "socal",
+        "mid",
+        "century",
+        "table",
+        "lamp"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-grow-loppers",
+      "slug": "loppers",
+      "category": "grow-cultivation",
+      "title": "Long-Handled Loppers",
+      "alt": "Editorial gouache illustration of a pair of long-handled loppers.",
+      "path": "images/articles/spot/lib-grow-loppers.png",
+      "tags": [
+        "grow",
+        "long",
+        "handled",
+        "loppers"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-desk-globe",
+      "slug": "desk-globe",
+      "category": "policy-law",
+      "title": "Desk Globe",
+      "alt": "Editorial gouache illustration of a vintage desk globe on a brass meridian and wooden base, with no labels.",
+      "path": "images/articles/spot/lib-policy-desk-globe.png",
+      "tags": [
+        "policy",
+        "desk",
+        "globe"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-brain-model",
+      "slug": "brain-model",
+      "category": "science-lab",
+      "title": "Brain Model",
+      "alt": "Editorial gouache illustration of an anatomical brain model.",
+      "path": "images/articles/spot/lib-science-brain-model.png",
+      "tags": [
+        "science",
+        "brain",
+        "model"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-conference-room-projector",
+      "slug": "conference-room-projector",
+      "category": "business-retail",
+      "title": "Conference Room Projector",
+      "alt": "Editorial gouache illustration of a compact tabletop conference projector.",
+      "path": "images/articles/spot/lib-business-conference-room-projector.png",
+      "tags": [
+        "business",
+        "conference",
+        "room",
+        "projector"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-nigiri",
+      "slug": "nigiri",
+      "category": "munchies-food",
+      "title": "Nigiri",
+      "alt": "Editorial gouache illustration of nigiri sushi.",
+      "path": "images/articles/spot/lib-munchies-nigiri.png",
+      "tags": [
+        "munchies",
+        "nigiri"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-claw-machine-pop",
+      "slug": "claw-machine-pop",
+      "category": "pop-culture-gaming",
+      "title": "Prize Claw Machine",
+      "alt": "Editorial gouache illustration of a prize claw machine.",
+      "path": "images/articles/spot/lib-pop-claw-machine-pop.png",
+      "tags": [
+        "pop",
+        "prize",
+        "claw",
+        "machine"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-walnut-lounge-side-table",
+      "slug": "walnut-lounge-side-table",
+      "category": "gear-accessories",
+      "title": "Walnut Lounge Side Table",
+      "alt": "Editorial gouache illustration of a low oval walnut lounge side table with tapered legs and an open lower shelf.",
+      "path": "images/articles/spot/lib-gear-walnut-lounge-side-table.png",
+      "tags": [
+        "gear",
+        "walnut",
+        "lounge",
+        "side",
+        "table"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-butterfly-chair",
+      "slug": "butterfly-chair",
+      "category": "socal-culture",
+      "title": "Leather Butterfly Chair",
+      "alt": "Editorial gouache illustration of a leather butterfly sling chair.",
+      "path": "images/articles/spot/lib-socal-butterfly-chair.png",
+      "tags": [
+        "socal",
+        "leather",
+        "butterfly",
+        "chair"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-policy-brass-armillary-sphere",
+      "slug": "brass-armillary-sphere",
+      "category": "policy-law",
+      "title": "Brass Armillary Sphere",
+      "alt": "Editorial gouache illustration of a brass armillary sphere on a turned wooden base.",
+      "path": "images/articles/spot/lib-policy-brass-armillary-sphere.png",
+      "tags": [
+        "policy",
+        "brass",
+        "armillary",
+        "sphere"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-science-glass-bell-jar-with-fern",
+      "slug": "glass-bell-jar-with-fern",
+      "category": "science-lab",
+      "title": "Glass Bell Jar with Fern",
+      "alt": "Editorial gouache illustration of a glass bell jar covering a small fern on a wooden base.",
+      "path": "images/articles/spot/lib-science-glass-bell-jar-with-fern.png",
+      "tags": [
+        "science",
+        "glass",
+        "bell",
+        "jar",
+        "fern"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-business-office-chair",
+      "slug": "office-chair",
+      "category": "business-retail",
+      "title": "Office Chair",
+      "alt": "Editorial gouache illustration of an office chair.",
+      "path": "images/articles/spot/lib-business-office-chair.png",
+      "tags": [
+        "business",
+        "office",
+        "chair"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-munchies-poke-bowl",
+      "slug": "poke-bowl",
+      "category": "munchies-food",
+      "title": "Poke Bowl",
+      "alt": "Editorial gouache illustration of a poke bowl.",
+      "path": "images/articles/spot/lib-munchies-poke-bowl.png",
+      "tags": [
+        "munchies",
+        "poke",
+        "bowl"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-pop-racing-wheel",
+      "slug": "racing-wheel",
+      "category": "pop-culture-gaming",
+      "title": "Racing Wheel Controller",
+      "alt": "Editorial gouache illustration of a racing wheel controller, no logos.",
+      "path": "images/articles/spot/lib-pop-racing-wheel.png",
+      "tags": [
+        "pop",
+        "racing",
+        "wheel",
+        "controller"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-gear-multi-drawer-herb-chest",
+      "slug": "multi-drawer-herb-chest",
+      "category": "gear-accessories",
+      "title": "Multi-Drawer Herb Chest",
+      "alt": "Editorial gouache illustration of a small freestanding dark wooden herb storage chest with nine closed drawers and round brass knobs.",
+      "path": "images/articles/spot/lib-gear-multi-drawer-herb-chest.png",
+      "tags": [
+        "gear",
+        "multi",
+        "drawer",
+        "herb",
+        "chest"
+      ],
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "lastUsed": null
+    },
+    {
+      "id": "lib-socal-adobe-fireplace",
+      "slug": "adobe-fireplace",
+      "category": "socal-culture",
+      "title": "Adobe Fireplace",
+      "alt": "Editorial gouache illustration of a freestanding Southwestern adobe fireplace.",
+      "path": "images/articles/spot/lib-socal-adobe-fireplace.png",
+      "tags": [
+        "socal",
+        "adobe",
+        "corner",
+        "fireplace"
       ],
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "lastUsed": null
