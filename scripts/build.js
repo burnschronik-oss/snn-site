@@ -3918,7 +3918,7 @@ function renderGlassHub(groups, prefix) {
   }).join("\n");
   return '<main id="top" class="wrap wb glass-hub">' + renderBreadcrumbs(GLASS_TRAIL, prefix)
     + '<header class="glass-intro"><p class="glass-kicker">The Stoner Post™ · Adults 21+</p><h1>Glass <em>&amp;</em> gear</h1>'
-    + '<p class="dek">Sean tries each piece of gear before he reviews it. Some of it we buy, some of it brands send us, and every review says which.</p></header>'
+    + '<p class="dek">We try each piece of gear before we review it. Some of it we buy, some of it brands send us, and every review says which.</p></header>'
     + body
     + '<p class="glass-all"><a href="' + esc((prefix || "") + "reviews/") + '">See all Weekly Burn reviews →</a></p></main>';
 }
