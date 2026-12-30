@@ -2692,7 +2692,7 @@ function renderHeroSlider(stories, lead, prefix, reviews = []) {
   const slides = ordered.map((story, index) => heroStorySlide(story, prefix, { eager: index === 0 }));
   // Sean, Dec. 25, 2026: put The Weekly Burn on the homepage slider when Saturday's reviews are out.
   const burnSlides = (reviews || [])
-    .filter((review) => review.date === "2026-12-26" && review.publish !== false)
+    .filter((review) => review.date === "2026-12-30" && review.publish !== false)
     .sort((a, b) => String(a.slug).localeCompare(String(b.slug)))
     .map((review) => heroReviewSlide(review, prefix));
   if (burnSlides.length) {
@@ -3120,7 +3120,7 @@ function renderFrontRails(ctx) {
     const cards = burn.map((review) => {
       const href = esc((prefix || "") + String(review.path || reviewPath(review)).replace(/^\//, ""));
       const r = review.rating;
-      const score = r && r.overall !== null && r.overall !== undefined && r.overall !== "" ? `<span class="fc-score"><b>${esc(String(r.overall))}</b>/5</span>` : "";
+      const score = r && r.overall !== null && r.overall !== undefined && r.overall !== "" ? `<span class="fc-score"><b>${esc(Number(r.overall).toFixed(2))}</b>/5</span>` : "";
       const img = review.image ? renderThumb(review.image, prefix).replace('class="river-thumb"', 'class="fc-img"') : "";
       const who = String(review.byline || "Sean").replace(/,\s*Publisher.*$/, "");
       return `<a class="front-card" href="${href}"><span class="fc-ph">${img}${score}</span><span class="cat life">${esc(review.column || "The Weekly Burn")}</span><strong>${inline(review.title)}</strong><span class="fc-dek">${inline(review.dek)}</span><span class="when">By ${esc(who)} · <time datetime="${esc(review.date)}">${esc(formatLong(review.date))}</time></span></a>`;
