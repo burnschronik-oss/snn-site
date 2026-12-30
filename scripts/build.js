@@ -132,7 +132,8 @@ const ILLUSTRATION_CAPTION = "Illustration by The Stoner Post.";
 // Article hero and social image. Hero is 1600x900 (WebP or JPG), og is 1200x630 (JPG). Each stays under 300KB.
 function validateArticleImage(image, where) {
   if (!image || typeof image !== "object" || Array.isArray(image)) fail(`${where} must be an object`);
-  only(image, ["image", "og", "alt", "caption", "credit", "width", "height", "slider"], where);
+  only(image, ["image", "og", "alt", "caption", "credit", "width", "height", "slider", "mobile"], where);
+  if (image.mobile !== undefined) validateSliderImage(image.mobile, where + ".mobile");
   for (const key of ["image", "og"]) {
     const rel = str(image, key, where);
     if (!ARTICLE_IMAGE_RE.test(rel)) fail(`${where}.${key} must look like images/articles/name-hero.webp or images/articles/name-og.jpg`);
@@ -464,7 +465,7 @@ function renderS1Opener({ crumbs, kicker, headline, accent, image, prefix }) {
   const pic = image ? sliderImageOf(image) : null;
   const h = renderS1Headline(headline, accent);
   const fig = pic
-    ? `<figure class="hero s1-hero"><img class="s1-hero-img" src="${esc((prefix || "") + pic.image)}" alt="${esc(pic.alt)}" width="${pic.width}" height="${pic.height}" fetchpriority="high" decoding="async"></figure>`
+    ? (image.mobile ? `<figure class="hero s1-hero"><picture class="s1-hero-art-directed"><source media="(max-width: 599px)" srcset="${esc((prefix || "") + image.mobile.image)}"><img data-mobile-src="${esc((prefix || "") + image.mobile.image)}" class="s1-hero-img" src="${esc((prefix || "") + pic.image)}" alt="${esc(pic.alt)}" width="${pic.width}" height="${pic.height}" fetchpriority="high" decoding="async"></picture></figure>` : `<figure class="hero s1-hero"><img class="s1-hero-img" src="${esc((prefix || "") + pic.image)}" alt="${esc(pic.alt)}" width="${pic.width}" height="${pic.height}" fetchpriority="high" decoding="async"></figure>`)
     : "";
   return `<header class="s1-open${pic ? "" : " no-img"}">${fig}<div class="s1-top s1-in">${crumbs}<span class="s1-age" aria-label="For adults 21 and older">21+</span></div><div class="s1-ot s1-in"><p class="s1-kicker">${esc(kicker)}</p><h1 class="s1-h1 t-${h.tier}">${h.html}</h1></div></header>`;
 }

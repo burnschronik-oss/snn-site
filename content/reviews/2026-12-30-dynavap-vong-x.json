@@ -31,6 +31,12 @@
       "caption": "Photo: The Stoner Post (studio-edited from our own photo; real product, background replaced)",
       "width": 1780,
       "height": 900
+    },
+    "mobile": {
+      "image": "images/articles/photos/dynavap-vong-x-mobile-hero.webp",
+      "alt": "The DynaVap VonG X resting in its open metal case, with the quick start guide inside the lid, on dark studio slate.",
+      "width": 780,
+      "height": 1240
     }
   },
   "rating": {
@@ -141,28 +147,36 @@
   ],
   "inArticleArt": [
     {
-      "src": "images/articles/spot/lib-gear-dry-herb-vaporizer.png",
-      "alt": "Editorial gouache illustration of a pocket-sized anodized aluminum dry-herb vaporizer.",
+      "src": "images/articles/spot/dynavap-vong-x-spot-device.png",
+      "alt": "The full DynaVap VonG X, with its metal cap, adapter, textured body and mouthpiece.",
       "side": "right",
       "shape": "auto",
       "afterParagraph": 2,
-      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+      "credit": "Photo: The Stoner Post (cutout from our own photo; background removed)"
     },
     {
-      "src": "images/articles/spot/lib-gear-handheld-torch.png",
-      "alt": "Editorial gouache illustration of a sleek matte-black and brass tabletop butane torch.",
+      "src": "images/articles/spot/dynavap-vong-x-spot-packaging.png",
+      "alt": "The front of the DynaVap VonG X retail box.",
       "side": "left",
       "shape": "auto",
-      "afterParagraph": 15,
-      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+      "afterParagraph": 4,
+      "credit": "Photo: The Stoner Post (cutout from our own photo; background removed)"
     },
     {
-      "src": "images/articles/spot/lib-gear-hardshell-travel-case.png",
-      "alt": "Editorial gouache illustration of a rugged olive-drab hardshell protective gear case with latches.",
+      "src": "images/articles/spot/dynavap-vong-x-spot-closed-case.png",
+      "alt": "The closed brushed-metal DynaVap carrying case with its engraved logo.",
       "side": "right",
       "shape": "auto",
-      "afterParagraph": 19,
-      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+      "afterParagraph": 7,
+      "credit": "Photo: The Stoner Post (cutout from our own photo; background removed)"
+    },
+    {
+      "src": "images/articles/spot/dynavap-vong-x-spot-tip.png",
+      "alt": "Close-up of the DynaVap VonG X stainless steel threaded tip and adapter.",
+      "side": "left",
+      "shape": "auto",
+      "afterParagraph": 10,
+      "credit": "Photo: The Stoner Post (cutout from our own photo; background removed)"
     }
   ],
   "pullQuote": {

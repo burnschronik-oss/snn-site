@@ -139,7 +139,16 @@ async function run(distDir, rootDir) {
       const abs = sourceOf(file, src);
       const plan = await planFor(abs);
       if (!plan) continue;
-      edits.push({ start: m.index, end: m.index + tag.length, tag, src, plan, sizes: sizesFor(tag, html, m.index) });
+      let start = m.index, end = m.index + tag.length;
+        if (attr(tag, "data-mobile-src")) {
+          const before = html.lastIndexOf('<picture class="s1-hero-art-directed">', m.index);
+          const after = "</picture>";
+          if (before >= 0 && html.slice(end, end + after.length) === after) {
+            start = before;
+            end += after.length;
+          }
+        }
+        edits.push({ start, end, tag, src, plan, sizes: sizesFor(tag, html, m.index) });
     }
     if (edits.length) rewrites.push({ file, html, edits });
   }
@@ -203,7 +212,10 @@ async function run(distDir, rootDir) {
         img = img.replace(/\swidth="[^"]*"/, "").replace(/\sheight="[^"]*"/, "");
         img = img.replace(/<img/, `<img width="${e.plan.w}" height="${e.plan.h}"`);
       }
-      const picture = `<picture><source type="image/avif" srcset="${set(v.avif)}" sizes="${e.sizes}"><source type="image/webp" srcset="${webpSet}" sizes="${e.sizes}">${img}</picture>`;
+      const mobileSrc = attr(e.tag, "data-mobile-src");
+      img = img.replace(/\sdata-mobile-src="[^"]*"/, "");
+      const mobileSource = mobileSrc ? '<source media="(max-width: 599px)" srcset="' + mobileSrc + '">' : "";
+      const picture = `<picture${mobileSrc ? ' class="s1-hero-art-directed"' : ''}>${mobileSource}<source type="image/avif" srcset="${set(v.avif)}" sizes="${e.sizes}"><source type="image/webp" srcset="${webpSet}" sizes="${e.sizes}">${img}</picture>`;
       out += html.slice(pos, e.start) + picture;
       pos = e.end;
       stats.images++;

@@ -2295,3 +2295,13 @@ html[data-theme="light"] .giveaway-closed .giveaway-status{border-left-color:#5a
 @media (max-width:899px){
  .gear-hub .wb-hero::after{background:linear-gradient(90deg,rgba(13,13,18,.88) 0%,rgba(13,13,18,.76) 48%,rgba(13,13,18,.25) 78%,rgba(13,13,18,.15) 100%),linear-gradient(180deg,rgba(13,13,18,.1) 0%,rgba(13,13,18,.35) 75%,#0d0d12 100%)}
 }
+
+/* Article-specific mobile hero */
+.s1-open .s1-hero picture.s1-hero-art-directed{display:block;width:100%;height:100%}
+@media (max-width:599px){
+ .s1-open .s1-hero picture.s1-hero-art-directed img.s1-hero-img{object-position:50% 0;object-fit:cover}
+}
+@media (max-width:599px){
+ .s1-open:has(> .s1-hero > picture.s1-hero-art-directed){min-height:max(min(78svh,620px),calc(100vw * .88 + 210px));background:#15161b}
+ .s1-open .s1-hero picture.s1-hero-art-directed img.s1-hero-img{width:100%;height:auto;aspect-ratio:780/1240;background:transparent}
+}
