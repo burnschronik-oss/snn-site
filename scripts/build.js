@@ -2182,6 +2182,7 @@ function renderNav(prefix, { showArchive, currentPath }) {
     ["", "Home"], // Dec. 25, 2026 (Sean): the homepage menu item is "Home", not "Front".
     // Dec. 25, 2026 (Sean): Reviews sits right after Front.
     ["reviews/", "Reviews"],
+    ["gear/", "Gear Guide"],
     ["news/", "News"],
     // Dec. 17, 2026: the Around the World feature sits right after News, since it is half policy explainer.
     ...(WORLD ? [["around-the-world/", "World"]] : []),
@@ -3407,7 +3408,7 @@ ${main}
 ${renderHouseAd("footer", prefix)}
 <footer>
   <div class="wrap">
-    ${partial("footer-cols.html").replace("{{LOGO_DARK}}", logoDark).replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{CONTACT_LINK}}", esc((prefix || "") + "contact/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/")).replaceAll("{{ADVERTISE_LINK}}", esc((prefix || "") + "advertise/")).replaceAll("{{GIVEAWAY_LINK}}", esc((prefix || "") + "giveaway/")).replaceAll("{{POLICY_LINK}}", esc((prefix || "") + "editorial-policy/")).replaceAll("{{CULTURE_LINK}}", esc((prefix || "") + "culture/")).replaceAll("{{REVIEWS_LINK}}", esc((prefix || "") + "reviews/")).replaceAll("{{GLASS_LINK}}", esc((prefix || "") + "glass/")).replaceAll("{{REVIEWS_SUBMIT_LINK}}", esc((prefix || "") + "reviews/#submit"))}
+    ${partial("footer-cols.html").replace("{{LOGO_DARK}}", logoDark).replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{CONTACT_LINK}}", esc((prefix || "") + "contact/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/")).replaceAll("{{ADVERTISE_LINK}}", esc((prefix || "") + "advertise/")).replaceAll("{{GIVEAWAY_LINK}}", esc((prefix || "") + "giveaway/")).replaceAll("{{POLICY_LINK}}", esc((prefix || "") + "editorial-policy/")).replaceAll("{{CULTURE_LINK}}", esc((prefix || "") + "culture/")).replaceAll("{{REVIEWS_LINK}}", esc((prefix || "") + "reviews/")).replaceAll("{{GLASS_LINK}}", esc((prefix || "") + "glass/")).replaceAll("{{GEAR_LINK}}", esc((prefix || "") + "gear/")).replaceAll("{{REVIEWS_SUBMIT_LINK}}", esc((prefix || "") + "reviews/#submit"))}
     ${renderSignup(prefix, "footer")}
     <p class="fine">${esc(fine)}</p>
   </div>
@@ -3768,6 +3769,7 @@ const SECTION_SUBPAGE_ASSETS = [
   { slug: "photos", dir: "photos" },
   { slug: "deals", dir: "deals" },
   { slug: "munchies", dir: "munchies" },
+  { slug: "gear", dir: "gear" },
   { slug: "about", dir: "about" },
   { slug: "archive", dir: "archive" },
 ];
@@ -3853,7 +3855,10 @@ const GLASS_TERMS = /\b(?:bongs?|pipes?|dab\s*rigs?|e-?rigs?|rigs?|grinders?|vap
 const GLASS_POLICY_NEWS = new Set(["fed", "state", "court", "courts", "legalization"]);
 const GLASS_TITLE = "Glass, Bongs and Vapes: Reviews · The Stoner Post";
 const GLASS_DESCRIPTION = "Hands-on reviews of bongs, pipes, dab rigs, vaporizers and accessories, plus related gear guides from The Stoner Post. Adults 21+.";
-const GLASS_TRAIL = [{ name: "Front", path: "/" }, { name: "Glass & gear", path: "/glass/" }];
+const GEAR_TRAIL = [{ name: "Home", path: "/" }, { name: "Gear Guide", path: "/gear/" }];
+const GLASS_TRAIL = [{ name: "Front", path: "/" }, { name: "Gear Guide", path: "/gear/" }, { name: "Glass & gear", path: "/glass/" }];
+const GEAR_TITLE = "Gear Guide: Vapes, Glass and Accessories · The Stoner Post";
+const GEAR_DESCRIPTION = "Our hands-on reviews of vaporizers, bongs, glass, grinders and accessories, plus practical gear guides from The Stoner Post. Adults 21+.";
 
 function isGlassReview(review) {
   const product = (review && review.product) || {};
@@ -3943,6 +3948,121 @@ function glassHubLd(groups) {
       })),
     },
   }) + breadcrumbLd(GLASS_TRAIL, "/glass/");
+}
+
+// Gear Guide covers everything in the Glass & gear sub-hub, plus other pieces tagged as gear.
+function isGearTagged(item) {
+  return Array.isArray(item && item.tags) && item.tags.some((tag) => /^(gear|accessories|gear guide|grow gear)$/i.test(String(tag)));
+}
+
+function gearHubItems({ reviews = [], culture = [], grow = [], stories = [] }) {
+  const groups = glassHubItems({ reviews, culture, grow, stories });
+  const seen = new Set(Object.values(groups).flat().map((item) => item.path));
+  const add = (group, item, isStory = false) => {
+    const p = item.path || (isStory ? storyPath(item) : "");
+    if (!p || seen.has(p) || !isGearTagged(item)) return;
+    if (isStory && (ownPieceFor(item) || GLASS_POLICY_NEWS.has(item.categoryClass))) return;
+    seen.add(p);
+    groups[group].push({ ...item, path: p, title: plain(item.title || item.headline), dek: plain(item.dek || "") });
+  };
+  for (const review of reviews) add("reviews", review);
+  for (const article of [...culture, ...grow]) add("articles", article);
+  for (const story of stories) add("articles", story, true);
+  for (const list of Object.values(groups)) list.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  return groups;
+}
+
+function renderGearHub(groups, prefix) {
+  const p = prefix || "";
+  const hrefOf = (item) => esc(p + (item.path.startsWith("/") ? item.path.slice(1) : item.path));
+  const all = [...groups.reviews, ...groups.howtos, ...groups.articles];
+  const featured = groups.reviews.find((item) => item.slug === "dynavap-vong-x") || all[0];
+  const metaOf = (item, review) => {
+    const who = review ? (item.reader_review ? "Reader review" : "Sean") : plain(item.byline || "The Stoner Post");
+    return esc(who) + ' · <time datetime="' + esc(item.date) + '">' + esc(formatLong(item.date)) + "</time>";
+  };
+  const hero = '<div class="wrap gear-crumbs">' + renderBreadcrumbs(GEAR_TRAIL, prefix) + "</div>"
+    + renderSectionHero({
+      slug: "gear", prefix, kicker: "Hands-On Gear",
+      kickerSub: "Vapes, glass & accessories · Adults 21+",
+      titleHtml: "Gear <em>Guide</em>",
+      subtitle: "Our hands-on reviews of the vaporizers, glass and accessories we use.",
+      sharePath: "/gear/", shareTitle: "The Stoner Post Gear Guide",
+    });
+  const disc = renderSectionDisclosure({
+    label: "Bought or gifted gear? Each review tells you.",
+    bodyHtml: "<p>We try each piece of gear before we review it. Some of it we buy, some of it brands send us, and every review says which. Our reviews are independent. We don't sell cannabis, and this is not medical advice. Adults 21+ only.</p>",
+  });
+  const subhub = '<aside class="wrap gear-subhub-wrap" aria-label="Glass and bongs"><a class="gear-subhub" href="' + esc(p + "glass/") + '">'
+    + '<span><span class="gear-subhub-kicker">Browse the sub-hub</span><strong>Glass &amp; bongs</strong>'
+    + '<span class="gear-subhub-dek">Our glass reviews and guides to how bongs work and how to clean them.</span></span>'
+    + '<span class="gear-subhub-arrow" aria-hidden="true">→</span></a></aside>';
+
+  let feature = "";
+  if (featured) {
+    const review = groups.reviews.includes(featured);
+    const n = review ? wbOverall(featured) : null;
+    const href = hrefOf(featured);
+    const badge = n === null ? "" : '<span class="wb-score"><small>Overall</small><b>' + wbScoreText(n) + "<span> / 5</span></b></span>";
+    const kind = review ? ((featured.product && featured.product.name) || "The Weekly Burn") : (featured.category || "Gear guide");
+    feature = '<div class="wrap wb-latest"><div class="wb-sec-label"><h2>Featured gear</h2><i></i></div>'
+      + '<article class="wb-feature' + (n === null ? " no-score" : "") + '"><div class="wb-feature-media"><a href="' + href + '" tabindex="-1" aria-hidden="true">' + secThumb(featured.image, prefix, true) + "</a>" + badge + "</div>"
+      + '<div class="wb-feature-body"><p class="wb-meta"><span class="wb-pill">' + esc(kind) + '</span><span class="gear-meta-when">' + metaOf(featured, review) + "</span></p>"
+      + '<h3><a class="wb-feature-link" href="' + href + '">' + esc(featured.title) + "</a></h3>"
+      + (featured.dek ? '<p class="wb-dek">' + esc(featured.dek) + "</p>" : "")
+      + (n === null ? "" : wbMeter(n))
+      + '<a class="wb-cta" href="' + href + '">' + (review ? "Read the review" : "Read the story") + " →</a></div></article></div>";
+  } else {
+    feature = '<div class="wrap wb-sub-body"><p class="empty-col">Nothing filed in the Gear Guide yet.</p></div>';
+  }
+
+  const archive = [["reviews", "More gear reviews"], ["howtos", "How-tos"], ["articles", "More about gear"]].map(([key, label]) => {
+    const items = groups[key].filter((item) => item !== featured);
+    if (!items.length) return "";
+    const cards = items.map((item) => {
+      const review = key === "reviews";
+      const kind = review ? ((item.product && item.product.name) || "The Weekly Burn") : (item.category || "Lifestyle & Culture");
+      const n = review ? wbOverall(item) : null;
+      const pill = n === null ? "" : '<span class="wb-sp">' + wbScoreText(n) + "<span> / 5</span></span>";
+      return '<a class="wb-card gear-card" role="listitem" href="' + hrefOf(item) + '"><span class="wb-card-thumb">' + secThumb(item.image, prefix, false)
+        + (pill ? '<span class="wb-card-score">' + pill + "</span>" : "") + '</span><span class="wb-card-text"><span class="wb-card-top"><span class="wb-pill">' + esc(kind) + "</span>"
+        + (pill ? '<span class="wb-card-score-m">' + pill + "</span>" : "")
+        + "</span><strong>" + esc(item.title) + '</strong><span class="wb-card-who">' + metaOf(item, review) + "</span></span></a>";
+    }).join("");
+    return '<section class="wrap wb-archive" aria-labelledby="gear-' + key + '"><div class="wb-sec-label"><h2 id="gear-' + key + '">' + label + "</h2><i></i><em>" + items.length + ' filed</em></div><div class="wb-grid" role="list">' + cards + "</div></section>";
+  }).join("");
+
+  return '<main id="top" class="wb gear-hub">' + hero + disc + feature + subhub + archive
+    + '<div class="wrap gear-all"><a href="' + esc(p + "reviews/") + '">See all Weekly Burn reviews →</a></div>'
+    + renderSectionCreditFoot() + "</main>";
+}
+
+function gearHubLd(groups) {
+  const url = ORIGIN + "/gear/";
+  const items = [...groups.reviews, ...groups.howtos, ...groups.articles];
+  return jsonLdScript({
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: GEAR_TITLE,
+    description: GEAR_DESCRIPTION,
+    url,
+    hasPart: { "@type": "CollectionPage", name: "Glass & bongs", url: ORIGIN + "/glass/" },
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: items.length,
+      itemListElement: items.map((item, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        url: ORIGIN + item.path,
+        name: item.title,
+      })),
+    },
+  }) + breadcrumbLd(GEAR_TRAIL, "/gear/");
+}
+
+function gearHubLinks(prefix, glass, glassLabel) {
+  return '<p class="glass-hub-link gear-hub-links"><a href="' + esc((prefix || "") + "gear/") + '">See the Gear Guide →</a>'
+    + (glass ? '<a href="' + esc((prefix || "") + "glass/") + '">' + esc(glassLabel) + ' →</a>' : "") + "</p>";
 }
 
 function renderReviewsIndex(reviews, prefix) {
@@ -4093,7 +4213,7 @@ function renderReviewArticle(review, prefix) {
     </div>
     ${renderS1ArtCredits(review)}
     ${sources}
-    ${isGlassReview(review) ? glassHubLink(prefix) : ""}
+    ${isGlassReview(review) || isGearTagged(review) ? gearHubLinks(prefix, isGlassReview(review), "More glass reviews") : ""}
     ${shareLink(prefix, review.path, review.title)}
     ${renderArticleCta(prefix)}
     ${renderKeepReading(review.path, prefix)}
@@ -4225,7 +4345,7 @@ function renderArticle(article, prefix) {
     ${paragraphs}
     </div>
     ${renderS1ArtCredits(article)}
-    ${glassArticleSection(article) ? glassHubLink(prefix, "See glass and gear reviews") : ""}
+    ${glassArticleSection(article) || (isGearTagged(article) && !GLASS_POLICY_NEWS.has(article.categoryClass)) ? gearHubLinks(prefix, Boolean(glassArticleSection(article)), "See glass and gear reviews") : ""}
     <p class="tags">${tags}</p>
     <h3>Sources</h3>
     ${sources}
@@ -5387,6 +5507,7 @@ function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], s
     ["/news/", latest],
     ["/reviews/", reviews[0] ? reviews[0].date : latest],
     ["/glass/", Object.values(glassHubItems({ reviews, culture, grow, stories })).flat().map((item) => item.date).sort().pop() || latest],
+    ["/gear/", Object.values(gearHubItems({ reviews, culture, grow, stories })).flat().map((item) => item.date).sort().pop() || latest],
     ["/pop-culture/", stories.some((story) => story.categoryClass === "pop") ? stories.find((story) => story.categoryClass === "pop").date : latest],
     ["/deals/", latest],
     ["/munchies/", latest],
@@ -5826,6 +5947,8 @@ function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture =
   ));
   const glassGroups = glassHubItems({ reviews, culture, grow, stories });
   writeSection("glass", GLASS_TITLE, GLASS_DESCRIPTION, renderGlassHub(glassGroups, sectionPrefix), glassHubLd(glassGroups));
+  const gearGroups = gearHubItems({ reviews, culture, grow, stories });
+  writeSection("gear", GEAR_TITLE, GEAR_DESCRIPTION, renderGearHub(gearGroups, sectionPrefix), gearHubLd(gearGroups));
   writeSection("reviews", "The Weekly Burn: Cannabis Reviews by The Stoner Post", clip("The Weekly Burn: first-hand cannabis product and strain reviews by Sean Burns, Publisher & Editor. Purchased or legally grown, disclosed every time. Adults 21+."), renderReviewsIndex(reviews, sectionPrefix));
   for (const review of reviews) {
     const rel = review.path.replace(/^\//, "").replace(/\/$/, "");
@@ -6278,6 +6401,10 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
       if (!vibeHtml.includes(needle)) fail(`Local Vibe page is missing: ${needle}`);
     }
     if (/Local Events/.test(vibeHtml) || /Local Events/.test(home)) fail("The public label is Local Vibe, not Local Events");
+    for (const dir of ["glass", "gear"]) {
+      const hub = fs.readFileSync(path.join(outDir, dir, "index.html"), "utf8");
+      if (!hub.includes('rel="canonical" href="' + ORIGIN + "/" + dir + '/"') || !sitemap.includes("<loc>" + ORIGIN + "/" + dir + "/</loc>")) fail("/" + dir + "/ is missing its canonical or sitemap entry");
+    }
     const eventsStub = fs.readFileSync(path.join(outDir, "events", "index.html"), "utf8");
     if (!eventsStub.includes(`rel="canonical" href="${ORIGIN}/local-vibe/"`) || !eventsStub.includes('http-equiv="refresh"') || !eventsStub.includes("../local-vibe/") || !eventsStub.includes("location.replace")) fail("/events/ redirect stub to /local-vibe/ is incomplete");
     if (!sitemap.includes(`${ORIGIN}/local-vibe/`)) fail("sitemap.xml is missing /local-vibe/");
@@ -6717,6 +6844,21 @@ function selfTest(editions, potw, strain, recipe, culture, grow, stories, review
     if (glassArticleSection({ path: "/culture/test/", title: "How to clean a bong", tags: [] }) !== "howtos") fail("self-test: glass how-to classification failed");
     const filled = renderGlassHub({ reviews: [], howtos: [{ path: "/culture/test/", title: "How to clean a bong", dek: "", date: "2026-12-30" }], articles: [] }, "../");
     if (!filled.includes("glass-howtos")) fail("self-test: glass how-to section did not render");
+    const emptyGear = renderGearHub({ reviews: [], howtos: [], articles: [] }, "../");
+    if (emptyGear.includes("gear-howtos") || emptyGear.includes("gear-reviews")) fail("self-test: empty Gear Guide sections must stay hidden");
+    const gearTest = gearHubItems({
+      reviews: [
+        { path: "/reviews/test/flower/", title: "Flower test", date: "2026-12-30", product: { type: "Flower, sativa" } },
+        { path: "/reviews/test/dynavap/", slug: "dynavap-vong-x", title: "DynaVap test", date: "2026-12-30", product: { type: "Dry herb vaporizer" } },
+        { path: "/reviews/test/extra/", slug: "extra", title: "Tagged gear test", date: "2026-12-31", tags: ["gear"] },
+      ],
+      culture: [{ path: "/culture/test/", title: "How to clean a bong", dek: "", date: "2026-12-30", tags: ["gear"] }],
+    });
+    if (gearTest.reviews.length !== 2 || gearTest.howtos.length !== 1 || gearTest.articles.length) fail("self-test: Gear Guide classification failed");
+    const gearHtml = renderGearHub(gearTest, "../");
+    const gearFeature = gearHtml.slice(gearHtml.indexOf('<article class="wb-feature'), gearHtml.indexOf("</article>"));
+    if (!gearFeature.includes("../reviews/test/dynavap/") || !gearHtml.includes('href="../glass/"') || gearHtml.includes('class="wb-badge"')) fail("self-test: Gear Guide spotlight, glass link or seal rule failed");
+    if (!filled.includes('href="../gear/"')) fail("self-test: glass breadcrumb is missing Gear Guide");
   }
   if (WORLD) {
     // Around the World: the real content passes, and an entry with no source or a made-up country code fails.

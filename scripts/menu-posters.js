@@ -22,6 +22,7 @@ const PATH_KEYS = {
   "pop-culture/": "pop-culture",
   "grow/": "grow",
   "reviews/": "reviews",
+  "gear/": "gear",
   "strains/": "strains",
   "recipes/": "recipes",
   "photos/": "photos",
@@ -42,6 +43,7 @@ const SCHEMES = {
   "pop-culture": { bg: NAVY, fg: CREAM, motif: LIME, op: 0.32 },
   grow: { bg: LIME, fg: INK, motif: INK, op: 0.22 },
   reviews: { bg: CREAM, fg: INK, motif: RED, op: 0.42 },
+  gear: { bg: INK, fg: CREAM, motif: LIME, op: 0.4 },
   strains: { bg: NAVY, fg: CREAM, motif: LIME, op: 0.34 },
   recipes: { bg: GOLD, fg: INK, motif: INK, op: 0.26 },
   photos: { bg: RED, fg: CREAM, motif: INK, op: 0.36 },
@@ -346,6 +348,16 @@ function fallbackMotif(main, shade) {
   return g(s);
 }
 
+function gear(main, shade) {
+  return g([
+    '<rect x="22" y="3" width="15" height="7" rx="2" fill="' + main + '"/>',
+    '<path d="M25 10h9v19l17 24q4 8-5 8H14q-9 0-5-8l16-24z" fill="' + main + '"/>',
+    '<path d="M27 23h5v19l-8 12h7l7-10v-21z" fill="' + shade + '"/>',
+    '<path d="M33 37l18-17 5 5-18 17z" fill="' + main + '"/>',
+    '<rect x="16" y="52" width="30" height="3" rx="1.5" fill="' + shade + '" opacity=".7"/>',
+  ]);
+}
+
 function motif(key, scheme) {
   const mo = scheme.motif;
   const bg = scheme.bg;
@@ -361,6 +373,7 @@ function motif(key, scheme) {
   if (key === "pop-culture") return popculture(mo, mo, bg, bg);
   if (key === "grow") return homegrow(mo, sh, bg, mo, mo);
   if (key === "reviews") return reviews(mo, sh);
+  if (key === "gear") return gear(mo, sh);
   if (key === "strains") return strains(mo, sh, bg);
   if (key === "recipes") return recipes(mo, sh, bg);
   if (key === "photos") return photos(mo, sh, bg);
