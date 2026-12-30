@@ -1340,22 +1340,24 @@ function reviewJsonLd(review) {
   const rating = review.rating || {};
   const product = review.product || {};
   if (typeof rating.overall === "number" && product.name) {
+    // Google requires a Product to carry at least one of offers, review or aggregateRating.
+    // Nest the existing review in the Product; no offers or ratings are invented.
     out += jsonLdScript({
       "@context": "https://schema.org",
-      "@type": "Review",
-      name: review.title,
-      url,
-      datePublished: publishedStamp(review.date),
-      author: authorLd(author),
-      publisher: article.publisher,
-      itemReviewed: {
-        "@type": "Product",
-        name: product.name,
-        ...(product.brand ? { brand: { "@type": "Brand", name: product.brand } } : {}),
-        ...(review.image ? { image: `${ORIGIN}/${review.image.image}` } : {}),
+      "@type": "Product",
+      name: product.name,
+      ...(product.brand ? { brand: { "@type": "Brand", name: product.brand } } : {}),
+      ...(review.image ? { image: `${ORIGIN}/${review.image.image}` } : {}),
+      review: {
+        "@type": "Review",
+        name: review.title,
+        url,
+        datePublished: publishedStamp(review.date),
+        author: authorLd(author),
+        publisher: article.publisher,
+        reviewRating: { "@type": "Rating", ratingValue: rating.overall, bestRating: 5, worstRating: 1 },
+        reviewBody: clip(review.dek),
       },
-      reviewRating: { "@type": "Rating", ratingValue: rating.overall, bestRating: 5, worstRating: 1 },
-      reviewBody: clip(review.dek),
     });
   }
   return out + breadcrumbLd(articleTrail("review", review.title), review.path);
