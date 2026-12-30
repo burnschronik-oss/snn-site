@@ -3407,7 +3407,7 @@ ${main}
 ${renderHouseAd("footer", prefix)}
 <footer>
   <div class="wrap">
-    ${partial("footer-cols.html").replace("{{LOGO_DARK}}", logoDark).replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{CONTACT_LINK}}", esc((prefix || "") + "contact/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/")).replaceAll("{{ADVERTISE_LINK}}", esc((prefix || "") + "advertise/")).replaceAll("{{GIVEAWAY_LINK}}", esc((prefix || "") + "giveaway/")).replaceAll("{{POLICY_LINK}}", esc((prefix || "") + "editorial-policy/")).replaceAll("{{CULTURE_LINK}}", esc((prefix || "") + "culture/")).replaceAll("{{REVIEWS_LINK}}", esc((prefix || "") + "reviews/")).replaceAll("{{REVIEWS_SUBMIT_LINK}}", esc((prefix || "") + "reviews/#submit"))}
+    ${partial("footer-cols.html").replace("{{LOGO_DARK}}", logoDark).replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{CONTACT_LINK}}", esc((prefix || "") + "contact/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/")).replaceAll("{{ADVERTISE_LINK}}", esc((prefix || "") + "advertise/")).replaceAll("{{GIVEAWAY_LINK}}", esc((prefix || "") + "giveaway/")).replaceAll("{{POLICY_LINK}}", esc((prefix || "") + "editorial-policy/")).replaceAll("{{CULTURE_LINK}}", esc((prefix || "") + "culture/")).replaceAll("{{REVIEWS_LINK}}", esc((prefix || "") + "reviews/")).replaceAll("{{GLASS_LINK}}", esc((prefix || "") + "glass/")).replaceAll("{{REVIEWS_SUBMIT_LINK}}", esc((prefix || "") + "reviews/#submit"))}
     ${renderSignup(prefix, "footer")}
     <p class="fine">${esc(fine)}</p>
   </div>
@@ -3847,6 +3847,104 @@ function renderSectionFeed({ items, prefix, latestLabel = "Latest story", archiv
   return feature + archive;
 }
 
+// Glass hub (preview): published reviews and articles about glass, devices and smoking accessories.
+// Uses existing titles, product types and tags; flower reviews that only mention a bong stay out.
+const GLASS_TERMS = /\b(?:bongs?|pipes?|dab\s*rigs?|e-?rigs?|rigs?|grinders?|vapori[sz]ers?|percolators?|bubblers?|ash\s*catchers?|downstems?|bangers?|carb\s*caps?|glassware|glass\s+cleaners?|smoking\s+accessories|smoke\s+accessories|vape\s+(?:accessories|batter(?:y|ies))|rolling\s+papers?)\b/i;
+const GLASS_POLICY_NEWS = new Set(["fed", "state", "court", "courts", "legalization"]);
+const GLASS_TITLE = "Glass, Bongs and Vapes: Reviews · The Stoner Post";
+const GLASS_DESCRIPTION = "Hands-on reviews of bongs, pipes, dab rigs, vaporizers and accessories, plus related gear guides from The Stoner Post. Adults 21+.";
+const GLASS_TRAIL = [{ name: "Front", path: "/" }, { name: "Glass & gear", path: "/glass/" }];
+
+function isGlassReview(review) {
+  const product = (review && review.product) || {};
+  return GLASS_TERMS.test(String(product.type || product.name || ""));
+}
+
+function glassArticleSection(article, isStory = false) {
+  if (!article || (isStory && ownPieceFor(article))) return null;
+  const p = article.path || (isStory ? storyPath(article) : "");
+  if (p === "/culture/top-gifts-for-stoners/") return "articles";
+  if (GLASS_POLICY_NEWS.has(article.categoryClass)) return null;
+  const title = plain(article.title || article.headline || "");
+  const tags = Array.isArray(article.tags) ? article.tags : [];
+  if (!GLASS_TERMS.test(title) && !tags.some((tag) => GLASS_TERMS.test(String(tag)))) return null;
+  return /\b(?:how\s+to|how\s+does|how\s+.+\s+works?|explained|vs\.?|versus|cleaning|clean|parts\s+of|types\s+of)\b/i.test(title) ? "howtos" : "articles";
+}
+
+function glassHubItems({ reviews = [], culture = [], grow = [], stories = [] }) {
+  const groups = { reviews: [], howtos: [], articles: [] };
+  const seen = new Set();
+  const add = (group, item, isStory = false) => {
+    const p = item.path || (isStory ? storyPath(item) : "");
+    if (!p || seen.has(p)) return;
+    seen.add(p);
+    groups[group].push({ ...item, path: p, title: plain(item.title || item.headline), dek: plain(item.dek || "") });
+  };
+  for (const review of reviews) if (isGlassReview(review)) add("reviews", review);
+  for (const article of [...culture, ...grow]) {
+    const group = glassArticleSection(article);
+    if (group) add(group, article);
+  }
+  for (const story of stories) {
+    const group = glassArticleSection(story, true);
+    if (group) add(group, story, true);
+  }
+  for (const list of Object.values(groups)) list.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  return groups;
+}
+
+function glassHubLink(prefix, label = "More glass reviews") {
+  return '<p class="glass-hub-link"><a href="' + esc((prefix || "") + "glass/") + '">' + esc(label) + ' →</a></p>';
+}
+
+function renderGlassHub(groups, prefix) {
+  const sections = [
+    ["reviews", "Reviews"],
+    ["howtos", "How-tos"],
+    ["articles", "More about gear"],
+  ];
+  const body = sections.map(([key, label]) => {
+    const items = groups[key];
+    if (!items.length) return "";
+    const cards = items.map((item, index) => {
+      const href = esc((prefix || "") + item.path.replace(/^\//, ""));
+      let thumb = item.image ? renderThumb(item.image, prefix) : renderThumbPlaceholder(prefix);
+      if (key === "reviews" && index === 0) thumb = thumb.replace(' loading="lazy"', ' loading="eager"');
+      const who = key === "reviews" ? (item.reader_review ? "Reader review" : "Sean") : plain(item.byline || "The Stoner Post");
+      const kind = key === "reviews" ? ((item.product && item.product.name) || "The Weekly Burn") : (item.category || "Lifestyle & Culture");
+      return '<a class="wb-card glass-card" href="' + href + '"><span class="wb-card-thumb">' + thumb + '</span><span class="wb-card-text"><span class="wb-card-top"><span class="wb-pill">' + esc(kind) + '</span></span><strong>' + esc(item.title) + '</strong><span class="glass-dek">' + esc(item.dek) + '</span><span class="wb-card-who">' + esc(who) + ' · <time datetime="' + esc(item.date) + '">' + esc(formatLong(item.date)) + '</time></span></span></a>';
+    }).join("\n");
+    return '<section class="glass-section" aria-labelledby="glass-' + key + '"><div class="wb-sec-label"><h2 id="glass-' + key + '">' + label + '</h2><i></i></div><div class="wb-grid">' + cards + '</div></section>';
+  }).join("\n");
+  return '<main id="top" class="wrap wb glass-hub">' + renderBreadcrumbs(GLASS_TRAIL, prefix)
+    + '<header class="glass-intro"><p class="glass-kicker">The Stoner Post™ · Adults 21+</p><h1>Glass <em>&amp;</em> gear</h1>'
+    + '<p class="dek">Sean tries each piece of gear before he reviews it. Some of it we buy, some of it brands send us, and every review says which.</p></header>'
+    + body
+    + '<p class="glass-all"><a href="' + esc((prefix || "") + "reviews/") + '">See all Weekly Burn reviews →</a></p></main>';
+}
+
+function glassHubLd(groups) {
+  const url = ORIGIN + "/glass/";
+  const items = [...groups.reviews, ...groups.howtos, ...groups.articles];
+  return jsonLdScript({
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: GLASS_TITLE,
+    description: GLASS_DESCRIPTION,
+    url,
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: items.length,
+      itemListElement: items.map((item, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        url: ORIGIN + item.path,
+        name: item.title,
+      })),
+    },
+  }) + breadcrumbLd(GLASS_TRAIL, "/glass/");
+}
+
 function renderReviewsIndex(reviews, prefix) {
   const p = prefix || "";
   const hrefOf = (review) => esc(p + review.path.replace(/^\//, ""));
@@ -3995,6 +4093,7 @@ function renderReviewArticle(review, prefix) {
     </div>
     ${renderS1ArtCredits(review)}
     ${sources}
+    ${isGlassReview(review) ? glassHubLink(prefix) : ""}
     ${shareLink(prefix, review.path, review.title)}
     ${renderArticleCta(prefix)}
     ${renderKeepReading(review.path, prefix)}
@@ -4126,6 +4225,7 @@ function renderArticle(article, prefix) {
     ${paragraphs}
     </div>
     ${renderS1ArtCredits(article)}
+    ${glassArticleSection(article) ? glassHubLink(prefix, "See glass and gear reviews") : ""}
     <p class="tags">${tags}</p>
     <h3>Sources</h3>
     ${sources}
@@ -5286,6 +5386,7 @@ function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], s
     ["/", latest],
     ["/news/", latest],
     ["/reviews/", reviews[0] ? reviews[0].date : latest],
+    ["/glass/", Object.values(glassHubItems({ reviews, culture, grow, stories })).flat().map((item) => item.date).sort().pop() || latest],
     ["/pop-culture/", stories.some((story) => story.categoryClass === "pop") ? stories.find((story) => story.categoryClass === "pop").date : latest],
     ["/deals/", latest],
     ["/munchies/", latest],
@@ -5723,6 +5824,8 @@ function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture =
     undefined,
     "../culture/",
   ));
+  const glassGroups = glassHubItems({ reviews, culture, grow, stories });
+  writeSection("glass", GLASS_TITLE, GLASS_DESCRIPTION, renderGlassHub(glassGroups, sectionPrefix), glassHubLd(glassGroups));
   writeSection("reviews", "The Weekly Burn: Cannabis Reviews by The Stoner Post", clip("The Weekly Burn: first-hand cannabis product and strain reviews by Sean Burns, Publisher & Editor. Purchased or legally grown, disclosed every time. Adults 21+."), renderReviewsIndex(reviews, sectionPrefix));
   for (const review of reviews) {
     const rel = review.path.replace(/^\//, "").replace(/\/$/, "");
@@ -6607,6 +6710,14 @@ function houseStyleSelfTest() {
 }
 
 function selfTest(editions, potw, strain, recipe, culture, grow, stories, reviews = []) {
+  {
+    const empty = renderGlassHub({ reviews: [], howtos: [], articles: [] }, "../");
+    if (empty.includes("glass-howtos") || empty.includes("glass-reviews")) fail("self-test: empty glass hub sections must stay hidden");
+    if (!isGlassReview({ product: { type: "Gravity bong" } }) || isGlassReview({ product: { type: "Flower, sativa" } })) fail("self-test: glass review classification failed");
+    if (glassArticleSection({ path: "/culture/test/", title: "How to clean a bong", tags: [] }) !== "howtos") fail("self-test: glass how-to classification failed");
+    const filled = renderGlassHub({ reviews: [], howtos: [{ path: "/culture/test/", title: "How to clean a bong", dek: "", date: "2026-12-30" }], articles: [] }, "../");
+    if (!filled.includes("glass-howtos")) fail("self-test: glass how-to section did not render");
+  }
   if (WORLD) {
     // Around the World: the real content passes, and an entry with no source or a made-up country code fails.
     if (worldProblemsFor(WORLD.data, WORLD.geo).length) fail("self-test: content/around-the-world.json fails its own check");

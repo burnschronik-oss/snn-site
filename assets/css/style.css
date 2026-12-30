@@ -2250,3 +2250,21 @@ html[data-theme="light"] .giveaway-closed .giveaway-status{border-left-color:#5a
 
 .pt-passed{background:#0a6b2e;color:#fff}
 .tk-passed{color:#0a6b2e}html[data-theme="dark"] .tk-passed{color:#b6ff3c}
+
+/* Glass & gear hub */
+.glass-hub{padding-bottom:32px}
+.glass-intro{padding:24px 0 12px;max-width:760px}
+.glass-kicker{margin:0 0 12px;color:var(--wb-accent);font:800 13px/1.2 var(--disp);letter-spacing:.14em;text-transform:uppercase}
+.glass-intro h1{margin:0 0 18px;font:800 clamp(52px,8vw,104px)/.9 var(--disp);text-transform:uppercase;color:var(--text)}
+.glass-intro h1 em{font-style:normal;color:var(--wb-accent)}
+.glass-intro .dek{margin:0}
+.glass-section{margin-top:28px}
+.glass-card{min-width:0;overflow-wrap:anywhere}
+.glass-card .wb-pill{max-width:100%;line-height:1.3}
+.glass-dek{display:block;margin-top:10px;font:400 15px/1.5 var(--body);color:var(--wb-muted)}
+.glass-all{margin:28px 0 8px}
+.glass-hub-link{margin:24px 0;font-weight:700}
+@media (max-width:759px){
+ .glass-card{grid-template-columns:1fr}
+ .glass-card .wb-card-thumb{aspect-ratio:16/9;min-height:0}
+}
