@@ -4751,7 +4751,7 @@ function renderAdvertise(prefix) {
     kickerSub: "Media kit for brands and retailers nationwide",
     titleHtml: "Reach <em>21+ Cannabis Readers</em> Across the United States",
     titleSmall: true,
-    subtitle: "The Stoner Post is a daily online cannabis magazine for adults 21+. We cover national and world cannabis news, 50-state laws, grow, culture, gear reviews, and more. Southern California is our home base for local dispensary deals, lounges, and Munchies.",
+    subtitle: "The Stoner Post™ is a daily online cannabis magazine for adults 21+. We cover national and world cannabis news, 50-state laws, grow, culture, gear reviews, and more. We're based in Southern California, and licensed dispensaries in Southern California and Las Vegas can advertise with us.",
     sharePath: "/advertise/", shareTitle: "Advertise With The Stoner Post",
   });
   const disc = renderSectionDisclosure({
@@ -4760,8 +4760,8 @@ function renderAdvertise(prefix) {
   });
   const options = [
     ["01", "Newsletter Sponsor", "A clearly labeled sponsor slot inside our daily email brief."],
-    ["02", "Featured SoCal Deals Placement", "A highlighted licensed dispensary deal or drop in our Southern California Deals section. An active DCC license is required."],
-    ["03", "Site Display Sponsorship", "Direct banner placement on thestonerpost.com. Cannabis ads still have to meet California advertising rules, including the advertiser's license number."],
+    ["02", "Featured Deals Placement", "A highlighted deal or drop from a licensed dispensary in Southern California or Las Vegas. Head shops, smoke shops and gear brands can run Featured Deals too."],
+    ["03", "Site Display Sponsorship", "Direct banner placement on thestonerpost.com for licensed dispensaries in Southern California and Las Vegas, plus head shops, smoke shops and gear brands."],
     ["04", "Monthly Giveaway Co-Sponsor", "For brands that do not hold a cannabis license: accessories, glass, vaporizers, grow gear, merch, and lifestyle. Be the featured brand partner on a 21+ reader giveaway, alongside your prize gear. No cannabis licensee may co-sponsor our giveaways, including a licensee that sells accessories, glass, vaporizers, or merch. Prizes from a co-sponsor cannot include cannabis or cannabis products."],
   ];
   const cards = options.map(([n, title, body]) => '<li class="adv-card"><span class="adv-num" aria-hidden="true">' + n + '</span><h3>' + title + '</h3><p>' + body + '</p><span class="adv-tag">Labeled Sponsored</span></li>').join("\n      ");
@@ -4772,15 +4772,15 @@ function renderAdvertise(prefix) {
     + '<ul class="adv-grid">\n      ' + cards + '\n    </ul>'
     + '<p class="adv-rates">Pricing depends on the placement and the run. Email <a href="' + mail + '">sean@thestonerpost.com</a> and we will send the current rate card and audience snapshot.</p></section>'
     + '<section class="adv-wall" aria-labelledby="adv-wall-h"><p class="adv-kicker">Editorial Independence</p><h2 id="adv-wall-h">Our Editorial Wall</h2>'
-    + '<ul><li>Every paid placement is clearly labeled <strong>Sponsored</strong>.</li>'
-    + '<li>We never sell Weekly Burn reviews, scores, or news coverage.</li>'
+    + '<ul><li>Every ad is clearly labeled <strong>Sponsored</strong>.</li>'
+    + '<li>Editorial coverage and Weekly Burn reviews and scores are never for sale.</li>'
     + '<li>Sponsors get zero say in our reporting or our ratings.</li>'
     + '<li>Clearly labeled sponsorships, including Featured Deals, help fund The Stoner Post.</li></ul>'
     + '<p class="adv-wall-foot">Paying us buys a labeled ad. It does not buy a good word. Read our <a href="' + esc(p + "editorial-policy/") + '">Editorial and Ethics Policy</a>.</p></section>'
     + '<section class="adv-sec adv-elig" aria-labelledby="adv-elig-h"><div class="wb-sec-label"><h2 id="adv-elig-h">Who Can Advertise</h2><i></i><em>21+ only</em></div>'
     + '<div class="adv-elig-grid">'
-    + '<div class="adv-elig-card"><h3>Licensed cannabis brands and retailers</h3><p>Brands, retailers, delivery services, and lounges that hold a current license in a state where cannabis is legal. California cannabis advertisers need an active DCC license, and we verify it with the <a href="https://search.cannabis.ca.gov/" rel="noopener" target="_blank">DCC license search</a> before anything runs. The same check applies to every SoCal Deals placement. Every California cannabis advertisement we run, including a Featured SoCal Deals placement, must display the advertiser\'s DCC license number.</p></div>'
-    + '<div class="adv-elig-card"><h3>Legal 21+ gear and lifestyle brands</h3><p>Accessory, glass, vaporizer, grow-supply, merch, and lifestyle brands from anywhere in the U.S. are welcome, except seed sellers and brands selling intoxicating hemp or hemp-derived THC products. Grow-supply ads may not offer cannabis seeds.</p></div>'
+    + '<div class="adv-elig-card"><h3>Licensed cannabis brands and retailers</h3><p>Featured Deals and banners are open to licensed dispensaries in Southern California and Las Vegas, plus head shops, smoke shops and gear brands. We also accept ads from licensed cannabis brands, delivery services and lounges in states where cannabis is legal. California cannabis advertisers show their active DCC license number on the ad. We verify that license with the <a href="https://search.cannabis.ca.gov/" rel="noopener" target="_blank">DCC license search</a> before the ad runs. Nevada cannabis advertisers must hold an active Nevada cannabis license. We can show their license info on the ad.</p></div>'
+    + '<div class="adv-elig-card"><h3>Head shops, smoke shops and gear brands</h3><p>Head shops and smoke shops are welcome, as are accessory, glass, vaporizer, grow-supply, merch, and lifestyle brands from anywhere in the U.S., except seed sellers and brands selling intoxicating hemp or hemp-derived THC products. Grow-supply ads may not offer cannabis seeds.</p></div>'
     + '</div>'
     + '<ul class="adv-no"><li><strong>Adults 21+ only.</strong> The Stoner Post is for adults 21 and older.</li><li><strong>No unlicensed operators.</strong></li><li><strong>No medical claims.</strong></li><li><strong>No seed sellers. No intoxicating hemp or hemp-derived THC products.</strong></li></ul><p class="adv-compliance">Our age check and audience snapshot are not reliable, up-to-date audience composition data under California Business &amp; Professions Code § 26151(b); licensed California advertisers remain responsible for their own compliance before an ad runs.</p></section>'
     + '<section class="adv-cta" aria-labelledby="adv-cta-h"><p class="adv-kicker">Get in touch</p><h2 id="adv-cta-h">Ask for the rate card</h2>'
@@ -5814,7 +5814,7 @@ function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture =
   const growIndex = renderColumnIndex(grow, "grow", "Grow", "Weekly home-grow notes from The Stoner Post Grow Desk. Adults 21+ only. Check your state and local law. California allows adults 21+ to grow up to six plants.", sectionPrefix);
   writeSection("grow", "The Stoner Post Grow", grow[0] ? clip(grow[0].dek) : "Weekly Grow Tips from The Stoner Post Grow Desk for adults 21+. Nothing is filed yet.", growIndex.replace('<div class="wrap"><p class="wb-credit wb-credit-foot">', '<div class="wrap wb-form">' + renderGrowForm() + '</div><div class="wrap"><p class="wb-credit wb-credit-foot">'));
   writeSection("about", "About The Stoner Post", POSITIONING_META, renderAbout(sectionPrefix));
-  writeSection("advertise", "Advertise With Us · The Stoner Post", "Advertise with The Stoner Post: labeled sponsorships in our newsletter, SoCal Deals, site banners, and reader giveaways for licensed cannabis brands and retailers in legal states and legal 21+ gear and lifestyle brands nationwide. Every paid placement is labeled Sponsored.", renderAdvertise(sectionPrefix));
+  writeSection("advertise", "Advertise With Us · The Stoner Post", "Sponsored Featured Deals and banners for licensed Southern California and Las Vegas dispensaries, plus head shops, smoke shops and gear brands. 21+ only.", renderAdvertise(sectionPrefix));
   writeSection("media-kit", "The Stoner Post Press Kit", "Press kit for event organizers, PR teams, and brands: outlet description, masthead, press contact, coverage areas, recent coverage, and a downloadable media one-pager.", renderMediaKit(sectionPrefix, { reviews, culture, grow, stories }));
   writeSection("editorial-policy", "The Stoner Post Editorial and Ethics Policy", "Independence, sourcing, free-product disclosure, the 21+ policy, no medical claims, and how The Stoner Post handles corrections.", renderEditorialPolicy(sectionPrefix));
   writeSection("privacy", "The Stoner Post Privacy", "How The Stoner Post handles visits, photo and grow submissions, the newsletter, giveaway entries, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
