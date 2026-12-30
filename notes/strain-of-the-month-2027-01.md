@@ -2,7 +2,7 @@
 
 Branch `preview/sotm-2027-01`. Goes live Jan. 1, 2027, after Legal Review. Do not merge before then.
 
-Fruit Bomb Punch, Dutch Passion. Sean's pick (Dec. 8, 2026). Sean hasn't grown or smoked it yet.
+Fruit Bomb Punch, Dutch Passion. My pick (Dec. 8, 2026). I haven't grown or smoked it yet.
 
 ## Source
 
@@ -65,11 +65,11 @@ Applied on this branch:
 7. (R) dropped from strain, blurb and ownerNote.text. Caption now "Illustration by The Stoner Post. Not a photo of this strain." Image regenerated without the candy-like cubes; alt text trimmed.
 8. Blurb ends "We haven't grown or smoked her yet." Editorial Policy untouched.
 
-Still open from the review (not page copy): item 8 questions for Sean (have the seeds arrived, who holds them and where) and an attorney's look; social: keep effect copy and the plant illustration off Meta.
+Still open from the review (not page copy): item 8 questions for me (have the seeds arrived, who holds them and where) and an attorney's look; social: keep effect copy and the plant illustration off Meta.
 
 ## Photo swap and diary link (Dec. 30, 2026)
 
-Hero and share card now use Sean's real Fruit Bomb Punch seed-window photo from the grow diary draft, not the illustration. The seller web address is not visible in that photo.
+Hero and share card now use my real Fruit Bomb Punch seed-window photo from the grow diary draft, not the illustration. The seller web address is not visible in that photo.
 
 Do not link this Strain of the Month page to the Fruit Bomb Punch grow diary until that diary is published. The diary is still an unpublished draft.
 
