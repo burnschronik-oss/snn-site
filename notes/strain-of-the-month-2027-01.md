@@ -40,7 +40,7 @@ at the top of the copy, right under the image and above the blurb. Text as given
 
 ## Image
 
-Real photo by Sean / The Stoner Post, taken for the grow diary: a close-up of the front of a Dutch Passion Fruit Bomb Punch seed box, with five seeds visible through its teal hexagon display window. Crop and lighting edit of Sean's real photo; the seeds are not altered. No seller web address is visible. Replaced the previous illustration on Dec. 30, 2026. The same day, I replaced the softer original with my sharper retake for both the hero and the share card.
+Real photo by Sean / The Stoner Post, taken for the grow diary: a close-up of the front of a Dutch Passion Fruit Bomb Punch seed box, with five seeds visible through its teal hexagon display window. Crop and lighting edit of Sean's real photo; the seeds are not altered. No seller web address is visible. Replaced the previous illustration on Dec. 30, 2026. The same day, I replaced the softer original with my sharper retake for both the hero and the share card. Both now use a wider crop showing the whole seed window and the surrounding box.
 - assets/images/fruit-bomb-punch-sotm-hero.webp, 1600x900
 - assets/images/og-strains-fruit-bomb-punch.jpg, 1200x630 (share card)
 Credit on page: "Photo: Sean / The Stoner Post (crop and lighting edit; real product photo, seeds not altered)."
