@@ -4756,7 +4756,7 @@ function renderAdvertise(prefix) {
   });
   const disc = renderSectionDisclosure({
     label: "Rates, audience snapshot & 21+ policy",
-    bodyHtml: '<p>We keep rates and audience numbers current, so they live in a rate card we send by email instead of on this page. Write to <a href="mailto:sean@thestonerpost.com?subject=Advertising%20Inquiry%20%E2%80%94%20The%20Stoner%20Post">sean@thestonerpost.com</a> for the current rate card and audience snapshot. Every paid placement is labeled Sponsored. Adults 21+ only.</p>',
+    bodyHtml: '<p>We keep rates and audience numbers current, so they live in a rate card we send by email instead of on this page. Write to <a href="mailto:info@thestonerpost.com?subject=Advertising%20Inquiry%20%E2%80%94%20The%20Stoner%20Post">info@thestonerpost.com</a> for the current rate card and audience snapshot. Every paid placement is labeled Sponsored. Adults 21+ only.</p>',
   });
   const options = [
     ["01", "Newsletter Sponsor", "A clearly labeled sponsor slot inside our daily email brief."],
@@ -4765,12 +4765,12 @@ function renderAdvertise(prefix) {
     ["04", "Monthly Giveaway Co-Sponsor", "For brands that do not hold a cannabis license: accessories, glass, vaporizers, grow gear, merch, and lifestyle. Be the featured brand partner on a 21+ reader giveaway, alongside your prize gear. No cannabis licensee may co-sponsor our giveaways, including a licensee that sells accessories, glass, vaporizers, or merch. Prizes from a co-sponsor cannot include cannabis or cannabis products."],
   ];
   const cards = options.map(([n, title, body]) => '<li class="adv-card"><span class="adv-num" aria-hidden="true">' + n + '</span><h3>' + title + '</h3><p>' + body + '</p><span class="adv-tag">Labeled Sponsored</span></li>').join("\n      ");
-  const mail = "mailto:sean@thestonerpost.com?subject=Advertising%20Inquiry%20%E2%80%94%20The%20Stoner%20Post";
+  const mail = "mailto:info@thestonerpost.com?subject=Advertising%20Inquiry%20%E2%80%94%20The%20Stoner%20Post";
   return '<main id="top" class="wb adv">' + hero + disc
     + '<div class="wrap adv-body">'
     + '<section class="adv-sec" aria-labelledby="adv-options"><div class="wb-sec-label"><h2 id="adv-options">Sponsorship Options</h2><i></i><em>Four ways in</em></div>'
     + '<ul class="adv-grid">\n      ' + cards + '\n    </ul>'
-    + '<p class="adv-rates">Pricing depends on the placement and the run. Email <a href="' + mail + '">sean@thestonerpost.com</a> and we will send the current rate card and audience snapshot.</p></section>'
+    + '<p class="adv-rates">Pricing depends on the placement and the run. Email <a href="' + mail + '">info@thestonerpost.com</a> and we will send the current rate card and audience snapshot.</p></section>'
     + '<section class="adv-wall" aria-labelledby="adv-wall-h"><p class="adv-kicker">Editorial Independence</p><h2 id="adv-wall-h">Our Editorial Wall</h2>'
     + '<ul><li>Every ad is clearly labeled <strong>Sponsored</strong>.</li>'
     + '<li>Editorial coverage and Weekly Burn reviews and scores are never for sale.</li>'
@@ -4785,8 +4785,8 @@ function renderAdvertise(prefix) {
     + '<ul class="adv-no"><li><strong>Adults 21+ only.</strong> The Stoner Post is for adults 21 and older.</li><li><strong>No unlicensed operators.</strong></li><li><strong>No medical claims.</strong></li><li><strong>No seed sellers. No intoxicating hemp or hemp-derived THC products.</strong></li></ul><p class="adv-compliance">Our age check and audience snapshot are not reliable, up-to-date audience composition data under California Business &amp; Professions Code § 26151(b); licensed California advertisers remain responsible for their own compliance before an ad runs.</p></section>'
     + '<section class="adv-cta" aria-labelledby="adv-cta-h"><p class="adv-kicker">Get in touch</p><h2 id="adv-cta-h">Ask for the rate card</h2>'
     + '<p>Email us and include your brand or dispensary name, your state cannabis license number if you have one, and which placement you are interested in. We will send our current rate card.</p>'
-    + '<a class="adv-btn" href="' + mail + '">Email sean@thestonerpost.com</a>'
-    + '<p class="adv-cta-mail">Or write to <a href="' + mail + '">sean@thestonerpost.com</a></p></section>'
+    + '<a class="adv-btn" href="' + mail + '">Email info@thestonerpost.com</a>'
+    + '<p class="adv-cta-mail">Or write to <a href="' + mail + '">info@thestonerpost.com</a></p></section>'
     + '</div>' + renderSectionCreditFoot() + '</main>';
 }
 
