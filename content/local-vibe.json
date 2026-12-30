@@ -1,6 +1,6 @@
 {
   "intro": "Concerts, music nights, cannabis events, theater, holiday and culture events across SoCal. We refresh the list every week. Each event is confirmed on the venue's or organizer's own page. Past events drop off automatically.",
-  "checked": "checked Dec. 28, 2026",
+  "checked": "checked Dec. 30, 2026",
   "updated": "2026-12-28",
   "empty": "New events are coming soon. Organizers can send tips to tips@thestonerpost.com.",
   "items": [
@@ -30,7 +30,7 @@
       "city": "National City",
       "area": "San Diego",
       "hook": "A night of stand-up headlined by Concrete, with Patrick DeGuire and more on the bill, per the venue. A decent way to start the year laughing.",
-      "license": "State license: DCC retailer C10-0001553-LIC, Active as of Dec. 21, 2026. The venue describes itself as a consumption lounge; we haven't confirmed city on-site consumption authorization.",
+      "license": "State license: DCC retailer C10-0001553-LIC, Active as of Dec. 30, 2026. The venue describes itself as a consumption lounge; we haven't confirmed city on-site consumption authorization.",
       "link": {
         "href": "https://sessionsbythebay.com/events",
         "label": "Sessions by the Bay events calendar →"
@@ -51,7 +51,7 @@
         "href": "https://bellyup.com/nye-the-floozies/",
         "label": "Belly Up event page →"
       },
-      "checked": "2026-12-28"
+      "checked": "2026-12-30"
     },
     {
       "name": "Totally Tubular Festival",
@@ -264,6 +264,54 @@
         "label": "Musco Center event page →"
       },
       "checked": "2026-12-29"
+    },
+    {
+      "name": "Steel Pulse: Reggae Against Racism Tour",
+      "kind": "Reggae",
+      "category": "concert",
+      "start": "2026-12-30",
+      "when": "Wed., Dec. 30, 2026, 8 p.m.",
+      "venue": "Belly Up",
+      "city": "Solana Beach",
+      "area": "San Diego",
+      "hook": "Steel Pulse brings its Reggae Against Racism Tour to Belly Up tonight. The venue lists the show as sold out.",
+      "link": {
+        "href": "https://bellyup.com/calendar/14382754/steel-pulse-reggae-against-racism-tour",
+        "label": "Belly Up event page →"
+      },
+      "checked": "2026-12-30"
+    },
+    {
+      "name": "Tribal Seeds New Year's Eve",
+      "kind": "Reggae",
+      "category": "concert",
+      "start": "2026-12-31",
+      "when": "Thu., Dec. 31, 2026, 8 p.m. (doors 7 p.m.)",
+      "venue": "The Sound",
+      "city": "Del Mar",
+      "area": "San Diego",
+      "hook": "Tribal Seeds rings in 2027 with Dubbest and Eureka Sound, per Belly Up Presents. Ages 18 and up.",
+      "link": {
+        "href": "https://bellyup.com/calendar/15035993/tribal-seeds-dubbest-eureka-sound",
+        "label": "Belly Up Presents event page →"
+      },
+      "checked": "2026-12-30"
+    },
+    {
+      "name": "Patrick Warburton with Talon Warburton",
+      "kind": "Comedy",
+      "start": "2027-01-03",
+      "when": "Sun., Jan. 3, 2027, 8 p.m.",
+      "venue": "Belly Up",
+      "city": "Solana Beach",
+      "area": "San Diego",
+      "hook": "A seated comedy show from Patrick Warburton, with Talon Warburton, per Belly Up.",
+      "price": "Advance general admission $30",
+      "link": {
+        "href": "https://bellyup.com/calendar/14890173/patrick-warburton-patrick-warburton-is-still-catholic-w-talon-warburton",
+        "label": "Belly Up event page →"
+      },
+      "checked": "2026-12-30"
     }
   ],
   "sections": {

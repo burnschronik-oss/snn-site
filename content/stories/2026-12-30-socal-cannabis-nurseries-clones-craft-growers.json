@@ -1,0 +1,49 @@
+{
+  "slug": "socal-cannabis-nurseries-clones-craft-growers",
+  "lead": true,
+  "position": 1,
+  "date": "2026-12-30",
+  "category": "Lifestyle & Culture · Craft Cannabis",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Dec. 30, 2026",
+  "headline": "Before the Jar: 75 Licensed Cannabis Nurseries Raise SoCal's Clones",
+  "dek": "California's nursery licenses cover clones, young plants and seeds. We counted every active one in Southern California and found none in San Diego or Imperial counties.",
+  "stonerLanguage": "A lot of craft weed starts as a cutting from a licensed nursery. If you buy a young plant at a California dispensary, its label has to name that nursery and the strain.",
+  "body": "The flower in a dispensary jar is the end of a long process that starts with a very small plant. Long before trimming and curing, somebody kept the plant that the crop was copied from. In California's licensed market, the businesses that raise those young plants for other companies need a nursery license.\n\nThe Stoner Post™ pulled the Department of Cannabis Control's public license database, refreshed Dec. 29, and counted 256 active nursery licenses statewide. Seventy-five of them are in Southern California's eight counties, from Santa Barbara to the Imperial Valley. That's about 29% of the state's total.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/socal-cannabis-nurseries-clones-craft-growers/",
+    "label": "Read the full feature →"
+  },
+  "also": {
+    "href": "https://search.cannabis.ca.gov/",
+    "label": "California Department of Cannabis Control, public license search",
+    "prefix": "source:"
+  },
+  "accentPhrase": "75 Licensed Cannabis Nurseries",
+  "image": {
+    "image": "images/articles/photos/socal-cannabis-nurseries-clones-craft-growers-hero.webp",
+    "og": "images/articles/photos/socal-cannabis-nurseries-clones-craft-growers-og.jpg",
+    "alt": "Young cannabis clones under clear humidity domes, with a larger cannabis plant in front.",
+    "caption": "File photo: cannabis clones in a nursery; not one of the California businesses named in this story. Photo by Beeblebrox, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Beeblebrox",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lil_clones.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-grow-brass-plant-mister.png",
+      "alt": "Editorial gouache illustration of a vintage glass and brass pump plant mister.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ]
+}

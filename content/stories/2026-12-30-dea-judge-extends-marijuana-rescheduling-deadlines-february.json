@@ -1,0 +1,65 @@
+{
+  "slug": "dea-judge-extends-marijuana-rescheduling-deadlines-february",
+  "position": 2,
+  "date": "2026-12-30",
+  "category": "Federal law · Rescheduling",
+  "categoryClass": "fed",
+  "source": "Marijuana Moment",
+  "published": "Published Dec. 29, 2026",
+  "headline": "DEA Judge Pushes Marijuana Rescheduling Filings Into February",
+  "dek": "The federal government now has until Jan. 27 to object to the judge's recommendation, and opponents have until Feb. 17 to reply.",
+  "stonerLanguage": "The federal decision on moving recreational weed out of Schedule I won't reach the head of the DEA until mid-February at the earliest. Nothing changes for California shoppers in the meantime.",
+  "body": "The federal government's decision on rescheduling recreational marijuana is slipping further into 2027. On Dec. 29, Drug Enforcement Administration Chief Administrative Law Judge Derek Julius gave the government until Jan. 27 to formally object to his recommendation, which means the case won't reach DEA Administrator Terry Cole until mid-February at the earliest.\n\nJulius [recommended on Dec. 18](https://thestonerpost.com/news/2026/12/19/dea-judge-rejects-rescheduling-recreational-marijuana/) that marijuana not already moved to Schedule III stay in Schedule I. The government and several opponents of rescheduling had jointly asked for more time on Dec. 23. In his [order extending the deadlines](https://www.dea.gov/sites/default/files/2026-12/Proposed%20Marijuana%20Rescheduling_Order%20Granting%20Extensions%20to%20File%20Exceptions%20and%20Responses.pdf), Julius cited the length of his decision and the holidays, [Marijuana Moment reported](https://www.marijuanamoment.net/dea-judge-gives-trump-administration-more-time-to-object-to-his-marijuana-rescheduling-recommendation-potentially-delaying-final-decision/).\n\nThe government originally had until Jan. 7. Other parties that want to file their own objections still face that Jan. 7 deadline. A group of rescheduling opponents, including Smart Approaches to Marijuana and the states of Nebraska, Idaho and Indiana, can file responses to the government's objections by Feb. 17, [The Marijuana Herald reported](https://themarijuanaherald.com/2026/12/dea-judge-extends-marijuana-rescheduling-proceedings-into-february/).\n\nPhillip Drum, a pharmacist who has already filed objections to the recommendation, was the only party that didn't agree to the extension. The government had argued that the recommendation's substantive portion runs 55 pages.\n\nJulius said he won't send the record to Cole until all timely filings are received and processed. Cole doesn't have to follow the recommendation, and the order sets no deadline for his final decision. April's move of state-licensed medical marijuana and FDA-approved marijuana products to Schedule III isn't part of this proceeding.\n\nCalifornia's licensed adult-use shops remain under the current federal rules while the filings continue.",
+  "link": {
+    "href": "https://www.marijuanamoment.net/dea-judge-gives-trump-administration-more-time-to-object-to-his-marijuana-rescheduling-recommendation-potentially-delaying-final-decision/",
+    "label": "Read at Marijuana Moment →"
+  },
+  "also": [
+    {
+      "href": "https://themarijuanaherald.com/2026/12/dea-judge-extends-marijuana-rescheduling-proceedings-into-february/",
+      "label": "The Marijuana Herald",
+      "prefix": "also:"
+    },
+    {
+      "href": "https://www.dea.gov/sites/default/files/2026-12/Proposed%20Marijuana%20Rescheduling_Order%20Granting%20Extensions%20to%20File%20Exceptions%20and%20Responses.pdf",
+      "label": "DEA order (PDF)",
+      "prefix": "source:"
+    }
+  ],
+  "accentPhrase": "Into February",
+  "statCallout": {
+    "number": "20",
+    "label": "Extra days the federal government got to object",
+    "afterParagraph": 3
+  },
+  "pullQuote": {
+    "text": "Cole doesn't have to follow the recommendation, and the order sets no deadline for his final decision.",
+    "kicker": "The Stoner Post · News",
+    "afterParagraph": 5
+  },
+  "image": {
+    "image": "images/articles/photos/dea-judge-extends-marijuana-rescheduling-deadlines-february-hero.webp",
+    "og": "images/articles/photos/dea-judge-extends-marijuana-rescheduling-deadlines-february-og.jpg",
+    "alt": "The columned stone exterior of the U.S. Department of Justice headquarters in Washington, D.C.",
+    "caption": "The Justice Department headquarters in Washington, D.C. The DEA is part of the Justice Department. Photo by APK, CC BY 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "APK",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-policy-hearing-clock.png",
+      "alt": "Editorial gouache illustration of an ornate brass-and-marble legislative chamber clock.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ]
+}

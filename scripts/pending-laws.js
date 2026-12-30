@@ -7,7 +7,7 @@ const fs = require("fs");
 const path = require("path");
 
 const DISCLAIMER = "A bill being filed doesn't mean it will pass. Statuses and dates come from the linked sources on the day we checked. Information only, not legal advice. 21+.";
-const CATEGORIES = ["prefiled", "announced", "committee", "onechamber", "ballot", "rulemaking", "decided"];
+const CATEGORIES = ["prefiled", "announced", "committee", "onechamber", "ballot", "rulemaking", "passed", "decided"];
 
 function esc(value) {
   return String(value).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");

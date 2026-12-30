@@ -33,7 +33,7 @@
       "code": "AK",
       "name": "Alaska",
       "status": "adult",
-      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program. Starting Jan. 1, 2027, people with certain marijuana possession convictions can ask that those records be withheld from public background checks.",
       "possession": "Up to 1 ounce.",
       "homeGrow": "Up to 6 plants, no more than 3 flowering. A single home tops out at 12 plants, 6 flowering.",
       "sources": [
@@ -44,6 +44,11 @@
         {
           "href": "https://www.commerce.alaska.gov/web/Portals/9/pub/Archive26/MCB/StatutesAndRegulations/AS17.38.pdf",
           "label": "Alaska Statutes 17.38, posted by the Alcohol and Marijuana Control Office (PDF)"
+        },
+        {
+          "href": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
+          "label": "The Marijuana Herald, New cannabis laws and regulations take effect January 1",
+          "date": "2026-12-29"
         }
       ]
     },
@@ -100,6 +105,11 @@
         {
           "href": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1965",
           "label": "California AB 1965 (effective Jan. 1, 2027)"
+        },
+        {
+          "href": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
+          "label": "The Marijuana Herald, New cannabis laws and regulations take effect January 1",
+          "date": "2026-12-29"
         }
       ]
     },
@@ -327,12 +337,17 @@
       "code": "IA",
       "name": "Iowa",
       "status": "lowthc",
-      "summary": "No adult-use law and no full medical program. The state allows only low-THC or CBD products in limited cases.",
+      "summary": "No adult-use law and no full medical program. The state allows only low-THC or CBD products in limited cases. Starting Jan. 1, 2027, state medical cannabis rules drop residency requirements and restore a $25 registration fee for veterans.",
       "note": "NCSL lists products with less than 0.3% THC.",
       "sources": [
         {
           "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
           "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
+          "label": "The Marijuana Herald, New cannabis laws and regulations take effect January 1",
+          "date": "2026-12-29"
         }
       ]
     },
@@ -434,7 +449,7 @@
       "code": "MA",
       "name": "Massachusetts",
       "status": "adult",
-      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program. Lawmakers sent Gov. Maura Healey a bill on Dec. 29, 2026 that would let veterans get medical marijuana cards with VA records; it is waiting for her decision.",
       "possession": "Up to 2 ounces on you, and up to 10 ounces at home.",
       "homeGrow": "Up to 6 plants, and no more than 12 in one home.",
       "sources": [
@@ -445,6 +460,16 @@
         {
           "href": "https://www.mass.gov/info-details/massachusetts-law-about-recreational-marijuana",
           "label": "Mass.gov, Massachusetts law about recreational marijuana"
+        },
+        {
+          "href": "https://malegislature.gov/Bills/194/H5759",
+          "label": "Massachusetts General Court, H. 5759",
+          "date": "2026-12-29"
+        },
+        {
+          "href": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
+          "label": "The Marijuana Herald, New cannabis laws and regulations take effect January 1",
+          "date": "2026-12-29"
         }
       ]
     },
@@ -470,7 +495,7 @@
       "code": "MN",
       "name": "Minnesota",
       "status": "adult",
-      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program. Starting Jan. 1, 2027, businesses can keep medical and adult-use cannabis in one inventory; registered patients keep their cannabis excise tax exemption.",
       "possession": "Up to 2 ounces of flower in public and 2 pounds at home, plus 8 grams of concentrate and edibles with up to 800 milligrams of THC.",
       "homeGrow": "Up to 8 plants per home, no more than 4 flowering.",
       "sources": [
@@ -481,6 +506,15 @@
         {
           "href": "https://www.revisor.mn.gov/statutes/cite/342.09",
           "label": "Minnesota Statutes 342.09"
+        },
+        {
+          "href": "https://content.govdelivery.com/accounts/MNOCM/bulletins/431d74c",
+          "label": "Minnesota Office of Cannabis Management, Jan. 1 changes (read Dec. 30, 2026)"
+        },
+        {
+          "href": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
+          "label": "The Marijuana Herald, New cannabis laws and regulations take effect January 1",
+          "date": "2026-12-29"
         }
       ],
       "hemp": {
@@ -585,7 +619,7 @@
       "code": "NV",
       "name": "Nevada",
       "status": "adult",
-      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program. Starting Jan. 1, 2027, cannabis businesses need a separate state cannabis tax permit for each location.",
       "possession": "Up to 2.5 ounces of flower and 1/4 ounce of concentrate.",
       "homeGrow": "Only if you live more than 25 miles from a licensed adult-use store. Up to 6 plants in a locked, enclosed space out of public view, and no more than 12 per home.",
       "sources": [
@@ -600,6 +634,11 @@
         {
           "href": "https://www.leg.state.nv.us/NRS/NRS-678D.html",
           "label": "Nevada Revised Statutes 678D.200 and 678D.310"
+        },
+        {
+          "href": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
+          "label": "The Marijuana Herald, New cannabis laws and regulations take effect January 1",
+          "date": "2026-12-29"
         }
       ]
     },
@@ -608,7 +647,7 @@
       "name": "New Hampshire",
       "status": "medical",
       "decrim": true,
-      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law. Starting Jan. 1, 2027, Senate Bill 624 bans selling hemp-derived products containing any natural or synthetic THC.",
+      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law. Starting Jan. 1, 2027, Senate Bill 624 counts THCA toward a 0.3% total THC limit for hemp and bans selling or giving hemp-derived products containing any THC to people under 21.",
       "possession": "Not legal, but decriminalized: up to 3/4 ounce is a civil violation with a $100 fine for adults, per the Marijuana Policy Project.",
       "sources": [
         {
@@ -620,8 +659,9 @@
           "label": "Marijuana Policy Project, state possession penalty table"
         },
         {
-          "href": "https://lawsignals.com/new-laws/2027/cannabis",
-          "label": "New Hampshire SB 624 (effective Jan. 1, 2027, via LawSignals)"
+          "href": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
+          "label": "The Marijuana Herald, New cannabis laws and regulations take effect January 1",
+          "date": "2026-12-29"
         }
       ]
     },
@@ -629,7 +669,7 @@
       "code": "NJ",
       "name": "New Jersey",
       "status": "adult",
-      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program. Starting Jan. 1, 2027, cultivators pay $5 an ounce on recreational marijuana, up from $2.50.",
       "possession": "Up to 6 ounces.",
       "homeGrow": "Not allowed.",
       "sources": [
@@ -640,6 +680,11 @@
         {
           "href": "https://www.nj.gov/cannabis/resources/faqs/general/",
           "label": "New Jersey Cannabis Regulatory Commission, FAQ"
+        },
+        {
+          "href": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
+          "label": "The Marijuana Herald, New cannabis laws and regulations take effect January 1",
+          "date": "2026-12-29"
         }
       ]
     },
@@ -788,7 +833,7 @@
       "code": "OR",
       "name": "Oregon",
       "status": "adult",
-      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program. Starting Jan. 1, 2027, HB 4142 adds hospice, palliative care and other symptom management to the qualifying conditions for medical marijuana.",
       "possession": "Up to 2 ounces outside your home and 8 ounces at home.",
       "homeGrow": "Up to 4 plants per residence, out of public view.",
       "sources": [
@@ -799,6 +844,15 @@
         {
           "href": "https://www.oregon.gov/olcc/Docs/EducateBeforeYouRecreate.pdf",
           "label": "Oregon Liquor and Cannabis Commission, Educate Before You Recreate (PDF)"
+        },
+        {
+          "href": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2026orlaw0118.pdf",
+          "label": "Oregon HB 4142, enrolled law (effective Jan. 1, 2027)"
+        },
+        {
+          "href": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
+          "label": "The Marijuana Herald, New cannabis laws and regulations take effect January 1",
+          "date": "2026-12-29"
         }
       ],
       "hemp": {
@@ -920,11 +974,16 @@
       "code": "UT",
       "name": "Utah",
       "status": "medical",
-      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law.",
+      "summary": "Medical program only. Adults without a valid patient card can't legally have weed under state law. Starting Jan. 1, 2027, the state tax on cannabinoid products falls from 10% to 5.3%, with sales tax added; medical marijuana is excluded.",
       "sources": [
         {
           "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
           "label": "NCSL, State Medical Cannabis Laws (Table 1 and Table 2)"
+        },
+        {
+          "href": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
+          "label": "The Marijuana Herald, New cannabis laws and regulations take effect January 1",
+          "date": "2026-12-29"
         }
       ]
     },
@@ -972,7 +1031,7 @@
       "code": "WA",
       "name": "Washington",
       "status": "adult",
-      "summary": "Legal for adults 21 and over, and the state also runs a medical program.",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program. Starting Jan. 1, 2027, certain hospitals, nursing homes and hospice centers must allow terminally ill patients to use medical marijuana on site, but smoking and vaping remain prohibited.",
       "possession": "Up to 1 ounce of flower, 7 grams of concentrate, 16 ounces of solid edibles and 72 ounces of infused drinks.",
       "homeGrow": "Not allowed for adult use. Registered medical patients can grow.",
       "sources": [
@@ -987,6 +1046,15 @@
         {
           "href": "https://app.leg.wa.gov/RCW/default.aspx?cite=69.50.4013",
           "label": "RCW 69.50.4013"
+        },
+        {
+          "href": "https://app.leg.wa.gov/RCW/default.aspx?cite=69.51A.222",
+          "label": "Washington RCW 69.51A.222 (read Dec. 30, 2026)"
+        },
+        {
+          "href": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
+          "label": "The Marijuana Herald, New cannabis laws and regulations take effect January 1",
+          "date": "2026-12-29"
         }
       ]
     },

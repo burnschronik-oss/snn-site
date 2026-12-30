@@ -1,0 +1,48 @@
+{
+  "slug": "long-beach-chronic-cal-hgh-house-grown-cannabis",
+  "position": 5,
+  "date": "2026-12-30",
+  "category": "Lifestyle & Culture · Craft Cannabis",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Dec. 30, 2026",
+  "headline": "Inside a Long Beach Microbusiness That Sells Weed Grown Under Its Own Roof",
+  "dek": "Chronic Long Beach opened on Santa Fe Avenue in 2010. Today its house brand sits on the same menu as dozens of outside labels.",
+  "stonerLanguage": "Chronic in Long Beach grows and packages its own CAL HGH products at the same place where it sells them. Shoppers there can compare that house weed with big national and California brands.",
+  "body": "Most dispensary menus are a stack of brand names, with very little to tell you how far any of those jars traveled. On Santa Fe Avenue in Long Beach, one shop says some of what's behind the counter was grown and packaged right there.\n\nChronic Long Beach opened in 2010 as a collective, years before California began licensing adult-use cannabis businesses. Its website says the company campaigned for Measure MM, which Long Beach voters passed in 2016 to restore legal dispensary access, and then moved into the licensed market.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/long-beach-chronic-cal-hgh-house-grown-cannabis/",
+    "label": "Read the full story →"
+  },
+  "also": {
+    "href": "https://chroniclb.com/about",
+    "label": "Chronic Long Beach, about",
+    "prefix": "source:"
+  },
+  "accentPhrase": "Its Own Roof",
+  "image": {
+    "image": "images/articles/photos/long-beach-chronic-cal-hgh-house-grown-cannabis-hero.webp",
+    "og": "images/articles/photos/long-beach-chronic-cal-hgh-house-grown-cannabis-og.jpg",
+    "alt": "Aerial view of the Long Beach waterfront and harbor under a clear blue sky.",
+    "caption": "File photo: the Long Beach waterfront. Photo by Don Ramey Logan, CC BY-SA 3.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Don Ramey Logan",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Long_Beach_CA_Photo_Don_Ramey_Logan.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-socal-beach-umbrella.png",
+      "alt": "Editorial gouache illustration of a striped California beach umbrella tilted at an angle.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ]
+}

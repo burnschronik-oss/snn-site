@@ -47,3 +47,6 @@ Drafted Dec. 4, 2026. Every idea is a lead, not a fact: re-verify each claim aga
 ## Used (Dec. 29)
 - Dec. 29: California cannabis testing labs and reading a certificate of analysis, ahead of AB 1965 taking effect Jan. 1, 2027 (Lifestyle & Culture · SoCal Local feature, the lead; byline Hunter S. Post). Primary: DCC public license data refreshed Dec. 28, 2026 (18 active testing lab licenses, 14 in Southern California), DCC testing and distribution license pages, AB 1965. No opinion piece (no new X bookmarks since Dec. 14). Follow-up: how dispensaries handle customer requests after Jan. 1; DCC off-the-shelf testing and lab performance testing; Quant Leaf Labs license expiration Jan. 8, 2027.
 - New idea to verify: Southern California cannabis processor licenses (trimming, drying, curing and packaging), noted briefly in the Dec. 29 Vista SOCAL-ORGANICS piece.
+
+## Used (Dec. 30)
+- Dec. 30: Southern California licensed cannabis nurseries that supply clones to craft growers (Lifestyle & Culture · SoCal Local feature, the lead; byline Hunter S. Post). Primary: DCC public license data refreshed Dec. 29, 2026 (256 active nursery licenses statewide, 75 in Southern California). No opinion piece (no new X bookmarks since Dec. 14). Follow-up: check the Jan. 1, 2027 state laws after they take effect; Massachusetts governor's action on H. 5759.

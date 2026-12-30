@@ -1,0 +1,127 @@
+{
+  "title": "Growing Without Soil: A Beginner's Guide to Hydroponics for California Home Gardens",
+  "dek": "Hydroponic systems feed roots with nutrient water instead of soil. Here's how the main types differ and what to monitor before you fill your first reservoir.",
+  "stonerLanguage": "Hydroponics means growing plants in water mixed with nutrients, sometimes with a material like perlite or coconut coir to hold the roots. You'll need to check the water level, pH and nutrient strength regularly.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-30",
+  "slug": "hydroponics-basics-california-home-grow-without-soil",
+  "tags": [
+    "grow tips",
+    "hydroponics",
+    "home grow",
+    "indoor",
+    "california",
+    "winter"
+  ],
+  "accentPhrase": "Growing Without Soil",
+  "body": [
+    "If you're planning a legal home garden for the new year, you've probably weighed living soil against a bag of plain potting mix. Hydroponics is the third option: no soil at all. Late December is a good time to learn how these systems work, before you put a plant into one.",
+    "The [UC Master Gardeners of Orange County](https://www.ucanr.edu/site/uc-master-gardeners-orange-county/hydroponics-orange-county) describe hydroponics as growing plants in a nutrient-rich water solution. Many systems also use an inert medium such as coconut coir, perlite or vermiculite to support the roots. The university's guide covers garden plants generally, but the mechanics apply to cannabis too.",
+    "This guide is for adults 21 and older. California [allows adults to grow up to six plants at home](https://www.cannabis.ca.gov/consumers/whats-legal/), and [state law](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=11362.2.) requires the plants to be kept in a locked space, out of sight from public places. Check your city or county rules before setting up.",
+    {
+      "type": "h2",
+      "html": "Where hydroponics helps, and where it bites",
+      "glance": "Hydroponics avoids soil-borne weeds but depends on regular monitoring and, in most systems, electricity."
+    },
+    "According to the Orange County guide, hydroponic plants have steady access to water and nutrients, and the grower has more control over nutrient levels. The systems reduce the risk of many soil-borne diseases and eliminate weeding. Because nutrient solution can be recirculated, they can use less water than an outdoor soil garden.",
+    "The tradeoff is that there's very little buffer between you and the roots. Most systems run on electricity for pumps, and an extended power outage or equipment failure can stress or kill plants. If a root problem develops in a shared reservoir, it can spread quickly through the solution.",
+    "Setup also tends to cost more than a simple container of soil. If you've enjoyed the slower routine of [living soil](https://thestonerpost.com/grow/living-soil-organic-amendments-california-home-grows/), expect hydroponics to ask for more frequent attention.",
+    {
+      "type": "h2",
+      "html": "Passive systems and pumped systems",
+      "glance": "Passive hydroponic systems move water without power; active systems use pumps."
+    },
+    "The Master Gardeners divide hydroponics into passive and active designs. Passive systems use no pumps. In the Kratky method, developed at the University of Hawaiʻi, the plant sits above a reservoir, and as it drinks, the falling water level leaves an air gap that supplies oxygen. Wick systems pull solution upward through a growing medium by capillary action.",
+    "The Orange County guide recommends Kratky setups mainly for fast-growing leafy greens and herbs, so they're a poor fit for a cannabis crop.",
+    "Active systems use pumps. In deep water culture, roots hang in a reservoir while an air pump and air stone keep the water oxygenated. In a Dutch bucket system, a pump drips solution into individual buckets of growing medium, and the excess drains away. Ebb-and-flow systems flood a tray on a timer and then let it drain.",
+    "Dutch bucket designs come in two versions. Recirculating systems send the runoff back to the reservoir, while drain-to-waste systems discard it. With separate buckets, each plant has its own medium, which makes it easier to take one plant out without disturbing the others.",
+    {
+      "type": "h2",
+      "html": "Test your water before adding fertilizer",
+      "glance": "University of Missouri Extension says source water should be tested before mixing a hydroponic solution."
+    },
+    "A [University of Missouri Extension guide](https://extension.missouri.edu/publications/g6984) says the only way to know whether your water is suitable for hydroponics is to test it. Labs offer irrigation tests covering pH, electrical conductivity, alkalinity and individual elements. Southern California tap water varies by supplier; our [guide to SoCal tap water](https://thestonerpost.com/grow/socal-tap-water-ph-home-grow-basics/) covers where to find local water reports.",
+    "Missouri puts the optimum pH for most hydroponic crops at 5.5 to 6.5, with exceptions depending on the crop. Outside that range, plants may not take up nutrients that are present in the water, or some nutrients may become too available.",
+    "Electrical conductivity, or EC, tells you how many dissolved nutrients and minerals are in the solution. It doesn't tell you which ones. Missouri notes that a reading can be on target while individual nutrients are out of balance, either because the source water contributes minerals or because the fertilizer mix is wrong.",
+    {
+      "type": "h2",
+      "html": "A simple routine for the reservoir",
+      "glance": "Regular checks should cover water level, pH, EC and whether pumps are working."
+    },
+    "The Orange County guide says active systems need regular checks of nutrient concentration, water level and pH, along with inspections for leaks, blockages and equipment failures. Write those readings down in one notebook. A few weeks of notes will show you how quickly your plants drink and how fast the pH drifts.",
+    "The [Missouri guide](https://extension.missouri.edu/publications/g6984) also lists dissolved oxygen and temperature among the things to monitor, and its water-quality table calls for dissolved oxygen above 6 parts per million in source water. If you're running deep water culture, the air stone is what keeps oxygen coming, so check for bubbles every time you check the water.",
+    "Plan for a power failure too. You don't need a generator for one or two plants, but you should know which parts of your system stop working when the power goes out and how you'll bring the system back up.",
+    "If you do see drooping or discolored leaves, don't assume right away that the plant needs more fertilizer. Our guide to [reading nutrient deficiency symptoms](https://thestonerpost.com/grow/cannabis-nutrient-deficiency-leaf-symptoms/) and our piece on [overwatered plants](https://thestonerpost.com/grow/overwatered-cannabis-plant-signs-and-fix/) can help you sort out the cause.",
+    "Start with one plant if it's your first hydroponic run. Cleaning a single reservoir and learning its habits is a lot easier than troubleshooting six at once.",
+    "Running a hydroponic setup at home? Send photos and notes through the [Submit Your Grow form](https://thestonerpost.com/grow/#submit-your-grow)."
+  ],
+  "sources": [
+    {
+      "label": "UC Master Gardeners of Orange County, Hydroponics for the Home Gardener",
+      "href": "https://www.ucanr.edu/site/uc-master-gardeners-orange-county/hydroponics-orange-county"
+    },
+    {
+      "label": "University of Missouri Extension, Hydroponic Nutrient Solutions",
+      "href": "https://extension.missouri.edu/publications/g6984"
+    },
+    {
+      "label": "California Department of Cannabis Control, what's legal",
+      "href": "https://www.cannabis.ca.gov/consumers/whats-legal/"
+    },
+    {
+      "label": "California Health and Safety Code 11362.2",
+      "href": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=11362.2."
+    }
+  ],
+  "statCallout": {
+    "number": "5.5",
+    "label": "Usual low end of the hydroponic pH range",
+    "afterParagraph": 12
+  },
+  "pullQuote": {
+    "text": "The tradeoff is that there's very little buffer between you and the roots.",
+    "kicker": "The Stoner Post · Grow Tips",
+    "afterParagraph": 9
+  },
+  "image": {
+    "image": "images/articles/photos/hydroponics-basics-california-home-grow-without-soil-hero.webp",
+    "og": "images/articles/photos/hydroponics-basics-california-home-grow-without-soil-og.jpg",
+    "alt": "Two leafy cannabis plants growing in buckets inside a reflective indoor grow tent.",
+    "caption": "File photo: cannabis plants in a deep water culture hydroponic system. Photo by Plantlady223, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Plantlady223",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_hydroponic_cannabis_plants.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-grow-coco-coir-brick.png",
+      "alt": "Editorial gouache illustration of a fibrous compressed coconut coir growing brick.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-grow-nutrient-dropper.png",
+      "alt": "Editorial gouache illustration of a glass organic plant nutrient bottle with a measuring cap.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "afterParagraph": 7
+    },
+    {
+      "src": "images/articles/spot/lib-grow-ph-meter.png",
+      "alt": "Editorial gouache illustration of a handheld waterproof water pH testing pen.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 16
+    }
+  ]
+}

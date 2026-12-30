@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "title": "What You Need to Know Today",
-  "intro": "Cannabis lab reports, Santa Ana craft makers, a new Vista manufacturer, winter frost, Cypress Hill and two state cannabis updates, in one line each. Sources linked.",
+  "intro": "SoCal cannabis nurseries, craft shops, home hydroponics, a Jay and Silent Bob game, and new laws at the state and federal level, in one line each. Sources linked.",
   "items": [
     {
-      "text": "Ask for the Lab Report: 14 of California's 18 Cannabis Testing Labs Are in SoCal",
+      "text": "Before the Jar: 75 Licensed Cannabis Nurseries Raise SoCal's Clones",
       "url": "https://search.cannabis.ca.gov/",
       "source": "California DCC license search",
-      "ours": "https://thestonerpost.com/culture/socal-cannabis-testing-labs-read-certificate-of-analysis/",
+      "ours": "https://thestonerpost.com/culture/socal-cannabis-nurseries-clones-craft-growers/",
       "tag": "SoCal Local"
     },
     {
-      "text": "Santa Ana's Craft Side: Northern California Flower Becomes Orange County Rosin and Gummies",
-      "url": "https://www.travelsantaana.com/cannabis-blog/post/santa-anas-craft-cannabis-scene-a-connection-to-the-emerald-triangles-legacy/",
-      "source": "Travel Santa Ana",
-      "ours": "https://thestonerpost.com/culture/santa-ana-craft-cannabis-my-green-network-tropicanna/",
+      "text": "At Least 10 States Start New Cannabis or Hemp Rules on New Year's Day",
+      "url": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
+      "source": "The Marijuana Herald",
+      "ours": "https://thestonerpost.com/news/2026/12/30/january-1-2027-cannabis-laws-ten-states/",
+      "tag": "State"
+    },
+    {
+      "text": "DEA Judge Pushes Marijuana Rescheduling Filings Into February",
+      "url": "https://www.marijuanamoment.net/dea-judge-gives-trump-administration-more-time-to-object-to-his-marijuana-rescheduling-recommendation-potentially-delaying-final-decision/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/30/dea-judge-extends-marijuana-rescheduling-deadlines-february/",
+      "tag": "Federal"
+    },
+    {
+      "text": "Inside a Long Beach Microbusiness That Sells Weed Grown Under Its Own Roof",
+      "url": "https://chroniclb.com/about",
+      "source": "Chronic Long Beach",
+      "ours": "https://thestonerpost.com/culture/long-beach-chronic-cal-hgh-house-grown-cannabis/",
       "tag": "Lifestyle & Culture"
     },
     {
-      "text": "Vista Gets a New Cannabis Manufacturer as SOCAL-ORGANICS Receives State Licenses",
-      "url": "https://search.cannabis.ca.gov/",
-      "source": "California DCC license search",
-      "ours": "https://thestonerpost.com/culture/vista-socal-organics-new-cannabis-manufacturer-distribution/",
-      "tag": "SoCal Local"
+      "text": "How a Family-Run Desert Hot Springs Company Makes Concentrates for Its Own and Other Brands",
+      "url": "https://desertgrowdhs.com/",
+      "source": "Desert Grow",
+      "ours": "https://thestonerpost.com/culture/desert-hot-springs-desert-grow-family-cannabis-manufacturing/",
+      "tag": "Lifestyle & Culture"
     },
     {
-      "text": "Protecting a Legal California Home Garden From Winter Frost and Rain",
-      "url": "https://ucanr.edu/blog/garden-notes/article/protecting-plants-extreme-cold",
-      "source": "UC Master Gardeners",
-      "ours": "https://thestonerpost.com/grow/winter-frost-rain-protection-california-home-grow/",
+      "text": "Growing Without Soil: A Beginner's Guide to Hydroponics for California Home Gardens",
+      "url": "https://www.ucanr.edu/site/uc-master-gardeners-orange-county/hydroponics-orange-county",
+      "source": "UC Master Gardeners of Orange County",
+      "ours": "https://thestonerpost.com/grow/hydroponics-basics-california-home-grow-without-soil/",
       "tag": "Grow"
     },
     {
-      "text": "Cypress Hill Says the Music Business Kept Rejecting Its Weed Songs Before a Double-Platinum Debut",
-      "url": "https://parade.com/news/cypress-hill-at-35-first-album-is-timeless",
-      "source": "Parade",
-      "ours": "https://thestonerpost.com/news/2026/12/29/cypress-hill-debut-35-years-south-gate-weed-rap/",
+      "text": "Jay and Silent Bob's Weed Farming Game Finishes Its First Playtest Ahead of 2027",
+      "url": "https://store.steampowered.com/app/4902580/",
+      "source": "Steam",
+      "ours": "https://thestonerpost.com/news/2026/12/30/jay-and-silent-bob-joint-venture-farming-game-2027/",
       "tag": "Pop Culture"
-    },
-    {
-      "text": "Massachusetts Lawmakers Reach Deal to Let Veterans Get Medical Marijuana Cards With VA Records",
-      "url": "https://malegislature.gov/Bills/194/H5759",
-      "source": "Massachusetts General Court",
-      "ours": "https://thestonerpost.com/news/2026/12/29/massachusetts-bill-veterans-medical-marijuana-va-records/",
-      "tag": "State"
-    },
-    {
-      "text": "Virginia Sends Final Recreational Weed Sales Rules to Attorney General for Review",
-      "url": "https://www.townhall.virginia.gov/L/viewstage.cfm?stageid=11416",
-      "source": "Virginia Regulatory Town Hall",
-      "ours": "https://thestonerpost.com/news/2026/12/29/virginia-adult-use-cannabis-regulations-attorney-general/",
-      "tag": "State"
     }
   ]
 }

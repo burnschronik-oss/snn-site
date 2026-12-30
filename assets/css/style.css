@@ -2247,3 +2247,6 @@ main.adv .adv-compliance{margin:12px 0 0;font-size:13px;line-height:1.5;color:va
 .giveaway-closed-chip{display:inline-block;background:var(--lime);color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:4px 12px 3px;font:800 18px/1 var(--disp);letter-spacing:.08em;text-transform:uppercase}
 html[data-theme="light"] .giveaway-closed .giveaway-status{border-left-color:#5a9e00}
 .giveaway .kicker{color:#fff} /* kicker sits on the red skew band; --red-text matched the band in light mode */
+
+.pt-passed{background:#0a6b2e;color:#fff}
+.tk-passed{color:#0a6b2e}html[data-theme="dark"] .tk-passed{color:#b6ff3c}

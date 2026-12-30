@@ -1,0 +1,584 @@
+{
+  "date": "2026-12-30",
+  "issue": 27,
+  "weekday": "Wednesday",
+  "dateDisplay": "December 30, 2026",
+  "dateShort": "Dec. 30, 2026",
+  "location": "Temecula, CA",
+  "ticker": [
+    {
+      "text": "Feature: Before the Jar: 75 Licensed Cannabis Nurseries Raise SoCal's Clones",
+      "link": "https://thestonerpost.com/culture/socal-cannabis-nurseries-clones-craft-growers/"
+    },
+    {
+      "text": "States: At Least 10 States Start New Cannabis or Hemp Rules on New Year's Day",
+      "link": "https://thestonerpost.com/news/2026/12/30/january-1-2027-cannabis-laws-ten-states/"
+    },
+    {
+      "text": "Federal: DEA Judge Pushes Marijuana Rescheduling Filings Into February",
+      "link": "https://thestonerpost.com/news/2026/12/30/dea-judge-extends-marijuana-rescheduling-deadlines-february/"
+    },
+    {
+      "text": "Courts: Federal Government Has Until Jan. 20 to Answer Hemp Businesses Seeking to Block THC Ban",
+      "link": "https://thestonerpost.com/news/2026/12/30/texas-judge-january-20-hemp-thc-ban-injunction-deadline/"
+    },
+    {
+      "text": "Lifestyle: Inside a Long Beach Microbusiness That Sells Weed Grown Under Its Own Roof",
+      "link": "https://thestonerpost.com/culture/long-beach-chronic-cal-hgh-house-grown-cannabis/"
+    },
+    {
+      "text": "Lifestyle: How a Family-Run Desert Hot Springs Company Makes Concentrates for Its Own and Other Brands",
+      "link": "https://thestonerpost.com/culture/desert-hot-springs-desert-grow-family-cannabis-manufacturing/"
+    },
+    {
+      "text": "Grow: Growing Without Soil: A Beginner's Guide to Hydroponics for California Home Gardens",
+      "link": "https://thestonerpost.com/grow/hydroponics-basics-california-home-grow-without-soil/"
+    },
+    {
+      "text": "Grow: Indica, Sativa and the Same Strain Name: What Genetic Studies Say About Cannabis Labels",
+      "link": "https://thestonerpost.com/grow/indica-sativa-strain-names-genetics-research/"
+    },
+    {
+      "text": "Pop Culture: Jay and Silent Bob's Weed Farming Game Finishes Its First Playtest Ahead of 2027",
+      "link": "https://thestonerpost.com/news/2026/12/30/jay-and-silent-bob-joint-venture-farming-game-2027/"
+    }
+  ],
+  "topStories": {
+    "intro": "US cannabis news: policy, law, business, science and culture. Our summaries are original; every story links to its source.",
+    "lead": {
+      "category": "Lifestyle & Culture · Craft Cannabis",
+      "categoryClass": "life",
+      "source": "The Stoner Post",
+      "published": "Feature, Dec. 30, 2026",
+      "headline": "Before the Jar: 75 Licensed Cannabis Nurseries Raise SoCal's Clones",
+      "link": {
+        "href": "https://thestonerpost.com/culture/socal-cannabis-nurseries-clones-craft-growers/",
+        "label": "Read the full feature →"
+      },
+      "body": "The flower in a dispensary jar is the end of a long process that starts with a very small plant. Long before trimming and curing, somebody kept the plant that the crop was copied from. In California's licensed market, the businesses that raise those young plants for other companies need a nursery license.\n\nThe Stoner Post™ pulled the Department of Cannabis Control's public license database, refreshed Dec. 29, and counted 256 active nursery licenses statewide. Seventy-five of them are in Southern California's eight counties, from Santa Barbara to the Imperial Valley. That's about 29% of the state's total.",
+      "also": {
+        "href": "https://search.cannabis.ca.gov/",
+        "label": "California DCC license search",
+        "prefix": "source:"
+      },
+      "id": "socal-cannabis-nurseries"
+    },
+    "secondary": [
+      {
+        "category": "Lifestyle & Culture · Craft Cannabis",
+        "categoryClass": "life",
+        "source": "The Stoner Post",
+        "published": "Column, Dec. 30, 2026",
+        "headline": "Inside a Long Beach Microbusiness That Sells Weed Grown Under Its Own Roof",
+        "link": {
+          "href": "https://thestonerpost.com/culture/long-beach-chronic-cal-hgh-house-grown-cannabis/",
+          "label": "Read the full column →"
+        },
+        "body": "Most dispensary menus are a stack of brand names, with very little to tell you how far any of those jars traveled. On Santa Fe Avenue in Long Beach, one shop says some of what's behind the counter was grown and packaged right there.\n\nChronic Long Beach opened in 2010 as a collective, years before California began licensing adult-use cannabis businesses. Its website says the company campaigned for Measure MM, which Long Beach voters passed in 2016 to restore legal dispensary access, and then moved into the licensed market."
+      },
+      {
+        "category": "Grow",
+        "categoryClass": "cult",
+        "source": "The Stoner Post",
+        "published": "Grow, Dec. 30, 2026",
+        "headline": "Growing Without Soil: A Beginner's Guide to Hydroponics for California Home Gardens",
+        "link": {
+          "href": "https://thestonerpost.com/grow/hydroponics-basics-california-home-grow-without-soil/",
+          "label": "Read the grow guide →"
+        },
+        "body": "If you're planning a legal home garden for the new year, you've probably weighed living soil against a bag of plain potting mix. Hydroponics is the third option: no soil at all. Late December is a good time to learn how these systems work, before you put a plant into one.\n\nThe UC Master Gardeners of Orange County describe hydroponics as growing plants in a nutrient-rich water solution. Many systems also use an inert medium such as coconut coir, perlite or vermiculite to support the roots. The university's guide covers garden plants generally, but the mechanics apply to cannabis too."
+      }
+    ],
+    "more": [
+      {
+        "category": "State policy · January laws",
+        "categoryClass": "state",
+        "source": "The Marijuana Herald",
+        "published": "Dec. 29, 2026",
+        "headline": "At Least 10 States Start New Cannabis or Hemp Rules on New Year's Day",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/30/january-1-2027-cannabis-laws-ten-states/",
+          "label": "Read the full story →"
+        },
+        "body": "At least 10 states will put new marijuana or hemp laws and regulations into effect on Friday, Jan. 1, 2027, The Marijuana Herald reported on Dec. 29. The changes range from who can get medical marijuana to how businesses track their inventory.\n\nIn Minnesota, businesses will no longer have to keep medical and adult-use cannabis in separate inventories. Guidance from the Minnesota Office of Cannabis Management says a product will generally be designated medical or adult-use when it's sold. Registered patients keep their exemption from the state's cannabis excise tax."
+      },
+      {
+        "category": "Federal law · Rescheduling",
+        "categoryClass": "fed",
+        "source": "Marijuana Moment",
+        "published": "Published Dec. 29, 2026",
+        "headline": "DEA Judge Pushes Marijuana Rescheduling Filings Into February",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/30/dea-judge-extends-marijuana-rescheduling-deadlines-february/",
+          "label": "Read the full story →"
+        },
+        "body": "The federal government's decision on rescheduling recreational marijuana is slipping further into 2027. On Dec. 29, Drug Enforcement Administration Chief Administrative Law Judge Derek Julius gave the government until Jan. 27 to formally object to his recommendation, which means the case won't reach DEA Administrator Terry Cole until mid-February at the earliest.\n\nJulius recommended on Dec. 18 that marijuana not already moved to Schedule III stay in Schedule I. The government and several opponents of rescheduling had jointly asked for more time on Dec. 23. In his order extending the deadlines, Julius cited the length of his decision and the holidays, Marijuana Moment reported."
+      },
+      {
+        "category": "Courts · Hemp",
+        "categoryClass": "fed",
+        "source": "The Marijuana Herald",
+        "published": "Dec. 29, 2026",
+        "headline": "Federal Government Has Until Jan. 20 to Answer Hemp Businesses Seeking to Block THC Ban",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/30/texas-judge-january-20-hemp-thc-ban-injunction-deadline/",
+          "label": "Read the full story →"
+        },
+        "body": "The federal ban on most intoxicating hemp THC products remains in effect, and the next round of court filings won't wrap up until February. A federal judge in Texas gave the government until Jan. 20, 2027, to respond to hemp businesses' request for a preliminary injunction, The Marijuana Herald reported.\n\nU.S. District Judge James Wesley Hendrix issued the schedule on Dec. 29 in Smoke Scene Express v. United States. Both sides had jointly proposed the dates. The plaintiffs can file their reply by Feb. 1."
+      },
+      {
+        "category": "Lifestyle & Culture · Craft Cannabis",
+        "categoryClass": "life",
+        "source": "The Stoner Post",
+        "published": "Column, Dec. 30, 2026",
+        "headline": "How a Family-Run Desert Hot Springs Company Makes Concentrates for Its Own and Other Brands",
+        "link": {
+          "href": "https://thestonerpost.com/culture/desert-hot-springs-desert-grow-family-cannabis-manufacturing/",
+          "label": "Read the full column →"
+        },
+        "body": "Not every small cannabis brand owns the equipment that makes its products. In Desert Hot Springs, a family-run company makes concentrates under its own labels and does the same kind of work for other licensed businesses.\n\nDesert Grow describes itself as family owned and woman co-founded, with the company established in 2016. Its website says the owners built out their Riverside County facility themselves and that the company's concentrate work goes back to 2009. It launched its first house brand, Canna Valley, in 2021 and a second, Bilancio, in 2022."
+      },
+      {
+        "category": "Grow",
+        "categoryClass": "cult",
+        "source": "The Stoner Post",
+        "published": "Grow, Dec. 30, 2026",
+        "headline": "Indica, Sativa and the Same Strain Name: What Genetic Studies Say About Cannabis Labels",
+        "link": {
+          "href": "https://thestonerpost.com/grow/indica-sativa-strain-names-genetics-research/",
+          "label": "Read the grow guide →"
+        },
+        "body": "Walk past any dispensary menu and you'll see the same sorting system: indica, sativa, hybrid. Growers use those words too, often to describe whether a plant is short and bushy or tall and stretchy. Scientists who have compared the plants directly have found that the labels only roughly match the differences.\n\nIn a 2015 study in PLOS ONE, Jason Sawler and colleagues examined more than 14,000 genetic markers in 81 marijuana samples and 43 hemp samples. Marijuana and hemp were clearly different at the level of the whole genome."
+      },
+      {
+        "category": "Pop Culture",
+        "categoryClass": "pop",
+        "source": "Steam",
+        "published": "Dec. 23, 2026",
+        "headline": "Jay and Silent Bob's Weed Farming Game Finishes Its First Playtest Ahead of 2027",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/30/jay-and-silent-bob-joint-venture-farming-game-2027/",
+          "label": "Read the full story →"
+        },
+        "body": "Jay and Silent Bob are getting their own farming game in 2027, and the developers say the first small playtest is done. In a Dec. 23 update on Steam, the team behind Jay and Silent Bob's Joint Venture said notes from 12 testers are already changing the game.\n\nThe Steam page describes a game in which players turn a rundown backyard into a cannabis farm, crossbreed plants and make friends around town. Starworks Studios is developing it, and Nitrate Games is publishing it. Steam currently lists Windows as the only platform."
+      }
+    ],
+    "calendar": [
+      {
+        "datetime": "2026-12-31",
+        "label": "Dec. 31",
+        "text": "New Year's Eve. California allows cannabis use on private property, not in public places.",
+        "link": {
+          "href": "https://thestonerpost.com/culture/new-years-eve-cannabis-california-hosting-timing-getting-home/",
+          "label": "Our guide"
+        }
+      },
+      {
+        "datetime": "2027-01-01",
+        "label": "Jan. 1",
+        "text": "Medicare's 10-year LEAD Model launches with hemp products meeting the 0.4 mg per container federal THC cap.",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/19/medicare-lead-model-medical-marijuana-june-2027/",
+          "label": "Our story"
+        }
+      },
+      {
+        "datetime": "2027-01-01",
+        "label": "Jan. 1",
+        "text": "California dispensaries must provide a product's certificate of analysis when a customer asks, under AB 1965.",
+        "link": {
+          "href": "https://thestonerpost.com/culture/socal-cannabis-testing-labs-read-certificate-of-analysis/",
+          "label": "Our feature"
+        }
+      },
+      {
+        "datetime": "2027-01-01",
+        "label": "Jan. 1",
+        "text": "New cannabis or hemp laws and regulations start in at least 10 states.",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/30/january-1-2027-cannabis-laws-ten-states/",
+          "label": "Our story"
+        }
+      },
+      {
+        "datetime": "2027-01-08",
+        "label": "Jan. 8",
+        "text": "Supreme Court conference on two marijuana-related cases, including the challenge to Sacramento's residency rule.",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/29/supreme-court-january-8-marijuana-gun-residency-cases/",
+          "label": "Our story"
+        }
+      },
+      {
+        "datetime": "2027-01-12",
+        "label": "Jan. 12",
+        "text": "CDFA begins accepting Cannabis Appellations Program petitions for outdoor, in-ground California cannabis.",
+        "link": {
+          "href": "https://thestonerpost.com/culture/california-cannabis-appellations-open-january/",
+          "label": "Our feature"
+        }
+      },
+      {
+        "datetime": "2027-01-20",
+        "label": "Jan. 20",
+        "text": "Federal government's deadline to respond to hemp businesses seeking a preliminary injunction against the hemp THC ban.",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/30/texas-judge-january-20-hemp-thc-ban-injunction-deadline/",
+          "label": "Our story"
+        }
+      },
+      {
+        "datetime": "2027-01-31",
+        "label": "Jan. 31",
+        "text": "IRS Notice 2027-6 deadline for calendar-year mixed medical/rec operators to split off a separate medical business for 2026 280E relief.",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/19/irs-notice-2027-6-marijuana-tax-relief/",
+          "label": "Our story"
+        }
+      },
+      {
+        "datetime": "2027-06-01",
+        "label": "June 1",
+        "text": "Medicare's LEAD Model expands to allow approved ACOs in legal states to offer eligible state-licensed medical marijuana products.",
+        "link": {
+          "href": "https://thestonerpost.com/news/2026/12/19/medicare-lead-model-medical-marijuana-june-2027/",
+          "label": "Our story"
+        }
+      }
+    ]
+  },
+  "deals": {
+    "intro": "Verified SoCal dispensary deals from active California DCC licensees, checked Dec. 30, 2026. Confirm current store hours and menu pricing before you drive. Temecula does not allow retail storefronts; the closest licensed shops are in Wildomar, Lake Elsinore and Vista.",
+    "items": [
+      {
+        "region": "San Diego County · Vista",
+        "name": "The Cake House Vista",
+        "where": "1275 S Santa Fe Ave #103, Vista 92083",
+        "what": "Today's deals include 50% off ALMORA drinks and Heavy Hitters gummies",
+        "details": "On Dec. 30 the Vista page listed 50% off ALMORA lemonade drinks, 50% off Heavy Hitters Midnight Cherry gummies and 50% off select Sluggers infused pre-rolls, plus 50% off a first visit. Daily specials rotate. Confirm hours and stock before you go.",
+        "expires": "Daily rotation; while supplies last.",
+        "license": "C10-0000769-LIC (Adult-Use & Medicinal), exp. 12/29/2027",
+        "checked": "checked 2026-12-30",
+        "link": {
+          "href": "https://cakehousecannabis.com/location/vista/",
+          "label": "Retailer's deal page →"
+        }
+      },
+      {
+        "region": "Riverside County · Wildomar",
+        "name": "The Cake House Wildomar",
+        "where": "32475 Clinton Keith Rd, Wildomar 92595",
+        "what": "Today's deals include 60% off MADE Pippen flower and 50% off select vapes",
+        "details": "Closest licensed Cake House location to Temecula and Murrieta. On Dec. 30 the Wildomar page listed 60% off MADE Pippen flower at $18 for 3.5g, plus 50% off select Claybourne Co. and Connected vapes. Daily specials rotate. Confirm hours and stock before you go.",
+        "expires": "Daily rotation; while supplies last.",
+        "license": "C10-0000859-LIC (Adult-Use & Medicinal), exp. 8/11/2027",
+        "checked": "checked 2026-12-30",
+        "link": {
+          "href": "https://cakehousecannabis.com/location/wildomar/",
+          "label": "Retailer's deal page →"
+        }
+      },
+      {
+        "region": "Riverside County · Lake Elsinore",
+        "name": "Gelato",
+        "where": "31875 Corydon Rd, Ste 140, Lake Elsinore 92530",
+        "what": "\"Happy hour\" 30% off the entire store, plus 50% off select brands",
+        "details": "Posted happy hour windows: 6:00–8:00 a.m., 4:20–5:20 p.m. and 8:30–9:30 p.m., out-the-door pricing with taxes included. On Dec. 30 the weekly deals page also listed 50% off Pacific Reserve, 50% off Rype Edibles and 50% off Miss Grass products. Gelato lists its Dime discount as Mondays only.",
+        "caveat": "The page says \"all month long\" without naming a specific end date. Confirm current hours and stock before you go.",
+        "license": "C10-0000920-LIC (Adult-Use & Medicinal), exp. 12/21/2027",
+        "checked": "checked 2026-12-30",
+        "link": {
+          "href": "https://gelatoretail.com/deals/",
+          "label": "Retailer's deal page →"
+        },
+        "expires": "No end date listed."
+      },
+      {
+        "region": "San Diego · Old Town",
+        "name": "KLOVER",
+        "where": "3500 Estudillo St, San Diego 92110",
+        "what": "30% off everything, every day",
+        "details": "Everyday 30% off shelf prices, plus 50% off select items, in-store and on same-day San Diego delivery. Confirm current hours and stock before going.",
+        "expires": "No end date listed (everyday pricing).",
+        "license": "C10-0000174-LIC (Adult-Use & Medicinal), exp. 6/11/2027",
+        "checked": "checked 2026-12-30",
+        "link": {
+          "href": "https://kloverup.com/deals/",
+          "label": "Retailer's deal page →"
+        }
+      }
+    ],
+    "closest": {
+      "title": "Closest to Temecula",
+      "intro": "Temecula bans storefront dispensaries, so there is no licensed shop in the city. These are active DCC retail licenses in Vista (San Diego County) and Wildomar (Riverside County) checked against the DCC license data refreshed Dec. 29, 2026, on Dec. 30, 2026. Not an endorsement. The Stoner Post doesn't sell cannabis. 21+.",
+      "shops": [
+        {
+          "name": "The Cake House",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "1275 S Santa Fe Ave #103, Vista 92083",
+          "license": "C10-0000769-LIC (Adult-Use and Medicinal), exp. 12/29/2027",
+          "checked": "checked 2026-12-30",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/vista/",
+            "label": "The Cake House →"
+          },
+          "deal": {
+            "what": "50% off a first visit",
+            "details": "Listed on the Vista store page (\"50% Off First Visit\").",
+            "expires": "No end date listed.",
+            "checked": "checked 2026-12-30",
+            "link": {
+              "href": "https://cakehousecannabis.com/location/vista/",
+              "label": "See it on their page →"
+            }
+          }
+        },
+        {
+          "name": "March and Ash",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "2465 Dogwood Way, Suite 100, Vista 92081",
+          "license": "C10-0000636-LIC (Adult-Use and Medicinal), exp. 10/14/2027",
+          "checked": "checked 2026-12-30",
+          "link": {
+            "href": "https://marchandash.com/",
+            "label": "March and Ash →"
+          }
+        },
+        {
+          "name": "STIIIZY Vista",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "415 La Tortuga Dr, Vista 92081",
+          "license": "C10-0000780-LIC (Adult-Use and Medicinal), exp. 2/2/2028",
+          "checked": "checked 2026-12-30",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/vista-dispensary",
+            "label": "STIIIZY Vista →"
+          }
+        },
+        {
+          "name": "Urbn Leaf",
+          "city": "Vista",
+          "county": "San Diego County",
+          "address": "909 Vista Way W, Vista 92083",
+          "license": "C10-0000776-LIC (Adult-Use and Medicinal), exp. 1/15/2027",
+          "checked": "checked 2026-12-30",
+          "link": {
+            "href": "https://www.urbnleaf.com/vista",
+            "label": "Urbn Leaf Vista →"
+          }
+        },
+        {
+          "name": "BUZZ Cannabis",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "22812 Palomar St, Ste 100, Wildomar 92595",
+          "license": "C10-0001371-LIC (Adult-Use and Medicinal), exp. 7/30/2027",
+          "checked": "checked 2026-12-30",
+          "link": {
+            "href": "https://buzzcannabis.com/about/wildomar-palomar",
+            "label": "BUZZ Cannabis →"
+          }
+        },
+        {
+          "name": "The Cake House",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "32475 Clinton Keith Rd, Wildomar 92595",
+          "license": "C10-0000859-LIC (Adult-Use and Medicinal), exp. 8/11/2027",
+          "checked": "checked 2026-12-30",
+          "link": {
+            "href": "https://cakehousecannabis.com/location/wildomar/",
+            "label": "The Cake House →"
+          }
+        },
+        {
+          "name": "STIIIZY Wildomar",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "36330 Hidden Springs Rd, Suite B–C, Wildomar 92595",
+          "license": "C10-0001252-LIC (Adult-Use), exp. 4/6/2027",
+          "checked": "checked 2026-12-30",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/wildomar-dispensary",
+            "label": "STIIIZY Wildomar →"
+          }
+        },
+        {
+          "name": "STIIIZY Mission Trail",
+          "city": "Wildomar",
+          "county": "Riverside County",
+          "address": "33980 Mission Trail, Unit A & B, Wildomar 92592",
+          "license": "C10-0001667-LIC (Adult-Use and Medicinal), exp. 1/28/2028",
+          "checked": "checked 2026-12-30",
+          "link": {
+            "href": "https://www.stiiizy.com/pages/lake-elsinore-dispensary",
+            "label": "STIIIZY Mission Trail →"
+          }
+        }
+      ]
+    }
+  },
+  "foodDay": {
+    "intro": "The unofficial food holiday on today's calendar, plus a verified SoCal spot when we can find one.",
+    "datetime": "2026-12-30",
+    "dateLabel": "Dec 30",
+    "weekday": "Wednesday",
+    "category": "Today's food holiday",
+    "categoryClass": "cult",
+    "title": "Bacon Day",
+    "body": "December 30 is Bacon Day, per National Day Calendar, which notes that the United States and Canada make bacon from pork belly. National Day Calendar also marks today as National Bicarbonate of Soda Day. In downtown San Diego, Hodad's menu lists a single bacon cheeseburger for $17.50 and a double for $28.",
+    "source": {
+      "href": "https://nationaldaycalendar.com/celebrations/bacon-day-december-30",
+      "label": "National Day Calendar →"
+    },
+    "also": {
+      "href": "https://nationaldaycalendar.com/celebrations/national-bicarbonate-of-soda-day-december-30",
+      "label": "National Bicarbonate of Soda Day",
+      "prefix": "also"
+    },
+    "place": {
+      "area": "San Diego · SoCal pick",
+      "name": "Hodad's Downtown",
+      "address": "945 Broadway, San Diego, CA 92101",
+      "hours": "Check current hours before you go",
+      "note": "A mini bacon hamburger is $12 and a BLT is $16.50. The restaurant adds a 3% surcharge to checks. Menu checked Dec. 30, 2026.",
+      "link": {
+        "href": "https://hodadsdowntown.com/food-menu",
+        "label": "See the menu →"
+      },
+      "image": {
+        "image": "images/munchies/hodads-san-diego.webp",
+        "alt": "The colorful storefront and neon sign of Hodad's burger restaurant in San Diego.",
+        "width": 1600,
+        "height": 1200,
+        "caption": "Hodad's in San Diego, photographed in July 2011. Photo by andreasivarsson, CC BY 2.0 via Wikimedia Commons.",
+        "credit": {
+          "author": "andreasivarsson",
+          "source": "Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hodad%27s_-_6077139265.jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        }
+      }
+    }
+  },
+  "munchies": {
+    "intro": "Where to refuel in SoCal when the snack voice gets loud. Updated Dec. 30, 2026. Confirm current hours before you drive.",
+    "places": [
+      {
+        "area": "Los Angeles",
+        "name": "Pink's Hot Dogs",
+        "address": "709 N La Brea Ave, Los Angeles",
+        "hours": "Sunday through Thursday 9:30 a.m. to midnight; Friday and Saturday 9:30 a.m. to 2 a.m., per its site (checked Dec. 30, 2026)",
+        "body": "The family-owned La Brea hot dog stand is open until midnight most nights. Its menu includes the Brando, a 9-inch stretch dog with mustard, onions, chili and shredded cheddar, plus Lord of the Rings, topped with barbecue sauce and onion rings.",
+        "link": {
+          "href": "https://www.pinkshollywood.com/",
+          "label": "pinkshollywood.com →"
+        },
+        "image": {
+          "image": "images/munchies/pinks-hot-dogs.webp",
+          "alt": "The Pink's Hot Dogs stand on La Brea Avenue, with its hand-lettered Hot Dogs, Chili Dogs and Burgers signs above a red walk-up counter.",
+          "width": 1600,
+          "height": 1200,
+          "caption": "Pink's Hot Dogs on La Brea, photographed in July 2023.",
+          "credit": {
+            "author": "Benoît Prieur",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pink%27s_Hot_Dogs_(Los_Angeles)_July_2023.jpg",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        }
+      },
+      {
+        "area": "Los Angeles · Westlake",
+        "name": "Langer's Delicatessen-Restaurant",
+        "address": "704 South Alvarado, Los Angeles, CA 90057",
+        "hours": "Monday through Saturday 8 a.m. to 4 p.m.; closed Sundays and select holidays, per its site (checked Dec. 29, 2026)",
+        "body": "Come before 4 p.m., because this Westlake deli doesn't serve dinner. Its famous No. 19 is a hand-shaved, peppered pastrami sandwich on double-baked rye, and there's a validated parking lot one block east.",
+        "link": {
+          "href": "https://www.langersdeli.com/",
+          "label": "Langer's Deli →"
+        },
+        "image": {
+          "image": "images/munchies/langers-pastrami.webp",
+          "alt": "A pastrami sandwich on rye cut in half, with coleslaw and Swiss cheese, beside a pickle spear on a white plate.",
+          "width": 1600,
+          "height": 1200,
+          "caption": "A pastrami sandwich at Langer's Deli in Los Angeles, photographed in August 2014.",
+          "representative": false,
+          "credit": {
+            "author": "T.Tseng",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pastrami_and_coleslaw_sandwich.jpg",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+          }
+        }
+      },
+      {
+        "area": "Temecula",
+        "name": "Old Town Pub & Grub",
+        "address": "28677 Old Town Front St, Temecula",
+        "hours": "Check current hours before you go",
+        "body": "The menu is basically a love letter to fried things: beer-battered fries and onion rings, pickle chips, cheese curds and a big Bavarian pretzel with jalapeño cheese sauce. Porch seating over Old Town Front Street.",
+        "link": {
+          "href": "https://www.oldtownpubtemecula.com/menu.html",
+          "label": "See the menu →"
+        },
+        "image": {
+          "image": "images/munchies/old-town-pub-grub-onion-rings.webp",
+          "alt": "A pile of golden beer-battered onion rings in a glass bowl lined with paper.",
+          "width": 1500,
+          "height": 1125,
+          "caption": "Representative photo, not from Old Town Pub & Grub: onion rings, one of the fried things on its menu.",
+          "representative": true,
+          "credit": {
+            "author": "Revital Salomon",
+            "source": "Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onion_Rings_in_a_glass_bowl.jpg",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        }
+      }
+    ],
+    "driveLead": "Don't drive high.",
+    "driveRest": "Get the snacks delivered, take a rideshare, or hand the keys to a sober friend."
+  },
+  "picks": {
+    "intro": "What we are tracking, queuing up and checking out across SoCal this Wednesday. Checked Dec. 30, 2026.",
+    "items": [
+      {
+        "kind": "Del Mar · Concert",
+        "title": "Tribal Seeds, The Sound, Thursday, Dec. 31",
+        "body": "The San Diego reggae band plays New Year's Eve with Dubbest and Eureka Sound. Doors open at 7 p.m. and the show starts at 8 p.m.; ages 18 and up.",
+        "link": {
+          "href": "https://bellyup.com/calendar/15035993/tribal-seeds-dubbest-eureka-sound",
+          "label": "Belly Up Presents event page →"
+        }
+      },
+      {
+        "kind": "Game · Steam",
+        "title": "Jay and Silent Bob's Joint Venture",
+        "body": "The Steam page for the farming game, which just finished its first playtest ahead of its planned 2027 release.",
+        "link": {
+          "href": "https://store.steampowered.com/app/4902580/",
+          "label": "Steam store page →"
+        }
+      },
+      {
+        "kind": "Solana Beach · Comedy",
+        "title": "Patrick Warburton, Belly Up, Sunday, Jan. 3",
+        "body": "A seated comedy show with Talon Warburton, rescheduled to Jan. 3 at 8 p.m. Advance general admission is listed at $30.",
+        "link": {
+          "href": "https://bellyup.com/calendar/14890173/patrick-warburton-patrick-warburton-is-still-catholic-w-talon-warburton",
+          "label": "Belly Up event page →"
+        }
+      }
+    ]
+  }
+}

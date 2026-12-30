@@ -1,0 +1,48 @@
+{
+  "slug": "desert-hot-springs-desert-grow-family-cannabis-manufacturing",
+  "position": 6,
+  "date": "2026-12-30",
+  "category": "Lifestyle & Culture · Craft Cannabis",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Dec. 30, 2026",
+  "headline": "How a Family-Run Desert Hot Springs Company Makes Concentrates for Its Own and Other Brands",
+  "dek": "Desert Grow sells two house brands and offers manufacturing and hand packaging to other licensed California cannabis businesses.",
+  "stonerLanguage": "Some local weed brands pay another company to make or package their products. Desert Grow in Riverside County does that work for other licensed businesses and also sells its own brands.",
+  "body": "Not every small cannabis brand owns the equipment that makes its products. In Desert Hot Springs, a family-run company makes concentrates under its own labels and does the same kind of work for other licensed businesses.\n\nDesert Grow describes itself as family owned and woman co-founded, with the company established in 2016. Its website says the owners built out their Riverside County facility themselves and that the company's concentrate work goes back to 2009. It launched its first house brand, Canna Valley, in 2021 and a second, Bilancio, in 2022.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/desert-hot-springs-desert-grow-family-cannabis-manufacturing/",
+    "label": "Read the full story →"
+  },
+  "also": {
+    "href": "https://desertgrowdhs.com/",
+    "label": "Desert Grow, company website",
+    "prefix": "source:"
+  },
+  "accentPhrase": "Desert Hot Springs",
+  "image": {
+    "image": "images/articles/photos/desert-hot-springs-desert-grow-family-cannabis-manufacturing-hero.webp",
+    "og": "images/articles/photos/desert-hot-springs-desert-grow-family-cannabis-manufacturing-og.jpg",
+    "alt": "The multi-level handmade structure of Cabot's Pueblo Museum in Desert Hot Springs.",
+    "caption": "File photo: Cabot's Pueblo Museum in Desert Hot Springs; not Desert Grow's facility. Photo by Jllm06, CC0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Jllm06",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabots-Pueblo-Museum.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-socal-retro-motel-key.png",
+      "alt": "Editorial gouache illustration of a vintage plastic diamond motel keychain with brass key.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ]
+}

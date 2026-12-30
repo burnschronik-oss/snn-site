@@ -1,0 +1,53 @@
+{
+  "slug": "texas-judge-january-20-hemp-thc-ban-injunction-deadline",
+  "position": 4,
+  "date": "2026-12-30",
+  "category": "Courts · Hemp",
+  "categoryClass": "fed",
+  "source": "The Marijuana Herald",
+  "published": "Dec. 29, 2026",
+  "headline": "Federal Government Has Until Jan. 20 to Answer Hemp Businesses Seeking to Block THC Ban",
+  "dek": "A Texas federal judge set a briefing schedule for a preliminary injunction. The ban remains in effect.",
+  "stonerLanguage": "The federal ban on most hemp THC products stays in place for now. A court won't consider the next request to pause it until after both sides finish filing briefs in early February.",
+  "body": "The federal ban on most intoxicating hemp THC products remains in effect, and the next round of court filings won't wrap up until February. A federal judge in Texas gave the government until Jan. 20, 2027, to respond to hemp businesses' request for a preliminary injunction, [The Marijuana Herald reported](https://themarijuanaherald.com/2026/12/federal-judge-sets-january-20-deadline-for-government-to-respond-to-motion-seeking-to-block-nationwide-hemp-thc-ban/).\n\nU.S. District Judge James Wesley Hendrix issued the schedule on Dec. 29 in Smoke Scene Express v. United States. Both sides had jointly proposed the dates. The plaintiffs can file their reply by Feb. 1.\n\nThe restrictions, which took effect Dec. 11, limit finished hemp-derived cannabinoid products to 0.4 milligrams of total THC per container and prohibit certain chemically converted cannabinoids. Hendrix [refused an emergency request](https://thestonerpost.com/news/2026/12/11/hemp-ban-in-effect-judge-denies-bid/) to pause the ban the day before it started.\n\nA preliminary injunction would be a different, still temporary order that could block enforcement of the challenged provisions while the lawsuit proceeds. The businesses [asked Hendrix to reconsider](https://thestonerpost.com/news/2026/12/18/hemp-businesses-ask-judge-reconsider-ban-ruling/) his earlier ruling on Dec. 17.\n\nHendrix hasn't set a hearing date or said when he'll rule. California dispensaries operate under the state's own cannabis licensing system, which the federal hemp change didn't directly alter.",
+  "link": {
+    "href": "https://themarijuanaherald.com/2026/12/federal-judge-sets-january-20-deadline-for-government-to-respond-to-motion-seeking-to-block-nationwide-hemp-thc-ban/",
+    "label": "Read at The Marijuana Herald →"
+  },
+  "also": {
+    "href": "https://thestonerpost.com/culture/hemp-ban-timeline/",
+    "label": "Our hemp ban timeline",
+    "prefix": "background:"
+  },
+  "accentPhrase": "Jan. 20",
+  "statCallout": {
+    "number": "0.4",
+    "label": "Mg of total THC allowed per finished hemp container",
+    "afterParagraph": 3
+  },
+  "image": {
+    "image": "images/articles/photos/texas-judge-january-20-hemp-thc-ban-injunction-deadline-hero.webp",
+    "og": "images/articles/photos/texas-judge-january-20-hemp-thc-ban-injunction-deadline-og.jpg",
+    "alt": "A historic brick federal building with a red tile roof in Lubbock, Texas.",
+    "caption": "File photo: the old federal courthouse in Lubbock, Texas; the current hemp lawsuit is not shown. Photo by Leaflet, CC BY-SA 3.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Leaflet",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lubbock_Texas_Old_Federal_Courthouse.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-policy-legal-dossier.png",
+      "alt": "Editorial gouache illustration of a thick tabbed manila legal dossier tied with red string.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ]
+}

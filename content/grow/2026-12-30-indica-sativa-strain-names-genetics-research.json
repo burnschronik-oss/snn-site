@@ -1,0 +1,105 @@
+{
+  "title": "Indica, Sativa and the Same Strain Name: What Genetic Studies Say About Cannabis Labels",
+  "dek": "DNA and chemical studies have found that familiar indica and sativa labels, and even shared strain names, don't reliably describe what's in the plant.",
+  "stonerLanguage": "The words indica and sativa on a label tell you less than many people think. Plants sold under the same strain name can also differ, so keep your own notes on how each plant grows.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-30",
+  "slug": "indica-sativa-strain-names-genetics-research",
+  "tags": [
+    "grow",
+    "genetics",
+    "strains",
+    "breeding",
+    "craft cannabis",
+    "california"
+  ],
+  "accentPhrase": "Same Strain Name",
+  "body": [
+    "Walk past any dispensary menu and you'll see the same sorting system: indica, sativa, hybrid. Growers use those words too, often to describe whether a plant is short and bushy or tall and stretchy. Scientists who have compared the plants directly have found that the labels only roughly match the differences.",
+    {
+      "type": "h2",
+      "html": "A 2015 DNA study of 124 samples",
+      "glance": "Researchers found hemp was genetically closer to indica-type cannabis than to sativa-type cannabis."
+    },
+    "In a [2015 study in PLOS ONE](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0133292), Jason Sawler and colleagues examined more than 14,000 genetic markers in 81 marijuana samples and 43 hemp samples. Marijuana and hemp were clearly different at the level of the whole genome.",
+    "The link between the marijuana samples' genetics and their reported sativa or indica ancestry was only moderate. The researchers also wrote that marijuana strain names often don't reflect a meaningful genetic identity. One more surprise: hemp turned out to be genetically more similar to indica-type marijuana than to sativa-type strains.",
+    "The authors pointed to a shortage of public collections of cannabis plants. They worried that genetic variation could be lost, partly because cannabis seeds don't stay viable long in storage, and they called for a variety registration system.",
+    {
+      "type": "h2",
+      "html": "Nearly 90,000 lab results tell a similar story",
+      "glance": "A 2022 analysis found that indica, sativa and hybrid labels didn't consistently match products' chemistry."
+    },
+    "A 2022 study led by University of Colorado Boulder researchers looked at chemistry instead of DNA. They analyzed about 90,000 samples from six states, according to the [university's research announcement](https://www.eurekalert.org/news-releases/953627). The team found that products tended to fall into three groups based on their terpenes, the compounds behind cannabis aroma.",
+    "Those terpene groups didn't line up neatly with indica, sativa and hybrid labels. The authors wrote that a sample labeled indica could have a terpene composition indistinguishable from samples labeled sativa or hybrid.",
+    "Products sharing a strain name varied as well. White Tahoe Cookies was surprisingly consistent across products, while Durban Poison was consistently inconsistent, the announcement said.",
+    {
+      "type": "h2",
+      "html": "What this means for a California home grower",
+      "glance": "Tracking where each plant came from and how it grows gives a grower better information than the strain name alone."
+    },
+    "For growers, the practical response is to keep records. Note where a seed or clone came from, when it started flowering, how tall it got and what the finished flower smelled like. Our guides to [phenotype hunting](https://thestonerpost.com/grow/pheno-hunting-california-six-plant-home-grow-limit/) and [Chemdog's breeding history](https://thestonerpost.com/grow/chemdog-35-years-greg-krzanowski-genetics-history/) go further into how growers pick and preserve particular plants.",
+    "Shoppers can do something similar with lab reports. Starting Jan. 1, California dispensaries must provide a product's certificate of analysis when a customer asks, as we explained in [yesterday's feature on cannabis testing labs](https://thestonerpost.com/culture/socal-cannabis-testing-labs-read-certificate-of-analysis/).",
+    "Home cultivation in California is limited to adults 21 and older and [up to six plants](https://www.cannabis.ca.gov/consumers/whats-legal/). Keep plants locked away and out of public view, and check local ordinances.",
+    "Have a plant that grew nothing like its label suggested? Share it through the [Submit Your Grow form](https://thestonerpost.com/grow/#submit-your-grow)."
+  ],
+  "sources": [
+    {
+      "label": "PLOS ONE, Sawler et al., The Genetic Structure of Marijuana and Hemp (Aug. 26, 2015)",
+      "href": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0133292"
+    },
+    {
+      "label": "EurekAlert!, University of Colorado Boulder, What's in your weed? (May 23, 2022)",
+      "href": "https://www.eurekalert.org/news-releases/953627"
+    },
+    {
+      "label": "California Department of Cannabis Control, what's legal",
+      "href": "https://www.cannabis.ca.gov/consumers/whats-legal/"
+    }
+  ],
+  "statCallout": {
+    "number": "124",
+    "label": "Marijuana and hemp samples in the 2015 genetic study",
+    "afterParagraph": 7
+  },
+  "image": {
+    "image": "images/articles/photos/indica-sativa-strain-names-genetics-research-hero.webp",
+    "og": "images/articles/photos/indica-sativa-strain-names-genetics-research-og.jpg",
+    "alt": "A close-up of a frosted cannabis flower and narrow leaves against a black background.",
+    "caption": "File photo: a cannabis plant described by the photographer as sativa. Photo by Davidi1326, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Davidi1326",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Annibale_Genetics_strain_example.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-science-dna-helix.png",
+      "alt": "Editorial gouache illustration of a stylized twisting DNA double helix in charcoal and neon green.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 2
+    },
+    {
+      "src": "images/articles/spot/lib-grow-amber-trichome-macro.png",
+      "alt": "Editorial gouache illustration of glowing translucent golden-amber botanical resin trichome stalks.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "afterParagraph": 5
+    },
+    {
+      "src": "images/articles/spot/lib-science-lab-notebook.png",
+      "alt": "Editorial gouache illustration of an open spiral-bound graph-paper lab notebook with molecular sketches.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 9
+    }
+  ]
+}

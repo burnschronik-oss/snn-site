@@ -27,6 +27,10 @@
       "label": "Rulemaking"
     },
     {
+      "id": "passed",
+      "label": "Passed or Awaiting Start"
+    },
+    {
       "id": "decided",
       "label": "Decided Nov. 2026"
     }
@@ -84,7 +88,7 @@
       "billNumbers": [
         "HB 143"
       ],
-      "summary": "Would let licensed medical cannabis businesses trade across state lines with other medical-only states.",
+      "summary": "Would let licensed medical cannabis businesses trade across state lines with other medical-only states. Separately, under Senate Bill 101, Utah's tax on cannabinoid products drops from 10% to 5.3% on Jan. 1, 2027, and existing sales taxes will also apply.",
       "nextMilestone": "Takes effect May 5, 2027 if enacted",
       "nextDate": "2027-05-05",
       "source": {
@@ -103,7 +107,7 @@
       "billNumbers": [
         "HB 192"
       ],
-      "summary": "Bipartisan lawmakers asked staff to draft legalization bills. Democrats will control both chambers; Gov. Kelly Ayotte (R) is expected to object. Separately, HB 192 would let the state's medical cannabis centers trade across state lines and internationally if federal policy allows, and drop a required warning about federal gun rights.",
+      "summary": "Bipartisan lawmakers asked staff to draft legalization bills. Democrats will control both chambers; Gov. Kelly Ayotte (R) is expected to object. Separately, HB 192 would let the state's medical cannabis centers trade across state lines and internationally if federal policy allows, and drop a required warning about federal gun rights. Separately, Senate Bill 624 takes effect Jan. 1, 2027, restricting hemp-derived THC products and barring their sale to anyone under 21.",
       "nextMilestone": "Session opens Jan. 6, 2027. HB 192 is set for introduction that day",
       "source": {
         "name": "Marijuana Moment",
@@ -205,7 +209,7 @@
       "billNumbers": [
         "DCC-2026-01-R"
       ],
-      "summary": "The Department of Cannabis Control proposed a new multipack category with testing, labeling and tracking rules.",
+      "summary": "The Department of Cannabis Control proposed a new multipack category with testing, labeling and tracking rules. Separately, four California cannabis laws take effect Jan. 1, 2027, including AB 1965, which lets dispensary customers get lab results on request.",
       "nextMilestone": "Public comment closed Dec. 24, 2026; no final rule posted yet",
       "source": {
         "name": "CA Dept. of Cannabis Control",
@@ -218,21 +222,159 @@
     {
       "state": "Massachusetts",
       "code": "MA",
-      "category": "committee",
-      "statusLabel": "Committee Report",
+      "category": "passed",
+      "statusLabel": "Sent to Governor",
       "bills": "H. 5759 supplemental budget",
       "billNumbers": [
         "H. 5759"
       ],
-      "summary": "House and Senate negotiators filed a compromise on Dec. 28 that would let veterans get medical marijuana cards with VA records showing a qualifying diagnosis. It would add PTSD, chronic pain conditions and opioid use disorder as qualifying conditions.",
-      "nextMilestone": "Final votes in both chambers, then the governor",
+      "summary": "Both chambers approved H. 5759 on Dec. 29 (House 141–0, Senate 38–2), and the bill was laid before Gov. Maura Healey. It would let veterans get medical marijuana cards with VA records showing a qualifying diagnosis, and add PTSD, chronic pain conditions and opioid use disorder as qualifying conditions.",
+      "nextMilestone": "Decision by Gov. Maura Healey",
       "source": {
         "name": "Massachusetts General Court",
         "url": "https://malegislature.gov/Bills/194/H5759",
-        "date": "2026-12-28"
+        "date": "2026-12-29"
       },
-      "ticker": "Lawmakers reach deal on medical cannabis cards for veterans",
-      "checkedDate": "2026-12-29"
+      "ticker": "Legislature sends veterans medical cannabis bill to governor",
+      "checkedDate": "2026-12-30"
+    },
+    {
+      "state": "Minnesota",
+      "code": "MN",
+      "category": "passed",
+      "statusLabel": "Starts Jan. 1, 2027",
+      "bills": "SF 4401",
+      "billNumbers": [
+        "SF 4401"
+      ],
+      "summary": "Medical and adult-use cannabis inventories can be combined. A product is designated medical or adult-use when sold, and registered patients keep their cannabis excise tax exemption.",
+      "nextMilestone": "Takes effect Jan. 1, 2027",
+      "nextDate": "2027-01-01",
+      "source": {
+        "name": "The Marijuana Herald",
+        "url": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
+        "date": "2026-12-29"
+      },
+      "ticker": "Medical and adult-use cannabis supply chains merge Jan. 1",
+      "checkedDate": "2026-12-30"
+    },
+    {
+      "state": "Oregon",
+      "code": "OR",
+      "category": "passed",
+      "statusLabel": "Starts Jan. 1, 2027",
+      "bills": "HB 4142",
+      "billNumbers": [
+        "HB 4142"
+      ],
+      "summary": "Hospice, palliative care and other symptom management become qualifying conditions for medical marijuana.",
+      "nextMilestone": "Takes effect Jan. 1, 2027",
+      "nextDate": "2027-01-01",
+      "source": {
+        "name": "The Marijuana Herald",
+        "url": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
+        "date": "2026-12-29"
+      },
+      "ticker": "Medical marijuana qualifying conditions expand Jan. 1",
+      "checkedDate": "2026-12-30"
+    },
+    {
+      "state": "Washington",
+      "code": "WA",
+      "category": "passed",
+      "statusLabel": "Starts Jan. 1, 2027",
+      "bills": "HB 2152",
+      "billNumbers": [
+        "HB 2152"
+      ],
+      "summary": "Certain hospitals, nursing homes and hospice centers must allow terminally ill patients to use medical marijuana on site. Smoking and vaping remain prohibited.",
+      "nextMilestone": "Takes effect Jan. 1, 2027",
+      "nextDate": "2027-01-01",
+      "source": {
+        "name": "The Marijuana Herald",
+        "url": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
+        "date": "2026-12-29"
+      },
+      "ticker": "Care facilities must allow medical marijuana use by some patients Jan. 1",
+      "checkedDate": "2026-12-30"
+    },
+    {
+      "state": "Iowa",
+      "code": "IA",
+      "category": "passed",
+      "statusLabel": "Starts Jan. 1, 2027",
+      "bills": "HF 990",
+      "billNumbers": [
+        "HF 990"
+      ],
+      "summary": "New medical cannabis regulations remove residency requirements and restore a $25 registration fee for veterans; the standard fee is $100.",
+      "nextMilestone": "Takes effect Jan. 1, 2027",
+      "nextDate": "2027-01-01",
+      "source": {
+        "name": "The Marijuana Herald",
+        "url": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
+        "date": "2026-12-29"
+      },
+      "ticker": "Medical cannabis rules drop residency requirement Jan. 1",
+      "checkedDate": "2026-12-30"
+    },
+    {
+      "state": "Nevada",
+      "code": "NV",
+      "category": "passed",
+      "statusLabel": "Starts Jan. 1, 2027",
+      "bills": "SB 41",
+      "billNumbers": [
+        "SB 41"
+      ],
+      "summary": "Cannabis businesses need a separate cannabis tax permit from the Department of Taxation for each physical location.",
+      "nextMilestone": "Takes effect Jan. 1, 2027",
+      "nextDate": "2027-01-01",
+      "source": {
+        "name": "The Marijuana Herald",
+        "url": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
+        "date": "2026-12-29"
+      },
+      "ticker": "Cannabis businesses need separate tax permits Jan. 1",
+      "checkedDate": "2026-12-30"
+    },
+    {
+      "state": "New Jersey",
+      "code": "NJ",
+      "category": "passed",
+      "statusLabel": "Starts Jan. 1, 2027",
+      "bills": "Cannabis Regulatory Commission fee change",
+      "billNumbers": [],
+      "summary": "The fee cultivators pay on recreational marijuana doubles from $2.50 to $5 an ounce, under a change the Cannabis Regulatory Commission approved Dec. 10.",
+      "nextMilestone": "Takes effect Jan. 1, 2027",
+      "nextDate": "2027-01-01",
+      "source": {
+        "name": "The Marijuana Herald",
+        "url": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
+        "date": "2026-12-29"
+      },
+      "ticker": "Cultivator fee doubles to $5 an ounce Jan. 1",
+      "checkedDate": "2026-12-30"
+    },
+    {
+      "state": "Alaska",
+      "code": "AK",
+      "category": "passed",
+      "statusLabel": "Starts Jan. 1, 2027",
+      "bills": "HB 239",
+      "billNumbers": [
+        "HB 239"
+      ],
+      "summary": "People with certain marijuana possession convictions can ask that those records be withheld from public background checks.",
+      "nextMilestone": "Takes effect Jan. 1, 2027",
+      "nextDate": "2027-01-01",
+      "source": {
+        "name": "The Marijuana Herald",
+        "url": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
+        "date": "2026-12-29"
+      },
+      "ticker": "Some marijuana possession records can be withheld from background checks Jan. 1",
+      "checkedDate": "2026-12-30"
     }
   ],
   "decided": [

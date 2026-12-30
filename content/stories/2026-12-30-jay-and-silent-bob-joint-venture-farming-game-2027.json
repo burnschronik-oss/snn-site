@@ -1,0 +1,53 @@
+{
+  "slug": "jay-and-silent-bob-joint-venture-farming-game-2027",
+  "position": 9,
+  "date": "2026-12-30",
+  "category": "Pop Culture",
+  "categoryClass": "pop",
+  "source": "Steam",
+  "published": "Dec. 23, 2026",
+  "headline": "Jay and Silent Bob's Weed Farming Game Finishes Its First Playtest Ahead of 2027",
+  "dek": "Developers of Jay and Silent Bob's Joint Venture added hangouts with familiar View Askew characters. The game still has no exact release date.",
+  "stonerLanguage": "The cozy farming game starring Jay and Silent Bob is still in development for Windows PCs, with a planned 2027 release. Players will grow and crossbreed virtual cannabis plants.",
+  "body": "Jay and Silent Bob are getting their own farming game in 2027, and the developers say the first small playtest is done. In a [Dec. 23 update on Steam](https://store.steampowered.com/news/app/4902580/view/1852363463757763), the team behind *Jay and Silent Bob's Joint Venture* said notes from 12 testers are already changing the game.\n\nThe [Steam page](https://store.steampowered.com/app/4902580/) describes a game in which players turn a rundown backyard into a cannabis farm, crossbreed plants and make friends around town. Starworks Studios is developing it, and Nitrate Games is publishing it. Steam currently lists Windows as the only platform.\n\nKevin Smith announced the project at San Diego Comic-Con in July, [The Hollywood Reporter wrote](https://www.hollywoodreporter.com/movies/movie-news/jay-and-silent-bob-weed-farming-video-game-in-the-works-1236657425/). Smith and Jason Mewes have both been involved in development. Smith, a man who has built a career on standing outside a convenience store, called it a growing game and made the obvious joke about playing with himself.\n\nThe latest build lets players invite characters over once a day for a hangout. Jay, Silent Bob and Dante always accept, while other characters show up after the player befriends them. An [earlier Dec. 17 update](https://store.steampowered.com/news/app/4902580/view/1852363463734664) described improvements to planting controls and a clearer breeding tent for making a first strain.\n\nThe developers stressed that the game isn't out yet. There's no console version listed on Steam.",
+  "link": {
+    "href": "https://store.steampowered.com/app/4902580/",
+    "label": "See the game on Steam →"
+  },
+  "also": {
+    "href": "https://www.hollywoodreporter.com/movies/movie-news/jay-and-silent-bob-weed-farming-video-game-in-the-works-1236657425/",
+    "label": "The Hollywood Reporter",
+    "prefix": "also:"
+  },
+  "accentPhrase": "Weed Farming Game",
+  "statCallout": {
+    "number": "12",
+    "label": "Players in the game's first playtest",
+    "afterParagraph": 3
+  },
+  "image": {
+    "image": "images/articles/photos/jay-and-silent-bob-joint-venture-farming-game-2027-hero.webp",
+    "og": "images/articles/photos/jay-and-silent-bob-joint-venture-farming-game-2027-og.jpg",
+    "alt": "A row of colorful vintage pinball machines in a museum.",
+    "caption": "File photo: vintage pinball machines; not the Jay and Silent Bob game. Photo by James Brooks, CC BY 2.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "James Brooks",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinball_museum_old_machines.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-pop-game-controller.png",
+      "alt": "Editorial gouache illustration of a sleek matte-black wireless game controller with neon-green accents.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ]
+}
