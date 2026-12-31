@@ -1,0 +1,105 @@
+{
+  "title": "What to Do With Old Cannabis Stalks and Leaves From a Home Garden",
+  "dek": "Healthy plant debris can go into a backyard compost pile, but diseased plants should stay out. Licensed California farms follow a separate set of waste rules.",
+  "stonerLanguage": "We'd compost healthy leftover leaves and stems, and keep moldy or pest-covered plants out of the compost. Lock away any remaining flower until you've disposed of it.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-31",
+  "slug": "home-cannabis-garden-plant-waste-composting",
+  "tags": [
+    "grow tips",
+    "home grow",
+    "compost",
+    "outdoor",
+    "california",
+    "winter"
+  ],
+  "accentPhrase": "Old Cannabis Stalks",
+  "body": [
+    "An outdoor garden can look pretty bare by the last day of December, but there are usually still leftovers around: cut stalks leaning against a fence, dry leaves in empty pots, a pile of stems behind the shed. We'd clear those out before starting anything new in January.",
+    "This article is for adults 21 and older. California allows adults 21 and older to grow up to six cannabis plants at home, and cities and counties can set stricter rules, according to the [Department of Cannabis Control](https://www.cannabis.ca.gov/consumers/whats-legal/). Check your state and local laws before growing.",
+    {
+      "type": "h2",
+      "html": "Sort healthy plants from diseased ones",
+      "glance": "EPA advises keeping diseased and pest-infested plants out of home compost."
+    },
+    "The [U.S. Environmental Protection Agency](https://www.epa.gov/recycle/composting-home) describes composting as the breakdown of organic material by microorganisms that need oxygen. Its list of materials to keep out of a home compost pile includes diseased and pest-infested plants. It also lists treated or painted wood, so old stakes and scraps of lumber shouldn't go in either.",
+    "We start by separating anything with signs of mold or a heavy insect problem. If a plant gave you trouble during the season, bag those remains securely and check with your local waste service about disposal. Don't mix usable flower into an open compost pile where children, pets or other animals could get to it.",
+    {
+      "type": "h2",
+      "html": "Mix green material with dry browns",
+      "glance": "EPA recommends at least two to three times as much brown material as green material, by volume."
+    },
+    "For healthy debris, EPA suggests chopping or breaking material into smaller pieces so it breaks down faster. Thick stems take longer than soft leaves, and cutting them up makes the pile easier to turn.",
+    "A compost pile needs both carbon and nitrogen. EPA recommends at least two to three times the volume of brown material, such as dry leaves and twigs, to the volume of green material, such as food scraps. Fresh leaves and green stems count as wetter material, while dried stalks are closer to the brown side.",
+    "Keep the pile about as damp as a wrung-out sponge, according to the agency. A bad smell usually means the pile is too wet or needs more air. Turning it occasionally helps, and EPA says finished compost should then cure for at least four weeks.",
+    {
+      "type": "h2",
+      "html": "What licensed farms have to do",
+      "glance": "California's commercial cannabis waste regulation applies to licensees and requires secured waste storage."
+    },
+    "Commercial growers operate under [California's cannabis waste regulation](https://www.law.cornell.edu/regulations/california/4-CCR-17223). It requires licensees to keep a written waste management plan and lists allowed disposal methods, including composting on the premises, collection by a permitted waste hauler and taking waste to a staffed facility.",
+    "Licensed businesses also have to store that waste in a secured area with restricted access until disposal. The regulation is written for licensees. Home gardeners should follow their own city's or county's rules for green waste, since local collection programs decide what they'll accept.",
+    {
+      "type": "h2",
+      "html": "Clean the emptied pots",
+      "glance": "UC guidance on winter weeds recommends monitoring garden beds through the cooler months."
+    },
+    "Once the debris is gone, we'd empty and clean any containers we're putting away, and pull weeds that have sprouted in the surrounding beds. We wrote a separate piece today about [common groundsel](https://thestonerpost.com/grow/common-groundsel-winter-weeds-california-home-garden/), a winter weed that shows up in California gardens.",
+    "Write down what worked and what didn't while you still remember the season. We keep those notes with our garden supplies, which saves us from trying to reconstruct everything in spring."
+  ],
+  "sources": [
+    {
+      "label": "U.S. Environmental Protection Agency, Composting at Home (read Dec. 31, 2026)",
+      "href": "https://www.epa.gov/recycle/composting-home"
+    },
+    {
+      "label": "California Code of Regulations, Title 4, section 17223, Waste Management (read Dec. 31, 2026)",
+      "href": "https://www.law.cornell.edu/regulations/california/4-CCR-17223"
+    },
+    {
+      "label": "California Department of Cannabis Control, what's legal (read Dec. 31, 2026)",
+      "href": "https://www.cannabis.ca.gov/consumers/whats-legal/"
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/home-cannabis-garden-plant-waste-composting-hero.webp",
+    "og": "images/articles/photos/home-cannabis-garden-plant-waste-composting-og.jpg",
+    "alt": "A bin filled with cut grass, leaves and other green garden waste.",
+    "caption": "File photo: green garden material collected for composting. Photo by Ksd5, CC0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Ksd5",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Compost_pile.JPG",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-grow-compost-bucket.png",
+      "alt": "Editorial gouache illustration of a sage-green enamel kitchen compost pail with a lid.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-grow-trim-shears.png",
+      "alt": "Editorial gouache illustration of spring-loaded stainless steel bud trimming shears.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "afterParagraph": 5
+    },
+    {
+      "src": "images/articles/spot/lib-grow-drying-rack.png",
+      "alt": "Editorial gouache illustration of a tiered hanging mesh herb drying rack.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 8
+    }
+  ]
+}

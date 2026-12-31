@@ -1,0 +1,48 @@
+{
+  "slug": "new-years-eve-traditions-grapes-hogmanay-auld-lang-syne",
+  "position": 9,
+  "date": "2026-12-31",
+  "category": "Lifestyle & Culture · Column",
+  "categoryClass": "cult",
+  "source": "The Stoner Post",
+  "published": "Dec. 31, 2026",
+  "headline": "Twelve Grapes, One Bad Song and a Midnight Countdown: My Case for a Properly Weird New Year's Eve",
+  "dek": "From Spanish grapes to Scottish first-footers, the rituals people drag out on Dec. 31 are stranger than any party I've been invited to lately. I'd like to bring some of them into the living room.",
+  "stonerLanguage": "Lots of New Year's Eve traditions involve food, a little luck and being with people you know. If cannabis is part of your night, keep it separate from food that everyone shares.",
+  "body": "Every December 31, somebody asks what I'm doing tonight, and the question lands like a pop quiz. There's an unspoken expectation that the last night of the year needs a reservation, a dress code or at least a convincing lie. I think we've been overcomplicating it. People all over the world have handled this evening for generations by eating something specific and singing a song whose words they only half remember.\n\nI've been reading up on those customs, and I'm taking the best ones for my own New Year's Eve. The Stoner Post™ readers who plan to stay home, and those heading out to a party, can steal whichever ones they like.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/new-years-eve-traditions-grapes-hogmanay-auld-lang-syne/",
+    "label": "Read the full column →"
+  },
+  "also": {
+    "href": "https://www.yahoo.com/lifestyle/food-drink/articles/twelve-grapes-collard-greens-roast-160025366.html",
+    "label": "Yahoo, Twelve grapes, collard greens, roast goose: what readers eat for a lucky new year",
+    "prefix": "source:"
+  },
+  "accentPhrase": "Properly Weird",
+  "image": {
+    "image": "images/articles/photos/new-years-eve-traditions-grapes-hogmanay-auld-lang-syne-hero.webp",
+    "og": "images/articles/photos/new-years-eve-traditions-grapes-hogmanay-auld-lang-syne-og.jpg",
+    "alt": "A close-up of bunches of green grapes filling the frame.",
+    "caption": "File photo: green grapes, traditionally eaten at midnight on New Year's Eve in Spain. Photo by Thamizhpparithi Maari, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Thamizhpparithi Maari",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seedless_grapes_of_Kallidaikurichi.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-pop-neon-disco-ball.png",
+      "alt": "Editorial gouache illustration of a gleaming mirrored disco ball reflecting emerald and gold glints.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ]
+}

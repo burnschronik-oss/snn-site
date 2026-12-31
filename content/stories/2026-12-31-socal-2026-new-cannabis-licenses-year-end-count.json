@@ -1,0 +1,43 @@
+{
+  "slug": "socal-2026-new-cannabis-licenses-year-end-count",
+  "position": 7,
+  "date": "2026-12-31",
+  "category": "Lifestyle & Culture · SoCal Local",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Dec. 31, 2026",
+  "headline": "SoCal Ends 2026 With 284 Active Cannabis Licenses Issued This Year",
+  "dek": "Los Angeles County leads the region, and 65 of the new licenses are for retail storefronts. We counted the state's records on the last day of the year.",
+  "stonerLanguage": "We found 284 active Southern California cannabis licenses that the state issued in 2026. Sixty-five of those are storefront retailers, and none of the new licenses are in Temecula.",
+  "body": "Southern California is closing out the year with 284 active cannabis licenses that were issued in 2026. We pulled the [Department of Cannabis Control's license data](https://search.cannabis.ca.gov/) on Dec. 31; the department last refreshed it Dec. 30.\n\nAcross the whole state, 754 active licenses carry a 2026 issue date. Our count covers Los Angeles, Orange, Riverside, San Bernardino, San Diego, Ventura, Santa Barbara and Imperial counties, which together account for about 38% of that total.\n\nLos Angeles County has 90 of the regional licenses, followed by Santa Barbara with 62. Riverside County has 39, Ventura 38, San Bernardino 24, San Diego 16 and Orange 15. We found none in Imperial County.\n\nCultivation accounts for 159 of the 284. Commercial licenses, a group that includes retailers, distributors and microbusinesses, account for 112, and manufacturers hold 13. Within the commercial group, 65 are storefront retail licenses and six are for non-storefront retailers.\n\nBy month, May was the busiest, with 40 of these currently active licenses issued. December has 34 so far, more than any month from August through November.\n\nThese figures include only licenses that are active today, so they leave out any 2026 license that has since expired or been surrendered. A license also doesn't tell us whether a particular store has opened its doors. Adults 21 and older can check an individual business in the state's license search.",
+  "link": {
+    "href": "https://search.cannabis.ca.gov/",
+    "label": "California DCC license search →"
+  },
+  "accentPhrase": "284 Active Cannabis Licenses",
+  "image": {
+    "image": "images/articles/photos/socal-2026-new-cannabis-licenses-year-end-count-hero.webp",
+    "og": "images/articles/photos/socal-2026-new-cannabis-licenses-year-end-count-og.jpg",
+    "alt": "Tall office towers in the downtown Los Angeles skyline.",
+    "caption": "File photo: downtown Los Angeles. Photo by Levi Clancy, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Levi Clancy",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skyline_of_Los_Angeles,_Downtown_Los_Angeles,_California_13.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-business-license-certificate.png",
+      "alt": "Editorial gouache illustration of a walnut-framed state business license certificate with a green seal.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ]
+}

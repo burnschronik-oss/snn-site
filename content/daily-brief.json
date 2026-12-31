@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "title": "What You Need to Know Today",
-  "intro": "SoCal cannabis nurseries, craft shops, home hydroponics, a Jay and Silent Bob game, and new laws at the state and federal level, in one line each. Sources linked.",
+  "intro": "The hemp lawsuit, California medical cannabis, SoCal greenhouses, New Year's traditions and a look at two states' new proposals, in one line each. Sources linked.",
   "items": [
     {
-      "text": "Before the Jar: 75 Licensed Cannabis Nurseries Raise SoCal's Clones",
-      "url": "https://search.cannabis.ca.gov/",
-      "source": "California DCC license search",
-      "ours": "https://thestonerpost.com/culture/socal-cannabis-nurseries-clones-craft-growers/",
-      "tag": "SoCal Local"
+      "text": "Hemp Businesses Say the White House Asked Them to Hold Off on Suing Over THC Ban",
+      "url": "https://www.marijuanamoment.net/white-house-asked-hemp-industry-to-hold-off-on-suing-over-thc-product-ban-businesses-say-after-doj-faults-them-for-filing-too-late/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/31/hemp-businesses-say-white-house-asked-delay-lawsuit/",
+      "tag": "Courts"
     },
     {
-      "text": "At Least 10 States Start New Cannabis or Hemp Rules on New Year's Day",
-      "url": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
-      "source": "The Marijuana Herald",
-      "ours": "https://thestonerpost.com/news/2026/12/30/january-1-2027-cannabis-laws-ten-states/",
+      "text": "California NORML Wants Separate State Rules for Medical Weed Businesses Seeking DEA Approval",
+      "url": "https://www.marijuanamoment.net/deas-refusal-to-approve-california-medical-marijuana-businesses-should-be-addressed-with-new-rules-and-legislation-advocates-say/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/31/california-norml-proposes-rules-dea-medical-cannabis-registration/",
       "tag": "State"
     },
     {
-      "text": "DEA Judge Pushes Marijuana Rescheduling Filings Into February",
-      "url": "https://www.marijuanamoment.net/dea-judge-gives-trump-administration-more-time-to-object-to-his-marijuana-rescheduling-recommendation-potentially-delaying-final-decision/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2026/12/30/dea-judge-extends-marijuana-rescheduling-deadlines-february/",
-      "tag": "Federal"
+      "text": "Under the Greenhouse Roof: 110 Mixed-Light Licenses Grow Cannabis Between Sun and Lamps in SoCal",
+      "url": "https://search.cannabis.ca.gov/",
+      "source": "California Department of Cannabis Control",
+      "ours": "https://thestonerpost.com/culture/socal-mixed-light-greenhouse-cannabis-santa-barbara-ventura/",
+      "tag": "Culture"
     },
     {
-      "text": "Inside a Long Beach Microbusiness That Sells Weed Grown Under Its Own Roof",
-      "url": "https://chroniclb.com/about",
-      "source": "Chronic Long Beach",
-      "ours": "https://thestonerpost.com/culture/long-beach-chronic-cal-hgh-house-grown-cannabis/",
-      "tag": "Lifestyle & Culture"
+      "text": "Twelve Grapes, One Bad Song and a Midnight Countdown: My Case for a Properly Weird New Year's Eve",
+      "url": "https://www.yahoo.com/lifestyle/food-drink/articles/twelve-grapes-collard-greens-roast-160025366.html",
+      "source": "Yahoo",
+      "ours": "https://thestonerpost.com/culture/new-years-eve-traditions-grapes-hogmanay-auld-lang-syne/",
+      "tag": "Culture"
     },
     {
-      "text": "How a Family-Run Desert Hot Springs Company Makes Concentrates for Its Own and Other Brands",
-      "url": "https://desertgrowdhs.com/",
-      "source": "Desert Grow",
-      "ours": "https://thestonerpost.com/culture/desert-hot-springs-desert-grow-family-cannabis-manufacturing/",
-      "tag": "Lifestyle & Culture"
+      "text": "Dick Clark's New Year's Rockin' Eve Has 24 Performances Tonight. Here's When It Starts in California",
+      "url": "https://www.rollingstone.com/music/music-news/dick-clarks-new-years-rockin-eve-2027-lineup-1235667323/",
+      "source": "Rolling Stone",
+      "ours": "https://thestonerpost.com/news/2026/12/31/dick-clarks-new-years-rockin-eve-2027-lineup-california-time/",
+      "tag": "Pop Culture"
     },
     {
-      "text": "Growing Without Soil: A Beginner's Guide to Hydroponics for California Home Gardens",
-      "url": "https://www.ucanr.edu/site/uc-master-gardeners-orange-county/hydroponics-orange-county",
-      "source": "UC Master Gardeners of Orange County",
-      "ours": "https://thestonerpost.com/grow/hydroponics-basics-california-home-grow-without-soil/",
+      "text": "What to Do With Old Cannabis Stalks and Leaves From a Home Garden",
+      "url": "https://www.epa.gov/recycle/composting-home",
+      "source": "U.S. Environmental Protection Agency",
+      "ours": "https://thestonerpost.com/grow/home-cannabis-garden-plant-waste-composting/",
       "tag": "Grow"
     },
     {
-      "text": "Jay and Silent Bob's Weed Farming Game Finishes Its First Playtest Ahead of 2027",
-      "url": "https://store.steampowered.com/app/4902580/",
-      "source": "Steam",
-      "ours": "https://thestonerpost.com/news/2026/12/30/jay-and-silent-bob-joint-venture-farming-game-2027/",
-      "tag": "Pop Culture"
+      "text": "New Hampshire Proposal Would Legalize Weed for Adults With No Possession Limit and No Licensed Market",
+      "url": "https://www.marijuanamoment.net/marijuana-would-be-legalized-without-possession-limits-or-regulated-sales-under-new-hampshire-bill/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2026/12/31/new-hampshire-hb-262-marijuana-legalization-no-possession-limits/",
+      "tag": "State"
     }
   ]
 }
