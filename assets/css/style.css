@@ -2417,3 +2417,7 @@ html.partner-js .partner-ad-close{display:flex}
 html.partner-closed-top .partner-ad[data-partner-ad="top"],
 html.partner-closed-box .partner-ad[data-partner-ad="sidebar"],
 html.partner-closed-box .partner-ad[data-partner-ad="inline"]{display:none !important}
+
+/* Inline links in article bodies and edition copies: fallback outside .s1-prose and .column. */
+:where(a.body-link){color:var(--link);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+:where(.lead .big,.story.big) :where(a.body-link){color:#b6ff3c}
