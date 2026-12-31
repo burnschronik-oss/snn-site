@@ -1,0 +1,36 @@
+<script>
+(function(){
+  // Reader can close each partner ad slot for this browser session. sessionStorage only; nothing is sent anywhere.
+  var root = document.documentElement;
+  var groups = ["top", "box"];
+  function key(g){ return "tsp_partner_closed_" + g; }
+  function groupOf(ad){ return ad.getAttribute("data-partner-ad") === "top" ? "top" : "box"; }
+  function restore(){
+    for (var i = 0; i < groups.length; i++) {
+      try {
+        if (sessionStorage.getItem(key(groups[i])) === "1") root.classList.add("partner-closed-" + groups[i]);
+      } catch (e) {}
+    }
+  }
+  // Runs in <head>, so closed ads stay hidden before the first paint.
+  root.classList.add("partner-js");
+  restore();
+  window.addEventListener("pageshow", restore);
+  document.addEventListener("click", function(event){
+    var button = event.target && event.target.closest ? event.target.closest("[data-partner-close]") : null;
+    if (!button) return;
+    var ad = button.closest("[data-partner-ad]");
+    if (!ad) return;
+    var g = groupOf(ad);
+    root.classList.add("partner-closed-" + g);
+    try { sessionStorage.setItem(key(g), "1"); } catch (e) {}
+    // Keep keyboard focus moving forward through the page.
+    var next = g === "top" ? document.getElementById("top") : (ad.nextElementSibling || (ad.parentElement && ad.parentElement.nextElementSibling));
+    while (next && !next.getClientRects().length) next = next.nextElementSibling;
+    if (next) {
+      if (!next.hasAttribute("tabindex")) next.setAttribute("tabindex", "-1");
+      next.focus({ preventScroll: true });
+    }
+  });
+})();
+</script>

@@ -2616,7 +2616,7 @@ function renderPartnerTop(prefix) {
     media = `<span class="partner-top-mobile">${partnerLink(partner, prefix, mob, false)}</span>`;
   }
   const only = desk && mob ? "" : desk ? " partner-top-only-desktop" : " partner-top-only-mobile";
-  return `<aside class="partner-ad partner-top${only}" data-partner-ad="top" data-partner="${esc(partner.id)}"${partnerDates(partner)} aria-label="${esc(label)} ad from ${esc(partner.name)}"><div class="partner-ad-box"><p class="partner-ad-label">${esc(label)}</p>${media}</div></aside>`;
+  return `<aside class="partner-ad partner-top${only}" data-partner-ad="top" data-partner="${esc(partner.id)}"${partnerDates(partner)} aria-label="${esc(label)} ad from ${esc(partner.name)}"><div class="partner-ad-box"><p class="partner-ad-label">${esc(label)}</p>${media}<button class="partner-ad-close" type="button" data-partner-close aria-label="Close ad"><span aria-hidden="true">×</span></button></div></aside>`;
 }
 
 // 300x250 on story, review and column pages: in the right rail on wide screens, after the article on smaller screens.
@@ -2624,7 +2624,7 @@ function renderPartnerBox(prefix, place) {
   const active = activePartner(["inArticle"], todayIso());
   if (!active || !active.partner.slots.inArticle) return "";
   const { partner, label } = active;
-  return `<aside class="partner-ad partner-box partner-box-${place}" data-partner-ad="${place}" data-partner="${esc(partner.id)}"${partnerDates(partner)} aria-label="${esc(label)} ad from ${esc(partner.name)}"><p class="partner-ad-label">${esc(label)}</p>${partnerLink(partner, prefix, partner.slots.inArticle, true)}</aside>`;
+  return `<aside class="partner-ad partner-box partner-box-${place}" data-partner-ad="${place}" data-partner="${esc(partner.id)}"${partnerDates(partner)} aria-label="${esc(label)} ad from ${esc(partner.name)}"><p class="partner-ad-label">${esc(label)}</p>${partnerLink(partner, prefix, partner.slots.inArticle, true)}<button class="partner-ad-close" type="button" data-partner-close aria-label="Close ad"><span aria-hidden="true">×</span></button></aside>`;
 }
 
 // Article + sticky rail at desktop widths. On phones the rail is hidden and the existing end-of-article card shows instead.
@@ -3434,6 +3434,7 @@ function renderDocument({ title, description, canonicalPath, prefix, topLeft, ma
 <meta name="theme-color" content="#fbf9f3">
 ${partial("theme-head.html")}
 ${partial("notice-dismiss.js.html")}
+${loadPartnerAds().partners.length ? partial("partner-ads-close.js.html") : ""}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(clip(description, 160))}">
 <link rel="canonical" href="${esc(ORIGIN + (canonicalOverride || canonicalPath))}">${redirectTo ? `

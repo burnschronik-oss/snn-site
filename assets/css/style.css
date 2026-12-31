@@ -2396,3 +2396,24 @@ main.s1:has(> .gpen-top-disclosure) .s1-stat strong{padding-bottom:12px}
 }
 .page-split ~ .partner-box-inline + .house-ad-place-article{margin-top:28px}
 @media print{.partner-ad,.story-rail .partner-ad{display:none !important}}
+
+/* ---------- partner ads: close buttons and slimmer phone banner (Dec. 30, 2026) ---------- */
+.partner-ad{position:relative}
+.partner-top .partner-ad-box{position:relative}
+.partner-ad-close{display:none;position:absolute;top:0;right:0;width:22px;height:22px;align-items:center;justify-content:center;padding:0;margin:0;border:1px solid var(--line);border-radius:50%;background:var(--paper);color:var(--text);font:700 16px/1 var(--body);cursor:pointer;z-index:2}
+.partner-top .partner-ad-close{top:-8px;right:max(20px,calc(50% - 485px))}
+.partner-box .partner-ad-close{top:1px;right:auto;left:calc(min(300px,100%) - 22px)}
+html.partner-js .partner-ad-close{display:flex}
+.partner-ad-close:hover{border-color:var(--text)}
+.partner-ad-close:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+@media (max-width:767px){
+  .partner-top{padding:4px 0}
+  .partner-top .partner-ad-box{display:grid;grid-template-columns:auto minmax(0,192px) auto;grid-template-rows:60px;justify-content:center;align-items:center;gap:8px;padding:0 8px}
+  .partner-top .partner-ad-label{grid-column:1;grid-row:1;display:block;width:auto;margin:0;font-size:11px;letter-spacing:.06em;color:var(--text)}
+  .partner-top .partner-ad-box > .partner-ad-link{grid-column:2;grid-row:1;min-width:0}
+  .partner-top img{width:192px;max-width:100%;height:auto;aspect-ratio:320/100}
+  .partner-top .partner-ad-close{position:static;grid-column:3;grid-row:1;width:30px;height:30px;font-size:20px}
+}
+html.partner-closed-top .partner-ad[data-partner-ad="top"],
+html.partner-closed-box .partner-ad[data-partner-ad="sidebar"],
+html.partner-closed-box .partner-ad[data-partner-ad="inline"]{display:none !important}
