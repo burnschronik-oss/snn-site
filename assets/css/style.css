@@ -2306,6 +2306,58 @@ html[data-theme="light"] .giveaway-closed .giveaway-status{border-left-color:#5a
  .s1-open .s1-hero picture.s1-hero-art-directed img.s1-hero-img{width:100%;height:auto;aspect-ratio:780/1240;background:transparent}
 }
 
+/* G Pen grinder review: show the full disclosure above the fold on phones */
+main.s1 .gpen-top-disclosure{display:none}
+@media (max-width:899px){
+ main.s1 .gpen-top-disclosure{display:block;padding-top:10px;padding-bottom:10px;background:var(--card);border-bottom:1px solid var(--border)}
+ main.s1 .gpen-top-disclosure p{max-width:720px;margin:0 auto;padding:0 0 0 10px;border-left:3px solid var(--neon);font:400 12px/1.4 var(--body);color:var(--text);overflow-wrap:break-word}
+ main.s1 .s1-prose p.gpen-body-disclosure{display:none}
+}
+
+/* Keep the grinder's percentage sign clear of its stacked label */
+main.s1:has(> .gpen-top-disclosure) .s1-stat strong{padding-bottom:12px}
+/* Leave room for the full headline below the mobile disclosure */
+@media (max-width:599px){
+ main.s1:has(> .gpen-top-disclosure) .s1-open:has(> .s1-hero > picture.s1-hero-art-directed){min-height:calc(100vw * .88 + 145px)}
+ main.s1:has(> .gpen-top-disclosure) .s1-ot{padding-bottom:12px}
+}
+
+/* Article hero overlay: readable navigation, kickers and headlines in both themes.
+   Scoped to the shared article opener; the more specific mobile breadcrumb rule
+   otherwise turns the back link dark in light mode. */
+@media screen{
+ html body header.s1-open .s1-top .crumbs ol,
+ html body header.s1-open .s1-top .crumbs ol li,
+ html body header.s1-open .s1-top .crumbs ol li a,
+ html body header.s1-open .s1-top .crumbs ol li a:visited,
+ html body header.s1-open .s1-top .crumbs ol li a:hover,
+ html body header.s1-open .s1-top .crumbs ol li a:focus,
+ html body header.s1-open .s1-top .crumbs ol li a:focus-visible,
+ html body header.s1-open .s1-top .crumbs ol li a:active,
+ html body header.s1-open .s1-top .crumbs ol li[aria-current]{
+   color:#fff;
+   text-shadow:0 1px 2px rgba(0,0,0,.95),0 1px 6px rgba(0,0,0,.85),0 0 14px rgba(0,0,0,.65);
+ }
+ html body header.s1-open .s1-top .crumbs ol li+li::before,
+ html body header.s1-open .s1-top .crumbs ol li a::before{color:inherit;text-shadow:inherit}
+ html body header.s1-open .s1-ot .s1-h1{
+   color:#fff;
+   text-shadow:0 1px 3px rgba(0,0,0,.85),0 2px 24px rgba(0,0,0,.7);
+ }
+ html body header.s1-open .s1-ot .s1-kicker{
+   color:#b6ff3c;
+   text-shadow:0 1px 2px rgba(0,0,0,.95),0 1px 6px rgba(0,0,0,.85),0 0 14px rgba(0,0,0,.65);
+ }
+ html body header.s1-open .s1-ot .s1-h1 .g{
+   color:#b6ff3c;
+   text-shadow:0 1px 3px rgba(0,0,0,.85),0 0 30px rgba(182,255,60,.28),0 2px 20px rgba(0,0,0,.75);
+ }
+ html body header.s1-open .s1-ot .s1-sub{
+   color:#fff;
+   text-shadow:0 1px 2px rgba(0,0,0,.95),0 1px 6px rgba(0,0,0,.85);
+ }
+}
+
 /* ---------- partner ads (preview, Dec. 30, 2026): labeled partner banners ---------- */
 .partner-ad{margin:0}
 .partner-ad-label{display:inline-block;font:800 11px/1 var(--disp);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
