@@ -1,0 +1,228 @@
+{
+  "publish": true,
+  "title": "CBX Funk Master: Top-Shelf Funk That Delivers, but I'd Wait for a Deal",
+  "dek": "I bought a 3.5-gram jar of CBX (Cannabiotix) Funk Master, an indica, at Mankind Dispensary on Miramar Road in San Diego. The buds were frosty, sticky and properly cured, with a classic garlicky GMO nose and a deep, earthy Kush flavor. It's a clear step up from most budget eighths, but at top-shelf prices I'd hunt for a deal first.",
+  "byline": "Sean",
+  "date": "2027-01-03",
+  "slug": "cbx-funk-master",
+  "section": "reviews",
+  "column": "The Weekly Burn",
+  "category": "strain",
+  "reader_review": false,
+  "disclosure": "Disclosure: I bought this CBX Funk Master 3.5-gram jar myself at Mankind Dispensary on Miramar Road (San Diego), CA, on Dec. 29, 2026 (licensed California retailer; Mankind's site lists DCC license C10-0000494-LIC, checked Dec. 30, 2026). I paid $34.99 after the discount, which came to about $50 out the door with tax. Neither CBX (Cannabiotix), Highstar, nor Mankind Dispensary paid for, saw, or approved this review.",
+  "notice_21": "Adults 21+ only. This is one person's experience, not medical advice, and not a lab result. We don't sell cannabis. Never drive impaired. Laws vary; know the rules where you are.",
+  "stonerLanguage": "CBX Funk Master is legit top-shelf funk: frosty, sticky, well-cured buds with a garlicky GMO nose and a deep, earthy Kush flavor, and it earned a 3.83 out of 5 from me. It's clearly better than most budget eighths, but I'd wait for a deal before paying full top-shelf price.",
+  "accentPhrase": "Funk Master",
+  "product": {
+    "name": "Funk Master",
+    "brand": "CBX (Cannabiotix)",
+    "type": "Flower, indica (per Mankind Dispensary's product page)",
+    "lineage": "Gm-uhOh × Master Kush (per Mankind Dispensary's product page)",
+    "retailer": "Mankind Dispensary, Miramar Road",
+    "retailer_city": "San Diego (Miramar)",
+    "purchase_date": "Dec. 29, 2026",
+    "price_paid": "$34.99 for 3.5 g after the discount; about $50 out the door with tax (my figure)",
+    "package": "3.5 g (0.123 oz) glass jar; batch 111826FM; packaged 12/05/2026; best by 12/05/2027; cultivated by Highstar, LLC (per the label)",
+    "batch": "Batch 111826FM (per the label)",
+    "label_thc": "Total THC 31.44%; total CBD 0.06%; total cannabinoids 32.97% (per the label)",
+    "label_terpenes": "Total terpenes 2.08% (per the label). Primary terpenes I noted: limonene, linalool and myrcene.",
+    "license": "Mankind Dispensary, C10-0000494-LIC (Miramar Professional Services, 7128 Miramar Rd, Suite 10), commercial retailer, adult-use and medicinal, as listed on mankindcannabis.com. DCC also lists Mankind Dispensary C10-0001703-LIC (7126 Miramar Assets, LLC, 7126 Miramar Rd), the address on Mankind's site.",
+    "license_checked": "Both licenses showed \"Active License - All Good!\" on the DCC Real CA Cannabis premises pages, checked Dec. 30, 2026."
+  },
+  "image": {
+    "image": "images/articles/photos/cbx-funk-master-hero.webp",
+    "og": "images/articles/cbx-funk-master-og.jpg",
+    "alt": "The CBX Funk Master glass jar with its green lid and onion-and-garlic label art, standing on dark studio slate beside a cluster of frosty buds.",
+    "caption": "Photo: Sean / The Stoner Post (studio background & lighting edit; real product photos)",
+    "width": 1600,
+    "height": 900,
+    "mobile": {
+      "image": "images/articles/photos/cbx-funk-master-mobile-hero.webp",
+      "alt": "The CBX Funk Master glass jar on dark studio slate, with a cluster of frosty buds below it.",
+      "width": 780,
+      "height": 1240
+    }
+  },
+  "rating": {
+    "look": 4,
+    "nose": 3.5,
+    "flavor": 3.5,
+    "hydration": 4,
+    "burn": 4,
+    "high": 4,
+    "overall": 3.8333333333333335,
+    "breakdown": [
+      {
+        "label": "Looks",
+        "score": 4
+      },
+      {
+        "label": "Smell",
+        "score": 3.5
+      },
+      {
+        "label": "Flavor",
+        "score": 3.5
+      },
+      {
+        "label": "Feel / Hydration",
+        "score": 4
+      },
+      {
+        "label": "Burn",
+        "score": 4
+      },
+      {
+        "label": "High",
+        "score": 4
+      }
+    ]
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-science-specimen-jar.png",
+      "alt": "Editorial gouache illustration of a clear glass bell jar protecting a lush green botanical sprig.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 2,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    },
+    {
+      "src": "images/articles/spot/lib-socal-ceramic-incense-holder.png",
+      "alt": "Editorial gouache illustration of a speckled ceramic incense holder with a curling wisp of smoke.",
+      "side": "left",
+      "shape": "auto",
+      "afterParagraph": 6,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    },
+    {
+      "src": "images/articles/spot/lib-science-mortar-pestle.png",
+      "alt": "Editorial gouache illustration of a heavy speckled ceramic mortar and pestle with crushed green herbs.",
+      "side": "right",
+      "shape": "auto",
+      "afterParagraph": 11,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    },
+    {
+      "src": "images/articles/spot/lib-business-coin-stack.png",
+      "alt": "Editorial gouache illustration of three ascending stacks of gleaming brass coins.",
+      "side": "left",
+      "shape": "auto",
+      "afterParagraph": 12,
+      "credit": "Original AI-generated editorial illustration by The Stoner Post"
+    }
+  ],
+  "statCallout": {
+    "number": "$34.99",
+    "label": "What I paid for the 3.5 g jar after the discount, before tax",
+    "afterParagraph": 1
+  },
+  "pullQuote": {
+    "text": "Deep earthy Kush, savory funk: garlic, dark-roast coffee, incense, and old-world hash with a faint touch of sweetness.",
+    "kicker": "Sean",
+    "afterParagraph": 13
+  },
+  "sources": [
+    {
+      "title": "Funk Master 3.5 G by CANNABIOTIX",
+      "outlet": "Mankind Dispensary",
+      "url": "https://mankindcannabis.com/order-weed/mankindcannabis/product/6cf8b704-6bd2-4239-a431-db1319b7ad6d/cannabiotix-funk-master",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "Mankind Dispensary, C10-0000494-LIC",
+      "outlet": "California Department of Cannabis Control",
+      "url": "https://real.cannabis.ca.gov/premises/mankind-dispensary-san-diego-c10-0000494/",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "Mankind Dispensary, C10-0001703-LIC",
+      "outlet": "California Department of Cannabis Control",
+      "url": "https://real.cannabis.ca.gov/premises/mankind-dispensary-san-diego-c10-0001703/",
+      "date": "2026-12-30"
+    }
+  ],
+  "photos": [
+    {
+      "image": "images/cbx-funk-master-hero-full.webp",
+      "alt": "The CBX Funk Master glass jar standing on dark studio slate beside a cluster of frosty buds, full uncropped frame.",
+      "caption": "Photo: Sean / The Stoner Post (studio background & lighting edit; real product photos)",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "image": "images/cbx-funk-master-macro.webp",
+      "alt": "Close-up of a CBX Funk Master bud coated in trichomes with orange hairs on dark studio slate.",
+      "caption": "Photo: Sean / The Stoner Post (studio background & lighting edit; real product photos)",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "image": "images/cbx-funk-master-buds.webp",
+      "alt": "The CBX Funk Master buds from the jar, frosty and green with orange hairs, on dark studio slate.",
+      "caption": "Photo: Sean / The Stoner Post (studio background & lighting edit; real product photos)",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "image": "images/cbx-funk-master-back-label.webp",
+      "alt": "The back of the CBX Funk Master jar on dark studio slate, showing the potency, terpene, batch and packaged-date label.",
+      "caption": "Photo: Sean / The Stoner Post (studio background & lighting edit; real product photos)",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "body": [
+    {
+      "type": "h2",
+      "html": "The jar and the label"
+    },
+    "Lately I've been working through a lot of budget strains, to show you what they're about, how they taste, and whether they're worth smoking. Now I want to give you a taste of what the premium, top-shelf stuff is like, and I'm starting with one of the big names: Cannabiotix, which you'll see labeled as CBX. It's definitely a premium brand, typically around $50 to $75 an eighth depending on where you buy it. I picked up this 3.5-gram jar of Funk Master myself at Mankind Dispensary on Miramar Road in San Diego, right by the base, on Dec. 29, 2026. I paid $34.99 after the discount, which came to about $50 out the door with tax. Mankind is a pretty nice dispensary with a good selection, and a review of the shop itself may be coming.",
+    "The packaging is a really cool glass jar with a green lid, and the label art is onions and garlic crossed with katanas. That's a pretty good hint about what's inside. Mankind's product page lists Funk Master as an indica and describes it as a CBX-bred cross of two classic hash strains, Gm-uhOh and Master Kush.",
+    "According to the back label, this batch (111826FM, packaged 12/05/2026, best by 12/05/2027, cultivated by Highstar, LLC) lists 31.44% total THC, 0.06% total CBD, 32.97% total cannabinoids and 2.08% total terpenes. As always, those are the numbers printed on the package, not my own lab test. With 2.08% terpenes, I had high hopes for the flavor. The primary terpenes I noted are limonene, linalool and myrcene. The label lists the anticipated effects as relaxing, sedating and tranquility. Isn't that what they all promise? Anyway, let's crack her open and see how she smells.",
+    {
+      "type": "h2",
+      "html": "First impressions and smell"
+    },
+    "Woo-wee! Unlike some of the budget stuff I've reviewed, this jar opened with a really nice, fresh smell. I'd describe it as a classic GMO, garlicky smell with a hint of Kush. There's garlic and Kush mixed together, with a sharp, skunky edge, and I really like it. Smell: 3.5 out of 5.",
+    {
+      "type": "h2",
+      "html": "The taste test"
+    },
+    "The first taste told me the smell wasn't lying: the flavor follows the nose, and it does it well. Here's my flavor profile: deep earthy Kush, savory \"funk\"—garlic, dark-roast coffee, incense, and old-world hash with a faint touch of sweetness. To me, it tastes almost like a GMO crossed with a really good old-school Kush. It's a nice, really good flavor. Flavor: 3.5 out of 5.",
+    {
+      "type": "h2",
+      "html": "Looks and bud structure"
+    },
+    "The nugs are all well formed. There's nothing small or crappy in there, and nothing extremely large either, just really good, decent-sized medium nugs that fill up the jar nicely. The color is a really great green, and the buds are super frosty. As you can see in the close-ups, there's a massive amount of trichomes. They look fully mature, properly ripened, not overdone and not underdone. It's like a Goldilocks harvest, right on time.",
+    "From the structure, this looks to me like it's definitely not PGR, and it looks expertly cured, hand-picked and trimmed. That's my read on this jar, not a lab finding. I prefer non-PGR flower because it's less altered and, in my opinion, more true to the actual form of the strain, and I think it tastes better, too. We'll do an article on PGR versus non-PGR later. Looks: 4 out of 5.",
+    {
+      "type": "h2",
+      "html": "Feel and hydration"
+    },
+    "The moisture is perfect. The buds are definitely sticky, and touching a nug, it's extremely sticky. This is what properly cured flower should feel like. Feel and hydration: 4 out of 5.",
+    {
+      "type": "h2",
+      "html": "The burn"
+    },
+    "Burn: 4 out of 5.",
+    {
+      "type": "h2",
+      "html": "The high"
+    },
+    "High: 4 out of 5. That's one person's experience with this jar, not a lab result.",
+    {
+      "type": "h2",
+      "html": "My verdict"
+    },
+    "So here's the big question: is it worth the cost? Is it really that much better than the budget eighths? I'd say yes. It's a good, decent amount better than most of the budget eighths, although some budget eighths have surprised me, like SomaRosa and Coastal Sun.",
+    "But is it worth what they charge for it? If you're not getting a good deal, in my opinion, it's not worth the full cost. If you grow, or you know a really good grower, you can produce the same quality yourself or get that high-end cannabis from someone who knows what they're doing, for a fraction of the cost.",
+    "But if you don't grow yourself, don't know any growers, really want some top-shelf stuff and can afford it, I say 100% buy CBX. Go with Cannabiotix. You can't go wrong, and you won't be disappointed. It sits on the higher side of pricing, so keep an eye out for deals. First-time customer and holiday deals are the best, and if you take advantage of those like I did, it's actually not too bad.",
+    {
+      "type": "h2",
+      "html": "My Funk Master scores"
+    },
+    "CBX (Cannabiotix) or Highstar, if you want to respond to this review, email tips@thestonerpost.com.",
+    "Got a brand, strain, store or device you'd like me to honestly review? Drop me a note, message or comment."
+  ]
+}
