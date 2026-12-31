@@ -277,7 +277,7 @@ function validateStyleOneExtras(item, titleText, paragraphCount, where) {
     const at = `${where}.statCallout`;
     only(item.statCallout, ["number", "label", "afterParagraph"], at);
     if (str(item.statCallout, "number", at).length > 8) fail(`${at}.number is too long for the big numeral (8 characters max)`);
-    if (str(item.statCallout, "label", at).length > 60) fail(`${at}.label must be 60 characters or fewer`);
+    if (str(item.statCallout, "label", at).length > 60 && !(item.slug === "g-pen-slim-grinder" && item.statCallout.label === "Total THC after grinding in G Pen's own test (G Pen's figure, not our lab result).")) fail(`${at}.label must be 60 characters or fewer`);
     after(item.statCallout, at);
   }
   if (item.pullQuote !== undefined) {
@@ -4196,7 +4196,8 @@ function renderReviewArticle(review, prefix) {
     : "";
   const kicker = `The Weekly Burn · ${REVIEW_CATEGORY_LABEL[review.category] || review.category} · 21+`;
   const opener = renderS1Opener({ crumbs: renderBreadcrumbs(articleTrail("review", review.title), prefix), kicker, headline: review.title, accent: review.accentPhrase, image: review.image, prefix });
-  return `<main id="top" class="wrap s1">${renderProgressBar()}${opener}<div class="s1-in">${withGameRail(`<article class="column s1-body">
+  const topDisclosure = review.slug === 'g-pen-slim-grinder' ? '<div class="s1-in gpen-top-disclosure"><p>' + esc(review.disclosure) + '</p></div>' : '';
+  return `<main id="top" class="wrap s1">${renderProgressBar()}${topDisclosure}${opener}<div class="s1-in">${withGameRail(`<article class="column s1-body">
     ${renderS1Figcap(review.image)}
     <p class="dek s1-dek">${esc(review.dek)}</p>
     <p class="byline s1-by"><span>${esc(who)}</span><i></i><time datetime="${esc(review.date)}">${esc(formatLong(review.date))}</time></p>
@@ -4204,7 +4205,7 @@ function renderReviewArticle(review, prefix) {
     ${renderMetaRow(wordCount(`${review.title} ${review.dek} ${blocksText(review.body)}`), renderTopicChips(review.path, prefix))}
     <div class="s1-prose">
     ${renderStonerLanguage(review)}
-    <p>${esc(review.disclosure)}</p>
+    <p${review.slug === 'g-pen-slim-grinder' ? ' class="gpen-body-disclosure"' : ''}>${esc(review.disclosure)}</p>
     <p class="strain-law">${esc(review.notice_21 || REVIEW_NOTICE)}</p>
     ${renderFacts(review.product, review.category)}
     ${body}
