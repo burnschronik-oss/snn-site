@@ -2527,12 +2527,115 @@ function renderHouseRail(prefix, seed) {
   </aside>`;
 }
 
+// ---- Partner ads (preview, Dec. 30, 2026): labeled partner banners from scripts/data/partner-ads.json ----
+// Free 120-day partner spots. Each partner has a start and an end date (Pacific, both inclusive).
+// A slot shows the first partner in the list that is live on the build date and has art for that slot.
+// Plain links only: no pixels, cookies or impression tracking.
+let PARTNER_ADS = null;
+const PARTNER_SLOTS = ["topDesktop", "topMobile", "inArticle"];
+
+function loadPartnerAds() {
+  if (PARTNER_ADS) return PARTNER_ADS;
+  const file = path.join(ROOT, "scripts", "data", "partner-ads.json");
+  if (!fs.existsSync(file)) {
+    PARTNER_ADS = { label: "Partner", partners: [] };
+    return PARTNER_ADS;
+  }
+  const where = "scripts/data/partner-ads.json";
+  const data = readJson(file);
+  only(data, ["label", "partners"], where);
+  const label = str(data, "label", where);
+  if (!Array.isArray(data.partners)) fail(`${where}.partners must be a list`);
+  const ids = new Set();
+  const partners = data.partners.map((partner, index) => {
+    const at = `${where}.partners[${index}]`;
+    only(partner, ["id", "name", "href", "start", "end", "slots"], at);
+    const id = str(partner, "id", at);
+    if (!/^[a-z0-9-]+$/.test(id)) fail(`${at}.id must be lowercase letters, digits and hyphens`);
+    if (ids.has(id)) fail(`${at}.id is duplicated`);
+    ids.add(id);
+    const name = str(partner, "name", at);
+    const href = httpsUrl(str(partner, "href", at), `${at}.href`);
+    const start = str(partner, "start", at);
+    const end = str(partner, "end", at);
+    parseIso(start, `${at}.start`);
+    parseIso(end, `${at}.end`);
+    if (end < start) fail(`${at}.end is before ${at}.start`);
+    if (!partner.slots || typeof partner.slots !== "object" || Array.isArray(partner.slots)) fail(`${at}.slots must be an object`);
+    only(partner.slots, PARTNER_SLOTS, `${at}.slots`);
+    const slots = {};
+    for (const slotName of Object.keys(partner.slots)) {
+      const slot = partner.slots[slotName];
+      const sw = `${at}.slots.${slotName}`;
+      only(slot, ["src", "width", "height", "alt"], sw);
+      const src = str(slot, "src", sw);
+      if (!/^images\/partner-ads\/[a-z0-9._-]+\.(webp|gif|png|jpe?g)$/.test(src)) fail(`${sw}.src must be a file under images/partner-ads/`);
+      if (!fs.existsSync(path.join(ROOT, "assets", src))) fail(`${sw}.src is missing: assets/${src}`);
+      for (const dim of ["width", "height"]) {
+        if (!Number.isInteger(slot[dim]) || slot[dim] <= 0) fail(`${sw}.${dim} must be a positive whole number`);
+      }
+      slots[slotName] = { src, width: slot.width, height: slot.height, alt: str(slot, "alt", sw) };
+    }
+    return { id, name, href, start, end, slots };
+  });
+  PARTNER_ADS = { label, partners };
+  return PARTNER_ADS;
+}
+
+function partnerLive(partner, today) {
+  return partner.start <= today && today <= partner.end;
+}
+
+function activePartner(slotNames, today = todayIso()) {
+  const ads = loadPartnerAds();
+  const partner = ads.partners.find((p) => partnerLive(p, today) && slotNames.some((s) => p.slots[s]));
+  return partner ? { partner, label: ads.label } : null;
+}
+
+function partnerLink(partner, prefix, slot, lazy) {
+  return `<a class="partner-ad-link" href="${esc(partner.href)}" rel="sponsored noopener" target="_blank"><img src="${esc((prefix || "") + slot.src)}" width="${slot.width}" height="${slot.height}" alt="${esc(slot.alt)}"${lazy ? ` loading="lazy"` : ""} decoding="async"><span class="sr-only"> (opens in a new tab)</span></a>`;
+}
+
+function partnerDates(partner) {
+  return ` data-partner-start="${esc(partner.start)}" data-partner-end="${esc(partner.end)}"`;
+}
+
+// Sitewide top banner, right under the masthead: 970x250 on wide screens, 320x100 on small screens.
+function renderPartnerTop(prefix) {
+  const active = activePartner(["topDesktop", "topMobile"], todayIso());
+  if (!active) return "";
+  const { partner, label } = active;
+  const desk = partner.slots.topDesktop;
+  const mob = partner.slots.topMobile;
+  let media;
+  if (desk && mob) {
+    media = `<a class="partner-ad-link" href="${esc(partner.href)}" rel="sponsored noopener" target="_blank"><picture><source media="(max-width: 767px)" srcset="${esc((prefix || "") + mob.src)}" width="${mob.width}" height="${mob.height}"><img src="${esc((prefix || "") + desk.src)}" width="${desk.width}" height="${desk.height}" alt="${esc(desk.alt)}" decoding="async"></picture><span class="sr-only"> (opens in a new tab)</span></a>`;
+  } else if (desk) {
+    media = `<span class="partner-top-desktop">${partnerLink(partner, prefix, desk, false)}</span>`;
+  } else {
+    media = `<span class="partner-top-mobile">${partnerLink(partner, prefix, mob, false)}</span>`;
+  }
+  const only = desk && mob ? "" : desk ? " partner-top-only-desktop" : " partner-top-only-mobile";
+  return `<aside class="partner-ad partner-top${only}" data-partner-ad="top" data-partner="${esc(partner.id)}"${partnerDates(partner)} aria-label="${esc(label)} ad from ${esc(partner.name)}"><div class="partner-ad-box"><p class="partner-ad-label">${esc(label)}</p>${media}</div></aside>`;
+}
+
+// 300x250 on story, review and column pages: in the right rail on wide screens, after the article on smaller screens.
+function renderPartnerBox(prefix, place) {
+  const active = activePartner(["inArticle"], todayIso());
+  if (!active || !active.partner.slots.inArticle) return "";
+  const { partner, label } = active;
+  return `<aside class="partner-ad partner-box partner-box-${place}" data-partner-ad="${place}" data-partner="${esc(partner.id)}"${partnerDates(partner)} aria-label="${esc(label)} ad from ${esc(partner.name)}"><p class="partner-ad-label">${esc(label)}</p>${partnerLink(partner, prefix, partner.slots.inArticle, true)}</aside>`;
+}
+
 // Article + sticky rail at desktop widths. On phones the rail is hidden and the existing end-of-article card shows instead.
 function withGameRail(articleHtml, prefix, seed) {
   return `<div class="page-split">
   ${articleHtml}
-  ${renderHouseRail(prefix, seed)}
+  <div class="story-rail">
+  ${renderPartnerBox(prefix, "sidebar")}${renderHouseRail(prefix, seed)}
   </div>
+  </div>
+  ${renderPartnerBox(prefix, "inline")}
   ${renderHouseAd("article", prefix)}`;
 }
 
@@ -3405,6 +3508,7 @@ ${partial("x-pixel.html")}
 <div class="navbar"><div class="wrap">
   ${renderNav(prefix, { showArchive, archivePage, currentPath: canonicalPath })}
 </div></div></header>
+${redirectTo ? "" : renderPartnerTop(prefix)}
 ${main}
 ${renderHouseAd("footer", prefix)}
 <footer>
@@ -3424,6 +3528,7 @@ ${partial("nav.js.html")}
 ${SITE.pinned && (SITE.pinned.header || SITE.pinned.brief || SITE.pinned.slider) ? partial("pinned.js.html") : ""}
 ${partial("theme.js.html")}
 ${partial("house-ads.js.html")}
+${loadPartnerAds().partners.length ? partial("partner-ads.js.html") : ""}
 ${partial("share.js.html")}
 ${partial("reader-tools.js.html")}
 ${dockOn ? partial("pending-dock.js.html") : ""}
@@ -6135,6 +6240,8 @@ function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture =
   if (fs.existsSync(sectionImages)) copyDir(sectionImages, path.join(outDir, "images", "sections"));
   const houseAdsImages = path.join(ROOT, "assets", "images", "house-ads");
   if (fs.existsSync(houseAdsImages)) copyDir(houseAdsImages, path.join(outDir, "images", "house-ads"));
+  const partnerAdsImages = path.join(ROOT, "assets", "images", "partner-ads");
+  if (fs.existsSync(partnerAdsImages)) copyDir(partnerAdsImages, path.join(outDir, "images", "partner-ads"));
   for (const name of ["og.svg", "wordmark-compact-on-dark.svg", "wordmark-compact-on-light.svg"]) {
     fs.copyFileSync(path.join(ROOT, "assets", "images", name), path.join(outDir, "images", name));
   }

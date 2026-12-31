@@ -1,0 +1,12 @@
+<script>
+(function(){
+  // Partner ads hide before their start date and after their end date (Pacific), even if the site hasn't been rebuilt.
+  var today = new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+  var slots = document.querySelectorAll("[data-partner-ad]");
+  for (var i = 0; i < slots.length; i++) {
+    var start = slots[i].getAttribute("data-partner-start");
+    var end = slots[i].getAttribute("data-partner-end");
+    if ((start && today < start) || (end && today > end)) slots[i].hidden = true;
+  }
+})();
+</script>
