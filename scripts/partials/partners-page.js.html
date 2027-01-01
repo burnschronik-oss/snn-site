@@ -1,0 +1,30 @@
+<script>
+(function(){
+  // Keep the partners page current on Pacific dates between builds. Nothing is stored or sent.
+  var main = document.querySelector(".partners-page");
+  if (!main) return;
+  var grid = main.querySelector(".partners-grid");
+  var empty = main.querySelector(".partners-empty");
+  var upcoming = main.querySelector("template[data-partners-upcoming]");
+  var today = new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+  function live(card){
+    var start = card.getAttribute("data-partner-start");
+    var end = card.getAttribute("data-partner-end");
+    return start <= today && today <= end;
+  }
+  if (upcoming) {
+    upcoming.content.querySelectorAll("[data-partners-card]").forEach(function(card){
+      if (live(card)) grid.appendChild(document.importNode(card.parentElement, true));
+    });
+  }
+  var count = 0;
+  grid.querySelectorAll("[data-partners-card]").forEach(function(card){
+    var active = live(card);
+    card.parentElement.hidden = !active;
+    if (active) count++;
+  });
+  grid.hidden = count === 0;
+  empty.hidden = count !== 0;
+})();
+</script>
+

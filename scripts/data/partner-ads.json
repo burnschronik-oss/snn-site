@@ -4,6 +4,7 @@
     {
       "id": "piece-water",
       "name": "Piece Water",
+      "description": "An alternative to water for your bong.",
       "href": "https://piecewater.com/?utm_source=thestonerpost&utm_medium=partner_ad",
       "start": "2026-12-29",
       "end": "2027-04-28",
@@ -31,6 +32,7 @@
     {
       "id": "high-thoughts",
       "name": "High Thoughts",
+      "description": "An app from the team behind Green Piece glass cleaner for capturing and sharing your high thoughts with friends.",
       "href": "https://highthoughts.app/m/?utm_source=thestonerpost&utm_medium=partner_ad",
       "rel": "sponsored noopener",
       "target": "_blank",

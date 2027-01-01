@@ -2595,7 +2595,7 @@ function loadPartnerAds() {
   const ids = new Set();
   const partners = data.partners.map((partner, index) => {
     const at = `${where}.partners[${index}]`;
-    only(partner, ["id", "name", "href", "rel", "target", "start", "end", "slots"], at);
+    only(partner, ["id", "name", "href", "description", "logo", "rel", "target", "start", "end", "slots"], at);
     if (partner.rel !== undefined && partner.rel !== "sponsored noopener") fail(at + '.rel must be "sponsored noopener"');
     if (partner.target !== undefined && partner.target !== "_blank") fail(at + '.target must be "_blank"');
     const id = str(partner, "id", at);
@@ -2631,6 +2631,18 @@ function loadPartnerAds() {
       }
     }
     const out = { id, name, href, start, end, slots };
+    if (partner.description !== undefined) out.description = str(partner, "description", at);
+    if (partner.logo !== undefined) {
+      const lw = at + ".logo";
+      only(partner.logo, ["src", "width", "height", "alt"], lw);
+      const logo = { src: str(partner.logo, "src", lw), width: partner.logo.width, height: partner.logo.height, alt: str(partner.logo, "alt", lw) };
+      if (!/^images\/partner-ads\/[a-z0-9._-]+\.(webp|gif|png|jpe?g)$/.test(logo.src)) fail(lw + ".src must be a file under images/partner-ads/");
+      if (!fs.existsSync(path.join(ROOT, "assets", logo.src))) fail(lw + ".src is missing: assets/" + logo.src);
+      for (const dim of ["width", "height"]) {
+        if (!Number.isInteger(logo[dim]) || logo[dim] <= 0) fail(lw + "." + dim + " must be a positive whole number");
+      }
+      out.logo = logo;
+    }
     if (partner.rel !== undefined) out.rel = partner.rel;
     if (partner.target !== undefined) out.target = partner.target;
     return out;
@@ -3592,7 +3604,7 @@ ${main}
 ${renderHouseAd("footer", prefix)}
 <footer>
   <div class="wrap">
-    ${partial("footer-cols.html").replace("{{LOGO_DARK}}", logoDark).replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{CONTACT_LINK}}", esc((prefix || "") + "contact/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/")).replaceAll("{{ADVERTISE_LINK}}", esc((prefix || "") + "advertise/")).replaceAll("{{GIVEAWAY_LINK}}", esc((prefix || "") + "giveaway/")).replaceAll("{{POLICY_LINK}}", esc((prefix || "") + "editorial-policy/")).replaceAll("{{CULTURE_LINK}}", esc((prefix || "") + "culture/")).replaceAll("{{REVIEWS_LINK}}", esc((prefix || "") + "reviews/")).replaceAll("{{GLASS_LINK}}", esc((prefix || "") + "glass/")).replaceAll("{{GEAR_LINK}}", esc((prefix || "") + "gear/")).replaceAll("{{REVIEWS_SUBMIT_LINK}}", esc((prefix || "") + "reviews/#submit"))}
+    ${partial("footer-cols.html").replace("{{LOGO_DARK}}", logoDark).replace("{{ABOUT}}", SITE.aboutHtml).replaceAll("{{ABOUT_LINK}}", esc((prefix || "") + "about/")).replaceAll("{{PRIVACY_LINK}}", esc((prefix || "") + "privacy/")).replaceAll("{{CONTACT_LINK}}", esc((prefix || "") + "contact/")).replaceAll("{{MEDIA_KIT_LINK}}", esc((prefix || "") + "media-kit/")).replaceAll("{{ADVERTISE_LINK}}", esc((prefix || "") + "advertise/")).replaceAll("{{PARTNERS_LINK}}", esc((prefix || "") + "partners/")).replaceAll("{{GIVEAWAY_LINK}}", esc((prefix || "") + "giveaway/")).replaceAll("{{POLICY_LINK}}", esc((prefix || "") + "editorial-policy/")).replaceAll("{{CULTURE_LINK}}", esc((prefix || "") + "culture/")).replaceAll("{{REVIEWS_LINK}}", esc((prefix || "") + "reviews/")).replaceAll("{{GLASS_LINK}}", esc((prefix || "") + "glass/")).replaceAll("{{GEAR_LINK}}", esc((prefix || "") + "gear/")).replaceAll("{{REVIEWS_SUBMIT_LINK}}", esc((prefix || "") + "reviews/#submit"))}
     ${renderSignup(prefix, "footer")}
     <p class="fine">${esc(fine)}</p>
   </div>
@@ -5152,6 +5164,33 @@ function renderAbout(prefix) {
   </article></div>${renderSectionCreditFoot()}</main>`;
 }
 
+function renderPartners(prefix, partners = loadPartnerAds().partners, today = todayIso()) {
+  const p = prefix || "";
+  const card = (partner) => {
+    const art = partner.logo || Object.values(partner.slots).find((slot) => slot.width === 300 && slot.height === 250);
+    const image = art
+      ? '<div class="partners-art' + (partner.logo ? ' partners-art-logo' : '') + '"><img src="' + esc(p + art.src) + '"' + partnerSrcsetAttr(p, art) + ' width="' + art.width + '" height="' + art.height + '" alt="' + esc(art.alt) + '" decoding="async"></div>'
+      : "";
+    return '<article class="adv-card partners-card" data-partners-card' + partnerDates(partner) + '>' + image
+      + '<h2>' + esc(partner.name) + '</h2>'
+      + (partner.description ? '<p>' + esc(partner.description) + '</p>' : '')
+      + '<a class="partners-visit" href="' + esc(partner.href) + '" rel="sponsored noopener" target="_blank">Visit ' + esc(partner.name) + '<span class="sr-only"> (opens in a new tab)</span></a>'
+      + '</article>';
+  };
+  const live = partners.filter((partner) => partnerLive(partner, today));
+  // Upcoming partners stay inert until their start date, even if the site hasn't been rebuilt.
+  const upcoming = partners.filter((partner) => today < partner.start);
+  return '<main id="top" class="wb adv partners-page"><div class="wrap partners-body">'
+    + '<h1>Our Partners</h1>'
+    + '<p class="partners-intro">Thank you to the partners who support The Stoner Post™. We’re glad to be working with you.</p>'
+    + '<ul class="adv-grid partners-grid"' + (live.length ? '' : ' hidden') + '>' + live.map((partner) => '<li>' + card(partner) + '</li>').join("") + '</ul>'
+    + (upcoming.length ? '<template data-partners-upcoming>' + upcoming.map((partner) => '<li>' + card(partner) + '</li>').join("") + '</template>' : '')
+    + '<p class="partners-empty"' + (live.length ? ' hidden' : '') + '>We don’t have any partners listed right now.</p>'
+    + '<p class="partners-disclosure">Partner spots are provided at no cost and don’t influence our reviews or coverage. Everything on this site is for adults 21+.</p>'
+    + '<p class="partners-contact">If your brand would like to work with us, email <a href="mailto:info@thestonerpost.com">info@thestonerpost.com</a> or see our <a href="' + esc(p + "advertise/") + '">Advertise page</a>.</p>'
+    + '</div></main>' + partial("partners-page.js.html");
+}
+
 function renderAdvertise(prefix) {
   const p = prefix || "";
   const hero = renderSectionHero({
@@ -5718,6 +5757,7 @@ function sitemapEntries({ editions, culture, grow, stories = [], reviews = [], s
     ["/about/", latest],
     ["/media-kit/", latest],
     ["/advertise/", latest],
+    ["/partners/", latest],
     ["/editorial-policy/", latest],
     ["/privacy/", latest],
     ["/contact/", latest],
@@ -6239,6 +6279,7 @@ function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture =
   writeSection("grow", "The Stoner Post Grow", grow[0] ? clip(grow[0].dek) : "Weekly Grow Tips from The Stoner Post Grow Desk for adults 21+. Nothing is filed yet.", growIndex.replace('<div class="wrap"><p class="wb-credit wb-credit-foot">', '<div class="wrap wb-form">' + renderGrowForm() + '</div><div class="wrap"><p class="wb-credit wb-credit-foot">'));
   writeSection("about", "About The Stoner Post", POSITIONING_META, renderAbout(sectionPrefix));
   writeSection("advertise", "Advertise With Us · The Stoner Post", "Sponsored Featured Deals and banners for licensed Southern California and Las Vegas dispensaries, plus head shops, smoke shops and gear brands. 21+ only.", renderAdvertise(sectionPrefix));
+  writeSection("partners", "Our Partners · The Stoner Post", "The current partners who support The Stoner Post, a daily online cannabis magazine from Temecula, California. Adults 21+ only.", renderPartners(sectionPrefix));
   writeSection("media-kit", "The Stoner Post Press Kit", "Press kit for event organizers, PR teams, and brands: outlet description, masthead, press contact, coverage areas, recent coverage, and a downloadable media one-pager.", renderMediaKit(sectionPrefix, { reviews, culture, grow, stories }));
   writeSection("editorial-policy", "The Stoner Post Editorial and Ethics Policy", "Independence, sourcing, free-product disclosure, the 21+ policy, no medical claims, and how The Stoner Post handles corrections.", renderEditorialPolicy(sectionPrefix));
   writeSection("privacy", "The Stoner Post Privacy", "How The Stoner Post handles visits, photo and grow submissions, the newsletter, giveaway entries, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
@@ -7035,6 +7076,26 @@ function houseStyleSelfTest() {
 }
 
 function selfTest(editions, potw, strain, recipe, culture, grow, stories, reviews = []) {
+  {
+    const fixture = { id: "test-partner", name: "Test Partner", href: "https://example.com/", description: "A test partner.", start: "2027-01-01", end: "2027-01-31", slots: { inArticle: { src: "images/partner-ads/test.png", width: 300, height: 250, alt: "Test Partner" } } };
+    const fixtures = [
+      fixture,
+      { ...fixture, id: "expired", name: "Expired Partner", start: "2026-01-01", end: "2026-12-31" },
+      { ...fixture, id: "future", name: "Future Partner", start: "2027-02-01", end: "2027-02-28" },
+    ];
+    for (const day of ["2027-01-01", "2027-01-31"]) {
+      const html = renderPartners("../", fixtures, day);
+      const visible = html.split("<template data-partners-upcoming>")[0];
+      if (!visible.includes("Visit Test Partner") || visible.includes("Future Partner") || html.includes("Expired Partner")) fail("self-test: partners page must show only partners within their inclusive date window");
+      if (!html.includes('src="../images/partner-ads/test.png"')) fail("self-test: partners page image missing");
+      if (!html.includes('rel="sponsored noopener" target="_blank"')) fail("self-test: partners page link attributes missing");
+    }
+    for (const list of [[], [fixtures[1]]]) {
+      const html = renderPartners("../", list, "2027-01-01");
+      if (html.includes('<article class="adv-card partners-card"') || !html.includes('<p class="partners-empty">')) fail("self-test: partners page must show its fallback when no partners are active");
+    }
+  }
+
   {
     const partnerToday = todayIso();
     const partnerData = loadPartnerAds();

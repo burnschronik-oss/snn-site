@@ -2421,3 +2421,24 @@ html.partner-closed-box .partner-ad[data-partner-ad="inline"]{display:none !impo
 /* Inline links in article bodies and edition copies: fallback outside .s1-prose and .column. */
 :where(a.body-link){color:var(--link);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 :where(.lead .big,.story.big) :where(a.body-link){color:#b6ff3c}
+
+/* Our Partners /partners/ */
+main.partners-page .partners-body{max-width:960px;padding-top:32px;padding-bottom:36px}
+main.partners-page h1{margin:0 0 14px;font:800 clamp(42px,7vw,68px)/1 var(--disp);text-transform:uppercase;color:var(--text)}
+main.partners-page .partners-intro{margin:0 0 28px;max-width:40em;font-size:19px;line-height:1.5;color:var(--text)}
+main.partners-page .partners-grid>li{display:flex;min-width:0;margin:0}
+main.partners-page .partners-card{width:100%;box-sizing:border-box}
+main.partners-page .partners-art{display:flex;justify-content:center;align-items:center;margin-bottom:10px}
+main.partners-page .partners-art img{display:block;width:300px;max-width:100%;height:auto;margin:0;border-radius:6px}
+main.partners-page .partners-art-logo img{object-fit:contain}
+main.partners-page .partners-card h2{margin:0;font:800 30px/1.05 var(--disp);text-transform:uppercase;color:var(--text);overflow-wrap:anywhere}
+main.partners-page .partners-card p{font-size:16px}
+main.partners-page .partners-visit{align-self:flex-start;margin-top:auto;display:inline-block;padding:12px 18px;border-radius:8px;background:#b6ff3c;color:#0d0d12;font:800 18px/1.1 var(--disp);text-transform:uppercase;letter-spacing:.03em;text-decoration:none;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}
+main.partners-page .partners-card p:last-of-type{margin-bottom:10px}
+main.partners-page .partners-visit:hover{background:#c9ff6b;color:#0d0d12;text-decoration:none}
+main.partners-page .partners-visit:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+main.partners-page .partners-empty{padding:22px;border:1px solid var(--wb-line);border-radius:12px;background:var(--wb-disc);color:var(--text)}
+main.partners-page .partners-disclosure{margin:28px 0 12px;font-size:15px;line-height:1.55;color:var(--wb-muted)}
+main.partners-page .partners-contact{margin:0;font-size:16px;line-height:1.55;color:var(--text);overflow-wrap:anywhere}
+main.partners-page .partners-contact a{color:var(--wb-accent);text-decoration:underline;text-underline-offset:3px}
+@media(min-width:700px){main.partners-page .partners-body{padding-top:44px}}
