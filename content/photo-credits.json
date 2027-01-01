@@ -5314,6 +5314,32 @@
       "licenseUrl": null,
       "checked": "2027-01-01",
       "kind": "Style #1 in-article spot art (transparent PNG). Original art, no third-party source."
+    },
+    {
+      "article": "content/grow/2027-01-01-fruit-bomb-punch-grow-diary-part-1.json",
+      "slug": "fruit-bomb-punch-grow-diary-part-1",
+      "file": "assets/images/articles/grow-diary-seeds-open-tray.webp",
+      "commonsFile": null,
+      "sourceUrl": null,
+      "author": "Sean / The Stoner Post",
+      "license": "Own photo by Sean, The Stoner Post",
+      "licenseUrl": null,
+      "hostedDimensions": "1600x977",
+      "checked": "2027-01-01",
+      "kind": "In-article figure. Sean's photo of the open green seed tray with two labeled starter plugs. Crop, white balance, lighting, contrast and mild sharpening of Sean's real photo; not re-rendered."
+    },
+    {
+      "article": "content/grow/2027-01-01-fruit-bomb-punch-grow-diary-part-1.json",
+      "slug": "fruit-bomb-punch-grow-diary-part-1",
+      "file": "assets/images/articles/grow-diary-seeds-domed-tray.webp",
+      "commonsFile": null,
+      "sourceUrl": null,
+      "author": "Sean / The Stoner Post",
+      "license": "Own photo by Sean, The Stoner Post",
+      "licenseUrl": null,
+      "hostedDimensions": "1600x1403",
+      "checked": "2027-01-01",
+      "kind": "In-article figure. Sean's photo of the domed seed tray on the heat mat inside the tent. Crop, white balance, lighting, contrast and mild sharpening of Sean's real photo; not re-rendered."
     }
   ]
 }

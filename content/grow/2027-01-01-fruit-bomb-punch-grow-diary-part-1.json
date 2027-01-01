@@ -122,6 +122,27 @@
     "I've got veg space for the later stages, and I'll share those details in a future part. I'll write about how germination goes once there's something to report.",
     {
       "type": "h2",
+      "html": "Seeds are in"
+    },
+    "I've now planted one Fruit Bomb Punch seed and one Auto Red Tropicana Cookies seed, each in its own starter plug. The tray is covered with its humidity dome and sitting on the heat mat inside my tent.",
+    {
+      "type": "figure",
+      "image": "images/articles/grow-diary-seeds-open-tray.webp",
+      "alt": "Open green seed tray on a black VIVOSUN heat mat inside a grow tent, holding two starter plugs marked with handwritten labels reading Fruit Bomb Punch and Red Trop Cookies.",
+      "caption": "Two starter plugs in the open seed tray, labeled Fruit Bomb Punch and Red Trop Cookies. Photo: Sean / The Stoner Post",
+      "width": 1600,
+      "height": 977
+    },
+    {
+      "type": "figure",
+      "image": "images/articles/grow-diary-seeds-domed-tray.webp",
+      "alt": "The same green seed tray covered by a clear humidity dome with a green vent, showing the two labeled starter plugs through the plastic, on the VIVOSUN heat mat inside the grow tent.",
+      "caption": "The seed tray with its humidity dome on, sitting on the heat mat inside the tent. Photo: Sean / The Stoner Post",
+      "width": 1600,
+      "height": 1403
+    },
+    {
+      "type": "h2",
       "html": "Growing legally at home in California",
       "glance": "California lets adults 21+ grow up to six living plants per residence, locked and not visible from a public place."
     },
@@ -210,7 +231,7 @@
       "shape": "auto",
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "side": "left",
-      "afterParagraph": 17
+      "afterParagraph": 18
     }
   ],
   "statCallout": {
