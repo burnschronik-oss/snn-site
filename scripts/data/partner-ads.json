@@ -1,0 +1,32 @@
+{
+  "label": "Partner",
+  "partners": [
+    {
+      "id": "piece-water",
+      "name": "Piece Water",
+      "href": "https://piecewater.com/?utm_source=thestonerpost&utm_medium=partner_ad",
+      "start": "2026-12-29",
+      "end": "2027-04-28",
+      "slots": {
+        "topDesktop": {
+          "src": "images/partner-ads/piece-water-970x250.webp",
+          "width": 970,
+          "height": 250,
+          "alt": "Piece Water glass, visit piecewater.com"
+        },
+        "topMobile": {
+          "src": "images/partner-ads/piece-water-320x100.webp",
+          "width": 320,
+          "height": 100,
+          "alt": "Piece Water glass, visit piecewater.com"
+        },
+        "inArticle": {
+          "src": "images/partner-ads/piece-water-300x250.webp",
+          "width": 300,
+          "height": 250,
+          "alt": "Piece Water glass, visit piecewater.com"
+        }
+      }
+    }
+  ]
+}

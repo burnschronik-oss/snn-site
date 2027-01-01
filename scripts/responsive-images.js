@@ -70,6 +70,7 @@ function skipImage(tag, src) {
   if (!src || /^(https?:|data:|\/\/)/.test(src)) return true;
   if (!/\.(webp|jpe?g|png)$/i.test(src)) return true; // svg logos
   if (/house-ads\//.test(src)) return true; // small game art and icons
+  if (/images\/partner-ads\//.test(src)) return true; // partner banners are already sized; animated art must not be flattened
   if (/images\/articles\/spot\//.test(src)) return true; // Style #1 transparent spot art: a flattened JPEG fallback would lose the alpha
   if (/images\/giveaway\//.test(src)) return true; // promo banners are already sized, and sit inside their own <picture>
   if (/-og\.(jpe?g|png)$/i.test(src)) return true;

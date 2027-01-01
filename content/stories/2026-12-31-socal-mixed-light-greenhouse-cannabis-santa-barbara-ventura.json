@@ -1,0 +1,48 @@
+{
+  "slug": "socal-mixed-light-greenhouse-cannabis-santa-barbara-ventura",
+  "position": 2,
+  "date": "2026-12-31",
+  "category": "Lifestyle & Culture · Craft Cannabis",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Dec. 31, 2026",
+  "headline": "Under the Greenhouse Roof: 110 Mixed-Light Licenses Grow Cannabis Between Sun and Lamps in SoCal",
+  "dek": "We counted every active mixed-light license in Southern California. Nine in ten are in Santa Barbara and Ventura counties, and 21 business names hold all of them.",
+  "stonerLanguage": "Mixed-light weed is grown in greenhouses that combine sunlight with some artificial light. Most of SoCal's licensed mixed-light grows are along the Santa Barbara and Ventura coasts.",
+  "body": "Dispensary menus usually sort flower into indoor and outdoor, and a third kind of California weed often gets lost between them. Mixed-light cannabis grows under a roof that lets sunlight through, with lamps on hand to add light when the grower wants more. In Southern California, the state has licensed surprisingly few farms this way compared with the region's fields and warehouses.\n\nWe pulled the Department of Cannabis Control's public license database this morning. In the data, which the department refreshed Dec. 30, we found 110 active mixed-light licenses across the eight Southern California counties we track, from Santa Barbara and Ventura through Los Angeles, Orange, Riverside and San Bernardino to San Diego and Imperial. Statewide there are 821, so the south holds about 13%.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/socal-mixed-light-greenhouse-cannabis-santa-barbara-ventura/",
+    "label": "Read the full feature →"
+  },
+  "also": {
+    "href": "https://search.cannabis.ca.gov/",
+    "label": "California Department of Cannabis Control, public license search",
+    "prefix": "source:"
+  },
+  "accentPhrase": "110 Mixed-Light Licenses",
+  "image": {
+    "image": "images/articles/photos/socal-mixed-light-greenhouse-cannabis-santa-barbara-ventura-hero.webp",
+    "og": "images/articles/photos/socal-mixed-light-greenhouse-cannabis-santa-barbara-ventura-og.jpg",
+    "alt": "Rows of cannabis plants growing inside a large glass greenhouse.",
+    "caption": "File photo: a commercial cannabis greenhouse; not one of the California businesses named in this story. Photo by Cannabis Tours, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Cannabis Tours",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Commercial_Cannabis_Greenhouse_Facility.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-grow-glass-greenhouse.png",
+      "alt": "Editorial gouache illustration of a miniature iron-and-glass Victorian greenhouse glowing warmly.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ]
+}

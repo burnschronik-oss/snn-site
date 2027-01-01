@@ -101,20 +101,22 @@
     {
       "state": "New Hampshire",
       "code": "NH",
-      "category": "announced",
-      "statusLabel": "Bill Requests Filed",
-      "bills": "Legalization bill requests; HB 192",
+      "category": "prefiled",
+      "statusLabel": "Pre-Filed 2027",
+      "bills": "HB 262, HB 224, HB 192",
       "billNumbers": [
+        "HB 262",
+        "HB 224",
         "HB 192"
       ],
-      "summary": "Bipartisan lawmakers asked staff to draft legalization bills. Democrats will control both chambers; Gov. Kelly Ayotte (R) is expected to object. Separately, HB 192 would let the state's medical cannabis centers trade across state lines and internationally if federal policy allows, and drop a required warning about federal gun rights. Separately, Senate Bill 624 takes effect Jan. 1, 2027, restricting hemp-derived THC products and barring their sale to anyone under 21.",
-      "nextMilestone": "Session opens Jan. 6, 2027. HB 192 is set for introduction that day",
+      "summary": "Rep. Alissandra Murray's HB 262 would legalize cannabis for adults 21+ on Jan. 1, 2028, with no possession limits and no licensed sales system. HB 224 would protect medical patients' access in hospitals and nursing homes. HB 192 would allow interstate medical cannabis trade if federal policy allows. Separately, Senate Bill 624 restricts hemp-derived THC products starting Jan. 1, 2027.",
+      "nextMilestone": "Session opens Jan. 6, 2027. HB 262 and HB 192 are set for introduction that day",
       "source": {
         "name": "Marijuana Moment",
-        "url": "https://www.marijuanamoment.net/new-hampshire-medical-marijuana-businesses-could-trade-across-state-and-national-borders-under-new-bill/",
-        "date": "2026-12-26"
+        "url": "https://www.marijuanamoment.net/marijuana-would-be-legalized-without-possession-limits-or-regulated-sales-under-new-hampshire-bill/",
+        "date": "2026-12-30"
       },
-      "ticker": "Legalization bill requests filed. Democrats take both chambers in 2027",
+      "ticker": "New legalization bill HB 262 would remove cannabis from controlled drugs in 2028",
       "nextDate": "2027-01-06"
     },
     {
@@ -172,15 +174,15 @@
       "statusLabel": "Rulemaking",
       "bills": "CCA retail regulations",
       "billNumbers": [],
-      "summary": "Cannabis Control Authority approved retail rules on Dec. 16 and sent the final rules to the attorney general for review on Dec. 28. The first round is capped at 163 stores.",
+      "summary": "Cannabis Control Authority approved retail rules on Dec. 16. The attorney general's office had certified four sets of regulations as of Dec. 30, while rules on business operations, labeling and packaging, and enforcement remained under review. The first round is capped at 163 stores.",
       "nextMilestone": "Regulations expected to take effect by Feb. 1, 2027. Sales start July 1, 2027",
       "nextDate": "2027-02-01",
       "source": {
-        "name": "Virginia Regulatory Town Hall",
-        "url": "https://www.townhall.virginia.gov/L/viewstage.cfm?stageid=11416",
-        "date": "2026-12-28"
+        "name": "The Marijuana Herald",
+        "url": "https://themarijuanaherald.com/2026/12/virginia-attorney-general-certifies-marijuana-licensing-product-and-testing-regulations-ahead-of-july-1-launch/",
+        "date": "2026-12-30"
       },
-      "ticker": "Final retail rules sent to attorney general Dec. 28. Sales start July 1, 2027",
+      "ticker": "Attorney general certified four sets of retail rules. Sales start July 1, 2027",
       "checkedDate": "2026-12-29"
     },
     {

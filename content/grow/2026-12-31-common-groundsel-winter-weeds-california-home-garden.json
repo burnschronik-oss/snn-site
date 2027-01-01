@@ -1,0 +1,95 @@
+{
+  "title": "Common Groundsel Is Growing in SoCal Winter Garden Beds. Pull It Before It Flowers",
+  "dek": "UC's integrated pest management program says this small yellow-flowered weed germinates from late fall into early spring and can produce thousands of seeds.",
+  "stonerLanguage": "Look for small weeds with yellow flower heads in empty cannabis beds and pots. Pulling common groundsel before it flowers keeps it from spreading seeds.",
+  "byline": "Hunter S. Post",
+  "date": "2026-12-31",
+  "slug": "common-groundsel-winter-weeds-california-home-garden",
+  "tags": [
+    "grow tips",
+    "home grow",
+    "weeds",
+    "outdoor",
+    "california",
+    "winter"
+  ],
+  "accentPhrase": "Common Groundsel",
+  "body": [
+    "If your outdoor cannabis beds are sitting empty for the winter, take a look at what's growing in them now. One weed we watch for in Southern California is common groundsel, a small plant that can flower while it's still young.",
+    "This article is for adults 21 and older. California allows adults 21 and older to grow up to six cannabis plants at home, and cities and counties can set stricter rules, according to the [Department of Cannabis Control](https://www.cannabis.ca.gov/consumers/whats-legal/). Check your state and local laws before growing.",
+    {
+      "type": "h2",
+      "html": "How to recognize common groundsel",
+      "glance": "Common groundsel is a winter annual with small yellow flowers and shallow roots."
+    },
+    "The [University of California Statewide Integrated Pest Management Program](https://ipm.ucanr.edu/PMG/PESTNOTES/pn74130.html) says common groundsel is found almost everywhere in California. It's most common during cooler weather, though it can persist year-round near the coast or in shade.",
+    "UC describes it as a winter annual. Its seeds germinate from late fall through early spring, and the plant matures in spring and early summer. Young plants have shallow roots. The plant flowers about six weeks after sprouting and can produce 25,000 or more seeds, although UC says about 1,700 is more typical.",
+    "Early emerging weeds can crowd out crop seedlings that come up later. In an empty bed, they also get a head start on whatever you plan to put there in the spring.",
+    {
+      "type": "h2",
+      "html": "Remove it before the flowers open",
+      "glance": "Seeds on pulled plants can still mature if the plant has already flowered."
+    },
+    "UC recommends eliminating common groundsel before it flowers. Seeds can continue to mature on a plant even after it's been pulled or cut down, so carry flowering plants out of the garden rather than leaving them on the soil.",
+    "For most home gardens, hand pulling or hoeing works. Check the beds regularly from fall through early summer. UC says the seeds don't remain viable for very long, usually about a year, but wind can bring new seeds in from nearby areas.",
+    {
+      "type": "h2",
+      "html": "Use coarse mulch on resting beds",
+      "glance": "UC says seedlings cannot push through a three-inch layer of mulch."
+    },
+    "According to UC, common groundsel seedlings can't push through a three-inch layer of mulch. The program recommends coarse mulch that lets water through. It warns against fine materials such as sawdust and potting compost, which can hold moisture at the surface.",
+    "Containers deserve the same attention as in-ground beds. We'd check old pots of soil left outside and pull anything sprouting there. If you're also clearing leftover cannabis stems, see our guide to [sorting and composting home garden waste](https://thestonerpost.com/grow/home-cannabis-garden-plant-waste-composting/).",
+    "We wouldn't reach for an herbicide as a first step in a small home garden. UC lists hand removal and cultivation as the usual controls, and a few minutes of pulling now means fewer seeds waiting in the bed when the days get longer."
+  ],
+  "sources": [
+    {
+      "label": "UC Statewide Integrated Pest Management Program, Common Groundsel (read Dec. 31, 2026)",
+      "href": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn74130.html"
+    },
+    {
+      "label": "California Department of Cannabis Control, what's legal (read Dec. 31, 2026)",
+      "href": "https://www.cannabis.ca.gov/consumers/whats-legal/"
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/common-groundsel-winter-weeds-california-home-garden-hero.webp",
+    "og": "images/articles/photos/common-groundsel-winter-weeds-california-home-garden-og.jpg",
+    "alt": "Common groundsel with lobed green leaves and small yellow flowers.",
+    "caption": "File photo: common groundsel in flower. Photo by Michel Langeveld, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Michel Langeveld",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senecio_vulgaris_107823255.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "width": 1600,
+    "height": 900
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-grow-soil-trowel.png",
+      "alt": "Editorial gouache illustration of a forged steel garden trowel with a turned ash handle.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-grow-garden-gloves.png",
+      "alt": "Editorial gouache illustration of a pair of sturdy leather and olive canvas gardening gloves.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "afterParagraph": 4
+    },
+    {
+      "src": "images/articles/spot/lib-grow-wooden-plant-label.png",
+      "alt": "Editorial gouache illustration of a carved wooden garden row marker stake with a tiny leaf.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 8
+    }
+  ]
+}

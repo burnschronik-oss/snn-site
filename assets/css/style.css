@@ -2357,3 +2357,67 @@ main.s1:has(> .gpen-top-disclosure) .s1-stat strong{padding-bottom:12px}
    text-shadow:0 1px 2px rgba(0,0,0,.95),0 1px 6px rgba(0,0,0,.85);
  }
 }
+
+/* ---------- partner ads (preview, Dec. 30, 2026): labeled partner banners ---------- */
+.partner-ad{margin:0}
+.partner-ad-label{display:inline-block;font:800 11px/1 var(--disp);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+.partner-ad-link{display:block;line-height:0}
+.partner-ad-link img{display:block;width:100%;height:auto}
+.partner-ad-link:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.partner-top{padding:10px 0 12px;border-bottom:1px solid var(--line)}
+.partner-top .partner-ad-box{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.partner-top .partner-ad-label{display:block;width:970px;max-width:100%;margin:0 auto 4px}
+.partner-top picture,.partner-top .partner-ad-link{display:block}
+.partner-top img{width:970px;max-width:100%;height:auto;margin:0 auto;aspect-ratio:970/250}
+.partner-top-mobile{display:none}
+@media (max-width:767px){
+  .partner-top{padding:8px 0 10px}
+  .partner-top .partner-ad-label{width:320px}
+  .partner-top img{width:320px;aspect-ratio:320/100}
+  .partner-top-only-desktop{display:none}
+}
+@media (min-width:768px){
+  .partner-top-only-mobile{display:none}
+}
+.partner-box .partner-ad-link{width:300px;max-width:100%}
+.partner-box img{aspect-ratio:300/250}
+.partner-box-sidebar{display:none}
+.partner-box-inline{width:300px;max-width:100%;margin:28px 0 0}
+.story-rail{display:none}
+@media (min-width:1080px){
+  .story-rail{display:block;margin:8px 0 0}
+  .story-rail .game-rail{margin-top:0}
+  .partner-box-sidebar{display:block;margin:0 0 22px}
+  .partner-box-inline{display:none}
+}
+@media (min-width:1080px) and (min-height:880px){
+  .story-rail{position:sticky;top:20px}
+  .story-rail .game-rail{position:static}
+}
+.page-split ~ .partner-box-inline + .house-ad-place-article{margin-top:28px}
+@media print{.partner-ad,.story-rail .partner-ad{display:none !important}}
+
+/* ---------- partner ads: close buttons and slimmer phone banner (Dec. 30, 2026) ---------- */
+.partner-ad{position:relative}
+.partner-top .partner-ad-box{position:relative}
+.partner-ad-close{display:none;position:absolute;top:0;right:0;width:22px;height:22px;align-items:center;justify-content:center;padding:0;margin:0;border:1px solid var(--line);border-radius:50%;background:var(--paper);color:var(--text);font:700 16px/1 var(--body);cursor:pointer;z-index:2}
+.partner-top .partner-ad-close{top:-8px;right:max(20px,calc(50% - 485px))}
+.partner-box .partner-ad-close{top:1px;right:auto;left:calc(min(300px,100%) - 22px)}
+html.partner-js .partner-ad-close{display:flex}
+.partner-ad-close:hover{border-color:var(--text)}
+.partner-ad-close:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+@media (max-width:767px){
+  .partner-top{padding:4px 0}
+  .partner-top .partner-ad-box{display:grid;grid-template-columns:auto minmax(0,192px) auto;grid-template-rows:60px;justify-content:center;align-items:center;gap:8px;padding:0 8px}
+  .partner-top .partner-ad-label{grid-column:1;grid-row:1;display:block;width:auto;margin:0;font-size:11px;letter-spacing:.06em;color:var(--text)}
+  .partner-top .partner-ad-box > .partner-ad-link{grid-column:2;grid-row:1;min-width:0}
+  .partner-top img{width:192px;max-width:100%;height:auto;aspect-ratio:320/100}
+  .partner-top .partner-ad-close{position:static;grid-column:3;grid-row:1;width:30px;height:30px;font-size:20px}
+}
+html.partner-closed-top .partner-ad[data-partner-ad="top"],
+html.partner-closed-box .partner-ad[data-partner-ad="sidebar"],
+html.partner-closed-box .partner-ad[data-partner-ad="inline"]{display:none !important}
+
+/* Inline links in article bodies and edition copies: fallback outside .s1-prose and .column. */
+:where(a.body-link){color:var(--link);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+:where(.lead .big,.story.big) :where(a.body-link){color:#b6ff3c}
