@@ -13,6 +13,7 @@ const ENTRY_SUBJECT = "New Year's 2027 Giveaway Entry";
 const MAILTO = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(ENTRY_SUBJECT);
 const PRIZE = "a G Pen Dash II dry herb vaporizer in Retro Green, grinders, Royal Queen rolling papers and filter tips, and assorted stickers";
 const ELIGIBILITY = "Open only to legal residents of " + C.eligibleStates.join(", ") + " and the District of Columbia who are 21 or older at entry. Void elsewhere and where prohibited.";
+const SHIPPING = C.shipping;
 const DISCLOSURE = "Grenco Science (G Pen) provided the G Pen Dash II vaporizer and the G Pen grinders in this prize pack at no cost, and has also sent The Stoner Post free products for review. G Pen did not pay for this giveaway, is not a sponsor, and does not review or approve our coverage.";
 
 function day(iso) {
@@ -46,7 +47,6 @@ const ENTRY_VERSIONS = {
   B: [
     FORM,
     ALT,
-    // TODO (pending Sean): X entry method §4(c). Legal Review suggests a reply-only X entry because the current method conflicts with our Editorial Policy.
     "(c) To enter on X, during the Entry Period follow @TheStonerPost on X, then like, repost once and comment on the official New Year's 2027 Giveaway post from @TheStonerPost. If you already follow @TheStonerPost, keep following and complete the other steps during the Entry Period. Leave a comment that says “Happy New Year!” You receive only one base entry per person, no matter how many comments you leave. We check entries by hand. Your account and the required actions must be visible to us when we check them before the drawing by " + DRAW + ".",
     "Limit one (1) base entry per person and one (1) base entry per X account, across all entry methods combined. Entering through more than one method does not earn extra entries, and we will count only one base entry from each person. Anyone who uses duplicate or multiple X accounts, or a bot account, to enter will be disqualified. Each entry from X, the site form and email goes into the same random drawing and has the same chance of winning. You may also earn one (1) optional newsletter bonus entry, for a maximum of two (2) entries per person.",
     "If you enter on X, you must follow the <a href=\"https://help.x.com/en/rules-and-policies/x-rules\">X Rules</a> and the <a href=\"https://help.x.com/en/rules-and-policies/x-contest-rules\">Guidelines for Promotions on X</a>. Do not create additional accounts to enter. This giveaway is not sponsored, endorsed or administered by, or associated with, X (Twitter). Entrants release X from any liability arising out of the giveaway.",
@@ -83,8 +83,7 @@ function rules(version = C.entryVersion) {
       "The G Pen Dash II has an approximate retail value (ARV) of " + C.vaporizerArv + ", based on G Pen's listed price. The other items have a combined ARV of " + C.accessoriesArv + ". The total ARV of the prize pack is " + C.totalArv + ".",
       DISCLOSURE,
       "The prize pack includes no cannabis, THC or other controlled substance.",
-      // TODO (pending Sean): §5 shipping. UPS and FedEx prohibit shipping vaporizers; await Sean's decision on G Pen shipping directly or substituting the prize.
-      "The Stoner Post ships the prize itself and pays for shipping. The prize is not transferable, and no cash alternative is offered. The winner is solely responsible for any taxes.",
+      "Sponsor ships the prize itself as described in Section 7 and pays for shipping. The prize is not transferable, and no cash alternative is offered. The winner is solely responsible for any taxes.",
     ] },
     { h: "Drawing and Winner Determination", p: [
       "By " + DRAW + ", Sponsor will select one potential winner and one alternate in a random drawing from all eligible entries received during the Entry Period, using a computerized random number generator. Sponsor will keep the list of eligible entries and the drawing record.",
@@ -92,8 +91,7 @@ function rules(version = C.entryVersion) {
     { h: "Notification, Verification and Shipping", p: [
       "Sponsor will notify the potential winner by " + DRAW + ", at the email address used to enter" + (x ? ", or by direct message on X if the winner entered on X" : "") + ". The potential winner has " + CLAIM + " days from the notice to claim the prize and must provide a government-issued photo ID showing they are 21 or older, proof of residence in an eligible state or the District of Columbia, and a shipping address in an eligible state or the District of Columbia. Sponsor verifies that the winner is 21 or older before shipping, and the prize ships only to the address on the ID. Sponsor views the ID to confirm age and address and does not keep a copy.",
       "If the potential winner does not respond in time, cannot be reached, fails verification or declines, the prize is forfeited and the alternate is notified, with the same process. Sponsor is not responsible for lost, late, filtered or misdirected messages.",
-      // TODO (pending Sean): §7 shipping. UPS and FedEx prohibit shipping vaporizers; await Sean's decision on G Pen shipping directly or substituting the prize.
-      "The Stoner Post ships the prize within seven (7) days after the winner is verified. The vaporizer ships by UPS or FedEx, not USPS, with adult signature required. The rest of the prize pack also ships by UPS or FedEx with adult signature required. The prize ships only to a verified address in an eligible state or the District of Columbia. Delivery dates depend on the carrier and are not guaranteed.",
+      "The Stoner Post ships the prize within seven (7) days after the winner is verified. " + SHIPPING + " Delivery dates depend on the carrier and are not guaranteed.",
       "Sponsor may substitute a prize of equal or greater value if the prize cannot lawfully be delivered to the winner.",
     ] },
     { h: "Odds", p: [
@@ -132,8 +130,6 @@ function rulesText(version = C.entryVersion) {
     if (s.entry) out.push("===== ENTRY METHOD: VERSION " + version + " =====", "");
     out.push((i + 1) + ". " + s.h, "");
     for (const p of s.p) {
-      if (p.startsWith("(c) To enter on X,")) out.push("<!-- TODO (pending Sean): X entry method. Legal Review suggests a reply-only X entry. -->", "");
-      if (p.startsWith("The Stoner Post ships the prize itself") || p.startsWith("The Stoner Post ships the prize within")) out.push("<!-- TODO (pending Sean): shipping. UPS and FedEx prohibit shipping vaporizers. -->", "");
       out.push(stripHtml(p).replaceAll("{{PAGE}}", URL_PAGE), "");
     }
     if (s.entry) out.push("===== END OF ENTRY METHOD =====", "");

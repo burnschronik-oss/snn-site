@@ -5292,7 +5292,7 @@ function renderEditorialPolicy(prefix) {
       <li>The Stoner Post is for adults 21 and older.</li>
       <li>We do not sell cannabis, and we do not publish anything that facilitates illegal activity.</li>
       <li>No medical claims. Nothing here is medical advice or a recommendation to use cannabis. A review is one person's session, not a lab result.</li>
-      <li>Giveaways follow posted official rules, require no purchase, and never ask entrants to like, follow, or repost.</li>
+      <li>Giveaways follow posted official rules and require no purchase. Some giveaways may ask for simple actions on X, like following or reposting, but every giveaway also offers a free way to enter that doesn't require any social media account, at equal odds.</li>
     </ul>
     <h3>Corrections</h3>
     <ul>
@@ -5365,8 +5365,6 @@ function renderNewYearGiveaway(prefix) {
   const privacy = esc(p + "privacy/");
   const NY = NEW_YEAR;
   const closeAt = Date.parse(NY.C.dates.end) + 60000 - new Date(NY.C.dates.end).getUTCSeconds() * 1000;
-  // TODO (pending Sean): X entry method; Legal Review suggests reply-only entry.
-  // TODO (pending Sean): shipping wording; UPS and FedEx prohibit shipping vaporizers.
   const xEntry = NY.C.entryVersion === "B" ? ("<h3>Enter on X</h3>\n<p>Find the official New Year's 2027 Giveaway post on <a href=\"" + esc(NY.C.xPostUrl) + "\" rel=\"noopener\" target=\"_blank\">@TheStonerPost on X</a>.</p>\n<ol class=\"giveaway-steps\">\n<li>Follow @TheStonerPost</li>\n<li>Like the post</li>\n<li>Repost</li>\n<li>Comment “Happy New Year!”</li>\n<li id=\"newsletter-bonus\"><a href=\"#newsletter-signup\">Bonus entry: join the newsletter</a></li>\n</ol>\n<p>Steps 1 through 4 earn one base entry per person and per account, no matter how many comments you leave. We'll disqualify anyone who enters with duplicate or bot accounts. Everyone entering on X must follow X's rules. Step 5 is optional and earns one bonus entry.</p>\n" + ("<aside class=\"signup signup-home\" id=\"newsletter-signup\" aria-label=\"Newsletter bonus entry\">\n<h3>Bonus entry: join the newsletter</h3>\n<p>Joining is free and optional. Sign up here and confirm your email before entries close to get one bonus entry. You'll need a base entry too. That's two entries at most per person, and you keep them if you unsubscribe later.</p>\n" + KIT_SIGNUP + "\n<p>Entered on X? Email <a href=\"" + esc(NY.BONUS_MAILTO) + "\">" + esc(NY.EMAIL) + "</a> from the address you used for the newsletter, with the subject “" + esc(NY.BONUS_SUBJECT) + "” and your X handle, so we can match your entries. If you enter by email, you can add “Yes, add me to The Stoner Post newsletter” to that same email and confirm through Kit instead.</p>\n<p class=\"signup-note\">21+ only. <a href=\"" + privacy + "\">See our Privacy page.</a></p>\n</aside>") + "<h3>Enter without X</h3>") : "";
   return "<main id=\"top\" class=\"wrap giveaway\">\n    <p class=\"kicker\">New Year's 2027 Giveaway · Adults 21+ · Free to enter</p>\n    <h1>" +
     (esc(NY.C.title)) +
@@ -5382,7 +5380,7 @@ function renderNewYearGiveaway(prefix) {
     (esc(NY.DRAW)) +
     ".</p>\n    </div>\n    <h2>The prize</h2>\n    <div class=\"giveaway-prizes\"><article><h3>One prize pack</h3>\n      <ul><li>G Pen Dash II dry herb vaporizer in Retro Green</li><li>Grinders</li><li>Royal Queen rolling papers and filter tips</li><li>Assorted stickers</li></ul>\n      <p>" +
     (esc(NY.DISCLOSURE)) +
-    "</p></article></div>\n    <p>There's no cannabis in the pack. We ship it ourselves by UPS or FedEx, with an adult signature required on delivery.</p>\n    <h2>Who can enter</h2>\n    <p class=\"npn\">" +
+    "</p></article></div>\n    <p>There's no cannabis in the pack. We ship the G Pen Dash II new in its retail packaging via USPS Priority Mail with Adult Signature Required. The rest of the prize pack ships by USPS, UPS or FedEx with adult signature required.</p>\n    <h2>Who can enter</h2>\n    <p class=\"npn\">" +
     (esc(NY.NPN)) +
     "</p>\n    <p>" +
     (esc(NY.ELIGIBILITY)) +
@@ -6929,7 +6927,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   for (const [name, html] of [["New giveaway page", newGiveawayPage], ["New official rules", newGiveawayRulesPage]]) {
     const main = (html.match(/<main\b[\s\S]*?<\/main>/) || [""])[0];
     const text = bodyText(main);
-    for (const required of ["No purchase or payment of any kind is necessary", NEW_YEAR.ELIGIBILITY, "UPS or FedEx", NEW_YEAR.DISCLOSURE, "Royal Queen rolling papers and filter tips", NEW_YEAR.END]) {
+    for (const required of ["No purchase or payment of any kind is necessary", NEW_YEAR.ELIGIBILITY, "USPS Priority Mail", NEW_YEAR.DISCLOSURE, "Royal Queen rolling papers and filter tips", NEW_YEAR.END]) {
       if (!text.includes(required)) fail(name + " is missing: " + required);
     }
     if (/\bSNN\b|Stoner News Network|\bRAW\b|followers?\b/i.test(text)) fail(name + " contains retired branding, an incorrect prize or follower wording");
