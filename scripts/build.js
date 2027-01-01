@@ -2574,7 +2574,8 @@ function renderHouseRail(prefix, seed) {
 
 // ---- Partner ads (preview, Dec. 30, 2026): labeled partner banners from scripts/data/partner-ads.json ----
 // Free 120-day partner spots. Each partner has a start and an end date (Pacific, both inclusive).
-// A slot shows the first partner in the list that is live on the build date and has art for that slot.
+// Live partners with art for a slot share it: the top banner picks one at random per page load,
+// and the article box shows the other partner. Alternate partners sit in inert <template> elements so their images aren't loaded.
 // Plain links only: no pixels, cookies or impression tracking.
 let PARTNER_ADS = null;
 const PARTNER_SLOTS = ["topDesktop", "topMobile", "inArticle"];
@@ -2594,7 +2595,9 @@ function loadPartnerAds() {
   const ids = new Set();
   const partners = data.partners.map((partner, index) => {
     const at = `${where}.partners[${index}]`;
-    only(partner, ["id", "name", "href", "start", "end", "slots"], at);
+    only(partner, ["id", "name", "href", "rel", "target", "start", "end", "slots"], at);
+    if (partner.rel !== undefined && partner.rel !== "sponsored noopener") fail(at + '.rel must be "sponsored noopener"');
+    if (partner.target !== undefined && partner.target !== "_blank") fail(at + '.target must be "_blank"');
     const id = str(partner, "id", at);
     if (!/^[a-z0-9-]+$/.test(id)) fail(`${at}.id must be lowercase letters, digits and hyphens`);
     if (ids.has(id)) fail(`${at}.id is duplicated`);
@@ -2612,7 +2615,7 @@ function loadPartnerAds() {
     for (const slotName of Object.keys(partner.slots)) {
       const slot = partner.slots[slotName];
       const sw = `${at}.slots.${slotName}`;
-      only(slot, ["src", "width", "height", "alt"], sw);
+      only(slot, ["src", "src2x", "width", "height", "alt"], sw);
       const src = str(slot, "src", sw);
       if (!/^images\/partner-ads\/[a-z0-9._-]+\.(webp|gif|png|jpe?g)$/.test(src)) fail(`${sw}.src must be a file under images/partner-ads/`);
       if (!fs.existsSync(path.join(ROOT, "assets", src))) fail(`${sw}.src is missing: assets/${src}`);
@@ -2620,8 +2623,17 @@ function loadPartnerAds() {
         if (!Number.isInteger(slot[dim]) || slot[dim] <= 0) fail(`${sw}.${dim} must be a positive whole number`);
       }
       slots[slotName] = { src, width: slot.width, height: slot.height, alt: str(slot, "alt", sw) };
+      if (slot.src2x !== undefined) {
+        const src2x = str(slot, "src2x", sw);
+        if (!/^images\/partner-ads\/[a-z0-9._-]+\.(webp|gif|png|jpe?g)$/.test(src2x)) fail(sw + ".src2x must be a file under images/partner-ads/");
+        if (!fs.existsSync(path.join(ROOT, "assets", src2x))) fail(sw + ".src2x is missing: assets/" + src2x);
+        slots[slotName].src2x = src2x;
+      }
     }
-    return { id, name, href, start, end, slots };
+    const out = { id, name, href, start, end, slots };
+    if (partner.rel !== undefined) out.rel = partner.rel;
+    if (partner.target !== undefined) out.target = partner.target;
+    return out;
   });
   PARTNER_ADS = { label, partners };
   return PARTNER_ADS;
@@ -2631,14 +2643,33 @@ function partnerLive(partner, today) {
   return partner.start <= today && today <= partner.end;
 }
 
-function activePartner(slotNames, today = todayIso()) {
+// Without JavaScript, the top banner shows the first live partner and the article box shows the second.
+// Upcoming partners are kept as alternates so they can start on their start date, and the remaining
+// partner takes both slots when another one ends.
+function sharedPartner(slotNames, make, offset) {
   const ads = loadPartnerAds();
-  const partner = ads.partners.find((p) => partnerLive(p, today) && slotNames.some((s) => p.slots[s]));
-  return partner ? { partner, label: ads.label } : null;
+  const today = todayIso();
+  const candidates = ads.partners.filter((p) => today <= p.end && slotNames.some((sl) => p.slots[sl]));
+  const live = candidates.filter((p) => partnerLive(p, today));
+  if (!live.length) return "";
+  const html = make(live[offset % live.length], ads.label);
+  if (candidates.length < 2) return html;
+  const alts = candidates.map((p) => make(p, ads.label)).join("");
+  // All variants stay inert until the browser picks one, so only the chosen image is downloaded.
+  const kind = offset === 0 ? 'top' : 'box';
+  return '<noscript>' + html + '</noscript><template data-partner-options="' + kind + '">' + alts + '</template><script>window.tspRotatePartner&&window.tspRotatePartner(document.currentScript)</script>';
+}
+
+function partnerSrcset(prefix, slot) {
+  return esc((prefix || "") + slot.src) + " 1x, " + esc((prefix || "") + slot.src2x) + " 2x";
+}
+
+function partnerSrcsetAttr(prefix, slot) {
+  return slot.src2x ? ' srcset="' + partnerSrcset(prefix, slot) + '"' : "";
 }
 
 function partnerLink(partner, prefix, slot, lazy) {
-  return `<a class="partner-ad-link" href="${esc(partner.href)}" rel="sponsored noopener" target="_blank"><img src="${esc((prefix || "") + slot.src)}" width="${slot.width}" height="${slot.height}" alt="${esc(slot.alt)}"${lazy ? ` loading="lazy"` : ""} decoding="async"><span class="sr-only"> (opens in a new tab)</span></a>`;
+  return `<a class="partner-ad-link" href="${esc(partner.href)}" rel="${esc(partner.rel || "sponsored noopener")}" target="${esc(partner.target || "_blank")}"><img src="${esc((prefix || "") + slot.src)}"${partnerSrcsetAttr(prefix, slot)} width="${slot.width}" height="${slot.height}" alt="${esc(slot.alt)}"${lazy ? ` loading="lazy"` : ""} decoding="async"><span class="sr-only"> (opens in a new tab)</span></a>`;
 }
 
 function partnerDates(partner) {
@@ -2647,14 +2678,15 @@ function partnerDates(partner) {
 
 // Sitewide top banner, right under the masthead: 970x250 on wide screens, 320x100 on small screens.
 function renderPartnerTop(prefix) {
-  const active = activePartner(["topDesktop", "topMobile"], todayIso());
-  if (!active) return "";
-  const { partner, label } = active;
+  return sharedPartner(["topDesktop", "topMobile"], (partner, label) => renderOnePartnerTop(partner, label, prefix), 0);
+}
+
+function renderOnePartnerTop(partner, label, prefix) {
   const desk = partner.slots.topDesktop;
   const mob = partner.slots.topMobile;
   let media;
   if (desk && mob) {
-    media = `<a class="partner-ad-link" href="${esc(partner.href)}" rel="sponsored noopener" target="_blank"><picture><source media="(max-width: 767px)" srcset="${esc((prefix || "") + mob.src)}" width="${mob.width}" height="${mob.height}"><img src="${esc((prefix || "") + desk.src)}" width="${desk.width}" height="${desk.height}" alt="${esc(desk.alt)}" decoding="async"></picture><span class="sr-only"> (opens in a new tab)</span></a>`;
+    media = `<a class="partner-ad-link" href="${esc(partner.href)}" rel="${esc(partner.rel || "sponsored noopener")}" target="${esc(partner.target || "_blank")}"><picture><source media="(max-width: 767px)" srcset="${mob.src2x ? partnerSrcset(prefix, mob) : esc((prefix || "") + mob.src)}" width="${mob.width}" height="${mob.height}"><img src="${esc((prefix || "") + desk.src)}"${partnerSrcsetAttr(prefix, desk)} width="${desk.width}" height="${desk.height}" alt="${esc(desk.alt)}" decoding="async"></picture><span class="sr-only"> (opens in a new tab)</span></a>`;
   } else if (desk) {
     media = `<span class="partner-top-desktop">${partnerLink(partner, prefix, desk, false)}</span>`;
   } else {
@@ -2666,9 +2698,10 @@ function renderPartnerTop(prefix) {
 
 // 300x250 on story, review and column pages: in the right rail on wide screens, after the article on smaller screens.
 function renderPartnerBox(prefix, place) {
-  const active = activePartner(["inArticle"], todayIso());
-  if (!active || !active.partner.slots.inArticle) return "";
-  const { partner, label } = active;
+  return sharedPartner(["inArticle"], (partner, label) => renderOnePartnerBox(partner, label, prefix, place), 1);
+}
+
+function renderOnePartnerBox(partner, label, prefix, place) {
   return `<aside class="partner-ad partner-box partner-box-${place}" data-partner-ad="${place}" data-partner="${esc(partner.id)}"${partnerDates(partner)} aria-label="${esc(label)} ad from ${esc(partner.name)}"><p class="partner-ad-label">${esc(label)}</p>${partnerLink(partner, prefix, partner.slots.inArticle, true)}<button class="partner-ad-close" type="button" data-partner-close aria-label="Close ad"><span aria-hidden="true">×</span></button></aside>`;
 }
 
@@ -3479,7 +3512,7 @@ function renderDocument({ title, description, canonicalPath, prefix, topLeft, ma
 <meta name="theme-color" content="#fbf9f3">
 ${partial("theme-head.html")}
 ${partial("notice-dismiss.js.html")}
-${loadPartnerAds().partners.length ? partial("partner-ads-close.js.html") : ""}
+${loadPartnerAds().partners.length ? partial("partner-ads-close.js.html") : ""}${loadPartnerAds().partners.length > 1 ? partial("partner-ads-rotate.js.html") : ""}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(clip(description, 160))}">
 <link rel="canonical" href="${esc(ORIGIN + (canonicalOverride || canonicalPath))}">${redirectTo ? `
@@ -7002,6 +7035,27 @@ function houseStyleSelfTest() {
 }
 
 function selfTest(editions, potw, strain, recipe, culture, grow, stories, reviews = []) {
+  {
+    const partnerToday = todayIso();
+    const partnerData = loadPartnerAds();
+    for (const [slotNames, html] of [
+      [["topDesktop", "topMobile"], renderPartnerTop("../")],
+      [["inArticle"], renderPartnerBox("../", "inline")],
+    ]) {
+      const live = partnerData.partners.filter((partner) => partnerLive(partner, partnerToday) && slotNames.some((name) => partner.slots[name]));
+      if (!live.length) {
+        if (html) fail("self-test: partner ad rendered with no live partner");
+        continue;
+      }
+      for (const partner of live) {
+        if (!html.includes('data-partner="' + partner.id + '"')) fail("self-test: live partner " + partner.id + " is missing from partner ads");
+        for (const name of slotNames) {
+          const slot = partner.slots[name];
+          if (slot && slot.src2x && !html.includes("../" + slot.src2x + " 2x")) fail("self-test: " + partner.id + " " + name + " is missing its 2x image");
+        }
+      }
+    }
+  }
   {
     const empty = renderGlassHub({ reviews: [], howtos: [], articles: [] }, "../");
     if (empty.includes("glass-howtos") || empty.includes("glass-reviews")) fail("self-test: empty glass hub sections must stay hidden");

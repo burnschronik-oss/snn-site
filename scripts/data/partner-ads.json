@@ -27,6 +27,38 @@
           "alt": "Piece Water glass, visit piecewater.com"
         }
       }
+    },
+    {
+      "id": "high-thoughts",
+      "name": "High Thoughts",
+      "href": "https://highthoughts.app/m/?utm_source=thestonerpost&utm_medium=partner_ad",
+      "rel": "sponsored noopener",
+      "target": "_blank",
+      "start": "2026-12-31",
+      "end": "2027-04-30",
+      "slots": {
+        "topDesktop": {
+          "src": "images/partner-ads/high-thoughts-970x250.png",
+          "src2x": "images/partner-ads/high-thoughts-970x250-2x.png",
+          "width": 970,
+          "height": 250,
+          "alt": "High Thoughts app"
+        },
+        "topMobile": {
+          "src": "images/partner-ads/high-thoughts-320x100.png",
+          "src2x": "images/partner-ads/high-thoughts-320x100-2x.png",
+          "width": 320,
+          "height": 100,
+          "alt": "High Thoughts app"
+        },
+        "inArticle": {
+          "src": "images/partner-ads/high-thoughts-300x250.png",
+          "src2x": "images/partner-ads/high-thoughts-300x250-2x.png",
+          "width": 300,
+          "height": 250,
+          "alt": "High Thoughts app"
+        }
+      }
     }
   ]
 }
