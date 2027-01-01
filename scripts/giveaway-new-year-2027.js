@@ -11,10 +11,10 @@ const URL_PAGE = "https://thestonerpost.com/giveaway/";
 const EMAIL = "tips@thestonerpost.com";
 const ENTRY_SUBJECT = "New Year's 2027 Giveaway Entry";
 const MAILTO = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(ENTRY_SUBJECT);
-const PRIZE = "a G Pen Dash II dry herb vaporizer in Retro Green, grinders, Royal Queen rolling papers and filter tips, and assorted stickers";
+const PRIZE = "a G Pen Dash II dry herb vaporizer in Retro Green, one (1) G Pen grinder, Royal Queen rolling papers and filter tips, and assorted stickers";
 const ELIGIBILITY = "Open only to legal residents of " + C.eligibleStates.join(", ") + " and the District of Columbia who are 21 or older at entry. Void elsewhere and where prohibited.";
 const SHIPPING = C.shipping;
-const DISCLOSURE = "Grenco Science (G Pen) provided the G Pen Dash II vaporizer and the G Pen grinders in this prize pack at no cost, and has also sent The Stoner Post free products for review. G Pen did not pay for this giveaway, is not a sponsor, and does not review or approve our coverage.";
+const DISCLOSURE = "Grenco Science (G Pen) provided the G Pen Dash II vaporizer and the G Pen grinder in this prize pack at no cost, and has also sent The Stoner Post free products for review. G Pen did not pay for this giveaway, is not a sponsor, and does not review or approve our coverage.";
 
 function day(iso) {
   const d = iso.length === 10 ? new Date(iso + "T12:00:00Z") : new Date(iso);
@@ -79,7 +79,7 @@ function rules(version = C.entryVersion) {
     { h: "How to Enter", entry: true, p: ENTRY_VERSIONS[version] },
     { h: "Prize", p: [
       "One (1) winner will receive one (1) prize pack containing " + PRIZE + ".",
-      "The G Pen Dash II has an approximate retail value (ARV) of " + C.vaporizerArv + ", based on G Pen's listed price. The other items have a combined ARV of " + C.accessoriesArv + ". The total ARV of the prize pack is " + C.totalArv + ".",
+      "The G Pen Dash II has an approximate retail value (ARV) of " + C.vaporizerArv + ", based on G Pen's listed price. One (1) G Pen grinder has an ARV of " + C.grinderArv + ". The Royal Queen rolling papers, filter tips and assorted stickers together have an ARV of " + C.otherItemsArv + ". The accessories have a combined ARV of " + C.accessoriesArv + ". The total ARV of the prize pack is " + C.totalArv + ".",
       DISCLOSURE,
       "The prize pack includes no cannabis, THC or other controlled substance.",
       "Sponsor ships the prize itself as described in Section 7 and pays for shipping. The prize is not transferable, and no cash alternative is offered. The winner is solely responsible for any taxes.",
@@ -120,6 +120,7 @@ function rules(version = C.entryVersion) {
 function rulesText(version = C.entryVersion) {
   const out = [
     C.title + ": Official Rules",
+    C.rulesAmendment,
     "DRAFT FOR LEGAL REVIEW. Version " + version + (version === "B" ? " (X entry, with free site and email entries)" : " (fallback: site and email entries)") + ". Not published.",
     "",
     NPN.toUpperCase(),

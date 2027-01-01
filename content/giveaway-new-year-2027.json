@@ -11,7 +11,10 @@
   },
   "xPostUrl": "https://x.com/TheStonerPost",
   "vaporizerArv": "$49.95",
+  "grinderArv": "$30",
+  "otherItemsArv": "$25",
   "accessoriesArv": "$55",
+  "rulesAmendment": "Rules amended Jan 1, 2027: prize description corrected to one grinder. The total prize value is unchanged.",
   "totalArv": "$104.95",
   "excludedStates": [
     "Alabama",
