@@ -23,10 +23,9 @@ function day(iso) {
 function time(iso) {
   return new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", hour: "numeric", minute: "2-digit", hour12: true }).format(new Date(iso));
 }
-const earliest = new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", month: "short", day: "numeric", year: "numeric" }).format(new Date(C.dates.start)).replace(".", "");
 const START = C.dates.liveAt
   ? day(C.dates.liveAt) + " at " + time(C.dates.liveAt) + " Pacific Time, when this giveaway went live"
-  : "the date this page goes live, no earlier than " + earliest + " (and no earlier than " + time(C.dates.start) + " Pacific Time that day)";
+  : day(C.dates.start) + " at " + time(C.dates.start) + " Pacific Time";
 const END = day(C.dates.end) + " at " + time(C.dates.end) + " Pacific Time";
 const DRAW = day(C.dates.drawBy);
 const CLAIM = C.dates.claimDays;
