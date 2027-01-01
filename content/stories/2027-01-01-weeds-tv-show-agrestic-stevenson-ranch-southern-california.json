@@ -1,0 +1,56 @@
+{
+  "slug": "weeds-tv-show-agrestic-stevenson-ranch-southern-california",
+  "position": 8,
+  "date": "2027-01-01",
+  "category": "Pop Culture",
+  "categoryClass": "pop",
+  "source": "Variety",
+  "published": "Published Nov. 7, 2019",
+  "headline": "Agrestic on *Weeds* Was Fictional. Its Streets Were in Stevenson Ranch",
+  "dek": "New Year’s Day is a fine time to revisit the Showtime series, which spent its first five seasons in invented Southern California suburbs.",
+  "stonerLanguage": "*Weeds* invented a San Fernando Valley town called Agrestic, but much of its early outdoor filming happened in Stevenson Ranch in the Santa Clarita Valley.",
+  "body": "If you've got a free afternoon on New Year's Day, I'd happily spend part of it rewatching *Weeds*, the Showtime series that ran for eight seasons and more than 100 episodes from 2005 to 2012, as [Variety recounted](https://variety.com/2019/tv/news/weeds-reboot-starz-1203390573/) in 2019.\n\nCreated by Jenji Kohan, the show stars Mary-Louise Parker as Nancy Botwin, a widowed mother who starts selling marijuana to support her family in Agrestic, a fictional town in the San Fernando Valley, according to [Wikipedia’s series history](https://en.wikipedia.org/wiki/Weeds_(TV_series)). Most of the exterior scenes in the first two seasons were shot in Stevenson Ranch, a real master-planned community in the Santa Clarita Valley.\n\nThe aerial view in the opening credits is yet another place: Calabasas Hills, [Wikipedia notes](https://en.wikipedia.org/wiki/Weeds_(TV_series)). In seasons four and five the Botwins move to Ren Mar, a fictional San Diego suburb, before the show eventually sends them out of California.\n\nStevenson Ranch residents still live in the house used as Nancy's home, and the filming-location guide [Seeing Stars](https://www.seeing-stars.com/Locations/Weeds.shtml) asks visitors not to bother them. I'll stick to the couch and the opening song, Malvina Reynolds' \"Little Boxes,\" which [Wikipedia says](https://en.wikipedia.org/wiki/Weeds_(TV_series)) played over the credits for the first three seasons.\n\nLionsgate, which produced the original series, was developing a sequel set in an era of legalization with Parker attached when [Variety reported](https://variety.com/2019/tv/news/weeds-reboot-starz-1203390573/) on it in November 2019. A legal California dispensary would have made for a much duller first season, but Agrestic's homeowners would probably still find something to complain about.",
+  "link": {
+    "href": "https://variety.com/2019/tv/news/weeds-reboot-starz-1203390573/",
+    "label": "Read at Variety →"
+  },
+  "also": {
+    "href": "https://en.wikipedia.org/wiki/Weeds_(TV_series)",
+    "label": "Wikipedia, Weeds (TV series)",
+    "prefix": "background:"
+  },
+  "accentPhrase": "Stevenson Ranch",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-pop-movie-clapperboard.png",
+      "alt": "Editorial gouache illustration of a black-and-white striped film director's clapperboard.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-pop-mixtape-cassette.png",
+      "alt": "Editorial gouache illustration of a translucent neon-green audio cassette tape.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "afterParagraph": 3
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/weeds-tv-show-agrestic-stevenson-ranch-southern-california-hero.webp",
+    "og": "images/articles/photos/weeds-tv-show-agrestic-stevenson-ranch-southern-california-og.jpg",
+    "alt": "The fountain and tiled entrance area at Stevenson Ranch, surrounded by trees and grass.",
+    "caption": "File photo: the Stevenson Ranch fountain, seen in the opening credits of Weeds. Photo by Sparrowman980, CC BY-SA 3.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Sparrowman980",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stevenson_Ranch_Fountain.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "new-years-day-2027-cannabis-laws-now-in-effect",
+  "position": 2,
+  "date": "2027-01-01",
+  "category": "State policy · New Year",
+  "categoryClass": "state",
+  "source": "Marijuana Moment",
+  "published": "Published Jan. 1, 2027",
+  "headline": "New Cannabis Laws Are in Effect Today in More Than a Dozen States",
+  "dek": "Our Dec. 30 preview covered 10 states. The new year also brought changes in Missouri, Oklahoma, New Jersey and South Dakota.",
+  "stonerLanguage": "New cannabis and hemp rules started today in more than a dozen states, including California, where shoppers can now request lab results at dispensaries.",
+  "body": "New marijuana and hemp laws and policies took effect today, Jan. 1, in more than a dozen states, [Marijuana Moment reported](https://www.marijuanamoment.net/new-marijuana-and-hemp-laws-take-effect-in-more-than-a-dozen-states-with-start-of-new-year-impacting-patients-consumers-businesses-and-people-with-convictions/) early this morning.\n\nAlong with the changes in [our Dec. 30 preview](https://thestonerpost.com/news/2026/12/30/january-1-2027-cannabis-laws-ten-states/), [Marijuana Moment](https://www.marijuanamoment.net/new-marijuana-and-hemp-laws-take-effect-in-more-than-a-dozen-states-with-start-of-new-year-impacting-patients-consumers-businesses-and-people-with-convictions/) lists a Missouri deadline to begin automatic expungement of eligible drug possession convictions, a new annual training requirement for Oklahoma medical marijuana workers and the end of South Dakota's state industrial hemp program, whose farmers now need federal or tribal licenses.\n\nIn California, dispensaries must now give customers a product's certificate of analysis on request under [Assembly Bill 1965](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1965), and [Marijuana Moment](https://www.marijuanamoment.net/new-marijuana-and-hemp-laws-take-effect-in-more-than-a-dozen-states-with-start-of-new-year-impacting-patients-consumers-businesses-and-people-with-convictions/) says regulators won't enforce the state's new Poison Help labeling requirement until July 1.",
+  "link": {
+    "href": "https://www.marijuanamoment.net/new-marijuana-and-hemp-laws-take-effect-in-more-than-a-dozen-states-with-start-of-new-year-impacting-patients-consumers-businesses-and-people-with-convictions/",
+    "label": "Read at Marijuana Moment →"
+  },
+  "also": {
+    "href": "https://themarijuanaherald.com/2027/01/new-cannabis-laws-and-regulations-now-in-effect-in-at-least-10-states/",
+    "label": "The Marijuana Herald (Jan. 1, 2027)",
+    "prefix": "also:"
+  },
+  "accentPhrase": "in Effect Today",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-policy-deadline-calendar.png",
+      "alt": "Editorial gouache illustration of a vintage desk tear-off calendar with a neon-green circled date.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/new-years-day-2027-cannabis-laws-now-in-effect-hero.webp",
+    "og": "images/articles/photos/new-years-day-2027-cannabis-laws-now-in-effect-og.jpg",
+    "alt": "The California State Capitol dome illuminated by warm light against a dark blue sky.",
+    "caption": "File photo: the California State Capitol in Sacramento. Photo by Dllu, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Dllu",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:California_State_Capitol_(top),_NW_view_up_dllu_2018.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

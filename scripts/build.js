@@ -7471,8 +7471,10 @@ function houseStyleProblems(contentDir) {
     }
     const strings = styleStrings(data, []);
     for (const entry of strings) {
+      // Source addresses are not editorial copy; check the visible text of each link only.
+      const styleText = entry.text.replace(/https?:\/\/(?:[^\s()"<>]|\([^\s()]*\))+/g, " ");
       for (const [name, re] of STYLE_BANNED) {
-        if (!re.test(entry.text)) continue;
+        if (!re.test(styleText)) continue;
         if (STYLE_EXEMPT.some((x) => x.name === name && x.test(entry))) continue;
         problems.push(`${rel}: banned phrase "${name}" (house style: sound human, see README)`);
       }

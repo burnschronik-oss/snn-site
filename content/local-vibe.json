@@ -38,22 +38,6 @@
       "checked": "2026-12-31"
     },
     {
-      "name": "New Year's Eve Party: The Floozies",
-      "kind": "Funk",
-      "category": "concert",
-      "start": "2026-12-31",
-      "when": "Thu., Dec. 31, 9:30 p.m. (doors 8:30 p.m.)",
-      "venue": "Belly Up",
-      "city": "Solana Beach",
-      "area": "San Diego",
-      "hook": "A funk party to count down to 2027, with Kaipora and Bray Radbury opening, per Belly Up.",
-      "link": {
-        "href": "https://bellyup.com/nye-the-floozies/",
-        "label": "Belly Up event page →"
-      },
-      "checked": "2026-12-31"
-    },
-    {
       "name": "Totally Tubular Festival",
       "kind": "'80s new wave",
       "category": "concert",
@@ -163,7 +147,7 @@
       "city": "San Diego",
       "area": "San Diego",
       "hook": "Two-day house and techno New Year's festival across Petco Park in downtown San Diego. Ages 21 and up; check official FAQ for bag and entry rules.",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "link": {
         "href": "https://www.propernye.com/faq-2026/",
         "label": "Proper NYE official info →"
@@ -189,17 +173,17 @@
     {
       "name": "138th Rose Parade",
       "kind": "Culture · Parade",
-      "start": "2027-01-01",
-      "when": "Fri., Jan. 1, 2027, 8 a.m.",
+      "start": "2027-01-02",
+      "when": "Sat., Jan. 2, 2027, 8 a.m. (rescheduled from Jan. 1 because of weather)",
       "venue": "Orange Grove Blvd. and Colorado Blvd.",
       "city": "Pasadena",
       "area": "Los Angeles",
-      "hook": "The Tournament of Roses parade of flower-covered floats, marching bands and equestrian units along a 5 1/2-mile route, per the tournament.",
+      "hook": "Moved to Saturday because of the weather, the Tournament of Roses parade brings flower-covered floats, marching bands and equestrian units to Pasadena.",
       "link": {
-        "href": "https://tournamentofroses.com/events/rose-parade/",
-        "label": "Tournament of Roses event page →"
+        "href": "https://tournamentofroses.com/",
+        "label": "Tournament of Roses →"
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "name": "Surf City Splash",
@@ -215,7 +199,7 @@
         "href": "https://www.surfcityusa.com/events/annual-events-festivals/surf-city-splash/",
         "label": "Visit Huntington Beach event page →"
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "name": "LA Art Show 2027",
@@ -251,22 +235,6 @@
       "checked": "2026-12-29"
     },
     {
-      "name": "Tribal Seeds New Year's Eve",
-      "kind": "Reggae",
-      "category": "concert",
-      "start": "2026-12-31",
-      "when": "Thu., Dec. 31, 2026, 8 p.m. (doors 7 p.m.)",
-      "venue": "The Sound",
-      "city": "Del Mar",
-      "area": "San Diego",
-      "hook": "Tribal Seeds rings in 2027 with Dubbest and Eureka Sound, per Belly Up Presents. Ages 18 and up.",
-      "link": {
-        "href": "https://bellyup.com/calendar/15035993/tribal-seeds-dubbest-eureka-sound",
-        "label": "Belly Up Presents event page →"
-      },
-      "checked": "2026-12-31"
-    },
-    {
       "name": "Patrick Warburton with Talon Warburton",
       "kind": "Comedy",
       "start": "2027-01-03",
@@ -297,7 +265,22 @@
         "href": "https://bellyup.com/calendar/14366524/no-duh-a-tribute-to-no-doubt-fooz-fighters-a-tribute-to-foo-fighters",
         "label": "Belly Up event page →"
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
+    },
+    {
+      "name": "Rose Bowl Game",
+      "kind": "Sports · College football",
+      "start": "2027-01-01",
+      "when": "Fri., Jan. 1, 2027",
+      "venue": "Rose Bowl Stadium",
+      "city": "Pasadena",
+      "area": "Los Angeles",
+      "hook": "Wake Forest and Texas meet in a College Football Playoff quarterfinal at the Rose Bowl on New Year's Day.",
+      "link": {
+        "href": "https://rosebowlgame.com/",
+        "label": "Rose Bowl Game →"
+      },
+      "checked": "2027-01-01"
     }
   ],
   "sections": {

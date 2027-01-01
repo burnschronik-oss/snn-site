@@ -1,0 +1,48 @@
+{
+  "slug": "washington-hb-1193-marijuana-excise-tax-cut-37-to-25",
+  "position": 4,
+  "date": "2027-01-01",
+  "category": "State policy · Washington",
+  "categoryClass": "state",
+  "source": "Washington State Legislature",
+  "published": "Prefiled Dec. 31, 2026",
+  "headline": "Washington Bill Would Cut Marijuana Excise Tax From 37% to 25%",
+  "dek": "Rep. David Hackney prefiled the proposal on New Year’s Eve, with a proposed start date of July 1, 2027.",
+  "stonerLanguage": "A Washington lawmaker wants to lower the state’s marijuana excise tax. Lawmakers haven’t voted on it, so the 37% tax still applies.",
+  "body": "Washington state Rep. David Hackney, a Democrat, prefiled [House Bill 1193](https://lawfilesext.leg.wa.gov/Biennium/2027-28/Pdf/Bills/House%20Bills/1193.pdf) on Dec. 31, proposing to cut the state's marijuana excise tax from 37% to 25% beginning July 1, 2027.\n\nThe [bill](https://lawfilesext.leg.wa.gov/Biennium/2027-28/Pdf/Bills/House%20Bills/1193.pdf) says Washington has the nation's highest state cannabis excise tax and that legal sellers account for just 49% of cannabis purchases there, and it would require state auditors to study the effects of a lower rate.\n\nWe also looked at the state's marijuana tax collections, which fell from $438.4 million in fiscal 2025 to $411.8 million in fiscal 2026, [The Marijuana Herald reported](https://themarijuanaherald.com/2026/12/new-washington-state-bill-would-cut-marijuana-excise-tax-from-37-to-25/), citing the state Liquor and Cannabis Board.",
+  "link": {
+    "href": "https://lawfilesext.leg.wa.gov/Biennium/2027-28/Pdf/Bills/House%20Bills/1193.pdf",
+    "label": "Read House Bill 1193 →"
+  },
+  "also": {
+    "href": "https://themarijuanaherald.com/2026/12/new-washington-state-bill-would-cut-marijuana-excise-tax-from-37-to-25/",
+    "label": "The Marijuana Herald (Dec. 31, 2026)",
+    "prefix": "also:"
+  },
+  "accentPhrase": "37% to 25%",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-business-retro-calculator.png",
+      "alt": "Editorial gouache illustration of a chunky retro cream-and-charcoal desk calculator.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/washington-hb-1193-marijuana-excise-tax-cut-37-to-25-hero.webp",
+    "og": "images/articles/photos/washington-hb-1193-marijuana-excise-tax-cut-37-to-25-og.jpg",
+    "alt": "An aerial view of the domed Washington State Capitol in Olympia.",
+    "caption": "File photo: the Washington State Capitol in Olympia. Photo by Nils Huenerfuerst, CC BY 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Nils Huenerfuerst",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washington_State_Capitol_aerial_view_in_summer.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

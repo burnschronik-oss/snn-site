@@ -1,0 +1,98 @@
+{
+  "title": "1904 Provisions Spells Out San Diego in Its Name and Makes Rosin There",
+  "dek": "The San Diego hash brand started with a conversation about a vacuum oven. We checked its website against the state's license records.",
+  "stonerLanguage": "1904 Provisions is a San Diego solventless company whose name stands for SD. Its two state licenses were active when we checked this morning.",
+  "byline": "Hunter S. Post",
+  "date": "2027-01-01",
+  "slug": "san-diego-1904-provisions-small-batch-solventless-rosin",
+  "category": "Lifestyle & Culture · Craft Cannabis",
+  "categoryClass": "life",
+  "tags": [
+    "socal",
+    "san diego",
+    "craft cannabis",
+    "solventless",
+    "rosin",
+    "hash"
+  ],
+  "body": [
+    "I'd never have cracked the code in the name 1904 Provisions on my own. S is the 19th letter of the alphabet and D is the fourth, so 1904 spells out SD, for San Diego. Dave, one of the people behind the solventless hash brand, explained it in a [November 2023 interview with Hashtek](https://hashtek.ca/hashmaker-qa-1904provisions/), a company that makes hash-processing equipment.",
+    "The brand's [about page](https://www.1904provisions.com/about-1) says it wants to put San Diego in a jar. It describes small-batch solventless products made with both cultivation and extraction experience, starting with flower that the company freezes right after harvesting it at maturity. From there, it says, its makers extract, cure and refine the rosin.",
+    {
+      "type": "h2",
+      "html": "Two people met over a vacuum oven",
+      "glance": "Dave told Hashtek that he met his future partner while picking up equipment, and the brand started in 2020."
+    },
+    "The partnership began as a chance conversation. Dave told [Hashtek](https://hashtek.ca/hashmaker-qa-1904provisions/) he went to pick up a vacuum oven for a friend's project and started talking about weed with Mac, who worked at the store. They swapped numbers, began collaborating and established the brand in 2020. Mac was born and raised in San Diego, Dave said.",
+    "I like that the company decided to stay close to home. Dave said in the [same interview](https://hashtek.ca/hashmaker-qa-1904provisions/) that other licensed brands he'd seen rushed into as many shops as possible across the state, while 1904 put its San Diego following first. Hashtek sells equipment and Dave discussed using its machines, so we read that part as a vendor's interview.",
+    "The interview also gets into how they choose what to make. Dave told [Hashtek](https://hashtek.ca/hashmaker-qa-1904provisions/) the company kept roughly five or six strains in regular rotation and constantly tried others. He said growing its own flower for freezing was what moved the brand into a higher tier of hash and rosin, after it had started out relying on whatever material it could get.",
+    {
+      "type": "h2",
+      "html": "The licenses behind the San Diego brand",
+      "glance": "Two active state licenses in San Diego County belong to Happy Travels, LLC, the company named on the 1904 Provisions website."
+    },
+    "The footer of the [1904 Provisions website](https://www.1904provisions.com/about-1) names Happy Travels and lists license numbers C11-0001537-LIC and CDPH-10003107. In the [Department of Cannabis Control license search](https://search.cannabis.ca.gov/), using data refreshed Dec. 31, 2026, we found both active in San Diego County under Happy Travels, LLC. C11-0001537-LIC is a distributor license issued in May 2022, and DCC-10003107 is a Type 6 manufacturing license issued in May 2019. Both run into early May 2027.",
+    "The manufacturing license was issued in 2019, a year before Dave said the brand started. We didn't find an active cultivation license under the Happy Travels name in today's records. That doesn't tell us who grows the flower the brand uses now, only that the DCC records for those two numbers are active.",
+    "According to the [company’s about page](https://www.1904provisions.com/about-1), 1904 still takes part in local events. If you're curious about a jar of its rosin, ask the budtender at a [licensed dispensary](https://www.cannabis.ca.gov/consumers/whats-legal/) to show you the label and the harvest or packaging dates. Now that I know the trick, I suspect I'll be counting letters on every other brand name I see."
+  ],
+  "sources": [
+    {
+      "label": "1904 Provisions, about page (read Jan. 1, 2027)",
+      "href": "https://www.1904provisions.com/about-1"
+    },
+    {
+      "label": "Hashtek, interview with 1904 Provisions (Nov. 15, 2023)",
+      "href": "https://hashtek.ca/hashmaker-qa-1904provisions/"
+    },
+    {
+      "label": "Department of Cannabis Control, public license search (read Jan. 1, 2027)",
+      "href": "https://search.cannabis.ca.gov/"
+    },
+    {
+      "label": "Department of Cannabis Control, what is legal (read Jan. 1, 2027)",
+      "href": "https://www.cannabis.ca.gov/consumers/whats-legal/"
+    }
+  ],
+  "accentPhrase": "1904 Provisions",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-gear-carb-cap.png",
+      "alt": "Editorial gouache illustration of a hand-blown swirled glass directional carb cap.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-gear-terp-pearls-dish.png",
+      "alt": "Editorial gouache illustration of three glowing emerald and ruby glass terp pearls in a tiny quartz dish.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "afterParagraph": 4
+    },
+    {
+      "src": "images/articles/spot/lib-policy-official-ribbon-seal.png",
+      "alt": "Editorial gouache illustration of a crimped gold foil official seal with emerald silk ribbons.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 7
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/san-diego-1904-provisions-small-batch-solventless-rosin-hero.webp",
+    "og": "images/articles/photos/san-diego-1904-provisions-small-batch-solventless-rosin-og.jpg",
+    "alt": "The San Diego skyline reflected in the bay beneath a purple dawn sky.",
+    "caption": "File photo: downtown San Diego at dawn; not a 1904 Provisions facility. Photo by Nserrano, CC BY-SA 3.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Nserrano",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Diego_Skyline_at_Dawn.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "title": "Snails and Slugs Stay Active Through Mild SoCal Winters. Hunt for Them After Dark",
+  "dek": "UC IPM says snails and slugs can be active year-round near the Southern California coast. Hand-picking, traps and morning watering keep them in check.",
+  "stonerLanguage": "Check your garden at night for snails, slugs and slime trails, and clear away boards and pots where they hide during the day.",
+  "byline": "Hunter S. Post",
+  "date": "2027-01-01",
+  "slug": "snails-slugs-winter-socal-home-cannabis-garden",
+  "tags": [
+    "grow tips",
+    "home grow",
+    "pests",
+    "snails",
+    "slugs",
+    "outdoor",
+    "california",
+    "winter"
+  ],
+  "accentPhrase": "Snails and Slugs",
+  "body": [
+    "Holes in young leaves and a shiny trail across the soil usually mean snails or slugs were out overnight. In Southern California's mild coastal areas, these pests can stay active all year, according to the [UC Statewide Integrated Pest Management Program](https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/). January is a good time to look for them, before spring seedlings go into the ground.",
+    "Snails have shells and slugs don't, but both leave silvery slime, [UC IPM explains](https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/). They feed mostly at night and on cloudy or foggy days, then hide during sunny weather. They prefer tender foliage, which makes seedlings especially vulnerable.",
+    {
+      "type": "h2",
+      "html": "Go look after dark or early in the morning",
+      "glance": "UC recommends checking for snails and slugs at night or early morning, when they are active."
+    },
+    "We'd take a flashlight out to the garden after dark. [UC IPM](https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/) suggests searching at night or early in the morning and looking for slime trails, since other pests also make holes in leaves. During the day, lift loose boards and stones and check under spare flowerpots and around weeds, all places UC lists as hiding spots.",
+    "Clearing those hiding places is the first step in [UC’s management advice](https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/). Some shelters, like the undersides of decks and water meter boxes, can't be moved, so check those regularly. UC says hand-picking works well when done thoroughly, starting with daily checks and dropping to weekly once you see fewer pests.",
+    {
+      "type": "h2",
+      "html": "Traps and barriers that don’t rely on bait",
+      "glance": "A raised board can serve as a simple trap, and copper barriers can keep snails and slugs out of beds."
+    },
+    "A simple trap is a board raised off the ground on one-inch runners. Snails and slugs gather underneath, and you can remove them each day, [UC IPM says](https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/). Copper barriers are another option for raised beds. UC recommends a vertical copper screen at least two inches tall, with part of it buried one to two inches into the soil, and says to clear out any snails already inside the bed first.",
+    "Watering time helps too. [UC recommends](https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/) drip irrigation or morning watering instead of running sprinklers later in the day, which reduces the damp conditions these pests like. Don't bother scattering eggshells or coffee grounds; UC says neither has been shown to work. Skip salt as well, because it raises soil salinity.",
+    "We'd also avoid metaldehyde bait. [UC IPM](https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/) warns that it can poison dogs and birds. If you do use mulch, as we suggest in [our January mulching guide](https://thestonerpost.com/grow/mulching-winter-cannabis-beds-socal-january-home-grow/), peek underneath it occasionally while you're checking the bed.",
+    "This guide is for adults 21 and older growing legally in California. Under [Health and Safety Code section 11362.2](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=11362.2), a private residence can have up to six living cannabis plants, kept in a locked space and not visible to the unaided eye from a public place. Cities and counties can restrict home gardens further or ban outdoor growing, so check your local rules and the [Department of Cannabis Control’s legal guide](https://www.cannabis.ca.gov/consumers/whats-legal/). If your winter garden is looking good, you can send us pictures through the [Submit Your Grow form](https://thestonerpost.com/grow/#submit-grow)."
+  ],
+  "sources": [
+    {
+      "label": "UC Statewide Integrated Pest Management Program, Snails and Slugs (read Jan. 1, 2027)",
+      "href": "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/"
+    },
+    {
+      "label": "California Health and Safety Code 11362.2 (read Jan. 1, 2027)",
+      "href": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=11362.2"
+    },
+    {
+      "label": "Department of Cannabis Control, what is legal (read Jan. 1, 2027)",
+      "href": "https://www.cannabis.ca.gov/consumers/whats-legal/"
+    }
+  ],
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-grow-brass-loupe.png",
+      "alt": "Editorial gouache illustration of a folding brass jeweler's loupe for inspecting trichomes.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-grow-terracotta-planter.png",
+      "alt": "Editorial gouache illustration of a weathered terracotta flower pot filled with rich dark soil.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "afterParagraph": 3
+    },
+    {
+      "src": "images/articles/spot/lib-grow-glass-watering-globe.png",
+      "alt": "Editorial gouache illustration of an iridescent hand-blown glass self-watering bulb.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 6
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/snails-slugs-winter-socal-home-cannabis-garden-hero.webp",
+    "og": "images/articles/photos/snails-slugs-winter-socal-home-cannabis-garden-og.jpg",
+    "alt": "A brown snail crawling along a thin green plant stem against a dark background.",
+    "caption": "File photo: a snail on a plant stem. Photo by Martin Cooper from Ipswich, UK, CC BY 2.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Martin Cooper from Ipswich, UK",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downhill_slide_(15881185889).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

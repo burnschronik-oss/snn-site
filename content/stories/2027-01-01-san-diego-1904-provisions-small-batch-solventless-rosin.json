@@ -1,0 +1,48 @@
+{
+  "slug": "san-diego-1904-provisions-small-batch-solventless-rosin",
+  "position": 6,
+  "date": "2027-01-01",
+  "category": "Lifestyle & Culture · Craft Cannabis",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Jan. 1, 2027",
+  "headline": "1904 Provisions Spells Out San Diego in Its Name and Makes Rosin There",
+  "dek": "The San Diego hash brand started with a conversation about a vacuum oven. We checked its website against the state's license records.",
+  "stonerLanguage": "1904 Provisions is a San Diego solventless company whose name stands for SD. Its two state licenses were active when we checked this morning.",
+  "body": "I'd never have cracked the code in the name 1904 Provisions on my own. S is the 19th letter of the alphabet and D is the fourth, so 1904 spells out SD, for San Diego. Dave, one of the people behind the solventless hash brand, explained it in a November 2023 interview with Hashtek, a company that makes hash-processing equipment.\n\nThe brand's about page says it wants to put San Diego in a jar. It describes small-batch solventless products made with both cultivation and extraction experience, starting with flower that the company freezes right after harvesting it at maturity. From there, it says, its makers extract, cure and refine the rosin.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/san-diego-1904-provisions-small-batch-solventless-rosin/",
+    "label": "Read the full column →"
+  },
+  "also": {
+    "href": "https://www.1904provisions.com/about-1",
+    "label": "1904 Provisions, about page",
+    "prefix": "source:"
+  },
+  "accentPhrase": "1904 Provisions",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-gear-carb-cap.png",
+      "alt": "Editorial gouache illustration of a hand-blown swirled glass directional carb cap.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/san-diego-1904-provisions-small-batch-solventless-rosin-hero.webp",
+    "og": "images/articles/photos/san-diego-1904-provisions-small-batch-solventless-rosin-og.jpg",
+    "alt": "The San Diego skyline reflected in the bay beneath a purple dawn sky.",
+    "caption": "File photo: downtown San Diego at dawn; not a 1904 Provisions facility. Photo by Nserrano, CC BY-SA 3.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Nserrano",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Diego_Skyline_at_Dawn.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

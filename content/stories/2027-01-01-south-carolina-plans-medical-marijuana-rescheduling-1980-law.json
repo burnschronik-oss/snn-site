@@ -1,0 +1,48 @@
+{
+  "slug": "south-carolina-plans-medical-marijuana-rescheduling-1980-law",
+  "position": 3,
+  "date": "2027-01-01",
+  "category": "State policy · South Carolina",
+  "categoryClass": "state",
+  "source": "Marijuana Moment",
+  "published": "Published Dec. 31, 2026",
+  "headline": "South Carolina Plans to Reschedule Medical Marijuana Next Week",
+  "dek": "The state's health department reversed course after an attorney general's opinion said a dormant 1980 law still applies.",
+  "stonerLanguage": "South Carolina plans to move medical marijuana to a lower state drug schedule next week, but patients can't get it through that program yet.",
+  "body": "South Carolina's Department of Public Health expects to sign an order early next week that mirrors the federal rescheduling of medical marijuana, the department told [Marijuana Moment](https://www.marijuanamoment.net/south-carolina-will-reschedule-medical-marijuana-next-week-and-move-to-implement-decades-old-patient-access-law-health-officials-tell-marijuana-moment/) on Dec. 31.\n\nThe move follows a [Dec. 31 opinion](https://themarijuanaherald.com/wp-content/uploads/2026/12/scagopinion-1.pdf) from Attorney General Alan Wilson's office, which said the department must reschedule medical-use marijuana and that the state's never-used 1980 law allowing certain patients to obtain cannabis remains valid.\n\nWe haven't seen a date for when patients could receive cannabis. The department is also starting work on the 1980 law, which covers patients with cancer and glaucoma, according to [Marijuana Moment](https://www.marijuanamoment.net/south-carolina-will-reschedule-medical-marijuana-next-week-and-move-to-implement-decades-old-patient-access-law-health-officials-tell-marijuana-moment/).",
+  "link": {
+    "href": "https://www.marijuanamoment.net/south-carolina-will-reschedule-medical-marijuana-next-week-and-move-to-implement-decades-old-patient-access-law-health-officials-tell-marijuana-moment/",
+    "label": "Read at Marijuana Moment →"
+  },
+  "also": {
+    "href": "https://themarijuanaherald.com/wp-content/uploads/2026/12/scagopinion-1.pdf",
+    "label": "South Carolina Attorney General's opinion (Dec. 31, 2026)",
+    "prefix": "also:"
+  },
+  "accentPhrase": "South Carolina",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-policy-law-library-lamp.png",
+      "alt": "Editorial gouache illustration of an emerald-glass shade brass law library desk lamp.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/south-carolina-plans-medical-marijuana-rescheduling-1980-law-hero.webp",
+    "og": "images/articles/photos/south-carolina-plans-medical-marijuana-rescheduling-1980-law-og.jpg",
+    "alt": "The South Carolina State House and its grounds in Columbia, seen from above.",
+    "caption": "File photo: the South Carolina State House in Columbia. Photo by HaloMasterMind, CC BY-SA 3.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "HaloMasterMind",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_Carolina_State_House.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

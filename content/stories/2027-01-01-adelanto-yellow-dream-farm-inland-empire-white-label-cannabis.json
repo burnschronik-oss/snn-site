@@ -1,0 +1,48 @@
+{
+  "slug": "adelanto-yellow-dream-farm-inland-empire-white-label-cannabis",
+  "position": 7,
+  "date": "2027-01-01",
+  "category": "Lifestyle & Culture · Craft Cannabis",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Jan. 1, 2027",
+  "headline": "In Adelanto, a Family Farm Grows Weed for Its Own Brand and for Other Labels",
+  "dek": "Yellow Dream Farm holds three active state licenses in San Bernardino County. We looked at how its wholesale business works.",
+  "stonerLanguage": "Some branded weed is grown by a different company than the name on the bag suggests. Yellow Dream Farm in Adelanto says it grows for both its own brands and other companies.",
+  "body": "Every once in a while I wonder who actually grew the flower inside a bag with a brand name I don't recognize. In Adelanto, a high-desert city in San Bernardino County, Yellow Dream Farm says a big part of its business is growing cannabis that other companies sell under their own labels. The company calls these private-label or white-label products on its about page.\n\nYellow Dream Farm describes itself as a family-owned cultivation, manufacturing and distribution business, and its about page introduces two people, Jeffrey and Tyler, as the duo behind it. It also sells its own brand, GoodGood. Its website lists two other brands in the main menu, Weel and Hidreams.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/adelanto-yellow-dream-farm-inland-empire-white-label-cannabis/",
+    "label": "Read the full column →"
+  },
+  "also": {
+    "href": "https://www.yellowdreamfarm.com/about",
+    "label": "Yellow Dream Farm, about page",
+    "prefix": "source:"
+  },
+  "accentPhrase": "Adelanto",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-business-wooden-supply-crate.png",
+      "alt": "Editorial gouache illustration of a slatted pine wholesale distribution crate.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/adelanto-yellow-dream-farm-inland-empire-white-label-cannabis-hero.webp",
+    "og": "images/articles/photos/adelanto-yellow-dream-farm-inland-empire-white-label-cannabis-og.jpg",
+    "alt": "A Joshua tree standing among large boulders in the Mojave Desert.",
+    "caption": "File photo: Joshua Tree National Park; not Yellow Dream Farm or its Adelanto facility. Photo by Tuxyso, CC BY-SA 3.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Tuxyso",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_National_Park_2013.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

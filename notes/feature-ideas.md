@@ -50,3 +50,7 @@ Drafted Dec. 4, 2026. Every idea is a lead, not a fact: re-verify each claim aga
 
 ## Used (Dec. 30)
 - Dec. 30: Southern California licensed cannabis nurseries that supply clones to craft growers (Lifestyle & Culture · SoCal Local feature, the lead; byline Hunter S. Post). Primary: DCC public license data refreshed Dec. 29, 2026 (256 active nursery licenses statewide, 75 in Southern California). No opinion piece (no new X bookmarks since Dec. 14). Follow-up: check the Jan. 1, 2027 state laws after they take effect; Massachusetts governor's action on H. 5759.
+
+## Used (Jan. 1, 2027)
+- Jan. 1, 2027: Hollyweed at ten: Danny Finegood's 1976 Hollywood sign change and the 2017 repeat, plus nine years of California adult-use sales (Lifestyle & Culture · SoCal Local feature, the lead; byline Hunter S. Post). Primary: Hollywood Sign Trust, CSUN, DCC public license data refreshed Dec. 31, 2026; also Los Angeles Times, CBS News, Snopes, The Hollywood Reporter and NBC Los Angeles. https://thestonerpost.com/culture/hollyweed-hollywood-sign-1976-2017-ten-year-anniversary/
+- New idea to verify: Adelanto's concentration of licensed indoor cannabis farms and the high-desert supply chain (mentioned in the Jan. 1 Yellow Dream Farm piece).

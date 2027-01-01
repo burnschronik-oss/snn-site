@@ -1,0 +1,101 @@
+{
+  "title": "In Adelanto, a Family Farm Grows Weed for Its Own Brand and for Other Labels",
+  "dek": "Yellow Dream Farm holds three active state licenses in San Bernardino County. We looked at how its wholesale business works.",
+  "stonerLanguage": "Some branded weed is grown by a different company than the name on the bag suggests. Yellow Dream Farm in Adelanto says it grows for both its own brands and other companies.",
+  "byline": "Hunter S. Post",
+  "date": "2027-01-01",
+  "slug": "adelanto-yellow-dream-farm-inland-empire-white-label-cannabis",
+  "category": "Lifestyle & Culture · Craft Cannabis",
+  "categoryClass": "life",
+  "tags": [
+    "socal",
+    "inland empire",
+    "adelanto",
+    "san bernardino",
+    "craft cannabis",
+    "indoor"
+  ],
+  "body": [
+    "Every once in a while I wonder who actually grew the flower inside a bag with a brand name I don't recognize. In Adelanto, a high-desert city in San Bernardino County, Yellow Dream Farm says a big part of its business is growing cannabis that other companies sell under their own labels. The company calls these private-label or white-label products on its [about page](https://www.yellowdreamfarm.com/about).",
+    "Yellow Dream Farm describes itself as a family-owned cultivation, manufacturing and distribution business, and its [about page](https://www.yellowdreamfarm.com/about) introduces two people, Jeffrey and Tyler, as the duo behind it. It also sells its own brand, GoodGood. Its [website](https://www.yellowdreamfarm.com/) lists two other brands in the main menu, Weel and Hidreams.",
+    {
+      "type": "h2",
+      "html": "A wholesale farm in the high desert",
+      "glance": "Yellow Dream Farm holds three active state licenses in Adelanto: indoor cultivation, nursery and distribution."
+    },
+    "We checked the [Department of Cannabis Control license database](https://search.cannabis.ca.gov/), refreshed Dec. 31, 2026. Yellow Dream Farm, Inc. has three active licenses in Adelanto: a medium indoor cultivation license and a nursery license, both issued May 3, 2021, and a distributor license issued July 15, 2021. Its earlier manufacturing license and non-storefront retail license are both listed as expired.",
+    "Those licenses set limits on what the company can do under each permit. The [DCC’s cultivation license guide](https://www.cannabis.ca.gov/applicants/license-types/cultivation-license-types/) defines a medium indoor license as having a canopy of at least 10,001 square feet and up to 22,000 square feet, and a nursery license as covering clones, immature plants and seeds. The [company’s homepage](https://www.yellowdreamfarm.com/) says it operates more than 100,000 square feet of indoor cultivation facilities; the public license record doesn't explain that larger figure, and we can't verify it.",
+    "Adelanto has a fair concentration of cannabis businesses. In the same [DCC data](https://search.cannabis.ca.gov/) we counted 158 active cannabis licenses whose local jurisdiction is Adelanto. Seventy-four of them are indoor cultivation licenses, and only six are storefront retail licenses.",
+    {
+      "type": "h2",
+      "html": "How the company says it keeps costs down",
+      "glance": "The family business says it uses automation, vertical farming and water conservation in its indoor grow."
+    },
+    "On its [about page](https://www.yellowdreamfarm.com/about), Yellow Dream Farm says it uses automation to save time and money and describes its aim as selling craft, boutique-style cannabis at affordable prices. It lists water conservation and vertical farming as its main environmental practices. Those are the company's own claims, and we haven't visited the facility.",
+    "The label on a package can only tell you so much about who grew what's inside. If you like knowing the farm behind a jar, ask at a [licensed California retailer](https://www.cannabis.ca.gov/consumers/whats-legal/) where the flower was cultivated. Starting today, California retailers also have to provide a product's lab results when a customer asks, as we explained in [our guide to reading a certificate of analysis](https://thestonerpost.com/culture/socal-cannabis-testing-labs-read-certificate-of-analysis/). I'd be curious to hear what the budtender says when you ask whether a particular bag came from the Inland Empire."
+  ],
+  "sources": [
+    {
+      "label": "Yellow Dream Farm, about page (read Jan. 1, 2027)",
+      "href": "https://www.yellowdreamfarm.com/about"
+    },
+    {
+      "label": "Yellow Dream Farm, homepage (read Jan. 1, 2027)",
+      "href": "https://www.yellowdreamfarm.com/"
+    },
+    {
+      "label": "Department of Cannabis Control, public license search (read Jan. 1, 2027)",
+      "href": "https://search.cannabis.ca.gov/"
+    },
+    {
+      "label": "Department of Cannabis Control, cultivation license types (read Jan. 1, 2027)",
+      "href": "https://www.cannabis.ca.gov/applicants/license-types/cultivation-license-types/"
+    },
+    {
+      "label": "Department of Cannabis Control, what is legal (read Jan. 1, 2027)",
+      "href": "https://www.cannabis.ca.gov/consumers/whats-legal/"
+    }
+  ],
+  "accentPhrase": "Adelanto",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-business-wooden-supply-crate.png",
+      "alt": "Editorial gouache illustration of a slatted pine wholesale distribution crate.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-grow-humidity-clone-dome.png",
+      "alt": "Editorial gouache illustration of a clear plastic humidity propagation dome over green seedlings.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "afterParagraph": 3
+    },
+    {
+      "src": "images/articles/spot/lib-business-handshake-emblem.png",
+      "alt": "Editorial gouache illustration of two sleeves meeting in a crisp editorial deal handshake.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 6
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/adelanto-yellow-dream-farm-inland-empire-white-label-cannabis-hero.webp",
+    "og": "images/articles/photos/adelanto-yellow-dream-farm-inland-empire-white-label-cannabis-og.jpg",
+    "alt": "A Joshua tree standing among large boulders in the Mojave Desert.",
+    "caption": "File photo: Joshua Tree National Park; not Yellow Dream Farm or its Adelanto facility. Photo by Tuxyso, CC BY-SA 3.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Tuxyso",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_National_Park_2013.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

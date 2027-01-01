@@ -1,0 +1,49 @@
+{
+  "slug": "hollyweed-hollywood-sign-1976-2017-ten-year-anniversary",
+  "lead": true,
+  "position": 1,
+  "date": "2027-01-01",
+  "category": "Lifestyle & Culture · SoCal Local",
+  "categoryClass": "cult",
+  "source": "The Stoner Post",
+  "published": "Jan. 1, 2027",
+  "headline": "Hollyweed at Ten: The New Year’s Day Stunt That Turned Hollywood’s Sign Into a Weed Joke",
+  "dek": "We went back through the 1976 art project and its 2017 copy, two New Year’s mornings 41 years apart, and checked what California weed looked like on each side of them.",
+  "stonerLanguage": "The Hollywood sign became Hollyweed on New Year's Day in both 1976 and 2017, and today marks ten years since the second time. California's legal adult-use stores are now nine years old.",
+  "body": "Ten years ago this morning, Los Angeles woke up nursing a collective hangover and looked toward Mount Lee to find the Hollywood sign spelling HOLLYWEED. I'd put that stunt near the top of California's cannabis comedy canon, mostly because the spelling couldn't have been simpler. Change two letters and the most famous real estate ad in America is advertising weed.\n\nThe 2017 version was a remake. The original HOLLYWEED also went up on New Year's Day, in 1976, courtesy of an art student at Cal State Northridge, according to the university itself. For The Stoner Post™, I went back through the college's account, the police reports covered by local and national news, and the state's current license records to see how the two mornings connect.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/hollyweed-hollywood-sign-1976-2017-ten-year-anniversary/",
+    "label": "Read the full feature →"
+  },
+  "also": {
+    "href": "https://hollywoodsign.org/history-timeline",
+    "label": "Hollywood Sign Trust, history timeline",
+    "prefix": "source:"
+  },
+  "accentPhrase": "Hollyweed",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-socal-neon-leaf-sign.png",
+      "alt": "Editorial gouache illustration of a glowing neon-green glass tube botanical sign.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/hollyweed-hollywood-sign-1976-2017-ten-year-anniversary-hero.webp",
+    "og": "images/articles/photos/hollyweed-hollywood-sign-1976-2017-ten-year-anniversary-og.jpg",
+    "alt": "The white Hollywood sign stretched across a dry hillside under a deep blue sky.",
+    "caption": "File photo: the Hollywood sign on Mount Lee. Photo by Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Thomas Wolf, www.foto-tw.de",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hollywood_Sign_(Zuschnitt).jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}
