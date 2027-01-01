@@ -5365,6 +5365,8 @@ function renderNewYearGiveaway(prefix) {
   const privacy = esc(p + "privacy/");
   const NY = NEW_YEAR;
   const closeAt = Date.parse(NY.C.dates.end) + 60000 - new Date(NY.C.dates.end).getUTCSeconds() * 1000;
+  // TODO (pending Sean): X entry method; Legal Review suggests reply-only entry.
+  // TODO (pending Sean): shipping wording; UPS and FedEx prohibit shipping vaporizers.
   const xEntry = NY.C.entryVersion === "B" ? ("<h3>Enter on X</h3>\n<p>Find the official New Year's 2027 Giveaway post on <a href=\"" + esc(NY.C.xPostUrl) + "\" rel=\"noopener\" target=\"_blank\">@TheStonerPost on X</a>.</p>\n<ol class=\"giveaway-steps\">\n<li>Follow @TheStonerPost</li>\n<li>Like the post</li>\n<li>Repost</li>\n<li>Comment “Happy New Year!”</li>\n<li id=\"newsletter-bonus\"><a href=\"#newsletter-signup\">Bonus entry: join the newsletter</a></li>\n</ol>\n<p>Steps 1 through 4 earn one base entry per person and per account, no matter how many comments you leave. We'll disqualify anyone who enters with duplicate or bot accounts. Everyone entering on X must follow X's rules. Step 5 is optional and earns one bonus entry.</p>\n" + ("<aside class=\"signup signup-home\" id=\"newsletter-signup\" aria-label=\"Newsletter bonus entry\">\n<h3>Bonus entry: join the newsletter</h3>\n<p>Joining is free and optional. Sign up here and confirm your email before entries close to get one bonus entry. You'll need a base entry too. That's two entries at most per person, and you keep them if you unsubscribe later.</p>\n" + KIT_SIGNUP + "\n<p>Entered on X? Email <a href=\"" + esc(NY.BONUS_MAILTO) + "\">" + esc(NY.EMAIL) + "</a> from the address you used for the newsletter, with the subject “" + esc(NY.BONUS_SUBJECT) + "” and your X handle, so we can match your entries. If you enter by email, you can add “Yes, add me to The Stoner Post newsletter” to that same email and confirm through Kit instead.</p>\n<p class=\"signup-note\">21+ only. <a href=\"" + privacy + "\">See our Privacy page.</a></p>\n</aside>") + "<h3>Enter without X</h3>") : "";
   return "<main id=\"top\" class=\"wrap giveaway\">\n    <p class=\"kicker\">New Year's 2027 Giveaway · Adults 21+ · Free to enter</p>\n    <h1>" +
     (esc(NY.C.title)) +
@@ -5382,15 +5384,15 @@ function renderNewYearGiveaway(prefix) {
     (esc(NY.DISCLOSURE)) +
     "</p></article></div>\n    <p>There's no cannabis in the pack. We ship it ourselves by UPS or FedEx, with an adult signature required on delivery.</p>\n    <h2>Who can enter</h2>\n    <p class=\"npn\">" +
     (esc(NY.NPN)) +
-    "</p>\n    <p>Open to legal residents of the 50 US states and the District of Columbia who are 21 or older. Excluded states are " +
-    (esc(NY.C.excludedStates)) +
-    ".</p>\n    <p>You get one base entry, plus one bonus entry if you join our newsletter. Before we ship, we check the winner's ID to confirm they're 21 or older and live in an eligible state or DC. We keep the winner's name private unless the verified winner gives us written consent to share it.</p>\n    <section id=\"enter\" aria-label=\"Giveaway entry\">\n      <h2>How to enter</h2>\n      <div id=\"giveaway-open\">\n        " +
+    "</p>\n    <p>" +
+    (esc(NY.ELIGIBILITY)) +
+    "</p>\n    <p>You get one base entry, plus one bonus entry if you join our newsletter. Before we ship, we check the winner's ID to confirm they're 21 or older and live in an eligible state or DC. We keep the winner's name private unless the verified winner gives us written consent to share it.</p>\n    <section id=\"enter\" aria-label=\"Giveaway entry\">\n      <h2>How to enter</h2>\n      <div id=\"giveaway-open\">\n        " +
     (xEntry) +
-    "\n        <aside class=\"signup signup-home\" aria-label=\"Giveaway entry form\">\n          <p>Anyone eligible in the 50 US states or DC can enter with this form. Fill it out and confirm your email. Entering this way adds you to The Stoner Post newsletter, so confirming your email gives you your base entry and the newsletter bonus entry. You can unsubscribe anytime and keep your entries.</p>\n          " +
+    "\n        <aside class=\"signup signup-home\" aria-label=\"Giveaway entry form\">\n          <p>Anyone eligible in the 24 states listed above or the District of Columbia can enter with this form. Fill it out and confirm your email. Entering this way adds you to The Stoner Post newsletter, so confirming your email gives you your base entry and the newsletter bonus entry. You can unsubscribe anytime and keep your entries.</p>\n          " +
     (GIVEAWAY_KIT_SIGNUP) +
-    "\n          <p class=\"signup-note\">Enter your state (or DC) on the form. By entering you confirm you are 21 or older and a legal resident of an eligible state or the District of Columbia. Only entries submitted and confirmed during this giveaway's entry period count. <a href=\"" +
+    "\n          <p class=\"signup-note\">Enter your state (or DC) on the form. By entering you confirm you are 21 or older and a legal resident of one of the 24 states listed above or the District of Columbia. Only entries submitted and confirmed during this giveaway's entry period count. <a href=\"" +
     (privacy) +
-    "\">See our Privacy page.</a></p>\n        </aside>\n        <p>Don't want the newsletter? Any eligible US or DC resident can email us instead. Email <a href=\"" +
+    "\">See our Privacy page.</a></p>\n        </aside>\n        <p>Don't want the newsletter? Any eligible resident of the 24 states listed above or the District of Columbia can email us instead. Email <a href=\"" +
     (esc(NY.MAILTO)) +
     "\">" +
     (esc(NY.EMAIL)) +
@@ -6314,8 +6316,8 @@ function buildSite({ editions, potw, strain, recipe, pastRecipes = [], culture =
   writeSection("editorial-policy", "The Stoner Post Editorial and Ethics Policy", "Independence, sourcing, free-product disclosure, the 21+ policy, no medical claims, and how The Stoner Post handles corrections.", renderEditorialPolicy(sectionPrefix));
   writeSection("privacy", "The Stoner Post Privacy", "How The Stoner Post handles visits, photo and grow submissions, the newsletter, giveaway entries, and ads. Adults 21+. No accounts and no sales.", renderPrivacy(sectionPrefix));
   writeSection("contact", "Contact The Stoner Post", "News tips and corrections go to tips@thestonerpost.com. Business inquiries go to sean@thestonerpost.com. Adults 21+.", renderContact(sectionPrefix));
-  writeSection("giveaway", "New Year's 2027 Giveaway", "Win a G Pen Dash II provided by G Pen, plus grinders, Royal Queen rolling papers and filter tips, and stickers. Free to enter. Adults 21+ in the 50 US states and DC, where permitted.", renderNewYearGiveaway(sectionPrefix), undefined, undefined, { url: ORIGIN + "/images/giveaway/new-year-2027-og-1600x900.jpg", alt: "New Year’s 2027 Giveaway from The Stoner Post", width: 1600, height: 900 });
-  writeSection("giveaway/rules", "Official Rules · New Year's 2027 Giveaway", "Official Rules for The Stoner Post New Year's 2027 Giveaway. No purchase necessary. Adults 21+ in the 50 US states and DC. Void where prohibited.", renderNewYearGiveawayRules("../../"));
+  writeSection("giveaway", "New Year's 2027 Giveaway", "Win a G Pen Dash II provided by G Pen, plus grinders, Royal Queen rolling papers and filter tips, and stickers. Free to enter. Adults 21+ in the eligible states listed in the Official Rules and DC. Void where prohibited.", renderNewYearGiveaway(sectionPrefix), undefined, undefined, { url: ORIGIN + "/images/giveaway/new-year-2027-og-1600x900.jpg", alt: "New Year’s 2027 Giveaway from The Stoner Post", width: 1600, height: 900 });
+  writeSection("giveaway/rules", "Official Rules · New Year's 2027 Giveaway", "Official Rules for The Stoner Post New Year's 2027 Giveaway. No purchase necessary. Adults 21+ in the eligible states listed in these Official Rules and DC. Void where prohibited.", renderNewYearGiveawayRules("../../"));
   writeSection("giveaway/christmas-2026", "Christmas Giveaway 2026 Closed", "The Christmas Giveaway 2026 is closed. The winner was randomly drawn and notified. Join the newsletter for the next giveaway. Adults 21+.", renderArchivedChristmasGiveaway("../../"), undefined, undefined, { url: ORIGIN + "/" + GIVEAWAY_ART.og, alt: GIVEAWAY_ART.alt, width: 1200, height: 630 });
   writeSection("giveaway/christmas-2026/rules", "Official Rules · Christmas Giveaway 2026", "Archived Official Rules for The Stoner Post Christmas Giveaway 2026. No purchase necessary. Adults 21+.", renderArchivedChristmasGiveawayRules("../../../"));
   if (WORLD) {
@@ -6927,7 +6929,7 @@ function assertOutput(outDir, editions, potw, { stories = [], reviews = [], cult
   for (const [name, html] of [["New giveaway page", newGiveawayPage], ["New official rules", newGiveawayRulesPage]]) {
     const main = (html.match(/<main\b[\s\S]*?<\/main>/) || [""])[0];
     const text = bodyText(main);
-    for (const required of ["No purchase or payment of any kind is necessary", "50 US states", NEW_YEAR.C.excludedStates, "UPS or FedEx", "G Pen (Grenco Science) provided the vaporizer at no cost", "Royal Queen rolling papers and filter tips", NEW_YEAR.END]) {
+    for (const required of ["No purchase or payment of any kind is necessary", NEW_YEAR.ELIGIBILITY, "UPS or FedEx", NEW_YEAR.DISCLOSURE, "Royal Queen rolling papers and filter tips", NEW_YEAR.END]) {
       if (!text.includes(required)) fail(name + " is missing: " + required);
     }
     if (/\bSNN\b|Stoner News Network|\bRAW\b|followers?\b/i.test(text)) fail(name + " contains retired branding, an incorrect prize or follower wording");
