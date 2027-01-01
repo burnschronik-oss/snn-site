@@ -432,7 +432,7 @@ function s1Paragraphs(value, extras) {
   const parts = String(value).split(/\n\n+/).map((part) => part.trim()).filter(Boolean);
   const out = [];
   parts.forEach((part, index) => {
-    out.push(`<p${index === 0 && s1DropOk(part) && !/^[\[*]/.test(part) ? ' class="s1-drop"' : ""}>${inline(part)}</p>`);
+    out.push(`<p${index === 0 && s1DropOk(part) && !/^[\[*]/.test(part) ? ' class="s1-drop"' : ""}>${storyRichText(part)}</p>`);
     if (extras && extras.has(index + 1)) out.push(extras.get(index + 1));
   });
   return out.join("\n        ");
@@ -1241,18 +1241,63 @@ function loadStrain() {
   return strain;
 }
 
+// Inline markdown links in every article body: [label](https://...) or a same-site path [label](/grow/).
+const MD_LINK_PATTERN = /\[([^\[\]]+)\]\(((?:https:\/\/|\/(?!\/))[^)\s]*)\)/.source;
+
+function mdAnchor(href, innerHtml) {
+  if (href.startsWith("/")) return `<a class="body-link" href="${esc(href)}">${innerHtml}</a>`;
+  return `<a class="body-link" href="${esc(href)}" rel="noopener" target="_blank">${innerHtml}</a>`;
+}
+
 function richText(text) {
-  const re = /\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g;
+  const value = String(text);
+  const re = new RegExp(MD_LINK_PATTERN, "g");
   let out = "";
   let last = 0;
   let match;
-  while ((match = re.exec(text))) {
-    out += inline(text.slice(last, match.index));
-    out += extLink(match[2], match[1]);
+  while ((match = re.exec(value))) {
+    out += inline(value.slice(last, match.index));
+    out += mdAnchor(match[2], inline(match[1]));
     last = match.index + match[0].length;
   }
-  out += inline(text.slice(last));
+  out += inline(value.slice(last));
   return out;
+}
+
+function decodeHtmlText(value) {
+  return value.replace(/&(amp|lt|gt|quot|#39|#x27);/gi, (whole, name) => {
+    const map = { amp: "&", lt: "<", gt: ">", quot: '"', "#39": "'", "#x27": "'" };
+    return map[name.toLowerCase()];
+  });
+}
+
+// Story bodies are plain text. Preserve any existing safe HTML anchors and escape everything else.
+function storyRichText(text) {
+  const value = String(text);
+  const re = /<a\s+href="(https:\/\/[^"<>\s]+|\/(?!\/)[^"<>\s]*|#[^"<>\s]*)"[^<>]*>([^<>]*)<\/a>/gi;
+  let out = "";
+  let last = 0;
+  let match;
+  while ((match = re.exec(value))) {
+    out += richText(value.slice(last, match.index));
+    const href = decodeHtmlText(match[1]);
+    const label = esc(decodeHtmlText(match[2]));
+    out += href.startsWith("#") ? `<a class="body-link" href="${esc(href)}">${label}</a>` : mdAnchor(href, label);
+    last = match.index + match[0].length;
+  }
+  out += richText(value.slice(last));
+  return out;
+}
+
+// Validated HTML blocks (lists, boxes, timelines) may mix existing HTML links with markdown links.
+// Leave existing anchors and tags untouched and convert only the text between them.
+function htmlRichText(html) {
+  if (typeof html !== "string" || !html.includes("](")) return html;
+  const re = new RegExp(MD_LINK_PATTERN, "g");
+  return html.split(/(<a\b[^>]*>[\s\S]*?<\/a>|<[^>]*>)/gi).map((part, index) => {
+    if (index % 2 === 1) return part;
+    return part.replace(re, (whole, label, href) => mdAnchor(decodeHtmlText(href), esc(decodeHtmlText(label))));
+  }).join("");
 }
 
 function xIntent(url, text) {
@@ -1556,7 +1601,7 @@ function renderTimeline(block) {
       return `<li>${extLink(source.url, source.outlet)} <span>${when}</span></li>`;
     }).join("");
     const tag = item.tag ? `<span class="tl-tag">${esc(item.tag)}</span>` : "";
-    return `<li class="tl-item" id="tl-${esc(item.date)}-${esc(timelineSlug(item.title))}"><p class="tl-date"><time datetime="${esc(item.date)}">${esc(formatLong(item.date))}</time>${tag}</p><h3>${esc(item.title)}</h3><p>${item.html}</p><ul class="tl-src" aria-label="Sources">${sources}</ul></li>`;
+    return `<li class="tl-item" id="tl-${esc(item.date)}-${esc(timelineSlug(item.title))}"><p class="tl-date"><time datetime="${esc(item.date)}">${esc(formatLong(item.date))}</time>${tag}</p><h3>${esc(item.title)}</h3><p>${htmlRichText(item.html)}</p><ul class="tl-src" aria-label="Sources">${sources}</ul></li>`;
   }).join("");
   return `<ol class="tl">${items}</ol>`;
 }
@@ -1602,8 +1647,8 @@ function renderColumnBlock(block, prefix = "") {
     return `<figure class="col-fig"><img src="${esc(prefix + block.image)}" alt="${esc(block.alt)}" width="${block.width}" height="${block.height}" loading="lazy" decoding="async"><figcaption>${esc(block.caption)}</figcaption></figure>`;
   }
   if (block.type === "timeline") return renderTimeline(block);
-  if (block.type === "box") return `<aside class="col-box"><h3>${esc(block.title)}</h3><ul>${block.html}</ul></aside>`;
-  const html = block.html;
+  if (block.type === "box") return `<aside class="col-box"><h3>${esc(block.title)}</h3><ul>${htmlRichText(block.html)}</ul></aside>`;
+  const html = htmlRichText(block.html);
   if (block.type === "ul") return `<ul>${html}</ul>`;
   if (block.type === "h2" || block.type === "h3") return `<${block.type}${block.id ? ` id="${esc(block.id)}"` : ""}>${html}</${block.type}>`;
   return `<p>${html}</p>`;
@@ -1700,7 +1745,7 @@ function paragraphs(value) {
     .split(/\n\n+/)
     .map((part) => part.trim())
     .filter(Boolean)
-    .map((part) => `<p>${inline(part)}</p>`)
+    .map((part) => `<p>${storyRichText(part)}</p>`)
     .join("\n        ");
 }
 
@@ -2616,7 +2661,7 @@ function renderPartnerTop(prefix) {
     media = `<span class="partner-top-mobile">${partnerLink(partner, prefix, mob, false)}</span>`;
   }
   const only = desk && mob ? "" : desk ? " partner-top-only-desktop" : " partner-top-only-mobile";
-  return `<aside class="partner-ad partner-top${only}" data-partner-ad="top" data-partner="${esc(partner.id)}"${partnerDates(partner)} aria-label="${esc(label)} ad from ${esc(partner.name)}"><div class="partner-ad-box"><p class="partner-ad-label">${esc(label)}</p>${media}</div></aside>`;
+  return `<aside class="partner-ad partner-top${only}" data-partner-ad="top" data-partner="${esc(partner.id)}"${partnerDates(partner)} aria-label="${esc(label)} ad from ${esc(partner.name)}"><div class="partner-ad-box"><p class="partner-ad-label">${esc(label)}</p>${media}<button class="partner-ad-close" type="button" data-partner-close aria-label="Close ad"><span aria-hidden="true">×</span></button></div></aside>`;
 }
 
 // 300x250 on story, review and column pages: in the right rail on wide screens, after the article on smaller screens.
@@ -2624,7 +2669,7 @@ function renderPartnerBox(prefix, place) {
   const active = activePartner(["inArticle"], todayIso());
   if (!active || !active.partner.slots.inArticle) return "";
   const { partner, label } = active;
-  return `<aside class="partner-ad partner-box partner-box-${place}" data-partner-ad="${place}" data-partner="${esc(partner.id)}"${partnerDates(partner)} aria-label="${esc(label)} ad from ${esc(partner.name)}"><p class="partner-ad-label">${esc(label)}</p>${partnerLink(partner, prefix, partner.slots.inArticle, true)}</aside>`;
+  return `<aside class="partner-ad partner-box partner-box-${place}" data-partner-ad="${place}" data-partner="${esc(partner.id)}"${partnerDates(partner)} aria-label="${esc(label)} ad from ${esc(partner.name)}"><p class="partner-ad-label">${esc(label)}</p>${partnerLink(partner, prefix, partner.slots.inArticle, true)}<button class="partner-ad-close" type="button" data-partner-close aria-label="Close ad"><span aria-hidden="true">×</span></button></aside>`;
 }
 
 // Article + sticky rail at desktop widths. On phones the rail is hidden and the existing end-of-article card shows instead.
@@ -3434,6 +3479,7 @@ function renderDocument({ title, description, canonicalPath, prefix, topLeft, ma
 <meta name="theme-color" content="#fbf9f3">
 ${partial("theme-head.html")}
 ${partial("notice-dismiss.js.html")}
+${loadPartnerAds().partners.length ? partial("partner-ads-close.js.html") : ""}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(clip(description, 160))}">
 <link rel="canonical" href="${esc(ORIGIN + (canonicalOverride || canonicalPath))}">${redirectTo ? `
@@ -5351,7 +5397,9 @@ function feedItems(stories, culture, grow, reviews = []) {
       date: story.updated || story.date,
       description: story.dek || story.body.split("\n")[0],
       author: storyCardByline(story),
-      content: String(story.body || "").split(/\n+/).map((para) => plain(para)).filter(Boolean),
+      content: String(story.body || "").split(/\n+/).filter((para) => plain(para)).map((para) =>
+      /\]\(|<a\s+href=/i.test(para) ? { html: absoluteFeedLinks(storyRichText(para)) } : plain(para)
+    ),
       image: story.image && story.image.og ? { url: `${ORIGIN}/${story.image.og}`, type: "image/jpeg", length: (() => { try { return fs.statSync(path.join(ROOT, "assets", story.image.og)).size; } catch (e) { return 0; } })() } : null,
     });
   });
@@ -5385,7 +5433,7 @@ function renderFeed(items) {
       <pubDate>${rfc822(item.date)}</pubDate>
       <description>${xmlEscape(plain(item.description))}</description>
       <dc:creator>${xmlEscape(item.author)}</dc:creator>${item.content && item.content.length ? `
-      <content:encoded><![CDATA[${(item.image ? `<p><img src="${item.image.url}" alt="${xmlEscape(plain(item.title))}" width="1200" height="630"></p>` : "") + item.content.map((para) => `<p>${para.replace(/\]\]>/g, "]]&gt;").replace(/&/g, "&amp;").replace(/</g, "&lt;")}</p>`).join("")}<p><a href="${item.link}">Read the full story on The Stoner Post</a></p>]]></content:encoded>` : ""}${item.image ? `
+      <content:encoded><![CDATA[${(item.image ? `<p><img src="${item.image.url}" alt="${xmlEscape(plain(item.title))}" width="1200" height="630"></p>` : "") + item.content.map((para) => (typeof para === "object" ? `<p>${para.html.replace(/\]\]>/g, "]]]]><![CDATA[>")}</p>` : `<p>${para.replace(/\]\]>/g, "]]&gt;").replace(/&/g, "&amp;").replace(/</g, "&lt;")}</p>`)).join("")}<p><a href="${item.link}">Read the full story on The Stoner Post</a></p>]]></content:encoded>` : ""}${item.image ? `
       <enclosure url="${xmlEscape(item.image.url)}" length="${item.image.length || 0}" type="${item.image.type}"/>` : ""}
     </item>`).join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>
@@ -5425,13 +5473,21 @@ function photoCreditPlain(credit) {
   }).join("; ");
 }
 
+function stripMdLinks(text) {
+  return String(text).replace(new RegExp(MD_LINK_PATTERN, "g"), (whole, label) => label);
+}
+
+function absoluteFeedLinks(html) {
+  return String(html).replace(/<a class="body-link" href="\//g, `<a class="body-link" href="${ORIGIN}/`);
+}
+
 function feedBodyPlain(body) {
   if (!body) return "";
-  if (typeof body === "string") return plain(body);
+  if (typeof body === "string") return plain(stripMdLinks(body));
   if (!Array.isArray(body)) return "";
   return body.map((block) => {
-    if (typeof block === "string") return plain(block);
-    if (block && typeof block.html === "string") return plain(block.html.replace(/<[^>]+>/g, " "));
+    if (typeof block === "string") return plain(stripMdLinks(block));
+    if (block && typeof block.html === "string") return plain(stripMdLinks(block.html.replace(/<[^>]+>/g, " ")));
     return "";
   }).filter(Boolean).join(" ");
 }
@@ -7081,6 +7137,24 @@ function selfTest(editions, potw, strain, recipe, culture, grow, stories, review
     if (!older.includes('class="menu-poster k-shop"') || !older.includes(`href="${MERCH_SHOP_URL}"`) || !older.includes(">Shop</span>")) fail("self-test: older edition is missing Shop");
     if (!older.includes("Hemp Farmers to Congress")) fail("self-test: older edition lost its story");
     buildSite({ editions: [base], potw, strain, recipe, culture, grow, stories, reviews, outDir: outOne });
+    {
+      const sample = 'Read [A & B](https://example.com/?a=1&b=2), [our guide](/grow/#submit) and <a href="https://example.org/" target="_blank" rel="noopener">existing</a>. <b>escaped</b> *italic*';
+      const want = [
+        '<a class="body-link" href="https://example.com/?a=1&amp;b=2" rel="noopener" target="_blank">A &amp; B</a>',
+        '<a class="body-link" href="/grow/#submit">our guide</a>',
+        '<a class="body-link" href="https://example.org/" rel="noopener" target="_blank">existing</a>',
+        '&lt;b&gt;escaped&lt;/b&gt; <em>italic</em>',
+      ];
+      for (const rendered of [s1Paragraphs(sample), paragraphs(sample)]) {
+        for (const w of want) if (!rendered.includes(w)) fail("self-test: inline story links did not render: " + w + " in " + rendered);
+      }
+      const oldAnchor = '<a href="https://example.org/">existing</a>';
+      const col = renderColumnBlock({ type: "ul", html: "<li>" + oldAnchor + " [new](https://example.com/)</li>" });
+      if (col !== '<ul><li>' + oldAnchor + ' <a class="body-link" href="https://example.com/" rel="noopener" target="_blank">new</a></li></ul>') fail("self-test: HTML column links did not render: " + col);
+      if (richText("[bad](javascript:alert(1))").includes("<a")) fail("self-test: unsafe link rendered");
+      const cols = renderColumnBlock("Read [source](https://example.com/) and *[Book](https://example.org/)*");
+      if (!cols.includes('<a class="body-link" href="https://example.com/" rel="noopener" target="_blank">source</a>')) fail("self-test: column string links did not render: " + cols);
+    }
     console.log("self-test ok");
   } finally {
     fs.rmSync(out, { recursive: true, force: true });
