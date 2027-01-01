@@ -1,0 +1,17 @@
+{
+  "_readme": "New Year's 2027 Giveaway settings. Change dates here; the landing page, rules and exported text all use this file. entryVersion B is X entry plus free alternatives; A is the site and email fallback. If the page goes live after dates.start, set liveAt to the actual launch time (ISO with Pacific offset).",
+  "title": "The Stoner Post™ New Year's 2027 Giveaway",
+  "entryVersion": "B",
+  "dates": {
+    "start": "2027-01-01T12:00:00-08:00",
+    "liveAt": null,
+    "end": "2027-01-08T23:59:00-08:00",
+    "drawBy": "2027-01-11",
+    "claimDays": 5
+  },
+  "xPostUrl": "https://x.com/TheStonerPost",
+  "vaporizerArv": "$49.95",
+  "accessoriesArv": "[ACCESSORIES ARV PENDING SEAN]",
+  "totalArv": "[TOTAL ARV PENDING SEAN]",
+  "excludedStates": "[EXCLUDED STATES PENDING LEGAL REVIEW]"
+}

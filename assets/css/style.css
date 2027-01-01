@@ -2421,3 +2421,14 @@ html.partner-closed-box .partner-ad[data-partner-ad="inline"]{display:none !impo
 /* Inline links in article bodies and edition copies: fallback outside .s1-prose and .column. */
 :where(a.body-link){color:var(--link);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 :where(.lead .big,.story.big) :where(a.body-link){color:#b6ff3c}
+
+.giveaway-prizes ul{margin:0 0 12px;padding-left:1.3em}
+#enter{scroll-margin-top:230px}
+.giveaway #enter h3{margin-top:22px}
+.giveaway-steps{font-size:20px;line-height:1.6;padding-left:1.6em;margin:12px 0 18px}
+.giveaway-steps li{padding:4px 0}
+#newsletter-bonus,#newsletter-signup{scroll-margin-top:230px}
+.giveaway #newsletter-signup h3{margin-top:0}
+@media (min-width:1000px){
+  main.giveaway:not(.giveaway-closed) .giveaway-hero{width:min(1040px,calc(100vw - 64px));position:relative;left:50%;transform:translateX(-50%)}
+}
