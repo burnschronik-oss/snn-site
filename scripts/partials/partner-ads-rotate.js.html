@@ -1,0 +1,37 @@
+<script>
+(function(){
+  // Share existing partner ad slots. One random choice per page load; nothing is stored or sent.
+  // The article box shows the next live partner, so an article view shows both partners.
+  var choice = Math.random();
+  var today = new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+  var topId = null;
+  function live(el){
+    var start = el.getAttribute("data-partner-start");
+    var end = el.getAttribute("data-partner-end");
+    return (!start || today >= start) && (!end || today <= end);
+  }
+  window.tspRotatePartner = function(script){
+    var options = script.previousElementSibling;
+    if (!options || !options.hasAttribute("data-partner-options")) return;
+    var fallback = options.previousElementSibling;
+    if (fallback && fallback.tagName === "NOSCRIPT") fallback.remove();
+    var all = options.content.children;
+    var active = [];
+    for (var i = 0; i < all.length; i++) if (live(all[i])) active.push(all[i]);
+    if (active.length) {
+      var pick = Math.floor(choice * active.length);
+      if (options.getAttribute("data-partner-options") === "top") {
+        topId = active[pick].getAttribute("data-partner");
+      } else {
+        for (var j = 0; j < active.length; j++) {
+          if (active[j].getAttribute("data-partner") === topId) { pick = j; break; }
+        }
+        pick = (pick + 1) % active.length;
+      }
+      script.parentNode.insertBefore(document.importNode(active[pick], true), script);
+    }
+    options.remove();
+    script.remove();
+  };
+})();
+</script>
