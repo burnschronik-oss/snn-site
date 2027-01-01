@@ -2362,6 +2362,40 @@ main.s1:has(> .gpen-top-disclosure) .s1-stat strong{padding-bottom:12px}
  }
 }
 
+/* Draft grow diary: keep all five seeds in the phone hero crop. Desktop does not crop sideways. */
+@media (max-width:760px){
+  html:has(link[rel="canonical"][href$="/grow/fruit-bomb-punch-grow-diary-part-1/"]) .s1-open .s1-hero img.s1-hero-img{object-position:50% 50%}
+}
+html:has(link[rel="canonical"][href$="/grow/fruit-bomb-punch-grow-diary-part-1/"]) .s1-open .s1-hero{
+  -webkit-mask-image:linear-gradient(to bottom,#000 0,#000 52%,rgba(0,0,0,.55) 70%,transparent 98%);
+  mask-image:linear-gradient(to bottom,#000 0,#000 52%,rgba(0,0,0,.55) 70%,transparent 98%)}
+html:has(link[rel="canonical"][href$="/grow/fruit-bomb-punch-grow-diary-part-1/"]) .s1-open .s1-hero::after{
+  background:linear-gradient(to bottom,rgba(11,13,12,.78) 0,rgba(11,13,12,0) 16%,rgba(11,13,12,0) 45%,rgba(11,13,12,.55) 56%,rgba(11,13,12,.9) 70%,rgba(11,13,12,.94) 100%)}
+html:has(link[rel="canonical"][href$="/grow/fruit-bomb-punch-grow-diary-part-1/"]) .s1-open .s1-hero img.s1-hero-img{object-position:50% 50%}
+
+/* Show the full wide seed-window photo above the headline. */
+@media (max-width:899px){
+ html:has(link[rel="canonical"][href$="/grow/fruit-bomb-punch-grow-diary-part-1/"]) .s1-open{display:block;min-height:0;background:#0b0d0c}
+ html:has(link[rel="canonical"][href$="/grow/fruit-bomb-punch-grow-diary-part-1/"]) .s1-open .s1-top{position:relative;z-index:1;width:100%;box-sizing:border-box;height:52px;padding-top:4px;padding-bottom:8px}
+ html:has(link[rel="canonical"][href$="/grow/fruit-bomb-punch-grow-diary-part-1/"]) .s1-open .s1-hero{inset:52px 0 auto 0;height:auto;-webkit-mask-image:none;mask-image:none}
+ html:has(link[rel="canonical"][href$="/grow/fruit-bomb-punch-grow-diary-part-1/"]) .s1-open .s1-hero img.s1-hero-img{position:relative;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;object-position:50% 50%;background:#0b0d0c}
+ html:has(link[rel="canonical"][href$="/grow/fruit-bomb-punch-grow-diary-part-1/"]) .s1-open .s1-hero::after{display:none}
+ html:has(link[rel="canonical"][href$="/grow/fruit-bomb-punch-grow-diary-part-1/"]) .s1-open .s1-ot{width:100%;box-sizing:border-box;padding-top:calc(56.25vw + 24px);padding-bottom:24px}
+}
+
+@media (min-width:900px) and (min-height:0){
+ html:has(link[rel="canonical"][href$="/grow/fruit-bomb-punch-grow-diary-part-1/"]) .s1-open{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr);grid-template-rows:52px auto;align-items:center;min-height:0;padding:0 max(0px,calc((100% - 1180px)/2)) 28px;background:#0b0d0c;box-sizing:border-box}
+ html:has(link[rel="canonical"][href$="/grow/fruit-bomb-punch-grow-diary-part-1/"]) .s1-open .s1-top{position:relative;z-index:1;grid-column:1/-1;grid-row:1;width:100%;box-sizing:border-box}
+ html:has(link[rel="canonical"][href$="/grow/fruit-bomb-punch-grow-diary-part-1/"]) .s1-open .s1-hero{position:relative;inset:auto;grid-column:2;grid-row:2;margin:12px 20px 0 0;height:auto;-webkit-mask-image:none;mask-image:none}
+ html:has(link[rel="canonical"][href$="/grow/fruit-bomb-punch-grow-diary-part-1/"]) .s1-open .s1-hero img.s1-hero-img{position:relative;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;object-position:50% 50%}
+ html:has(link[rel="canonical"][href$="/grow/fruit-bomb-punch-grow-diary-part-1/"]) .s1-open .s1-hero::after{display:none}
+ html:has(link[rel="canonical"][href$="/grow/fruit-bomb-punch-grow-diary-part-1/"]) .s1-open .s1-ot{grid-column:1;grid-row:2;padding-top:24px;padding-bottom:24px}
+ html:has(link[rel="canonical"][href$="/grow/fruit-bomb-punch-grow-diary-part-1/"]) .s1-open .s1-h1{font-size:clamp(40px,4.6vw,72px)}
+}
+
+@media print{
+ html:has(link[rel="canonical"][href$="/grow/fruit-bomb-punch-grow-diary-part-1/"]) .s1-open .s1-hero{display:none}
+}
 /* ---------- partner ads (preview, Dec. 30, 2026): labeled partner banners ---------- */
 .partner-ad{margin:0}
 .partner-ad-label{display:inline-block;font:800 11px/1 var(--disp);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
