@@ -1308,7 +1308,7 @@ function htmlRichText(html) {
 }
 
 function xIntent(url, text) {
-  return "https://twitter.com/intent/tweet?url=" + encodeURIComponent(url) + "&text=" + encodeURIComponent(text);
+  return "https://twitter.com/intent/tweet?url=" + encodeURIComponent(url) + "&text=" + encodeURIComponent((typeof text === "string" ? text.replace(/\*([^*]+)\*/g, "$1") : text));
 }
 
 function plain(text) {
@@ -1422,7 +1422,7 @@ function newsArticleLd({ headline, description, url, date, modified, author, ima
     ...(section ? { articleSection: section } : {}),
     ...(keywords && keywords.length ? { keywords: keywords.join(", ") } : {}),
     "@type": "NewsArticle",
-    headline,
+    headline: (typeof headline === "string" ? headline.replace(/\*([^*]+)\*/g, "$1") : headline),
     description: clip(description),
     datePublished: publishedStamp(date),
     dateModified: publishedStamp(modified || date),
@@ -3481,7 +3481,7 @@ function renderTicker(items, prefix) {
     const href = hrefFor(item);
     const extra = hidden ? ` aria-hidden="true" tabindex="-1"` : "";
     const external = /^https:\/\//.test(href) ? ` rel="noopener" target="_blank"` : "";
-    return `<a href="${esc(href)}"${external}${extra}>${esc(item.text)}</a>`;
+    return `<a href="${esc(href)}"${external}${extra}>${inline(item.text)}</a>`;
   };
   const first = items.map((item) => link(item, false)).join("\n    ");
   const copy = items.map((item) => link(item, true)).join("\n    ");
@@ -3507,6 +3507,8 @@ function articleTimeMeta(ogType, jsonLd) {
 }
 
 function renderDocument({ title, description, canonicalPath, prefix, topLeft, main, showArchive, archivePage, fine, jsonLd, ogType, ogImage, redirectTo, canonicalOverride }) {
+  // Browser and social titles are plain text; article headlines themselves keep their italics.
+  title = (typeof title === "string" ? title.replace(/\*([^*]+)\*/g, "$1") : title);
   const homeHref = prefix || "./";
   const logoDark = esc((prefix || "") + "images/wordmark-compact-on-dark.svg");
   const logoLight = esc((prefix || "") + "images/wordmark-compact-on-light.svg");
@@ -3774,7 +3776,7 @@ function pageShell(title, description, canonicalPath, prefix, body, showArchive,
     description,
     canonicalPath,
     prefix,
-    topLeft: `<span><strong>${esc(title)}</strong></span>`,
+    topLeft: `<span><strong>${esc((typeof title === "string" ? title.replace(/\*([^*]+)\*/g, "$1") : title))}</strong></span>`,
     main: `${body}`,
     showArchive,
     archivePage: false,
@@ -5545,7 +5547,7 @@ function feedItems(stories, culture, grow, reviews = []) {
 
 function renderFeed(items) {
   const rows = items.map((item) => `    <item>
-      <title>${xmlEscape(item.title)}</title>
+      <title>${xmlEscape((typeof item.title === "string" ? item.title.replace(/\*([^*]+)\*/g, "$1") : item.title))}</title>
       <link>${xmlEscape(item.link)}</link>
       <guid isPermaLink="true">${xmlEscape(item.link)}</guid>
       <pubDate>${rfc822(item.date)}</pubDate>
@@ -5748,7 +5750,7 @@ function renderFullFeed(items) {
         <media:description>${xmlEscape(item.image.alt || item.image.caption || "")}</media:description>
       </media:content>` : "";
     return `    <item>
-      <title>${xmlEscape(item.title)}</title>
+      <title>${xmlEscape((typeof item.title === "string" ? item.title.replace(/\*([^*]+)\*/g, "$1") : item.title))}</title>
       <link>${xmlEscape(item.link)}</link>
       <guid isPermaLink="true">${xmlEscape(item.link)}</guid>
       <pubDate>${rfc822(item.date)}</pubDate>
