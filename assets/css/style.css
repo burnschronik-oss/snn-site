@@ -2470,3 +2470,12 @@ html.partner-closed-box .partner-ad[data-partner-ad="inline"]{display:none !impo
 @media (min-width:1000px){
   main.giveaway:not(.giveaway-closed) .giveaway-hero{width:min(1040px,calc(100vw - 64px));position:relative;left:50%;transform:translateX(-50%)}
 }
+
+/* Grow Diary Part 1: keep spot graphics, photos and callouts from colliding. */
+html main.s1:has(.s1-art img[src*="lib-grow-woven-harvest-basket.png"]) .s1-prose :is(figure.col-fig,.s1-stat,.s1-break,h2,h3,table){clear:both}
+html main.s1:has(.s1-art img[src*="lib-grow-woven-harvest-basket.png"]) .s1-prose .col-fig{margin-top:24px;margin-bottom:24px}
+html main.s1:has(.s1-art img[src*="lib-grow-woven-harvest-basket.png"]) .s1-prose .s1-art{shape-margin:32px;margin-bottom:20px;clear:both}
+html main.s1:has(.s1-art img[src*="lib-grow-woven-harvest-basket.png"]) .s1-prose .s1-stat strong{line-height:1.2}
+@media (max-width:520px){
+ html main.s1:has(.s1-art img[src*="lib-grow-woven-harvest-basket.png"]) .s1-prose .s1-art{shape-margin:16px}
+}
