@@ -4440,6 +4440,19 @@
     },
     {
       "article": "content/grow/2027-01-01-fruit-bomb-punch-grow-diary-part-1.json",
+      "slug": "fruit-bomb-punch-grow-diary-part-1",
+      "file": "assets/images/articles/dutch-passion-auto-red-tropicana-cookies-back-label.webp",
+      "commonsFile": null,
+      "sourceUrl": null,
+      "author": "Sean / The Stoner Post",
+      "license": "Own photo by Sean, The Stoner Post",
+      "licenseUrl": null,
+      "hostedDimensions": "1600x1095",
+      "checked": "2026-12-31",
+      "kind": "In-article figure. Sean's photo of the Auto Red Tropicana Cookies back label. Crop, white balance, lighting, contrast and mild sharpening of Sean's real photo; packaging not altered or re-rendered."
+    },
+    {
+      "article": "content/grow/2027-01-01-fruit-bomb-punch-grow-diary-part-1.json",
       "slug": "bomb-punch-grow-diary-part-1-spot",
       "file": "assets/images/articles/spot/lib-grow-clip-grow-fan.png",
       "commonsFile": null,
@@ -4477,13 +4490,13 @@
     {
       "article": "content/grow/2027-01-01-fruit-bomb-punch-grow-diary-part-1.json",
       "slug": "bomb-punch-grow-diary-part-1-spot",
-      "file": "assets/images/articles/spot/lib-grow-wooden-plant-label.png",
+      "file": "assets/images/articles/spot/lib-grow-grower-sun-hat.png",
       "commonsFile": null,
       "sourceUrl": null,
       "author": "The Stoner Post",
       "license": "Original AI-generated editorial illustration",
       "licenseUrl": null,
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "kind": "Style #1 in-article spot art (transparent PNG). Original art, no third-party source."
     }
   ]

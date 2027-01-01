@@ -1,8 +1,8 @@
 {
   "publish": true,
   "title": "Grow Diary, Part 1: Fruit Bomb Punch Goes First",
-  "dek": "Dutch Passion sent me these seeds free for review, and I'm starting an indoor Fruit Bomb Punch grow. She's our January Strain of the Month, and this is the first part of a diary I'll keep updating as it goes. Tell me which two other Dutch Passion strains you want to see grown indoors next.",
-  "stonerLanguage": "I'm starting an indoor grow diary with Fruit Bomb Punch, and I want readers to pick the next two Dutch Passion strains we grow indoors.",
+  "dek": "Dutch Passion sent me these seeds free for review, and I'm starting an indoor Fruit Bomb Punch grow. She's our January Strain of the Month, and this is the first part of a diary I'll keep updating as it goes. Auto Red Tropicana Cookies joins her as my second strain. Tell me which one more Dutch Passion strain you want to see grown indoors next.",
+  "stonerLanguage": "I'm starting an indoor grow diary with Fruit Bomb Punch and Auto Red Tropicana Cookies, and I want readers to pick one more Dutch Passion strain for us to grow indoors.",
   "byline": "Sean",
   "date": "2027-01-01",
   "slug": "fruit-bomb-punch-grow-diary-part-1",
@@ -10,6 +10,7 @@
     "grow",
     "grow diary",
     "Fruit Bomb Punch",
+    "Auto Red Tropicana Cookies",
     "Dutch Passion",
     "Strain of the Month",
     "seeds"
@@ -17,7 +18,7 @@
   "accentPhrase": "Fruit Bomb Punch",
   "body": [
     "Dutch Passion sent me these seeds free for review, and I'm starting an indoor Fruit Bomb Punch grow. The first seeds in this diary are Fruit Bomb Punch, and this is Part 1 of a grow diary I'll keep updating as the plants grow.",
-    "Disclosure: Dutch Passion sent me these seeds free for review. I wasn't paid, we have no affiliate or sales arrangement with them, and Dutch Passion didn't see or approve this piece. This is not an offer to sell seeds, and we don't link to places that sell seeds. For adults 21+. Follow federal, state, and local laws.",
+    "Disclosure: Dutch Passion sent me all of these seeds free for review, including the Auto Red Tropicana Cookies seeds. I wasn't paid, we have no affiliate or sales arrangement with them, and Dutch Passion didn't see or approve this piece. This is not an offer to sell seeds, and we don't link to places that sell seeds. For adults 21+. Follow federal, state, and local laws.",
     {
       "type": "h2",
       "html": "A first look at the packs",
@@ -83,6 +84,22 @@
     },
     {
       "type": "h2",
+      "html": "Auto Red Tropicana Cookies joins the grow",
+      "glance": "Auto Red Tropicana Cookies is my second strain, an autoflower that flowers on its own schedule."
+    },
+    "I'm adding Dutch Passion's Auto Red Tropicana Cookies as the second strain in this indoor grow. My pack holds 7 autoflower seeds, per the label. This week I'm germinating some of the Auto Red Tropicana Cookies seeds, while keeping my total within the six-living-plant limit for the whole residence.",
+    "An autoflower flowers on its own schedule as the plant ages, rather than in response to a change in the light cycle. That means Auto Red Tropicana Cookies will run on a different timeline than Fruit Bomb Punch, so I'll keep track of each strain separately.",
+    "Dutch Passion lists the cross as Red Tropicana Cookies x Auto Night Queen and describes her as a sativa-dominant hybrid autoflower. The breeder lists an average indoor time of about 11 weeks from seed to harvest, and describes tropical fruit and citrus aromas with earthy Kush and creamy notes. Those are the breeder's descriptions, from Dutch Passion's published strain description, as of Dec. 31, 2026. We haven't grown or smoked her yet. With both strains indoors, I'll still keep the total for the whole residence at or under six living plants.",
+    {
+      "type": "figure",
+      "image": "images/articles/dutch-passion-auto-red-tropicana-cookies-back-label.webp",
+      "alt": "The back label of the Dutch Passion Auto Red Tropicana Cookies box, reading Auto Red Tropicana Cookies, 7 Autoflower seeds, with a purple 7 Auto badge and a barcode.",
+      "caption": "The Auto Red Tropicana Cookies back label: 7 autoflower seeds. Photo: Sean / The Stoner Post (crop and lighting edit; real product photo).",
+      "width": 1600,
+      "height": 1095
+    },
+    {
+      "type": "h2",
       "html": "The limited-edition Pink Banana Runtz pouch",
       "glance": "Pink Banana Runtz came in a pink foil pouch marked \"Limited drop by Antonio\" and \"Limited Edition.\""
     },
@@ -110,23 +127,27 @@
     },
     "I'm growing at home in California. Under the [California Department of Cannabis Control's home-grow rules](https://cannabis.ca.gov/consumers/whats-legal/), adults 21 and older can grow up to 6 cannabis plants at home. [State law](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=11362.2) limits that to six living plants per residence and requires the plants to be kept in a locked space that isn't visible from a public place. Cities and counties can add their own rules. Follow your local laws.",
     "Since Dec. 11, 2026, federal law no longer treats viable seeds from cannabis plants above 0.3% total THC as hemp, so they may be treated as marijuana under federal law. This piece is for adults 21+ and is not an offer to sell seeds or a link to a seller.",
-    "Across Fruit Bomb Punch, the next two strains you help pick, and anything else in the house, we'll keep our total at or under California's six-living-plant-per-residence limit at all times.",
+    "Across Fruit Bomb Punch, Auto Red Tropicana Cookies, the one more strain you help pick, and anything else in the house, we'll keep our total at or under California's six-living-plant-per-residence limit at all times.",
     "For now, this is strictly an indoor grow. Many California cities and counties (including Temecula) prohibit outdoor personal cannabis cultivation even though state law allows indoor home grows, so always check your local ordinance before putting plants outside.",
     {
       "type": "h2",
-      "html": "Which two strains should we grow indoors next?",
-      "glance": "Tell us which two other strains from the Dutch Passion lineup you want to see grown indoors."
+      "html": "Which strain should we grow indoors next?",
+      "glance": "Tell us which one more strain from the Dutch Passion lineup you want to see grown indoors."
     },
-    "Fruit Bomb Punch is first, but I want your help picking the next two we grow indoors. Which two other strains from the Dutch Passion lineup would you like to see grown indoors?",
+    "Fruit Bomb Punch is first and Auto Red Tropicana Cookies is second, but I want your help picking one more strain to grow indoors. Which other strain from the Dutch Passion lineup would you like to see grown indoors?",
     {
       "type": "ul",
-      "html": "<li>Melonade Runtz, 5 feminised seeds</li><li>Ice Cream Haze, 5 feminised seeds</li><li>Orange Bud 2.0, 3 feminised seeds</li><li>Pink Banana Runtz, 5 feminised seeds</li><li>Auto Red Tropicana Cookies, 7 autoflower seeds</li><li>Auto Slush Mint Cake, 3 autoflower seeds</li><li>Auto Candy Bubatz XL, 3 autoflower seeds</li>"
+      "html": "<li>Melonade Runtz, 5 feminised seeds</li><li>Ice Cream Haze, 5 feminised seeds</li><li>Orange Bud 2.0, 3 feminised seeds</li><li>Pink Banana Runtz, 5 feminised seeds</li><li>Auto Slush Mint Cake, 3 autoflower seeds</li><li>Auto Candy Bubatz XL, 3 autoflower seeds</li>"
     },
-    "Pick two and tell me. You can use [Submit Your Grow](https://thestonerpost.com/grow/#submit-your-grow) on our Grow page, message us on X at [@TheStonerPost](https://x.com/TheStonerPost) or on Instagram at [@thestonerpostmag](https://www.instagram.com/thestonerpostmag/), or email tips@thestonerpost.com. This is just an informal reader poll: there's no prize, no giveaway, and nothing to enter. Please don't send us seeds or cannabis, and always follow federal, state, and local laws (including California's six-plant-per-residence cap if you grow at home). I'm curious which ones you'd want to follow."
+    "Pick one and tell me. You can use [Submit Your Grow](https://thestonerpost.com/grow/#submit-your-grow) on our Grow page, message us on X at [@TheStonerPost](https://x.com/TheStonerPost) or on Instagram at [@thestonerpostmag](https://www.instagram.com/thestonerpostmag/), or email tips@thestonerpost.com. This is just an informal reader poll: there's no prize, no giveaway, and nothing to enter. Please don't send us seeds or cannabis, and always follow federal, state, and local laws (including California's six-plant-per-residence cap if you grow at home). I'm curious which one you'd want to follow."
   ],
   "sources": [
     {
       "title": "Dutch Passion's published strain description, as of Dec. 8, 2026 (Fruit Bomb Punch, our January 2027 Strain of the Month)",
+      "outlet": "Dutch Passion"
+    },
+    {
+      "title": "Dutch Passion's published strain description, as of Dec. 31, 2026 (Auto Red Tropicana Cookies)",
       "outlet": "Dutch Passion"
     },
     {
@@ -181,15 +202,15 @@
       "shape": "auto",
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "side": "right",
-      "afterParagraph": 11
+      "afterParagraph": 14
     },
     {
-      "src": "images/articles/spot/lib-grow-wooden-plant-label.png",
-      "alt": "Editorial gouache illustration of a carved wooden garden row marker stake with a tiny leaf.",
+      "src": "images/articles/spot/lib-grow-grower-sun-hat.png",
+      "alt": "Editorial gouache illustration of a wide-brimmed woven straw California farm sun hat.",
       "shape": "auto",
       "credit": "Original AI-generated editorial illustration by The Stoner Post",
       "side": "left",
-      "afterParagraph": 14
+      "afterParagraph": 17
     }
   ],
   "statCallout": {
