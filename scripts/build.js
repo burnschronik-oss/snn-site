@@ -4383,7 +4383,7 @@ function renderReviewArticle(review, prefix) {
   let proseCount = 0;
   let scorePlaced = false;
   const body = review.body.map((block) => {
-    let html = renderColumnBlock(block);
+    let html = renderColumnBlock(block, prefix || "");
     if (isProseBlock(block)) {
       proseCount++;
       if (extras.has(proseCount)) html += "\n" + extras.get(proseCount);
