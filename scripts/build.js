@@ -2891,8 +2891,13 @@ function renderHeroSlider(stories, lead, prefix, reviews = []) {
   const ordered = heroSliderStories(stories, lead);
   const slides = ordered.map((story, index) => heroStorySlide(story, prefix, { eager: index === 0 }));
   // Sean, Dec. 25, 2026: put The Weekly Burn on the homepage slider when Saturday's reviews are out.
-  const burnSlides = (reviews || [])
-    .filter((review) => review.date === "2026-12-30" && review.publish !== false)
+  const weeklyBurnReviews = (reviews || []).filter((review) =>
+    review.publish !== false && review.reader_review !== true &&
+    (!review.column || review.column === "The Weekly Burn")
+  );
+  const latestBurnDate = weeklyBurnReviews.reduce((latest, review) => review.date > latest ? review.date : latest, "");
+  const burnSlides = weeklyBurnReviews
+    .filter((review) => review.date === latestBurnDate)
     .sort((a, b) => String(a.slug).localeCompare(String(b.slug)))
     .map((review) => heroReviewSlide(review, prefix));
   if (burnSlides.length) {
