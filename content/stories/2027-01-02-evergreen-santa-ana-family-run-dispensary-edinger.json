@@ -1,0 +1,48 @@
+{
+  "slug": "evergreen-santa-ana-family-run-dispensary-edinger",
+  "position": 6,
+  "date": "2027-01-02",
+  "category": "Lifestyle & Culture · SoCal Local",
+  "categoryClass": "life",
+  "source": "The Stoner Post",
+  "published": "Jan. 2, 2027",
+  "headline": "Evergreen in Santa Ana Has Stayed on the Same Edinger Corner Since 2016",
+  "dek": "The family-run Orange County dispensary says its shelf prices include tax, a policy it traces to 2019.",
+  "stonerLanguage": "Evergreen is a licensed, family-run Santa Ana dispensary that says every advertised price already includes taxes.",
+  "body": "My favorite price tag is the one that matches the receipt. Evergreen, a family-run dispensary on East Edinger Avenue in Santa Ana, has built much of its pitch around that idea: the shop says every price includes tax, so the number on the shelf is the total at the register.\n\nEvergreen says it opened in 2016 and has stayed on the same corner since, without franchising. Its timeline dates the switch to tax-included pricing across the whole menu to 2019. The Department of Cannabis Control lists an active retail license for Evergreen, C10-0000363-LIC, under the legal name Stpc Enterprises, Inc., issued July 3, 2019. The address on Evergreen’s website is 1320 E. Edinger Ave.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/evergreen-santa-ana-family-run-dispensary-edinger/",
+    "label": "Read the full column →"
+  },
+  "also": {
+    "href": "https://evergreenoc.com/about-us/",
+    "label": "Evergreen, about us",
+    "prefix": "source:"
+  },
+  "accentPhrase": "Evergreen",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-business-hanging-price-tag.png",
+      "alt": "Editorial gouache illustration of a thick cream hang tag with brass eyelet and neon-green string.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/evergreen-santa-ana-family-run-dispensary-edinger-hero.webp",
+    "og": "images/articles/photos/evergreen-santa-ana-family-run-dispensary-edinger-og.jpg",
+    "alt": "A downtown Santa Ana intersection lined with low-rise brick and stone buildings.",
+    "caption": "File photo: downtown Santa Ana; not the Evergreen storefront. Photo by Ken Lund from Reno, Nevada, USA, CC BY-SA 2.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Ken Lund from Reno, Nevada, USA",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Santa_Ana,_California_4_(6020584618).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

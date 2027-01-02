@@ -1,0 +1,49 @@
+{
+  "slug": "socal-licensed-cannabis-processors-trimming-drying-packaging",
+  "lead": true,
+  "position": 1,
+  "date": "2027-01-02",
+  "category": "Lifestyle & Culture · Craft Cannabis",
+  "categoryClass": "cult",
+  "source": "The Stoner Post",
+  "published": "Jan. 2, 2027",
+  "headline": "After the Harvest: 49 Licensed Processors Trim, Dry and Pack SoCal Cannabis",
+  "dek": "We counted California's processor licenses, found nearly 4 in 10 of SoCal's in Santa Barbara County, and followed the flower from the cutting room to the label.",
+  "stonerLanguage": "Southern California has 49 active licenses for businesses that dry, trim, cure or package cannabis at sites where growing plants isn't allowed.",
+  "body": "Open a jar of California weed and the first thing you notice is usually the smell. Then you check how it looks, pull apart a bud and decide whether it's worth the price. Somebody spent a good while trimming, drying and packing that flower, and their name may never come up at the counter. I went looking for those people in the state's license records.\n\nCalifornia gives this post-harvest work its own license, called a processor license. The Stoner Post™ counted 134 active processor licenses statewide in the Department of Cannabis Control public license data we pulled on Jan. 2, 2027, which the state last refreshed on Jan. 1. Forty-nine of them are in eight Southern California counties, and 19 of those are in Santa Barbara County alone.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/socal-licensed-cannabis-processors-trimming-drying-packaging/",
+    "label": "Read the full feature →"
+  },
+  "also": {
+    "href": "https://search.cannabis.ca.gov/",
+    "label": "California Department of Cannabis Control, public license search",
+    "prefix": "source:"
+  },
+  "accentPhrase": "49 Licensed Processors",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-grow-glass-curing-jar.png",
+      "alt": "Editorial gouache illustration of a wire-bail glass curing jar with a rubber gasket.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/socal-licensed-cannabis-processors-trimming-drying-packaging-hero.webp",
+    "og": "images/articles/photos/socal-licensed-cannabis-processors-trimming-drying-packaging-og.jpg",
+    "alt": "Harvested cannabis branches hanging upside down in a room to dry.",
+    "caption": "File photo: cannabis hanging to dry; not one of the Southern California processors in this story. Photo by Beeblebrox, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Beeblebrox",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannabis_drying_room.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

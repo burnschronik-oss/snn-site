@@ -231,7 +231,7 @@
       "billNumbers": [
         "H. 5759"
       ],
-      "summary": "Both chambers approved H. 5759 on Dec. 29 (House 141–0, Senate 38–2), and the bill was laid before Gov. Maura Healey. It would let veterans get medical marijuana cards with VA records showing a qualifying diagnosis, and add PTSD, chronic pain conditions and opioid use disorder as qualifying conditions.",
+      "summary": "Both chambers approved H. 5759 on Dec. 29 (House 141–0, Senate 38–2), and the bill was laid before Gov. Maura Healey. It would let veterans get medical marijuana cards with VA records showing a qualifying diagnosis, and add PTSD, chronic pain conditions and opioid use disorder as qualifying conditions. Separately, the Cannabis Control Commission's public comment period on its draft cannabis rules opened Jan. 1, 2027 and runs through a Feb. 2, 2027 hearing.",
       "nextMilestone": "Decision by Gov. Maura Healey",
       "source": {
         "name": "Massachusetts General Court",
@@ -372,6 +372,23 @@
       },
       "ticker": "Some marijuana possession records can be withheld from background checks. In effect since Jan. 1, 2027",
       "checkedDate": "2027-01-01"
+    },
+    {
+      "state": "Indiana",
+      "code": "IN",
+      "category": "announced",
+      "statusLabel": "Announced",
+      "bills": "Bill numbers not out yet",
+      "billNumbers": [],
+      "summary": "Republican House Majority Whip Stephen Bartels and Democratic Whip Justin Moed outlined a plan on Jan. 1, 2027 to license hemp THC sellers, with a minimum age of 21, independent lab tests, child-resistant packaging and a tax. No bill had been posted as of that afternoon.",
+      "nextMilestone": "Bill text and THC limits not public yet",
+      "source": {
+        "name": "Marijuana Moment",
+        "url": "https://www.marijuanamoment.net/top-gop-and-democratic-lawmakers-in-indiana-team-up-on-bill-to-keep-hemp-thc-products-legal-in-state-as-federal-ban-takes-hold/",
+        "date": "2027-01-01"
+      },
+      "ticker": "Bipartisan Indiana lawmakers propose licensing hemp THC sellers",
+      "checkedDate": "2027-01-02"
     }
   ],
   "decided": [

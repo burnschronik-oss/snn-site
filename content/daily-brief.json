@@ -1,56 +1,56 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "title": "What You Need to Know Today",
-  "intro": "Hollyweed's tenth anniversary, new state laws, two SoCal craft cannabis businesses, winter garden pests and the real streets behind Weeds, in one line each. Sources linked.",
+  "intro": "SoCal cannabis processors, a federal seed lawsuit, two local cannabis businesses, winter garden tools, legacy genetics and Indiana hemp plans, in one line each. Sources linked.",
   "items": [
     {
-      "text": "Hollyweed at Ten: The New Year’s Day Stunt That Turned Hollywood’s Sign Into a Weed Joke",
-      "url": "https://www.csun.edu/node/188676",
-      "source": "Cal State Northridge",
-      "ours": "https://thestonerpost.com/culture/hollyweed-hollywood-sign-1976-2017-ten-year-anniversary/",
+      "text": "After the Harvest: 49 Licensed Processors Trim, Dry and Pack SoCal Cannabis",
+      "url": "https://search.cannabis.ca.gov/",
+      "source": "California Department of Cannabis Control",
+      "ours": "https://thestonerpost.com/culture/socal-licensed-cannabis-processors-trimming-drying-packaging/",
       "tag": "Culture"
     },
     {
-      "text": "New Cannabis Laws Are in Effect Today in More Than a Dozen States",
-      "url": "https://www.marijuanamoment.net/new-marijuana-and-hemp-laws-take-effect-in-more-than-a-dozen-states-with-start-of-new-year-impacting-patients-consumers-businesses-and-people-with-convictions/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2027/01/01/new-years-day-2027-cannabis-laws-now-in-effect/",
-      "tag": "State"
+      "text": "Federal Judge Lets Challenge to New Cannabis Seed Restrictions Proceed Against DEA",
+      "url": "https://themarijuanaherald.com/2027/01/judge-lawsuit-marijuana-seed-dea/",
+      "source": "The Marijuana Herald",
+      "ours": "https://thestonerpost.com/news/2027/01/02/federal-judge-allows-lawsuit-dea-cannabis-seed-restrictions/",
+      "tag": "Courts"
     },
     {
-      "text": "South Carolina Plans to Reschedule Medical Marijuana Next Week",
-      "url": "https://www.marijuanamoment.net/south-carolina-will-reschedule-medical-marijuana-next-week-and-move-to-implement-decades-old-patient-access-law-health-officials-tell-marijuana-moment/",
-      "source": "Marijuana Moment",
-      "ours": "https://thestonerpost.com/news/2027/01/01/south-carolina-plans-medical-marijuana-rescheduling-1980-law/",
-      "tag": "State"
-    },
-    {
-      "text": "1904 Provisions Spells Out San Diego in Its Name and Makes Rosin There",
-      "url": "https://www.1904provisions.com/about-1",
-      "source": "1904 Provisions",
-      "ours": "https://thestonerpost.com/culture/san-diego-1904-provisions-small-batch-solventless-rosin/",
+      "text": "Tradecraft Farms Started With Two Brothers and a 20-Light Grow in Downtown LA",
+      "url": "https://www.vcreporter.com/news/eye-for-business-tradecraft-farms-dispensary/article_3d4fad1d-30af-520f-83dd-1dcaf767f6c4.html",
+      "source": "VC Reporter",
+      "ours": "https://thestonerpost.com/culture/tradecraft-farms-dub-brothers-los-angeles-vista-lancaster/",
       "tag": "Culture"
     },
     {
-      "text": "In Adelanto, a Family Farm Grows Weed for Its Own Brand and for Other Labels",
-      "url": "https://www.yellowdreamfarm.com/about",
-      "source": "Yellow Dream Farm",
-      "ours": "https://thestonerpost.com/culture/adelanto-yellow-dream-farm-inland-empire-white-label-cannabis/",
-      "tag": "Culture"
+      "text": "Evergreen in Santa Ana Has Stayed on the Same Edinger Corner Since 2016",
+      "url": "https://evergreenoc.com/about-us/",
+      "source": "Evergreen",
+      "ours": "https://thestonerpost.com/culture/evergreen-santa-ana-family-run-dispensary-edinger/",
+      "tag": "Lifestyle"
     },
     {
-      "text": "Snails and Slugs Stay Active Through Mild SoCal Winters. Hunt for Them After Dark",
-      "url": "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/",
-      "source": "UC IPM",
-      "ours": "https://thestonerpost.com/grow/snails-slugs-winter-socal-home-cannabis-garden/",
+      "text": "Clean and Sharpen Your Garden Tools This January Before Spring Cannabis Planting",
+      "url": "https://ucanr.edu/site/uc-master-gardeners-san-diego-county/garden-tool-care",
+      "source": "UC Master Gardeners of San Diego County",
+      "ours": "https://thestonerpost.com/grow/winter-garden-tool-care-california-home-cannabis/",
       "tag": "Grow"
     },
     {
-      "text": "Agrestic on Weeds Was Fictional. Its Streets Were in Stevenson Ranch",
-      "url": "https://variety.com/2019/tv/news/weeds-reboot-starz-1203390573/",
-      "source": "Variety",
-      "ours": "https://thestonerpost.com/news/2027/01/01/weeds-tv-show-agrestic-stevenson-ranch-southern-california/",
+      "text": "Cheech and Chong's Low-Budget Up in Smoke Made It to the National Film Registry",
+      "url": "https://silver.afi.com/movies/detail/0100004935/",
+      "source": "AFI Silver Theatre and Cultural Center",
+      "ours": "https://thestonerpost.com/news/2027/01/02/up-in-smoke-1978-cheech-chong-national-film-registry/",
       "tag": "Pop Culture"
+    },
+    {
+      "text": "Indiana Republican and Democratic Leaders Team Up on Hemp THC Licensing Plan",
+      "url": "https://www.marijuanamoment.net/top-gop-and-democratic-lawmakers-in-indiana-team-up-on-bill-to-keep-hemp-thc-products-legal-in-state-as-federal-ban-takes-hold/",
+      "source": "Marijuana Moment",
+      "ours": "https://thestonerpost.com/news/2027/01/02/indiana-lawmakers-propose-licensing-hemp-thc-sellers/",
+      "tag": "State"
     }
   ]
 }

@@ -1,0 +1,61 @@
+{
+  "slug": "up-in-smoke-1978-cheech-chong-national-film-registry",
+  "position": 9,
+  "date": "2027-01-02",
+  "category": "Pop Culture",
+  "categoryClass": "pop",
+  "source": "AFI Silver Theatre and Cultural Center",
+  "published": "Read Jan. 2, 2027",
+  "headline": "Cheech and Chong's Low-Budget Up in Smoke Made It to the National Film Registry",
+  "dek": "The 1978 Los Angeles and Tijuana road comedy cost less than $1 million, and the Library of Congress chose it for preservation in 2024.",
+  "stonerLanguage": "Up in Smoke, Cheech and Chong's first movie, set the pattern for stoner comedies and is preserved by the Library of Congress.",
+  "body": "Cheech Marin and Tommy Chong already had a string of hit comedy albums behind them when they made *Up in Smoke* in 1978, and the movie became a template for the stoner comedy. This weekend, we'd put on the film that [AFI Silver](https://silver.afi.com/movies/detail/0100004935/) describes as less concerned with plot than with misadventures across Los Angeles and Tijuana.\n\nBefore the movie, the duo had sold more than 10 million copies of their albums, which they made with producer Lou Adler. They brought Adler in to direct and reworked material from their act, according to [AFI Silver](https://silver.afi.com/movies/detail/0100004935/). [The Hollywood Reporter wrote in December 2024](https://www.hollywoodreporter.com/movies/movie-news/national-film-registry-up-in-smoke-pride-of-yankees-social-network-1236086617/) that it was their first feature film.\n\nCritics weren't kind, but audiences showed up. The Hollywood Reporter said the film [cost $994,000 and earned $44 million](https://www.hollywoodreporter.com/movies/movie-news/national-film-registry-up-in-smoke-pride-of-yankees-social-network-1236086617/) at the domestic box office. Its original review had summed up the plot as two spaced-out characters setting out to score some weed, which, to be fair, is about as much plot as anybody needed.\n\nIn December 2024, the Library of Congress added *Up in Smoke* to the National Film Registry as one of 25 films selected that year for preservation, [The Hollywood Reporter reported](https://www.hollywoodreporter.com/movies/movie-news/national-film-registry-up-in-smoke-pride-of-yankees-social-network-1236086617/). It joined a class that included *No Country for Old Men*, *Dirty Dancing* and *The Social Network*. The Reporter noted that Marin had two films in that year's selections, because he also starred in *Spy Kids*.\n\nWe think the Southern California setting is a big part of why it still plays. The [AFI Silver program notes](https://silver.afi.com/movies/detail/0100004935/) credit the movie with establishing the stoner comedy genre, and plenty of later films borrowed its pair of unlikely travelers. If you haven't seen it in years, it's worth watching just to catch the Los Angeles that existed before any of today's licensed dispensaries did.",
+  "link": {
+    "href": "https://silver.afi.com/movies/detail/0100004935/",
+    "label": "Read at AFI Silver →"
+  },
+  "also": {
+    "href": "https://www.hollywoodreporter.com/movies/movie-news/national-film-registry-up-in-smoke-pride-of-yankees-social-network-1236086617/",
+    "label": "The Hollywood Reporter (Dec. 17, 2024)",
+    "prefix": "also:"
+  },
+  "accentPhrase": "Up in Smoke",
+  "statCallout": {
+    "number": "$44M",
+    "label": "Up in Smoke domestic box office, per Hollywood Reporter",
+    "afterParagraph": 2
+  },
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-pop-film-projector.png",
+      "alt": "Editorial gouache illustration of a classic charcoal 16mm cinema film projector with dual reels.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-socal-vintage-camper-van.png",
+      "alt": "Editorial gouache illustration of a vintage two-tone California coastal camper van.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "afterParagraph": 4
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/up-in-smoke-1978-cheech-chong-national-film-registry-hero.webp",
+    "og": "images/articles/photos/up-in-smoke-1978-cheech-chong-national-film-registry-og.jpg",
+    "alt": "Rows of empty seats facing a red stage curtain inside a Hollywood movie theater.",
+    "caption": "File photo: inside Grauman's Chinese Theatre in Hollywood. Photo by Bobak Ha'Eri, CC BY 3.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Bobak Ha'Eri",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:060807-001-ChineseTheater-INT.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

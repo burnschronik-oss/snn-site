@@ -46,7 +46,7 @@ Drafted Dec. 4, 2026. Every idea is a lead, not a fact: re-verify each claim aga
 
 ## Used (Dec. 29)
 - Dec. 29: California cannabis testing labs and reading a certificate of analysis, ahead of AB 1965 taking effect Jan. 1, 2027 (Lifestyle & Culture · SoCal Local feature, the lead; byline Hunter S. Post). Primary: DCC public license data refreshed Dec. 28, 2026 (18 active testing lab licenses, 14 in Southern California), DCC testing and distribution license pages, AB 1965. No opinion piece (no new X bookmarks since Dec. 14). Follow-up: how dispensaries handle customer requests after Jan. 1; DCC off-the-shelf testing and lab performance testing; Quant Leaf Labs license expiration Jan. 8, 2027.
-- New idea to verify: Southern California cannabis processor licenses (trimming, drying, curing and packaging), noted briefly in the Dec. 29 Vista SOCAL-ORGANICS piece.
+- New idea to verify: Southern California cannabis processor licenses (trimming, drying, curing and packaging), noted briefly in the Dec. 29 Vista SOCAL-ORGANICS piece. Used Jan. 2, 2027.
 
 ## Used (Dec. 30)
 - Dec. 30: Southern California licensed cannabis nurseries that supply clones to craft growers (Lifestyle & Culture · SoCal Local feature, the lead; byline Hunter S. Post). Primary: DCC public license data refreshed Dec. 29, 2026 (256 active nursery licenses statewide, 75 in Southern California). No opinion piece (no new X bookmarks since Dec. 14). Follow-up: check the Jan. 1, 2027 state laws after they take effect; Massachusetts governor's action on H. 5759.
@@ -54,3 +54,7 @@ Drafted Dec. 4, 2026. Every idea is a lead, not a fact: re-verify each claim aga
 ## Used (Jan. 1, 2027)
 - Jan. 1, 2027: Hollyweed at ten: Danny Finegood's 1976 Hollywood sign change and the 2017 repeat, plus nine years of California adult-use sales (Lifestyle & Culture · SoCal Local feature, the lead; byline Hunter S. Post). Primary: Hollywood Sign Trust, CSUN, DCC public license data refreshed Dec. 31, 2026; also Los Angeles Times, CBS News, Snopes, The Hollywood Reporter and NBC Los Angeles. https://thestonerpost.com/culture/hollyweed-hollywood-sign-1976-2017-ten-year-anniversary/
 - New idea to verify: Adelanto's concentration of licensed indoor cannabis farms and the high-desert supply chain (mentioned in the Jan. 1 Yellow Dream Farm piece).
+
+## Used (Jan. 2, 2027)
+- Jan. 2: Southern California's licensed cannabis processors (Lifestyle & Culture · Craft Cannabis feature, the lead; byline Hunter S. Post). Primary: DCC public license data pulled Jan. 2, 2027 (data refreshed Jan. 1), DCC license types and regulations: 134 active processor licenses statewide; 49 in eight SoCal counties; Santa Barbara 19, Los Angeles 13, Riverside 7, San Bernardino 5, Ventura 4, Orange 1, San Diego and Imperial 0. From the Dec. 29 idea. No opinion piece (no new X bookmarks since Dec. 14).
+- New idea to verify: Inland Empire cannabis businesses in Desert Hot Springs and Adelanto, which together hold 10 processor licenses.

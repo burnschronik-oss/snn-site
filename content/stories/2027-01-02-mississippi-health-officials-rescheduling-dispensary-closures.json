@@ -1,0 +1,48 @@
+{
+  "slug": "mississippi-health-officials-rescheduling-dispensary-closures",
+  "position": 4,
+  "date": "2027-01-02",
+  "category": "Business · Mississippi",
+  "categoryClass": "biz",
+  "source": "The Marijuana Herald",
+  "published": "Published Jan. 1, 2027",
+  "headline": "Mississippi Health Officials Link Federal Rescheduling to Dispensary Closures",
+  "dek": "The state health department says DEA registration problems have disrupted medical cannabis businesses despite a year of rising sales.",
+  "stonerLanguage": "Mississippi's health department says the federal medical cannabis changes have led some businesses to cut jobs or close, making it harder for some patients to get products.",
+  "body": "Mississippi's health department says federal rescheduling has contributed to dispensary closures, job losses and reduced access for medical cannabis patients. Businesses have reported cutting staff or pausing operations while dealing with DEA registration, and some have closed permanently, according to the [Mississippi State Department of Health annual report](https://msdh.ms.gov/resources/media/Medical%20Cannabis%20Annual%20Report%202026.pdf#page=6), as covered by [The Marijuana Herald](https://themarijuanaherald.com/2027/01/mississippi-health-officials-say-federal-marijuana-rescheduling-has-led-to-dispensary-closures-job-losses-and-reduced-patient-access/) on Jan. 1.\n\nThe department expects trouble to continue through 2027, even though Mississippi recorded more than $163 million in medical marijuana sales in 2026, up 17.4% from the previous year ([The Marijuana Herald](https://themarijuanaherald.com/2027/01/mississippi-health-officials-say-federal-marijuana-rescheduling-has-led-to-dispensary-closures-job-losses-and-reduced-patient-access/)).\n\nPart of the disruption follows [Oct. 30 DEA guidance](https://www.deadiversion.usdoj.gov/drugreg/Timely-Applicant-Information-for-Medical-Marijuana-Applicants.pdf), which generally bars timely registration applicants from trading with companies that missed the deadline until those companies are federally registered. We found that the department also reports problems affecting lab testing, transportation and delivery ([The Marijuana Herald](https://themarijuanaherald.com/2027/01/mississippi-health-officials-say-federal-marijuana-rescheduling-has-led-to-dispensary-closures-job-losses-and-reduced-patient-access/)).",
+  "link": {
+    "href": "https://themarijuanaherald.com/2027/01/mississippi-health-officials-say-federal-marijuana-rescheduling-has-led-to-dispensary-closures-job-losses-and-reduced-patient-access/",
+    "label": "Read at The Marijuana Herald →"
+  },
+  "also": {
+    "href": "https://msdh.ms.gov/resources/media/Medical%20Cannabis%20Annual%20Report%202026.pdf#page=6",
+    "label": "Mississippi State Department of Health annual report",
+    "prefix": "also:"
+  },
+  "accentPhrase": "Dispensary Closures",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-business-shopping-basket.png",
+      "alt": "Editorial gouache illustration of a matte-black wire retail shopping basket with wooden handles.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/mississippi-health-officials-rescheduling-dispensary-closures-hero.webp",
+    "og": "images/articles/photos/mississippi-health-officials-rescheduling-dispensary-closures-og.jpg",
+    "alt": "The domed Mississippi State Capitol under a cloudy sky, with trees and an American flag in front.",
+    "caption": "File photo: the Mississippi State Capitol in Jackson. Photo by Brian.S.W, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Brian.S.W",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jackson_Capitol.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

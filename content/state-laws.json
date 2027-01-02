@@ -319,7 +319,7 @@
       "name": "Indiana",
       "status": "lowthc",
       "summary": "No adult-use law and no full medical program. The state allows only low-THC or CBD products in limited cases.",
-      "note": "NCSL lists products with at least 5% CBD and no more than 0.3% THC.",
+      "note": "NCSL lists products with at least 5% CBD and no more than 0.3% THC. On Jan. 1, 2027, two House lawmakers from different parties proposed licensing hemp THC sellers for customers 21 and older; no bill had been posted that afternoon.",
       "sources": [
         {
           "href": "https://www.ncsl.org/health/state-medical-cannabis-laws",
@@ -339,6 +339,11 @@
             "href": "https://www.newsweek.com/map-shows-states-push-back-new-federal-thc-rules-12826192",
             "label": "Newsweek, Map shows states pushing back on new federal THC rules",
             "date": "2026-12-15"
+          },
+          {
+            "href": "https://www.marijuanamoment.net/top-gop-and-democratic-lawmakers-in-indiana-team-up-on-bill-to-keep-hemp-thc-products-legal-in-state-as-federal-ban-takes-hold/",
+            "label": "Marijuana Moment, Indiana lawmakers team up on hemp THC bill",
+            "date": "2027-01-01"
           }
         ]
       }
@@ -464,7 +469,7 @@
       "code": "MA",
       "name": "Massachusetts",
       "status": "adult",
-      "summary": "Legal for adults 21 and over, and the state also runs a medical program. Lawmakers sent Gov. Maura Healey a bill on Dec. 29, 2026 that would let veterans get medical marijuana cards with VA records; it is waiting for her decision.",
+      "summary": "Legal for adults 21 and over, and the state also runs a medical program. Lawmakers sent Gov. Maura Healey a bill on Dec. 29, 2026 that would let veterans get medical marijuana cards with VA records; it is waiting for her decision. The Cannabis Control Commission opened public comments on its draft cannabis rules Jan. 1, 2027; comments run through Feb. 2, 2027, when the commission will hold a hearing.",
       "possession": "Up to 2 ounces on you, and up to 10 ounces at home.",
       "homeGrow": "Up to 6 plants, and no more than 12 in one home.",
       "sources": [
@@ -485,6 +490,11 @@
           "href": "https://themarijuanaherald.com/2026/12/new-cannabis-laws-and-regulations-take-effect-january-1-in-at-least-10-states/",
           "label": "The Marijuana Herald, New cannabis laws and regulations take effect January 1",
           "date": "2026-12-29"
+        },
+        {
+          "href": "https://themarijuanaherald.com/2027/01/massachusetts-opens-public-comment-today-on-sweeping-marijuana-changes-including-out-of-state-patient-access/",
+          "label": "The Marijuana Herald, Massachusetts opens public comment on marijuana changes",
+          "date": "2027-01-01"
         }
       ]
     },

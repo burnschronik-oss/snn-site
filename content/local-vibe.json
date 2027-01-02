@@ -1,6 +1,6 @@
 {
   "intro": "Concerts, music nights, cannabis events, theater, holiday and culture events across SoCal. We refresh the list every week. Each event is confirmed on the venue's or organizer's own page. Past events drop off automatically.",
-  "checked": "checked Dec. 31, 2026",
+  "checked": "checked Jan. 2, 2027",
   "updated": "2026-12-28",
   "empty": "New events are coming soon. Organizers can send tips to tips@thestonerpost.com.",
   "items": [
@@ -18,7 +18,8 @@
         "href": "https://710labs.com/events",
         "label": "710 Labs events calendar →"
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-02",
+      "license": "State license: DCC retailer C10-0001643-LIC, Active as of Jan. 2, 2027."
     },
     {
       "name": "Highly Funny Comedy Night",
@@ -30,12 +31,12 @@
       "city": "National City",
       "area": "San Diego",
       "hook": "A 21+ night of stand-up headlined by Concrete, with Patrick DeGuire and more on the bill, per the venue.",
-      "license": "State license: DCC retailer C10-0001553-LIC, Active as of Dec. 31, 2026. The venue describes itself as a consumption lounge; we haven't confirmed city on-site consumption authorization.",
+      "license": "State license: DCC retailer C10-0001553-LIC, Active as of Jan. 2, 2027. The venue describes itself as a consumption lounge; we haven't confirmed city on-site consumption authorization.",
       "link": {
         "href": "https://sessionsbythebay.com/events",
         "label": "Sessions by the Bay events calendar →"
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-02"
     },
     {
       "name": "Totally Tubular Festival",
@@ -63,13 +64,12 @@
       "venue": "Belly Up, 143 S. Cedros Ave.",
       "city": "Solana Beach",
       "area": "San Diego",
-      "hook": "The Birmingham band behind \"Mirror in the Bathroom\" and \"Save It for Later\" brings 2 Tone ska to Solana Beach. Ages 21 and up, per the venue.",
-      "price": "Tickets as listed by Belly Up on Dec. 31, 2026: $35 advance, $40 day of show general admission; reserved loft $62 (box office price; service fees apply online).",
+      "hook": "The Birmingham band behind \"Mirror in the Bathroom\" and \"Save It for Later\" brings 2 Tone ska to Solana Beach. Ages 21 and up, per the venue. Belly Up lists the show as sold out.",
       "link": {
         "href": "https://bellyup.com/calendar/14359954/the-english-beat-the-amalgamated",
         "label": "Belly Up event page →"
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-02"
     },
     {
       "name": "Festival of Lights at The Mission Inn",
@@ -137,23 +137,6 @@
       "checked": "2026-12-31"
     },
     {
-      "name": "CRSSD Proper NYE / NYD at Petco Park",
-      "kind": "Concert · Electronic festival",
-      "category": "concert",
-      "start": "2026-12-31",
-      "end": "2027-01-01",
-      "when": "Thu., Dec. 31 (3 p.m.–12:30 a.m.) & Fri., Jan. 1 (2–11 p.m.)",
-      "venue": "Petco Park, 100 Park Blvd.",
-      "city": "San Diego",
-      "area": "San Diego",
-      "hook": "Two-day house and techno New Year's festival across Petco Park in downtown San Diego. Ages 21 and up; check official FAQ for bag and entry rules.",
-      "checked": "2027-01-01",
-      "link": {
-        "href": "https://www.propernye.com/faq-2026/",
-        "label": "Proper NYE official info →"
-      }
-    },
-    {
       "name": "Jazz at The Merc",
       "kind": "Music · Jazz",
       "category": "concert",
@@ -183,7 +166,7 @@
         "href": "https://tournamentofroses.com/",
         "label": "Tournament of Roses →"
       },
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
     },
     {
       "name": "Surf City Splash",
@@ -251,36 +234,70 @@
       "checked": "2026-12-31"
     },
     {
-      "name": "No Duh and Fooz Fighters",
-      "kind": "Tribute concert",
-      "category": "concert",
-      "start": "2027-01-01",
-      "when": "Fri., Jan. 1, 2027, 9 p.m. (doors 8:30 p.m.)",
-      "venue": "Belly Up",
-      "city": "Solana Beach",
-      "area": "San Diego",
-      "hook": "No Duh pays tribute to No Doubt and Fooz Fighters covers Foo Fighters on New Year's Day, per Belly Up.",
-      "price": "Advance general admission $20",
-      "link": {
-        "href": "https://bellyup.com/calendar/14366524/no-duh-a-tribute-to-no-doubt-fooz-fighters-a-tribute-to-foo-fighters",
-        "label": "Belly Up event page →"
-      },
-      "checked": "2027-01-01"
-    },
-    {
       "name": "Rose Bowl Game",
       "kind": "Sports · College football",
-      "start": "2027-01-01",
-      "when": "Fri., Jan. 1, 2027",
+      "start": "2027-01-02",
+      "when": "Sat., Jan. 2, 2027, 1 p.m. PT (postponed from Jan. 1)",
       "venue": "Rose Bowl Stadium",
       "city": "Pasadena",
       "area": "Los Angeles",
-      "hook": "Wake Forest and Texas meet in a College Football Playoff quarterfinal at the Rose Bowl on New Year's Day.",
+      "hook": "Wake Forest and Texas meet in a College Football Playoff quarterfinal at the Rose Bowl, moved to Saturday afternoon.",
       "link": {
-        "href": "https://rosebowlgame.com/",
-        "label": "Rose Bowl Game →"
+        "href": "https://tournamentofroses.com/",
+        "label": "Tournament of Roses →"
       },
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
+    },
+    {
+      "name": "Reggae Wednesday at Sessions by the Bay",
+      "kind": "Cannabis lounge · Reggae",
+      "category": "cannabis",
+      "start": "2027-01-06",
+      "when": "Wed., Jan. 6, 2027, 7 p.m.",
+      "venue": "Sessions by the Bay, 700 Bay Marina Dr.",
+      "city": "National City",
+      "area": "San Diego",
+      "hook": "Sessions by the Bay lists a Wednesday evening reggae event at its National City lounge. Adults 21+ with valid ID.",
+      "license": "State license: DCC retailer C10-0001553-LIC, Active as of Jan. 2, 2027.",
+      "link": {
+        "href": "https://sessionsbythebay.com/events",
+        "label": "Sessions by the Bay events calendar →"
+      },
+      "checked": "2027-01-02"
+    },
+    {
+      "name": "2027 San Diego FolkFest",
+      "kind": "Concert · Folk",
+      "category": "concert",
+      "start": "2027-01-06",
+      "when": "Wed., Jan. 6, 2027, 7 p.m. (doors 6 p.m.)",
+      "venue": "Belly Up, 143 S. Cedros Ave.",
+      "city": "Solana Beach",
+      "area": "San Diego",
+      "hook": "The first San Diego FolkFest brings together Southern California songwriters for a seated show benefiting the ACLU of San Diego & Imperial Counties. Ages 21 and up.",
+      "price": "Tickets as listed by Belly Up on Jan. 2, 2027: general admission $25 advance, $30 day of show.",
+      "link": {
+        "href": "https://bellyup.com/calendar/15060463/bug-guts-calamity-dan-gindling-joel-rafael-jt-moring-cohort-lindsay-white-lisa-sanders-brown-sugar-mark-montijo-with-lenny-bole-peggy-watson-david-beldock-shawn-rohlf-james-lee-stanley",
+        "label": "Belly Up event page →"
+      },
+      "checked": "2027-01-02"
+    },
+    {
+      "name": "The Mountain Goats (Solo)",
+      "kind": "Concert · Indie rock",
+      "category": "concert",
+      "start": "2027-01-14",
+      "when": "Thu., Jan. 14, 2027, 8 p.m. (doors 7 p.m.)",
+      "venue": "Belly Up, 143 S. Cedros Ave.",
+      "city": "Solana Beach",
+      "area": "San Diego",
+      "hook": "The Mountain Goats play a solo performance at Belly Up in Solana Beach. Ages 21 and up.",
+      "price": "Tickets as listed by Belly Up on Jan. 2, 2027: general admission $45 advance, $48 day of show.",
+      "link": {
+        "href": "https://bellyup.com/calendar/14425614/the-mountain-goats-solo",
+        "label": "Belly Up event page →"
+      },
+      "checked": "2027-01-02"
     }
   ],
   "sections": {

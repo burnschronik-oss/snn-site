@@ -1,0 +1,48 @@
+{
+  "slug": "federal-judge-allows-lawsuit-dea-cannabis-seed-restrictions",
+  "position": 2,
+  "date": "2027-01-02",
+  "category": "Courts · Cannabis seeds",
+  "categoryClass": "fed",
+  "source": "The Marijuana Herald",
+  "published": "Published Jan. 1, 2027",
+  "headline": "Federal Judge Lets Challenge to New Cannabis Seed Restrictions Proceed Against DEA",
+  "dek": "Two claims survived a Dec. 29 ruling in Michigan, but the federal restrictions that began Dec. 11 remain in force.",
+  "stonerLanguage": "A judge will hear part of a lawsuit over the new federal seed rules, but those rules still apply while the case continues.",
+  "body": "The federal seed restrictions are still in effect, but a lawsuit challenging them can move forward. In a Dec. 29 ruling, U.S. District Judge Brandy McMillion allowed two of Michael Fong's four claims against the DEA and other federal defendants to proceed, [The Marijuana Herald reported](https://themarijuanaherald.com/2027/01/judge-lawsuit-marijuana-seed-dea/) on Jan. 1.\n\nSince Dec. 11, viable seeds from plants above 0.3% total THC no longer count as federal hemp. Fong, who represents himself, argues that the law is too vague and that it burdens his religious practice; the judge found his vagueness claim plausible enough to continue, according to [the Herald's account of the ruling](https://themarijuanaherald.com/2027/01/judge-lawsuit-marijuana-seed-dea/).\n\nWe don't see anything in the decision that changes access to seeds today: the judge didn't block enforcement, and Fong has until Jan. 12 to submit paperwork for serving the remaining defendants with his complaint and his request for a preliminary injunction ([The Marijuana Herald](https://themarijuanaherald.com/2027/01/judge-lawsuit-marijuana-seed-dea/)). Until a court says otherwise, people keeping seeds are stuck with wording Congress left for judges to sort out.",
+  "link": {
+    "href": "https://themarijuanaherald.com/2027/01/judge-lawsuit-marijuana-seed-dea/",
+    "label": "Read at The Marijuana Herald →"
+  },
+  "also": {
+    "href": "https://cases.justia.com/federal/district-courts/michigan/miedce/2%3A2026cv14609/400414/8/0.pdf",
+    "label": "Court ruling (Dec. 29, 2026)",
+    "prefix": "also:"
+  },
+  "accentPhrase": "Cannabis Seed Restrictions",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-policy-wooden-gavel.png",
+      "alt": "Editorial gouache illustration of a polished walnut judge's gavel resting on a sound block.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/federal-judge-allows-lawsuit-dea-cannabis-seed-restrictions-hero.webp",
+    "og": "images/articles/photos/federal-judge-allows-lawsuit-dea-cannabis-seed-restrictions-og.jpg",
+    "alt": "The stone facade of the Theodore Levin United States Courthouse in Detroit.",
+    "caption": "File photo: the Theodore Levin United States Courthouse in Detroit. Photo by Andrew Jameson, CC BY-SA 3.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Andrew Jameson",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theodore_Levin_United_States_Courthouse_Detroit_MI.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

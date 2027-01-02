@@ -1,0 +1,48 @@
+{
+  "slug": "tradecraft-farms-dub-brothers-los-angeles-vista-lancaster",
+  "position": 5,
+  "date": "2027-01-02",
+  "category": "Lifestyle & Culture · Craft Cannabis",
+  "categoryClass": "cult",
+  "source": "The Stoner Post",
+  "published": "Jan. 2, 2027",
+  "headline": "Tradecraft Farms Started With Two Brothers and a 20-Light Grow in Downtown LA",
+  "dek": "Barry and Brent Walker began Dub Brothers in 2011. We checked where the Tradecraft and Dub Brothers names appear in today's state license records.",
+  "stonerLanguage": "Tradecraft Farms began as Dub Brothers in Los Angeles in 2011, and companies using the Tradecraft name now hold active licenses in Vista, Port Hueneme, El Monte and Lancaster.",
+  "body": "Before the brand had stores around Southern California, Barry Walker used to knock on dispensary doors himself. In 2011, he and his brother Brent started Dub Brothers, with Brent building a 20-light grow in downtown Los Angeles while Barry drove around trying to sell what came out of it, Walker told VC Reporter in a January 2021 interview. The company went on to create Tradecraft Farms, which now has licensed sites from Vista to Lancaster. We checked the current state license records to trace that expansion.\n\nWalker grew up in Huntington Beach and made movies before cannabis took over his schedule. He told VC Reporter he left filmmaking because the company had become too demanding, and that the early business carried plenty of uncertainty. Still, the brothers decided to grow, manufacture and sell their own product. The Cannabinoid Connect podcast described Tradecraft Farms in December 2021 as a family-owned company co-founded by Brent and Barry Walker in Southern California.",
+  "link": {
+    "href": "https://thestonerpost.com/culture/tradecraft-farms-dub-brothers-los-angeles-vista-lancaster/",
+    "label": "Read the full column →"
+  },
+  "also": {
+    "href": "https://www.vcreporter.com/news/eye-for-business-tradecraft-farms-dispensary/article_3d4fad1d-30af-520f-83dd-1dcaf767f6c4.html",
+    "label": "VC Reporter, Eye for Business: Tradecraft Farms Dispensary",
+    "prefix": "source:"
+  },
+  "accentPhrase": "Tradecraft Farms",
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-socal-film-camera.png",
+      "alt": "Editorial gouache illustration of a classic silver-and-black 35mm film camera.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    }
+  ],
+  "image": {
+    "image": "images/articles/photos/tradecraft-farms-dub-brothers-los-angeles-vista-lancaster-hero.webp",
+    "og": "images/articles/photos/tradecraft-farms-dub-brothers-los-angeles-vista-lancaster-og.jpg",
+    "alt": "Huntington Beach Pier and its building silhouetted against a purple and orange sunset.",
+    "caption": "File photo: Huntington Beach Pier, in the city where Tradecraft co-founder Barry Walker grew up. Photo by Bamsb900, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Bamsb900",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huntington_Beach_Pier.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

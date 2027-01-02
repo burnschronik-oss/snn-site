@@ -1,0 +1,97 @@
+{
+  "title": "Clean and Sharpen Your Garden Tools This January Before Spring Cannabis Planting",
+  "dek": "UC Master Gardeners lay out a simple winter routine for pruners, trowels and shovels: scrub, sharpen, sanitize and store them dry.",
+  "stonerLanguage": "Cleaning and sharpening your garden tools now keeps them from rusting over winter and helps prevent spreading plant disease next season.",
+  "byline": "Hunter S. Post",
+  "date": "2027-01-02",
+  "slug": "winter-garden-tool-care-california-home-cannabis",
+  "accentPhrase": "Garden Tools",
+  "tags": [
+    "grow tips",
+    "home grow",
+    "tools",
+    "winter",
+    "california"
+  ],
+  "body": [
+    "January is a good month to deal with the sticky pruners you put away after last season. The [UC Master Gardeners of San Diego County](https://ucanr.edu/site/uc-master-gardeners-san-diego-county/garden-tool-care) say sap, dirt and moisture wear on garden tools, and that tools stored wet rust quickly. We'd set aside an hour now, well before spring planting.",
+    "San Diego's Master Gardeners organize the job as scrub, sharpen, sanitize. Their [Sonoma County counterparts](https://ucanr.edu/site/mg-sonoma/garden-tool-maintenance) add lubrication at the end and suggest starting with an inspection: look for loose or broken parts, tighten fittings without overtightening, and replace cracked or broken wooden handles.",
+    {
+      "type": "h2",
+      "html": "Get the sap and rust off first",
+      "glance": "UC recommends scrubbing tools with soap and water before sharpening or sanitizing them."
+    },
+    "Scrub pruners, trowels and shovels with soap, water and a gentle scrubbing pad, then dry them, [UC San Diego advises](https://ucanr.edu/site/uc-master-gardeners-san-diego-county/garden-tool-care). For rust, the same guide suggests a wire brush; if the rust is heavy, soak the tool in vinegar for a few hours or overnight and brush off what's left.",
+    "Sharper blades make smoother cuts and are easier on your hands, according to [UC Master Gardeners of Sonoma County](https://ucanr.edu/site/mg-sonoma/garden-tool-maintenance). A flat file or sharpening stone works on flat blades, and holding the tool in a vise makes the job safer. Leave serrated blades, such as pruning saws, to a professional.",
+    {
+      "type": "h2",
+      "html": "Sanitize between plants and store tools dry",
+      "glance": "Sanitizing cutting tools helps keep plant diseases from spreading to the next plant."
+    },
+    "[UC San Diego](https://ucanr.edu/site/uc-master-gardeners-san-diego-county/garden-tool-care) recommends sanitizing cutting tools before pruning and between plants, because fungi, bacteria and other problems can travel on tool surfaces. Alcohol wipes or a disinfecting spray will do. [Sonoma's Master Gardeners](https://ucanr.edu/site/mg-sonoma/garden-tool-maintenance) also recommend alcohol wipes or a disinfecting spray, noting that the spray they use is less corrosive to metal than bleach.",
+    "Once the tools are completely dry, put a thin coat of lubricating oil on joints and metal parts and wipe off the excess ([UC San Diego](https://ucanr.edu/site/uc-master-gardeners-san-diego-county/garden-tool-care)). Hang them or keep them on a shelf in a dry, covered area, [Sonoma advises](https://ucanr.edu/site/mg-sonoma/garden-tool-maintenance). While you're in the shed, check garden hoses for leaks and wheelbarrow tires for air.",
+    {
+      "type": "h2",
+      "html": "When a worn pruner needs replacing",
+      "glance": "Bypass pruners are preferred for live plants, while anvil pruners work best on dry material."
+    },
+    "If a pair needs replacing, [UC San Diego explains](https://ucanr.edu/site/uc-master-gardeners-san-diego-county/garden-tool-care) that bypass pruners, whose blades pass each other like scissors, are preferred for live plants. Anvil pruners press against a flat surface and work best on dry material. Nicks along a blade are a sign the tool may need professional sharpening.",
+    "This is for adults 21 and older growing legally in California. [DCC allows up to six plants at home](https://www.cannabis.ca.gov/consumers/whats-legal/), and local rules may be stricter. Under [Health and Safety Code section 11362.2](https://california.public.law/codes/health_and_safety_code_section_11362.2), living plants must be kept in a locked space and out of view from public places. If your garden is ready for its close-up, send photos through the [Submit Your Grow form](https://thestonerpost.com/grow/#submit-grow)."
+  ],
+  "sources": [
+    {
+      "label": "UC Master Gardeners of San Diego County, Garden Tool Care (updated May 24, 2026)",
+      "href": "https://ucanr.edu/site/uc-master-gardeners-san-diego-county/garden-tool-care"
+    },
+    {
+      "label": "UC Master Gardener Program of Sonoma County, Garden Tool Maintenance (Feb. 26, 2025)",
+      "href": "https://ucanr.edu/site/mg-sonoma/garden-tool-maintenance"
+    },
+    {
+      "label": "California Department of Cannabis Control, what's legal (read Jan. 2, 2027)",
+      "href": "https://www.cannabis.ca.gov/consumers/whats-legal/"
+    },
+    {
+      "label": "California Health and Safety Code 11362.2 (read Jan. 2, 2027)",
+      "href": "https://california.public.law/codes/health_and_safety_code_section_11362.2"
+    }
+  ],
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-grow-pruning-secateurs.png",
+      "alt": "Editorial gouache illustration of heavy-duty steel bypass garden pruners.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-grow-copper-watering-can.png",
+      "alt": "Editorial gouache illustration of a gleaming long-spout copper watering can.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "afterParagraph": 5
+    }
+  ],
+  "statCallout": {
+    "number": "6",
+    "label": "Maximum plants in a legal California home grow",
+    "afterParagraph": 3
+  },
+  "image": {
+    "image": "images/articles/photos/winter-garden-tool-care-california-home-cannabis-hero.webp",
+    "og": "images/articles/photos/winter-garden-tool-care-california-home-cannabis-og.jpg",
+    "alt": "Blue gardening gloves and a pair of metal pruning shears resting on a table.",
+    "caption": "File photo: gardening gloves and pruners. Photo by shrinkin'violet from Bristol, UK, CC BY 2.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "shrinkin'violet from Bristol, UK",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:My_trusty_gardening_gloves_%26_secateurs_which_need_a_good_clean_by_the_look_of_them_(8711272274).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}

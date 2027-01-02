@@ -1,0 +1,101 @@
+{
+  "title": "California Funded a $2.7 Million Project to Preserve the History of Legacy Cannabis Genetics",
+  "dek": "Researchers and community groups are documenting old California cannabis cultivars through plant collections, DNA and interviews.",
+  "stonerLanguage": "California is paying researchers to record the history and genetics of long-standing cannabis plants and the communities that kept them.",
+  "byline": "Hunter S. Post",
+  "date": "2027-01-02",
+  "slug": "california-legacy-cannabis-genetics-people-and-their-plants",
+  "accentPhrase": "Legacy Cannabis Genetics",
+  "tags": [
+    "grow culture",
+    "genetics",
+    "history",
+    "california",
+    "breeding"
+  ],
+  "body": [
+    "Plenty of cannabis plants have a family history that exists only in the memory of the person who kept them alive. A California-funded research project is trying to write some of those histories down. [Legacy Cannabis Genetics: People and Their Plants](https://legacygenetics.org/) is collecting plant samples, genetic data and oral histories from communities that have maintained cannabis cultivars over long periods.",
+    "The [Department of Cannabis Control research page](https://www.cannabis.ca.gov/about-us/academic-research/2022-csuh-legacy-cannabis-genetics/) lists the project under Cal Poly Humboldt, with a 2022 funding year and an award of $2,699,168. DCC still lists its status as in progress. The [project's own website](https://legacygenetics.org/) says DCC awarded the money on April 25, 2023, using a portion of cannabis tax revenue created by Proposition 64.",
+    {
+      "type": "h2",
+      "html": "Who is doing the documenting",
+      "glance": "Researchers from Cal Poly Humboldt and UC Berkeley are working with community organizations and a cannabis herbarium."
+    },
+    "Dominic Corva, a sociology professor at Cal Poly Humboldt, leads the team, according to [the project](https://legacygenetics.org/). Its partners include Origins Council, which represents rural cannabis farming regions, and United CORE Alliance, an equity advocacy organization. Also involved are a historian from UC Berkeley's Bancroft Library and Eleanor Kuntz, a co-founder of the cannabis herbarium Canndor.",
+    "The researchers started with two basic questions: what counts as California's legacy cannabis genetics, and which places count as legacy cultivation regions. Genine Coleman, executive director of Origins Council, told [Marijuana Moment in August 2024](https://www.marijuanamoment.net/california-officials-fund-new-project-to-preserve-and-protect-legacy-cannabis-genetics-and-culture/), “Having been relegated to the shadows for the past 60 years, the legacy of California’s extraordinary cannabis is finally coming into the light.”",
+    {
+      "type": "h2",
+      "html": "Pressed plants, DNA and recorded memories",
+      "glance": "The project plans to produce genomic data, a cannabis herbarium and oral histories."
+    },
+    "The [project](https://legacygenetics.org/) says its results will include genomic data, a special cannabis herbarium, oral histories and interviews, and recommendations on protecting the intellectual property of farmers and breeders. A herbarium preserves physical plant specimens, which gives a cultivar a reference point beyond a name printed on a jar.",
+    "That matters to us because strain names on their own can be unreliable, as we discussed in our [December story on indica and sativa labels](https://thestonerpost.com/grow/indica-sativa-strain-names-genetics-research/). The [Legacy Cannabis Genetics website](https://legacygenetics.org/) also describes a survey inviting cultivators, breeders, hashmakers, historians and others to help identify regionally important cultivars from its 2025 and 2026 field collections.",
+    {
+      "type": "h2",
+      "html": "Keeping your own garden's history",
+      "glance": "Home growers can record where a plant came from and how it grew each season."
+    },
+    "We can't turn a home garden into a research herbarium, but keeping a notebook is easy. Write down when you got a plant, whether it started as a seed or a clone, who passed it along if you know, and how it smelled and grew. Our [guide to breeding terms](https://thestonerpost.com/grow/f1-f2-s1-breeding-terms-explained/) can help with the vocabulary, and the [DCC project page](https://www.cannabis.ca.gov/about-us/academic-research/2022-csuh-legacy-cannabis-genetics/) is where we'll look for the final report.",
+    "This is for adults 21 and older growing legally in California. [DCC allows up to six plants at home](https://www.cannabis.ca.gov/consumers/whats-legal/), and local rules may be stricter. Under [Health and Safety Code section 11362.2](https://california.public.law/codes/health_and_safety_code_section_11362.2), living plants must be kept in a locked space and out of view from public places. If your garden is ready for its close-up, send photos through the [Submit Your Grow form](https://thestonerpost.com/grow/#submit-grow)."
+  ],
+  "sources": [
+    {
+      "label": "California Department of Cannabis Control, Legacy Cannabis Genetics research project (read Jan. 2, 2027)",
+      "href": "https://www.cannabis.ca.gov/about-us/academic-research/2022-csuh-legacy-cannabis-genetics/"
+    },
+    {
+      "label": "Legacy Cannabis Genetics, People and Their Plants (read Jan. 2, 2027)",
+      "href": "https://legacygenetics.org/"
+    },
+    {
+      "label": "Marijuana Moment, California officials fund legacy cannabis project (Aug. 26, 2024)",
+      "href": "https://www.marijuanamoment.net/california-officials-fund-new-project-to-preserve-and-protect-legacy-cannabis-genetics-and-culture/"
+    },
+    {
+      "label": "California Department of Cannabis Control, what's legal (read Jan. 2, 2027)",
+      "href": "https://www.cannabis.ca.gov/consumers/whats-legal/"
+    },
+    {
+      "label": "California Health and Safety Code 11362.2 (read Jan. 2, 2027)",
+      "href": "https://california.public.law/codes/health_and_safety_code_section_11362.2"
+    }
+  ],
+  "inArticleArt": [
+    {
+      "src": "images/articles/spot/lib-science-specimen-jar.png",
+      "alt": "Editorial gouache illustration of a clear glass bell jar protecting a lush green botanical sprig.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "right",
+      "afterParagraph": 1
+    },
+    {
+      "src": "images/articles/spot/lib-science-botanical-press.png",
+      "alt": "Editorial gouache illustration of a strapped hardwood botanical herbarium press with a green leaf peeking out.",
+      "shape": "auto",
+      "credit": "Original AI-generated editorial illustration by The Stoner Post",
+      "side": "left",
+      "afterParagraph": 5
+    }
+  ],
+  "statCallout": {
+    "number": "$2.7M",
+    "label": "Approximate California award for legacy cannabis research",
+    "afterParagraph": 3
+  },
+  "image": {
+    "image": "images/articles/photos/california-legacy-cannabis-genetics-people-and-their-plants-hero.webp",
+    "og": "images/articles/photos/california-legacy-cannabis-genetics-people-and-their-plants-og.jpg",
+    "alt": "Rocky shoreline and ocean waves along California's Lost Coast under a cloudy sky.",
+    "caption": "File photo: California's Lost Coast in Humboldt County. Photo by Frank Schulenburg, CC BY-SA 4.0 via Wikimedia Commons.",
+    "credit": {
+      "author": "Frank Schulenburg",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lost_Coast.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "width": 1600,
+    "height": 900
+  }
+}
